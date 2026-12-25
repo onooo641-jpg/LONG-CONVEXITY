@@ -30,10 +30,15 @@
 //| InpPausePct (docs/PREREG_CFDCOAST_20261224.md): on the funded    |
 //|   account no new trade while the closed profit is at least this  |
 //|   % of the account; goes on by itself once the payout is taken.  |
+//| InpNewsWait (docs/PREREG_CFDRULES2_20261225.md): on the funded    |
+//|   account the target is not taken 09:39-09:50 and 09:54-10:05    |
+//|   New York (news windows); the stop stays. Right after a window  |
+//|   the trade closes if the price is beyond the target, otherwise  |
+//|   the target is put back.                                        |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.30"
+#property version   "1.31"
 
 
 #include <Trade/Trade.mqh>
@@ -53,6 +58,7 @@ input int    InpPassMinDays    = 0;      // v1.29 CHALLENGE: profitable days the
 input double InpPassDayPct     = 0.5;    // v1.29 CHALLENGE: a profitable day = at least this % of InpAccountSize
 input double InpPassCommLot    = 0;      // v1.29: commission charged per 1.0 lot, round trip (added to the distance)
 input double InpPausePct       = 0;      // v1.30 FUNDED: no new trades while closed profit >= this % of InpAccountSize (wait for the payout). 0 = off
+input bool   InpNewsWait       = false;  // v1.31 FUNDED: no target exit 09:39-09:50 and 09:54-10:05 New York (profits closed in a news window are deducted)
 input int    InpMinHoldSec     = 0;      // 60 = no stop/target exit in the first 60 s (WSFunded, Funded Squad); 0 = off
 input double InpMaxLev         = 0;      // cap size: notional <= this x InpAccountSize (FunderPro funded: 6, or 2 with Swing). 0 = off
 input int    InpLimitSec       = 0;      // v1.25: >0 = enter with a limit at the signal-time bid (buy) / ask (sell), market after this many seconds unfilled; 0 = market
@@ -522,7 +528,7 @@ double PassTp(int dir, double px, double lots, double tp)
 
 //---------------------------------------------------------------- first-minute hold (H2)
 // Global variables (survive restarts): HOLD_SL / HOLD_TP = the real stop/target prices, HOLD_ON = 1 while pending.
-string gvHoldOn, gvHoldSl, gvHoldTp, gvSoft, gvHard;
+string gvHoldOn, gvHoldSl, gvHoldTp, gvSoft, gvHard, gvWaitTp;
 string gvLimT, gvLimUntil, gvLimDir, gvLimLots, gvLimDist, gvLimSoft;   // v1.25 limit entry (survive restarts)
 
 void HoldCheck()
@@ -557,6 +563,50 @@ void HoldCheck()
       return;
      }
    GlobalVariableSet(gvHoldOn, 0);                            // no position (closed elsewhere)
+  }
+
+//---------------------------------------------------------------- news wait, v1.31
+// gvWaitTp = the target taken off for the window (0 = none; survives restarts). Checked every second, m = New York minutes.
+bool InNewsWindow(int m) { return (m >= 579 && m <= 590) || (m >= 594 && m <= 605); }
+
+void NewsWaitCheck(int m)
+  {
+   if(!InpNewsWait || !InpIsFunded) return;
+   if(InpMinHoldSec > 0 && GlobalVariableCheck(gvHoldOn) && GlobalVariableGet(gvHoldOn) > 0.5) return;  // hold first
+   bool in = InNewsWindow(m), left = false;
+   double saved = GlobalVariableCheck(gvWaitTp) ? GlobalVariableGet(gvWaitTp) : 0;
+   if(!in && saved <= 0) return;
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong t = PositionGetTicket(i);
+      if(!PositionSelectByTicket(t) || PositionGetInteger(POSITION_MAGIC) != InpMagic || PositionGetString(POSITION_SYMBOL) != _Symbol)
+         continue;
+      double sl = PositionGetDouble(POSITION_SL), tp = PositionGetDouble(POSITION_TP);
+      if(in)
+        {
+         left = true;
+         if(tp <= 0) continue;
+         GlobalVariableSet(gvWaitTp, tp); saved = tp;         // stored before it is removed
+         bool ok = TradeDone(trade.PositionModify(t, sl, 0));
+         Journal("newswait", "target off", ok ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(tp, _Digits));
+         continue;
+        }
+      int dir = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY ? 1 : -1;
+      double px = dir > 0 ? SymbolInfoDouble(_Symbol, SYMBOL_BID) : SymbolInfoDouble(_Symbol, SYMBOL_ASK);
+      bool done;
+      if(dir * (px - saved) >= 0)
+        {
+         done = TradeDone(trade.PositionClose(t));
+         Journal("flat", "news window over: beyond target", done ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(px, _Digits));
+        }
+      else
+        {
+         done = tp > 0 || TradeDone(trade.PositionModify(t, sl, saved));
+         Journal("newswait", "target back", done ? "ok" : "FAILED", IntegerToString(trade.ResultRetcode()), DoubleToString(saved, _Digits));
+        }
+      if(!done) left = true;                                   // try again next second
+     }
+   if(!left) GlobalVariableSet(gvWaitTp, 0);
   }
 
 //---------------------------------------------------------------- close-based (soft) stop, v1.24
@@ -825,7 +875,7 @@ int OnInit()
   {
    gvDay = "OD_" + IntegerToString(InpMagic) + "_" + _Symbol;
    gvHoldOn = gvDay + "_HOLD_ON"; gvHoldSl = gvDay + "_HOLD_SL"; gvHoldTp = gvDay + "_HOLD_TP";
-   gvSoft = gvDay + "_SOFT"; gvHard = gvDay + "_HARD";
+   gvSoft = gvDay + "_SOFT"; gvHard = gvDay + "_HARD"; gvWaitTp = gvDay + "_WAIT_TP";
    gvLimT = gvDay + "_LIM_T"; gvLimUntil = gvDay + "_LIM_UNTIL"; gvLimDir = gvDay + "_LIM_DIR";
    gvLimLots = gvDay + "_LIM_LOTS"; gvLimDist = gvDay + "_LIM_DIST"; gvLimSoft = gvDay + "_LIM_SOFT";
    trade.SetExpertMagicNumber(InpMagic);                      // v1.26: set before any order, also after a restart
@@ -842,7 +892,7 @@ int OnInit()
    Journal("start", _Symbol, "server offset " + IntegerToString(ServerOffsetNow() / 60) + " min",
            "entry " + IntegerToString(InpEntryHHMM), "K " + DoubleToString(InpK, 2), "F " + DoubleToString(InpF, 3),
            "M " + DoubleToString(InpM, 2), "risk " + DoubleToString(RiskPctNow(), 2) + (InpIsFunded ? " funded" : " challenge") + (!InpIsFunded && InpPassPct > 0 ? " closes at +" + DoubleToString(InpPassPct, 2) + "%" : "") + " hold " + IntegerToString(InpMinHoldSec), "size " + DoubleToString(InpAccountSize, 0),
-           "mode " + (InpMode == 1 ? "ORB" : "OD") + (InpAnchorTrigger ? " anchor trigger" : " anchor fill") + (InpSoftStopH > 0 ? " soft H " + DoubleToString(InpSoftStopH, 2) : "") + (InpLimitSec > 0 ? " limit " + IntegerToString(InpLimitSec) + " s" + (InpLimitAtMid ? " mid" : "") : ""), InpLinkOn ? "link " + InpEngineId : "link off");
+           "mode " + (InpMode == 1 ? "ORB" : "OD") + (InpAnchorTrigger ? " anchor trigger" : " anchor fill") + (InpSoftStopH > 0 ? " soft H " + DoubleToString(InpSoftStopH, 2) : "") + (InpLimitSec > 0 ? " limit " + IntegerToString(InpLimitSec) + " s" + (InpLimitAtMid ? " mid" : "") : ""), (InpNewsWait && InpIsFunded ? "news wait, " : "") + (InpLinkOn ? "link " + InpEngineId : "link off"));
    return INIT_SUCCEEDED;
   }
 
@@ -856,6 +906,7 @@ void OnTimer()
    int m = NyMinutes(ny);
    LimitCheck();
    HoldCheck();
+   NewsWaitCheck(m);
    SoftCheck();
    if(InpLinkOn && linkState == "open" && !HavePosition() && !LimitPending()) LinkPublish(0, "flat", (long)NowUtc());
    int flatAt = FlatAtMin(ny);

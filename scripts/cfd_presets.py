@@ -1,4 +1,4 @@
-"""Write MT5 .set presets for OpeningDriveScaled.mq5 v1.26 from the 2_BOT_SETUP table (CFDLEVER, 2026-12-19).
+"""Write MT5 .set presets for OpeningDriveScaled.mq5 v1.31 from the 2_BOT_SETUP table (CFDLEVER, 2026-12-19).
 
 uv run python -m scripts.cfd_presets  -> 00_JX_START_HERE/presets/<firm>_<challenge|funded>.set (UTF-16LE, as MT5 saves them)
 """
@@ -9,7 +9,7 @@ OUT = Path(__file__).resolve().parents[1] / "00_JX_START_HERE" / "presets"
 
 COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, InpAnchorTrigger="true",
               InpSoftStopH=0.0, InpLimitSec=0, InpLimitAtMid="false", InpMinHoldSec=0, InpMaxLev=0.0,
-              InpPassPct=0.0, InpPassMinDays=0, InpPassDayPct=0.5, InpPassCommLot=0.0, InpPausePct=0.0,
+              InpPassPct=0.0, InpPassMinDays=0, InpPassDayPct=0.5, InpPassCommLot=0.0, InpPausePct=0.0, InpNewsWait="false",
               InpCatStopMult=5.0, InpAccountSize=100000.0, InpFlatHHMM=1555, InpRangeDays=20, InpLateMinutes=3,
               InpMaxSpreadPts=6.0, InpPriceToIndex=1.0, InpServerUsDst="true", InpServerEuDst="false",
               InpServerGmtOffsetMin=-1, InpTradeEnabled="true", InpNewsFile="", InpNewsMinutes=0,
@@ -33,8 +33,8 @@ FIRMS = {
     # first accounts of the buying plan (CFDBOOT Part 2, 23 Dec): smaller sizes, same risk
     "fundingpips50k": ("FundingPips 1-Step Flex 50K", 935, 0.9, 1.5, 0, 0, 0.0, 0.125,
                        {"both": {"InpAccountSize": 50000.0, "InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020010),
-    "fundingpips10k": ("FundingPips 1-Step Flex 10K", 935, 0.9, 1.5, 0, 0, 0.0, 0.125,      # CFDLOWCASH: first account of a $500 start
-                       {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}, "InpMaxLev": 5.0}, 6020030),
+    "fundingpips10k": ("FundingPips 1-Step Flex 10K", 935, 0.9, 1.7, 0, 0, 0.0, 0.125,      # CFDLOWCASH: first account of a $500 start
+                       {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 15.8}, "InpMaxLev": 5.0}, 6020030),
     # CFDONE (25 Dec): the 3% daily-limit version, only bought after a failure once payouts minus fees are $616; margin at most 2/3
     "fundingpips3pct10k": ("FundingPips 1-Step Flex 10K, 3% limit", 935, 2.2, 2.0, 0, 0, 0.0, 0.125,
                            {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 13.3}, "InpMaxLev": 15.0}, 6020038),
@@ -71,14 +71,14 @@ PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": 
         "blueberry_flex": (12.0, 0), "wsfunded": (10.0, 0),
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
 PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
-# v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured (10K: its $500 minimum is 5%)
-PAUSE = {"ftmo10k": 3.0, "fundingpips10k": 5.0, "fundingpips3pct10k": 5.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
+# v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured. 10K: 3% and challenge risk 1.7% since CFDRULES2 (25 Dec)
+PAUSE = {"ftmo10k": 3.0, "fundingpips10k": 3.0, "fundingpips3pct10k": 3.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
 # CFDTIER B (24 Dec): after the first payout, 0.8% risk with the size FundingPips' lot tiers allow (contract 20; margin at most 2/3 of the account).
 # The pause stays on (Addendum C). 50K: +8% / +21%, under the 10% bar, so it keeps its one funded file.
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
 AHEAD = {"fundingpips10k": 1.4}                             # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
-         "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
+         "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpNewsWait", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
          "InpLateMinutes", "InpMaxSpreadPts", "InpPriceToIndex", "InpServerUsDst", "InpServerEuDst",
          "InpServerGmtOffsetMin", "InpTradeEnabled", "InpNewsFile", "InpNewsMinutes", "InpEarlyCloseFile",
@@ -121,6 +121,8 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False):
         p.update({k: v for k, v in extra.items() if k != "both"})
     if funded and key in PAUSE:
         p.update(InpPausePct=PAUSE[key])
+    if funded and key.startswith("fundingpips"):                # CFDRULES2: profit closed in a news window is deducted
+        p.update(InpNewsWait="true")
     if stage2:
         p.update(InpProgram=f"{label} funded after payout 1", InpRiskPct=0.8, InpMaxLev=STAGE2[key])
     if ahead:
@@ -129,7 +131,7 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False):
     named = re.search(r"(\d+)k$", key)                       # a file named for a size must carry that size (24 Dec: ftmo10k first had $100K)
     assert p["InpAccountSize"] == (int(named[1]) * 1000 if named else 100_000), (key, p["InpAccountSize"])
     assert len({v[-1] for v in FIRMS.values()}) == len(FIRMS), "magic numbers must be unique"
-    head = [f"; OpeningDriveScaled v1.30 preset: {label}, {'funded' if funded else 'challenge'} "
+    head = [f"; OpeningDriveScaled v1.31 preset: {label}, {'funded' if funded else 'challenge'} "
             "(00_JX_START_HERE/2_BOT_SETUP.md)",
             "; Set InpLinkOn=true (same InpLinkFolder on every chart) if Z or another CFD bot runs on this PC."]
     return "\r\n".join(head + [f"{k}={fmt(p[k])}" for k in ORDER]) + "\r\n"

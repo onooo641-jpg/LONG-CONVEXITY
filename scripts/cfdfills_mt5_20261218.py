@@ -304,6 +304,43 @@ def comparepause(jp: str) -> None:
         print("   ", x)
 
 
+def comparewait(ref: str, jus: str, jp: str) -> None:
+    """v1.31: identical to the plain run, except that a target reached 09:39-09:50 / 09:54-10:05 is taken in the first minute after the window (or later)."""
+    print("\n== Funded account that waits out the news windows (InpNewsWait)")
+    if not Path(jp).exists():
+        print("  no journal")
+        return
+
+    def days(p):
+        o = {}
+        for ln in Path(p).read_text(encoding="latin-1").splitlines()[1:]:
+            f = ln.split(",")
+            if len(f) > 6 and f[3] in ("entry", "exit"):
+                o.setdefault(f[1][:10], {})[f[3]] = (f[1][11:16], f[4], f[5], f[6])
+        return {d: x for d, x in o.items() if "exit" in x}
+    a, b, bad, n, moved, gain = days(jus), days(jp), [], 0, 0, 0.
+    win = lambda t: "09:39" <= t <= "09:50" or "09:54" <= t <= "10:05"
+    for d in sorted(set(a) | set(b)):
+        n += 1
+        if d not in a or d not in b:
+            bad.append((d, "missing in one run"))
+            continue
+        (ta, wa, pa, ra), (tb, wb, pb, rb) = a[d]["exit"], b[d]["exit"]
+        if wb == "target" and win(tb):
+            bad.append((d, f"target taken inside a window at {tb}"))
+        elif wa == "target" and win(ta):
+            moved += 1
+            gain += float(rb) - float(ra)
+            print(f"    {d}: target {ta} {float(ra):,.0f} -> {wb} {tb} {float(rb):,.0f}")
+            if tb < ("09:51" if ta <= "09:50" else "10:06"):
+                bad.append((d, f"left at {tb}"))
+        elif abs(float(ra) - float(rb)) > .02 or ta != tb:
+            bad.append((d, f"{wa} {ta} {ra} against {wb} {tb} {rb}"))
+    print(f"  days {n}, targets moved out of a window {moved} (together {gain:+,.0f} $ on 100K at 1%), mistakes {len(bad)} (bar 0)")
+    for x in bad[:25]:
+        print("   ", *x)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "--csv":
@@ -316,3 +353,5 @@ if __name__ == "__main__":
         comparepass(*a[1:3])
     elif a[0] == "--comparepause":
         comparepause(a[1])
+    elif a[0] == "--comparewait":
+        comparewait(*a[1:4])

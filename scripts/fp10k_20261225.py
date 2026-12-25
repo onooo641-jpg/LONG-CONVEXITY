@@ -32,6 +32,7 @@ class Arm:
     first3: float = 0.                                                      # >0: the first account is the 3% version at this challenge risk
     m1: float = .01                                                         # smallest first request, share of the account
     m2: float = .01
+    levc: float = 20.                                                       # challenge size limit, x the account ($77 version)
     pause: float = .05
     # official rules (False/0 = old engine)
     wait: int = 4                                                           # working days between the pass and a tradable funded account
@@ -184,7 +185,7 @@ def run(path, a, edge="66"):
                 continue
         # today's position
         rk = er if not funded else a.rf3 if three else (locked if locked is not None else a.rf1 if t0 > big else a.rf0)
-        lev = cap if funded else (40 / 3 if three else 20.)
+        lev = cap if funded else (40 / 3 if three else a.levc)
         if funded and first_chain and t0 <= paid:
             rk, lev = a.rf00, a.lv00
         u = math.floor(min(rk * K / S[i], lev * K / PX[i]) / UNIT + 1e-9) * UNIT

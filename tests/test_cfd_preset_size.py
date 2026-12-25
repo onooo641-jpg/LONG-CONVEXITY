@@ -47,5 +47,17 @@ def test_three_percent_files():
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     c, f = (read(OUT / f"fundingpips3pct10k_{x}.set") for x in ("challenge", "funded"))
     assert (c["InpEvalRiskPct"], c["InpMaxLev"], c["InpPassPct"], c["InpIsFunded"]) == ("2.0", "13.3", "12.0", "false")
-    assert (f["InpRiskPct"], f["InpMaxLev"], f["InpPausePct"], f["InpIsFunded"]) == ("2.2", "15.0", "5.0", "true")
+    assert (f["InpRiskPct"], f["InpMaxLev"], f["InpPausePct"], f["InpIsFunded"]) == ("2.2", "15.0", "3.0", "true")
     assert 1.2 * float(f["InpRiskPct"]) < 3
+
+
+def test_fundingpips_10k_speed_and_news_wait():
+    """CFDRULES2: $10K challenge 1.7% inside the margin tiers, pause at 3%; the news wait only on funded files, and only where profit in a window is deducted."""
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    c = read(OUT / "fundingpips10k_challenge.set")
+    assert (c["InpEvalRiskPct"], c["InpMaxLev"], c["InpPassPct"]) == ("1.7", "15.8", "12.0")
+    for f in OUT.glob("*.set"):
+        t = read(f)
+        assert (t["InpNewsWait"] == "true") == (f.name.startswith("fundingpips") and t["InpIsFunded"] == "true"), f.name
+        if f.name.startswith("fundingpips10k_funded"):
+            assert t["InpPausePct"] == "3.0", f.name

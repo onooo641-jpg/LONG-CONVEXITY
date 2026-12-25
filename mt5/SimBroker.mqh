@@ -82,6 +82,7 @@ long   H_PositionGetInteger(ENUM_POSITION_PROPERTY_INTEGER p)
    if(p == POSITION_TIME_MSC) return (long)H_openTime * 1000;
    return 0;
   }
+double H_PositionGetDouble(ENUM_POSITION_PROPERTY_DOUBLE p) { return p == POSITION_SL ? H_sl : p == POSITION_TP ? H_tp : p == POSITION_PRICE_OPEN ? H_open : 0; }
 string H_PositionGetString(ENUM_POSITION_PROPERTY_STRING p) { return _Symbol; }
 
 bool H_Open(int dir, double lots, double sl, double tp)
@@ -156,6 +157,7 @@ void H_Sleep(int ms) {}
 #define PositionSelectByTicket H_PositionSelectByTicket
 #define PositionGetInteger     H_PositionGetInteger
 #define PositionGetString      H_PositionGetString
+#define PositionGetDouble      H_PositionGetDouble
 #define HistoryDealSelect      H_HistoryDealSelect
 #define HistorySelect          H_HistorySelect
 #define HistoryDealsTotal      H_HistoryDealsTotal
