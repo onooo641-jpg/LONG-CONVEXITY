@@ -1,8 +1,10 @@
 """CFDHOUSE (docs/PREREG_CFDHOUSE_20261225.md): challenges and funded trades bigger once N fees ahead at that firm.
-CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdhouse_20261225"""
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdhouse_20261225
+(HOUSE=A: Addendum A, two-way switch; ONLY=text: only accounts whose name contains it)"""
 import copy
 import itertools
 import multiprocessing as mp
+import os
 
 import numpy as np
 
@@ -16,6 +18,39 @@ CAP.update({(n, z): X.CAP[n] for n in X.CAP if n.split()[0] in ("BrightFunded", 
 ARMS = [(h, a, b) for h in (2, 4, 8) for a, b in itertools.product((1, 1.5, 2), repeat=2) if (a, b) != (1, 1)]
 S1, S2 = (91, 92), range(93, 99)
 BASE = "today"
+TWO = os.environ.get("HOUSE") == "A"                                       # Addendum A: back to today's size when the lead is gone
+if TWO:
+    S1, S2 = (101, 102), range(103, 109)
+    ARMS = [(h, *m) for h in (2, 4, 8, 12) for m in ((1.5, 1), (1.5, 1.5), (2, 1), (2, 2))]
+    CAP = {k: v for k, v in CAP.items() if "Venus" not in k[0]}
+arms_of = lambda n: [a for a in arms_of(n) if a[1] < 2] if TWO and "FTMO" in n else ARMS
+
+
+def two_way(run, L, n, z, a, ev):
+    """re-run with today's or the bigger size, switched after each dated payment that moves the lead across a[0] fees"""
+    ent = {i: L[(i, 1)].entry_ts.dt.tz_localize(None).to_numpy() for i in (0, 1)}
+    big, sw, need = {i: np.zeros(len(ent[i]), bool) for i in (0, 1)}, [], a[0] * S.P[n][z]
+    for _ in range(200):
+        c, w = np.cumsum(X.cash(n, ev, z)), np.array([np.datetime64(t, "ns") for t, _ in ev])
+        last = np.r_[w[1:] != w[:-1], True]                                # several payments at one moment: judge after the last
+        on, k = (len(sw) % 2 == 1), (w > sw[-1]) if sw else np.ones(len(w), bool)
+        hit = np.flatnonzero(k & last & ((c < need) if on else (c >= need)))
+        if not len(hit):
+            return ev
+        t0 = w[hit[0]]
+        sw.append(t0)
+        fs = []
+        for i in (0, 1):
+            big[i] = np.where(ent[i] > t0, not on, big[i])
+            f = L[(i, 1)].copy()
+            for col in X.COL:
+                f[col] = np.where(big[i], L[(i, a[1 + i])][col], f[col])
+            fs.append(f)
+        e = run(*fs)
+        x, y = ([(t, u) for t, u in s if np.datetime64(t, "ns") <= t0] for s in (ev, e))
+        assert x == y, (n, z, a, x[-2:], y[-2:])
+        ev = e
+    raise RuntimeError("too many switches")
 
 
 def job(j):
@@ -42,6 +77,9 @@ def job(j):
         out[BASE].append(X.stats(n, ev, z))
         done = {}
         for a in arms:
+            if TWO:
+                out[a].append(X.stats(n, two_way(run, L, n, z, a, ev), z))
+                continue
             hit = np.flatnonzero((c >= a[0] * S.P[n][z]) & (v > 0))
             if not len(hit):
                 out[a].append(out[BASE][-1])
@@ -64,7 +102,8 @@ def job(j):
 
 
 def setup():
-    global BK
+    global BK, CAP
+    CAP = {k: v for k, v in CAP.items() if os.environ.get("ONLY", "") in k[0]}
     X.setup()
     TI.engine()                                                            # adds the pause (only where funded['coast'] is set)
     X.SIM = G["sim"]
@@ -80,20 +119,20 @@ def main():
     lab = lambda a: f"once {a[0]} fees ahead: challenge x{a[1]}, funded x{a[2]}"
     pick = {}
     with mp.get_context("fork").Pool(4) as p:
-        r = dict(p.imap_unordered(job, [(n, z, e, X.QS[0], s, ARMS) for n, z in CAP for e in ("57", "bad") for s in S1]))
-        print("STAGE 1, 2016-23, seeds 91-92")
+        r = dict(p.imap_unordered(job, [(n, z, e, X.QS[0], s, arms_of(n)) for n, z in CAP for e in ("57", "bad") for s in S1]))
+        print(f"STAGE 1, 2016-23, seeds {S1[0]}-{S1[-1]}")
         for n, z in CAP:
             g = lambda a: lambda e, q: tuple(np.concatenate([r[(n, z, e, q, s)][k] for s in S1]) for k in (a, BASE))
-            rel = {a: (lambda o, b: o[:, 0].mean() / b[:, 0].mean())(*g(a)("57", X.QS[0])) for a in ARMS}
-            c = {a: X.checks(g(a), False) for a in ARMS}
-            ok = [a for a in ARMS if not c[a] and rel[a] >= 1.1]
-            for a in sorted(ARMS, key=rel.get, reverse=True)[:5]:
+            rel = {a: (lambda o, b: o[:, 0].mean() / b[:, 0].mean())(*g(a)("57", X.QS[0])) for a in arms_of(n)}
+            c = {a: X.checks(g(a), False) for a in arms_of(n)}
+            ok = [a for a in arms_of(n) if not c[a] and rel[a] >= 1.1]
+            for a in sorted(arms_of(n), key=rel.get, reverse=True)[:5]:
                 print(f"  {n} | ${z}K | {lab(a)} | {rel[a] - 1:+.0%} | {'; '.join(c[a]) or 'ok'}")
             if ok:
                 pick[(n, z)] = max(ok, key=rel.get)
             print(f"  {n} ${z}K: {lab(pick[(n, z)]) + f' ({rel[pick[(n, z)]] - 1:+.0%}) goes on' if ok else 'STOPS'}", flush=True)
         r = dict(p.imap_unordered(job, [(n, z, e, q, s, [a]) for (n, z), a in pick.items() for e in X.TR for q in X.QS for s in S2]))
-    print("STAGE 2, seeds 93-98")
+    print(f"STAGE 2, seeds {S2[0]}-{S2[-1]}")
     for (n, z), a in pick.items():
         g = lambda e, q: tuple(np.concatenate([r[(n, z, e, q, s)][k] for s in S2]) for k in (a, BASE))
         for e in X.TR:

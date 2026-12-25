@@ -10,3 +10,10 @@ Jx: more profit, less capital, not just FundingPips. CFDAHEAD sized up only the 
 - **Stage 2 (seeds 93-98):** the CFDAHEAD checks in both markets, unchanged (profit +10%; days, typical and bad-case own cash, first-year typical not worse; red at most +1 point; full edge up; half edge not lower; bad-stops stress not lower).
 - Data and costs as CFDAHEAD. The idea was found on seeds 81-82 of the same price history; fresh shuffles do not remove that, so 2024-26 is the more independent check.
 - Twelve cells: a pass by a hair is weak evidence.
+
+## Addendum A (written after stage 1 of the first run): two-way switch
+Stage 1 showed gains of 22-150% but own cash above today's at FTMO, BrightFunded, AIFO $10K, CMC and Audacity: after the switch a bad run can use up the lead while the size stays big. Fix, chosen for its logic and tested on fresh shuffles:
+- **Rule:** bigger sizes only while payouts minus fees at that firm are at least N challenge fees; the moment they fall below, today's sizes again. It is a cut after losses, never an increase.
+- Arms: N = 2, 4, 8, 12; challenge/funded multipliers (1.5, 1), (1.5, 1.5), (2, 1), (2, 2) (FTMO only the first two: its 1% limit makes 2 the same as 1.5). Accounts: the nine without a pass (Venus excluded).
+- Stage 1: seeds 101, 102 (2016-23); stage 2: seeds 103-108. Checks unchanged.
+- This is the third look at this family on the same price history. A pass by a hair counts for little.
