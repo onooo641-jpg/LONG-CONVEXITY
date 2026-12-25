@@ -284,6 +284,13 @@ Six ready CFD accounts without a ⚠ together, average profit per year after all
 
 **Use this table.** It replaces the one at the full edge, kept below for comparison. FundingPips is still the best first account.
 
+**Your plan: the FundingPips $10K (first row).** That row uses one settings file all the way. With the newer files, at 1 point worse fills (2016-23 / 2024-26):
+
+| FundingPips $10K, 2% limit, $77 | Profit a year | Own cash, typical | Own cash, bad case | Days to first payout |
+|---|---|---|---|---|
+| Change to file 3 after the first payout | **$2,340 / $2,360** | $154 | $585 / $539 | about 61 / 67 |
+| Then file 4 once $308 ahead (only if the strike rule doesn't apply) | **$3,850 / $4,030** | $154 | $563 / $539 | 61 / 67 |
+
 | Account | Price | Profit per year | Weaker market 2016-23 | Bad luck (1 in 20) | Chance of losing | All fees per year | ROI on all fees | Out of pocket, typical / bad | Fees to a first payout: 50 / 80 / 95% chance | Days to first payout, typical / slow | First payout |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **FundingPips Flex, 2% limit** | $77 | $1,970 | $1,440 | $580 | 0% | $350 | 560% | $150 / $490 | $230 / $380 / $770 | 76 / 221 | $320 |
