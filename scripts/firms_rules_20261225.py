@@ -6,7 +6,9 @@ import json
 import math
 import multiprocessing as mp
 import os
+import random
 import sys
+import zlib
 from dataclasses import dataclass, replace
 
 import numpy as np
@@ -49,6 +51,7 @@ class Firm:
     news: str = ""                                                          # "" nothing deducted, "5", "2", "fomc"
     minpay: float = .001
     daybal: bool = False
+    com: float = 0.                                                         # commission, round trip, in index points at an index of 29,919
 
 
 E1 = lambda t, d, m, days=0, pd=0: (t, d, m, days, pd)
@@ -91,6 +94,7 @@ class Arm:
     kp: tuple = ()                                                          # CFDKEEP10: (fees ahead, share of the account left in it at a payout)
     lv: tuple = ()                                                          # CFDEQUAL: size caps x the account, challenge and funded (empty = the firm's)
     com: float = 0.                                                         # AIFOCOST: extra cost in index points a trade at an index of 29,919
+    cut: tuple = ()                                                         # CFDVERIFY: (chance a payout is cut, share paid then)
     g2: tuple = ()                                                          # CFDMAX: (fees ahead, x the funded risk, pause) while payouts received minus fees paid is at least that much
     fb: tuple = ()                                                          # CFDFUND: x the funded risk until the account's first payout: below the start, to +2%, above
     rs: str = ""                                                            # CFDDAYS C: Blueberry also resets a failed "1", "12", "2" phase; "f" = only until the first payout ever
@@ -122,7 +126,7 @@ def run(path, F, a, edge="66"):
     p = N._P
     T, ent, ex = p["t"][edge], p["ent"], p["ex"]
     S, PX, PTS, MAE, MFE = (T[c] for c in ("S", "px", "pts", "mae", "mfe"))
-    frac, K = p["FRAC"] + a.com / 29919.25, F.size
+    frac, K = p["FRAC"] + (a.com + F.com) / 29919.25, F.size
     lo, hi = (int(np.datetime64(x, "m").astype("int64")) for x in (p["LO"], p["HI"]))
     on = a.on if a.end >= 0 else ()
     e = max(a.end, 0)
@@ -140,6 +144,7 @@ def run(path, F, a, edge="66"):
     days = pd = strikes = npay = 0
     struck, due, start, ever = False, None, -1, False
     kept = now_t = 0
+    luck = random.Random(zlib.crc32(repr(path[:60]).encode())) if a.cut else None
 
     def fresh():
         nonlocal bal, peak, best, days, pd, strikes, struck, due, npay, kept
@@ -164,7 +169,9 @@ def run(path, F, a, edge="66"):
         x = part()
         w = t if not arrive else N.wd_add(t // DAY, arrive) * DAY + 720
         v = (F.strike[2] if struck else F.split) * x
-        v -= 15. if K < 5e4 and v < 500 else 0.                             # transfer cost on small payouts (assumption)
+        if a.cut and luck.random() < a.cut[0]:
+            v = a.cut[1] * x
+        v -= 15. if K < 5e4 and 0 < v < 500 else 0.                             # transfer cost on small payouts (assumption)
         reqs.append(t)
         npay += 1
         if w < hi or not arrive:
