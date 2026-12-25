@@ -1,0 +1,19 @@
+# CFDLADDER (25 Dec 2026): payouts buy more $10K accounts; challenge size at the FundingPips $10K
+
+Jx: more profit with less capital. Jx's plan is one FundingPips 1-Step Flex $10K (2% limit, $77).
+
+## Part A: extra $10K accounts paid only by payouts
+Adopted growth (CFDGROW) buys ever bigger accounts from a $750 budget. CFDSPLIT showed that small accounts use FundingPips' leverage tiers better. Never tested: one $10K from Jx's pocket, every further $10K from payouts only.
+- **First account:** exactly the present plan (re-bought after a failure with own money if needed). First payout and own money until then cannot change.
+- **Extra accounts:** pot = payouts received minus all fees paid. If the pot stays at or above N fees after paying $77, buy one more $10K, at most one a day, never more than M accounts open. A failed extra is only replaced under the same rule. Money from a payout can be used 3 trading days later. Extras use file 3 from the start of their funded phase (or file 4 in the second version, whose pot is then already past $308 for N = 4).
+- N = 0, 2, 4 fees left in the pot. M = 4 is the main case (FundingPips' own Copy Trader links at most 4 accounts); M = 2 and 8 for information.
+- **Version 1: files 1-3 (no strike answer needed). Version 2: with file 4.**
+- Allowed: $400K in total; same direction on own accounts is fine (official pages, CFDSPLIT).
+- **Stage 1 (2016-23, seeds 121, 122), version 1, M = 4:** N with the highest profit among those whose own cash (typical and 95%) is not above the single account's. **Stage 2 (seeds 123-128):** PASS if in both markets: profit at least +10%; days, typical and 95% own cash not higher; first-year typical not lower; red after a year at most +1 point; also higher at full and half edge; bad-stops stress not lower.
+- All accounts take the same trade; one firm carries everything. The profit counts only if FundingPips keeps paying.
+
+## Part B: challenge size
+FundingPips' Responsible Trading Policy warns against "full margin". The present challenge file (1.5% risk, at most 20x at 1:20) uses about 54% of the margin on a typical day but nearly all of it on the quietest days.
+- **Safer cap (information, a compliance choice):** 1.5% with at most 13.3x (two-thirds of the margin), from day one.
+- **Bigger once ahead (as CFDHOUSE):** 2.0% with at most 13.3x while the pot is at least 2 or 4 fees, today's file below that. Stage 1 picks N; stage 2 and the PASS rule as in part A, single account, files 1-3.
+Data, costs, 57% share: as CFDFRISK.
