@@ -1,0 +1,56 @@
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1, 2016-23, seeds 81-82
+  Blueberry Prime 2-Step 100K | $10K/$100K | phase 1 x1.5, phase 2 x1.5 | +1% | ok
+  Blueberry Prime 2-Step 100K | $10K/$100K | phase 1 x1.5, phase 2 x2 | +1% | ok
+  Blueberry Prime 2-Step 100K | $10K/$100K | phase 1 x2, phase 2 x1.5 | +1% | ok
+  Blueberry Prime 2-Step 100K | $10K/$100K | phase 1 x2, phase 2 x2 | +1% | ok
+  Blueberry Prime 2-Step 100K | $10K/$100K | phase 1 x1.5, phase 2 x1 | +1% | ok
+  Blueberry Prime 2-Step 100K | $10K/$100K | phase 1 x2, phase 2 x1 | +1% | ok
+  Blueberry Prime 2-Step 100K (10, 100): STOPS
+  WSFunded Ultra 100K | $10K/$100K | phase 1 x1.5, phase 2 x1.5 | +3% | 16-23 days; 16-23 bad own cash
+  WSFunded Ultra 100K | $10K/$100K | phase 1 x1.5, phase 2 x2 | +3% | 16-23 days; 16-23 bad own cash
+  WSFunded Ultra 100K | $10K/$100K | phase 1 x2, phase 2 x1.5 | +3% | 16-23 days; 16-23 bad own cash
+  WSFunded Ultra 100K | $10K/$100K | phase 1 x2, phase 2 x2 | +3% | 16-23 days; 16-23 bad own cash
+  WSFunded Ultra 100K | $10K/$100K | phase 1 x1.5, phase 2 x1 | +2% | 16-23 days; 16-23 own cash; 16-23 days; 16-23 bad own cash
+  WSFunded Ultra 100K | $10K/$100K | phase 1 x2, phase 2 x1 | +2% | 16-23 days; 16-23 own cash; 16-23 days; 16-23 bad own cash
+  WSFunded Ultra 100K (10, 100): STOPS
+  BrightFunded Bright 100K | $10K/$100K | phase 1 x2, phase 2 x1 | +22% | 16-23 bad own cash; 16-23 bad own cash
+  BrightFunded Bright 100K | $10K/$100K | phase 1 x2, phase 2 x0.75 | +19% | ok
+  BrightFunded Bright 100K | $10K/$100K | phase 1 x1.5, phase 2 x1 | +19% | 16-23 own cash; 16-23 bad own cash; 16-23 bad own cash
+  BrightFunded Bright 100K | $10K/$100K | phase 1 x2, phase 2 x1.5 | +17% | 16-23 own cash; 16-23 bad own cash; 16-23 own cash; 16-23 bad own cash
+  BrightFunded Bright 100K | $10K/$100K | phase 1 x2, phase 2 x2 | +14% | 16-23 own cash; 16-23 bad own cash; 16-23 own cash; 16-23 bad own cash
+  BrightFunded Bright 100K | $10K/$100K | phase 1 x1.5, phase 2 x0.75 | +13% | ok
+  BrightFunded Bright 100K (10, 100): phase 1 x2, phase 2 x0.75 goes on
+  FTMO 2-Step Swing 100K | $10K/$100K | phase 1 x2, phase 2 x2 | +83% | 16-23 bad own cash; 16-23 bad own cash
+  FTMO 2-Step Swing 100K | $10K/$100K | phase 1 x2, phase 2 x1.5 | +76% | 16-23 bad own cash; 16-23 bad own cash
+  FTMO 2-Step Swing 100K | $10K/$100K | phase 1 x1.5, phase 2 x2 | +63% | 16-23 bad own cash; 16-23 own cash; 16-23 bad own cash
+  FTMO 2-Step Swing 100K | $10K/$100K | phase 1 x1.5, phase 2 x1.5 | +59% | 16-23 bad own cash; 16-23 own cash; 16-23 bad own cash
+  FTMO 2-Step Swing 100K | $10K/$100K | phase 1 x2, phase 2 x1 | +53% | 16-23 bad own cash; 16-23 bad own cash
+  FTMO 2-Step Swing 100K | $10K/$100K | phase 1 x1.5, phase 2 x1 | +41% | 16-23 bad own cash; 16-23 own cash; 16-23 bad own cash
+  FTMO 2-Step Swing 100K (10, 100): STOPS
+  AIFO 2-Step 100K (waiting) | $10K/$100K | phase 1 x2, phase 2 x2 | +59% | 16-23 bad own cash; 16-23 bad own cash
+  AIFO 2-Step 100K (waiting) | $10K/$100K | phase 1 x2, phase 2 x1.5 | +54% | 16-23 bad own cash; 16-23 bad own cash
+  AIFO 2-Step 100K (waiting) | $10K/$100K | phase 1 x1.5, phase 2 x2 | +47% | 16-23 bad own cash; 16-23 bad own cash
+  AIFO 2-Step 100K (waiting) | $10K/$100K | phase 1 x1.5, phase 2 x1.5 | +43% | 16-23 bad own cash; 16-23 bad own cash
+  AIFO 2-Step 100K (waiting) | $10K/$100K | phase 1 x2, phase 2 x1 | +34% | 16-23 bad own cash; 16-23 bad own cash
+  AIFO 2-Step 100K (waiting) | $10K/$100K | phase 1 x1.5, phase 2 x1 | +27% | 16-23 bad own cash; 16-23 bad own cash
+  AIFO 2-Step 100K (waiting) (10, 100): STOPS
+STAGE 2, seeds 83-88
+  BrightFunded Bright 100K | $10K | phase 1 x2, phase 2 x0.75 | full | 16-23 |    1,402 ->    1,556 (+11%) | own cash typical 662 -> 670, bad 2,266 -> 2,436 | year 1 892 -> 1,147 | red 32.2% -> 29.7% | days 115 | fees/yr 1,218 -> 1,396
+  BrightFunded Bright 100K | $10K | phase 1 x2, phase 2 x0.75 | full | 24-26 |    1,922 ->    2,074 (+8%) | own cash typical 491 -> 500, bad 1,827 -> 1,871 | year 1 1,221 -> 1,403 | red 25.4% -> 24.3% | days 103 | fees/yr 1,092 -> 1,203
+  BrightFunded Bright 100K | $10K | phase 1 x2, phase 2 x0.75 | 57   | 16-23 |    1,010 ->    1,157 (+15%) | own cash typical 766 -> 766, bad 2,558 -> 2,739 | year 1 604 -> 781 | red 39.3% -> 35.9% | days 123 | fees/yr 1,246 -> 1,419
+  BrightFunded Bright 100K | $10K | phase 1 x2, phase 2 x0.75 | 57   | 24-26 |    1,163 ->    1,347 (+16%) | own cash typical 670 -> 621, bad 2,297 -> 2,323 | year 1 544 -> 863 | red 36.7% -> 33.7% | days 122 | fees/yr 1,137 -> 1,248
+  BrightFunded Bright 100K | $10K | phase 1 x2, phase 2 x0.75 | half | 16-23 |      958 ->    1,092 (+14%) | own cash typical 766 -> 766, bad 2,635 -> 2,785 | year 1 544 -> 702 | red 40.2% -> 37.0% | days 123 | fees/yr 1,250 -> 1,424
+  BrightFunded Bright 100K | $10K | phase 1 x2, phase 2 x0.75 | half | 24-26 |    1,060 ->    1,238 (+17%) | own cash typical 706 -> 670, bad 2,392 -> 2,393 | year 1 469 -> 688 | red 38.5% -> 35.3% | days 124 | fees/yr 1,141 -> 1,253
+  BrightFunded Bright 100K | $10K | phase 1 x2, phase 2 x0.75 | bad  | 16-23 |      960 ->    1,098 (+14%) | own cash typical 766 -> 766, bad 2,680 -> 2,889 | year 1 583 -> 712 | red 39.6% -> 36.7% | days 124 | fees/yr 1,270 -> 1,458
+  BrightFunded Bright 100K | $10K | phase 1 x2, phase 2 x0.75 | bad  | 24-26 |    1,008 ->    1,094 (+9%) | own cash typical 766 -> 766, bad 2,466 -> 2,639 | year 1 430 -> 597 | red 39.2% -> 38.2% | days 124 | fees/yr 1,179 -> 1,337
+RESULT BrightFunded Bright 100K $10K phase 1 x2, phase 2 x0.75: FAIL: 16-23 bad own cash; 24-26 bad own cash
+  BrightFunded Bright 100K | $100K | phase 1 x2, phase 2 x0.75 | full | 16-23 |   19,718 ->   22,082 (+12%) | own cash typical 2,624 -> 2,624, bad 10,954 -> 11,176 | year 1 14,876 -> 18,321 | red 19.6% -> 16.7% | days 114 | fees/yr 6,672 -> 7,647
+  BrightFunded Bright 100K | $100K | phase 1 x2, phase 2 x0.75 | full | 24-26 |   24,406 ->   26,442 (+8%) | own cash typical 2,624 -> 2,099, bad 8,945 -> 8,470 | year 1 17,982 -> 20,105 | red 14.9% -> 11.6% | days 102 | fees/yr 5,982 -> 6,592
+  BrightFunded Bright 100K | $100K | phase 1 x2, phase 2 x0.75 | 57   | 16-23 |   15,918 ->   18,191 (+14%) | own cash typical 3,148 -> 3,148, bad 12,268 -> 12,762 | year 1 12,062 -> 14,838 | red 24.1% -> 19.6% | days 121 | fees/yr 6,832 -> 7,779
+  BrightFunded Bright 100K | $100K | phase 1 x2, phase 2 x0.75 | 57   | 24-26 |   16,995 ->   19,366 (+14%) | own cash typical 3,148 -> 2,624, bad 11,092 -> 10,494 | year 1 11,316 -> 14,927 | red 23.2% -> 19.6% | days 120 | fees/yr 6,231 -> 6,839
+  BrightFunded Bright 100K | $100K | phase 1 x2, phase 2 x0.75 | half | 16-23 |   15,410 ->   17,564 (+14%) | own cash typical 3,148 -> 3,148, bad 12,485 -> 13,118 | year 1 11,609 -> 14,083 | red 24.8% -> 20.3% | days 122 | fees/yr 6,849 -> 7,804
+  BrightFunded Bright 100K | $100K | phase 1 x2, phase 2 x0.75 | half | 24-26 |   15,978 ->   18,297 (+15%) | own cash typical 3,148 -> 2,893, bad 11,527 -> 10,494 | year 1 10,672 -> 13,365 | red 24.0% -> 20.1% | days 122 | fees/yr 6,252 -> 6,865
+  BrightFunded Bright 100K | $100K | phase 1 x2, phase 2 x0.75 | bad  | 16-23 |   15,517 ->   17,768 (+15%) | own cash typical 3,148 -> 3,148, bad 12,587 -> 13,128 | year 1 11,960 -> 14,345 | red 24.3% -> 20.2% | days 123 | fees/yr 6,959 -> 7,992
+  BrightFunded Bright 100K | $100K | phase 1 x2, phase 2 x0.75 | bad  | 24-26 |   15,613 ->   17,220 (+10%) | own cash typical 3,148 -> 3,148, bad 11,553 -> 11,614 | year 1 10,128 -> 12,584 | red 24.8% -> 22.8% | days 122 | fees/yr 6,460 -> 7,329
+RESULT BrightFunded Bright 100K $100K phase 1 x2, phase 2 x0.75: FAIL: 16-23 bad own cash

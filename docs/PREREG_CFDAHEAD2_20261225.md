@@ -18,3 +18,7 @@ Until now both phases use one risk. Phase 2 has a smaller target (about half), a
 - Known in time: which phase the account is in.
 
 A pass at one of about 15 firm-size cells by a hair is weak evidence; the size of the gain is reported. Discretionary clauses (FTMO overleveraging) stay a risk.
+
+## Results
+- **Part A: no pass.** Finotive x1.25 once 8 fees ahead: +12-14% at both sizes, own cash up $15-105. FTMO +8-11% with a flat first year. CMC loses in 2024-26. AIFO and Audacity stopped at stage 1.
+- **Part B: no pass.** BrightFunded (phase 1 x2, phase 2 x0.75) +14-16% and a better first year, but bad-case cash up to $494 higher. Seen on the way: a bigger challenge size in BOTH phases adds 40-83% at FTMO and AIFO and halves the wait, but raises bad-case cash 5-27%. Leads to CFDHOUSE.

@@ -1,0 +1,157 @@
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1, 2016-23, seeds 81-82
+  Finotive 1-Phase 100K | $10K | x1.5 once 8 fees ahead | +22% | 16-23 bad own cash; 16-23 year 1
+  Finotive 1-Phase 100K | $10K | x2.0 once 8 fees ahead | +22% | 16-23 bad own cash; 16-23 year 1
+  Finotive 1-Phase 100K | $10K | x1.5 once 12 fees ahead | +20% | 16-23 bad own cash; 16-23 year 1
+  Finotive 1-Phase 100K | $10K | x2.0 once 12 fees ahead | +20% | 16-23 bad own cash; 16-23 year 1
+  Finotive 1-Phase 100K | $10K | x1.5 once 20 fees ahead | +16% | 16-23 year 1
+  Finotive 1-Phase 100K | $10K | x2.0 once 20 fees ahead | +16% | 16-23 year 1
+  Finotive 1-Phase 100K | $10K | x1.25 once 8 fees ahead | +11% | ok
+  Finotive 1-Phase 100K | $10K | x1.25 once 12 fees ahead | +10% | 16-23 profit < +10%
+  Finotive 1-Phase 100K | $10K | x1.25 once 20 fees ahead | +8% | 16-23 profit < +10%; 16-23 year 1
+  Finotive 1-Phase 100K (10,): x1.25 once 8 fees ahead goes on
+  Finotive 1-Phase 100K | $100K | x1.5 once 8 fees ahead | +22% | 16-23 own cash; 16-23 bad own cash
+  Finotive 1-Phase 100K | $100K | x2.0 once 8 fees ahead | +22% | 16-23 own cash; 16-23 bad own cash
+  Finotive 1-Phase 100K | $100K | x1.5 once 12 fees ahead | +21% | 16-23 bad own cash
+  Finotive 1-Phase 100K | $100K | x2.0 once 12 fees ahead | +21% | 16-23 bad own cash
+  Finotive 1-Phase 100K | $100K | x1.5 once 20 fees ahead | +20% | 16-23 year 1
+  Finotive 1-Phase 100K | $100K | x2.0 once 20 fees ahead | +20% | 16-23 year 1
+  Finotive 1-Phase 100K | $100K | x1.25 once 8 fees ahead | +11% | ok
+  Finotive 1-Phase 100K | $100K | x1.25 once 12 fees ahead | +11% | ok
+  Finotive 1-Phase 100K | $100K | x1.25 once 20 fees ahead | +10% | ok
+  Finotive 1-Phase 100K (100,): x1.25 once 8 fees ahead goes on
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 8 fees ahead | +11% | ok
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 12 fees ahead | +10% | ok
+  FTMO 2-Step Swing 100K | $10K | x1.5 once 8 fees ahead | +10% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K | $10K | x1.5 once 12 fees ahead | +9% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 20 fees ahead | +6% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K | $10K | x1.5 once 20 fees ahead | +6% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K | $10K | x1.25 once 8 fees ahead | +5% | 16-23 profit < +10%; 16-23 year 1
+  FTMO 2-Step Swing 100K | $10K | x1.25 once 12 fees ahead | +4% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K | $10K | x1.25 once 20 fees ahead | +3% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K (10,): x2.0 once 8 fees ahead goes on
+  FTMO 2-Step Swing 100K | $100K | x2.0 once 8 fees ahead | +13% | 16-23 year 1
+  FTMO 2-Step Swing 100K | $100K | x2.0 once 12 fees ahead | +12% | 16-23 year 1
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 8 fees ahead | +12% | 16-23 year 1
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 12 fees ahead | +11% | ok
+  FTMO 2-Step Swing 100K | $100K | x2.0 once 20 fees ahead | +9% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 20 fees ahead | +8% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K | $100K | x1.25 once 8 fees ahead | +7% | 16-23 profit < +10%; 16-23 year 1
+  FTMO 2-Step Swing 100K | $100K | x1.25 once 12 fees ahead | +6% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K | $100K | x1.25 once 20 fees ahead | +4% | 16-23 profit < +10%
+  FTMO 2-Step Swing 100K (100,): x1.5 once 12 fees ahead goes on
+  AIFO 2-Step 100K (waiting) | $10K | x2.0 once 8 fees ahead | +21% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  AIFO 2-Step 100K (waiting) | $10K | x2.0 once 12 fees ahead | +20% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $10K | x2.0 once 20 fees ahead | +17% | 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $10K | x1.5 once 8 fees ahead | +12% | 16-23 own cash; 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $10K | x1.5 once 12 fees ahead | +11% | 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $10K | x1.5 once 20 fees ahead | +9% | 16-23 profit < +10%; 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $10K | x1.25 once 8 fees ahead | +7% | 16-23 profit < +10%
+  AIFO 2-Step 100K (waiting) | $10K | x1.25 once 12 fees ahead | +7% | 16-23 profit < +10%; 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $10K | x1.25 once 20 fees ahead | +6% | 16-23 profit < +10%; 16-23 year 1
+  AIFO 2-Step 100K (waiting) (10,): STOPS
+  AIFO 2-Step 100K (waiting) | $100K | x2.0 once 8 fees ahead | +22% | 16-23 bad own cash
+  AIFO 2-Step 100K (waiting) | $100K | x2.0 once 12 fees ahead | +21% | 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $100K | x2.0 once 20 fees ahead | +20% | 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $100K | x1.5 once 12 fees ahead | +13% | 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $100K | x1.5 once 8 fees ahead | +13% | 16-23 bad own cash; 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $100K | x1.5 once 20 fees ahead | +12% | 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $100K | x1.25 once 12 fees ahead | +7% | 16-23 profit < +10%
+  AIFO 2-Step 100K (waiting) | $100K | x1.25 once 8 fees ahead | +7% | 16-23 profit < +10%
+  AIFO 2-Step 100K (waiting) | $100K | x1.25 once 20 fees ahead | +7% | 16-23 profit < +10%; 16-23 year 1
+  AIFO 2-Step 100K (waiting) (100,): STOPS
+  CMC Direct 100K (waiting) | $10K | x2.0 once 8 fees ahead | +23% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1
+  CMC Direct 100K (waiting) | $10K | x1.25 once 8 fees ahead | +22% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1
+  CMC Direct 100K (waiting) | $10K | x1.5 once 8 fees ahead | +22% | 16-23 own cash; 16-23 bad own cash
+  CMC Direct 100K (waiting) | $10K | x1.5 once 12 fees ahead | +19% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1
+  CMC Direct 100K (waiting) | $10K | x1.25 once 12 fees ahead | +18% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1
+  CMC Direct 100K (waiting) | $10K | x2.0 once 12 fees ahead | +18% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  CMC Direct 100K (waiting) | $10K | x1.5 once 20 fees ahead | +14% | ok
+  CMC Direct 100K (waiting) | $10K | x2.0 once 20 fees ahead | +13% | ok
+  CMC Direct 100K (waiting) | $10K | x1.25 once 20 fees ahead | +12% | ok
+  CMC Direct 100K (waiting) (10,): x1.5 once 20 fees ahead goes on
+  CMC Direct 100K (waiting) | $100K | x2.0 once 8 fees ahead | +18% | 16-23 bad own cash; 16-23 red
+  CMC Direct 100K (waiting) | $100K | x2.0 once 12 fees ahead | +17% | ok
+  CMC Direct 100K (waiting) | $100K | x2.0 once 20 fees ahead | +16% | ok
+  CMC Direct 100K (waiting) | $100K | x1.5 once 8 fees ahead | +13% | 16-23 bad own cash
+  CMC Direct 100K (waiting) | $100K | x1.5 once 12 fees ahead | +12% | 16-23 bad own cash
+  CMC Direct 100K (waiting) | $100K | x1.5 once 20 fees ahead | +12% | 16-23 year 1
+  CMC Direct 100K (waiting) | $100K | x1.25 once 8 fees ahead | +11% | 16-23 bad own cash
+  CMC Direct 100K (waiting) | $100K | x1.25 once 12 fees ahead | +11% | 16-23 bad own cash; 16-23 year 1
+  CMC Direct 100K (waiting) | $100K | x1.25 once 20 fees ahead | +11% | ok
+  CMC Direct 100K (waiting) (100,): x2.0 once 12 fees ahead goes on
+  Audacity Ability One 100K (waiting) | $10K | x1.5 once 8 fees ahead | +19% | 16-23 own cash; 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) | $10K | x1.5 once 12 fees ahead | +17% | 16-23 own cash; 16-23 year 1
+  Audacity Ability One 100K (waiting) | $10K | x2.0 once 8 fees ahead | +16% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red; bad stops
+  Audacity Ability One 100K (waiting) | $10K | x2.0 once 12 fees ahead | +14% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red; bad stops
+  Audacity Ability One 100K (waiting) | $10K | x2.0 once 20 fees ahead | +11% | 16-23 own cash
+  Audacity Ability One 100K (waiting) | $10K | x1.5 once 20 fees ahead | +11% | 16-23 own cash; bad stops
+  Audacity Ability One 100K (waiting) | $10K | x1.25 once 8 fees ahead | +10% | 16-23 profit < +10%; 16-23 own cash; 16-23 year 1; bad stops
+  Audacity Ability One 100K (waiting) | $10K | x1.25 once 12 fees ahead | +9% | 16-23 profit < +10%; 16-23 own cash; 16-23 year 1; bad stops
+  Audacity Ability One 100K (waiting) | $10K | x1.25 once 20 fees ahead | +7% | 16-23 profit < +10%; bad stops
+  Audacity Ability One 100K (waiting) (10,): STOPS
+  Audacity Ability One 100K (waiting) | $100K | x2.0 once 8 fees ahead | +20% | 16-23 own cash; 16-23 year 1
+  Audacity Ability One 100K (waiting) | $100K | x1.5 once 12 fees ahead | +19% | 16-23 year 1
+  Audacity Ability One 100K (waiting) | $100K | x1.5 once 8 fees ahead | +19% | 16-23 year 1
+  Audacity Ability One 100K (waiting) | $100K | x2.0 once 12 fees ahead | +18% | 16-23 own cash; 16-23 year 1
+  Audacity Ability One 100K (waiting) | $100K | x1.5 once 20 fees ahead | +17% | 16-23 year 1
+  Audacity Ability One 100K (waiting) | $100K | x2.0 once 20 fees ahead | +15% | 16-23 year 1
+  Audacity Ability One 100K (waiting) | $100K | x1.25 once 8 fees ahead | +11% | 16-23 year 1; bad stops
+  Audacity Ability One 100K (waiting) | $100K | x1.25 once 12 fees ahead | +10% | 16-23 year 1; bad stops
+  Audacity Ability One 100K (waiting) | $100K | x1.25 once 20 fees ahead | +9% | 16-23 profit < +10%; 16-23 year 1; bad stops
+  Audacity Ability One 100K (waiting) (100,): STOPS
+STAGE 2, seeds 83-88
+  Finotive 1-Phase 100K | $10K | x1.25 once 8 fees ahead | full | 16-23 |    2,554 ->    2,841 (+11%) | own cash typical 440 -> 440, bad 1,541 -> 1,570 | year 1 2,287 -> 2,413 | red 13.0% -> 13.7% | days 45 | fees/yr 1,794 -> 2,019
+  Finotive 1-Phase 100K | $10K | x1.25 once 8 fees ahead | full | 24-26 |    2,948 ->    3,337 (+13%) | own cash typical 377 -> 377, bad 1,461 -> 1,450 | year 1 2,556 -> 2,745 | red 10.8% -> 10.4% | days 44 | fees/yr 1,606 -> 1,847
+  Finotive 1-Phase 100K | $10K | x1.25 once 8 fees ahead | 57   | 16-23 |    2,096 ->    2,342 (+12%) | own cash typical 507 -> 541, bad 1,819 -> 1,849 | year 1 1,867 -> 1,859 | red 17.8% -> 18.1% | days 46 | fees/yr 1,821 -> 2,030
+  Finotive 1-Phase 100K | $10K | x1.25 once 8 fees ahead | 57   | 24-26 |    2,099 ->    2,371 (+13%) | own cash typical 447 -> 462, bad 1,769 -> 1,865 | year 1 1,665 -> 1,780 | red 17.4% -> 18.2% | days 51 | fees/yr 1,647 -> 1,866
+  Finotive 1-Phase 100K | $10K | x1.25 once 8 fees ahead | half | 16-23 |    2,014 ->    2,260 (+12%) | own cash typical 528 -> 550, bad 1,837 -> 1,875 | year 1 1,763 -> 1,764 | red 18.5% -> 18.8% | days 46 | fees/yr 1,824 -> 2,030
+  Finotive 1-Phase 100K | $10K | x1.25 once 8 fees ahead | half | 24-26 |    1,965 ->    2,206 (+12%) | own cash typical 485 -> 548, bad 1,864 -> 1,917 | year 1 1,534 -> 1,646 | red 19.5% -> 20.3% | days 51 | fees/yr 1,651 -> 1,869
+  Finotive 1-Phase 100K | $10K | x1.25 once 8 fees ahead | bad  | 16-23 |    1,990 ->    2,228 (+12%) | own cash typical 550 -> 550, bad 1,981 -> 2,019 | year 1 1,751 -> 1,773 | red 19.0% -> 19.9% | days 46 | fees/yr 1,871 -> 2,086
+  Finotive 1-Phase 100K | $10K | x1.25 once 8 fees ahead | bad  | 24-26 |    1,521 ->    1,737 (+14%) | own cash typical 632 -> 660, bad 2,344 -> 2,357 | year 1 1,125 -> 1,109 | red 26.3% -> 26.2% | days 53 | fees/yr 1,757 -> 1,936
+RESULT Finotive 1-Phase 100K $10K x1.25 once 8 fees ahead: FAIL: 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 24-26 own cash; 24-26 bad own cash
+  Finotive 1-Phase 100K | $100K | x1.25 once 8 fees ahead | full | 16-23 |   33,989 ->   38,101 (+12%) | own cash typical 1,950 -> 1,950, bad 7,800 -> 7,800 | year 1 31,684 -> 34,080 | red 3.8% -> 4.0% | days 44 | fees/yr 10,586 -> 12,065
+  Finotive 1-Phase 100K | $100K | x1.25 once 8 fees ahead | full | 24-26 |   37,081 ->   42,269 (+14%) | own cash typical 1,950 -> 1,950, bad 7,150 -> 7,150 | year 1 33,580 -> 37,319 | red 3.8% -> 4.0% | days 44 | fees/yr 9,486 -> 11,026
+  Finotive 1-Phase 100K | $100K | x1.25 once 8 fees ahead | 57   | 16-23 |   29,475 ->   33,010 (+12%) | own cash typical 2,485 -> 2,590, bad 7,800 -> 7,812 | year 1 27,582 -> 28,595 | red 5.4% -> 5.7% | days 45 | fees/yr 10,747 -> 12,179
+  Finotive 1-Phase 100K | $100K | x1.25 once 8 fees ahead | 57   | 24-26 |   28,712 ->   32,636 (+14%) | own cash typical 1,950 -> 2,004, bad 8,350 -> 8,350 | year 1 24,722 -> 27,638 | red 6.7% -> 6.8% | days 50 | fees/yr 9,712 -> 11,176
+  Finotive 1-Phase 100K | $100K | x1.25 once 8 fees ahead | half | 16-23 |   28,664 ->   32,224 (+12%) | own cash typical 2,600 -> 2,600, bad 7,990 -> 8,046 | year 1 26,402 -> 27,851 | red 5.7% -> 5.9% | days 45 | fees/yr 10,771 -> 12,184
+  Finotive 1-Phase 100K | $100K | x1.25 once 8 fees ahead | half | 24-26 |   27,361 ->   30,949 (+13%) | own cash typical 2,222 -> 2,281, bad 8,450 -> 8,450 | year 1 23,374 -> 26,436 | red 7.3% -> 7.7% | days 51 | fees/yr 9,752 -> 11,229
+  Finotive 1-Phase 100K | $100K | x1.25 once 8 fees ahead | bad  | 16-23 |   28,610 ->   32,126 (+12%) | own cash typical 2,600 -> 2,600, bad 8,450 -> 8,450 | year 1 26,941 -> 27,694 | red 5.7% -> 6.0% | days 46 | fees/yr 11,045 -> 12,508
+  Finotive 1-Phase 100K | $100K | x1.25 once 8 fees ahead | bad  | 24-26 |   23,344 ->   26,592 (+14%) | own cash typical 2,600 -> 2,600, bad 9,906 -> 9,964 | year 1 19,707 -> 21,894 | red 10.8% -> 10.9% | days 51 | fees/yr 10,355 -> 11,610
+RESULT Finotive 1-Phase 100K $100K x1.25 once 8 fees ahead: FAIL: 16-23 own cash; 16-23 bad own cash; 24-26 own cash
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 8 fees ahead | full | 16-23 |    1,033 ->    1,160 (+12%) | own cash typical 294 -> 294, bad 1,068 -> 1,068 | year 1 570 -> 542 | red 34.9% -> 34.9% | days 176 | fees/yr 407 -> 475
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 8 fees ahead | full | 24-26 |    1,587 ->    1,749 (+10%) | own cash typical 196 -> 196, bad 685 -> 685 | year 1 981 -> 848 | red 24.3% -> 24.3% | days 156 | fees/yr 336 -> 424
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 8 fees ahead | 57   | 16-23 |      731 ->      813 (+11%) | own cash typical 392 -> 392, bad 1,175 -> 1,175 | year 1 269 -> 256 | red 42.1% -> 42.1% | days 200 | fees/yr 418 -> 472
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 8 fees ahead | 57   | 24-26 |      973 ->    1,052 (+8%) | own cash typical 294 -> 294, bad 976 -> 976 | year 1 409 -> 409 | red 37.5% -> 37.5% | days 200 | fees/yr 360 -> 424
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 8 fees ahead | half | 16-23 |      670 ->      754 (+13%) | own cash typical 392 -> 392, bad 1,194 -> 1,194 | year 1 213 -> 213 | red 43.8% -> 43.8% | days 211 | fees/yr 422 -> 471
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 8 fees ahead | half | 24-26 |      869 ->      949 (+9%) | own cash typical 294 -> 294, bad 1,036 -> 1,036 | year 1 278 -> 278 | red 40.3% -> 40.3% | days 213 | fees/yr 365 -> 422
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 8 fees ahead | bad  | 16-23 |      688 ->      758 (+10%) | own cash typical 392 -> 392, bad 1,181 -> 1,181 | year 1 206 -> 203 | red 43.7% -> 43.7% | days 207 | fees/yr 431 -> 482
+  FTMO 2-Step Swing 100K | $10K | x2.0 once 8 fees ahead | bad  | 24-26 |      829 ->      892 (+8%) | own cash typical 294 -> 294, bad 1,077 -> 1,077 | year 1 237 -> 235 | red 40.5% -> 40.5% | days 218 | fees/yr 377 -> 432
+RESULT FTMO 2-Step Swing 100K $10K x2.0 once 8 fees ahead: FAIL: 16-23 year 1; 24-26 profit < +10%; 24-26 year 1
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 12 fees ahead | full | 16-23 |   12,419 ->   13,797 (+11%) | own cash typical 1,782 -> 1,782, bad 5,940 -> 5,940 | year 1 7,937 -> 7,612 | red 26.6% -> 26.6% | days 176 | fees/yr 2,467 -> 2,797
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 12 fees ahead | full | 24-26 |   17,813 ->   19,610 (+10%) | own cash typical 1,188 -> 1,188, bad 4,158 -> 4,158 | year 1 11,990 -> 10,749 | red 19.2% -> 19.2% | days 156 | fees/yr 2,031 -> 2,487
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 12 fees ahead | 57   | 16-23 |    9,375 ->   10,229 (+9%) | own cash typical 1,782 -> 1,782, bad 6,534 -> 6,534 | year 1 4,904 -> 4,869 | red 32.8% -> 32.8% | days 200 | fees/yr 2,535 -> 2,802
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 12 fees ahead | 57   | 24-26 |   11,666 ->   12,912 (+11%) | own cash typical 1,782 -> 1,782, bad 5,346 -> 5,346 | year 1 6,193 -> 6,085 | red 30.5% -> 30.5% | days 200 | fees/yr 2,182 -> 2,526
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 12 fees ahead | half | 16-23 |    8,767 ->    9,730 (+11%) | own cash typical 1,782 -> 1,782, bad 7,128 -> 7,128 | year 1 4,389 -> 4,341 | red 34.9% -> 34.9% | days 211 | fees/yr 2,555 -> 2,806
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 12 fees ahead | half | 24-26 |   10,603 ->   11,676 (+10%) | own cash typical 1,782 -> 1,782, bad 5,940 -> 5,940 | year 1 4,848 -> 4,837 | red 34.1% -> 34.1% | days 213 | fees/yr 2,211 -> 2,522
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 12 fees ahead | bad  | 16-23 |    8,981 ->    9,865 (+10%) | own cash typical 1,782 -> 1,782, bad 6,890 -> 6,890 | year 1 4,352 -> 4,301 | red 35.2% -> 35.2% | days 207 | fees/yr 2,611 -> 2,880
+  FTMO 2-Step Swing 100K | $100K | x1.5 once 12 fees ahead | bad  | 24-26 |   10,255 ->   11,345 (+11%) | own cash typical 1,782 -> 1,782, bad 6,230 -> 6,230 | year 1 4,438 -> 4,438 | red 33.7% -> 33.7% | days 218 | fees/yr 2,282 -> 2,578
+RESULT FTMO 2-Step Swing 100K $100K x1.5 once 12 fees ahead: FAIL: 16-23 profit < +10%; 16-23 year 1; 24-26 year 1
+  CMC Direct 100K (waiting) | $10K | x1.5 once 20 fees ahead | full | 16-23 |      879 ->      974 (+11%) | own cash typical 1,043 -> 1,043, bad 3,489 -> 3,489 | year 1 655 -> 653 | red 37.0% -> 37.0% | days 47 | fees/yr 2,762 -> 2,870
+  CMC Direct 100K (waiting) | $10K | x1.5 once 20 fees ahead | full | 24-26 |    1,539 ->    1,321 (-14%) | own cash typical 673 -> 686, bad 2,387 -> 2,387 | year 1 1,158 -> 1,136 | red 26.2% -> 26.2% | days 45 | fees/yr 2,352 -> 2,555
+  CMC Direct 100K (waiting) | $10K | x1.5 once 20 fees ahead | 57   | 16-23 |      495 ->      546 (+10%) | own cash typical 1,300 -> 1,305, bad 3,890 -> 3,890 | year 1 281 -> 281 | red 44.4% -> 44.4% | days 53 | fees/yr 2,743 -> 2,814
+  CMC Direct 100K (waiting) | $10K | x1.5 once 20 fees ahead | 57   | 24-26 |      734 ->      614 (-16%) | own cash typical 1,010 -> 1,021, bad 3,148 -> 3,148 | year 1 437 -> 437 | red 39.5% -> 39.5% | days 52 | fees/yr 2,341 -> 2,449
+  CMC Direct 100K (waiting) | $10K | x1.5 once 20 fees ahead | half | 16-23 |      407 ->      459 (+13%) | own cash typical 1,339 -> 1,341, bad 4,112 -> 4,112 | year 1 179 -> 179 | red 46.2% -> 46.2% | days 54 | fees/yr 2,736 -> 2,804
+  CMC Direct 100K (waiting) | $10K | x1.5 once 20 fees ahead | half | 24-26 |      611 ->      525 (-14%) | own cash typical 1,043 -> 1,043, bad 3,408 -> 3,408 | year 1 318 -> 318 | red 42.6% -> 42.6% | days 54 | fees/yr 2,343 -> 2,433
+  CMC Direct 100K (waiting) | $10K | x1.5 once 20 fees ahead | bad  | 16-23 |      434 ->      494 (+14%) | own cash typical 1,341 -> 1,341, bad 3,946 -> 3,946 | year 1 166 -> 166 | red 47.1% -> 47.1% | days 54 | fees/yr 2,771 -> 2,838
+  CMC Direct 100K (waiting) | $10K | x1.5 once 20 fees ahead | bad  | 24-26 |      641 ->      545 (-15%) | own cash typical 1,043 -> 1,046, bad 3,349 -> 3,349 | year 1 363 -> 363 | red 42.2% -> 42.2% | days 53 | fees/yr 2,363 -> 2,467
+RESULT CMC Direct 100K (waiting) $10K x1.5 once 20 fees ahead: FAIL: 16-23 own cash; 24-26 profit < +10%; 24-26 own cash; 24-26 full edge; 24-26 half edge; bad stops
+  CMC Direct 100K (waiting) | $100K | x2.0 once 12 fees ahead | full | 16-23 |   27,746 ->   31,543 (+14%) | own cash typical 1,647 -> 1,667, bad 6,609 -> 7,084 | year 1 26,178 -> 27,119 | red 4.7% -> 5.4% | days 47 | fees/yr 10,173 -> 12,017
+  CMC Direct 100K (waiting) | $100K | x2.0 once 12 fees ahead | full | 24-26 |   32,037 ->   33,803 (+6%) | own cash typical 1,647 -> 1,647, bad 5,490 -> 5,504 | year 1 28,529 -> 28,581 | red 3.5% -> 4.4% | days 45 | fees/yr 8,660 -> 11,108
+  CMC Direct 100K (waiting) | $100K | x2.0 once 12 fees ahead | 57   | 16-23 |   23,700 ->   27,656 (+17%) | own cash typical 2,196 -> 2,196, bad 7,137 -> 7,372 | year 1 21,989 -> 23,312 | red 6.1% -> 7.2% | days 53 | fees/yr 10,103 -> 11,785
+  CMC Direct 100K (waiting) | $100K | x2.0 once 12 fees ahead | 57   | 24-26 |   23,781 ->   22,897 (-4%) | own cash typical 1,647 -> 1,647, bad 6,958 -> 7,137 | year 1 21,352 -> 19,051 | red 7.0% -> 8.7% | days 52 | fees/yr 8,623 -> 10,684
+  CMC Direct 100K (waiting) | $100K | x2.0 once 12 fees ahead | half | 16-23 |   22,760 ->   26,434 (+16%) | own cash typical 2,196 -> 2,196, bad 7,473 -> 7,688 | year 1 21,085 -> 22,127 | red 7.4% -> 8.4% | days 54 | fees/yr 10,080 -> 11,751
+  CMC Direct 100K (waiting) | $100K | x2.0 once 12 fees ahead | half | 24-26 |   22,512 ->   22,420 (-0%) | own cash typical 1,647 -> 1,879, bad 7,138 -> 7,686 | year 1 20,062 -> 18,471 | red 7.7% -> 9.4% | days 54 | fees/yr 8,630 -> 10,590
+  CMC Direct 100K (waiting) | $100K | x2.0 once 12 fees ahead | bad  | 16-23 |   23,240 ->   27,300 (+17%) | own cash typical 2,196 -> 2,196, bad 7,686 -> 8,192 | year 1 21,024 -> 22,988 | red 7.6% -> 8.8% | days 54 | fees/yr 10,203 -> 11,895
+  CMC Direct 100K (waiting) | $100K | x2.0 once 12 fees ahead | bad  | 24-26 |   22,959 ->   22,221 (-3%) | own cash typical 1,647 -> 1,647, bad 6,833 -> 7,219 | year 1 20,462 -> 18,772 | red 8.2% -> 9.9% | days 53 | fees/yr 8,705 -> 10,913
+RESULT CMC Direct 100K (waiting) $100K x2.0 once 12 fees ahead: FAIL: 16-23 bad own cash; 16-23 red; 24-26 profit < +10%; 24-26 bad own cash; 24-26 year 1; 24-26 red; 24-26 half edge

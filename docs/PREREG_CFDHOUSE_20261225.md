@@ -1,0 +1,12 @@
+# CFDHOUSE (25 Dec 2026): after a firm has paid you, run its challenges bigger too
+
+Jx: more profit, less capital, not just FundingPips. CFDAHEAD sized up only the funded account. CFDAHEAD2 showed (2016-23, seeds 81-82) that a bigger **challenge** size is worth far more at FTMO and AIFO, blocked only by bad-case own cash. Here nothing changes until the firm's own payouts have covered it.
+
+- **Rule:** exactly today's settings until payouts received minus all fees paid at that firm reach N challenge fees. From then on challenge size x mc and funded size x mf (risk and size cap). One-way. Known in time: money already moved.
+- **Arms:** N = 2, 4, 8; mc = 1, 1.5, 2; mf = 1, 1.5, 2 (not 1/1): 24.
+- **Accounts and highest allowed size cap / risk:** FTMO Swing 9x / **1.0%** (its page recommends 1% or less; leverage 1:15), BrightFunded 12x / 2%, Venus 20x / 2%, AIFO 20x / 2%, CMC Direct 20x / 2%, Audacity 12x / 2%. Left out: Finotive (no challenge room under 12.5x), Blueberry Prime and WSFunded (part B: no gain), Blueberry Flex and FXIFY (1% limits), FundingPips (done).
+- **FTMO $10K is compared with its present settings file** (challenge 1.0%, funded 0.75%, 6x, 3% pause: CFDSPEED5), not the older one. FTMO $100K with the published 0.75% / 0.75%, 6x. All others: published settings, $10K and $100K.
+- **Stage 1 (2016-23, seeds 91, 92), chosen per account and size:** highest profit among arms that pass every CFDAHEAD check on this data except the edge checks; none with +10%: stop.
+- **Stage 2 (seeds 93-98):** the CFDAHEAD checks in both markets, unchanged (profit +10%; days, typical and bad-case own cash, first-year typical not worse; red at most +1 point; full edge up; half edge not lower; bad-stops stress not lower).
+- Data and costs as CFDAHEAD. The idea was found on seeds 81-82 of the same price history; fresh shuffles do not remove that, so 2024-26 is the more independent check.
+- Twelve cells: a pass by a hair is weak evidence.
