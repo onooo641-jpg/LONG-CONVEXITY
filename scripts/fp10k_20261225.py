@@ -68,6 +68,7 @@ class Arm:
     xh: float = 1.
     rs: int = 0                                                             # CFDDAYS C: reset price after a failure (12% / 7% off): 1 = always, 2 = not for an account that is itself a reset
     tab: tuple = ()                                                         # CFDSTATE: challenge risks on the 2% version by balance band, clean then messy
+    fb: tuple = ()                                                          # CFDFUND: x rf00 by balance until the first payout: below the start, to +2%, above
     cyc: bool = False                                                       # CFDDAYS: later cycles count from the first trade after the payout
     ask: bool = False                                                       # CFDDAYS A1: on a due day without a trade (messy morning) ask for the payout that day
     now: bool = False                                                       # CFDDAYS A2: the clock starts with a smallest trade on the day the account opens
@@ -306,7 +307,7 @@ def run(path, a, edge="66"):
         rk = er if not funded else a.rf3 if three else (locked if locked is not None else a.rf1 if t0 > big else a.rf0)
         lev = cap if funded else (40 / 3 if three else a.levc)
         if funded and first_chain and t0 <= paid:
-            rk, lev = a.rf00, a.lv00
+            rk, lev = a.rf00 * (a.fb[0 if bal < -1e-6 else 1 if bal < .02 * K else 2] if a.fb else 1.), a.lv00
         if not funded and a.mc != 1 and p["eff"][i] < .5:
             rk *= a.mc
         elif funded and a.c2:

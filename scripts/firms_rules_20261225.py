@@ -88,6 +88,7 @@ class Arm:
     ph2: float = 1.                                                         # CFDDAYS amendment 3: x the challenge risk in phase 2
     cyc: int = -1                                                           # -1 = as the firm says, 0 / 1 = off / on; 2 = on, smallest trade only on the account's first morning
     tab: tuple = ()                                                         # CFDSTATE: per phase 8 challenge risks: clean mornings in four balance bands, then messy ones (0 = no trade)
+    fb: tuple = ()                                                          # CFDFUND: x the funded risk until the account's first payout: below the start, to +2%, above
     rs: str = ""                                                            # CFDDAYS C: Blueberry also resets a failed "1", "12", "2" phase; "f" = only until the first payout ever
     rf2: float = 1.                                                         # x the funded risk from then on
     on: tuple = ("wait", "proc", "arrive", "daybal", "open", "news", "minpay")
@@ -209,6 +210,8 @@ def run(path, F, a, edge="66"):
         rk = risk[0] * (a.ph2 if ph else 1.) if not funded else risk[1] if npay or ever and a.cf2 else risk[2]
         if funded and ever:
             rk *= a.rf2
+        if funded and a.fb and not npay:
+            rk *= a.fb[0 if bal < -1e-6 else 1 if bal < .02 * K else 2]
         if not funded and a.tab:
             rk = a.tab[ph][N.band(bal / K, F.evals[ph][0], F.evals[ph][2]) + (0 if p.get("eff2", p["eff"])[i] >= .5 else 4)]
             if not rk:

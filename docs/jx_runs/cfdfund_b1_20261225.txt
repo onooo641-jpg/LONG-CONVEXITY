@@ -1,0 +1,23 @@
+WSFunded Ultra 10K: 60 arms, 4 tables
+   today   2,668/yr, day  93 (slow 240), own cash  237 /   881, mean   335, year 1  2,229, red 10.9%, fees/yr   590
+   near    2,508/yr, day  93 (slow 239), own cash  237 /   790, mean   292, year 1  2,025, red 10.9%, fees/yr   497 | ['profit', 'year 1']
+   near    2,595/yr, day  98 (slow 238), own cash  237 /   790, mean   293, year 1  2,134, red 10.1%, fees/yr   504 | ['days', 'profit', 'year 1']
+   no arm
+Blueberry Prime 10K: 15 arms, 1 tables
+   today   3,569/yr, day  81 (slow 200), own cash  336 / 1,247, mean   495, year 1  2,890, red 10.6%, fees/yr   873
+   near    3,369/yr, day  81 (slow 200), own cash  336 / 1,225, mean   465, year 1  2,800, red  9.6%, fees/yr   796 | ['profit', 'year 1']
+   near    3,380/yr, day  81 (slow 200), own cash  336 / 1,232, mean   467, year 1  2,795, red 10.0%, fees/yr   800 | ['profit', 'year 1']
+   no arm
+BrightFunded 10K: 48 arms, 4 tables
+   today   1,992/yr, day  95 (slow 249), own cash  384 / 1,686, mean   595, year 1  1,548, red 22.0%, fees/yr   962
+   near    2,078/yr, day  95 (slow 254), own cash  384 / 1,398, mean   501, year 1  1,589, red 18.1%, fees/yr   841 | ['slow case']
+   near    2,078/yr, day  95 (slow 254), own cash  384 / 1,398, mean   501, year 1  1,589, red 18.1%, fees/yr   841 | ['slow case']
+   no arm
+AIFO 2-Step 10K: 54 arms, 6 tables
+   today   3,508/yr, day  72 (slow 177), own cash  158 /   711, mean   263, year 1  2,919, red  6.1%, fees/yr   611
+   no arm
+Audacity Ability One 10K: 24 arms, 4 tables
+   today   1,631/yr, day 224 (slow 602), own cash  553 / 2,291, mean   777, year 1    689, red 29.1%, fees/yr   669
+   near    1,748/yr, day 203 (slow 571), own cash  395 / 1,501, mean   535, year 1    774, red 23.2%, fees/yr   510 | ok
+   near    1,753/yr, day 203 (slow 569), own cash  395 / 1,501, mean   535, year 1    780, red 23.5%, fees/yr   509 | ok
+   PICK|Audacity Ability One 10K|{"fb": [0.8, 1.0, 1.0], "tab": [[0.015, 0.015, 0.015, 0.015, 0.0, 0.0, 0.0, 0.015]], "pause": 0.04}

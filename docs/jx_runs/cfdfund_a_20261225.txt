@@ -1,0 +1,102 @@
+FundingPips 10K: today's risk 1.400%, 17 triples
+   today             5,176/yr, day  59 (slow 136), own cash  145 /   583, mean   218, year 1  3,523, red  2.0%, fees/yr   866
+   0.80/0.80/1.00    5,114/yr, day  60 (slow 144), own cash  145 /   515, mean   212, year 1  3,448, red  2.0%, fees/yr   857
+   GO|FundingPips 10K|[0.8, 0.8, 1.0]
+   0.80/0.80/1.18    5,114/yr, day  60 (slow 144), own cash  145 /   515, mean   213, year 1  3,448, red  2.0%, fees/yr   857
+   GO|FundingPips 10K|[0.8, 0.8, 1.1785714285714286]
+   0.80/1.00/1.00    5,113/yr, day  60 (slow 144), own cash  145 /   515, mean   213, year 1  3,448, red  2.0%, fees/yr   857
+   GO|FundingPips 10K|[0.8, 1.0, 1.0]
+   0.80/1.18/1.18    5,122/yr, day  60 (slow 144), own cash  145 /   515, mean   213, year 1  3,449, red  2.0%, fees/yr   856
+   GO|FundingPips 10K|[0.8, 1.1785714285714286, 1.1785714285714286]
+   0.80/1.00/1.18    5,113/yr, day  60 (slow 144), own cash  145 /   515, mean   214, year 1  3,447, red  2.0%, fees/yr   857
+   GO|FundingPips 10K|[0.8, 1.0, 1.1785714285714286]
+WSFunded Ultra 10K: today's risk 1.875%, 32 triples
+   today             2,652/yr, day  88 (slow 227), own cash  237 /   872, mean   332, year 1  2,210, red 10.8%, fees/yr   598
+   0.80/1.00/1.00    2,647/yr, day  87 (slow 234), own cash  237 /   872, mean   329, year 1  2,129, red 11.2%, fees/yr   585
+   GO|WSFunded Ultra 10K|[0.8, 1.0, 1.0]
+   0.80/0.80/1.00    2,649/yr, day  87 (slow 235), own cash  237 /   872, mean   331, year 1  2,156, red 11.5%, fees/yr   584
+   GO|WSFunded Ultra 10K|[0.8, 0.8, 1.0]
+   1.00/1.00/1.25    2,657/yr, day  88 (slow 228), own cash  237 /   872, mean   334, year 1  2,215, red 10.8%, fees/yr   599
+   GO|WSFunded Ultra 10K|[1.0, 1.0, 1.25]
+   1.00/1.00/1.28    2,657/yr, day  88 (slow 228), own cash  237 /   872, mean   334, year 1  2,215, red 10.8%, fees/yr   599
+   GO|WSFunded Ultra 10K|[1.0, 1.0, 1.2799999999999998]
+   0.60/0.80/1.25    2,573/yr, day  88 (slow 234), own cash  237 /   869, mean   334, year 1  2,082, red 12.0%, fees/yr   565
+   GO|WSFunded Ultra 10K|[0.6, 0.8, 1.25]
+Blueberry Flex 10K: today's risk 0.750%, 6 triples
+   today               895/yr, day 191 (slow 458), own cash  465 / 1,240, mean   538, year 1    322, red 41.2%, fees/yr   589
+Blueberry Prime 10K: today's risk 1.250%, 47 triples
+   today             3,473/yr, day  85 (slow 193), own cash  366 / 1,344, mean   529, year 1  2,757, red 12.5%, fees/yr   890
+   0.80/1.00/1.00    3,372/yr, day  84 (slow 193), own cash  336 / 1,315, mean   516, year 1  2,521, red 13.0%, fees/yr   863
+   GO|Blueberry Prime 10K|[0.8, 1.0, 1.0]
+   0.80/1.00/1.25    3,372/yr, day  86 (slow 196), own cash  378 / 1,352, mean   528, year 1  2,521, red 12.8%, fees/yr   867
+   GO|Blueberry Prime 10K|[0.8, 1.0, 1.25]
+   1.00/1.00/1.25    3,463/yr, day  86 (slow 200), own cash  438 / 1,344, mean   534, year 1  2,703, red 12.5%, fees/yr   893
+   GO|Blueberry Prime 10K|[1.0, 1.0, 1.25]
+   1.00/1.25/1.25    3,472/yr, day  86 (slow 200), own cash  448 / 1,344, mean   536, year 1  2,750, red 13.2%, fees/yr   900
+   GO|Blueberry Prime 10K|[1.0, 1.25, 1.25]
+   1.00/1.00/1.50    3,458/yr, day  86 (slow 193), own cash  448 / 1,344, mean   540, year 1  2,675, red 13.0%, fees/yr   894
+   GO|Blueberry Prime 10K|[1.0, 1.0, 1.5]
+Finotive 1-Phase 10K: today's risk 1.000%, 47 triples
+   today             3,369/yr, day  50 (slow 123), own cash  391 / 1,378, mean   521, year 1  2,748, red  8.2%, fees/yr 1,519
+   1.00/1.00/1.25    3,369/yr, day  50 (slow 123), own cash  391 / 1,378, mean   521, year 1  2,748, red  8.2%, fees/yr 1,519
+   GO|Finotive 1-Phase 10K|[1.0, 1.0, 1.25]
+   1.00/1.00/1.50    3,369/yr, day  50 (slow 123), own cash  391 / 1,378, mean   521, year 1  2,748, red  8.2%, fees/yr 1,519
+   GO|Finotive 1-Phase 10K|[1.0, 1.0, 1.5]
+   1.00/1.00/1.65    3,369/yr, day  50 (slow 123), own cash  391 / 1,378, mean   521, year 1  2,748, red  8.2%, fees/yr 1,519
+   GO|Finotive 1-Phase 10K|[1.0, 1.0, 1.6500000000000001]
+   1.00/1.25/1.25    3,289/yr, day  50 (slow 123), own cash  440 / 1,378, mean   531, year 1  2,666, red  9.2%, fees/yr 1,530
+   GO|Finotive 1-Phase 10K|[1.0, 1.25, 1.25]
+   1.00/1.25/1.50    3,289/yr, day  50 (slow 123), own cash  440 / 1,378, mean   531, year 1  2,666, red  9.2%, fees/yr 1,530
+   GO|Finotive 1-Phase 10K|[1.0, 1.25, 1.5]
+BrightFunded 10K: today's risk 1.406%, 47 triples
+   today             1,938/yr, day 101 (slow 238), own cash  480 / 1,632, mean   616, year 1  1,405, red 23.2%, fees/yr   970
+   0.80/0.80/1.00    1,884/yr, day 102 (slow 246), own cash  480 / 1,689, mean   614, year 1  1,358, red 24.8%, fees/yr   946
+   GO|BrightFunded 10K|[0.8, 0.8, 1.0]
+   1.00/1.00/1.25    1,939/yr, day 102 (slow 238), own cash  480 / 1,632, mean   620, year 1  1,400, red 23.5%, fees/yr   971
+   GO|BrightFunded 10K|[1.0, 1.0, 1.25]
+   1.00/1.00/1.50    1,940/yr, day 102 (slow 238), own cash  480 / 1,705, mean   623, year 1  1,401, red 23.2%, fees/yr   972
+   GO|BrightFunded 10K|[1.0, 1.0, 1.5]
+   1.00/1.25/1.25    1,933/yr, day 102 (slow 238), own cash  480 / 1,654, mean   626, year 1  1,392, red 23.5%, fees/yr   975
+   GO|BrightFunded 10K|[1.0, 1.25, 1.25]
+FTMO Swing 10K: today's risk 1.125%, 47 triples
+   today             1,815/yr, day 115 (slow 304), own cash  196 /   784, mean   313, year 1  1,438, red 16.8%, fees/yr   398
+   0.80/0.80/1.00    1,784/yr, day 112 (slow 309), own cash  196 /   784, mean   309, year 1  1,402, red 17.2%, fees/yr   390
+   GO|FTMO Swing 10K|[0.8, 0.8, 1.0]
+   0.80/1.00/1.00    1,784/yr, day 113 (slow 309), own cash  196 /   784, mean   310, year 1  1,405, red 17.5%, fees/yr   390
+   GO|FTMO Swing 10K|[0.8, 1.0, 1.0]
+   0.80/1.00/1.25    1,780/yr, day 113 (slow 308), own cash  196 /   796, mean   311, year 1  1,361, red 18.0%, fees/yr   390
+   GO|FTMO Swing 10K|[0.8, 1.0, 1.25]
+   0.80/0.80/1.25    1,779/yr, day 115 (slow 309), own cash  196 /   788, mean   312, year 1  1,374, red 17.8%, fees/yr   390
+   GO|FTMO Swing 10K|[0.8, 0.8, 1.25]
+   0.80/0.80/1.50    1,777/yr, day 116 (slow 309), own cash  196 /   809, mean   313, year 1  1,324, red 17.5%, fees/yr   390
+   GO|FTMO Swing 10K|[0.8, 0.8, 1.5]
+AIFO 2-Step 10K: today's risk 1.125%, 47 triples
+   today             3,473/yr, day  72 (slow 177), own cash  158 /   790, mean   279, year 1  2,942, red  5.8%, fees/yr   616
+   1.00/1.00/1.25    3,501/yr, day  73 (slow 184), own cash  158 /   790, mean   284, year 1  3,047, red  6.5%, fees/yr   616
+   GO|AIFO 2-Step 10K|[1.0, 1.0, 1.25]
+   1.00/1.00/1.50    3,508/yr, day  74 (slow 186), own cash  163 /   840, mean   290, year 1  3,071, red  7.2%, fees/yr   615
+   GO|AIFO 2-Step 10K|[1.0, 1.0, 1.5]
+   1.00/1.25/1.25    3,491/yr, day  73 (slow 189), own cash  229 /   831, mean   292, year 1  2,984, red  7.0%, fees/yr   619
+   GO|AIFO 2-Step 10K|[1.0, 1.25, 1.25]
+CMC Direct 10K: today's risk 0.750%, 47 triples
+   today             2,829/yr, day  37 (slow 106), own cash  596 / 2,224, mean   800, year 1  2,412, red 14.0%, fees/yr 2,494
+   0.80/0.80/1.00    2,771/yr, day  37 (slow 108), own cash  568 / 1,899, mean   740, year 1  2,311, red 13.2%, fees/yr 2,354
+   GO|CMC Direct 10K|[0.8, 0.8, 1.0]
+   0.80/0.80/1.25    2,771/yr, day  37 (slow 108), own cash  568 / 1,899, mean   740, year 1  2,311, red 13.2%, fees/yr 2,354
+   GO|CMC Direct 10K|[0.8, 0.8, 1.25]
+   0.80/0.80/1.50    2,771/yr, day  37 (slow 108), own cash  568 / 1,899, mean   740, year 1  2,311, red 13.2%, fees/yr 2,354
+   GO|CMC Direct 10K|[0.8, 0.8, 1.5]
+   0.80/0.80/1.90    2,771/yr, day  37 (slow 108), own cash  568 / 1,899, mean   740, year 1  2,311, red 13.2%, fees/yr 2,354
+   GO|CMC Direct 10K|[0.8, 0.8, 1.9]
+   0.80/1.00/1.00    2,778/yr, day  38 (slow 108), own cash  551 / 1,937, mean   752, year 1  2,268, red 13.5%, fees/yr 2,373
+   GO|CMC Direct 10K|[0.8, 1.0, 1.0]
+Audacity Ability One 10K: today's risk 1.000%, 47 triples
+   today             1,547/yr, day 227 (slow 658), own cash  560 / 2,133, mean   786, year 1    572, red 31.2%, fees/yr   679
+   0.80/0.80/1.00    1,523/yr, day 231 (slow 634), own cash  553 / 2,054, mean   759, year 1    515, red 35.5%, fees/yr   649
+   GO|Audacity Ability One 10K|[0.8, 0.8, 1.0]
+   0.80/1.00/1.00    1,525/yr, day 228 (slow 632), own cash  553 / 2,054, mean   781, year 1    557, red 34.2%, fees/yr   658
+   GO|Audacity Ability One 10K|[0.8, 1.0, 1.0]
+FXIFY Pay Later 200K 10K: today's risk 0.500%, 47 triples
+   today             1,036/yr, day 143 (slow 371), own cash  173 /   514, mean   207, year 1    509, red 27.5%, fees/yr   256
+   1.00/1.00/1.25    1,050/yr, day 144 (slow 372), own cash  173 /   519, mean   213, year 1    512, red 28.5%, fees/yr   259
+   GO|FXIFY Pay Later 200K 10K|[1.0, 1.0, 1.25]
