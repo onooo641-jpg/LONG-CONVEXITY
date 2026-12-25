@@ -1,0 +1,104 @@
+# Daily log: what we did each day
+
+Newest day first. Days are UTC, so late work can be the next morning in Malaysia.
+Every figure is from a backtest. **Don't add the days together:** each day used the settings and checks of that day, and some older figures were corrected later. The current numbers are on the [dashboard](1_DASHBOARD.md).
+
+## What is in your $10K plan now
+
+| Improvement | Found | Effect in the backtest | Status |
+|---|---|---|---|
+| Bot closes the challenge the moment it hits the target | 23 Dec | +9% to +49% per account | In the bot |
+| Bot stops trading when a payout is secured, until it is paid | 24 Dec | Safer first year in 2024-26, no gain in 2016-23 | In the bot and files |
+| Buying the $10K version with the 2% limit ($77) | 24 Dec | Cheaper retries | Check at checkout |
+| Bigger funded size after the first payout (file 3) | 24 Dec | +18% / +35% a year | Ready |
+| 1.4% risk once $308 ahead (file 4) | 25 Dec | +68% / +67% a year | Needs the strike answer |
+| PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
+
+Two figures mean 2016-23 / 2024-26.
+
+---
+
+## 25 December
+**Worked**
+- **FundingPips $10K, 1.4% risk once $308 ahead:** +68% / +67%, same cash and same days. Needs FundingPips' answer on the 1% strike rule.
+- **Eight FundingPips $10K instead of one $100K:** +43% / +58% for $616 instead of $666. Needs the same answer.
+- **CMC Direct $100K, bigger challenges once it has paid you:** +81% / +99%, same cash. Not usable until Malaysia, commission and a bot rebuild are settled.
+
+**Checked**
+- Rebuilt the bot's profit from raw prices with new code: no calculation bug.
+- Found one mistake in some 24 December checks (entry one minute early). The share of the edge that survives went from 66% to **57%**, and the pages were corrected.
+
+**Failed or just missed:** the same "trade bigger once ahead" idea at Finotive, FTMO, BrightFunded, Blueberry, WSFunded, AIFO and Audacity; a separate size for phase 2.
+
+## 24 December
+**Worked**
+- **Bigger funded size after the first payout** at FundingPips: $10K +18% / +35%, $25K +13% / +26% (figures after the 25 December correction).
+- **Faster first payout:** FTMO $10K about 188 to 130 days, FundingPips $10K about 76 to 53 days (at the full edge).
+- **Starting with less:** plans from $350 to $750 where the next account follows your cash. Keep adding FundingPips accounts at a $750 start.
+- **Four more firms once you hold $20,000:** about 1.4 to 1.6 times the two-year profit.
+- Bot v1.30, and the PC auto-wake.
+
+**Checked:** how much could be luck, how much of the edge survives, and what worse fills would cost.
+
+**Failed:** FundingPips 1 Step Lite, different stops for challenge and funded, trading from a phone, stopping after the first payout only, 502 more plans at new firms.
+
+## 23 December
+**Worked**
+- **Bot closes the challenge at the target (v1.29):** +22% on average over six accounts.
+- **New firms that pass:** FTMO Swing, BrightFunded, Blueberry Prime, Blueberry Flex, FXIFY Pay Later.
+- BrightFunded risk raised: +22% there.
+- First account now chosen by how much cash you start with.
+
+**Failed:** copies of one account at the same firm, a second trade in gold or crypto, 10:30 entry, 3-day holds, and all other firm types tried (stock, options, crypto and first-loss firms).
+
+## 22 December
+**Worked**
+- **Venus** and **CMC Direct** pass on paper. Venus still has no proof that it pays.
+
+**Fixed after the second outside audit (bot v1.28):** FunderPro dropped out because of its commission. Hola and WSFunded were put on hold until their rules were clear. The total went down that day, but became more honest.
+
+**Failed:** trading the German, UK and Japanese indices, and most of the 100 or so new firms checked.
+
+## 21 December
+**Fixed after the first outside audit (bots v1.26 and v1.27):** seven safety problems, and the 60-second hold was one second short.
+
+**Worked:** AIFO passes on paper, on hold for its commission.
+
+**Corrected down:** Funded Squad fell from $24,500 to $6,400 a year once its official rules went in.
+
+**Failed:** partial profit-taking, a last-half-hour trade, and changing size by market mood.
+
+## 20 December
+No new profit test on record.
+
+## 19 December
+**Worked:** entering with a limit order raised WSFunded, Finotive Pro and FunderPro. Checks on unseen 2021-23 data on 21 December rejected it, so it was switched off.
+
+**Failed:** sizing by account balance, a second trade a day. Adding size after losses looked good but firms ban it, so it's out.
+
+## 18 December
+**Worked**
+- Different risk for challenge and funded accounts at Finotive Pro, WSFunded and Hola.
+- $50K accounts as the lower-cash option.
+- Bot v1.23 and v1.24: half-day holiday bug fixed, stops placed on the right side of the spread.
+
+**Checked:** real US100 prices from 2012 to 2026 behave like the futures data. On real ticks, most accounts keep 71% to 87% of their profit. The daily paper log started.
+
+**Failed:** adding S&P or Dow trades. Hola was demoted because of its $8 commission.
+
+## 17 December
+**Worked**
+- **The CFD strategy we use now was found:** follow the first minutes after the New York open, one trade a day.
+- FundingPips, Finotive and WSFunded came through the first rule checks.
+- More risk in the challenge than on the funded account at FundingPips.
+
+**Checked:** about two thirds of the money came from the account rules, one third from the direction of the trade.
+
+**Failed:** one shared setting for every firm, and dozens of other CFD programs.
+
+## 16 December
+**Failed, but useful:** Z, W and three new strategies on CFD firms. The futures firm search was finished: of about 300 firms, almost none looked like Lucid. That's why we moved to a new strategy for CFDs.
+
+---
+
+**More detail:** [what failed](4_WHAT_FAILED.md) and the [full technical log](../docs/NOTES_JX.md).

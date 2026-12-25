@@ -3,6 +3,7 @@
 This is the one page to open first. It shows what works, the numbers, what still has to be checked before real money,
 and what is waiting on Jx. Everything else in the repo is supporting detail or history.
 
+- **What we did each day:** [`DAILY_LOG.md`](6_DAILY_LOG.md)
 - **What failed, and why:** [`WHAT_FAILED.md`](4_WHAT_FAILED.md)
 - **Where things are in the repo:** [`REPO_MAP.md`](5_REPO_MAP.md)
 
