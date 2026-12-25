@@ -17,3 +17,8 @@ Stage 1 showed gains of 22-150% but own cash above today's at FTMO, BrightFunded
 - Arms: N = 2, 4, 8, 12; challenge/funded multipliers (1.5, 1), (1.5, 1.5), (2, 1), (2, 2) (FTMO only the first two: its 1% limit makes 2 the same as 1.5). Accounts: the nine without a pass (Venus excluded).
 - Stage 1: seeds 101, 102 (2016-23); stage 2: seeds 103-108. Checks unchanged.
 - This is the third look at this family on the same price history. A pass by a hair counts for little.
+
+## Addendum B (before running): bigger challenge size from day one at the two one-phase accounts not yet tried
+CFDPLUS tried this at Venus and others, CFDAHEAD2 at the two-step firms; never at CMC Direct and Audacity. It could also speed up the first payout.
+- Challenge x1.5 or x2 from the first day, funded unchanged. Accounts: CMC Direct $10K, $25K, $50K, $100K; Audacity $10K, $100K.
+- Stage 1: seeds 111, 112 (2016-23), stage 2: seeds 113-118. Checks and choice unchanged.

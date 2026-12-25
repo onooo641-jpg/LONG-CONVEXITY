@@ -1,6 +1,6 @@
 """CFDHOUSE (docs/PREREG_CFDHOUSE_20261225.md): challenges and funded trades bigger once N fees ahead at that firm.
 CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdhouse_20261225
-(HOUSE=A: Addendum A, two-way switch; ONLY=text: only accounts whose name contains it)"""
+(HOUSE=A: Addendum A, two-way switch; HOUSE=B: Addendum B, from day one; ONLY=text: only accounts whose name contains it)"""
 import copy
 import itertools
 import multiprocessing as mp
@@ -23,7 +23,11 @@ if TWO:
     S1, S2 = (101, 102), range(103, 109)
     ARMS = [(h, *m) for h in (2, 4, 8, 12) for m in ((1.5, 1), (1.5, 1.5), (2, 1), (2, 2))]
     CAP = {k: v for k, v in CAP.items() if "Venus" not in k[0]}
-arms_of = lambda n: [a for a in arms_of(n) if a[1] < 2] if TWO and "FTMO" in n else ARMS
+DAY1 = os.environ.get("HOUSE") == "B"                                      # Addendum B: bigger challenge from day one
+if DAY1:
+    S1, S2, ARMS = (111, 112), range(113, 119), [(0, 1.5, 1), (0, 2, 1)]
+    CAP = {(n, z): X.CAP[n] for n in X.CAP if n.split()[0] in ("CMC", "Audacity") for z in ((10, 25, 50, 100) if "CMC" in n else (10, 100))}
+arms_of = lambda n: [a for a in ARMS if a[1] < 2] if TWO and "FTMO" in n else ARMS
 
 
 def two_way(run, L, n, z, a, ev):
@@ -77,6 +81,9 @@ def job(j):
         out[BASE].append(X.stats(n, ev, z))
         done = {}
         for a in arms:
+            if DAY1:
+                out[a].append(X.stats(n, run(L[(0, a[1])], L[(1, 1)]), z))
+                continue
             if TWO:
                 out[a].append(X.stats(n, two_way(run, L, n, z, a, ev), z))
                 continue

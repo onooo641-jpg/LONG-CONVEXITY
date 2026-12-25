@@ -1,0 +1,129 @@
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1, 2016-23, seeds 101-102
+  FTMO 2-Step Swing 10K file | $10K | once 2 fees ahead: challenge x1.5, funded x1.5 | +32% | 16-23 bad own cash; 16-23 red
+  FTMO 2-Step Swing 10K file | $10K | once 4 fees ahead: challenge x1.5, funded x1.5 | +30% | 16-23 year 1
+  FTMO 2-Step Swing 10K file | $10K | once 8 fees ahead: challenge x1.5, funded x1.5 | +27% | ok
+  FTMO 2-Step Swing 10K file | $10K | once 12 fees ahead: challenge x1.5, funded x1.5 | +22% | ok
+  FTMO 2-Step Swing 10K file | $10K | once 2 fees ahead: challenge x1.5, funded x1 | +10% | 16-23 profit < +10%; 16-23 year 1
+  FTMO 2-Step Swing 10K file $10K: once 8 fees ahead: challenge x1.5, funded x1.5 (+27%) goes on
+  FTMO 2-Step Swing 100K | $100K | once 2 fees ahead: challenge x1.5, funded x1.5 | +43% | 16-23 year 1
+  FTMO 2-Step Swing 100K | $100K | once 4 fees ahead: challenge x1.5, funded x1.5 | +42% | 16-23 year 1
+  FTMO 2-Step Swing 100K | $100K | once 8 fees ahead: challenge x1.5, funded x1.5 | +38% | 16-23 year 1
+  FTMO 2-Step Swing 100K | $100K | once 12 fees ahead: challenge x1.5, funded x1.5 | +35% | 16-23 year 1
+  FTMO 2-Step Swing 100K | $100K | once 2 fees ahead: challenge x1.5, funded x1 | +24% | ok
+  FTMO 2-Step Swing 100K $100K: once 2 fees ahead: challenge x1.5, funded x1 (+24%) goes on
+STAGE 2, seeds 103-108
+  FTMO 2-Step Swing 10K file | $10K | full | 16-23 |    1,201 ->    1,487 (+24%) | own cash typical 294 -> 294, bad 1,068 -> 1,068 | year 1 840 -> 813 | red 24.2% -> 24.2% | days 130 | fees/yr 490 -> 600
+  FTMO 2-Step Swing 10K file | $10K | full | 24-26 |    1,733 ->    2,092 (+21%) | own cash typical 196 -> 196, bad 783 -> 783 | year 1 1,309 -> 1,376 | red 14.9% -> 14.9% | days 122 | fees/yr 398 -> 531
+  FTMO 2-Step Swing 10K file | $10K | 57   | 16-23 |      903 ->    1,089 (+21%) | own cash typical 294 -> 294, bad 1,273 -> 1,273 | year 1 560 -> 551 | red 32.2% -> 32.2% | days 149 | fees/yr 508 -> 603
+  FTMO 2-Step Swing 10K file | $10K | 57   | 24-26 |    1,160 ->    1,388 (+20%) | own cash typical 294 -> 294, bad 990 -> 990 | year 1 755 -> 713 | red 25.2% -> 25.2% | days 145 | fees/yr 433 -> 547
+  FTMO 2-Step Swing 10K file | $10K | half | 16-23 |      846 ->    1,048 (+24%) | own cash typical 319 -> 338, bad 1,273 -> 1,273 | year 1 532 -> 512 | red 32.4% -> 32.4% | days 148 | fees/yr 511 -> 604
+  FTMO 2-Step Swing 10K file | $10K | half | 24-26 |    1,061 ->    1,315 (+24%) | own cash typical 294 -> 294, bad 1,077 -> 1,077 | year 1 689 -> 657 | red 27.0% -> 27.0% | days 157 | fees/yr 439 -> 544
+  FTMO 2-Step Swing 10K file | $10K | bad  | 16-23 |      860 ->    1,061 (+23%) | own cash typical 321 -> 335, bad 1,286 -> 1,286 | year 1 500 -> 500 | red 33.4% -> 33.4% | days 148 | fees/yr 523 -> 615
+  FTMO 2-Step Swing 10K file | $10K | bad  | 24-26 |    1,021 ->    1,235 (+21%) | own cash typical 294 -> 294, bad 1,175 -> 1,175 | year 1 623 -> 591 | red 28.7% -> 28.7% | days 163 | fees/yr 453 -> 558
+RESULT FTMO 2-Step Swing 10K file $10K, once 8 fees ahead: challenge x1.5, funded x1.5: FAIL: 16-23 year 1; 24-26 year 1
+  FTMO 2-Step Swing 100K | $100K | full | 16-23 |   12,407 ->   15,224 (+23%) | own cash typical 1,782 -> 1,782, bad 5,940 -> 5,940 | year 1 7,601 -> 8,381 | red 27.9% -> 28.2% | days 184 | fees/yr 2,496 -> 3,077
+  FTMO 2-Step Swing 100K | $100K | full | 24-26 |   17,914 ->   21,379 (+19%) | own cash typical 1,188 -> 1,188, bad 4,158 -> 4,158 | year 1 12,823 -> 14,122 | red 17.4% -> 17.6% | days 150 | fees/yr 2,030 -> 2,551
+  FTMO 2-Step Swing 100K | $100K | 57   | 16-23 |    9,337 ->   11,589 (+24%) | own cash typical 1,782 -> 1,782, bad 7,689 -> 7,689 | year 1 4,515 -> 4,907 | red 34.4% -> 35.3% | days 207 | fees/yr 2,570 -> 3,147
+  FTMO 2-Step Swing 100K | $100K | 57   | 24-26 |   11,550 ->   14,169 (+23%) | own cash typical 1,652 -> 1,782, bad 5,346 -> 5,346 | year 1 7,144 -> 7,840 | red 27.9% -> 28.1% | days 186 | fees/yr 2,174 -> 2,718
+  FTMO 2-Step Swing 100K | $100K | half | 16-23 |    8,902 ->   11,094 (+25%) | own cash typical 1,782 -> 1,782, bad 7,613 -> 7,613 | year 1 4,166 -> 4,573 | red 36.0% -> 36.4% | days 212 | fees/yr 2,576 -> 3,152
+  FTMO 2-Step Swing 100K | $100K | half | 24-26 |   10,562 ->   13,026 (+23%) | own cash typical 1,782 -> 1,782, bad 5,940 -> 5,940 | year 1 5,722 -> 6,761 | red 29.6% -> 29.8% | days 199 | fees/yr 2,197 -> 2,737
+  FTMO 2-Step Swing 100K | $100K | bad  | 16-23 |    8,967 ->   11,173 (+25%) | own cash typical 1,782 -> 1,782, bad 7,722 -> 7,722 | year 1 4,252 -> 4,534 | red 35.8% -> 36.4% | days 212 | fees/yr 2,649 -> 3,224
+  FTMO 2-Step Swing 100K | $100K | bad  | 24-26 |   10,185 ->   12,568 (+23%) | own cash typical 1,782 -> 1,782, bad 5,940 -> 5,940 | year 1 5,610 -> 6,311 | red 30.8% -> 30.8% | days 198 | fees/yr 2,265 -> 2,826
+RESULT FTMO 2-Step Swing 100K $100K, once 2 fees ahead: challenge x1.5, funded x1: FAIL: 24-26 own cash
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1, 2016-23, seeds 101-102
+  BrightFunded Bright 100K | $10K | once 8 fees ahead: challenge x1.5, funded x1.5 | +11% | 16-23 own cash; 16-23 year 1
+  BrightFunded Bright 100K | $10K | once 8 fees ahead: challenge x2, funded x2 | +11% | 16-23 own cash; 16-23 year 1
+  BrightFunded Bright 100K | $10K | once 4 fees ahead: challenge x1.5, funded x1.5 | +11% | 16-23 own cash; 16-23 year 1; 16-23 red
+  BrightFunded Bright 100K | $10K | once 12 fees ahead: challenge x2, funded x2 | +9% | 16-23 profit < +10%; 16-23 year 1
+  BrightFunded Bright 100K | $10K | once 2 fees ahead: challenge x1.5, funded x1.5 | +9% | 16-23 profit < +10%; 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  BrightFunded Bright 100K $10K: STOPS
+  BrightFunded Bright 100K | $100K | once 2 fees ahead: challenge x1.5, funded x1.5 | +20% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  BrightFunded Bright 100K | $100K | once 4 fees ahead: challenge x1.5, funded x1.5 | +19% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  BrightFunded Bright 100K | $100K | once 2 fees ahead: challenge x2, funded x2 | +19% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  BrightFunded Bright 100K | $100K | once 4 fees ahead: challenge x2, funded x2 | +18% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  BrightFunded Bright 100K | $100K | once 8 fees ahead: challenge x1.5, funded x1.5 | +18% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1
+  BrightFunded Bright 100K $100K: STOPS
+STAGE 2, seeds 103-108
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1, 2016-23, seeds 101-102
+  AIFO 2-Step 100K (waiting) | $10K | once 2 fees ahead: challenge x2, funded x2 | +98% | 16-23 own cash; 16-23 red
+  AIFO 2-Step 100K (waiting) | $10K | once 4 fees ahead: challenge x2, funded x2 | +91% | 16-23 own cash; 16-23 red
+  AIFO 2-Step 100K (waiting) | $10K | once 8 fees ahead: challenge x2, funded x2 | +85% | 16-23 own cash; 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $10K | once 12 fees ahead: challenge x2, funded x2 | +80% | 16-23 year 1
+  AIFO 2-Step 100K (waiting) | $10K | once 2 fees ahead: challenge x1.5, funded x1.5 | +64% | 16-23 own cash; 16-23 red
+  AIFO 2-Step 100K (waiting) $10K: once 4 fees ahead: challenge x1.5, funded x1.5 (+61%) goes on
+  AIFO 2-Step 100K (waiting) | $100K | once 2 fees ahead: challenge x2, funded x2 | +111% | 16-23 red
+  AIFO 2-Step 100K (waiting) | $100K | once 4 fees ahead: challenge x2, funded x2 | +108% | 16-23 bad own cash; 16-23 red
+  AIFO 2-Step 100K (waiting) | $100K | once 8 fees ahead: challenge x2, funded x2 | +101% | ok
+  AIFO 2-Step 100K (waiting) | $100K | once 12 fees ahead: challenge x2, funded x2 | +95% | ok
+  AIFO 2-Step 100K (waiting) | $100K | once 2 fees ahead: challenge x1.5, funded x1.5 | +66% | 16-23 bad own cash; 16-23 red
+  AIFO 2-Step 100K (waiting) $100K: once 8 fees ahead: challenge x2, funded x2 (+101%) goes on
+STAGE 2, seeds 103-108
+  AIFO 2-Step 100K (waiting) | $10K | full | 16-23 |    2,097 ->    3,267 (+56%) | own cash typical 261 -> 314, bad 1,108 -> 1,106 | year 1 1,617 -> 2,051 | red 18.7% -> 20.2% | days 99 | fees/yr 671 -> 1,061
+  AIFO 2-Step 100K (waiting) | $10K | full | 24-26 |    2,526 ->    3,974 (+57%) | own cash typical 237 -> 237, bad 869 -> 869 | year 1 2,050 -> 2,689 | red 14.2% -> 14.5% | days 100 | fees/yr 544 -> 916
+  AIFO 2-Step 100K (waiting) | $10K | 57   | 16-23 |    1,658 ->    2,635 (+59%) | own cash typical 316 -> 316, bad 1,303 -> 1,304 | year 1 1,271 -> 1,481 | red 23.8% -> 25.0% | days 109 | fees/yr 683 -> 1,050
+  AIFO 2-Step 100K (waiting) | $10K | 57   | 24-26 |    1,678 ->    2,820 (+68%) | own cash typical 316 -> 316, bad 1,072 -> 1,090 | year 1 1,268 -> 1,483 | red 22.1% -> 23.2% | days 124 | fees/yr 574 -> 898
+  AIFO 2-Step 100K (waiting) | $10K | half | 16-23 |    1,591 ->    2,520 (+58%) | own cash typical 316 -> 316, bad 1,326 -> 1,326 | year 1 1,203 -> 1,354 | red 24.8% -> 26.0% | days 113 | fees/yr 685 -> 1,045
+  AIFO 2-Step 100K (waiting) | $10K | half | 24-26 |    1,568 ->    2,622 (+67%) | own cash typical 316 -> 316, bad 1,106 -> 1,114 | year 1 1,161 -> 1,278 | red 22.7% -> 23.7% | days 127 | fees/yr 580 -> 900
+  AIFO 2-Step 100K (waiting) | $10K | bad  | 16-23 |    1,604 ->    2,540 (+58%) | own cash typical 316 -> 316, bad 1,344 -> 1,344 | year 1 1,181 -> 1,418 | red 24.2% -> 25.4% | days 114 | fees/yr 697 -> 1,069
+  AIFO 2-Step 100K (waiting) | $10K | bad  | 24-26 |    1,527 ->    2,570 (+68%) | own cash typical 316 -> 316, bad 1,185 -> 1,185 | year 1 1,094 -> 1,285 | red 23.3% -> 24.3% | days 125 | fees/yr 596 -> 921
+RESULT AIFO 2-Step 100K (waiting) $10K, once 4 fees ahead: challenge x1.5, funded x1.5: FAIL: 16-23 red; 24-26 bad own cash; 24-26 red
+  AIFO 2-Step 100K (waiting) | $100K | full | 16-23 |   24,154 ->   47,726 (+98%) | own cash typical 1,347 -> 1,347, bad 5,837 -> 5,837 | year 1 19,539 -> 30,025 | red 11.8% -> 11.8% | days 99 | fees/yr 3,810 -> 7,951
+  AIFO 2-Step 100K (waiting) | $100K | full | 24-26 |   27,946 ->   57,600 (+106%) | own cash typical 1,347 -> 1,347, bad 4,490 -> 4,490 | year 1 23,296 -> 37,993 | red 9.0% -> 9.0% | days 99 | fees/yr 3,088 -> 7,396
+  AIFO 2-Step 100K (waiting) | $100K | 57   | 16-23 |   19,822 ->   40,648 (+105%) | own cash typical 1,796 -> 1,796, bad 6,293 -> 6,422 | year 1 15,870 -> 23,519 | red 15.0% -> 15.3% | days 108 | fees/yr 3,878 -> 7,863
+  AIFO 2-Step 100K (waiting) | $100K | 57   | 24-26 |   19,581 ->   43,058 (+120%) | own cash typical 1,347 -> 1,347, bad 5,751 -> 5,751 | year 1 15,546 -> 23,622 | red 15.8% -> 16.0% | days 123 | fees/yr 3,257 -> 7,199
+  AIFO 2-Step 100K (waiting) | $100K | half | 16-23 |   19,155 ->   39,830 (+108%) | own cash typical 1,796 -> 1,796, bad 6,721 -> 6,671 | year 1 15,171 -> 21,737 | red 16.1% -> 16.4% | days 109 | fees/yr 3,889 -> 7,813
+  AIFO 2-Step 100K (waiting) | $100K | half | 24-26 |   18,497 ->   41,134 (+122%) | own cash typical 1,760 -> 1,796, bad 5,837 -> 5,837 | year 1 14,735 -> 21,320 | red 16.8% -> 16.8% | days 124 | fees/yr 3,292 -> 7,167
+  AIFO 2-Step 100K (waiting) | $100K | bad  | 16-23 |   19,335 ->   38,318 (+98%) | own cash typical 1,796 -> 1,796, bad 6,735 -> 6,743 | year 1 15,396 -> 21,817 | red 15.2% -> 15.6% | days 113 | fees/yr 3,960 -> 8,072
+  AIFO 2-Step 100K (waiting) | $100K | bad  | 24-26 |   18,140 ->   33,309 (+84%) | own cash typical 1,796 -> 1,796, bad 6,286 -> 6,286 | year 1 13,923 -> 15,632 | red 17.2% -> 17.6% | days 124 | fees/yr 3,386 -> 7,802
+RESULT AIFO 2-Step 100K (waiting) $100K, once 8 fees ahead: challenge x2, funded x2: FAIL: 16-23 bad own cash
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1, 2016-23, seeds 101-102
+  CMC Direct 100K (waiting) | $10K | once 2 fees ahead: challenge x2, funded x2 | +103% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  CMC Direct 100K (waiting) | $10K | once 4 fees ahead: challenge x2, funded x2 | +102% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  CMC Direct 100K (waiting) | $10K | once 2 fees ahead: challenge x1.5, funded x1.5 | +68% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  CMC Direct 100K (waiting) | $10K | once 4 fees ahead: challenge x1.5, funded x1.5 | +68% | 16-23 own cash; 16-23 year 1
+  CMC Direct 100K (waiting) | $10K | once 8 fees ahead: challenge x2, funded x2 | +64% | 16-23 own cash; 16-23 year 1; 16-23 red
+  CMC Direct 100K (waiting) $10K: once 8 fees ahead: challenge x1.5, funded x1 (+26%) goes on
+  CMC Direct 100K (waiting) | $100K | once 2 fees ahead: challenge x2, funded x2 | +149% | 16-23 own cash; 16-23 red
+  CMC Direct 100K (waiting) | $100K | once 4 fees ahead: challenge x2, funded x2 | +147% | 16-23 own cash; 16-23 red
+  CMC Direct 100K (waiting) | $100K | once 8 fees ahead: challenge x2, funded x2 | +140% | 16-23 own cash; 16-23 red
+  CMC Direct 100K (waiting) | $100K | once 12 fees ahead: challenge x2, funded x2 | +135% | 16-23 own cash
+  CMC Direct 100K (waiting) | $100K | once 2 fees ahead: challenge x1.5, funded x1.5 | +83% | 16-23 own cash; 16-23 red
+  CMC Direct 100K (waiting) $100K: once 2 fees ahead: challenge x2, funded x1 (+80%) goes on
+STAGE 2, seeds 103-108
+  CMC Direct 100K (waiting) | $10K | full | 16-23 |      880 ->    1,097 (+25%) | own cash typical 1,008 -> 1,034, bad 3,528 -> 3,520 | year 1 595 -> 566 | red 37.5% -> 37.8% | days 45 | fees/yr 2,775 -> 3,310
+  CMC Direct 100K (waiting) | $10K | full | 24-26 |    1,522 ->    1,683 (+11%) | own cash typical 610 -> 644, bad 2,419 -> 2,419 | year 1 1,273 -> 1,098 | red 23.8% -> 24.2% | days 46 | fees/yr 2,354 -> 3,019
+  CMC Direct 100K (waiting) | $10K | 57   | 16-23 |      494 ->      610 (+24%) | own cash typical 1,192 -> 1,192, bad 3,947 -> 3,947 | year 1 223 -> 166 | red 45.2% -> 45.6% | days 48 | fees/yr 2,758 -> 3,171
+  CMC Direct 100K (waiting) | $10K | 57   | 24-26 |      711 ->      766 (+8%) | own cash typical 942 -> 987, bad 3,285 -> 3,285 | year 1 433 -> 411 | red 38.5% -> 38.5% | days 51 | fees/yr 2,337 -> 2,798
+  CMC Direct 100K (waiting) | $10K | half | 16-23 |      421 ->      539 (+28%) | own cash typical 1,251 -> 1,287, bad 4,117 -> 4,117 | year 1 147 -> 117 | red 46.5% -> 46.9% | days 51 | fees/yr 2,747 -> 3,135
+  CMC Direct 100K (waiting) | $10K | half | 24-26 |      591 ->      648 (+10%) | own cash typical 1,043 -> 1,043, bad 3,395 -> 3,395 | year 1 332 -> 312 | red 40.9% -> 40.8% | days 51 | fees/yr 2,341 -> 2,768
+  CMC Direct 100K (waiting) | $10K | bad  | 16-23 |      434 ->      557 (+28%) | own cash typical 1,299 -> 1,317, bad 4,052 -> 4,052 | year 1 106 -> 86 | red 46.9% -> 47.3% | days 49 | fees/yr 2,791 -> 3,183
+  CMC Direct 100K (waiting) | $10K | bad  | 24-26 |      623 ->      674 (+8%) | own cash typical 1,036 -> 1,043, bad 3,440 -> 3,440 | year 1 344 -> 336 | red 40.5% -> 40.6% | days 52 | fees/yr 2,359 -> 2,800
+RESULT CMC Direct 100K (waiting) $10K, once 8 fees ahead: challenge x1.5, funded x1: FAIL: 16-23 year 1; 24-26 profit < +10%; 24-26 own cash; 24-26 year 1
+  CMC Direct 100K (waiting) | $100K | full | 16-23 |   27,826 ->   48,096 (+73%) | own cash typical 1,647 -> 1,647, bad 6,720 -> 6,823 | year 1 26,231 -> 42,824 | red 4.2% -> 4.4% | days 45 | fees/yr 10,218 -> 17,251
+  CMC Direct 100K (waiting) | $100K | full | 24-26 |   31,869 ->   56,220 (+76%) | own cash typical 1,647 -> 1,647, bad 5,490 -> 5,490 | year 1 29,797 -> 50,370 | red 2.6% -> 2.3% | days 46 | fees/yr 8,670 -> 15,443
+  CMC Direct 100K (waiting) | $100K | 57   | 16-23 |   23,781 ->   43,061 (+81%) | own cash typical 1,647 -> 1,647, bad 7,686 -> 7,523 | year 1 21,929 -> 38,302 | red 6.7% -> 7.0% | days 48 | fees/yr 10,156 -> 17,178
+  CMC Direct 100K (waiting) | $100K | 57   | 24-26 |   23,514 ->   46,749 (+99%) | own cash typical 1,647 -> 1,647, bad 6,576 -> 6,300 | year 1 21,710 -> 41,048 | red 6.2% -> 5.2% | days 51 | fees/yr 8,608 -> 15,400
+  CMC Direct 100K (waiting) | $100K | half | 16-23 |   22,969 ->   42,306 (+84%) | own cash typical 1,797 -> 1,790, bad 7,686 -> 7,686 | year 1 20,975 -> 37,289 | red 6.9% -> 7.1% | days 51 | fees/yr 10,119 -> 17,154
+  CMC Direct 100K (waiting) | $100K | half | 24-26 |   22,302 ->   43,526 (+95%) | own cash typical 1,647 -> 1,647, bad 6,588 -> 6,588 | year 1 20,650 -> 37,444 | red 7.0% -> 5.8% | days 51 | fees/yr 8,622 -> 15,518
+  CMC Direct 100K (waiting) | $100K | bad  | 16-23 |   23,371 ->   42,883 (+83%) | own cash typical 2,077 -> 2,123, bad 7,686 -> 7,686 | year 1 21,333 -> 37,663 | red 7.1% -> 6.9% | days 49 | fees/yr 10,277 -> 17,372
+  CMC Direct 100K (waiting) | $100K | bad  | 24-26 |   22,734 ->   45,017 (+98%) | own cash typical 1,647 -> 1,647, bad 6,833 -> 6,600 | year 1 20,618 -> 38,593 | red 7.0% -> 5.9% | days 52 | fees/yr 8,687 -> 15,667
+RESULT CMC Direct 100K (waiting) $100K, once 2 fees ahead: challenge x2, funded x1: PASS
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1, 2016-23, seeds 101-102
+  Audacity Ability One 100K (waiting) | $10K | once 2 fees ahead: challenge x2, funded x2 | +58% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) | $10K | once 4 fees ahead: challenge x2, funded x2 | +57% | 16-23 own cash; 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) | $10K | once 8 fees ahead: challenge x2, funded x2 | +51% | 16-23 own cash; 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) | $10K | once 4 fees ahead: challenge x1.5, funded x1.5 | +46% | 16-23 own cash; 16-23 bad own cash; 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) | $10K | once 2 fees ahead: challenge x1.5, funded x1.5 | +45% | 16-23 own cash; 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) $10K: STOPS
+  Audacity Ability One 100K (waiting) | $100K | once 2 fees ahead: challenge x2, funded x2 | +70% | 16-23 own cash; 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) | $100K | once 4 fees ahead: challenge x2, funded x2 | +67% | 16-23 own cash; 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) | $100K | once 8 fees ahead: challenge x2, funded x2 | +62% | 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) | $100K | once 12 fees ahead: challenge x2, funded x2 | +59% | 16-23 own cash; 16-23 year 1
+  Audacity Ability One 100K (waiting) | $100K | once 2 fees ahead: challenge x1.5, funded x1.5 | +54% | 16-23 year 1; 16-23 red
+  Audacity Ability One 100K (waiting) $100K: STOPS
+STAGE 2, seeds 103-108
