@@ -24,3 +24,6 @@ Test: seeds 1231-1246 (16 instead of 12), stage 2 rules unchanged, WSFunded with
 **Correction before adoption (written before running):** the search used CFDSTATE's looser cap for FXIFY, so its pick has 1.95% challenge risk, above the 1.5% written here. It is only adopted at 1.5% (all else the same), if that passes the stage 2 rules on seeds 1231-1246. Finotive is also run without its last step (1.5% to 1.65% once 8 fees ahead, a file for about +0.1%); if that passes, this simpler version is adopted.
 
 **Correction result:** FXIFY at 1.5% PASS (+49% to +70%); Finotive without the last step PASS (+13% to +19%, mean own cash -10% to -15%). Adopted with FTMO in `firms_rules_20261225.setup(equal=True)` (checked identical to the tested arms) and the files. s2 and s3 repeated identically.
+
+**CMC (found afterwards):** its stage 1a output file was lost in a push during the run, so stages 1b and 2 had left it out. Run again unchanged and taken through the same stages (`b_cmc`, `s2_cmc`).
+**CMC result:** no arm in stage 1b (+12% to +16% profit, but 1.3 points more losing first years, or a first year 2% to 5% lower). Stage 2 not run.

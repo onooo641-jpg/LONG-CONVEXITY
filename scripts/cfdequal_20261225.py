@@ -75,10 +75,10 @@ def a(n):
         print(f"   {p / b[:, 0].mean() - 1:+6.1%} {t}\n   GO|{n}|{d}", flush=True)
 
 
-def b():
+def b(names=ACC):
     many, now = runner()
     SS, go = range(1203, 1211), {}
-    for n in ACC:
+    for n in names:
         for l in open(F.format("a_" + n.split()[0] + n.split()[1])):
             if "GO|" in l:
                 d = l.strip().split("|")[2]
@@ -167,4 +167,4 @@ def fp():
 
 
 if __name__ == "__main__":
-    {"a": lambda: a(MODE[1]), "b": b, "s2": s2, "safer": safer, "s3": lambda: s2("safer", range(1231, 1247)), "fx": lambda: s2("safer", range(1231, 1247), {"FXIFY Pay Later 200K 10K": dict(c=1.)}), "fin": lambda: s2("b", range(1231, 1247), {"Finotive 1-Phase 10K": dict(G=None)}), "fp": fp}[MODE[0]]()
+    {"a": lambda: a(MODE[1]), "b": b, "b_cmc": lambda: b(["CMC Direct 10K"]), "s2_cmc": lambda: s2("b_cmc"), "s2": s2, "safer": safer, "s3": lambda: s2("safer", range(1231, 1247)), "fx": lambda: s2("safer", range(1231, 1247), {"FXIFY Pay Later 200K 10K": dict(c=1.)}), "fin": lambda: s2("b", range(1231, 1247), {"Finotive 1-Phase 10K": dict(G=None)}), "fp": fp}[MODE[0]]()

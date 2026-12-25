@@ -1,0 +1,11 @@
+CMC Direct 10K
+               today  2,945/yr, day  39 (slow 108), own cash  596 / 2,124, mean   788, year 1  2,443, red 13.3%, fees/yr 2,468
+   +15.7%   -1%  3,407/yr, day  39 (slow 107), own cash  596 / 2,086, mean   781, year 1  2,490, red 14.6%, fees/yr 2,987 | ['red'] {"Lc": 0, "Lf": 0, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.0, "z": 9.0, "m": null, "e": null, "G": [4, 1.5], "ask": 1}
+   +15.6%   -1%  3,406/yr, day  39 (slow 107), own cash  596 / 2,086, mean   781, year 1  2,490, red 14.6%, fees/yr 2,987 | ['red'] {"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.0, "z": 0.03, "m": null, "e": 1, "G": [4, 1.5], "ask": 0}
+   +14.2%   -1%  3,363/yr, day  39 (slow 107), own cash  596 / 2,086, mean   777, year 1  2,388, red 13.6%, fees/yr 2,940 | ['year 1'] {"Lc": 0, "Lf": 0, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.0, "z": 9.0, "m": null, "e": null, "G": [8, 1.5], "ask": 1}
+   +14.2%   -1%  3,363/yr, day  39 (slow 107), own cash  596 / 2,086, mean   777, year 1  2,388, red 13.6%, fees/yr 2,940 | ['year 1'] {"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.0, "z": 0.03, "m": null, "e": 1, "G": [8, 1.5], "ask": 0}
+   +12.8%   -3%  3,323/yr, day  39 (slow 107), own cash  596 / 2,082, mean   768, year 1  2,310, red 13.0%, fees/yr 2,855 | ['year 1'] {"Lc": 1, "Lf": 1, "c": 1.0, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.0, "z": 0.03, "m": null, "e": 1, "G": [16, 1.5], "ask": 0}
+   +12.5%   -2%  3,314/yr, day  39 (slow 107), own cash  596 / 2,086, mean   772, year 1  2,310, red 13.2%, fees/yr 2,858 | ['year 1'] {"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.0, "z": 0.03, "m": null, "e": 1, "G": [16, 1.5], "ask": 1}
+   +12.5%   -2%  3,314/yr, day  39 (slow 107), own cash  596 / 2,086, mean   772, year 1  2,310, red 13.2%, fees/yr 2,858 | ['year 1'] {"Lc": 0, "Lf": 0, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.0, "z": 9.0, "m": null, "e": null, "G": [16, 1.5], "ask": 1}
+   +12.6%   -8%  3,316/yr, day  42 (slow 114), own cash  565 / 1,980, mean   722, year 1  2,347, red 13.2%, fees/yr 2,832 | ['days', 'slow case', 'year 1'] {"Lc": 1, "Lf": 1, "c": 1.3, "ms": 1.0, "bl": 1.0, "f": 0.75, "g": 1.0, "z": 0.03, "m": null, "e": 0, "G": [16, 1.5], "ask": 0}
+   no arm
