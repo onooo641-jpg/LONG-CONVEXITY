@@ -81,6 +81,8 @@ class Arm:
     nwait: bool = False
     cf: float = 0.                                                          # CFDAGREE: least cleanness of the opening move on funded accounts
     rf: float = 1.                                                          # x the funded risk (before and after the first payout)
+    cf2: float = 0.                                                         # CFDCLEAN2: least cleanness on funded accounts once a payout has ever been made
+    rf2: float = 1.                                                         # x the funded risk from then on
     on: tuple = ("wait", "proc", "arrive", "daybal", "open", "news", "minpay")
 
 
@@ -123,7 +125,7 @@ def run(path, F, a, edge="66"):
     ph, last, used = 0, len(F.evals), False
     bal = peak = best = 0.
     days = pd = strikes = npay = 0
-    struck, due, start = False, None, -1
+    struck, due, start, ever = False, None, -1, False
 
     def fresh():
         nonlocal bal, peak, best, days, pd, strikes, struck, due, npay
@@ -137,7 +139,8 @@ def run(path, F, a, edge="66"):
         return bal >= max(least, 1e-9) and days >= F.days and pd >= F.pdays and (not F.cons or best <= F.cons * bal)
 
     def pay(t):
-        nonlocal bal, best, days, pd, struck, npay, peak
+        nonlocal bal, best, days, pd, struck, npay, peak, ever
+        ever = True
         w = t if not arrive else N.wd_add(t // DAY, arrive) * DAY + 720
         v = (F.strike[2] if struck else F.split) * (bal - F.buffer * K)
         v -= 15. if K < 5e4 and v < 500 else 0.                             # transfer cost on small payouts (assumption)
@@ -178,7 +181,11 @@ def run(path, F, a, edge="66"):
                 continue
         if funded and a.cf and p["eff"][i] < a.cf:
             continue                                                        # messy opening move: no trade
-        rk = risk[0] if not funded else risk[1] if npay else risk[2]
+        if funded and ever and a.cf2 and p["eff"][i] < a.cf2:
+            continue
+        rk = risk[0] if not funded else risk[1] if npay or ever and a.cf2 else risk[2]
+        if funded and ever:
+            rk *= a.rf2
         q = min(rk * K / S[i], F.lev[funded] * K / PX[i])
         cost = q * frac * PX[i]
         net, mae, mfe = q * PTS[i] - cost, q * MAE[i], q * MFE[i]

@@ -1,6 +1,7 @@
 """CFDCLEAN2 (docs/PREREG_CFDCLEAN2_20261225.md): what else a clean or messy opening allows.
 uv run python -u -m scripts.cfdclean2_20261225 raw"""
 import glob
+import json
 import sys
 
 import numpy as np
@@ -138,6 +139,101 @@ def account():
     print("\n".join(x[2] for x in sorted(rows)))
 
 
+def funding():
+    """amendment 1, part 1: FundingPips $10K settings again, 2016-23"""
+    from dataclasses import replace
+    from itertools import product
+
+    import scripts.cfdagree_20261225 as A
+    N = A.N
+    A.rules()
+    B = replace(A.BASE, **A.VER["A"])
+    G = [replace(B, pause=p, p2=q, m2=m, rf0=r, n1=n) for p, q, m, r, n in product((.02, .03, .04, .05), (.03, .05, .08, .12), (.01, .02, .03), (.011, .014), (2., 4., 8.)) if q >= m and not (r == .014 and n > 2)]
+    SS = (803, 804)
+    r = A.many([(None, a, "66", "16-23", s) for a in [B, *G] for s in SS])
+    al = lambda a: np.concatenate([r[(None, a, "66", "16-23", s)] for s in SS])
+    b = al(B)
+    print("baseline", N.line(b), len(G))
+    rows = []
+    for a in G:
+        w = al(a)
+        g = w[:, 0].mean() / b[:, 0].mean() - 1
+        bad = A.checks(w, b, None, None) + (["days"] if N.med(w[:, 2]) > N.med(b[:, 2]) else []) + (["+5%"] if g < .05 else [])
+        rows.append((len(bad), -g, f"{g:+6.1%} | pause {a.pause:.0%} then {a.p2:.0%}, later requests {a.m2:.0%}, second file {a.rf0:.1%}, third from {a.n1:g} fees | {N.line(w)} | {bad or 'ok'}"))
+    print("\n".join(x[2] for x in sorted(rows)[:14]))
+    print("most profit\n" + "\n".join(x[2] for x in sorted(rows, key=lambda x: x[1])[:8]))
+
+
+def firms(stage):
+    """amendment 1, parts 2 and 3"""
+    from dataclasses import replace
+    from itertools import product
+
+    import scripts.firms_rules_20261225 as R
+    N = R.N
+    R.load()
+    now = R.setup(True)
+    names = [n for n in now if not n.endswith(" 10K")]
+    small = lambda n: n + " 10K" if n + " 10K" in now else n
+    al = lambda r, n, a, e, q, SS: np.concatenate([r[(n, a, e, q, s)] for s in SS])
+
+    def bad(o, b, need, cash=1.):
+        x, y = R.key(o), R.key(b)
+        return [w for w, no in (("profit", x[0] < (1 + need) * y[0]), ("days", x[1] > y[1]), ("own cash", x[2] > y[2] + .5), ("bad-case cash", x[3] > cash * y[3] + .5),
+                                ("year 1", x[4] < y[4] - .01 * abs(y[4])), ("red", x[5] > y[5] + .01)) if no]
+
+    if stage == 1:
+        S1, arms = (821, 822), {}
+        for n in names:
+            F, b = R.FIRMS[n], now[small(n)]
+            top = min(F.daily, F.strike[0] if F.strike else 1) / 1.2
+            if b.cf:
+                G = [replace(b, rf=x, pause=z, rf0=f) for x, z, f in product(sorted({b.rf, 1.75, 2., 2.5}), sorted({b.pause, .03, .05, .08}), sorted({.75 * b.rf0, b.rf0, 1.25 * b.rf0}))]
+                arms[n] = [a for a in G if a != b and F.risk[1] * a.rf * max(1, a.rf0) < top + 1e-9]
+            else:
+                arms[n] = [replace(b, cf2=.5, rf2=x) for x in (1., 1.25, 1.5, 2.) if F.risk[1] * x < top + 1e-9]
+        r = R.many([(small(n), a, "66", "16-23", s) for n in names for a in (now[small(n)], *arms[n]) for s in S1])
+        for n in names:
+            b = al(r, small(n), now[small(n)], "66", "16-23", S1)
+            print(f"{small(n)}\n   today    {R.show(R.key(b))}")
+            rows = []
+            for a in arms[n]:
+                o = al(r, small(n), a, "66", "16-23", S1)
+                f = bad(o, b, .05)
+                rows.append((len(f), -R.key(o)[0], f"   size x{a.rf * a.rf2:<5g} first x{a.rf0:<5g} pause {a.pause:.0%} | {R.show(R.key(o))} | {R.key(o)[0] / R.key(b)[0] - 1:+.0%} | {f or 'ok'}", a))
+            rows.sort(key=lambda x: x[:2])
+            print("\n".join(x[2] for x in rows[:4]))
+            if rows and not rows[0][0]:
+                a = rows[0][3]
+                print("   PICK", n, "|", json.dumps({k: getattr(a, k) for k in ("rf", "rf0", "pause", "cf2", "rf2")}), flush=True)
+        return
+    pick = {x.split("|")[0].split("PICK")[1].strip(): json.loads(x.split("|")[1]) for x in open("docs/jx_runs/cfdclean2_firms1_20261225.txt") if " PICK " in x}
+    pick.pop("WSFunded Ultra")                                              # amendment 2: the firms' own limits per trade
+    pick["Blueberry Flex"]["rf2"] = 1.
+    for n in ("Blueberry Prime", "FXIFY Pay Later 200K", "FundingPips Flex"):
+        pick[n]["rf2"] = 1.5
+    if len(sys.argv) > 2:
+        pick = {n: v for n, v in pick.items() if n in sys.argv[2].split(",")}
+    pick["FTMO Swing"].pop("pause")                                         # 3% is its $10K file only; there it is in use already
+    S2, E = range(831, 837), ("66", "full", "bad")
+    for n, v in pick.items():
+        ms = sorted({n, small(n)})
+        r = R.many([(m, replace(a, end=z), e, q, s) for m in ms for a in (now[m], replace(now[m], **v)) for z in (0, 1) for e in E for q in N.POOLS for s in S2])
+        for m in ms:
+            fail = []
+            for z, t in enumerate(("slow", "quick")):
+                for e in E:
+                    for q in N.POOLS:
+                        b, o = (al(r, m, replace(x, end=z), e, q, S2) for x in (now[m], replace(now[m], **v)))
+                        g = o[:, 0].mean() / b[:, 0].mean() - 1
+                        if e == "66":
+                            print(f"  {t:5s} {q} today {R.show(R.key(b))}\n{'':>12s} new   {R.show(R.key(o))} | {g:+.0%}")
+                            fail += [f"{t} {q} {x}" for x in bad(o, b, 0. if z else .05, 1.02)]
+                        elif g < -.01:
+                            fail.append(f"{t} {q} {e} profit")
+            print(f"RESULT {m} {v}:", "PASS" if not fail else "FAIL: " + "; ".join(fail), flush=True)
+
+
 if __name__ == "__main__":
     SEE = "see" in sys.argv
-    {"raw": raw, "account": account}[sys.argv[1]]()
+    {"raw": raw, "account": account, "funding": funding, "firms1": lambda: firms(1), "firms2": lambda: firms(2)}[sys.argv[1]]()

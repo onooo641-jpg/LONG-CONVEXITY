@@ -37,3 +37,14 @@ Known when: cleanness at 09:36; every breakout on a closed bar, entry at the nex
 3. **Firms where it failed only because the first money came later** (Finotive 1-Phase, Blueberry Prime, Blueberry Flex, FXIFY, CMC; also FundingPips $100K): the filter **only once the first payout has been made, ever**. Until then nothing changes, so the first money cannot come later. Size then x1, x1.25, x1.5, x2. In the bot this is the "after the first payout" settings file.
 Parts 2 and 3: $10K rules, 2016-23, seeds 821-822; the best profit among versions that keep days, own cash (typical, bad case), first year, red (+1 point) and add at least 5%. Part 2 is measured against today's settings.
 **Stage 2:** the winner per firm, seeds 831-836, both sizes, both markets, slow and quick, checks as CFDAGREE amendment 2 (profit +5% at slow in both markets, not lower at quick, days not higher, bad-case cash at most 2% higher, full and bad not below -1%). FundingPips $10K as registered in stage 2 above.
+
+## Results of amendment 1, stage 1 (2016-23)
+- **FundingPips $10K: nothing.** Best of 192 settings +2.5% (needs +5%). The plan stays.
+- **Part 2:** Venus x2 with the first-payout size x0.75 (+16%), FTMO x2 / x0.75 (+5%), AIFO first-payout size x0.94 (+5%), WSFunded x2.5 / x0.75 (+6%). Nothing at BrightFunded, Audacity, Finotive Pro.
+- **Part 3 (filter only after the first payout ever):** passes at every one: Finotive 1-Phase +27 to +56%, Blueberry Prime +12 to +34%, Blueberry Flex +24 to +82%, FXIFY +39 to +80%, CMC +60 to +67%, FundingPips $100K +9 to +30%; days unchanged by construction.
+
+## Amendment 2 (written before stage 2): sizes against the firms' own per-trade rules
+- **Blueberry Flex** closes the account at a 1% open loss: only x1 (0.75%) is allowed. My grid should not have tried more.
+- **WSFunded** allows 2.5% per trade idea: x2.5 is 3.1%, out; the present x1.5 stays. No WSFunded stage 2.
+- **Blueberry Prime, FXIFY, FundingPips $100K:** x1.5 instead of x2. The step to x2 adds little and looks more like the "high-risk" trading these firms warn about.
+Stage 2 therefore: Finotive 1-Phase x1.5, Blueberry Prime x1.5, Blueberry Flex x1, FXIFY x1.5, CMC x1.25 (first size x0.75), FundingPips $100K x1.5 (all after the first payout), Venus x2 / 0.75, FTMO x2 / 0.75, AIFO x1.5 / 0.94.
