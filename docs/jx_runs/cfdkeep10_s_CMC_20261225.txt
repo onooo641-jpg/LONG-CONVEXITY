@@ -1,0 +1,12 @@
+CMC Direct 10K: 234 settings, 5 at least as safe
+   today  2,899/yr, day  39 (slow  98), own cash  558 / 2,150, mean   741, year 1  2,457, red 11.6%, fees/yr 2,489
+    +0.0%  2,899/yr, day  39 (slow  98), own cash  558 / 2,150, mean   741, year 1  2,457, red 11.6%, fees/yr 2,489
+   GO|CMC Direct 10K|{"z": 0.02, "G": null}
+    +0.0%  2,899/yr, day  39 (slow  98), own cash  558 / 2,150, mean   741, year 1  2,457, red 11.6%, fees/yr 2,489
+   GO|CMC Direct 10K|{"z": 0.05, "G": null}
+    -0.0%  2,898/yr, day  39 (slow  98), own cash  558 / 2,150, mean   741, year 1  2,457, red 11.6%, fees/yr 2,490
+   GO|CMC Direct 10K|{"ask": 1, "G": null}
+    -0.0%  2,898/yr, day  39 (slow  98), own cash  558 / 2,150, mean   741, year 1  2,457, red 11.6%, fees/yr 2,490
+   GO|CMC Direct 10K|{"z": 0.02, "G": null, "ask": 1}
+    -0.0%  2,898/yr, day  39 (slow  98), own cash  558 / 2,150, mean   741, year 1  2,457, red 11.6%, fees/yr 2,490
+   GO|CMC Direct 10K|{"z": 0.05, "G": null, "ask": 1}

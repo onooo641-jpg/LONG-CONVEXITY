@@ -27,13 +27,13 @@ def make(a, d):
 
 def runner():
     many, fp = C.runner()
-    now = R.setup()
+    now = R.setup(last=False)
     return many, {n: fp[FP] if n == FP else now[n] for n in (FP, *X.ACC)}
 
 
 def arm(n, a, d):
     d = json.loads(d) if isinstance(d, str) else d
-    if "Lc" in d:
+    if "kp" not in d:
         import scripts.cfdequal_20261225 as Q
         return Q.make(n, a, d)
     return make(a, d) if n == FP else replace(a, kp=tuple(d["kp"]))
@@ -171,5 +171,20 @@ def s2(src="b", SS=range(1311, 1327)):
         print(f"RESULT {n}:", "PASS" if not fail else "FAIL: " + "; ".join(fail), flush=True)
 
 
+def com():
+    """Audacity's $10 a lot, by contract size"""
+    import scripts.cfdequal_20261225 as Q
+    many, now = runner()
+    n, SS = ACC3[0], range(1361, 1367)
+    d = next(l.strip().split("|")[2] for l in open(F.format("sb")) if "PICK|Aud" in l)
+    A = {"before": now[n], "new": Q.make(n, now[n], json.loads(d))}
+    CS = {"no commission": 0., "$20 a point": .5, "$10 a point": 1., "$1 a point": 10.}
+    r = many([(n, replace(a, com=c), 0, "66", q, x) for a in A.values() for c in CS.values() for q in N.POOLS for x in SS])
+    for t, c in CS.items():
+        for q in N.POOLS:
+            for w, a in A.items():
+                print(f"{t:14s} {q} {w:6s} {C.show(r(n, replace(a, com=c), 0, '66', q, SS))}")
+
+
 if __name__ == "__main__":
-    {"f": f, "k": k, "b": b, "s2": s2, "s": lambda: s(MODE[1]), "sb": lambda: b(["s_" + n.split()[0] for n in ACC3], range(1335, 1343)), "ss2": lambda: s2("sb", range(1343, 1359))}[MODE[0]]()
+    {"f": f, "k": k, "b": b, "s2": s2, "com": com, "s": lambda: s(MODE[1]), "sb": lambda: b(["s_" + n.split()[0] for n in ACC3], range(1335, 1343)), "ss2": lambda: s2("sb", range(1343, 1359))}[MODE[0]]()

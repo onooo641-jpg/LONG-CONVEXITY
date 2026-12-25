@@ -1,0 +1,20 @@
+Audacity Ability One 10K {"Lc": 1, "Lf": 1, "c": 1.15, "ms": 1.0, "bl": 1.0, "f": 0.7, "g": 0.8, "z": null, "m": 0.02, "e": null, "G": [8, 1.5], "ask": 1}
+  slow  16-23 today  2,071/yr, day 186 (slow 493), own cash  395 / 1,659, mean   587, year 1  1,267, red 21.7%, fees/yr   714
+             new    3,509/yr, day 135 (slow 354), own cash  395 / 1,580, mean   560, year 1  2,082, red 18.4%, fees/yr 1,174 | profit +69.4%, mean cash -4.5%
+  slow  24-26 today  2,740/yr, day 150 (slow 354), own cash  237 / 1,027, mean   366, year 1  2,222, red 11.0%, fees/yr   513
+             new    4,207/yr, day 120 (slow 275), own cash  237 /   948, mean   354, year 1  2,867, red  8.4%, fees/yr 1,029 | profit +53.5%, mean cash -3.5%
+  quick 16-23 today  2,191/yr, day 182 (slow 484), own cash  474 / 1,702, mean   607, year 1  1,363, red 22.0%, fees/yr   737
+             new    3,985/yr, day 127 (slow 345), own cash  395 / 1,580, mean   561, year 1  2,347, red 17.7%, fees/yr 1,172 | profit +81.9%, mean cash -7.5%
+  quick 24-26 today  2,763/yr, day 144 (slow 347), own cash  316 / 1,027, mean   373, year 1  2,293, red 10.6%, fees/yr   554
+             new    4,286/yr, day 115 (slow 269), own cash  237 / 1,027, mean   365, year 1  2,851, red  9.3%, fees/yr 1,095 | profit +55.1%, mean cash -2.3%
+RESULT Audacity Ability One 10K: PASS
+BrightFunded 10K {"Lc": 1, "Lf": 0, "c": 0.85, "ms": 0.5, "bl": 1.0, "f": 0.8, "g": 0.8, "z": 9.0, "m": null, "e": 0, "G": null, "ask": 0}
+  slow  16-23 today  1,945/yr, day  98 (slow 246), own cash  443 / 1,632, mean   597, year 1  1,304, red 23.5%, fees/yr   963
+             new    1,996/yr, day  94 (slow 234), own cash  384 / 1,533, mean   539, year 1  1,418, red 20.2%, fees/yr   879 | profit +2.6%, mean cash -9.7%
+  slow  24-26 today  2,030/yr, day  99 (slow 239), own cash  384 / 1,344, mean   476, year 1  1,523, red 17.6%, fees/yr   763
+             new    2,207/yr, day  87 (slow 204), own cash  288 / 1,152, mean   416, year 1  1,742, red 14.6%, fees/yr   715 | profit +8.7%, mean cash -12.7%
+  quick 16-23 today  2,104/yr, day  86 (slow 226), own cash  413 / 1,686, mean   598, year 1  1,482, red 21.3%, fees/yr 1,037
+             new    2,057/yr, day  86 (slow 218), own cash  384 / 1,537, mean   558, year 1  1,509, red 21.2%, fees/yr   945 | profit -2.2%, mean cash -6.7%
+  quick 24-26 today  2,218/yr, day  88 (slow 219), own cash  365 / 1,248, mean   463, year 1  1,711, red 15.3%, fees/yr   804
+             new    2,356/yr, day  80 (slow 193), own cash  288 / 1,131, mean   409, year 1  1,976, red 12.9%, fees/yr   760 | profit +6.2%, mean cash -11.6%
+RESULT BrightFunded 10K: FAIL: quick 16-23 full profit -2.7%; quick 16-23 bad profit -2.1%; gain too small (average +3.8%, lowest -2.2%, cash -10.2%)

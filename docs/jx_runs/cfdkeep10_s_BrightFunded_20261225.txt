@@ -1,0 +1,18 @@
+BrightFunded 10K: 242 settings, 9 at least as safe
+   today  1,913/yr, day  95 (slow 254), own cash  480 / 1,632, mean   609, year 1  1,334, red 24.6%, fees/yr   974
+    +3.7%  1,985/yr, day  95 (slow 238), own cash  384 / 1,632, mean   559, year 1  1,341, red 20.6%, fees/yr   889
+   GO|BrightFunded 10K|{"Lc": 1, "Lf": 0, "c": 0.85, "ms": 0.5, "bl": 1.0, "f": 0.8, "g": 0.8, "z": 9.0, "m": null, "e": 0, "G": null, "ask": 0}
+    +3.7%  1,985/yr, day  95 (slow 238), own cash  384 / 1,632, mean   559, year 1  1,341, red 20.6%, fees/yr   889
+   GO|BrightFunded 10K|{"Lc": 1, "Lf": 0, "c": 0.85, "ms": 0.5, "bl": 1.0, "f": 0.8, "g": 0.8, "z": 0.02, "m": null, "e": 0, "G": null, "ask": 0}
+    +3.7%  1,985/yr, day  95 (slow 238), own cash  384 / 1,632, mean   559, year 1  1,341, red 20.6%, fees/yr   889
+   GO|BrightFunded 10K|{"Lc": 1, "Lf": 0, "c": 0.85, "ms": 0.5, "bl": 1.0, "f": 0.8, "g": 0.8, "z": 0.05, "m": null, "e": 0, "G": null, "ask": 0}
+    +2.8%  1,967/yr, day  93 (slow 233), own cash  384 / 1,653, mean   565, year 1  1,351, red 21.6%, fees/yr   933
+   GO|BrightFunded 10K|{"Lc": 1, "Lf": 0, "c": 0.85, "ms": 0.5, "bl": 1.0, "f": 0.8, "g": 0.8, "z": 9.0, "m": null, "e": 0, "G": [4, 1.25], "ask": 1}
+    +2.8%  1,967/yr, day  93 (slow 233), own cash  384 / 1,728, mean   582, year 1  1,339, red 22.5%, fees/yr   942
+   GO|BrightFunded 10K|{"Lc": 1, "Lf": 0, "c": 0.85, "ms": 0.5, "bl": 1.0, "f": 0.8, "g": 1.0, "z": 9.0, "m": null, "e": 0, "G": null, "ask": 1}
+    +2.7%  1,964/yr, day  95 (slow 232), own cash  384 / 1,645, mean   564, year 1  1,376, red 21.8%, fees/yr   899
+   GO|BrightFunded 10K|{"Lc": 1, "Lf": 0, "c": 0.85, "ms": 0.5, "bl": 1.0, "f": 0.9, "g": 0.8, "z": 9.0, "m": null, "e": 0, "G": null, "ask": 1}
+    +2.4%  1,959/yr, day  93 (slow 233), own cash  384 / 1,636, mean   560, year 1  1,352, red 21.6%, fees/yr   898
+   GO|BrightFunded 10K|{"Lc": 1, "Lf": 0, "c": 0.85, "ms": 0.5, "bl": 1.0, "f": 0.8, "g": 0.8, "z": 9.0, "m": null, "e": 0, "G": null, "ask": 1}
+    +2.4%  1,959/yr, day  93 (slow 233), own cash  384 / 1,636, mean   560, year 1  1,352, red 21.6%, fees/yr   898
+   GO|BrightFunded 10K|{"Lc": 1, "Lf": 0, "c": 0.85, "ms": 0.5, "bl": 1.0, "f": 0.8, "g": 0.8, "z": 0.02, "m": null, "e": 0, "G": null, "ask": 1}
