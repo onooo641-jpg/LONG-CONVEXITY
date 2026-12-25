@@ -26,3 +26,14 @@ Checks against the baseline: profit at least +5%, typical days not higher, typic
 Seeds 811-822, both markets, 57% / full / bad stops, slow and quick, checks as in CFDAGREE stage 2 (profit +5% in both markets at slow, not lower at quick; full edge and bad stops not below -1%; days and own cash not higher). A passing raw screen is first turned into account trades with the same 57% haircut. The new part's own raw result must be positive in 2024-26. Then a placebo, bot code and MT5 replay before use.
 
 Known when: cleanness at 09:36; every breakout on a closed bar, entry at the next open; stop-out known when it happens; no choice uses the rest of the day.
+
+## Results of stage 1 (2016-23)
+- **1a:** no new entry passes (best M4, noon after a messy morning, +0.21 but -0.15 on 2010-15). No other stop or target passes: 12 x or no target is better in 2016-19 only. The present trade on clean mornings: +0.383 (2010-15 +0.299).
+- **1b:** size by cleanness fails: at most +2.4%. Smaller trades on messy mornings in the challenge cost 7 to 13 days. The sizes are already close to the 2% daily limit.
+
+## Amendment 1 (written before running): settings that were tuned before the clean rule existed
+1. **FundingPips $10K**, 2016-23, seeds 803-804: pause before the first payout 2/3/4/5%, after it 3/5/8/12%, smallest later request 1/2/3%, second file 1.1 or 1.4%, third file from 2, 4 or 8 fees ahead. Checks as stage 1b.
+2. **Firms where the clean rule is in use** (Venus, WSFunded, BrightFunded, FTMO, AIFO, Audacity, Finotive Pro): x1.5 was the largest size tried and it won, so also funded size x1.75, x2, x2.5 of the old one (never above the daily limit / 1.2 or Finotive's strike / 1.2; size caps stay), with pause as now, 3, 5 or 8%, and first-payout size x0.75, x1, x1.25.
+3. **Firms where it failed only because the first money came later** (Finotive 1-Phase, Blueberry Prime, Blueberry Flex, FXIFY, CMC; also FundingPips $100K): the filter **only once the first payout has been made, ever**. Until then nothing changes, so the first money cannot come later. Size then x1, x1.25, x1.5, x2. In the bot this is the "after the first payout" settings file.
+Parts 2 and 3: $10K rules, 2016-23, seeds 821-822; the best profit among versions that keep days, own cash (typical, bad case), first year, red (+1 point) and add at least 5%. Part 2 is measured against today's settings.
+**Stage 2:** the winner per firm, seeds 831-836, both sizes, both markets, slow and quick, checks as CFDAGREE amendment 2 (profit +5% at slow in both markets, not lower at quick, days not higher, bad-case cash at most 2% higher, full and bad not below -1%). FundingPips $10K as registered in stage 2 above.

@@ -61,6 +61,11 @@ class Arm:
     qg: float = 4.                                                          # only with this many fees ahead
     cc: float = 0.                                                          # CFDAGREE: least cleanness of the opening move in challenges (0 = take every trade)
     cf: float = 0.                                                          # the same on funded accounts
+    # CFDCLEAN2 (docs/PREREG_CFDCLEAN2_20261225.md); the defaults change nothing
+    mc: float = 1.                                                          # challenge size on messy mornings (cleanness under 0.5), x the normal size
+    c2: float = 0.                                                          # funded: from this cleanness the size is x xh, below it x xl (0 = off)
+    xl: float = 1.
+    xh: float = 1.
 
 
 OLD = dict(wait=0, proc=0, arrive=0, daybal=False, open=False, news=0)
@@ -281,6 +286,10 @@ def run(path, a, edge="66"):
         lev = cap if funded else (40 / 3 if three else a.levc)
         if funded and first_chain and t0 <= paid:
             rk, lev = a.rf00, a.lv00
+        if not funded and a.mc != 1 and p["eff"][i] < .5:
+            rk *= a.mc
+        elif funded and a.c2:
+            rk = min(rk * (a.xh if p["eff"][i] >= a.c2 else a.xl), .024 if three else .0165)
         u = math.floor(min(rk * K / S[i], lev * K / PX[i]) / UNIT + 1e-9) * UNIT
         cost = u * frac * PX[i]
         net, mae, mfe = u * PTS[i] - cost, u * MAE[i], u * MFE[i]

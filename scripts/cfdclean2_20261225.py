@@ -1,0 +1,143 @@
+"""CFDCLEAN2 (docs/PREREG_CFDCLEAN2_20261225.md): what else a clean or messy opening allows.
+uv run python -u -m scripts.cfdclean2_20261225 raw"""
+import glob
+import sys
+
+import numpy as np
+import pandas as pd
+
+COST = 1 / 44.
+
+
+def days(mk):
+    """per day: minute, open, high, low, close from 09:30 to 15:55, and the median range of the 20 days before"""
+    from ict import data as D
+    b = D.load("1m", False) if mk == "NQ" else pd.concat([pd.read_parquet(f) for f in sorted(glob.glob(f"data/raw/{mk}_v_0_1m_*.parquet"))]).drop_duplicates("ts").sort_values("ts")
+    b = b[b.ts < "2024-01-01"] if not SEE else b
+    t = b.ts.dt.tz_convert("America/New_York")
+    mn = (t.dt.hour * 60 + t.dt.minute).to_numpy()
+    k = (mn >= 570) & (mn < 955)
+    X, mn, day = b[["open", "high", "low", "close"]].to_numpy(float)[k], mn[k], t.dt.date.to_numpy()[k]
+    cut = np.r_[0, np.flatnonzero(day[1:] != day[:-1]) + 1, len(day)]
+    out, rg = {}, []
+    for a, z in zip(cut[:-1], cut[1:]):
+        if z - a < 200:
+            continue
+        med = np.median(rg[-20:]) if len(rg) >= 20 else np.nan
+        rg.append(X[a:z, 1].max() - X[a:z, 2].min())
+        if mn[a] == 570 and np.isfinite(med):
+            j = int(np.searchsorted(mn[a:z], 576))
+            mv = X[a + j - 1, 3] - X[a, 0]
+            out[day[a]] = dict(m=mn[a:z], X=X[a:z], med=med, j=j, d=np.sign(mv), eff=abs(mv) / max(np.ptp(X[a:a + j, 1:3]), 1e-9))
+    return out
+
+
+def trade(v, j, d, S, k=8.):
+    """enter at the open of bar j; stop first inside a bar -> (result in stops after cost, bar of the exit, stopped)"""
+    O, H, L, C = v["X"].T
+    e = O[j]
+    up, dn = (H[j:] - e, e - L[j:]) if d > 0 else (e - L[j:], H[j:] - e)
+    a = np.argmax(dn >= S) if (dn >= S).any() else 10**6
+    g = np.argmax(up >= k * S) if (up >= k * S).any() else 10**6
+    if a <= g and a < 10**6:
+        return -1 - COST * SC(v, S), j + a, True
+    if g < 10**6:
+        return k - COST * SC(v, S), j + g, False
+    return d * (C[-1] - e) / S - COST * SC(v, S), len(O) - 1, False
+
+
+SC = lambda v, S: .125 * v["med"] / S                                       # the point of cost weighs more on a smaller stop
+
+
+def breakout(v, m0, m1, hi, lo):
+    m, C = v["m"], v["X"][:, 3]
+    k = np.flatnonzero((m >= m0) & (m < m1) & ((C > hi) | (C < lo)))
+    return (int(k[0]) + 1, 1. if C[k[0]] > hi else -1.) if len(k) and k[0] + 1 < len(m) else None
+
+
+def ideas(v, es):
+    """the day's trade of every idea: name -> result in stops"""
+    S, X, m, o = .125 * v["med"], v["X"], v["m"], {}
+    if v["d"] == 0:
+        return o
+    r = trade(v, v["j"], v["d"], S)
+    if v["eff"] >= .5:
+        o["today, clean"] = r[0]
+        if r[2]:
+            C = X[:, 3] * v["d"]
+            k = np.flatnonzero((m > m[r[1]]) & (m < 720) & (C > X[v["j"], 0] * v["d"]))
+            if len(k) and k[0] + 1 < len(m):
+                o["C1 enter again after a stop"] = trade(v, int(k[0]) + 1, v["d"], S)[0]
+        for f in (.08, .1, .125, .15, .2):
+            for t in (5, 8, 12, 99):
+                o[f"C2 stop {f:<5g} target {t}"] = trade(v, v["j"], v["d"], f * v["med"], t)[0]
+        return o
+    o["today, messy"] = r[0]
+    j = int(np.searchsorted(m, 606))
+    b = breakout(v, 606, 720, X[:j, 1].max(), X[:j, 2].min())
+    if b:
+        o["M1 break of 09:30-10:06"] = trade(v, *b, S)[0]
+    j = v["j"]
+    b = breakout(v, 576, 630, X[:j, 1].max(), X[:j, 2].min())
+    if b:
+        o["M2 break of 09:30-09:36"] = trade(v, *b, S)[0]
+    for n, at, need in (("M3 15:00 with the day", 900, 0.), ("M4 12:00 with a clean day", 720, .5)):
+        j = int(np.searchsorted(m, at))
+        if j < len(m):
+            mv = X[j - 1, 3] - X[0, 0]
+            if mv and abs(mv) / np.ptp(np.r_[X[:j, 1].max(), X[:j, 2].min()]) >= need:
+                o[n] = trade(v, j, np.sign(mv), S)[0]
+    if es and es["d"] and es["eff"] >= .5:
+        o["M5 ES when ES is clean"] = trade(es, es["j"], es["d"], .125 * es["med"])[0]
+    return o
+
+
+def raw():
+    nq, es = days("NQ"), days("ES")
+    T = {}
+    for d, v in nq.items():
+        for n, x in ideas(v, es.get(d)).items():
+            T.setdefault(n, []).append((d.year, x))
+    T = {n: np.array(v) for n, v in T.items()}
+    P = [("2016-23", 2016, 2023), ("2016-19", 2016, 2019), ("2020-23", 2020, 2023), ("2010-15", 2010, 2015)] + ([("2024-26", 2024, 2026)] if SEE else [])
+    f = lambda v, a, b: v[(v[:, 0] >= a) & (v[:, 0] <= b), 1]
+    ref = [f(T["C2 stop 0.125 target 8"], a, b).mean() for _, a, b in P]
+    for n, v in sorted(T.items(), key=lambda x: (x[0][:2] == "C2", x[0])):
+        x = [f(v, a, b) for _, a, b in P]
+        t = x[0].mean() / x[0].std() * len(x[0]) ** .5
+        ok = (x[0].mean() >= 1.15 * ref[0] and all(y.mean() > z for y, z in zip(x[1:4], ref[1:4]))) if n[:2] == "C2" else x[0].mean() >= .25 and t >= 2 and all(len(y) and y.mean() > 0 for y in x[1:4])
+        print(f"{n:30s} trades {len(x[0]):5d} | " + " | ".join(f"{p[0]} {y.mean() if len(y) else np.nan:+.3f}" for p, y in zip(P, x)) + f" | t {t:+.1f}{' | ok' if ok else ''}")
+    e = np.array([(d.year, v["eff"], trade(v, v["j"], v["d"], .125 * v["med"])[0]) for d, v in nq.items() if v["d"]])
+    for q, a, b in P[:1] + P[3:]:
+        k = (e[:, 0] >= a) & (e[:, 0] <= b)
+        print(f"{q} by cleanness: " + ", ".join(f"{lo:.1f}-{lo + w:.1f} {e[k & (e[:, 1] >= lo) & (e[:, 1] < lo + w + (lo + w > .99)), 2].mean():+.2f} ({np.sum(k & (e[:, 1] >= lo) & (e[:, 1] < lo + w))})" for lo, w in ((0, .25), (.25, .25), (.5, .1), (.6, .1), (.7, .1), (.8, .1), (.9, .1))))
+
+
+def account():
+    """stage 1b: 2016-23, size by cleanness"""
+    from dataclasses import replace
+    from itertools import product
+
+    import scripts.cfdagree_20261225 as A
+    N = A.N
+    A.rules()
+    B = replace(A.BASE, **A.VER["A"])
+    G = [replace(B, mc=x) for x in (.5, .75)] + [replace(B, c2=c, xl=l, xh=h) for c, l, h in product((.7, .8), (.6, .8, 1.), (1., 1.2, 1.4)) if (l, h) != (1., 1.)]
+    G += [replace(B, mc=.75, c2=.7, xl=l, xh=1.2) for l in (.6, .8)]
+    SS = (801, 802)
+    r = A.many([(None, a, "66", "16-23", s) for a in [B, *G] for s in SS])
+    al = lambda a: np.concatenate([r[(None, a, "66", "16-23", s)] for s in SS])
+    b = al(B)
+    print("baseline", N.line(b))
+    rows = []
+    for a in G:
+        w = al(a)
+        g = w[:, 0].mean() / b[:, 0].mean() - 1
+        bad = A.checks(w, b, None, None) + (["days"] if N.med(w[:, 2]) > N.med(b[:, 2]) else []) + (["+5%"] if g < .05 else [])
+        rows.append((len(bad), -g, f"{g:+6.1%} | messy in challenge x{a.mc:g} | from {a.c2:g}: x{a.xh:g}, below x{a.xl:g} | {N.line(w)} | {bad or 'ok'}"))
+    print("\n".join(x[2] for x in sorted(rows)))
+
+
+if __name__ == "__main__":
+    SEE = "see" in sys.argv
+    {"raw": raw, "account": account}[sys.argv[1]]()
