@@ -17,3 +17,9 @@ FundingPips' Responsible Trading Policy warns against "full margin". The present
 - **Safer cap (information, a compliance choice):** 1.5% with at most 13.3x (two-thirds of the margin), from day one.
 - **Bigger once ahead (as CFDHOUSE):** 2.0% with at most 13.3x while the pot is at least 2 or 4 fees, today's file below that. Stage 1 picks N; stage 2 and the PASS rule as in part A, single account, files 1-3.
 Data, costs, 57% share: as CFDFRISK.
+
+## Result of the first run, part A: FAIL at stage 1
+Four accounts make 3.2-3.4 times the profit of one (2016-23), but bad-case own cash rises $19 (N = 4) to $110 (N = 0): $543 -> $562 / $586 / $653.
+
+## Addendum A (before running): leave more in the pot
+N = 6, 8 or 12 fees left after each purchase ($462, $616, $924). Fresh seeds: stage 1 131, 132; stage 2 133-138. Everything else unchanged. A practical limit is added as information: M = 2, 3, 4, 8.

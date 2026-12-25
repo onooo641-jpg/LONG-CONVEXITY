@@ -1,5 +1,5 @@
 """CFDLADDER (docs/PREREG_CFDLADDER_20261225.md): FundingPips $10K; extra accounts bought by payouts, and challenge size.
-PART=A|B CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdladder_20261225"""
+PART=A|B (ADD=1: Addendum A) CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdladder_20261225"""
 import multiprocessing as mp
 import os
 
@@ -24,7 +24,7 @@ def ladder(tf, P, a, kw, ev, m, need):
         if i not in life:
             for span in (260, len(days)):
                 s = slice(i, i + span)
-                e = sorted(R.SIM0(tf.iloc[s], P, tf.entry_ts.iloc[i].normalize(), hi, te=te.iloc[s], events=True)[4], key=lambda x: x[0])
+                e = sorted(R.SIM0(tf.iloc[s], P, str(days[i])[:10], hi, te=te.iloc[s], events=True)[4], key=lambda x: x[0])
                 f = [k for k, (_, v) in enumerate(e) if v < 0]
                 if len(f) > 1 or i + span >= len(days):
                     break
@@ -90,7 +90,7 @@ def job(j):
             o, d = small(P, lv, rk, extra), G["real"]
             u = lambda r, l: np.floor(np.minimum(r * P["size"] / d.S, l * P["size"] / d.px).to_numpy() / unit + 1e-9) * unit
             if rk == .015:
-                o["cratio"] = u(ch[0], 40 / 3) / np.maximum(u(rk, lv), 1e-9) if ch else 1.
+                o["cratio"] = u(ch[0], 40 / 3) / np.maximum(u(rk, lv), 1e-9) if ch else np.ones(len(d))
             elif b and m > 1:
                 o["r4"] = np.divide(u(BIG, lv), u(rk, lv), out=np.ones(len(d)), where=u(rk, lv) > 0)
             return o
@@ -135,10 +135,12 @@ def failed(g):
 def main():
     X.setup()
     S1, S2, E, part = (121, 122), range(123, 129), ("66", "full", "half", "bad"), os.environ["PART"]
-    base = (False, 1, 0, None)
+    base, ns = (False, 1, 0, None), (0, 2, 4)
+    if os.environ.get("ADD"):                                               # Addendum A
+        S1, S2, ns = (131, 132), range(133, 139), (6, 8, 12)
     with mp.get_context("fork").Pool(4) as p:
         go = lambda js: dict(p.imap_unordered(job, sorted(set(js), key=str)))
-        arms = [(False, 4, n, None) for n in (0, 2, 4)] if part == "A" else [(False, 1, 0, (.02, n)) for n in (2, 4)]
+        arms = [(False, 4, n, None) for n in ns] if part == "A" else [(False, 1, 0, (.02, n)) for n in (2, 4)]
         r = go([("66", Q[0], s, *a) for a in (base, *arms) for s in S1])
         g = lambda a: np.concatenate([r[("66", Q[0], s, *a)] for s in S1])
         for a in arms:
@@ -152,7 +154,7 @@ def main():
         n = best[2]
         if part == "A":
             js = [(best, base, E, "PASS CHECK, files 1-3"), ((True, 4, n, None), (True, 1, 0, None), E, "PASS CHECK, with file 4")]
-            js += [((b, m, n, None), (b, 1, 0, None), ("66",), "information") for b in (False, True) for m in (2, 8)]
+            js += [((b, m, n, None), (b, 1, 0, None), ("66",), "information") for b in (False, True) for m in (2, 3, 8)]
         else:
             js = [(best, base, E, "PASS CHECK"), ((False, 1, 0, (.015, 0)), base, ("66",), "information, 13.3x cap from day one")]
         for a, b, es, name in js:
