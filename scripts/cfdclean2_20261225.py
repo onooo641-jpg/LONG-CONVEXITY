@@ -173,7 +173,7 @@ def firms(stage):
     import scripts.firms_rules_20261225 as R
     N = R.N
     R.load()
-    now = R.setup(True)
+    now = R.setup(True, late=False)
     names = [n for n in now if not n.endswith(" 10K")]
     small = lambda n: n + " 10K" if n + " 10K" in now else n
     al = lambda r, n, a, e, q, SS: np.concatenate([r[(n, a, e, q, s)] for s in SS])
@@ -216,11 +216,13 @@ def firms(stage):
     pick["FTMO Swing"].pop("pause")                                         # 3% is its $10K file only; there it is in use already
     if ARGS[0] == "clockfirms":                                             # amendment 3: the filter with a start trade against no filter
         pick = {n: {} for n in R.CLEAN}
+    if ARGS[0] == "late2":                                                  # amendment 4
+        pick = {"Audacity Ability One": dict(cf=0., rf=1., cf2=.5, rf2=1.25), "Finotive 1-Phase Pro": dict(cf=0., rf=1., cf2=.5, rf2=1.)}
     if len(ARGS) > 1:
         pick = {n: v for n, v in pick.items() if n in ARGS[1].split(",")}
     new = lambda m, v: replace(now[m], st=1, **v)
-    old = {m: replace(a, cf=0., rf=1., st=0) if ARGS[0] == "clockfirms" else replace(a, st=1) for m, a in now.items()}
-    S2, E = range(831, 837), ("66", "full", "bad")
+    old = {m: replace(a, cf=0., rf=1., st=0) if ARGS[0] in ("clockfirms", "late2") else replace(a, st=1) for m, a in now.items()}
+    S2, E = range(871, 877) if ARGS[0] == "late2" else range(831, 837), ("66", "full", "bad")
     for n, v in pick.items():
         ms = sorted({n, small(n)})
         r = R.many([(m, replace(a, end=z), e, q, s) for m in ms for a in (old[m], new(m, v)) for z in (0, 1) for e in E for q in N.POOLS for s in S2])
@@ -271,7 +273,7 @@ def placebo():
 
     import scripts.firms_rules_20261225 as R
     p = R.load()
-    now = R.setup(True)
+    now = R.setup(True, late=False)
     SS, real = (841, 842), np.array(p["eff"])
     y = np.array([str(x) >= "2024" for x in p["real"].day])
     A = {n: replace(now[n], cf=0., rf=1., cf2=.5, rf2=x, rf0=f, st=1) for n, x, f in (("Finotive 1-Phase 10K", 1.5, 1.), ("Blueberry Prime 10K", 1.5, 1.), ("FXIFY Pay Later 200K 10K", 1.5, 1.), ("CMC Direct 10K", 1.25, .75), ("FundingPips Flex", 1.5, 1.))}
@@ -295,4 +297,4 @@ def placebo():
 
 if __name__ == "__main__":
     SEE = "see" in ARGS
-    {"raw": raw, "account": account, "funding": funding, "placebo": placebo, "clock": lambda: clock("quick" in ARGS), "firms1": lambda: firms(1), "firms2": lambda: firms(2), "clockfirms": lambda: firms(2)}[ARGS[0]]()
+    {"raw": raw, "account": account, "funding": funding, "placebo": placebo, "clock": lambda: clock("quick" in ARGS), "firms1": lambda: firms(1), "firms2": lambda: firms(2), "clockfirms": lambda: firms(2), "late2": lambda: firms(2)}[ARGS[0]]()

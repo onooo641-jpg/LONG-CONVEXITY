@@ -25,3 +25,84 @@ RESULT WSFunded Ultra {}: PASS
   quick 24-26 today   1,905/yr, day 100, own cash   237 /  1,027, year 1   1,593, red 15.6%
              new     2,759/yr, day  84, own cash   158 /    685, year 1   2,210, red  6.4% | +45%
 RESULT WSFunded Ultra 10K {}: PASS
+  slow  16-23 today  13,750/yr, day 109, own cash 2,955 / 11,543, year 1   9,234, red 23.6%
+             new    24,217/yr, day  98, own cash 2,099 /  8,100, year 1  18,531, red 12.4% | +76%
+  slow  24-26 today  17,399/yr, day 108, own cash 2,099 /  8,920, year 1  12,886, red 18.1%
+             new    24,653/yr, day  93, own cash 1,574 /  6,296, year 1  18,802, red  8.9% | +42%
+  quick 16-23 today  15,417/yr, day  95, own cash 2,841 / 10,878, year 1  10,935, red 20.4%
+             new    25,947/yr, day  86, own cash 2,099 /  7,870, year 1  21,667, red 11.2% | +68%
+  quick 24-26 today  18,571/yr, day  99, own cash 2,175 /  8,789, year 1  14,428, red 16.7%
+             new    26,895/yr, day  84, own cash 1,574 /  5,599, year 1  21,421, red  5.8% | +45%
+RESULT BrightFunded {}: PASS
+  slow  16-23 today     822/yr, day 116, own cash   672 /  2,575, year 1     357, red 39.9%
+             new     1,930/yr, day 101, own cash   480 /  1,815, year 1   1,370, red 22.7% | +135%
+  slow  24-26 today   1,270/yr, day 112, own cash   486 /  1,874, year 1     733, red 31.6%
+             new     2,068/yr, day  98, own cash   384 /  1,312, year 1   1,445, red 17.3% | +63%
+  quick 16-23 today     954/yr, day 102, own cash   672 /  2,519, year 1     429, red 38.9%
+             new     2,084/yr, day  91, own cash   397 /  1,679, year 1   1,643, red 20.7% | +118%
+  quick 24-26 today   1,351/yr, day 102, own cash   522 /  1,835, year 1     900, red 30.2%
+             new     2,269/yr, day  87, own cash   314 /  1,152, year 1   1,658, red 15.0% | +68%
+RESULT BrightFunded 10K {}: PASS
+  slow  16-23 today   9,154/yr, day 191, own cash 1,782 /  5,940, year 1   4,906, red 31.8%
+             new    14,148/yr, day 178, own cash 1,188 /  5,346, year 1   8,342, red 24.3% | +55%
+  slow  24-26 today  11,944/yr, day 185, own cash 1,188 /  5,346, year 1   7,595, red 25.9%
+             new    17,417/yr, day 163, own cash 1,188 /  4,158, year 1  11,847, red 17.8% | +46%
+  quick 16-23 today   9,584/yr, day 186, own cash 1,782 /  6,534, year 1   5,768, red 31.3%
+             new    14,858/yr, day 175, own cash 1,188 /  5,346, year 1   9,244, red 23.7% | +55%
+  quick 24-26 today  11,330/yr, day 186, own cash 1,188 /  4,752, year 1   6,841, red 26.4%
+             new    17,605/yr, day 168, own cash 1,188 /  4,158, year 1  12,043, red 17.2% | +55%
+RESULT FTMO Swing {}: PASS
+  slow  16-23 today     916/yr, day 156, own cash   294 /  1,176, year 1     562, red 32.3%
+             new     1,501/yr, day 143, own cash   294 /    980, year 1   1,045, red 23.0% | +64%
+  slow  24-26 today   1,229/yr, day 151, own cash   294 /    932, year 1     801, red 23.4%
+             new     1,827/yr, day 137, own cash   196 /    759, year 1   1,315, red 16.6% | +49%
+  quick 16-23 today     953/yr, day 155, own cash   294 /  1,217, year 1     670, red 31.3%
+             new     1,565/yr, day 143, own cash   294 /    980, year 1   1,062, red 21.4% | +64%
+  quick 24-26 today   1,226/yr, day 143, own cash   294 /    980, year 1     885, red 24.9%
+             new     1,906/yr, day 127, own cash   196 /    686, year 1   1,408, red 15.7% | +55%
+RESULT FTMO Swing 10K {}: PASS
+  slow  16-23 today  23,264/yr, day  84, own cash 1,347 /  4,939, year 1  19,484, red  7.9%
+             new    35,154/yr, day  80, own cash 1,347 /  4,041, year 1  29,101, red  3.8% | +51%
+  slow  24-26 today  24,871/yr, day  80, own cash   898 /  3,987, year 1  21,365, red  5.8%
+             new    38,459/yr, day  73, own cash   898 /  3,171, year 1  33,384, red  2.3% | +55%
+  quick 16-23 today  25,360/yr, day  72, own cash 1,347 /  5,043, year 1  21,888, red  7.2%
+             new    38,718/yr, day  72, own cash 1,347 /  4,490, year 1  32,385, red  3.1% | +53%
+  quick 24-26 today  26,745/yr, day  72, own cash   898 /  3,592, year 1  23,253, red  4.4%
+             new    44,491/yr, day  64, own cash   898 /  3,143, year 1  38,298, red  1.8% | +66%
+RESULT AIFO 2-Step {}: PASS
+  slow  16-23 today   1,973/yr, day  84, own cash   237 /    990, year 1   1,569, red 15.7%
+             new     3,188/yr, day  80, own cash   237 /    790, year 1   2,553, red  8.2% | +62%
+  slow  24-26 today   2,178/yr, day  80, own cash   237 /    790, year 1   1,804, red 11.2%
+             new     3,574/yr, day  73, own cash   158 /    632, year 1   3,034, red  5.1% | +64%
+  quick 16-23 today   2,153/yr, day  73, own cash   237 /    965, year 1   1,790, red 14.5%
+             new     3,522/yr, day  72, own cash   237 /    855, year 1   2,840, red  5.9% | +64%
+  quick 24-26 today   2,350/yr, day  72, own cash   237 /    711, year 1   1,981, red  9.1%
+             new     4,162/yr, day  65, own cash   158 /    553, year 1   3,510, red  3.3% | +77%
+RESULT AIFO 2-Step 10K {}: PASS
+  slow  16-23 today  13,382/yr, day 196, own cash 3,843 / 13,725, year 1   8,294, red 24.1%
+             new    19,912/yr, day 197, own cash 2,745 /  9,882, year 1  13,366, red 20.8% | +49%
+  slow  24-26 today  18,066/yr, day 165, own cash 2,745 / 10,980, year 1  15,794, red 16.2%
+             new    27,286/yr, day 169, own cash 1,647 /  6,039, year 1  22,999, red 11.8% | +51%
+  quick 16-23 today  13,435/yr, day 192, own cash 3,843 / 14,823, year 1   8,389, red 22.4%
+             new    21,641/yr, day 184, own cash 2,745 /  9,882, year 1  15,184, red 19.7% | +61%
+  quick 24-26 today  17,349/yr, day 163, own cash 3,294 / 12,078, year 1  14,885, red 16.3%
+             new    27,068/yr, day 163, own cash 2,196 /  6,039, year 1  23,242, red 11.3% | +56%
+RESULT Audacity Ability One {}: FAIL: slow 16-23 days; slow 24-26 days
+  slow  16-23 today   1,076/yr, day 196, own cash   553 /  2,078, year 1     597, red 28.4%
+             new     1,812/yr, day 197, own cash   395 /  1,422, year 1   1,188, red 21.3% | +68%
+  slow  24-26 today   1,564/yr, day 165, own cash   441 /  1,738, year 1   1,287, red 20.3%
+             new     2,593/yr, day 169, own cash   237 /    869, year 1   2,128, red 12.8% | +66%
+  quick 16-23 today   1,072/yr, day 192, own cash   632 /  2,133, year 1     595, red 27.8%
+             new     1,985/yr, day 184, own cash   395 /  1,501, year 1   1,347, red 20.1% | +85%
+  quick 24-26 today   1,481/yr, day 163, own cash   474 /  1,817, year 1   1,168, red 20.6%
+             new     2,564/yr, day 163, own cash   316 /    869, year 1   2,116, red 12.2% | +73%
+RESULT Audacity Ability One 10K {}: FAIL: slow 16-23 days; slow 24-26 days
+  slow  16-23 today  33,045/yr, day  44, own cash 2,742 / 10,054, year 1  29,887, red  5.4%
+             new    37,928/yr, day  45, own cash 1,828 /  7,454, year 1  34,752, red  3.0% | +15%
+  slow  24-26 today  36,273/yr, day  43, own cash 2,742 /  9,140, year 1  32,877, red  4.8%
+             new    42,372/yr, day  43, own cash 1,828 /  6,398, year 1  38,176, red  1.2% | +17%
+  quick 16-23 today  34,688/yr, day  36, own cash 2,742 / 10,054, year 1  30,843, red  4.8%
+             new    38,741/yr, day  37, own cash 1,828 /  7,944, year 1  36,178, red  2.6% | +12%
+  quick 24-26 today  35,563/yr, day  42, own cash 2,742 / 10,054, year 1  33,003, red  4.6%
+             new    42,238/yr, day  39, own cash 1,828 /  6,398, year 1  38,995, red  1.3% | +19%
+RESULT Finotive 1-Phase Pro {}: FAIL: slow 16-23 days; quick 16-23 days

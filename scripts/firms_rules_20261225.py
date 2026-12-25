@@ -365,8 +365,11 @@ def table():
 
 CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO Swing": 1.5, "AIFO 2-Step": 1.5, "Audacity Ability One": 1.25, "Finotive 1-Phase Pro": 1.}                                                                  # CFDAGREE: accounts that pass -> x the funded risk
 
+# CFDCLEAN2: the filter only once a payout has ever been made; -> (x funded risk from then on, x first funded risk)
+LATE = {"Finotive 1-Phase": (1.5, 1.), "Blueberry Prime": (1.5, 1.), "CMC Direct": (1.25, .75), "FundingPips Flex": (1.5, 1.)}
 
-def setup(clean=True):
+
+def setup(clean=True, late=True):
     """adds the $10K accounts and FundingPips $100K; -> the settings in use per account"""
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
@@ -383,6 +386,12 @@ def setup(clean=True):
         from scripts.cfdagree_20261225 import rules
         rules()                                                             # loads the cleanness per day
         now["FTMO Swing 10K"] = replace(now["FTMO Swing"], er=4 / 3, pause=.03)    # as its settings file
+    if clean and late:
+        for n, (x, f) in LATE.items():
+            for m in {n, n + " 10K"} & set(now):
+                now[m] = replace(now[m], cf2=.5, rf2=x, rf0=f)
+        now["FXIFY Pay Later 200K 10K"] = replace(now["FXIFY Pay Later 200K 10K"], cf2=.5, rf2=1.5)
+        now = {n: replace(a, st=1) for n, a in now.items()}
     return now
 
 

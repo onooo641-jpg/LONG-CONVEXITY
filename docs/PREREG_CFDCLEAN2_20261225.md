@@ -56,3 +56,12 @@ FundingPips' page (article 34501697434385): "every 14 calendar days after the fi
 Runs: FundingPips $10K, seeds 711-722 (the ones used for the figures on Jx's page) against the plan before the clean rule, slow and quick, both markets, 57 / full / bad: the same checks as CFDAGREE stage 2. The better of the two that passes is used and all pages are corrected. The same for the other firms with the filter from the first funded day (Venus, WSFunded, BrightFunded, FTMO, AIFO, Audacity, Finotive Pro), against their settings without the filter. Firms with the filter only after the first payout have the same gap on later accounts and get the same treatment.
 
 **Result of amendment 3, FundingPips $10K (seeds 711-722):** with the clock waiting for a trade the clean rule is one day slower than published at slow times (60 / 53 days) and 0 / 3 days at quick times; profit is the same (5,131 / 5,429). It still passes. With the smallest trade on a messy first morning the published figures hold (5,132 / 5,415 a year, 59 / 52 days; quick 5,773 / 5,995, 52 / 46). Used: `InpClockLots` 0.01 in bot v1.33. **MT5 bars:** compiles; in a run where nothing counts as clean the bot trades exactly once, on the first morning, 0.01 lot, same exit as the plain run; the older parts unchanged.
+
+## Results of stage 2 and of amendment 3 at the other firms (seeds 831-836)
+- **Filter after the first payout: PASS** at Finotive 1-Phase (both sizes), Blueberry Prime (both), CMC Direct (both), FXIFY $10K, FundingPips $100K. **FAIL:** FXIFY $200K (red after year 1 more than a point higher in 2016-23), Blueberry Flex (poorer in 2024-26).
+- **Bigger sizes, part 2: all FAIL** (Venus on bad-case cash, FTMO and AIFO on profit).
+- **Clock fixed with the smallest trade, filter from the first day against no filter: PASS** Venus, WSFunded, BrightFunded, FTMO, AIFO. **FAIL on days: Audacity and Finotive Pro.** Their CFDAGREE pass rested partly on the clock mistake.
+- **MT5 run 51773946943:** exactly one trade, first morning, 0.01 lot, same exit; all older parts unchanged, 0 mistakes.
+
+## Amendment 4 (written before running)
+Audacity (x1.25) and Finotive Pro (x1) with the filter only after the first payout ever, seeds 871-876, stage-2 checks against no filter. If one fails, it goes back to its settings without the filter.
