@@ -164,10 +164,15 @@ def s1a(k):
             print(f"   {g[0]:2d} x{g[1]:.4g} {g[2]:.2f}   {C.show(w)} | {m / b[:, 0].mean() - 1:+.1%}\n   GO|{n}|{json.dumps(g)}", flush=True)
 
 
-def s1b():
+def s1b(late=False):
     many, now = D.runner()
     SS, go = range(1023, 1029), {}
-    for h in ("s1a0", "s1a1"):
+    if late:                                                                # amendment 2
+        SS = range(1041, 1049)
+        for n in ("AIFO 2-Step 10K", "CMC Direct 10K", "FTMO Swing 10K", "FXIFY Pay Later 200K 10K"):
+            top = D.CAP[n] / (R.FIRMS[n].risk[1] * now[n].rf * now[n].rf2)
+            go[n] = [replace(now[n], g2=(G, x, 9.)) for G in (16, 24, 32) for x in sorted({1.5, 2., min(top, 2.5)})]
+    for h in () if late else ("s1a0", "s1a1"):
         for l in open(F1.format(h)):
             if "GO|" in l:
                 n, g = l.strip().split("|")[1:]
@@ -185,9 +190,9 @@ def s1b():
         print(f"   PICK|{n}|{json.dumps(max(ok, key=ok.get).g2)}" if ok else "   no arm", flush=True)
 
 
-def s2(SS=range(1029, 1041)):
+def s2(SS=range(1049, 1061)):
     many, now = D.runner()
-    pick = {l.split("|")[1]: replace(now[l.split("|")[1]], g2=tuple(json.loads(l.strip().split("|")[2]))) for l in open(F1.format("s1b")) if "PICK|" in l}
+    pick = {l.split("|")[1]: replace(now[l.split("|")[1]], g2=tuple(json.loads(l.strip().split("|")[2]))) for l in open(F1.format("s1c")) if "PICK|" in l}
     r = many([(n, x, z, e, q, s) for n, c in pick.items() for x in (now[n], c) for z in (0, 1) for e in ("66", "full", "bad") for q in N.POOLS for s in SS])
     for n, c in pick.items():
         fail = []
@@ -204,4 +209,4 @@ def s2(SS=range(1029, 1041)):
 
 
 if __name__ == "__main__":
-    {"s0": s0, "s1a0": lambda: s1a(0), "s1a1": lambda: s1a(1), "s1b": s1b, "s2": s2}[MODE[0]]()
+    {"s0": s0, "s1a0": lambda: s1a(0), "s1a1": lambda: s1a(1), "s1b": s1b, "s1c": lambda: s1b(True), "s2": s2}[MODE[0]]()
