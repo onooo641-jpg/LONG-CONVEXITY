@@ -19,9 +19,9 @@
    done: opens 53, closes 53, balance 100003.01
    journal 234729 bytes
 compile bands -> True
-  Result: 0 errors, 0 warnings, 1389 ms elapsed, cpu='X64 Regular'
-== run bands start 2026-12-25T12:17:09.0872381+00:00
-   end 2026-12-25T12:17:20.3181327+00:00
+  Result: 0 errors, 0 warnings, 1695 ms elapsed, cpu='X64 Regular'
+== run bands start 2026-12-25T12:26:19.9693602+00:00
+   end 2026-12-25T12:26:34.4394637+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
    passed 2023.12.08 23:14
    passed 2024.01.08 23:14
@@ -44,81 +44,81 @@ compile bands -> True
    done: opens 625, closes 625, balance 96338.63
    journal 302246 bytes
 == terminal log (tail)
-  GE	0	12:16:53.998	Terminal	shutdown with 47
-  CL	0	12:16:56.872	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_clock.ini"
-  HM	0	12:16:56.897	Terminal	MetaTrader 5 x64 build 6416 started for MetaQuotes Ltd.
-  HJ	0	12:16:56.897	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 9V74 80-Core, AVX2, 13 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
-  IO	0	12:16:56.897	Terminal	C:\Program Files\MetaTrader 5
-  JL	0	12:16:56.897	Terminal	launched with C:\Program Files\MetaTrader 5\harness_clock.ini
-  QR	0	12:16:56.899	MCP	started on 127.0.0.1:22346
-  PE	0	12:16:57.974	Scripts	script EaHarness_clock (EURUSD,H1) loaded successfully
-  NL	0	12:17:06.688	Scripts	script EaHarness_clock (EURUSD,H1) closes terminal with code 47
-  EG	0	12:17:06.688	Scripts	script EaHarness_clock (EURUSD,H1) removed
-  JN	0	12:17:06.779	Terminal	exit with code 47
-  IJ	0	12:17:07.031	Terminal	stopped with 0
-  IQ	0	12:17:07.138	Terminal	shutdown with 47
-  RQ	0	12:17:10.065	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_bands.ini"
-  LQ	0	12:17:10.090	Terminal	MetaTrader 5 x64 build 6416 started for MetaQuotes Ltd.
-  LN	0	12:17:10.090	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 9V74 80-Core, AVX2, 13 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
-  MS	0	12:17:10.090	Terminal	C:\Program Files\MetaTrader 5
-  LI	0	12:17:10.090	Terminal	launched with C:\Program Files\MetaTrader 5\harness_bands.ini
-  PN	0	12:17:10.091	MCP	started on 127.0.0.1:22346
-  RH	0	12:17:11.180	Scripts	script EaHarness_bands (EURUSD,H1) loaded successfully
-  NQ	0	12:17:19.721	Scripts	script EaHarness_bands (EURUSD,H1) closes terminal with code 49
-  OR	0	12:17:19.721	Scripts	script EaHarness_bands (EURUSD,H1) removed
-  GJ	0	12:17:19.813	Terminal	exit with code 49
-  KN	0	12:17:20.191	Terminal	stopped with 0
-  HM	0	12:17:20.299	Terminal	shutdown with 49
-  0	2026.12.25 12:15:27.098	Compiler	compiled EaHarness_eu.mq5
-  0	2026.12.25 12:15:28.018	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 909 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 12:15:28.026	Compiler	compiled EaHarness_h2.mq5
-  0	2026.12.25 12:15:28.967	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_nwait.mq5 - 0 errors, 0 warnings, 930 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 12:15:28.975	Compiler	compiled EaHarness_nwait.mq5
-  0	2026.12.25 12:15:29.953	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pass.mq5 - 0 errors, 0 warnings, 968 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 12:15:29.961	Compiler	compiled EaHarness_pass.mq5
-  0	2026.12.25 12:15:30.924	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pause.mq5 - 0 errors, 0 warnings, 954 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 12:15:30.934	Compiler	compiled EaHarness_pause.mq5
+  OR	0	12:26:00.706	Terminal	shutdown with 47
+  NQ	0	12:26:04.237	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_clock.ini"
+  QR	0	12:26:04.269	Terminal	MetaTrader 5 x64 build 6416 started for MetaQuotes Ltd.
+  QQ	0	12:26:04.269	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 7763 64-Core, AVX2, 13 / 15 Gb memory, 27 / 149 Gb disk, UAC, admin, GMT+0
+  HM	0	12:26:04.269	Terminal	C:\Program Files\MetaTrader 5
+  OI	0	12:26:04.269	Terminal	launched with C:\Program Files\MetaTrader 5\harness_clock.ini
+  NM	0	12:26:04.270	MCP	started on 127.0.0.1:22346
+  IF	0	12:26:05.643	Scripts	script EaHarness_clock (EURUSD,H1) loaded successfully
+  DR	0	12:26:16.571	Scripts	script EaHarness_clock (EURUSD,H1) closes terminal with code 47
+  CP	0	12:26:16.571	Scripts	script EaHarness_clock (EURUSD,H1) removed
+  HH	0	12:26:16.703	Terminal	exit with code 47
+  EI	0	12:26:17.463	Terminal	stopped with 0
+  PN	0	12:26:17.574	Terminal	shutdown with 47
+  DD	0	12:26:21.119	Startup	successfully initialized from start config "C:\Program Files\MetaTrader 5\harness_bands.ini"
+  DF	0	12:26:21.151	Terminal	MetaTrader 5 x64 build 6416 started for MetaQuotes Ltd.
+  DM	0	12:26:21.151	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 7763 64-Core, AVX2, 13 / 15 Gb memory, 27 / 149 Gb disk, UAC, admin, GMT+0
+  MQ	0	12:26:21.151	Terminal	C:\Program Files\MetaTrader 5
+  DD	0	12:26:21.151	Terminal	launched with C:\Program Files\MetaTrader 5\harness_bands.ini
+  RI	0	12:26:21.152	MCP	started on 127.0.0.1:22346
+  QK	0	12:26:22.538	Scripts	script EaHarness_bands (EURUSD,H1) loaded successfully
+  CG	0	12:26:33.485	Scripts	script EaHarness_bands (EURUSD,H1) closes terminal with code 49
+  RM	0	12:26:33.485	Scripts	script EaHarness_bands (EURUSD,H1) removed
+  JD	0	12:26:33.618	Terminal	exit with code 49
+  DM	0	12:26:34.300	Terminal	stopped with 0
+  JJ	0	12:26:34.416	Terminal	shutdown with 49
+  0	2026.12.25 12:24:09.074	Compiler	compiled EaHarness_eu.mq5
+  0	2026.12.25 12:24:10.176	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 1089 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 12:24:10.184	Compiler	compiled EaHarness_h2.mq5
+  0	2026.12.25 12:24:11.296	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_nwait.mq5 - 0 errors, 0 warnings, 1097 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 12:24:11.304	Compiler	compiled EaHarness_nwait.mq5
+  0	2026.12.25 12:24:12.431	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pass.mq5 - 0 errors, 0 warnings, 1114 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 12:24:12.440	Compiler	compiled EaHarness_pass.mq5
+  0	2026.12.25 12:24:13.521	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pause.mq5 - 0 errors, 0 warnings, 1069 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 12:24:13.531	Compiler	compiled EaHarness_pause.mq5
   
-  0	2026.12.25 12:15:35.941	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_eu.mq5 - 0 errors, 0 warnings, 1373 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 12:24:20.420	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_eu.mq5 - 0 errors, 0 warnings, 1681 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 12:15:49.097	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 1376 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 12:24:37.592	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_h2.mq5 - 0 errors, 0 warnings, 1895 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 12:16:02.262	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pass.mq5 - 0 errors, 0 warnings, 1372 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 12:24:55.545	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pass.mq5 - 0 errors, 0 warnings, 1783 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 12:16:15.453	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pause.mq5 - 0 errors, 0 warnings, 1355 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 12:25:12.478	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_pause.mq5 - 0 errors, 0 warnings, 1693 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 12:16:28.584	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_nwait.mq5 - 0 errors, 0 warnings, 1367 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 12:25:29.343	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_nwait.mq5 - 0 errors, 0 warnings, 1713 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 12:16:42.737	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_clean.mq5 - 0 errors, 0 warnings, 1352 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 12:25:46.204	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_clean.mq5 - 0 errors, 0 warnings, 1722 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 12:16:55.868	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_clock.mq5 - 0 errors, 0 warnings, 1363 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 12:26:03.044	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_clock.mq5 - 0 errors, 0 warnings, 1688 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 12:17:09.049	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_bands.mq5 - 0 errors, 0 warnings, 1389 ms elapsed, cpu='X64 Regular'
-  LN	0	12:17:06.161	EaHarness_clock (EURUSD,H1)	booked 2026.08.18 01:00
-  HQ	0	12:17:06.307	EaHarness_clock (EURUSD,H1)	booked 2026.09.08 01:00
-  EH	0	12:17:06.453	EaHarness_clock (EURUSD,H1)	booked 2026.09.29 01:00
-  FS	0	12:17:06.598	EaHarness_clock (EURUSD,H1)	booked 2026.10.20 01:00
-  KH	0	12:17:06.686	EaHarness_clock (EURUSD,H1)	done: opens 53, closes 53, balance 100003.01
-  QN	0	12:17:12.184	EaHarness_bands (EURUSD,H1)	bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-  RS	0	12:17:12.502	EaHarness_bands (EURUSD,H1)	passed 2023.12.08 23:14
-  HJ	0	12:17:12.684	EaHarness_bands (EURUSD,H1)	passed 2024.01.08 23:14
-  IM	0	12:17:13.991	EaHarness_bands (EURUSD,H1)	passed 2024.07.18 23:14
-  MD	0	12:17:14.271	EaHarness_bands (EURUSD,H1)	passed 2024.08.28 23:14
-  QO	0	12:17:14.329	EaHarness_bands (EURUSD,H1)	passed 2024.09.05 23:14
-  LF	0	12:17:14.767	EaHarness_bands (EURUSD,H1)	passed 2024.11.07 23:14
-  QN	0	12:17:14.865	EaHarness_bands (EURUSD,H1)	passed 2024.11.21 23:14
-  OQ	0	12:17:14.973	EaHarness_bands (EURUSD,H1)	passed 2024.12.06 23:14
-  GH	0	12:17:15.133	EaHarness_bands (EURUSD,H1)	passed 2024.12.27 23:14
-  CS	0	12:17:16.523	EaHarness_bands (EURUSD,H1)	passed 2025.07.22 23:14
-  NJ	0	12:17:16.814	EaHarness_bands (EURUSD,H1)	passed 2025.09.02 23:14
-  MM	0	12:17:16.962	EaHarness_bands (EURUSD,H1)	passed 2025.09.23 23:14
-  KD	0	12:17:17.245	EaHarness_bands (EURUSD,H1)	passed 2025.11.03 23:14
-  FO	0	12:17:17.364	EaHarness_bands (EURUSD,H1)	passed 2025.11.19 23:14
-  QG	0	12:17:17.838	EaHarness_bands (EURUSD,H1)	passed 2026.01.29 23:14
-  PN	0	12:17:17.867	EaHarness_bands (EURUSD,H1)	passed 2026.02.03 23:14
-  HQ	0	12:17:18.576	EaHarness_bands (EURUSD,H1)	passed 2026.05.19 23:14
-  DH	0	12:17:19.457	EaHarness_bands (EURUSD,H1)	passed 2026.09.23 23:14
-  GS	0	12:17:19.719	EaHarness_bands (EURUSD,H1)	done: opens 625, closes 625, balance 96338.63
+  0	2026.12.25 12:26:19.923	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaHarness_bands.mq5 - 0 errors, 0 warnings, 1695 ms elapsed, cpu='X64 Regular'
+  IN	0	12:26:15.898	EaHarness_clock (EURUSD,H1)	booked 2026.08.18 01:00
+  QQ	0	12:26:16.084	EaHarness_clock (EURUSD,H1)	booked 2026.09.08 01:00
+  EH	0	12:26:16.274	EaHarness_clock (EURUSD,H1)	booked 2026.09.29 01:00
+  PS	0	12:26:16.458	EaHarness_clock (EURUSD,H1)	booked 2026.10.20 01:00
+  LH	0	12:26:16.569	EaHarness_clock (EURUSD,H1)	done: opens 53, closes 53, balance 100003.01
+  QN	0	12:26:23.973	EaHarness_bands (EURUSD,H1)	bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
+  ES	0	12:26:24.379	EaHarness_bands (EURUSD,H1)	passed 2023.12.08 23:14
+  JJ	0	12:26:24.618	EaHarness_bands (EURUSD,H1)	passed 2024.01.08 23:14
+  HM	0	12:26:26.273	EaHarness_bands (EURUSD,H1)	passed 2024.07.18 23:14
+  QD	0	12:26:26.627	EaHarness_bands (EURUSD,H1)	passed 2024.08.28 23:14
+  CO	0	12:26:26.702	EaHarness_bands (EURUSD,H1)	passed 2024.09.05 23:14
+  OF	0	12:26:27.256	EaHarness_bands (EURUSD,H1)	passed 2024.11.07 23:14
+  PN	0	12:26:27.390	EaHarness_bands (EURUSD,H1)	passed 2024.11.21 23:14
+  OQ	0	12:26:27.528	EaHarness_bands (EURUSD,H1)	passed 2024.12.06 23:14
+  CH	0	12:26:27.701	EaHarness_bands (EURUSD,H1)	passed 2024.12.27 23:14
+  KS	0	12:26:29.435	EaHarness_bands (EURUSD,H1)	passed 2025.07.22 23:14
+  GJ	0	12:26:29.804	EaHarness_bands (EURUSD,H1)	passed 2025.09.02 23:14
+  DM	0	12:26:30.000	EaHarness_bands (EURUSD,H1)	passed 2025.09.23 23:14
+  ND	0	12:26:30.362	EaHarness_bands (EURUSD,H1)	passed 2025.11.03 23:14
+  FO	0	12:26:30.512	EaHarness_bands (EURUSD,H1)	passed 2025.11.19 23:14
+  OG	0	12:26:31.106	EaHarness_bands (EURUSD,H1)	passed 2026.01.29 23:14
+  HN	0	12:26:31.142	EaHarness_bands (EURUSD,H1)	passed 2026.02.03 23:14
+  PQ	0	12:26:32.042	EaHarness_bands (EURUSD,H1)	passed 2026.05.19 23:14
+  KH	0	12:26:33.151	EaHarness_bands (EURUSD,H1)	passed 2026.09.23 23:14
+  QS	0	12:26:33.483	EaHarness_bands (EURUSD,H1)	done: opens 625, closes 625, balance 96338.63
 
 == comparison
 
@@ -186,5 +186,5 @@ compile bands -> True
   trades 53 in 1096 days (about one per 21 days), lots ['0.01'], first 2023.10.30 (first day of the plain run 2023.10.30), days between trades 15-21, missed 0, exits as in the plain run 53 of 53, mornings skipped 722
 
 == Challenge risk by balance band and cleanness (InpChalClean / InpChalMessy)
-  mornings 775, trades 625, new accounts 18, use of the bands (clean, band): {(False, 0): 132, (False, 1): 124, (False, 2): 114, (False, 3): 41, (True, 0): 115, (True, 1): 130, (True, 2): 87, (True, 3): 32}, mistakes 10 [('2023-11-27', 'balance EA 98,754.94 python 98,754.97'), ('2024-07-17', 'balance EA 106,827.54 python 106,827.56'), ('2024-10-08', 'balance EA 98,923.21 python 98,923.23'), ('2024-10-30', 'balance EA 94,928.43 python 94,928.45'), ('2026-01-05', 'balance EA 103,349.73 python 103,349.70')]
-run 51782792339
+  mornings 775, trades 625, new accounts 18, use of the bands (clean, band): {(False, 0): 132, (False, 1): 124, (False, 2): 114, (False, 3): 41, (True, 0): 115, (True, 1): 130, (True, 2): 87, (True, 3): 32}, balance off by 3-5 cents (journal rounding) 10, mistakes 0 []
+run 51783933937
