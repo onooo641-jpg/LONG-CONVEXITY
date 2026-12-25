@@ -1,0 +1,10 @@
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+commission 0 points | 16-23 |   23,395 ->   42,719 (+83%) | own cash typical 2,196 -> 2,196, bad 7,984 -> 7,686 | year 1 20,689 -> 38,620 | red 7.8% -> 8.2% | days 53 | fees/yr 10,138 -> 17,092
+commission 0 points | 24-26 |   23,842 ->   46,654 (+96%) | own cash typical 1,647 -> 1,647, bad 7,140 -> 7,137 | year 1 19,904 -> 39,057 | red 7.5% -> 7.0% | days 48 | fees/yr 8,599 -> 15,237
+commission 2 points | 16-23 |   20,534 ->   38,051 (+85%) | own cash typical 2,196 -> 2,196, bad 8,789 -> 8,262 | year 1 17,833 -> 34,559 | red 9.5% -> 9.8% | days 52 | fees/yr 10,675 -> 17,869
+commission 2 points | 24-26 |   19,866 ->   38,911 (+96%) | own cash typical 2,143 -> 2,090, bad 7,897 -> 8,243 | year 1 17,201 -> 31,249 | red 9.8% -> 9.8% | days 54 | fees/yr 9,143 -> 16,310
+commission 5 points | 16-23 |   16,072 ->   31,656 (+97%) | own cash typical 2,745 -> 2,745, bad 12,078 -> 11,529 | year 1 13,613 -> 27,240 | red 14.0% -> 13.5% | days 55 | fees/yr 11,702 -> 19,138
+commission 5 points | 24-26 |   13,515 ->   29,668 (+120%) | own cash typical 3,128 -> 2,745, bad 11,851 -> 12,925 | year 1 10,053 -> 23,013 | red 23.0% -> 23.0% | days 65 | fees/yr 10,105 -> 17,267
+commission 8 points | 16-23 |   12,526 ->   25,712 (+105%) | own cash typical 3,294 -> 3,294, bad 15,004 -> 14,344 | year 1 11,027 -> 19,827 | red 19.0% -> 20.5% | days 59 | fees/yr 12,536 -> 19,901
+commission 8 points | 24-26 |    9,725 ->   23,999 (+147%) | own cash typical 3,843 -> 3,422, bad 16,133 -> 16,133 | year 1 6,538 -> 16,127 | red 27.0% -> 27.3% | days 72 | fees/yr 10,962 -> 18,121

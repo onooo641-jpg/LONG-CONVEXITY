@@ -11,7 +11,38 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## Eight $10K accounts instead of one $100K: about 43% to 58% more, less cash (25 Dec, latest)
+## CMC Direct can make about twice as much, same cash (25 Dec, latest, not FundingPips)
+
+**The rule:** trade exactly as now until CMC has paid you more than you paid it, by two fees ($1,098). From then on, run its **challenges** at 2% risk instead of 1%. Funded accounts stay at 1%. If the lead ever drops below $1,098, go back to 1%.
+
+| CMC Direct $100K, $549, at 57% of the edge | Now | New | Change |
+|---|---|---|---|
+| Profit a year, 2016-23 / 2024-26 | $23,780 / $23,510 | **$43,060 / $46,750** | **+81% / +99%** |
+| First year, typical | $21,930 / $21,710 | $38,300 / $41,050 | |
+| Days to first payout, typical | 48 / 51 | 48 / 51 | same |
+| Own cash, typical | $1,647 | $1,647 | same |
+| Own cash, bad case (1 in 20) | $7,690 / $6,580 | $7,520 / $6,300 | slightly lower |
+| Down after year 1 | 6.7% / 6.2% | 7.0% / 5.2% | about the same |
+
+- **Why it works:** a bigger challenge passes or fails faster, so you spend less time waiting and more time on a paid account. The extra failed fees come out of CMC's own payouts.
+- **It passed twice** on different random histories, and the repeat run was identical.
+- **It also helps with commission, the open question there.** CMC used to fail at $5 a lot. With this rule it still makes about $30,000 a year at $5 a lot, and about $24,000 at $8.
+- **CMC's rules allow it:** position limits are the only size rule, there is no maximum payout, and bots on a VPS are allowed, so your PC could stay off.
+- **You can't use it yet.** CMC still needs three things: proof that Malaysia is accepted, the US100 commission, and the bot rebuilt for its platform.
+
+**Other firms with the same idea**
+
+| Account | Profit | Why it is not adopted |
+|---|---|---|
+| FTMO $10K | +21% / +20% | Same cash and same payout time, but the first year is $9 to $42 lower |
+| FTMO $100K | +24% / +23% | Typical cash up $130 in 2024-26 |
+| AIFO $100K (waiting) | +105% / +120% | Bad-case cash up $129 in 2016-23 |
+| AIFO $10K (waiting) | +59% / +68% | Bad-case cash up $1 to $18, slightly more losing first years |
+| Venus $100K (no proof it pays) | +156% / +166% | Bad-case cash up $3 in 2016-23 |
+
+These are near misses. I keep the strict rule, so none of them changes a settings file. Finotive (+12% to +14%, cash up to $105 higher) and BrightFunded also missed. Audacity failed.
+
+## Eight $10K accounts instead of one $100K: about 43% to 58% more, less cash (25 Dec)
 
 **When you grow at FundingPips, buy more $10K accounts, not a $100K.** Same firm, less money, more profit. This needs file 4, so it depends on the strike question below.
 

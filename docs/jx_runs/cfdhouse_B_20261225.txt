@@ -1,0 +1,30 @@
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1, 2016-23, seeds 111-112
+  CMC Direct 100K (waiting) | $10K | once 0 fees ahead: challenge x2, funded x1 | +135% | 16-23 own cash; 16-23 bad own cash
+  CMC Direct 100K (waiting) | $10K | once 0 fees ahead: challenge x1.5, funded x1 | +84% | 16-23 own cash; 16-23 bad own cash
+  CMC Direct 100K (waiting) $10K: STOPS
+  CMC Direct 100K (waiting) | $25K | once 0 fees ahead: challenge x2, funded x1 | +101% | 16-23 bad own cash
+  CMC Direct 100K (waiting) | $25K | once 0 fees ahead: challenge x1.5, funded x1 | +64% | ok
+  CMC Direct 100K (waiting) $25K: once 0 fees ahead: challenge x1.5, funded x1 (+64%) goes on
+  CMC Direct 100K (waiting) | $50K | once 0 fees ahead: challenge x2, funded x1 | +96% | 16-23 bad own cash
+  CMC Direct 100K (waiting) | $50K | once 0 fees ahead: challenge x1.5, funded x1 | +61% | 16-23 bad own cash
+  CMC Direct 100K (waiting) $50K: STOPS
+  CMC Direct 100K (waiting) | $100K | once 0 fees ahead: challenge x2, funded x1 | +94% | 16-23 bad own cash
+  CMC Direct 100K (waiting) | $100K | once 0 fees ahead: challenge x1.5, funded x1 | +60% | 16-23 bad own cash
+  CMC Direct 100K (waiting) $100K: STOPS
+  Audacity Ability One 100K (waiting) | $10K | once 0 fees ahead: challenge x2, funded x1 | +57% | 16-23 bad own cash
+  Audacity Ability One 100K (waiting) | $10K | once 0 fees ahead: challenge x1.5, funded x1 | +48% | 16-23 bad own cash
+  Audacity Ability One 100K (waiting) $10K: STOPS
+  Audacity Ability One 100K (waiting) | $100K | once 0 fees ahead: challenge x2, funded x1 | +55% | 16-23 bad own cash
+  Audacity Ability One 100K (waiting) | $100K | once 0 fees ahead: challenge x1.5, funded x1 | +45% | 16-23 bad own cash
+  Audacity Ability One 100K (waiting) $100K: STOPS
+STAGE 2, seeds 113-118
+  CMC Direct 100K (waiting) | $25K | full | 16-23 |    5,183 ->    7,875 (+52%) | own cash typical 996 -> 996, bad 3,926 -> 4,104 | year 1 4,835 -> 7,606 | red 15.3% -> 8.2% | days 48 | fees/yr 4,589 -> 6,917
+  CMC Direct 100K (waiting) | $25K | full | 24-26 |    6,069 ->    8,275 (+36%) | own cash typical 747 -> 880, bad 2,988 -> 3,438 | year 1 5,175 -> 7,788 | red 11.2% -> 7.4% | days 46 | fees/yr 3,941 -> 6,127
+  CMC Direct 100K (waiting) | $25K | 57   | 16-23 |    4,109 ->    6,647 (+62%) | own cash typical 1,245 -> 1,245, bad 4,463 -> 4,483 | year 1 3,752 -> 6,279 | red 21.4% -> 11.4% | days 53 | fees/yr 4,551 -> 6,913
+  CMC Direct 100K (waiting) | $25K | 57   | 24-26 |    4,067 ->    5,925 (+46%) | own cash typical 996 -> 996, bad 3,847 -> 4,334 | year 1 3,318 -> 5,382 | red 20.5% -> 13.3% | days 48 | fees/yr 3,912 -> 6,264
+  CMC Direct 100K (waiting) | $25K | half | 16-23 |    3,898 ->    6,471 (+66%) | own cash typical 1,245 -> 1,245, bad 4,578 -> 4,662 | year 1 3,551 -> 6,128 | red 22.2% -> 11.9% | days 54 | fees/yr 4,538 -> 6,910
+  CMC Direct 100K (waiting) | $25K | half | 24-26 |    3,741 ->    5,626 (+50%) | own cash typical 1,024 -> 996, bad 4,233 -> 4,533 | year 1 2,819 -> 5,115 | red 22.3% -> 14.4% | days 52 | fees/yr 3,916 -> 6,254
+  CMC Direct 100K (waiting) | $25K | bad  | 16-23 |    4,012 ->    6,602 (+65%) | own cash typical 1,245 -> 1,245, bad 4,615 -> 4,504 | year 1 3,693 -> 6,266 | red 22.5% -> 11.1% | days 53 | fees/yr 4,595 -> 6,975
+  CMC Direct 100K (waiting) | $25K | bad  | 24-26 |    3,829 ->    5,673 (+48%) | own cash typical 1,076 -> 1,044, bad 3,981 -> 4,552 | year 1 3,093 -> 5,162 | red 20.9% -> 14.2% | days 48 | fees/yr 3,969 -> 6,361
+RESULT CMC Direct 100K (waiting) $25K, once 0 fees ahead: challenge x1.5, funded x1: FAIL: 16-23 bad own cash; 24-26 bad own cash

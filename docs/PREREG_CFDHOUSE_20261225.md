@@ -22,3 +22,10 @@ Stage 1 showed gains of 22-150% but own cash above today's at FTMO, BrightFunded
 CFDPLUS tried this at Venus and others, CFDAHEAD2 at the two-step firms; never at CMC Direct and Audacity. It could also speed up the first payout.
 - Challenge x1.5 or x2 from the first day, funded unchanged. Accounts: CMC Direct $10K, $25K, $50K, $100K; Audacity $10K, $100K.
 - Stage 1: seeds 111, 112 (2016-23), stage 2: seeds 113-118. Checks and choice unchanged.
+
+## Results
+- **First run (one-way):** CMC Direct $100K, challenge x2 once 2 fees ahead: **PASS** (+83% / +96%). Venus (+156% / +166%) FAIL by $3 of bad-case cash in 2016-23; AIFO $100K (+46% / +48%) FAIL by $217. Rest stopped at stage 1.
+- **Addendum A (two-way):** CMC Direct $100K, N=2, challenge x2, funded x1: **PASS** ($23,781 -> $43,061, $23,514 -> $46,749), repeated identically. FTMO $10K +21% / +20% FAIL on first-year typical only (-$9 / -$42). FTMO $100K +24% / +23% FAIL on typical cash 2024-26. AIFO $100K +105% / +120% FAIL by $129; AIFO $10K +59% / +68% FAIL by $1-18 and 1.1-1.2 points of red share. BrightFunded, Audacity stopped. CMC $10K FAIL.
+- **Addendum B (from day one):** all FAIL on bad-case cash (CMC $25K x1.5: +62% / +46%).
+- **Commission (information):** CMC $100K with the two-way rule: 0 / 2 / 5 / 8 points a round trip = $42.7K / $38.1K / $31.7K / $25.7K (2016-23), $46.7K / $38.9K / $29.7K / $24.0K (2024-26). One lot assumed $1 a point.
+- Many cells were judged in this family. The CMC effect is large and passed in two separate stage-2 runs; the near misses are not adopted and the bar is not moved.

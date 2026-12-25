@@ -1298,7 +1298,7 @@ REGISTER["CMC Funded Direct 100K (CFD bot)"] = {
     "copy_trading_limits": ("ok", CMC, "Copy trading allowed."),
     "device_ip_vps": ("ok", CMC, "'Running your own Trading Tools on a server or VPS you control is not a breach'; VPN "
                       "to hide the country is."),
-    "stacking_gambling_rolling": ("ok", CMC, "Recovery sequences monitored; the bot uses fixed 1% risk, no martingale."),
+    "stacking_gambling_rolling": ("ok", CMC, "Recovery sequences monitored; no martingale: 1% risk, challenges 2% only while payouts lead fees (CFDHOUSE), back to 1% after losses. Terms 7.4.2: the published position limits are the only size limits enforced."),
 }
 
 

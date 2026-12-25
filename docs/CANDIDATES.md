@@ -622,3 +622,5 @@ Not a separate idea, so not numbered.
 | CFDFRISK | FundingPips funded risk above 1% now the 5x cap is gone | `docs/PREREG_CFDFRISK_20261225.md` | PASS at $10K once $308 ahead (+68% / +67%); $25K FAIL on bad-case cash by $1-4 |
 | CFDAHEAD | Bigger funded trades once four fees ahead, nine accounts at other CFD firms | `docs/PREREG_CFDAHEAD_20261225.md` | PASS at Venus only (+63% / +66%), not counted: no payout proof. Rest FAIL |
 | CFDSPLIT | Several FundingPips $10K instead of one bigger account | `docs/PREREG_CFDSPLIT_20261225.md` | PASS: eight $10K with file 4 for one $100K (+43% / +58%, less cash, faster); conditional on the strike answer. $25K and $50K swaps FAIL on days |
+| CFDAHEAD2 / CFDP2 | Later size-up; separate phase 2 size | `docs/PREREG_CFDAHEAD2_20261225.md` | FAIL everywhere (Finotive +12-14%, BrightFunded +14-16%, both on own cash) |
+| CFDHOUSE | Challenges bigger once the firm has paid you | `docs/PREREG_CFDHOUSE_20261225.md` | PASS at CMC Direct $100K (+81% / +99%), a waiting firm; FTMO, AIFO and Venus near misses |

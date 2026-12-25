@@ -128,6 +128,7 @@ Every CFD row is the average of 200 shuffled histories with today's bot settings
 | CMC Direct 100K | **34,417** | 30,960 | 15,633 | 25,393 | 5,248 | 7,881 | 6.6x | 53 / 132 | 1,647 | 2,767 |
 | Audacity Ability One 100K | **24,062** | 20,953 | 4,115 | 12,753 | 7,686 | 13,176 | 3.1x | 182 / 548 | 3,294 | 14,436 |
 
+- **CMC, 25 Dec:** running its challenges at 2% once it has paid you two fees more than you paid it gives $43,100 / $46,700 a year at 57% of the edge (row shows the old 1% setting). Details on the [dashboard](1_DASHBOARD.md).
 - AIFO and CMC: index commission unknown. These figures assume none; at $5 to $8 a lot they drop below $10K. CMC also needs the bot rebuilt for its own platform.
 - Audacity: assumes no commission. It charges $10 a lot, so it loses money if one US100 lot is $1 per point.
 
