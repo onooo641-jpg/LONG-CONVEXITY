@@ -83,6 +83,22 @@ def test_ftmo10k_phase_sizes():
     assert (a["InpEvalRiskPct"], b["InpEvalRiskPct"], a["InpPassPct"], b["InpPassPct"]) == ("1.3", "1.0", "10.0", "5.0")
 
 
+def test_challenge_risk_by_band():
+    """CFDSTATE: on in the FTMO $10K challenge files only, as tested; never more risk in a lower band; a 20% worse stop stays inside the 5% daily limit."""
+    import json
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    for f in OUT.glob("*.set"):
+        t = read(f)
+        assert (t["InpChalClean"] != "") == (t["InpChalMessy"] != "") == f.name.startswith("ftmo10k_challenge"), f.name
+    pick = next(x for x in (OUT.parents[1] / "docs/jx_runs/cfdstate_s1_20261225.txt").read_text().splitlines() if "PICK|FTMO" in x)
+    for tab, f in zip(json.loads(pick.split("|")[2]), ("ftmo10k_challenge.set", "ftmo10k_challenge_phase2.set")):
+        t = read(OUT / f)
+        got = [float(x) for k in ("InpChalClean", "InpChalMessy") for x in t[k].split("/")]
+        assert [round(x * 100, 6) for x in tab] == got, f
+        assert got[:4] == sorted(got[:4]) and got[4:] == sorted(got[4:]) and 1.2 * max(got) < 5
+        assert (t["InpChalLossPct"], t["InpMaxLev"]) == ("10.0", "6.0")
+
+
 def test_clean_mornings_only():
     """CFDAGREE: the filter is on in the funded files that passed and nowhere else, with the funded risks tested; a 20% worse stop stays inside every daily limit."""
     from scripts.cfd_presets import AFTER, CLEAN

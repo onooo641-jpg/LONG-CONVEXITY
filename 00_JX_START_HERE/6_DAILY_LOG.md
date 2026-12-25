@@ -20,7 +20,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Skip messy mornings on the funded account, a bit more size on clean ones | 25 Dec | +27% / +18% a year, 5 to 8 days faster, bad-case cash not higher | In bot v1.32 and the files |
 | The same rule at Finotive, Blueberry Prime, CMC, Audacity, FXIFY $10K and FundingPips $100K, only after the first payout | 25 Dec | +8% to +66% a year, first payout on the same day | In bot v1.33 and the files |
 | FundingPips: first trade on the day the account opens, payout request on days without a trade, reset price counted | 25 Dec | +3% / +7% a year, 1 to 4 days faster, typical own cash $154 to $145 | Do it by hand, see bot setup v1.34 |
-| FTMO $10K: 1.3% in phase 1 | 25 Dec | +4% to +8% a year, 9 to 18 days faster | In the files |
+| FTMO, AIFO, CMC $10K: challenge size by balance and clean mornings | 25 Dec | Average own cash 13% to 25% lower, +8% to +16% a year, 2 to 15 days faster | FTMO in bot v1.35 and the files |
 | Blueberry Prime: pay the phase 2 reset | 25 Dec | +1% to +4% a year, 2 to 5 days faster, less own cash | Use it if phase 2 fails |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 
@@ -40,8 +40,10 @@ Two figures mean 2016-23 / 2024-26. All gains except the seven rows above the la
 - **Best find of the day: skip messy mornings on the funded account (bot v1.32).** FundingPips $10K goes from $4,080 / $4,600 to $5,140 / $5,420 a year, first money in 59 / 52 days instead of 63 / 58, same own cash. Found on 2016-23, then confirmed on 2024-26 and on 2010-15, which I had not looked at. It also passed at Venus, WSFunded, BrightFunded, FTMO and AIFO.
 - **The same rule at seven more accounts, switched on only after the first payout (bot v1.33):** Finotive 1-Phase and Pro, Blueberry Prime, CMC, Audacity, FXIFY $10K and FundingPips $100K.
 
-- **Less waiting (bot v1.34):** three small things at FundingPips, a bigger phase 1 at FTMO $10K, and Blueberry's phase 2 reset. Tried and not used: trading at the Tokyo, Frankfurt, London and 8:30 openings (all lose), Blueberry's phase 1 reset, AIFO with bigger challenge trades.
+- **Less waiting (bot v1.34):** three small things at FundingPips, and Blueberry's phase 2 reset. Tried and not used: trading at the Tokyo, Frankfurt, London and 8:30 openings (all lose), Blueberry's phase 1 reset, AIFO with bigger challenge trades.
 - **Small correction:** Venus and BrightFunded restart the payout clock at the first trade after each payout. It changes profit by 2% at most.
+
+- **Less own cash (bot v1.35):** the challenge size depends on the balance and on whether the morning is clean. Tried at all eleven $10K accounts; it works at FTMO, AIFO and CMC. At the other eight, less cash cost days or profit.
 
 **Third mistake found and fixed the same day:** FundingPips starts the 14 days at the first trade, but my simulator started them even when the bot skipped the first morning. That made the clean-morning figures one day too fast. The bot now makes one 0.01-lot trade on a messy first morning, which brings the figures back. Audacity and Finotive Pro had passed only because of this mistake, so they now use the rule only after the first payout.
 

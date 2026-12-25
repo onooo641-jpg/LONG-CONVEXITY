@@ -389,7 +389,7 @@ CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO 
 LATE = {"Finotive 1-Phase": (1.5, 1.), "Blueberry Prime": (1.5, 1.), "CMC Direct": (1.25, .75), "FundingPips Flex": (1.5, 1.), "Audacity Ability One": (1.25, 1.), "Finotive 1-Phase Pro": (1., 1.)}
 
 
-def setup(clean=True, late=True, days=True):
+def setup(clean=True, late=True, days=True, state=True):
     """adds the $10K accounts and FundingPips $100K; -> the settings in use per account"""
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
@@ -418,6 +418,10 @@ def setup(clean=True, late=True, days=True):
             now[n] = replace(now[n], rs="2")
         for n in ("Finotive 1-Phase", "Finotive 1-Phase 10K", "Finotive 1-Phase Pro", "FundingPips Flex"):
             now[n] = replace(now[n], ask=True)
+        for l in open("docs/jx_runs/cfdstate_s1_20261225.txt") if state else ():        # CFDSTATE: three of the four picks passed
+            if "PICK|" in l and "Audacity" not in l:
+                n, t = l.strip().split("|")[1:]
+                now[n] = replace(now[n], tab=tuple(map(tuple, json.loads(t))))
     return now
 
 

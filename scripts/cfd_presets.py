@@ -72,7 +72,7 @@ PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": 
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
 PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
 # v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured. 10K: 3% and challenge risk 1.7% since CFDRULES2 (25 Dec)
-# CFDSTATE: challenge risk by balance band (clean, messy), phase 1 and phase 2; written to the file as InpEvalRiskPct too (the highest clean one) so that it reads honestly
+# CFDSTATE: challenge risk by balance band (clean, messy), phase 1 and phase 2; InpEvalRiskPct is then not used
 BANDS = {"ftmo10k": (("2.25/2.25/2.25/2.25", "2/2/2/2.4"), ("2/2/2.25/2.25", "0/0/0/2"))}
 RISKP2 = {"ftmo10k": 1.0}                                   # CFDDAYS: challenge risk in phase 2 where it differs from phase 1
 PAUSE = {"wsfunded": 5.0, "ftmo10k": 3.0, "fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}

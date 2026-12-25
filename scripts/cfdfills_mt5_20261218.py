@@ -420,11 +420,14 @@ def comparebands(ref: str, jc: str, jb: str) -> None:
     band, entry, ex, clean = ev(jb, "band"), ev(jb, "entry"), ev(jb, "exit"), ev(jc, "clean")
     S = pd.read_csv(ref).set_index("date").S
     T = {True: (.6, .8, 1., 1.2), False: (0., .3, .5, .7)}
-    bal, bad, use, size, resets = 1e5, [], {}, 1e5, 0
+    bal, bad, use, size, resets, cents = 1e5, [], {}, 1e5, 0, []
     for d in sorted(band):
         c, r, b = float(band[d][4]), float(band[d][5]), float(band[d][6])
         if abs(b - bal) > .02:                                              # only a lost or a passed account may start again
-            if abs(b - size) < .01 and (bal <= .9 * size + .01 or bal >= 1.1 * size - .01):
+            if abs(b - bal) <= .05:                                         # the journal rounds each profit to the cent: listed apart
+                cents.append(round(b - bal, 2))
+                bal = b
+            elif abs(b - size) < .01 and (bal <= .9 * size + .01 or bal >= 1.1 * size - .01):
                 bal, resets = b, resets + 1
             else:
                 bad.append((d, f"balance EA {b:,.2f} python {bal:,.2f}"))
@@ -446,7 +449,7 @@ def comparebands(ref: str, jc: str, jb: str) -> None:
                 bad.append((d, f"lots EA {entry[d][9]} python {lots:.2f}"))
         if d in ex:
             bal += float(ex[d][6])
-    print(f"  mornings {len(band)}, trades {len(entry)}, new accounts {resets}, use of the bands (clean, band): {dict(sorted(use.items()))}, mistakes {len(bad)} {bad[:5]}")
+    print(f"  mornings {len(band)}, trades {len(entry)}, new accounts {resets}, use of the bands (clean, band): {dict(sorted(use.items()))}, balance off by 3-5 cents (journal rounding) {len(cents)}, mistakes {len(bad)} {bad[:5]}")
 
 
 if __name__ == "__main__":
