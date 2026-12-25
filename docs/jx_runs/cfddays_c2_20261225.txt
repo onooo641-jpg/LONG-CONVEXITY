@@ -1,0 +1,9 @@
+  slow  16-23 today   3,402/yr, day  81, own cash   448 /  1,402, year 1   2,747, red 10.0%
+             2       3,487/yr, day  78, own cash   336 /  1,232, year 1   2,850, red  8.9% | +2.5%
+  slow  24-26 today   3,602/yr, day  84, own cash   336 /  1,232, year 1   3,007, red  6.3%
+             2       3,652/yr, day  79, own cash   336 /  1,040, year 1   3,091, red  5.2% | +1.4%
+  quick 16-23 today   3,448/yr, day  73, own cash   448 /  1,456, year 1   2,819, red  9.3%
+             2       3,584/yr, day  70, own cash   336 /  1,232, year 1   2,948, red  8.2% | +4.0%
+  quick 24-26 today   3,548/yr, day  79, own cash   336 /  1,232, year 1   2,944, red  7.7%
+             2       3,644/yr, day  73, own cash   336 /  1,120, year 1   3,047, red  6.6% | +2.7%
+RESULT Blueberry Prime 10K 2: PASS

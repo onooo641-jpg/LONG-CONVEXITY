@@ -390,16 +390,24 @@ def compareclean(ref: str, jus: str, jp: str) -> None:
 
 
 def compareclock(jus: str, jp: str) -> None:
-    """v1.33: with no morning clean enough the bot trades once, on the first one, with 0.01 lot, and never again."""
-    print("\n== Smallest trade on a messy first morning (InpClockLots 0.01, nothing clean)")
+    """v1.34: nothing is clean enough and a payout is booked every 21 days: one 0.01-lot trade on the first morning and one on the first morning after each booking."""
+    from datetime import date
+    print("\n== Smallest trade on a messy first morning of each payout cycle (InpClockLots 0.01, nothing clean, a payout booked every 21 days)")
     if not Path(jp).exists():
         print("  no journal")
         return
     ev = lambda p, k: [f for f in (x.split(",") for x in Path(p).read_text(encoding="latin-1").splitlines()[1:]) if len(f) > 4 and f[3] == k]
     e, x, sk = ev(jp, "entry"), ev(jp, "exit"), [f for f in ev(jp, "skip") if "messy" in f[4]]
-    first = {f[1][:10]: f[4:6] for f in ev(jus, "exit")}
-    same = bool(x) and x[0][4:6] == first.get(x[0][1][:10])
-    print(f"  trades {len(e)} (must be 1), lots {e[0][9] if e else '-'}, day {e[0][1][:10] if e else '-'} (first day of the plain run {min(first, default='-')}), exit as in the plain run {same}, mornings skipped after it {len(sk)}")
+    plain = {f[1][:10]: f[4:6] for f in ev(jus, "exit")}
+    d = [date(*map(int, f[1][:10].replace(".", "-").split("-"))) for f in e]
+    al = sorted(date(*map(int, k.replace(".", "-").split("-"))) for k in plain)
+    if not d:
+        print("  no trades")
+        return
+    gap = [(b - a).days for a, b in zip(d, d[1:])]
+    late = sum(1 for a, b in zip(d, d[1:]) if any((m - a).days >= 24 and m < b for m in al))       # a trading morning at least 24 days after the last smallest trade was missed
+    same = sum(f[4:6] == plain.get(f[1][:10]) for f in x)
+    print(f"  trades {len(e)} in {(al[-1] - al[0]).days} days (about one per 21 days), lots {sorted(set(f[9] for f in e))}, first {e[0][1][:10]} (first day of the plain run {min(plain)}), days between trades {min(gap, default=0)}-{max(gap, default=0)}, missed {late}, exits as in the plain run {same} of {len(x)}, mornings skipped {len(sk)}")
 
 
 if __name__ == "__main__":

@@ -145,5 +145,29 @@ def fpreset():
                 print(f"{t} {q} {n:26s} {N.line(w)} | {w[:, 0].mean() / b[:, 0].mean() - 1:+.1%} | worse: {test(b, w, 1.)}", flush=True)
 
 
+def strict():
+    """amendment 2: later payout cycles count from the first trade of the cycle"""
+    import scripts.cfdagree_20261225 as A
+    import scripts.firms_rules_20261225 as R
+    N, SS = A.N, range(871, 877)
+    R.load()
+    now = R.setup()
+    lab = {0: "today's figures", 1: "strict clock, bot v1.34", 2: "strict clock, bot v1.33"}
+    ns = [n for n in now if not n.startswith(("FXIFY", "CMC")) and (n.endswith(" 10K") or n + " 10K" not in now or n == "BrightFunded")]
+    r = R.many([(n, replace(now[n], cyc=c), "66", q, s) for n in ns for c in lab for q in N.POOLS for s in SS])
+    for n in ns:
+        for q in N.POOLS:
+            o = {c: np.concatenate([r[(n, replace(now[n], cyc=c), "66", q, s)] for s in SS]) for c in lab}
+            for c in lab:
+                print(f"{n:26s} {q} {lab[c]:24s} {R.show(R.key(o[c]))} | {o[c][:, 0].mean() / o[0][:, 0].mean() - 1:+.1%}", flush=True)
+    A.rules()
+    for t, x in (("slow", {}), ("quick", N.QUICK)):
+        B = replace(A.BASE, st=1, ask=True, now=True, rs=2, **A.VER["A"], **x)
+        r = A.many([(None, a, "66", q, s) for a in (B, replace(B, cyc=True)) for q in N.POOLS for s in SS])
+        for q in N.POOLS:
+            b, w = (np.concatenate([r[(None, a, "66", q, s)] for s in SS]) for a in (B, replace(B, cyc=True)))
+            print(f"FundingPips 10K {t} {q} trade by hand after each payout {N.line(b)}\n{'':>25s} only the bot's trade           {N.line(w)} | {w[:, 0].mean() / b[:, 0].mean() - 1:+.1%}", flush=True)
+
+
 if __name__ == "__main__":
-    {"a": lambda: part_a("quick" in ARGS), "firms": firms, "b": part_b, "c1": lambda: part_c(1), "c2": lambda: part_c(2), "fpreset": fpreset}[ARGS[0]]()
+    {"a": lambda: part_a("quick" in ARGS), "firms": firms, "b": part_b, "c1": lambda: part_c(1), "c2": lambda: part_c(2), "fpreset": fpreset, "strict": strict}[ARGS[0]]()

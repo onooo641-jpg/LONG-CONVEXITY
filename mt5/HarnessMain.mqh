@@ -24,6 +24,9 @@ void H_Log(string s)
 #ifdef H_PAUSE
 int      H_wait = 0;
 #endif
+#ifdef H_CLOCK
+long     H_next = 0;
+#endif
 #ifdef H_PASS
 bool     H_sat = false;
 datetime H_passT = 0;
@@ -64,6 +67,13 @@ void OnStart()
            {
             if(H_balance <= InpAccountSize * 0.88) { H_balance = InpAccountSize; H_Log("lost " + TimeToString(H_bars[i - 1].time)); }
             else if(H_balance >= InpAccountSize * (1 + InpPausePct / 100.0) && ++H_wait >= 4) { H_balance = InpAccountSize; H_wait = 0; H_Log("paid " + TimeToString(H_bars[i - 1].time)); }
+           }
+#endif
+#ifdef H_CLOCK                                            // v1.34 test: a payout is booked every 21 calendar days
+         if(H_bars[i].time / 86400 != H_bars[i - 1].time / 86400 && H_bars[i].time / 86400 >= H_next)
+           {
+            if(H_next > 0) { int n = ArraySize(H_dT); ArrayResize(H_dT, n + 1, 4096); ArrayResize(H_dP, n + 1, 4096); H_dT[n] = -(long)H_bars[i - 1].time; H_dP[n] = 0; H_Log("booked " + TimeToString(H_bars[i].time)); }
+            H_next = H_bars[i].time / 86400 + 21;
            }
 #endif
 #ifdef H_PASS                                             // v1.29 test: new account at a loss, or one day after the pass (the EA must sit that day out)

@@ -1,0 +1,20 @@
+  slow  16-23 today   3,497/yr, day  84, own cash   448 /  1,456, year 1   2,801, red 10.4%
+             2       3,540/yr, day  79, own cash   336 /  1,287, year 1   2,822, red  8.8% | +1.2%
+  Blueberry Prime 10K 2: ok
+  slow  16-23 today   3,497/yr, day  84, own cash   448 /  1,456, year 1   2,801, red 10.4%
+             2f      3,497/yr, day  79, own cash   336 /  1,344, year 1   2,801, red  9.6% | +0.0%
+  Blueberry Prime 10K 2f: ok
+  slow  16-23 today   3,497/yr, day  84, own cash   448 /  1,456, year 1   2,801, red 10.4%
+             12      3,421/yr, day  86, own cash   336 /  1,198, year 1   2,703, red 10.5% | -2.2%
+  Blueberry Prime 10K 12: ['slow 66 16-23 days', 'slow 66 16-23 slow case', 'slow 66 16-23 profit', 'slow 66 16-23 year 1']
+  slow  16-23 today   3,497/yr, day  84, own cash   448 /  1,456, year 1   2,801, red 10.4%
+             12f     3,463/yr, day  86, own cash   336 /  1,254, year 1   2,770, red 10.9% | -1.0%
+  Blueberry Prime 10K 12f: ['slow 66 16-23 days', 'slow 66 16-23 slow case', 'slow 66 16-23 profit', 'slow 66 16-23 year 1']
+CHOICE Blueberry Prime 10K | 2
+  slow  16-23 today     937/yr, day 184, own cash   465 /  1,240, year 1     369, red 38.5%
+             1         892/yr, day 192, own cash   418 /  1,157, year 1     338, red 40.1% | -4.8%
+  Blueberry Flex 10K 1: ['slow 66 16-23 days', 'slow 66 16-23 slow case', 'slow 66 16-23 profit', 'slow 66 16-23 year 1', 'slow 66 16-23 red']
+  slow  16-23 today     937/yr, day 184, own cash   465 /  1,240, year 1     369, red 38.5%
+             1f        916/yr, day 192, own cash   418 /  1,194, year 1     329, red 40.4% | -2.2%
+  Blueberry Flex 10K 1f: ['slow 66 16-23 days', 'slow 66 16-23 slow case', 'slow 66 16-23 profit', 'slow 66 16-23 year 1', 'slow 66 16-23 red']
+CHOICE Blueberry Flex 10K | none

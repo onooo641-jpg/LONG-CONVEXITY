@@ -67,6 +67,7 @@ class Arm:
     xl: float = 1.
     xh: float = 1.
     rs: int = 0                                                             # CFDDAYS C: reset price after a failure (12% / 7% off): 1 = always, 2 = not for an account that is itself a reset
+    cyc: bool = False                                                       # CFDDAYS: later cycles count from the first trade after the payout
     ask: bool = False                                                       # CFDDAYS A1: on a due day without a trade (messy morning) ask for the payout that day
     now: bool = False                                                       # CFDDAYS A2: the clock starts with a smallest trade on the day the account opens
     st: int = 0                                                             # messy first funded morning: 0 = clock runs without a trade (wrong), -1 = clock waits for a trade, 1 = smallest trade
@@ -281,7 +282,7 @@ def run(path, a, edge="66"):
                 req_n += 1
                 done = wd_add(day, a.proc)
                 start_day = done + 1
-                due = (done + 14) * DAY + t0 % DAY
+                due = None if a.cyc else (done + 14) * DAY + t0 % DAY
                 continue
             if bal >= ((a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
                 continue
@@ -291,7 +292,7 @@ def run(path, a, edge="66"):
                 req_n += 1
                 done = wd_add(day, a.proc)
                 start_day = done + 1
-                due = (done + 14) * DAY + t0 % DAY
+                due = None if a.cyc else (done + 14) * DAY + t0 % DAY
                 continue
             if not funded or not a.st or not tiny:
                 continue                                                    # messy opening move: no trade
@@ -365,7 +366,7 @@ def run(path, a, edge="66"):
             req_n += 1
             done = wd_add(day, a.proc)
             start_day = done + 1
-            due = (done + 14) * DAY + t0 % DAY
+            due = None if a.cyc else (done + 14) * DAY + t0 % DAY
     if funded and not a.open:
         while due is not None and due <= hi:
             if bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):

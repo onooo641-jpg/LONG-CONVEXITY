@@ -127,8 +127,10 @@ int    H_HistoryDealsTotal() { return ArraySize(H_dT); }
 ulong  H_HistoryDealGetTicket(int i) { return (ulong)(1000000000 + i); }   // tickets above 1e9 = the stored deals
 long   H_HistoryDealGetInteger(ulong t, ENUM_DEAL_PROPERTY_INTEGER p)
   {
-   if(p == DEAL_MAGIC) return H_magic;
-   if(p == DEAL_TIME && t >= 1000000000) return H_dT[(int)(t - 1000000000)];
+   bool book = t >= 1000000000 && H_dT[(int)(t - 1000000000)] < 0;                 // v1.34 test: a payout booking is stored with a negative time
+   if(p == DEAL_TYPE) return book ? (long)DEAL_TYPE_BALANCE : (long)DEAL_TYPE_BUY;
+   if(p == DEAL_MAGIC) return book ? 0 : H_magic;
+   if(p == DEAL_TIME && t >= 1000000000) return MathAbs(H_dT[(int)(t - 1000000000)]);
    if(p == DEAL_ENTRY) return DEAL_ENTRY_OUT;
    if(p == DEAL_REASON) return H_dealReason;
    return 0;

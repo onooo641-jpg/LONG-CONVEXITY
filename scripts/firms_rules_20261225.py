@@ -40,6 +40,7 @@ class Firm:
     refund: bool = False
     reset: float = 0.                                                       # Blueberry: paid reset of a lost funded account, once
     skip: bool = False
+    cyc: bool = False                                                       # later payout cycles count from the first trade of the cycle (official: Venus, BrightFunded)
     # official rules: (slow, quick)
     wait: tuple = (2, 1)
     pwait: tuple = (1, 0)
@@ -54,11 +55,11 @@ E1 = lambda t, d, m, days=0, pd=0: (t, d, m, days, pd)
 FIRMS = {
     "Finotive 1-Phase": Firm(650, (E1(.10, .04, .075, 0, 3),), .04, .075, .8, (.02, .01), (10, 10), 7, first=0, strike=(.02, 5, .1), arrive=(5, 1), minpay=.01, daybal=True),
     "Finotive 1-Phase Pro": Firm(914, (E1(.10, .04, .08, 0, 3),), .04, .08, .8, (.02, .0125), (10, 10), 7, first=0, strike=(.02, 5, .1), arrive=(5, 1), minpay=.01, daybal=True),
-    "Venus 1-Step": Firm(450, (E1(.08, .06, .15),), .06, .15, .95, (.01, .01), (20, 20), 14, days=5, proc=(2, 1), arrive=(4, 2), minpay=100 / .95 / 1e5),
+    "Venus 1-Step": Firm(450, (E1(.08, .06, .15),), .06, .15, .95, (.01, .01), (20, 20), 14, days=5, proc=(2, 1), arrive=(4, 2), minpay=100 / .95 / 1e5, cyc=True),
     "Blueberry Prime": Firm(812, (E1(.08, .04, .10), E1(.06, .04, .10)), .04, .10, .8, (.02, .0125), (8, 8), 14, pdays=3, reset=1624.),
     "Blueberry Flex": Firm(835, (E1(.12, .03, .12),), .03, .12, .85, (.0075, .0075), (8, 8), 14, reset=1670., skip=True, minpay=.01),
     "WSFunded Ultra": Firm(529, (E1(.10, .05, .10, 4), E1(.05, .05, .10, 4)), .05, .10, .8, (.02, .0125), (8, 8), 10, first=15, days=4, proc=(2, 1), arrive=(2, 1), news="5", daybal=True),
-    "BrightFunded": Firm(524.7, (E1(.08, .04, .08, 0, 3), E1(.05, .04, .08, 0, 3)), .04, .08, .8, (.015, .0125), (8, 8), 14, wait=(3, 1), proc=(1, 0), arrive=(3, 1), news="5"),
+    "BrightFunded": Firm(524.7, (E1(.08, .04, .08, 0, 3), E1(.05, .04, .08, 0, 3)), .04, .08, .8, (.015, .0125), (8, 8), 14, wait=(3, 1), proc=(1, 0), arrive=(3, 1), news="5", cyc=True),
     "FXIFY Pay Later 200K": Firm(5, (E1(.05, .04, .08),), .04, .08, .9, (.015, .005), (4, 4), 0, first=0, size=2e5, trail=True, qdays=7, buffer=.02, thr=.005, act=1029., wait=(3, 1), proc=(3, 1), news="2",
                                 minpay=.00025, daybal=True),
     "FTMO Swing": Firm(594, (E1(.10, .05, .10, 4), E1(.05, .05, .10, 4)), .05, .10, .8, (.0075, .0075), (6, 6), 14, refund=True, pwait=(2, 1), proc=(2, 1), arrive=(4, 2), minpay=.0005),
@@ -84,6 +85,7 @@ class Arm:
     cf2: float = 0.                                                         # CFDCLEAN2: least cleanness on funded accounts once a payout has ever been made
     ask: bool = False                                                       # CFDDAYS A1: on a due day without a trade (messy morning) ask for the payout that day
     st: int = 0                                                             # messy first funded morning: 0 = clock runs without a trade (wrong), -1 = clock waits, 1 = a trade at 0.1% risk
+    cyc: int = -1                                                           # -1 = as the firm says, 0 / 1 = off / on; 2 = on, smallest trade only on the account's first morning
     rs: str = ""                                                            # CFDDAYS C: Blueberry also resets a failed "1", "12", "2" phase; "f" = only until the first payout ever
     rf2: float = 1.                                                         # x the funded risk from then on
     on: tuple = ("wait", "proc", "arrive", "daybal", "open", "news", "minpay")
@@ -120,6 +122,7 @@ def run(path, F, a, edge="66"):
     wait, pwait, proc, arrive = ((v[e] if k in on else 0) for k, v in (("wait", F.wait), ("wait", F.pwait), ("proc", F.proc), ("arrive", F.arrive)))
     daybal, opn = F.daybal and "daybal" in on, "open" in on
     nz = p["NEW"][F.news] if "news" in on else (p["NEWS"] if F.refund is False or F.pwait == (1, 0) else p["NEW"][""])
+    cyc = F.cyc if a.cyc < 0 else a.cyc > 0
     least = max(a.m, F.minpay if "minpay" in on else 0.) * K
     first = (F.every if F.first < 0 else F.first) if opn or F.first != 0 else F.every
     nw = p["nw"] if a.nwait and F.news in ("5", "2") else {}
@@ -178,7 +181,8 @@ def run(path, F, a, edge="66"):
                     due += F.every * DAY
             tiny = due is None
             if due is None:
-                due = t0 + first * DAY
+                due = t0 + (F.every if npay else first) * DAY
+                tiny = tiny and not (npay and a.cyc == 2)
         if funded and bal - F.buffer * K >= a.pause * K and not ready():
             days += 0                                                       # the bot waits for the date
             if not (opn and not F.qdays and t0 >= due):
@@ -189,8 +193,10 @@ def run(path, F, a, edge="66"):
                 pay(t0)
                 done = N.wd_add(day, proc)
                 start = done + 1 if proc else -1
-                due = (done + F.every) * DAY + t0 % DAY
+                due = None if cyc else (done + F.every) * DAY + t0 % DAY
                 continue
+            if npay and a.cyc == 2 and due == t0 + F.every * DAY:
+                due = None                                                  # no trade: the clock still waits
             if not a.st or not tiny:
                 continue                                                    # messy opening move: no trade
             if a.st < 0:
@@ -264,7 +270,7 @@ def run(path, F, a, edge="66"):
             pay(t1)
             done = N.wd_add(day, proc)
             start = done + 1 if proc else -1
-            due = (done + F.every) * DAY + t0 % DAY
+            due = None if cyc else (done + F.every) * DAY + t0 % DAY
     if ph == last and not opn and not F.qdays:
         while due is not None and due <= hi:
             if ready():
