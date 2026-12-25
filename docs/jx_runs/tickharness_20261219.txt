@@ -1,110 +1,110 @@
 == harness log
-tickharness run 51753743907 2026-12-25T08:22:40.7959212+00:00
+tickharness run 51766058042 2026-12-25T09:59:14.8335358+00:00
 compile EA (live file) -> True
-  Result: 0 errors, 0 warnings, 1548 ms elapsed, cpu='X64 Regular'
+  Result: 0 errors, 0 warnings, 1814 ms elapsed, cpu='X64 Regular'
 compile a1 -> True
-  Result: 0 errors, 0 warnings, 1472 ms elapsed, cpu='X64 Regular'
-== run a1 start 2026-12-25T08:25:12.1228854+00:00
-   end 2026-12-25T08:25:20.3992612+00:00
+  Result: 0 errors, 0 warnings, 1832 ms elapsed, cpu='X64 Regular'
+== run a1 start 2026-12-25T10:01:48.0988369+00:00
+   end 2026-12-25T10:01:58.5849979+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 0), closes 100, left open 0, faults 0, restarts 0, balance 121509.12, 3 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 0), closes 100, left open 0, faults 0, restarts 0, balance 121509.12, 4 s
    journal 35038 bytes
 compile lb60 -> True
-  Result: 0 errors, 0 warnings, 1478 ms elapsed, cpu='X64 Regular'
-== run lb60 start 2026-12-25T08:25:22.4219318+00:00
-   end 2026-12-25T08:25:30.7341091+00:00
+  Result: 0 errors, 0 warnings, 1890 ms elapsed, cpu='X64 Regular'
+== run lb60 start 2026-12-25T10:02:01.1337488+00:00
+   end 2026-12-25T10:02:11.5773710+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 0, balance 123396.79, 4 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 0, balance 123396.79, 5 s
    journal 43742 bytes
 compile lb30c15 -> True
-  Result: 0 errors, 0 warnings, 1476 ms elapsed, cpu='X64 Regular'
-== run lb30c15 start 2026-12-25T08:25:32.7483071+00:00
-   end 2026-12-25T08:25:40.9559811+00:00
+  Result: 0 errors, 0 warnings, 1859 ms elapsed, cpu='X64 Regular'
+== run lb30c15 start 2026-12-25T10:02:14.0944646+00:00
+   end 2026-12-25T10:02:24.5532192+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 78), closes 100, left open 0, faults 0, restarts 0, balance 119439.95, 4 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 78), closes 100, left open 0, faults 0, restarts 0, balance 119439.95, 5 s
    journal 51547 bytes
 compile lb60h2 -> True
-  Result: 0 errors, 0 warnings, 1474 ms elapsed, cpu='X64 Regular'
-== run lb60h2 start 2026-12-25T08:25:42.9646890+00:00
-   end 2026-12-25T08:25:51.2200848+00:00
+  Result: 0 errors, 0 warnings, 1837 ms elapsed, cpu='X64 Regular'
+== run lb60h2 start 2026-12-25T10:02:27.0405637+00:00
+   end 2026-12-25T10:02:37.4763009+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 0, balance 130794.09, 4 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 0, balance 130794.09, 5 s
    journal 55038 bytes
 compile lb60h2f -> True
-  Result: 0 errors, 0 warnings, 1395 ms elapsed, cpu='X64 Regular'
-== run lb60h2f start 2026-12-25T08:25:53.1660877+00:00
-   end 2026-12-25T08:26:01.4050439+00:00
+  Result: 0 errors, 0 warnings, 1762 ms elapsed, cpu='X64 Regular'
+== run lb60h2f start 2026-12-25T10:02:39.8985881+00:00
+   end 2026-12-25T10:02:50.3443392+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 123, restarts 0, balance 129979.80, 4 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 123, restarts 0, balance 129979.80, 5 s
    journal 68721 bytes
 compile lb30c15f -> True
-  Result: 0 errors, 0 warnings, 1396 ms elapsed, cpu='X64 Regular'
-== run lb30c15f start 2026-12-25T08:26:03.3371646+00:00
-   end 2026-12-25T08:26:11.5670876+00:00
+  Result: 0 errors, 0 warnings, 1767 ms elapsed, cpu='X64 Regular'
+== run lb30c15f start 2026-12-25T10:02:52.7579130+00:00
+   end 2026-12-25T10:03:03.1782381+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 80), closes 100, left open 0, faults 92, restarts 0, balance 118151.29, 4 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 80), closes 100, left open 0, faults 92, restarts 0, balance 118151.29, 5 s
    journal 61354 bytes
 compile lb60h2r -> True
-  Result: 0 errors, 0 warnings, 1416 ms elapsed, cpu='X64 Regular'
-== run lb60h2r start 2026-12-25T08:26:13.5083941+00:00
-   end 2026-12-25T08:26:21.7004061+00:00
+  Result: 0 errors, 0 warnings, 1772 ms elapsed, cpu='X64 Regular'
+== run lb60h2r start 2026-12-25T10:03:05.5993143+00:00
+   end 2026-12-25T10:03:16.0330997+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 100, balance 130794.09, 4 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 88), closes 100, left open 0, faults 0, restarts 100, balance 130794.09, 5 s
    journal 75038 bytes
 compile a1p -> True
-  Result: 0 errors, 0 warnings, 1471 ms elapsed, cpu='X64 Regular'
-== run a1p start 2026-12-25T08:26:23.6981053+00:00
-   end 2026-12-25T08:26:30.9233619+00:00
+  Result: 0 errors, 0 warnings, 1855 ms elapsed, cpu='X64 Regular'
+== run a1p start 2026-12-25T10:03:18.5503876+00:00
+   end 2026-12-25T10:03:27.9969806+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 0), closes 100, left open 0, faults 0, restarts 0, balance 121399.83, 3 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 0), closes 100, left open 0, faults 0, restarts 0, balance 121399.83, 4 s
    journal 35038 bytes
 compile lb60p -> True
-  Result: 0 errors, 0 warnings, 1476 ms elapsed, cpu='X64 Regular'
-== run lb60p start 2026-12-25T08:26:32.9149620+00:00
-   end 2026-12-25T08:26:41.1934767+00:00
+  Result: 0 errors, 0 warnings, 1843 ms elapsed, cpu='X64 Regular'
+== run lb60p start 2026-12-25T10:03:30.4878726+00:00
+   end 2026-12-25T10:03:39.9415927+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 89), closes 100, left open 0, faults 0, restarts 0, balance 124122.47, 3 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 89), closes 100, left open 0, faults 0, restarts 0, balance 124122.47, 4 s
    journal 43675 bytes
 compile lb30c15p -> True
-  Result: 0 errors, 0 warnings, 1527 ms elapsed, cpu='X64 Regular'
-== run lb30c15p start 2026-12-25T08:26:43.2466895+00:00
-   end 2026-12-25T08:26:51.4822447+00:00
+  Result: 0 errors, 0 warnings, 1857 ms elapsed, cpu='X64 Regular'
+== run lb30c15p start 2026-12-25T10:03:42.4396752+00:00
+   end 2026-12-25T10:03:52.8709506+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 83), closes 100, left open 0, faults 0, restarts 0, balance 120007.03, 4 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 83), closes 100, left open 0, faults 0, restarts 0, balance 120007.03, 5 s
    journal 51243 bytes
 compile lb60h2p -> True
-  Result: 0 errors, 0 warnings, 1466 ms elapsed, cpu='X64 Regular'
-== run lb60h2p start 2026-12-25T08:26:53.4920302+00:00
-   end 2026-12-25T08:27:01.7406189+00:00
+  Result: 0 errors, 0 warnings, 1848 ms elapsed, cpu='X64 Regular'
+== run lb60h2p start 2026-12-25T10:03:55.3874314+00:00
+   end 2026-12-25T10:04:05.7978865+00:00
    bars 1037856 2023.10.02 03:00 .. 2026.10.30 23:14
-   done: days 100, ticks 13006933, opens 100 (limit fills 89), closes 100, left open 0, faults 0, restarts 0, balance 130941.55, 4 s
+   done: days 100, ticks 13006933, opens 100 (limit fills 89), closes 100, left open 0, faults 0, restarts 0, balance 130941.55, 5 s
    journal 54969 bytes
 == terminal log (tail)
-  0	2026.12.25 08:25:25.988	Compiler	compiled EaTick_lb60h2f.mq5
-  0	2026.12.25 08:25:26.926	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2p.mq5 - 0 errors, 0 warnings, 928 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 08:25:26.931	Compiler	compiled EaTick_lb60h2p.mq5
-  0	2026.12.25 08:25:27.958	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2r.mq5 - 0 errors, 0 warnings, 1015 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 08:25:27.963	Compiler	compiled EaTick_lb60h2r.mq5
-  0	2026.12.25 08:25:28.910	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60p.mq5 - 0 errors, 0 warnings, 937 ms elapsed without optimizations, cpu='X64 Regular'
-  0	2026.12.25 08:25:28.916	Compiler	compiled EaTick_lb60p.mq5
+  0	2026.12.25 10:02:04.258	Compiler	compiled EaTick_lb60h2f.mq5
+  0	2026.12.25 10:02:05.376	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2p.mq5 - 0 errors, 0 warnings, 1105 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 10:02:05.384	Compiler	compiled EaTick_lb60h2p.mq5
+  0	2026.12.25 10:02:06.549	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2r.mq5 - 0 errors, 0 warnings, 1153 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 10:02:06.557	Compiler	compiled EaTick_lb60h2r.mq5
+  0	2026.12.25 10:02:07.689	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60p.mq5 - 0 errors, 0 warnings, 1119 ms elapsed without optimizations, cpu='X64 Regular'
+  0	2026.12.25 10:02:07.699	Compiler	compiled EaTick_lb60p.mq5
   
-  0	2026.12.25 08:25:32.711	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15.mq5 - 0 errors, 0 warnings, 1476 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 10:02:14.059	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15.mq5 - 0 errors, 0 warnings, 1859 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:25:42.923	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2.mq5 - 0 errors, 0 warnings, 1474 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 10:02:26.998	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2.mq5 - 0 errors, 0 warnings, 1837 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:25:53.120	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2f.mq5 - 0 errors, 0 warnings, 1395 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 10:02:39.856	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2f.mq5 - 0 errors, 0 warnings, 1762 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:26:03.300	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15f.mq5 - 0 errors, 0 warnings, 1396 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 10:02:52.719	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15f.mq5 - 0 errors, 0 warnings, 1767 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:26:13.474	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2r.mq5 - 0 errors, 0 warnings, 1416 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 10:03:05.561	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2r.mq5 - 0 errors, 0 warnings, 1772 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:26:23.663	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_a1p.mq5 - 0 errors, 0 warnings, 1471 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 10:03:18.497	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_a1p.mq5 - 0 errors, 0 warnings, 1855 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:26:32.886	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60p.mq5 - 0 errors, 0 warnings, 1476 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 10:03:30.449	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60p.mq5 - 0 errors, 0 warnings, 1843 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:26:43.210	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15p.mq5 - 0 errors, 0 warnings, 1527 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 10:03:42.401	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb30c15p.mq5 - 0 errors, 0 warnings, 1857 ms elapsed, cpu='X64 Regular'
   
-  0	2026.12.25 08:26:53.449	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2p.mq5 - 0 errors, 0 warnings, 1466 ms elapsed, cpu='X64 Regular'
+  0	2026.12.25 10:03:55.325	Compile	C:\Program Files\MetaTrader 5\MQL5\Scripts\EaTick_lb60h2p.mq5 - 0 errors, 0 warnings, 1848 ms elapsed, cpu='X64 Regular'
 
 == comparison
 == a1 (Python A1, h2=0): days 100, EA trades 100, shared 100
@@ -516,4 +516,4 @@ VERDICT (original criteria, 7 runs): FAIL
     lb60h2   +0.3080 vs +0.3095: -0.0015
   report: limit gain at +1 s, lb60p - a1p: EA +0.0272 R, Python +0.0296 R
 VERDICT (Addendum A): FAIL
-run 51753743907
+run 51766058042
