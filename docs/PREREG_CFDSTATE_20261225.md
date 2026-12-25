@@ -1,0 +1,9 @@
+# CFDSTATE: challenge size by balance and by the cleanness of the morning (25 Dec 2026)
+
+**Question (Jx):** less own cash on the $10K accounts, without less profit or a longer wait for the first payout. Own cash is mainly fees for challenges that fail before the first payout. So far every challenge trade has one fixed risk. New: the risk depends on the balance band and on whether the opening move is clean (cleanness >= 0.5).
+**Search gate:** same firms, access, payer and data; free; day by day replay; not tried (CFDLEVER: funded size by state; CFDCLEAN2: messy size only, one number).
+**Rule:** four balance bands: below -1/3 of the loss limit, up to 0, up to half the target, above. Two risks per band (clean, messy), 0 = no trade. **Never more risk in a lower band than in a higher one** (no size after losses). No risk above the firm's per-trade limits (FundingPips 1.7% because of the size cap, WSFunded 2.5%, Blueberry Flex 0.75%, others at most 2.4% and at most half the daily limit x 1.2).
+Known at the decision: closed balance, the six opening minutes.
+**Finding the numbers:** exact expected fees and trading days until the pass (Markov chain on the balance, 2016-23 trades at 57% edge), minimised over the eight numbers for several prices of a day; 2016-23 only.
+**Stage 1** (2016-23, slow, seeds 921-924, full account simulators, the plan as adopted): per account the arms with days (typical), slow case, profit, year 1, red, typical and 95% own cash not worse than today; of those the lowest mean own cash. Goes on only if mean own cash is at least 5% lower.
+**Stage 2** (seeds 925-936, both markets, slow and quick; 57%, and full / bad stops for profit -1%): PASS = nothing worse as above (typical and 95% own cash, zero tolerance; days not higher; profit not lower), and mean own cash lower in every cell. No follow-up on a failure.
