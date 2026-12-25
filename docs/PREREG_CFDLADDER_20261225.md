@@ -23,3 +23,10 @@ Four accounts make 3.2-3.4 times the profit of one (2016-23), but bad-case own c
 
 ## Addendum A (before running): leave more in the pot
 N = 6, 8 or 12 fees left after each purchase ($462, $616, $924). Fresh seeds: stage 1 131, 132; stage 2 133-138. Everything else unchanged. A practical limit is added as information: M = 2, 3, 4, 8.
+
+## Results
+- **Part B: FAIL.** 2% challenge risk once ahead loses 25% (the $10K's 2% daily limit is hit by one losing trade).
+- **Addendum A, N = 6: FAIL by a hair.** +214% / +224%, days and own cash unchanged, but red after year 1 in 2016-23 6.6% -> 7.8% (limit +1.0 point). Run stopped there (file 4 and other M not run).
+
+## Addendum B (before running, the last one): N = 8, nothing left to choose
+Eight fees ($616) left in the pot after each purchase; it had +0.2 points of red share at stage 1. No stage 1. Fresh seeds 141-146, both versions (files 1-3; with file 4) at M = 4 with all checks; M = 2, 3, 8 information. If it fails, no further version is tried.

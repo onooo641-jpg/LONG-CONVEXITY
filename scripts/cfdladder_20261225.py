@@ -1,5 +1,5 @@
 """CFDLADDER (docs/PREREG_CFDLADDER_20261225.md): FundingPips $10K; extra accounts bought by payouts, and challenge size.
-PART=A|B (ADD=1: Addendum A) CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdladder_20261225"""
+PART=A|B (ADD=1 / B: Addendum A / B) CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdladder_20261225"""
 import multiprocessing as mp
 import os
 
@@ -22,7 +22,7 @@ def ladder(tf, P, a, kw, ev, m, need):
 
     def one(i):                                                             # one account bought on trading day i: its events until it fails, and the day it is gone
         if i not in life:
-            for span in (260, len(days)):
+            for span in (60, 160, 400, len(days)):
                 s = slice(i, i + span)
                 e = sorted(R.SIM0(tf.iloc[s], P, str(days[i])[:10], hi, te=te.iloc[s], events=True)[4], key=lambda x: x[0])
                 f = [k for k, (_, v) in enumerate(e) if v < 0]
@@ -139,17 +139,21 @@ def main():
     if os.environ.get("ADD"):                                               # Addendum A
         S1, S2, ns = (131, 132), range(133, 139), (6, 8, 12)
     with mp.get_context("fork").Pool(4) as p:
+        last = os.environ.get("ADD") == "B"                                 # Addendum B: N = 8 fixed
         go = lambda js: dict(p.imap_unordered(job, sorted(set(js), key=str)))
         arms = [(False, 4, n, None) for n in ns] if part == "A" else [(False, 1, 0, (.02, n)) for n in (2, 4)]
+        if last:
+            S1, S2, arms = (), range(141, 147), []
         r = go([("66", Q[0], s, *a) for a in (base, *arms) for s in S1])
         g = lambda a: np.concatenate([r[("66", Q[0], s, *a)] for s in S1])
         for a in arms:
             print("STAGE 1", a, "|", row(g(a), g(base)), flush=True)
+        ok = [(False, 4, 8, None)]
         c = lambda a: (np.median(g(a)[:, 3]), np.percentile(g(a)[:, 3], 95))
-        ok = [a for a in arms if c(a)[0] <= c(base)[0] and c(a)[1] <= c(base)[1]]
+        ok = ok if last else [a for a in arms if c(a)[0] <= c(base)[0] and c(a)[1] <= c(base)[1]]
         if not ok:
             return print("RESULT: no arm keeps own cash, FAIL")
-        best = max(ok, key=lambda a: g(a)[:, 0].mean())
+        best = ok[0] if last else max(ok, key=lambda a: g(a)[:, 0].mean())
         print("chosen", best, flush=True)
         n = best[2]
         if part == "A":
@@ -157,6 +161,7 @@ def main():
             js += [((b, m, n, None), (b, 1, 0, None), ("66",), "information") for b in (False, True) for m in (2, 3, 8)]
         else:
             js = [(best, base, E, "PASS CHECK"), ((False, 1, 0, (.015, 0)), base, ("66",), "information, 13.3x cap from day one")]
+        js = [x for i, x in enumerate(js) if os.environ.get("ONLY") is None or str(min(i, 2)) in os.environ["ONLY"]]
         for a, b, es, name in js:
             z = go([(e, q, s, *x) for x in (a, b) for e in es for q in Q for s in S2])
             f = lambda e, q: tuple(np.concatenate([z[(e, q, s, *x)] for s in S2]) for x in (a, b))

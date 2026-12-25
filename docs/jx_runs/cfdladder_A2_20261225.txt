@@ -1,0 +1,15 @@
+news rule: 10 of 2990 trades
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1 (False, 4, 6, None) |  2,355 ->   7,454 (+217%) | days 64 -> 64 | own cash 154 -> 154, bad 540 -> 540 | year 1 2,077 -> 3,424, bad 52 -> -13 | red 5.0% -> 5.5% | fees/yr 469 -> 1,529
+STAGE 1 (False, 4, 8, None) |  2,355 ->   7,289 (+210%) | days 64 -> 64 | own cash 154 -> 154, bad 540 -> 540 | year 1 2,077 -> 2,893, bad 52 -> -2 | red 5.0% -> 5.2% | fees/yr 469 -> 1,493
+STAGE 1 (False, 4, 12, None) |  2,355 ->   6,975 (+196%) | days 64 -> 64 | own cash 154 -> 154, bad 540 -> 540 | year 1 2,077 -> 2,058, bad 52 -> -2 | red 5.0% -> 5.2% | fees/yr 469 -> 1,427
+chosen (False, 4, 6, None)
+PASS CHECK, files 1-3 | (False, 4, 6, None) | 57% | 16-23 |  2,343 ->   7,354 (+214%) | days 65 -> 65 | own cash 154 -> 154, bad 616 -> 616 | year 1 2,102 -> 3,441, bad -160 -> -179 | red 6.6% -> 7.8% | fees/yr 481 -> 1,552
+PASS CHECK, files 1-3 | (False, 4, 6, None) | 57% | 24-26 |  2,418 ->   7,836 (+224%) | days 71 -> 71 | own cash 154 -> 154, bad 539 -> 539 | year 1 2,057 -> 3,282, bad -54 -> -77 | red 5.5% -> 5.7% | fees/yr 371 -> 1,204
+PASS CHECK, files 1-3 | (False, 4, 6, None) | full | 16-23 |  2,723 ->   8,881 (+226%) | days 60 -> 60 | own cash 154 -> 154, bad 539 -> 539 | year 1 2,468 -> 4,948, bad 144 -> -26 | red 4.1% -> 5.2% | fees/yr 455 -> 1,525
+PASS CHECK, files 1-3 | (False, 4, 6, None) | full | 24-26 |  3,098 ->  10,582 (+242%) | days 59 -> 59 | own cash 154 -> 154, bad 462 -> 462 | year 1 2,711 -> 6,546, bad 470 -> 290 | red 2.0% -> 2.0% | fees/yr 329 -> 1,129
+PASS CHECK, files 1-3 | (False, 4, 6, None) | half | 16-23 |  2,273 ->   7,072 (+211%) | days 67 -> 67 | own cash 154 -> 154, bad 616 -> 616 | year 1 1,993 -> 2,902, bad -182 -> -205 | red 6.6% -> 7.7% | fees/yr 486 -> 1,559
+PASS CHECK, files 1-3 | (False, 4, 6, None) | half | 24-26 |  2,315 ->   7,415 (+220%) | days 72 -> 72 | own cash 154 -> 154, bad 539 -> 539 | year 1 1,982 -> 2,935, bad -111 -> -111 | red 6.5% -> 6.8% | fees/yr 377 -> 1,213
+PASS CHECK, files 1-3 | (False, 4, 6, None) | bad | 16-23 |  2,286 ->   7,164 (+213%) | days 66 -> 66 | own cash 154 -> 154, bad 693 -> 693 | year 1 2,023 -> 3,120, bad -238 -> -238 | red 7.2% -> 8.6% | fees/yr 517 -> 1,631
+PASS CHECK, files 1-3 | (False, 4, 6, None) | bad | 24-26 |  2,293 ->   7,165 (+213%) | days 71 -> 71 | own cash 223 -> 231, bad 693 -> 693 | year 1 1,941 -> 2,517, bad -130 -> -161 | red 6.5% -> 7.0% | fees/yr 448 -> 1,418
+RESULT (False, 4, 6, None): FAIL: 16-23 red
