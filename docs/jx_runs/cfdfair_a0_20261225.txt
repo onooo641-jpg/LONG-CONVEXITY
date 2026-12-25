@@ -1,0 +1,64 @@
+Finotive 1-Phase 10K: 179 arms, 36 not slower and no more cash
+   today  3,621/yr, day  44 (slow 128), own cash  330 / 1,430, mean   488, year 1  3,043, red  7.2%, fees/yr 1,481
+    +4.0%  3,765/yr, day  44 (slow 109), own cash  330 / 1,109, mean   417, year 1  3,321, red  5.5%, fees/yr 1,493
+   GO|Finotive 1-Phase 10K|{"c": 1.3, "f": 1.5, "g": 1.0, "z": 9.0, "m": null, "e": 0}
+    +4.0%  3,765/yr, day  44 (slow 109), own cash  330 / 1,109, mean   417, year 1  3,321, red  5.5%, fees/yr 1,493
+   GO|Finotive 1-Phase 10K|{"c": 1.3, "f": 1.5, "g": 1.0, "z": 0.05, "m": null, "e": 0}
+    +3.4%  3,744/yr, day  44 (slow 109), own cash  330 / 1,195, mean   428, year 1  3,301, red  6.2%, fees/yr 1,570
+   GO|Finotive 1-Phase 10K|{"c": 1.3, "f": 1.5, "g": 1.5, "z": null, "m": null, "e": 0}
+    +3.3%  3,742/yr, day  44 (slow 127), own cash  330 / 1,320, mean   475, year 1  3,213, red  5.2%, fees/yr 1,507
+   GO|Finotive 1-Phase 10K|{"c": 1.3, "f": 1.25, "g": 1.0, "z": 0.05, "m": 0.02, "e": null}
+    +3.3%  3,742/yr, day  44 (slow 127), own cash  330 / 1,320, mean   475, year 1  3,213, red  5.2%, fees/yr 1,507
+   GO|Finotive 1-Phase 10K|{"c": 1.3, "f": 1.25, "g": 1.0, "z": 9.0, "m": 0.02, "e": null}
+    +3.2%  3,738/yr, day  44 (slow 127), own cash  330 / 1,332, mean   486, year 1  3,263, red  5.8%, fees/yr 1,579
+   GO|Finotive 1-Phase 10K|{"c": 1.3, "f": 1.25, "g": 1.5, "z": 0.05, "m": 0.02, "e": null}
+    +3.2%  3,738/yr, day  44 (slow 127), own cash  330 / 1,332, mean   486, year 1  3,263, red  5.8%, fees/yr 1,579
+   GO|Finotive 1-Phase 10K|{"c": 1.3, "f": 1.25, "g": 1.25, "z": 0.03, "m": 0.02, "e": 1}
+    +2.8%  3,722/yr, day  42 (slow 123), own cash  330 / 1,359, mean   475, year 1  3,180, red  5.5%, fees/yr 1,502
+   GO|Finotive 1-Phase 10K|{"c": 1.3, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+Blueberry Prime 10K: 190 arms, 8 not slower and no more cash
+   today  3,694/yr, day  74 (slow 198), own cash  336 / 1,232, mean   447, year 1  2,889, red  8.0%, fees/yr   843
+    +4.0%  3,841/yr, day  74 (slow 184), own cash  336 / 1,128, mean   433, year 1  2,753, red  6.8%, fees/yr   876
+   GO|Blueberry Prime 10K|{"c": 1.3, "f": 0.75, "g": 1.25, "z": 9.0, "m": null, "e": null}
+    +0.7%  3,720/yr, day  74 (slow 184), own cash  336 / 1,128, mean   431, year 1  2,768, red  7.5%, fees/yr   834
+   GO|Blueberry Prime 10K|{"c": 1.3, "f": 0.75, "g": 1.0, "z": null, "m": null, "e": 1}
+    +0.4%  3,709/yr, day  74 (slow 186), own cash  336 / 1,128, mean   436, year 1  2,806, red  7.5%, fees/yr   840
+   GO|Blueberry Prime 10K|{"c": 1.15, "f": 0.75, "g": 1.0, "z": 9.0, "m": null, "e": null}
+    +0.0%  3,694/yr, day  74 (slow 198), own cash  336 / 1,232, mean   447, year 1  2,889, red  8.0%, fees/yr   843
+   GO|Blueberry Prime 10K|{"c": 1.0, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+    -0.5%  3,675/yr, day  74 (slow 189), own cash  336 / 1,128, mean   429, year 1  2,736, red  8.0%, fees/yr   834
+   GO|Blueberry Prime 10K|{"c": 1.0, "f": 0.75, "g": 1.0, "z": null, "m": null, "e": null}
+    -6.5%  3,455/yr, day  74 (slow 184), own cash  336 / 1,120, mean   429, year 1  2,677, red  7.2%, fees/yr   765
+   GO|Blueberry Prime 10K|{"c": 1.3, "f": 0.75, "g": 0.8, "z": null, "m": null, "e": 1}
+    -6.6%  3,451/yr, day  74 (slow 198), own cash  336 / 1,232, mean   444, year 1  2,808, red  7.5%, fees/yr   768
+   GO|Blueberry Prime 10K|{"c": 1.0, "f": 1.0, "g": 0.8, "z": null, "m": null, "e": null}
+    -6.8%  3,441/yr, day  74 (slow 186), own cash  336 / 1,232, mean   438, year 1  2,677, red  7.2%, fees/yr   768
+   GO|Blueberry Prime 10K|{"c": 1.15, "f": 0.75, "g": 0.8, "z": null, "m": null, "e": 1}
+FTMO Swing 10K: 190 arms, 7 not slower and no more cash
+   today  1,871/yr, day 108 (slow 277), own cash  196 /   831, mean   308, year 1  1,322, red 14.5%, fees/yr   389
+    +6.4%  1,991/yr, day 108 (slow 276), own cash  196 /   784, mean   307, year 1  1,396, red 13.5%, fees/yr   421
+   GO|FTMO Swing 10K|{"c": 1.0, "f": 1.25, "g": 1.25, "z": 0.03, "m": null, "e": null}
+    +0.7%  1,884/yr, day 108 (slow 276), own cash  196 /   784, mean   306, year 1  1,329, red 14.2%, fees/yr   389
+   GO|FTMO Swing 10K|{"c": 1.15, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+    +0.6%  1,883/yr, day 108 (slow 276), own cash  196 /   784, mean   305, year 1  1,353, red 13.2%, fees/yr   390
+   GO|FTMO Swing 10K|{"c": 1.0, "f": 1.25, "g": 1.0, "z": null, "m": null, "e": null}
+    +0.0%  1,871/yr, day 108 (slow 277), own cash  196 /   831, mean   308, year 1  1,322, red 14.5%, fees/yr   389
+   GO|FTMO Swing 10K|{"c": 1.0, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+    +0.0%  1,871/yr, day 108 (slow 277), own cash  196 /   831, mean   308, year 1  1,322, red 14.5%, fees/yr   389
+   GO|FTMO Swing 10K|{"c": 1.0, "f": 1.0, "g": 1.0, "z": 0.05, "m": null, "e": null}
+    +0.0%  1,871/yr, day 108 (slow 277), own cash  196 /   831, mean   308, year 1  1,322, red 14.5%, fees/yr   389
+   GO|FTMO Swing 10K|{"c": 1.0, "f": 1.0, "g": 1.0, "z": 9.0, "m": null, "e": null}
+    -6.5%  1,750/yr, day 108 (slow 277), own cash  196 /   784, mean   304, year 1  1,247, red 14.0%, fees/yr   353
+   GO|FTMO Swing 10K|{"c": 1.0, "f": 1.0, "g": 0.8, "z": null, "m": null, "e": null}
+Blueberry Flex 10K: 78 arms, 5 not slower and no more cash
+   today    930/yr, day 168 (slow 449), own cash  465 / 1,240, mean   523, year 1    377, red 40.0%, fees/yr   586
+   +24.6%  1,159/yr, day 168 (slow 449), own cash  465 / 1,146, mean   472, year 1    555, red 33.0%, fees/yr   376
+   GO|Blueberry Flex 10K|{"c": 1.0, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+   +24.6%  1,159/yr, day 168 (slow 449), own cash  465 / 1,146, mean   472, year 1    555, red 33.0%, fees/yr   376
+   GO|Blueberry Flex 10K|{"c": 1.0, "f": 1.0, "g": 1.0, "z": 0.03, "m": null, "e": null}
+   +24.6%  1,159/yr, day 168 (slow 449), own cash  465 / 1,146, mean   472, year 1    555, red 33.0%, fees/yr   376
+   GO|Blueberry Flex 10K|{"c": 1.0, "f": 1.0, "g": 1.0, "z": 0.05, "m": null, "e": null}
+    -2.6%    906/yr, day 168 (slow 449), own cash  465 / 1,085, mean   461, year 1    407, red 34.8%, fees/yr   309
+   GO|Blueberry Flex 10K|{"c": 1.0, "f": 1.0, "g": 0.8, "z": null, "m": null, "e": null}
+    -2.6%    906/yr, day 168 (slow 449), own cash  465 / 1,085, mean   461, year 1    407, red 34.8%, fees/yr   309
+   GO|Blueberry Flex 10K|{"c": 1.15, "f": 1.25, "g": 0.8, "z": 0.05, "m": null, "e": null}

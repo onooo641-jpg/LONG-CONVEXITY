@@ -1,0 +1,85 @@
+Finotive 1-Phase 10K
+          today  3,473/yr, day  46 (slow 116), own cash  353 / 1,360, mean   513, year 1  3,008, red  8.3%, fees/yr 1,503
+    +3.4% -11%  3,589/yr, day  49 (slow 116), own cash  330 / 1,293, mean   458, year 1  3,182, red  6.5%, fees/yr 1,513 | ['days'] {"c": 1.3, "f": 1.5, "g": 1.0, "z": 9.0, "m": null, "e": 0}
+    +3.4% -11%  3,589/yr, day  49 (slow 116), own cash  330 / 1,293, mean   458, year 1  3,182, red  6.5%, fees/yr 1,513 | ['days'] {"c": 1.3, "f": 1.5, "g": 1.0, "z": 0.05, "m": null, "e": 0}
+    +2.3%  -9%  3,551/yr, day  49 (slow 116), own cash  330 / 1,295, mean   467, year 1  3,104, red  7.3%, fees/yr 1,585 | ['days'] {"c": 1.3, "f": 1.5, "g": 1.5, "z": null, "m": null, "e": 0}
+    +2.8%  +0%  3,568/yr, day  50 (slow 123), own cash  395 / 1,393, mean   515, year 1  3,118, red  8.0%, fees/yr 1,528 | ['days', 'slow case', 'own cash'] {"c": 1.3, "f": 1.25, "g": 1.0, "z": 0.05, "m": 0.02, "e": null}
+    +2.8%  +0%  3,568/yr, day  50 (slow 123), own cash  395 / 1,393, mean   515, year 1  3,118, red  8.0%, fees/yr 1,528 | ['days', 'slow case', 'own cash'] {"c": 1.3, "f": 1.25, "g": 1.0, "z": 9.0, "m": 0.02, "e": null}
+    +2.1%  +3%  3,547/yr, day  50 (slow 123), own cash  440 / 1,430, mean   527, year 1  3,146, red  8.3%, fees/yr 1,600 | ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash'] {"c": 1.3, "f": 1.25, "g": 1.5, "z": 0.05, "m": 0.02, "e": null}
+    +2.1%  +3%  3,547/yr, day  50 (slow 123), own cash  440 / 1,430, mean   527, year 1  3,146, red  8.3%, fees/yr 1,600 | ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash'] {"c": 1.3, "f": 1.25, "g": 1.25, "z": 0.03, "m": 0.02, "e": 1}
+    +2.5%  -1%  3,558/yr, day  46 (slow 112), own cash  353 / 1,370, mean   508, year 1  3,119, red  8.0%, fees/yr 1,522 | ok {"c": 1.3, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+   no arm
+Blueberry Prime 10K
+          today  3,545/yr, day  84 (slow 198), own cash  336 / 1,344, mean   504, year 1  2,810, red  9.3%, fees/yr   868
+    +3.0%  -7%  3,651/yr, day  80 (slow 183), own cash  336 / 1,175, mean   471, year 1  2,772, red  9.1%, fees/yr   898 | ok {"c": 1.3, "f": 0.75, "g": 1.25, "z": 9.0, "m": null, "e": null}
+    -0.4%  -8%  3,530/yr, day  80 (slow 183), own cash  336 / 1,120, mean   465, year 1  2,731, red  8.9%, fees/yr   857 | ['year 1'] {"c": 1.3, "f": 0.75, "g": 1.0, "z": null, "m": null, "e": 1}
+    -1.0%  -7%  3,508/yr, day  81 (slow 184), own cash  336 / 1,156, mean   470, year 1  2,702, red  9.4%, fees/yr   860 | ['year 1'] {"c": 1.15, "f": 0.75, "g": 1.0, "z": 9.0, "m": null, "e": null}
+    +0.0%  +0%  3,545/yr, day  84 (slow 198), own cash  336 / 1,344, mean   504, year 1  2,810, red  9.3%, fees/yr   868 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+    -1.0%  -6%  3,509/yr, day  81 (slow 185), own cash  336 / 1,158, mean   472, year 1  2,708, red  9.6%, fees/yr   856 | ['year 1'] {"c": 1.0, "f": 0.75, "g": 1.0, "z": null, "m": null, "e": null}
+    -6.7%  -9%  3,308/yr, day  80 (slow 183), own cash  336 / 1,120, mean   457, year 1  2,534, red  8.5%, fees/yr   776 | ['year 1'] {"c": 1.3, "f": 0.75, "g": 0.8, "z": null, "m": null, "e": 1}
+    -6.4%  -2%  3,318/yr, day  84 (slow 198), own cash  336 / 1,311, mean   493, year 1  2,602, red  9.2%, fees/yr   789 | ['year 1'] {"c": 1.0, "f": 1.0, "g": 0.8, "z": null, "m": null, "e": null}
+    -7.2%  -9%  3,292/yr, day  81 (slow 184), own cash  336 / 1,120, mean   461, year 1  2,477, red  9.0%, fees/yr   780 | ['year 1'] {"c": 1.15, "f": 0.75, "g": 0.8, "z": null, "m": null, "e": 1}
+   PICK|Blueberry Prime 10K|{"c": 1.3, "f": 0.75, "g": 1.25, "z": 9.0, "m": null, "e": null}
+FTMO Swing 10K
+          today  1,873/yr, day 121 (slow 301), own cash  196 /   808, mean   316, year 1  1,432, red 16.9%, fees/yr   387
+    +5.2%  +5%  1,970/yr, day 123 (slow 308), own cash  196 /   882, mean   331, year 1  1,456, red 16.1%, fees/yr   419 | ['days', 'bad-case cash', 'mean cash'] {"c": 1.0, "f": 1.25, "g": 1.25, "z": 0.03, "m": null, "e": null}
+    -0.0%  +1%  1,873/yr, day 121 (slow 302), own cash  196 /   859, mean   318, year 1  1,441, red 16.5%, fees/yr   390 | ['bad-case cash'] {"c": 1.15, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+    +0.3%  +4%  1,879/yr, day 123 (slow 308), own cash  196 /   882, mean   327, year 1  1,477, red 16.4%, fees/yr   390 | ['days', 'bad-case cash', 'mean cash'] {"c": 1.0, "f": 1.25, "g": 1.0, "z": null, "m": null, "e": null}
+    +0.0%  +0%  1,873/yr, day 121 (slow 301), own cash  196 /   808, mean   316, year 1  1,432, red 16.9%, fees/yr   387 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+    +0.0%  +0%  1,873/yr, day 121 (slow 301), own cash  196 /   808, mean   316, year 1  1,432, red 16.9%, fees/yr   387 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": 0.05, "m": null, "e": null}
+    +0.0%  +0%  1,873/yr, day 121 (slow 301), own cash  196 /   808, mean   316, year 1  1,432, red 16.9%, fees/yr   387 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": 9.0, "m": null, "e": null}
+    -6.4%  -2%  1,753/yr, day 121 (slow 301), own cash  196 /   784, mean   310, year 1  1,327, red 16.0%, fees/yr   349 | ['year 1'] {"c": 1.0, "f": 1.0, "g": 0.8, "z": null, "m": null, "e": null}
+   no arm
+Blueberry Flex 10K
+          today    930/yr, day 184 (slow 473), own cash  465 / 1,258, mean   525, year 1    364, red 40.8%, fees/yr   584
+   +22.7% -12%  1,141/yr, day 184 (slow 473), own cash  440 / 1,085, mean   463, year 1    489, red 33.8%, fees/yr   376 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+   +22.7% -12%  1,141/yr, day 184 (slow 473), own cash  440 / 1,085, mean   463, year 1    489, red 33.8%, fees/yr   376 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": 0.03, "m": null, "e": null}
+   +22.7% -12%  1,141/yr, day 184 (slow 473), own cash  440 / 1,085, mean   463, year 1    489, red 33.8%, fees/yr   376 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": 0.05, "m": null, "e": null}
+    -4.1% -13%    891/yr, day 184 (slow 473), own cash  394 / 1,085, mean   456, year 1    416, red 34.5%, fees/yr   315 | ok {"c": 1.0, "f": 1.0, "g": 0.8, "z": null, "m": null, "e": null}
+    -4.1% -13%    891/yr, day 184 (slow 473), own cash  394 / 1,085, mean   456, year 1    416, red 34.5%, fees/yr   315 | ok {"c": 1.15, "f": 1.25, "g": 0.8, "z": 0.05, "m": null, "e": null}
+   PICK|Blueberry Flex 10K|{"c": 1.0, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+CMC Direct 10K
+          today  2,837/yr, day  38 (slow 101), own cash  596 / 2,093, mean   784, year 1  2,495, red 13.6%, fees/yr 2,475
+    +0.0%  +0%  2,837/yr, day  38 (slow 101), own cash  596 / 2,093, mean   784, year 1  2,495, red 13.6%, fees/yr 2,475 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": 0.03, "m": null, "e": null}
+    +0.0%  +0%  2,837/yr, day  38 (slow 101), own cash  596 / 2,093, mean   784, year 1  2,495, red 13.6%, fees/yr 2,475 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": 0.05, "m": null, "e": null}
+    -8.0%  -8%  2,609/yr, day  38 (slow 101), own cash  568 / 1,937, mean   721, year 1  2,299, red 13.0%, fees/yr 2,046 | ['year 1'] {"c": 1.0, "f": 1.0, "g": 0.8, "z": null, "m": null, "e": null}
+    -8.5% -10%  2,596/yr, day  38 (slow 106), own cash  521 / 1,846, mean   703, year 1  2,266, red 12.7%, fees/yr 2,034 | ['slow case', 'year 1'] {"c": 1.15, "f": 0.75, "g": 0.8, "z": null, "m": null, "e": 1}
+    -8.5% -10%  2,596/yr, day  38 (slow 106), own cash  525 / 1,813, mean   702, year 1  2,266, red 12.8%, fees/yr 2,034 | ['slow case', 'year 1'] {"c": 1.3, "f": 0.75, "g": 0.8, "z": null, "m": null, "e": 1}
+   no arm
+WSFunded Ultra 10K
+          today  2,717/yr, day  95 (slow 239), own cash  237 /   869, mean   341, year 1  2,217, red  9.1%, fees/yr   586
+    +3.0%  -2%  2,797/yr, day  93 (slow 234), own cash  237 /   869, mean   336, year 1  2,242, red 10.2%, fees/yr   601 | ['red'] {"c": 1.0, "f": 0.75, "g": 1.5, "z": null, "m": null, "e": 0}
+    +2.8%  -2%  2,792/yr, day  93 (slow 234), own cash  237 /   869, mean   336, year 1  2,243, red 10.2%, fees/yr   599 | ['red'] {"c": 1.3, "f": 0.75, "g": 1.25, "z": 0.05, "m": null, "e": 0}
+    +0.0%  +0%  2,717/yr, day  95 (slow 239), own cash  237 /   869, mean   341, year 1  2,217, red  9.1%, fees/yr   586 | ok {"c": 1.0, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+    -0.3%  -2%  2,708/yr, day  93 (slow 234), own cash  237 /   869, mean   336, year 1  2,206, red  9.8%, fees/yr   582 | ['red'] {"c": 1.0, "f": 0.75, "g": 1.0, "z": null, "m": null, "e": null}
+    -1.3%  -1%  2,680/yr, day  95 (slow 238), own cash  237 /   869, mean   338, year 1  2,170, red  9.0%, fees/yr   579 | ['year 1'] {"c": 1.0, "f": 1.0, "g": 1.0, "z": 0.03, "m": null, "e": null}
+    -1.6%  -3%  2,674/yr, day  93 (slow 233), own cash  237 /   869, mean   332, year 1  2,154, red  9.6%, fees/yr   576 | ['year 1'] {"c": 1.0, "f": 0.75, "g": 1.0, "z": 0.03, "m": null, "e": 0}
+    -1.3%  -1%  2,681/yr, day  94 (slow 239), own cash  237 /   869, mean   338, year 1  2,089, red 11.2%, fees/yr   592 | ['year 1', 'red'] {"c": 0.85, "f": 0.75, "g": 1.25, "z": 0.03, "m": null, "e": null}
+    -2.5%  +0%  2,649/yr, day  95 (slow 242), own cash  237 /   869, mean   342, year 1  2,146, red 10.2%, fees/yr   579 | ['year 1', 'red'] {"c": 0.85, "f": 0.75, "g": 1.0, "z": null, "m": null, "e": null}
+   no arm
+Audacity Ability One 10K
+          today  1,698/yr, day 213 (slow 596), own cash  553 / 2,133, mean   745, year 1    688, red 28.5%, fees/yr   656
+   +24.8% -16%  2,119/yr, day 199 (slow 515), own cash  474 / 1,817, mean   623, year 1  1,271, red 23.2%, fees/yr   741 | ok {"c": 1.3, "f": 1.5, "g": 1.5, "z": null, "m": null, "e": 0}
+   +25.7% -19%  2,135/yr, day 198 (slow 500), own cash  474 / 1,659, mean   602, year 1  1,266, red 23.1%, fees/yr   714 | ok {"c": 1.3, "f": 1.5, "g": 1.5, "z": 0.05, "m": 0.02, "e": 0}
+   +22.1% -31%  2,074/yr, day 178 (slow 459), own cash  395 / 1,356, mean   515, year 1    949, red 21.3%, fees/yr   690 | ok {"c": 1.3, "f": 1.0, "g": 1.5, "z": 0.05, "m": 0.02, "e": 0}
+   +19.5% -17%  2,029/yr, day 210 (slow 535), own cash  474 / 1,738, mean   622, year 1  1,251, red 24.7%, fees/yr   714 | ok {"c": 1.15, "f": 1.5, "g": 1.5, "z": 9.0, "m": null, "e": 0}
+   +19.5% -17%  2,029/yr, day 210 (slow 535), own cash  474 / 1,738, mean   622, year 1  1,251, red 24.7%, fees/yr   714 | ok {"c": 1.15, "f": 1.5, "g": 1.5, "z": 9.0, "m": 0.03, "e": 0}
+   +20.3% -17%  2,043/yr, day 199 (slow 515), own cash  474 / 1,817, mean   615, year 1  1,416, red 22.7%, fees/yr   664 | ok {"c": 1.3, "f": 1.5, "g": 1.0, "z": 9.0, "m": null, "e": 0}
+   +19.8% -20%  2,035/yr, day 198 (slow 500), own cash  395 / 1,659, mean   594, year 1  1,414, red 22.3%, fees/yr   643 | ok {"c": 1.3, "f": 1.5, "g": 1.0, "z": 0.05, "m": null, "e": 0}
+   +17.9% -29%  2,002/yr, day 184 (slow 480), own cash  395 / 1,422, mean   531, year 1    840, red 21.3%, fees/yr   691 | ok {"c": 1.15, "f": 1.0, "g": 1.5, "z": null, "m": 0.03, "e": 0}
+   PICK|Audacity Ability One 10K|{"c": 1.3, "f": 1.5, "g": 1.5, "z": 0.05, "m": 0.02, "e": 0}
+AIFO 2-Step 10K
+          today  4,116/yr, day  72 (slow 175), own cash  194 /   711, mean   269, year 1  3,000, red  7.1%, fees/yr   739
+    +4.0%  -2%  4,282/yr, day  71 (slow 177), own cash  158 /   750, mean   264, year 1  2,973, red  8.5%, fees/yr   780 | ['bad-case cash', 'red'] {"c": 1.0, "f": 0.75, "g": 1.0, "z": null, "m": null, "e": null}
+    +4.0%  -2%  4,282/yr, day  71 (slow 177), own cash  158 /   750, mean   264, year 1  2,973, red  8.5%, fees/yr   780 | ['bad-case cash', 'red'] {"c": 1.0, "f": 0.75, "g": 1.0, "z": 0.03, "m": null, "e": 0}
+   no arm
+BrightFunded 10K
+          today  1,966/yr, day 102 (slow 260), own cash  480 / 1,632, mean   625, year 1  1,309, red 24.9%, fees/yr   958
+    +3.0%  -4%  2,025/yr, day  99 (slow 247), own cash  468 / 1,632, mean   600, year 1  1,401, red 22.8%, fees/yr   930 | ok {"c": 1.3, "f": 0.75, "g": 0.8, "z": 0.03, "m": null, "e": 0}
+    +0.5%  -2%  1,976/yr, day 102 (slow 260), own cash  480 / 1,617, mean   614, year 1  1,382, red 24.3%, fees/yr   932 | ok {"c": 1.0, "f": 1.0, "g": 0.8, "z": null, "m": null, "e": null}
+   no arm
+FXIFY Pay Later 200K 10K
+          today  1,086/yr, day 140 (slow 343), own cash  170 /   468, mean   200, year 1    531, red 26.3%, fees/yr   251
+    -0.2%  -0%  1,084/yr, day 140 (slow 345), own cash  168 /   470, mean   199, year 1    525, red 26.5%, fees/yr   250 | ok {"c": 0.85, "f": 1.0, "g": 1.0, "z": null, "m": null, "e": null}
+    -8.2%  -2%    996/yr, day 140 (slow 343), own cash  168 /   464, mean   196, year 1    520, red 25.2%, fees/yr   233 | ['year 1'] {"c": 1.0, "f": 1.0, "g": 0.8, "z": null, "m": null, "e": null}
+   no arm
