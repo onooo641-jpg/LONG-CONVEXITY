@@ -88,6 +88,7 @@ class Arm:
     ph2: float = 1.                                                         # CFDDAYS amendment 3: x the challenge risk in phase 2
     cyc: int = -1                                                           # -1 = as the firm says, 0 / 1 = off / on; 2 = on, smallest trade only on the account's first morning
     tab: tuple = ()                                                         # CFDSTATE: per phase 8 challenge risks: clean mornings in four balance bands, then messy ones (0 = no trade)
+    lv: tuple = ()                                                          # CFDEQUAL: size caps x the account, challenge and funded (empty = the firm's)
     com: float = 0.                                                         # AIFOCOST: extra cost in index points a trade at an index of 29,919
     g2: tuple = ()                                                          # CFDMAX: (fees ahead, x the funded risk, pause) while payouts received minus fees paid is at least that much
     fb: tuple = ()                                                          # CFDFUND: x the funded risk until the account's first payout: below the start, to +2%, above
@@ -223,7 +224,7 @@ def run(path, F, a, edge="66"):
                 continue
         if tiny:
             rk = .001
-        q = min(rk * K / S[i], F.lev[funded] * K / PX[i])
+        q = min(rk * K / S[i], (a.lv or F.lev)[funded] * K / PX[i])
         cost = q * frac * PX[i]
         net, mae, mfe = q * PTS[i] - cost, q * MAE[i], q * MFE[i]
         if funded and i in nw and net > 0:
