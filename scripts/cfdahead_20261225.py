@@ -85,7 +85,7 @@ def row(o, b):
             f" | year 1 {np.median(b[:, 2]):,.0f} -> {np.median(o[:, 2]):,.0f} | red {np.mean(b[:, 2] < 0):.1%} -> {np.mean(o[:, 2] < 0):.1%} | days {np.median(b[:, 3]):.0f} | fees/yr {b[:, 4].mean():,.0f} -> {o[:, 4].mean():,.0f}")
 
 
-def main():
+def setup():
     global TR, NZ, SIM, FRAME
     t = K.trades()[0]
     yr = np.array([str(d)[:4] for d in t.day])
@@ -103,6 +103,23 @@ def main():
     b.loc[i, "pts"] = -2.5 * b.S[i]
     b["mae"] = np.maximum(b.mae, -b.pts)
     TR["bad"] = b
+
+
+def checks(g, base_edges=True):
+    """g(edge, market) -> (new, today) stats; -> list of failed checks (docs/PREREG_CFDAHEAD_20261225.md)"""
+    bad, p = [], lambda x: np.percentile(x[:, 1], 95)
+    for q in (QS if base_edges else QS[:1]):
+        o, b = g("57", q)
+        bad += [f"{q} {w}" for w, c in (("profit < +10%", o[:, 0].mean() < 1.1 * b[:, 0].mean()), ("days", np.median(o[:, 3]) > np.median(b[:, 3])),
+                ("own cash", np.median(o[:, 1]) > np.median(b[:, 1]) + .5), ("bad own cash", p(o) > p(b) + .5),
+                ("year 1", np.median(o[:, 2]) < np.median(b[:, 2])), ("red", np.mean(o[:, 2] < 0) > np.mean(b[:, 2] < 0) + .01)) if c]
+        bad += [f"{q} {e} edge" for e in ("full", "half") if base_edges and g(e, q)[0][:, 0].mean() < g(e, q)[1][:, 0].mean()]
+    st = [[x[:, 0].mean() for x in g("bad", q)] for q in (QS if base_edges else QS[:1])]
+    return bad + (["bad stops"] if sum(o for o, _ in st) < sum(b for _, b in st) else [])
+
+
+def main():
+    setup()
     pick = {}
     with mp.get_context("fork").Pool(4) as p:
         r = dict(p.imap_unordered(job, [(n, e, "16-23", x, MULT) for n in CAP for e in ("57", "bad") for x in (61, 62)]))
