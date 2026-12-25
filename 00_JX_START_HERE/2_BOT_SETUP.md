@@ -35,6 +35,7 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 - **The reminder (25 Dec):** Claude can't see your FundingPips account. Tell Claude in the chat each time you pay a fee or receive a payout, for example "paid $77" or "payout $320". Claude keeps the count in `fundingpips_money.csv`, tells you which file to load, and says so when you are far enough ahead.
 - **Go back to file 3 the same day if FundingPips ever shows a warning or strike for a loss above 1%.** File 4 risks 1.4% a trade ($140 on a $10K), above that line. FundingPips' page lists the strike rule only under the "On Demand" payout option.
 - **Choose Bi-Weekly 80%, never On Demand,** when the funded account opens.
+- **Growing later: buy more $10K accounts, not a $100K** (only if the strike answer is "no"). Each account gets its own MetaTrader 5 window and its own file, and each one counts its own $308. Same direction on all of them, always.
 - For a $25K, use the files with `25k`; it has no file 4. The $5K, $50K and $100K keep their one funded file.
 - Between files 2 and 3 only two trading settings differ: `InpRiskPct` 0.8 (was 0.9) and `InpMaxLev` 15 on the $10K, 10 on the $25K (was 5).
 - If a later account fails, use file 3 from the first funded day of the next one.

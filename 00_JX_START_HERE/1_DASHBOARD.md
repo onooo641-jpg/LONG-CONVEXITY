@@ -11,7 +11,37 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 ---
 
-## The $10K now makes about 67% more, same cash, same payout time (25 Dec, latest)
+## Eight $10K accounts instead of one $100K: about 43% to 58% more, less cash (25 Dec, latest)
+
+**When you grow at FundingPips, buy more $10K accounts, not a $100K.** Same firm, less money, more profit. This needs file 4, so it depends on the strike question below.
+
+| FundingPips, at 57% of the edge | One $100K | Eight $10K with file 4 | Change |
+|---|---|---|---|
+| Price to start | $666 | **$616** (8 x $77) | -$50 |
+| Profit a year, 2016-23 / 2024-26 | $20,820 / $19,020 | **$29,690 / $30,130** | **+43% / +58%** |
+| First year, typical | $18,350 / $16,600 | $24,570 / $23,700 | |
+| Days to first payout, typical | 64 / 67 | 60 / 65 | 2 to 4 days faster |
+| Own cash, typical | $1,332 | $1,232 | lower |
+| Own cash, bad case (1 in 20) | $5,330 / $4,660 | $4,310 / $3,830 | lower |
+| Down after year 1 | 6.9% / 6.0% | 4.4% / 4.2% | lower |
+
+- **Why it works:** FundingPips gives small positions more leverage. One $100K is stuck at about 5 times its size. Each $10K can go to about 15 times, so the 1.4% risk fits.
+- **Without file 4 it does not work:** eight $10K on file 3 make 5% to 12% less than one $100K. So get the answer on the 1% strike rule first.
+- **It is allowed on their pages:** up to $400K in total, and the same strategy on your own accounts is fine.
+- **All eight win and lose together.** This is not extra safety. Running eight MetaTrader windows on one PC is not tested yet.
+- **Start with one $10K as planned.** This is for later, when you add money.
+
+**Smaller sizes missed my rule of no slower payout:**
+
+| Instead of | Buy | Profit | Cash to start | First payout |
+|---|---|---|---|---|
+| One $25K | Three $10K, file 3 only | +23% / +16% | $231, not $255 | 1 / 5 days later |
+| One $25K | Three $10K, with file 4 | +99% / +93% | $231, not $255 | 1 / 5 days later |
+| One $50K | Four $10K, with file 4 | +40% / +47% | $308, not $353 | 2 / 5 days later |
+
+**"Trade bigger once ahead" at nine accounts at other firms: only Venus passed** ($38,200 to $62,300 and $37,200 to $61,700 a year, same cash and days). I don't count it, because there is still no proof that Venus pays. The others needed more cash, had a worse first year, or gained under 10%.
+
+## The $10K now makes about 67% more, same cash, same payout time (25 Dec)
 
 **Once FundingPips has paid you $308 more than your fees, load a third settings file that risks 1.4% a trade instead of 0.8%.**
 

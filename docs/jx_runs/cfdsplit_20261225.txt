@@ -1,0 +1,61 @@
+news rule: 10 of 2990 trades
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+funded size cap, times the account: $10K 15.8, $25K 10.3, $50K 7.2, $100K 5.3
+STAGE 1 $10K, pause 5%: profit 2,298, days 60 (bigger accounts 53)
+STAGE 1 $10K, pause 3%: profit 2,293, days 58 (bigger accounts 53)
+chosen pause 3%
+STAGE 2, seeds 73-78: one bigger account -> several $10K
+  $25K -> 3 x $10K, A | 57%  | 16-23 |   5,586 ->   6,854 (+23%) | days 59 -> 60 | own cash typical 510 -> 462, bad 1,785 -> 1,617 | year 1 4,932 -> 6,199 | red 6.5% -> 4.6% | fees/yr 1,566 -> 1,410 | first payout 807 -> 934
+  $25K -> 3 x $10K, A | 57%  | 24-26 |   5,846 ->   6,764 (+16%) | days 60 -> 65 | own cash typical 510 -> 462, bad 1,530 -> 1,405 | year 1 5,038 -> 5,938 | red 4.1% -> 3.8% | fees/yr 1,216 -> 1,124 | first payout 763 -> 877
+  $25K -> 3 x $10K, A | full | 16-23 |   6,438 ->   7,897 (+23%) | days 52 -> 53 | own cash typical 510 -> 462, bad 1,785 -> 1,617 | year 1 5,872 -> 7,086 | red 4.7% -> 3.0% | fees/yr 1,492 -> 1,339 | first payout 832 -> 953
+  $25K -> 3 x $10K, A | full | 24-26 |   7,459 ->   8,491 (+14%) | days 53 -> 53 | own cash typical 510 -> 462, bad 1,275 -> 1,155 | year 1 6,764 -> 7,822 | red 1.9% -> 1.8% | fees/yr 1,076 -> 996 | first payout 810 -> 922
+  $25K -> 3 x $10K, A | half | 16-23 |   5,450 ->   6,672 (+22%) | days 59 -> 60 | own cash typical 510 -> 462, bad 1,945 -> 1,679 | year 1 4,840 -> 6,038 | red 6.5% -> 4.9% | fees/yr 1,578 -> 1,424 | first payout 800 -> 927
+  $25K -> 3 x $10K, A | half | 24-26 |   5,633 ->   6,494 (+15%) | days 65 -> 67 | own cash typical 510 -> 462, bad 1,701 -> 1,396 | year 1 4,785 -> 5,555 | red 5.2% -> 4.2% | fees/yr 1,239 -> 1,145 | first payout 759 -> 866
+  $25K -> 3 x $10K, A | bad  | 16-23 |   5,454 ->   6,670 (+22%) | days 59 -> 60 | own cash typical 510 -> 462, bad 2,040 -> 1,848 | year 1 4,836 -> 6,035 | red 7.4% -> 5.0% | fees/yr 1,666 -> 1,514 | first payout 813 -> 935
+  $25K -> 3 x $10K, A | bad  | 24-26 |   5,443 ->   6,395 (+17%) | days 64 -> 65 | own cash typical 510 -> 462, bad 2,040 -> 1,848 | year 1 4,612 -> 5,364 | red 6.8% -> 4.9% | fees/yr 1,442 -> 1,359 | first payout 765 -> 883
+RESULT $25K -> 3 x $10K, A: FAIL: 16-23 days; 24-26 days
+  $25K -> 3 x $10K, B | 57%  | 16-23 |   5,586 ->  11,134 (+99%) | days 59 -> 60 | own cash typical 510 -> 462, bad 1,785 -> 1,617 | year 1 4,932 -> 9,214 | red 6.5% -> 4.4% | fees/yr 1,566 -> 2,157 | first payout 807 -> 934
+  $25K -> 3 x $10K, B | 57%  | 24-26 |   5,846 ->  11,300 (+93%) | days 60 -> 65 | own cash typical 510 -> 462, bad 1,530 -> 1,438 | year 1 5,038 -> 8,887 | red 4.1% -> 4.2% | fees/yr 1,216 -> 1,845 | first payout 763 -> 877
+  $25K -> 3 x $10K, B | full | 16-23 |   6,438 ->  12,855 (+100%) | days 52 -> 53 | own cash typical 510 -> 462, bad 1,785 -> 1,617 | year 1 5,872 -> 10,900 | red 4.7% -> 3.2% | fees/yr 1,492 -> 2,118 | first payout 832 -> 953
+  $25K -> 3 x $10K, B | full | 24-26 |   7,459 ->  14,162 (+90%) | days 53 -> 53 | own cash typical 510 -> 462, bad 1,275 -> 1,155 | year 1 6,764 -> 12,070 | red 1.9% -> 2.4% | fees/yr 1,076 -> 1,767 | first payout 810 -> 922
+  $25K -> 3 x $10K, B | half | 16-23 |   5,450 ->  10,859 (+99%) | days 59 -> 60 | own cash typical 510 -> 462, bad 1,945 -> 1,715 | year 1 4,840 -> 9,148 | red 6.5% -> 4.8% | fees/yr 1,578 -> 2,169 | first payout 800 -> 927
+  $25K -> 3 x $10K, B | half | 24-26 |   5,633 ->  10,876 (+93%) | days 65 -> 67 | own cash typical 510 -> 462, bad 1,701 -> 1,396 | year 1 4,785 -> 8,556 | red 5.2% -> 4.8% | fees/yr 1,239 -> 1,849 | first payout 759 -> 866
+  $25K -> 3 x $10K, B | bad  | 16-23 |   5,454 ->  10,862 (+99%) | days 59 -> 60 | own cash typical 510 -> 462, bad 2,040 -> 1,848 | year 1 4,836 -> 8,877 | red 7.4% -> 5.2% | fees/yr 1,666 -> 2,352 | first payout 813 -> 935
+  $25K -> 3 x $10K, B | bad  | 24-26 |   5,443 ->  10,398 (+91%) | days 64 -> 65 | own cash typical 510 -> 462, bad 2,040 -> 1,848 | year 1 4,612 -> 7,932 | red 6.8% -> 5.3% | fees/yr 1,442 -> 2,241 | first payout 765 -> 883
+RESULT $25K -> 3 x $10K, B: FAIL: 16-23 days; 24-26 days
+  $50K -> 4 x $10K, A | 57%  | 16-23 |  10,589 ->   9,138 (-14%) | days 58 -> 60 | own cash typical 706 -> 616, bad 2,471 -> 2,156 | year 1 9,630 -> 8,265 | red 3.6% -> 4.6% | fees/yr 1,913 -> 1,880 | first payout 1,620 -> 1,245
+  $50K -> 4 x $10K, A | 57%  | 24-26 |  10,266 ->   9,019 (-12%) | days 60 -> 65 | own cash typical 706 -> 616, bad 2,118 -> 1,873 | year 1 9,404 -> 7,917 | red 2.6% -> 3.8% | fees/yr 1,600 -> 1,499 | first payout 1,536 -> 1,169
+  $50K -> 4 x $10K, A | full | 16-23 |  12,361 ->  10,529 (-15%) | days 52 -> 53 | own cash typical 706 -> 616, bad 2,118 -> 2,156 | year 1 11,202 -> 9,449 | red 2.5% -> 3.0% | fees/yr 1,799 -> 1,785 | first payout 1,664 -> 1,271
+  $50K -> 4 x $10K, A | full | 24-26 |  13,065 ->  11,322 (-13%) | days 53 -> 53 | own cash typical 706 -> 616, bad 1,765 -> 1,540 | year 1 12,148 -> 10,429 | red 1.2% -> 1.8% | fees/yr 1,402 -> 1,328 | first payout 1,645 -> 1,230
+  $50K -> 4 x $10K, A | half | 16-23 |  10,400 ->   8,896 (-14%) | days 59 -> 60 | own cash typical 706 -> 616, bad 2,471 -> 2,238 | year 1 9,487 -> 8,051 | red 3.3% -> 4.9% | fees/yr 1,927 -> 1,898 | first payout 1,599 -> 1,236
+  $50K -> 4 x $10K, A | half | 24-26 |   9,805 ->   8,659 (-12%) | days 61 -> 67 | own cash typical 706 -> 616, bad 2,118 -> 1,861 | year 1 8,957 -> 7,407 | red 2.9% -> 4.2% | fees/yr 1,628 -> 1,527 | first payout 1,509 -> 1,154
+  $50K -> 4 x $10K, A | bad  | 16-23 |  10,476 ->   8,894 (-15%) | days 58 -> 60 | own cash typical 706 -> 616, bad 2,471 -> 2,464 | year 1 9,492 -> 8,046 | red 4.2% -> 5.0% | fees/yr 2,028 -> 2,018 | first payout 1,621 -> 1,247
+  $50K -> 4 x $10K, A | bad  | 24-26 |   9,691 ->   8,526 (-12%) | days 60 -> 65 | own cash typical 706 -> 616, bad 2,472 -> 2,464 | year 1 8,653 -> 7,152 | red 4.1% -> 4.9% | fees/yr 1,922 -> 1,811 | first payout 1,536 -> 1,177
+RESULT $50K -> 4 x $10K, A: FAIL: 16-23 profit < +10%; 16-23 days; 16-23 year 1; 24-26 profit < +10%; 24-26 days; 24-26 year 1; 24-26 red; 16-23 full edge; 24-26 full edge; 16-23 half edge; 24-26 half edge; bad stops
+  $50K -> 4 x $10K, B | 57%  | 16-23 |  10,589 ->  14,846 (+40%) | days 58 -> 60 | own cash typical 706 -> 616, bad 2,471 -> 2,156 | year 1 9,630 -> 12,285 | red 3.6% -> 4.4% | fees/yr 1,913 -> 2,876 | first payout 1,620 -> 1,245
+  $50K -> 4 x $10K, B | 57%  | 24-26 |  10,266 ->  15,066 (+47%) | days 60 -> 65 | own cash typical 706 -> 616, bad 2,118 -> 1,917 | year 1 9,404 -> 11,850 | red 2.6% -> 4.2% | fees/yr 1,600 -> 2,460 | first payout 1,536 -> 1,169
+  $50K -> 4 x $10K, B | full | 16-23 |  12,361 ->  17,140 (+39%) | days 52 -> 53 | own cash typical 706 -> 616, bad 2,118 -> 2,156 | year 1 11,202 -> 14,533 | red 2.5% -> 3.2% | fees/yr 1,799 -> 2,824 | first payout 1,664 -> 1,271
+  $50K -> 4 x $10K, B | full | 24-26 |  13,065 ->  18,883 (+45%) | days 53 -> 53 | own cash typical 706 -> 616, bad 1,765 -> 1,540 | year 1 12,148 -> 16,093 | red 1.2% -> 2.4% | fees/yr 1,402 -> 2,356 | first payout 1,645 -> 1,230
+  $50K -> 4 x $10K, B | half | 16-23 |  10,400 ->  14,479 (+39%) | days 59 -> 60 | own cash typical 706 -> 616, bad 2,471 -> 2,287 | year 1 9,487 -> 12,197 | red 3.3% -> 4.8% | fees/yr 1,927 -> 2,892 | first payout 1,599 -> 1,236
+  $50K -> 4 x $10K, B | half | 24-26 |   9,805 ->  14,502 (+48%) | days 61 -> 67 | own cash typical 706 -> 616, bad 2,118 -> 1,861 | year 1 8,957 -> 11,408 | red 2.9% -> 4.8% | fees/yr 1,628 -> 2,465 | first payout 1,509 -> 1,154
+  $50K -> 4 x $10K, B | bad  | 16-23 |  10,476 ->  14,483 (+38%) | days 58 -> 60 | own cash typical 706 -> 616, bad 2,471 -> 2,464 | year 1 9,492 -> 11,836 | red 4.2% -> 5.2% | fees/yr 2,028 -> 3,136 | first payout 1,621 -> 1,247
+  $50K -> 4 x $10K, B | bad  | 24-26 |   9,691 ->  13,864 (+43%) | days 60 -> 65 | own cash typical 706 -> 616, bad 2,472 -> 2,464 | year 1 8,653 -> 10,577 | red 4.1% -> 5.3% | fees/yr 1,922 -> 2,988 | first payout 1,536 -> 1,177
+RESULT $50K -> 4 x $10K, B: FAIL: 16-23 days; 24-26 days; 24-26 red
+  $100K -> 8 x $10K, A | 57%  | 16-23 |  20,824 ->  18,277 (-12%) | days 64 -> 60 | own cash typical 1,332 -> 1,232, bad 5,328 -> 4,312 | year 1 18,353 -> 16,530 | red 6.9% -> 4.6% | fees/yr 3,703 -> 3,759 | first payout 3,009 -> 2,491
+  $100K -> 8 x $10K, A | 57%  | 24-26 |  19,023 ->  18,037 (-5%) | days 67 -> 65 | own cash typical 1,332 -> 1,232, bad 4,662 -> 3,746 | year 1 16,604 -> 15,834 | red 6.0% -> 3.8% | fees/yr 3,087 -> 2,997 | first payout 2,983 -> 2,338
+  $100K -> 8 x $10K, A | full | 16-23 |  24,794 ->  21,058 (-15%) | days 59 -> 53 | own cash typical 1,332 -> 1,232, bad 4,662 -> 4,312 | year 1 22,669 -> 18,897 | red 4.2% -> 3.0% | fees/yr 3,506 -> 3,571 | first payout 3,332 -> 2,542
+  $100K -> 8 x $10K, A | full | 24-26 |  25,903 ->  22,643 (-13%) | days 59 -> 53 | own cash typical 1,332 -> 1,232, bad 3,960 -> 3,080 | year 1 23,037 -> 20,858 | red 3.1% -> 1.8% | fees/yr 2,725 -> 2,655 | first payout 3,013 -> 2,459
+  $100K -> 8 x $10K, A | half | 16-23 |  20,219 ->  17,792 (-12%) | days 65 -> 60 | own cash typical 1,332 -> 1,232, bad 5,328 -> 4,476 | year 1 17,641 -> 16,101 | red 7.8% -> 4.9% | fees/yr 3,739 -> 3,796 | first payout 2,991 -> 2,472
+  $100K -> 8 x $10K, A | half | 24-26 |  18,056 ->  17,317 (-4%) | days 68 -> 67 | own cash typical 1,332 -> 1,232, bad 4,662 -> 3,722 | year 1 15,520 -> 14,814 | red 7.3% -> 4.2% | fees/yr 3,146 -> 3,054 | first payout 2,964 -> 2,308
+  $100K -> 8 x $10K, A | bad  | 16-23 |  20,429 ->  17,788 (-13%) | days 65 -> 60 | own cash typical 1,332 -> 1,232, bad 5,910 -> 4,928 | year 1 17,704 -> 16,093 | red 7.1% -> 5.0% | fees/yr 3,939 -> 4,036 | first payout 3,032 -> 2,495
+  $100K -> 8 x $10K, A | bad  | 24-26 |  17,823 ->  17,053 (-4%) | days 67 -> 65 | own cash typical 1,332 -> 1,232, bad 5,965 -> 4,928 | year 1 15,360 -> 14,303 | red 8.4% -> 4.9% | fees/yr 3,705 -> 3,623 | first payout 2,893 -> 2,354
+RESULT $100K -> 8 x $10K, A: FAIL: 16-23 profit < +10%; 16-23 year 1; 24-26 profit < +10%; 24-26 year 1; 16-23 full edge; 24-26 full edge; 16-23 half edge; 24-26 half edge; bad stops
+  $100K -> 8 x $10K, B | 57%  | 16-23 |  20,824 ->  29,691 (+43%) | days 64 -> 60 | own cash typical 1,332 -> 1,232, bad 5,328 -> 4,312 | year 1 18,353 -> 24,571 | red 6.9% -> 4.4% | fees/yr 3,703 -> 5,751 | first payout 3,009 -> 2,491
+  $100K -> 8 x $10K, B | 57%  | 24-26 |  19,023 ->  30,132 (+58%) | days 67 -> 65 | own cash typical 1,332 -> 1,232, bad 4,662 -> 3,834 | year 1 16,604 -> 23,699 | red 6.0% -> 4.2% | fees/yr 3,087 -> 4,919 | first payout 2,983 -> 2,338
+  $100K -> 8 x $10K, B | full | 16-23 |  24,794 ->  34,279 (+38%) | days 59 -> 53 | own cash typical 1,332 -> 1,232, bad 4,662 -> 4,312 | year 1 22,669 -> 29,067 | red 4.2% -> 3.2% | fees/yr 3,506 -> 5,648 | first payout 3,332 -> 2,542
+  $100K -> 8 x $10K, B | full | 24-26 |  25,903 ->  37,766 (+46%) | days 59 -> 53 | own cash typical 1,332 -> 1,232, bad 3,960 -> 3,080 | year 1 23,037 -> 32,186 | red 3.1% -> 2.4% | fees/yr 2,725 -> 4,712 | first payout 3,013 -> 2,459
+  $100K -> 8 x $10K, B | half | 16-23 |  20,219 ->  28,958 (+43%) | days 65 -> 60 | own cash typical 1,332 -> 1,232, bad 5,328 -> 4,573 | year 1 17,641 -> 24,394 | red 7.8% -> 4.8% | fees/yr 3,739 -> 5,784 | first payout 2,991 -> 2,472
+  $100K -> 8 x $10K, B | half | 24-26 |  18,056 ->  29,003 (+61%) | days 68 -> 67 | own cash typical 1,332 -> 1,232, bad 4,662 -> 3,722 | year 1 15,520 -> 22,816 | red 7.3% -> 4.8% | fees/yr 3,146 -> 4,929 | first payout 2,964 -> 2,308
+  $100K -> 8 x $10K, B | bad  | 16-23 |  20,429 ->  28,966 (+42%) | days 65 -> 60 | own cash typical 1,332 -> 1,232, bad 5,910 -> 4,928 | year 1 17,704 -> 23,671 | red 7.1% -> 5.2% | fees/yr 3,939 -> 6,272 | first payout 3,032 -> 2,495
+  $100K -> 8 x $10K, B | bad  | 24-26 |  17,823 ->  27,729 (+56%) | days 67 -> 65 | own cash typical 1,332 -> 1,232, bad 5,965 -> 4,928 | year 1 15,360 -> 21,153 | red 8.4% -> 5.3% | fees/yr 3,705 -> 5,976 | first payout 2,893 -> 2,354
+RESULT $100K -> 8 x $10K, B: PASS

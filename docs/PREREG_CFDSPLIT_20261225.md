@@ -14,3 +14,10 @@ Jx: at least 10% more profit, no more capital, no slower payout.
 - **Data and costs:** as CFDFRISK (57% share, 1 point worse fills, tick stop slips, lots rounded down to 0.01, $15 per payout under $500 on every account).
 - Inputs known in time: account count and sizes at purchase; money already moved for the file changes.
 - Same trade everywhere, so all accounts win and lose together, exactly like one big account. Not tested: running up to eight MT5 windows on one PC.
+
+## Result
+- Pause 3% was chosen by the fallback (neither pause was as fast as the $25K/$50K on 2016-23).
+- **$100K -> eight $10K, B: PASS.** $20,824 -> $29,691 (+43%, 2016-23), $19,023 -> $30,132 (+58%, 2024-26); days 64 -> 60 and 67 -> 65; own cash $1,332 -> $1,232, bad case $5,328 -> $4,312 and $4,662 -> $3,834; holds at full and half edge and in the bad-stops stress. Repeated identically. Arm A loses 5-12%, so the whole gain comes from file 4, and the pass depends on the strike question.
+- $25K -> three $10K: A +23% / +16%, B +99% / +93%, FAIL on days only (+1 / +5). $50K -> four $10K: A FAIL; B +40% / +47%, FAIL on days (+2 / +5) and red share 2024-26 (+1.6 points).
+- One of six cells passed; the size of the gain makes chance unlikely, but it is the same 1.4% effect as CFDFRISK, not a new edge. In CFDFRISK the $10K pause was 5%; here 3%.
+- The files in `presets/` for the $10K keep the 5% pause. CFDFRISK measured them on other shuffles: $3,851 / $4,025 a year per account (x8 = about $30,800 / $32,200), days 61 / 67. So the pause is not what decides this result, and the files are not changed.

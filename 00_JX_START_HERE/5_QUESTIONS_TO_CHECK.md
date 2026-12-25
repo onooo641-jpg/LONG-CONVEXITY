@@ -4,7 +4,7 @@ A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Au
 
 ## FundingPips: one question, only once you are $308 ahead (25 Dec)
 
-"On 1 Step Flex with the Bi-Weekly 80% reward cycle, does the 1% striking system apply?" Worth about $1,600 a year on the $10K. If the answer is no, load `fundingpips10k_funded_once_300_ahead`. If it is yes or unclear, stay on `fundingpips10k_funded_after_first_payout`. Nothing to do before that.
+"On 1 Step Flex with the Bi-Weekly 80% reward cycle, does the 1% striking system apply?" Worth about $1,600 a year on one $10K, and about $9,000 to $11,000 a year later if you run eight $10K instead of one $100K. If the answer is no, load `fundingpips10k_funded_once_300_ahead`. If it is yes or unclear, stay on `fundingpips10k_funded_after_first_payout`. Nothing to do before that.
 
 ## A. Three checks left (23 Dec, after reading the firms' own websites)
 

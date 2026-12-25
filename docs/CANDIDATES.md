@@ -620,3 +620,5 @@ Not a separate idea, so not numbered.
 | CFDPHASE | Separate stop and target for challenge and funded | `docs/PREREG_CFDPHASE_20261224.md` | FAIL: gain only in 2016-23 |
 | CFDZERO | Is the CFD profit a bug? Rebuild from raw prices | `docs/PREREG_CFDZERO_20261225.md` | No engine bug (within 3%); found a one-minute-early entry in later checks: surviving share 57%, not 66% |
 | CFDFRISK | FundingPips funded risk above 1% now the 5x cap is gone | `docs/PREREG_CFDFRISK_20261225.md` | PASS at $10K once $308 ahead (+68% / +67%); $25K FAIL on bad-case cash by $1-4 |
+| CFDAHEAD | Bigger funded trades once four fees ahead, nine accounts at other CFD firms | `docs/PREREG_CFDAHEAD_20261225.md` | PASS at Venus only (+63% / +66%), not counted: no payout proof. Rest FAIL |
+| CFDSPLIT | Several FundingPips $10K instead of one bigger account | `docs/PREREG_CFDSPLIT_20261225.md` | PASS: eight $10K with file 4 for one $100K (+43% / +58%, less cash, faster); conditional on the strike answer. $25K and $50K swaps FAIL on days |
