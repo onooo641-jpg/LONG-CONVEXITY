@@ -20,3 +20,5 @@ At WSFunded, BrightFunded and FundingPips some arms lowered the own cash but too
 
 **Amendment 1, stage 2:** BrightFunded **FAIL** (slower and less profit in 2016-23 at the quick end). **Placebo:** real labels beat 20/20 and 20/20 (FTMO), 20/20 and 20/20 (AIFO), 19/20 and 20/20 (CMC): PASS. Adopted: FTMO $10K (bot v1.35 `InpChalClean`, `InpChalMessy`); AIFO and CMC in the figures and noted for when they open.
 **Bot check in MetaTrader (written before the run):** test table with a different number in every band; the balance, band, cleanness, size and skipped mornings must equal a separate Python account on every day.
+
+**Bot check in MetaTrader (run 51783933937):** 0 compile errors; 775 mornings, 625 trades, 18 new accounts, all eight bands used, 0 mistakes in band, size and skipped mornings. In 10 cases the balance differed by 3 to 5 cents because the journal rounds. (Run 51782792339 listed those 10 as mistakes; the check now lists them apart.)

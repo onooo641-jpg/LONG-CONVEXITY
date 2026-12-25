@@ -100,6 +100,7 @@ All of this passed on 2,400 new random histories per market, at the slow and the
 | **FTMO, AIFO, CMC $10K** (new) | Challenge size now depends on the balance and on whether the morning is clean. Average own cash 13% to 25% lower, +8% to +16% profit, 2 to 15 days faster |
 | **Blueberry Prime** (new) | After a failed phase 2, pay the reset (normal price): you stay in phase 2. 2 to 5 days faster, +1% to +4%, typical own cash $448 to $336 at $10K in 2016-23 |
 | FundingPips, Blueberry (both), WSFunded, Finotive, FXIFY, BrightFunded, Audacity $10K (new) | Same idea tried: less own cash always cost days or profit, or failed on new histories, so not used |
+| All eleven $10K accounts (new) | Smaller funded trades below the start until the first payout: at most 7% less own cash, with less profit, so not used |
 | Blueberry Flex, FXIFY $200K | Not used: poorer in 2024-26, or more losing first years |
 | **CMC, AIFO, WSFunded, BrightFunded** (earlier today) | New settings passed: 9 to 31 days faster and +5% to +33% profit, no extra cash |
 | Venus, FTMO (earlier today) | Better on average too (+4% to +21%, 14 to 33 days faster), but one own-cash check failed, so not used |

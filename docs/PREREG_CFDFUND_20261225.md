@@ -13,3 +13,5 @@
 **Stage 2** (seeds 967-978, both markets, slow and quick, 57%; full and bad edge for profit -1%): same PASS rule as CFDSTATE stage 2: nothing worse in any cell and mean own cash lower in every cell. No follow-up on a failure.
 
 **Stage 1:** one pick, Audacity (funded x0.8 below the start, pause 4%, challenge table without messy mornings until half of the target): mean own cash -31%, 21 days faster. All others: no arm.
+
+**Stage 2:** Audacity **FAIL**: own cash -18 to -25%, but the first payout 15 to 21 days later in 2024-26 and the profit up to 1.1% lower. CFDFUND closed, nothing adopted.

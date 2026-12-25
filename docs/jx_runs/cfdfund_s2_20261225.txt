@@ -1,0 +1,10 @@
+Audacity Ability One 10K funded x (0.8, 1.0, 1.0), pause 0.04, table ((0.015, 0.015, 0.015, 0.015, 0.0, 0.0, 0.0, 0.015),)
+  slow  16-23 today  1,618/yr, day 207 (slow 590), own cash  553 / 2,133, mean   760, year 1    630, red 30.1%, fees/yr   664
+             new    1,671/yr, day 210 (slow 613), own cash  395 / 1,659, mean   569, year 1    785, red 26.0%, fees/yr   516 | profit +3.3%, mean cash -25%
+  slow  24-26 today  2,420/yr, day 168 (slow 483), own cash  395 / 1,738, mean   572, year 1  1,695, red 20.2%, fees/yr   515
+             new    2,405/yr, day 183 (slow 527), own cash  316 / 1,343, mean   455, year 1  1,710, red 21.8%, fees/yr   381 | profit -0.6%, mean cash -21%
+  quick 16-23 today  1,766/yr, day 204 (slow 581), own cash  553 / 2,212, mean   756, year 1    734, red 28.2%, fees/yr   671
+             new    1,790/yr, day 204 (slow 610), own cash  395 / 1,659, mean   576, year 1    851, red 25.4%, fees/yr   520 | profit +1.4%, mean cash -24%
+  quick 24-26 today  2,375/yr, day 164 (slow 505), own cash  395 / 1,817, mean   603, year 1  1,702, red 21.0%, fees/yr   541
+             new    2,350/yr, day 185 (slow 541), own cash  395 / 1,422, mean   492, year 1  1,544, red 23.8%, fees/yr   406 | profit -1.1%, mean cash -18%
+RESULT Audacity Ability One 10K: FAIL: slow 66 16-23 days; slow 66 16-23 slow case; slow 66 24-26 days; slow 66 24-26 slow case; slow 66 24-26 profit; slow 66 24-26 red; slow full 24-26 profit; quick 66 16-23 slow case; quick 66 24-26 days; quick 66 24-26 slow case; quick 66 24-26 profit; quick 66 24-26 year 1; quick 66 24-26 red; quick full 24-26 profit

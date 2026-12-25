@@ -11,6 +11,8 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 **Ways to need less own cash (25 Dec):** challenge size by balance and clean mornings at FundingPips, Blueberry Prime and Flex, WSFunded, Finotive and FXIFY: skipping messy mornings cuts yearly fees by up to 36%, but then the first payout comes later (up to 41 days) and profit falls. BrightFunded (own cash 18% to 28% lower) and Audacity (12% to 18% lower) failed on new histories: slower in one market.
 
+**Smaller funded trades below the start until the first payout (25 Dec):** tried at all eleven $10K accounts. It saves at most 7% of the own cash, and profit falls. Together with fewer messy challenge mornings Audacity needs 18% to 25% less cash, but pays 15 to 21 days later in 2024-26.
+
 **FundingPips $10K, faster first payout (25 Dec):** closing the trade as soon as a small payout (1.3% to 4%) is secured, at 0.8% to 1.7% risk. With slow payouts the first money comes 6 to 10 days sooner with 1% to 3% more profit. With quick payouts in 2024-26 it loses about 2% if the edge is fully intact, or needs more bad-case cash at the bigger sizes. Doing the same for later payouts lowers profit.
 
 **FundingPips $10K (25 Dec):** dropping a badly losing funded account and buying a new one costs 16% to 45% of the profit. Challenge risk above 1.7% is up to 9 days faster but needs $77 to $231 more of your own cash. Later payouts from 3% or an earlier step-up earn more, but own cash goes up a little. On Demand (100% split) needs 7 winning days per payout, no day above 35% of the profit, and gives strikes for losses over 1%.
