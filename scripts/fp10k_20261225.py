@@ -66,6 +66,7 @@ class Arm:
     c2: float = 0.                                                          # funded: from this cleanness the size is x xh, below it x xl (0 = off)
     xl: float = 1.
     xh: float = 1.
+    st: int = 0                                                             # messy first funded morning: 0 = clock runs without a trade (wrong), -1 = clock waits for a trade, 1 = smallest trade
 
 
 OLD = dict(wait=0, proc=0, arrive=0, daybal=False, open=False, news=0)
@@ -268,6 +269,7 @@ def run(path, a, edge="66"):
                     due += 14 * DAY
                 if day < start_day:
                     continue
+            tiny = due is None
             if due is None:
                 due = t0 + 14 * DAY
             if a.rq and a.open and t0 >= due and bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):
@@ -280,7 +282,13 @@ def run(path, a, edge="66"):
             if bal >= ((a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
                 continue
         if (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if funded else a.cc):
-            continue                                                        # messy opening move: no trade
+            if not funded or not a.st or not tiny:
+                continue                                                    # messy opening move: no trade
+            if a.st < 0:
+                due = None
+                continue
+        else:
+            tiny = False
         # today's position
         rk = er if not funded else a.rf3 if three else (locked if locked is not None else a.rf1 if t0 > big else a.rf0)
         lev = cap if funded else (40 / 3 if three else a.levc)
@@ -291,6 +299,8 @@ def run(path, a, edge="66"):
         elif funded and a.c2:
             rk = min(rk * (a.xh if p["eff"][i] >= a.c2 else a.xl), .024 if three else .0165)
         u = math.floor(min(rk * K / S[i], lev * K / PX[i]) / UNIT + 1e-9) * UNIT
+        if tiny:
+            u = UNIT
         cost = u * frac * PX[i]
         net, mae, mfe = u * PTS[i] - cost, u * MAE[i], u * MFE[i]
         nw = p["nw"].get(i) if a.nwait and funded else None

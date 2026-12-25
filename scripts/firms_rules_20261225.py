@@ -82,6 +82,7 @@ class Arm:
     cf: float = 0.                                                          # CFDAGREE: least cleanness of the opening move on funded accounts
     rf: float = 1.                                                          # x the funded risk (before and after the first payout)
     cf2: float = 0.                                                         # CFDCLEAN2: least cleanness on funded accounts once a payout has ever been made
+    st: int = 0                                                             # messy first funded morning: 0 = clock runs without a trade (wrong), -1 = clock waits, 1 = a trade at 0.1% risk
     rf2: float = 1.                                                         # x the funded risk from then on
     on: tuple = ("wait", "proc", "arrive", "daybal", "open", "news", "minpay")
 
@@ -122,7 +123,7 @@ def run(path, F, a, edge="66"):
     nw = p["nw"] if a.nwait and F.news in ("5", "2") else {}
     risk = (F.risk[0] * a.er, F.risk[1] * a.rf, F.risk[1] * a.rf0 * a.rf)
     ev, reqs = [(lo, -F.fee)], []
-    ph, last, used = 0, len(F.evals), False
+    ph, last, used, tiny = 0, len(F.evals), False, False
     bal = peak = best = 0.
     days = pd = strikes = npay = 0
     struck, due, start, ever = False, None, -1, False
@@ -173,19 +174,27 @@ def run(path, F, a, edge="66"):
                     if F.pdays:
                         pd = 0
                     due += F.every * DAY
+            tiny = due is None
             if due is None:
                 due = t0 + first * DAY
         if funded and bal - F.buffer * K >= a.pause * K and not ready():
             days += 0                                                       # the bot waits for the date
             if not (opn and not F.qdays and t0 >= due):
                 continue
-        if funded and a.cf and p["eff"][i] < a.cf:
-            continue                                                        # messy opening move: no trade
-        if funded and ever and a.cf2 and p["eff"][i] < a.cf2:
-            continue
+        tiny = funded and not F.qdays and tiny
+        if funded and (a.cf and p["eff"][i] < a.cf or ever and a.cf2 and p["eff"][i] < a.cf2):
+            if not a.st or not tiny:
+                continue                                                    # messy opening move: no trade
+            if a.st < 0:
+                due = None
+                continue
+        else:
+            tiny = False
         rk = risk[0] if not funded else risk[1] if npay or ever and a.cf2 else risk[2]
         if funded and ever:
             rk *= a.rf2
+        if tiny:
+            rk = .001
         q = min(rk * K / S[i], F.lev[funded] * K / PX[i])
         cost = q * frac * PX[i]
         net, mae, mfe = q * PTS[i] - cost, q * MAE[i], q * MFE[i]

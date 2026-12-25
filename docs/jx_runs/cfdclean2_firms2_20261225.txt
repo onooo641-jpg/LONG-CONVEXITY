@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/LONG-CONVEXITY/scripts/cfdclean2_20261225.py", line 239, in <module>
+    {"raw": raw, "account": account, "funding": funding, "firms1": lambda: firms(1), "firms2": lambda: firms(2)}[sys.argv[1]]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/user/LONG-CONVEXITY/scripts/cfdclean2_20261225.py", line 239, in <lambda>
+    {"raw": raw, "account": account, "funding": funding, "firms1": lambda: firms(1), "firms2": lambda: firms(2)}[sys.argv[1]]()
+                                                                                                       ~~~~~^^^
+  File "/home/user/LONG-CONVEXITY/scripts/cfdclean2_20261225.py", line 217, in firms
+    pick["FTMO Swing"].pop("pause")                                         # 3% is its $10K file only; there it is in use already
+    ~~~~^^^^^^^^^^^^^^
+KeyError: 'FTMO Swing'

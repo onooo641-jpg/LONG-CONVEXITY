@@ -48,3 +48,9 @@ Parts 2 and 3: $10K rules, 2016-23, seeds 821-822; the best profit among version
 - **WSFunded** allows 2.5% per trade idea: x2.5 is 3.1%, out; the present x1.5 stays. No WSFunded stage 2.
 - **Blueberry Prime, FXIFY, FundingPips $100K:** x1.5 instead of x2. The step to x2 adds little and looks more like the "high-risk" trading these firms warn about.
 Stage 2 therefore: Finotive 1-Phase x1.5, Blueberry Prime x1.5, Blueberry Flex x1, FXIFY x1.5, CMC x1.25 (first size x0.75), FundingPips $100K x1.5 (all after the first payout), Venus x2 / 0.75, FTMO x2 / 0.75, AIFO x1.5 / 0.94.
+
+## Amendment 3 (written before running): the payout clock, a mistake in CFDAGREE's figures
+FundingPips' page (article 34501697434385): "every 14 calendar days after the first **executed** trade on Master". The simulators started the clock on the first funded morning, also when that morning was messy and no trade was made. So the clean-rule figures are too fast wherever a first funded morning is skipped.
+- `st = -1`: the clock starts at the first real trade (what bot v1.32 does today).
+- `st = 1`: on the first funded morning the bot always trades; if it is messy, with the smallest position (0.01 lot; at the other firms a position risking 0.1%). Known at 09:36: no entry deal on this account yet.
+Runs: FundingPips $10K, seeds 711-722 (the ones used for the figures on Jx's page) against the plan before the clean rule, slow and quick, both markets, 57 / full / bad: the same checks as CFDAGREE stage 2. The better of the two that passes is used and all pages are corrected. The same for the other firms with the filter from the first funded day (Venus, WSFunded, BrightFunded, FTMO, AIFO, Audacity, Finotive Pro), against their settings without the filter. Firms with the filter only after the first payout have the same gap on later accounts and get the same treatment.

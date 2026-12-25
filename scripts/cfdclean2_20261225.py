@@ -234,6 +234,32 @@ def firms(stage):
             print(f"RESULT {m} {v}:", "PASS" if not fail else "FAIL: " + "; ".join(fail), flush=True)
 
 
+def clock(quick):
+    """amendment 3, FundingPips $10K: against the plan before the clean rule"""
+    from dataclasses import replace
+
+    import scripts.cfdagree_20261225 as A
+    N = A.N
+    A.rules()
+    SS = range(711, 723)
+    B = replace(A.BASE, **(N.QUICK if quick else {}))
+    C = replace(B, **A.VER["A"])
+    V = {"as published (clock without a trade)": C, "clock waits for a clean morning": replace(C, st=-1), "smallest trade on the first morning": replace(C, st=1)}
+    r = A.many([(None, a, e, q, s) for a in (B, *V.values()) for e in ("66", "full", "bad") for q in N.POOLS for s in SS])
+    al = lambda a, e, q: np.concatenate([r[(None, a, e, q, s)] for s in SS])
+    for n, a in V.items():
+        fail = []
+        for e in ("66", "full", "bad"):
+            for q in N.POOLS:
+                b, w = al(B, e, q), al(a, e, q)
+                g = w[:, 0].mean() / b[:, 0].mean() - 1
+                bad = A.checks(w, b, None, None) + (["days"] if N.med(w[:, 2]) > N.med(b[:, 2]) else [])
+                fail += [f"{e} {q} {x}" for x in (bad + (["+5%"] if g < (0. if quick else .05) else []) if e == "66" else ["profit"] if g < -.01 else [])]
+                if e == "66":
+                    print(f"{'quick' if quick else 'slow'} {q} | before {N.line(b)}\n{'new':>13s}    {N.line(w)} | {g:+.1%}")
+        print(f"RESULT {'quick' if quick else 'slow'} {n}:", "PASS" if not fail else "FAIL: " + "; ".join(fail))
+
+
 if __name__ == "__main__":
     SEE = "see" in sys.argv
-    {"raw": raw, "account": account, "funding": funding, "firms1": lambda: firms(1), "firms2": lambda: firms(2)}[sys.argv[1]]()
+    {"raw": raw, "account": account, "funding": funding, "clock": lambda: clock("quick" in sys.argv), "firms1": lambda: firms(1), "firms2": lambda: firms(2)}[sys.argv[1]]()
