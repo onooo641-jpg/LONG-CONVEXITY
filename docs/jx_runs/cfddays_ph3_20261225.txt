@@ -1,0 +1,18 @@
+  slow  16-23 today   3,200/yr, day  78, own cash   237 /    873, year 1   2,618, red  9.3%
+             new     3,547/yr, day  66, own cash   237 /    869, year 1   2,972, red  7.0% | +10.8%
+  slow  24-26 today   3,578/yr, day  77, own cash   158 /    632, year 1   3,011, red  4.8%
+             new     4,081/yr, day  63, own cash   158 /    621, year 1   3,578, red  2.6% | +14.1%
+  quick 16-23 today   3,543/yr, day  71, own cash   237 /    869, year 1   2,974, red  8.4%
+             new     3,987/yr, day  57, own cash   237 /    869, year 1   3,438, red  5.7% | +12.5%
+  quick 24-26 today   4,154/yr, day  65, own cash   158 /    556, year 1   3,620, red  2.9%
+             new     4,650/yr, day  59, own cash   195 /    632, year 1   4,180, red  1.6% | +11.9%
+RESULT AIFO 2-Step 10K: FAIL: quick 66 24-26 own cash; quick 66 24-26 bad-case cash
+  slow  16-23 today   1,529/yr, day 147, own cash   294 /    980, year 1   1,005, red 24.1%
+             new     1,649/yr, day 129, own cash   294 /    980, year 1   1,146, red 21.0% | +7.9%
+  slow  24-26 today   1,798/yr, day 140, own cash   196 /    784, year 1   1,331, red 16.4%
+             new     1,866/yr, day 130, own cash   196 /    784, year 1   1,430, red 14.8% | +3.8%
+  quick 16-23 today   1,596/yr, day 140, own cash   294 /  1,043, year 1   1,083, red 23.9%
+             new     1,725/yr, day 126, own cash   294 /    996, year 1   1,228, red 20.6% | +8.1%
+  quick 24-26 today   1,890/yr, day 129, own cash   196 /    686, year 1   1,445, red 15.1%
+             new     1,967/yr, day 120, own cash   196 /    686, year 1   1,547, red 12.5% | +4.1%
+RESULT FTMO Swing 10K: PASS

@@ -101,6 +101,8 @@ def part_c(stage):
     if stage == 1:
         pol = {"Blueberry Prime 10K": ("2", "2f", "12", "12f"), "Blueberry Flex 10K": ("1", "1f")}
         SS, Z, E, Q = range(861, 865), (0,), ("66",), ("16-23",)
+    elif stage == 3:
+        pol, SS, Z, E, Q = {"Blueberry Prime": ("2",)}, range(865, 871), (0, 1), ("66", "full", "bad"), N.POOLS
     else:
         pol = {x.split("|")[0].split("CHOICE")[1].strip(): (x.split("|")[1].strip(),) for x in open("docs/jx_runs/cfddays_c1_20261225.txt") if "CHOICE" in x and x.split("|")[1].strip() != "none"}
         SS, Z, E, Q = range(865, 871), (0, 1), ("66", "full", "bad"), N.POOLS
@@ -212,4 +214,4 @@ def strict():
 
 
 if __name__ == "__main__":
-    {"a": lambda: part_a("quick" in ARGS), "firms": firms, "b": part_b, "c1": lambda: part_c(1), "c2": lambda: part_c(2), "fpreset": fpreset, "strict": strict, "ph1": lambda: phases(1), "ph2": lambda: phases(2), "ph3": lambda: phases(3)}[ARGS[0]]()
+    {"a": lambda: part_a("quick" in ARGS), "firms": firms, "b": part_b, "c1": lambda: part_c(1), "c2": lambda: part_c(2), "c3": lambda: part_c(3), "fpreset": fpreset, "strict": strict, "ph1": lambda: phases(1), "ph2": lambda: phases(2), "ph3": lambda: phases(3)}[ARGS[0]]()

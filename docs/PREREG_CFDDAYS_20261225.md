@@ -36,3 +36,7 @@ Blueberry Prime (with the P2 reset), WSFunded, AIFO, FTMO. Phase 1 risk x 0.85 /
 
 ## Amendment 4 (written before running; it goes against "no further follow-up" above, so it is said openly)
 The 95% own-cash figure moves in steps of one fee and 1,200 histories can't settle a $8-34 difference. The same two arms, no new choice, the same rule with zero tolerance, on 4 times as many fresh histories (seeds 901-924, 4,800 a cell; 57% edge, slow and quick, both markets; the full-edge and bad-stops checks were passed). This result is final either way: a failure stays a failure.
+
+**Result amendment 4 (`cfddays_ph3`):** FTMO $10K **PASS** (+7.9 / +3.8% slow, +8.1 / +4.1% quick; days 147/140 -> 129/130, 140/129 -> 126/120; own cash not higher in any cell). AIFO $10K **FAIL, final**: own cash $158 -> $195 in one cell (quick, 2024-26), otherwise +11 to +14% and 6-14 days faster.
+
+**Note before running:** the P2 reset at Blueberry Prime $100K ($812, the same terms and the same price ratio): one run of the part C check with policy P2, seeds 865-870; adopted there only if it passes.
