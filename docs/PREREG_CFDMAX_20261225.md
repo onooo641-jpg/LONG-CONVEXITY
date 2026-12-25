@@ -1,0 +1,7 @@
+# CFDMAX: the ceiling of funded sizing after the first payout, $10K accounts, 25 Dec 2026
+
+**Question (Jx: more profit with less capital, one $10K account, no later first payout).** After the first payout the size of the funded trades changes neither the first payout date nor (almost) the own cash. So far it was one flat risk plus a pause. How much more could the best possible policy earn, choosing the risk from the balance, the days left to the payout date and whether the morning is clean?
+
+**Stage 0 (desk, exact chain, fitted on 2016-23 only):** average profit per year of today's flat rule and of the unrestricted best policy, same chain, same trade sample (57% edge plus 1 point worse), same costs, size limits and risk caps as CFDFUND; payouts whenever due and above the smallest request; a lost account costs today's average fees and mornings to get funded again. KILL per account if the best policy earns less than 10% more than today's rule.
+**Stage 1** (only accounts above that): a simple version of the best policy (at most three balance bands x two day bands x clean/messy, never more risk after a loss except leaving the pause) in the full simulator, 2016-23, slow, seeds 1021-1024: profit at least +5%, nothing worse as in CFDSTATE.
+**Stage 2:** seeds 1025-1036, both markets, slow and quick, 57%; full and bad edge not below -1%; nothing worse in any cell and profit at least +3% in every cell = PASS. No follow-up on a failure.
