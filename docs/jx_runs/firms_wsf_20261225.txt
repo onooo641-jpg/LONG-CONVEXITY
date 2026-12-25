@@ -1,26 +1,26 @@
 WSFunded Ultra Arm(end=0, er=1.2, rf0=1.0, m=0.0, pause=0.05, nwait=True, on=('wait', 'proc', 'arrive', 'daybal', 'open', 'news', 'minpay'))
   slow 66   16-23 today  18,419/yr, day 100, own cash 2,116 /  7,935, year 1  13,367, red 16.4%
-                    new    20,944/yr, day  92, own cash 1,587 /  6,877, year 1  16,442, red 11.8% | profit +14%
+                    new    20,583/yr, day  93, own cash 1,587 /  6,877, year 1  16,211, red 12.5% | profit +12%
   slow 66   24-26 today  19,549/yr, day 106, own cash 1,587 /  6,877, year 1  14,660, red 13.1%
-                    new    22,868/yr, day  98, own cash 1,587 /  5,819, year 1  17,562, red  9.2% | profit +17%
+                    new    21,890/yr, day  98, own cash 1,587 /  5,819, year 1  17,108, red  9.9% | profit +12%
   slow full 16-23 today  21,844/yr, day  95, own cash 1,925 /  7,406, year 1  16,805, red 12.5%
-                    new    24,364/yr, day  87, own cash 1,587 /  6,348, year 1  20,173, red  8.6% | profit +12%
+                    new    23,993/yr, day  87, own cash 1,587 /  6,622, year 1  19,834, red  8.8% | profit +10%
   slow full 24-26 today  26,950/yr, day  91, own cash 1,587 /  5,290, year 1  21,685, red  6.9%
-                    new    29,913/yr, day  86, own cash 1,587 /  4,890, year 1  25,216, red  5.4% | profit +11%
+                    new    28,924/yr, day  86, own cash 1,587 /  5,070, year 1  23,898, red  5.5% | profit +7%
   slow bad  16-23 today  17,810/yr, day 102, own cash 2,116 /  8,156, year 1  12,419, red 18.4%
-                    new    20,541/yr, day  95, own cash 1,803 /  6,877, year 1  16,223, red 13.0% | profit +15%
+                    new    20,170/yr, day  98, own cash 2,116 /  7,068, year 1  15,874, red 13.2% | profit +13%
   slow bad  24-26 today  18,345/yr, day 109, own cash 2,116 /  7,406, year 1  13,211, red 15.1%
-                    new    21,674/yr, day  99, own cash 1,587 /  6,348, year 1  16,594, red 10.8% | profit +18%
+                    new    20,814/yr, day 101, own cash 1,587 /  6,348, year 1  15,529, red 11.4% | profit +13%
   quick 66   16-23 today  20,647/yr, day  91, own cash 2,116 /  8,011, year 1  16,536, red 14.6%
-                    new    22,860/yr, day  86, own cash 1,587 /  7,406, year 1  19,226, red 10.5% | profit +11%
+                    new    22,457/yr, day  86, own cash 1,587 /  7,406, year 1  18,875, red 10.9% | profit +9%
   quick 66   24-26 today  19,096/yr, day 105, own cash 2,116 /  7,406, year 1  15,324, red 15.0%
-                    new    22,412/yr, day  95, own cash 1,587 /  5,889, year 1  17,696, red 10.5% | profit +17%
+                    new    21,369/yr, day  95, own cash 1,587 /  5,980, year 1  17,006, red 11.0% | profit +12%
   quick full 16-23 today  24,392/yr, day  84, own cash 1,587 /  6,877, year 1  20,289, red 10.5%
-                    new    26,439/yr, day  81, own cash 1,587 /  6,877, year 1  22,330, red  7.6% | profit +8%
+                    new    26,091/yr, day  81, own cash 1,587 /  6,877, year 1  22,065, red  7.6% | profit +7%
   quick full 24-26 today  26,826/yr, day  88, own cash 1,587 /  5,928, year 1  22,990, red  7.9%
-                    new    29,495/yr, day  84, own cash 1,587 /  5,290, year 1  25,638, red  5.9% | profit +10%
+                    new    28,401/yr, day  84, own cash 1,587 /  5,290, year 1  25,043, red  6.2% | profit +6%
   quick bad  16-23 today  20,114/yr, day  93, own cash 2,116 /  8,235, year 1  15,595, red 15.2%
-                    new    22,415/yr, day  86, own cash 1,587 /  7,406, year 1  18,387, red 11.0% | profit +11%
+                    new    22,003/yr, day  86, own cash 1,782 /  7,406, year 1  18,226, red 11.1% | profit +9%
   quick bad  24-26 today  17,475/yr, day 112, own cash 2,116 /  8,355, year 1  13,518, red 17.1%
-                    new    20,898/yr, day 100, own cash 1,882 /  7,030, year 1  16,442, red 12.6% | profit +20%
+                    new    19,991/yr, day 102, own cash 1,961 /  7,065, year 1  15,326, red 12.9% | profit +14%
   RESULT WSFunded Ultra PASS

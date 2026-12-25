@@ -1,0 +1,18 @@
+Arm(end=0, er=1.2, rf0=1.0, m=0.0, pause=0.05, nwait=True, on=('wait', 'proc', 'arrive', 'daybal', 'open', 'news', 'minpay'))
+WSFunded Ultra | slow  | 16-23 | A | 20,058/yr | first money day  101 (10/25/75/90%: 39/58/177/270), requested day  99 | first payout 4157 | own cash 2116 / 7451 | year 1 16,229 / -5,328 | red 13.4% | fees/yr 4,997
+WSFunded Ultra | slow  | 16-23 | B | 19,470/yr | first money day  101 (10/25/75/90%: 39/58/179/274), requested day  99 | first payout 4151 | own cash 2116 / 7621 | year 1 15,518 / -5,595 | red 13.8% | fees/yr 5,018
+WSFunded Ultra | slow  | 16-23 | C | 17,756/yr | first money day  112 (10/25/75/90%: 42/60/191/305), requested day 108 | first payout 3918 | own cash 2116 / 8312 | year 1 13,000 / -6,348 | red 18.1% | fees/yr 5,095
+          profit of A against C +13.0%; without the wait -2.9%, days +0
+WSFunded Ultra | slow  | 24-26 | A | 22,386/yr | first money day  102 (10/25/75/90%: 42/59/170/259), requested day 100 | first payout 3966 | own cash 1587 / 5819 | year 1 17,835 / -3,783 | red  9.7% | fees/yr 4,112
+WSFunded Ultra | slow  | 24-26 | B | 20,173/yr | first money day  106 (10/25/75/90%: 42/60/178/267), requested day 102 | first payout 3985 | own cash 1587 / 6271 | year 1 16,230 / -4,316 | red 11.6% | fees/yr 4,244
+WSFunded Ultra | slow  | 24-26 | C | 19,948/yr | first money day  109 (10/25/75/90%: 42/64/185/288), requested day 107 | first payout 4130 | own cash 2106 / 6708 | year 1 15,588 / -4,763 | red 14.1% | fees/yr 4,362
+          profit of A against C +12.2%; without the wait -9.9%, days +4
+WSFunded Ultra | quick | 16-23 | A | 21,924/yr | first money day   93 (10/25/75/90%: 36/52/164/254), requested day  92 | first payout 4204 | own cash 2116 / 7406 | year 1 17,862 / -5,290 | red 11.8% | fees/yr 5,270
+WSFunded Ultra | quick | 16-23 | B | 21,535/yr | first money day   94 (10/25/75/90%: 36/52/165/255), requested day  93 | first payout 4204 | own cash 2116 / 7551 | year 1 17,416 / -5,290 | red 12.2% | fees/yr 5,282
+WSFunded Ultra | quick | 16-23 | C | 19,648/yr | first money day  101 (10/25/75/90%: 36/53/177/283), requested day 100 | first payout 3847 | own cash 2116 / 7950 | year 1 15,280 / -6,346 | red 16.0% | fees/yr 5,321
+          profit of A against C +11.6%; without the wait -1.8%, days +1
+WSFunded Ultra | quick | 24-26 | A | 21,842/yr | first money day  100 (10/25/75/90%: 37/57/171/273), requested day  99 | first payout 3903 | own cash 1587 / 6348 | year 1 17,672 / -4,453 | red 11.2% | fees/yr 4,434
+WSFunded Ultra | quick | 24-26 | B | 19,742/yr | first money day  102 (10/25/75/90%: 37/57/178/283), requested day 101 | first payout 3977 | own cash 1847 / 6877 | year 1 15,853 / -4,827 | red 13.0% | fees/yr 4,547
+WSFunded Ultra | quick | 24-26 | C | 19,673/yr | first money day  106 (10/25/75/90%: 38/58/186/295), requested day 105 | first payout 4214 | own cash 2116 / 7406 | year 1 15,273 / -5,671 | red 14.6% | fees/yr 4,650
+          profit of A against C +11.0%; without the wait -9.6%, days +2
+RESULT WSFunded Ultra: settings STAY | wait STAYS (without it -6.0% on average)

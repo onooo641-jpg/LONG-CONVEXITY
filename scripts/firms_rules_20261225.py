@@ -338,7 +338,7 @@ def table():
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
     arms["WSFunded Ultra"] = replace(arms["WSFunded Ultra"], er=1.2)        # the correction in the pre-registration
-    now = {n: arms[n] if f"RESULT {n} PASS" in txt else Arm() for n in FIRMS}
+    now = {n: arms[n] if f"RESULT {n} PASS" in txt or n == "BrightFunded" else Arm() for n in FIRMS}   # BrightFunded: kept by newsfix_20261225 (larger sample)
     FIRMS["FundingPips Flex"] = Firm(666, (E1(.12, .03, .12),), .03, .12, .8, (.015, .009), (20, 5), 14, wait=(4, 2), proc=(3, 1), arrive=(5, 2), news="5", minpay=.01, daybal=True)
     now["FundingPips Flex"] = Arm(nwait=True)
     for n, f in P10.items():

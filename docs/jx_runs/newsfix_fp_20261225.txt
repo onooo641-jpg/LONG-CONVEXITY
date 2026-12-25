@@ -1,0 +1,17 @@
+FundingPips $10K | slow  | 16-23 | A |  4,052/yr | first money day   60 (10/25/75/90%: 31/42/105/157), requested day  53 | first payout  261 | own cash 154 /  616 | year 1 2,477 /  -193 | red  7.5% | fees/yr 1,224
+FundingPips $10K | slow  | 16-23 | B |  3,875/yr | first money day   63 (10/25/75/90%: 31/42/107/164), requested day  56 | first payout  266 | own cash 162 /  668 | year 1 2,302 /  -286 | red  8.4% | fees/yr 1,222
+FundingPips $10K | slow  | 16-23 | C |  3,418/yr | first money day   74 (10/25/75/90%: 35/45/128/197), requested day  67 | first payout  318 | own cash 154 /  616 | year 1 2,107 /  -307 | red  9.5% | fees/yr 1,059
+          profit of A against C +18.6%; without the wait -4.4%, days +3
+FundingPips $10K | slow  | 24-26 | A |  4,663/yr | first money day   57 (10/25/75/90%: 32/39/95/147), requested day  50 | first payout  247 | own cash 154 /  473 | year 1 2,959 /    72 | red  4.3% | fees/yr 1,107
+FundingPips $10K | slow  | 24-26 | B |  3,965/yr | first money day   60 (10/25/75/90%: 32/42/105/156), requested day  53 | first payout  246 | own cash 154 /  539 | year 1 2,362 /  -105 | red  6.7% | fees/yr 1,137
+FundingPips $10K | slow  | 24-26 | C |  3,467/yr | first money day   72 (10/25/75/90%: 36/45/126/191), requested day  65 | first payout  267 | own cash 154 /  539 | year 1 2,216 /  -245 | red  9.1% | fees/yr   993
+          profit of A against C +34.5%; without the wait -15.0%, days +3
+FundingPips $10K | quick | 16-23 | A |  4,565/yr | first money day   52 (10/25/75/90%: 24/35/93/144), requested day  50 | first payout  250 | own cash 154 /  616 | year 1 2,949 /   -97 | red  6.0% | fees/yr 1,385
+FundingPips $10K | quick | 16-23 | B |  4,326/yr | first money day   53 (10/25/75/90%: 24/35/98/150), requested day  51 | first payout  257 | own cash 154 /  642 | year 1 2,614 /  -199 | red  7.5% | fees/yr 1,385
+FundingPips $10K | quick | 16-23 | C |  3,873/yr | first money day   66 (10/25/75/90%: 25/38/120/189), requested day  64 | first payout  321 | own cash 154 /  616 | year 1 2,511 /  -260 | red  8.7% | fees/yr 1,193
+          profit of A against C +17.9%; without the wait -5.2%, days +1
+FundingPips $10K | quick | 24-26 | A |  5,175/yr | first money day   52 (10/25/75/90%: 25/35/93/144), requested day  50 | first payout  229 | own cash 154 /  538 | year 1 3,537 /    60 | red  4.4% | fees/yr 1,254
+FundingPips $10K | quick | 24-26 | B |  4,449/yr | first money day   58 (10/25/75/90%: 28/36/101/156), requested day  56 | first payout  226 | own cash 154 /  539 | year 1 2,788 /  -113 | red  6.8% | fees/yr 1,277
+FundingPips $10K | quick | 24-26 | C |  3,843/yr | first money day   70 (10/25/75/90%: 30/39/122/186), requested day  66 | first payout  255 | own cash 154 /  579 | year 1 2,368 /  -240 | red  9.4% | fees/yr 1,115
+          profit of A against C +34.7%; without the wait -14.0%, days +6
+RESULT FundingPips $10K: settings STAY | wait STAYS (without it -9.6% on average)

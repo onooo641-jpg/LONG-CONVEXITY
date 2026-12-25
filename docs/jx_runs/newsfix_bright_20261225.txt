@@ -1,0 +1,18 @@
+Arm(end=0, er=1.3, rf0=0.75, m=0.0, pause=9.0, nwait=True, on=('wait', 'proc', 'arrive', 'daybal', 'open', 'news', 'minpay'))
+BrightFunded | slow  | 16-23 | A | 13,933/yr | first money day  113 (10/25/75/90%: 44/65/198/296), requested day 108 | first payout 3103 | own cash 3148 / 11019 | year 1 9,506 / -7,925 | red 25.1% | fees/yr 6,367
+BrightFunded | slow  | 16-23 | B | 13,416/yr | first money day  114 (10/25/75/90%: 44/65/199/303), requested day 109 | first payout 3066 | own cash 3148 / 11543 | year 1 9,224 / -7,970 | red 25.9% | fees/yr 6,386
+BrightFunded | slow  | 16-23 | C | 12,975/yr | first money day  135 (10/25/75/90%: 46/73/228/371), requested day 130 | first payout 3966 | own cash 3148 / 12231 | year 1 8,626 / -8,228 | red 28.2% | fees/yr 6,272
+          profit of A against C +7.4%; without the wait -3.7%, days +1
+BrightFunded | slow  | 24-26 | A | 17,237/yr | first money day  106 (10/25/75/90%: 45/60/179/282), requested day 101 | first payout 3608 | own cash 2099 / 9218 | year 1 12,738 / -6,821 | red 18.4% | fees/yr 5,510
+BrightFunded | slow  | 24-26 | B | 15,520/yr | first money day  109 (10/25/75/90%: 45/60/186/289), requested day 106 | first payout 3551 | own cash 2579 / 9536 | year 1 11,408 / -6,821 | red 20.2% | fees/yr 5,624
+BrightFunded | slow  | 24-26 | C | 15,580/yr | first money day  122 (10/25/75/90%: 45/66/212/336), requested day 119 | first payout 4660 | own cash 2624 / 10460 | year 1 11,259 / -7,346 | red 21.5% | fees/yr 5,786
+          profit of A against C +10.6%; without the wait -10.0%, days +3
+BrightFunded | quick | 16-23 | A | 15,191/yr | first money day   98 (10/25/75/90%: 36/56/170/263), requested day  95 | first payout 3020 | own cash 3148 / 10755 | year 1 10,510 / -7,870 | red 24.0% | fees/yr 6,869
+BrightFunded | quick | 16-23 | B | 14,701/yr | first money day   98 (10/25/75/90%: 37/56/171/267), requested day  95 | first payout 3023 | own cash 3148 / 10950 | year 1 10,197 / -7,870 | red 24.6% | fees/yr 6,878
+BrightFunded | quick | 16-23 | C | 14,081/yr | first money day  120 (10/25/75/90%: 42/64/206/330), requested day 119 | first payout 3832 | own cash 3148 / 11772 | year 1 9,275 / -8,395 | red 27.8% | fees/yr 6,704
+          profit of A against C +7.9%; without the wait -3.2%, days +0
+BrightFunded | quick | 24-26 | A | 18,501/yr | first money day  100 (10/25/75/90%: 38/56/165/263), requested day  99 | first payout 3442 | own cash 2152 / 8869 | year 1 14,203 / -6,486 | red 17.2% | fees/yr 5,868
+BrightFunded | quick | 24-26 | B | 16,709/yr | first money day  102 (10/25/75/90%: 38/57/176/276), requested day 101 | first payout 3462 | own cash 2624 / 9629 | year 1 12,522 / -6,821 | red 19.0% | fees/yr 5,982
+BrightFunded | quick | 24-26 | C | 16,261/yr | first money day  116 (10/25/75/90%: 39/64/204/330), requested day 115 | first payout 4599 | own cash 2624 / 10510 | year 1 12,038 / -7,552 | red 20.8% | fees/yr 6,189
+          profit of A against C +13.8%; without the wait -9.7%, days +2
+RESULT BrightFunded: settings STAY | wait STAYS (without it -6.6% on average)

@@ -52,56 +52,56 @@ Blueberry Flex Arm(end=0, er=1.15, rf0=0.75, m=0.0, pause=9.0, nwait=False, on=(
   RESULT Blueberry Flex FAIL: slow 66 16-23 year 1; slow 66 16-23 own cash; slow full 24-26 own cash
 WSFunded Ultra Arm(end=0, er=1.3, rf0=1.0, m=0.0, pause=0.05, nwait=True, on=('wait', 'proc', 'arrive', 'daybal', 'open', 'news', 'minpay'))
   slow 66   16-23 today  18,000/yr, day 106, own cash 2,116 /  8,464, year 1  13,655, red 17.4%
-                    new    20,581/yr, day  95, own cash 2,116 /  7,406, year 1  16,394, red 13.1% | profit +14%
+                    new    20,181/yr, day  98, own cash 2,116 /  7,406, year 1  15,959, red 13.0% | profit +12%
   slow 66   24-26 today  19,922/yr, day 115, own cash 1,750 /  6,957, year 1  14,405, red 16.4%
-                    new    23,097/yr, day 106, own cash 1,587 /  5,819, year 1  18,020, red 11.9% | profit +16%
+                    new    22,334/yr, day 106, own cash 1,587 /  5,819, year 1  17,528, red 12.2% | profit +12%
   slow full 16-23 today  21,750/yr, day  98, own cash 2,116 /  6,944, year 1  17,937, red 13.0%
-                    new    23,930/yr, day  91, own cash 1,587 /  6,348, year 1  19,847, red  9.8% | profit +10%
+                    new    23,582/yr, day  92, own cash 1,587 /  6,348, year 1  19,465, red 10.1% | profit +8%
   slow full 24-26 today  27,452/yr, day  94, own cash 1,587 /  5,819, year 1  21,538, red  8.6%
-                    new    30,163/yr, day  87, own cash 1,587 /  5,290, year 1  25,391, red  7.2% | profit +10%
+                    new    29,132/yr, day  87, own cash 1,587 /  5,290, year 1  24,633, red  7.5% | profit +6%
   slow bad  16-23 today  17,561/yr, day 107, own cash 2,116 /  8,993, year 1  13,273, red 18.5%
-                    new    20,080/yr, day  98, own cash 2,116 /  7,331, year 1  15,733, red 14.4% | profit +14%
+                    new    19,744/yr, day  98, own cash 2,116 /  7,406, year 1  15,360, red 14.5% | profit +12%
   slow bad  24-26 today  18,825/yr, day 121, own cash 2,116 /  7,381, year 1  13,426, red 16.1%
-                    new    22,087/yr, day 109, own cash 1,587 /  6,348, year 1  17,122, red 12.2% | profit +17%
+                    new    21,188/yr, day 109, own cash 1,587 /  6,348, year 1  16,372, red 12.2% | profit +13%
   quick 66   16-23 today  20,086/yr, day  93, own cash 2,116 /  7,935, year 1  16,459, red 13.6%
-                    new    23,171/yr, day  87, own cash 1,587 /  6,877, year 1  19,629, red 10.2% | profit +15%
+                    new    22,679/yr, day  87, own cash 1,587 /  6,877, year 1  18,792, red 10.5% | profit +13%
   quick 66   24-26 today  19,509/yr, day 115, own cash 2,116 /  7,084, year 1  15,148, red 18.2%
-                    new    22,242/yr, day 105, own cash 1,587 /  6,656, year 1  17,655, red 13.9% | profit +14%
+                    new    21,385/yr, day 106, own cash 1,587 /  6,877, year 1  16,877, red 14.2% | profit +10%
   quick full 16-23 today  23,715/yr, day  88, own cash 1,587 /  7,406, year 1  20,746, red 10.5%
-                    new    26,217/yr, day  81, own cash 1,587 /  6,877, year 1  23,068, red  8.0% | profit +11%
+                    new    25,850/yr, day  81, own cash 1,587 /  6,877, year 1  23,190, red  8.2% | profit +9%
   quick full 24-26 today  27,225/yr, day  93, own cash 1,587 /  6,348, year 1  22,863, red 11.1%
-                    new    29,859/yr, day  88, own cash 1,587 /  5,819, year 1  24,914, red  8.8% | profit +10%
+                    new    28,825/yr, day  91, own cash 1,587 /  5,819, year 1  23,722, red  9.1% | profit +6%
   quick bad  16-23 today  19,556/yr, day  94, own cash 2,116 /  8,464, year 1  15,818, red 14.1%
-                    new    22,413/yr, day  88, own cash 1,587 /  7,406, year 1  19,148, red 11.6% | profit +15%
+                    new    21,919/yr, day  88, own cash 1,587 /  7,406, year 1  18,666, red 11.9% | profit +12%
   quick bad  24-26 today  17,697/yr, day 120, own cash 2,116 /  7,935, year 1  13,572, red 20.5%
-                    new    20,530/yr, day 109, own cash 2,116 /  7,041, year 1  15,489, red 16.1% | profit +16%
+                    new    19,694/yr, day 112, own cash 2,116 /  7,368, year 1  14,798, red 16.9% | profit +11%
   RESULT WSFunded Ultra PASS
 BrightFunded Arm(end=0, er=1.3, rf0=0.75, m=0.0, pause=9.0, nwait=True, on=('wait', 'proc', 'arrive', 'daybal', 'open', 'news', 'minpay'))
   slow 66   16-23 today  13,262/yr, day 121, own cash 3,148 / 12,593, year 1   9,057, red 26.9%
-                    new    14,603/yr, day 100, own cash 2,624 / 10,555, year 1  10,435, red 23.0% | profit +10%
+                    new    14,285/yr, day 101, own cash 2,624 / 10,965, year 1  10,293, red 23.6% | profit +8%
   slow 66   24-26 today  16,134/yr, day 122, own cash 2,624 /  9,969, year 1  11,290, red 25.2%
-                    new    17,728/yr, day 108, own cash 2,099 /  8,446, year 1  11,944, red 20.2% | profit +10%
+                    new    17,013/yr, day 108, own cash 2,099 /  8,714, year 1  11,657, red 21.1% | profit +5%
   slow full 16-23 today  16,158/yr, day 112, own cash 2,624 / 10,870, year 1  11,106, red 21.8%
-                    new    17,591/yr, day 100, own cash 2,452 /  9,861, year 1  12,904, red 18.2% | profit +9%
+                    new    17,266/yr, day 100, own cash 2,470 /  9,969, year 1  12,490, red 18.6% | profit +7%
   slow full 24-26 today  22,153/yr, day  99, own cash 2,099 /  8,395, year 1  16,886, red 16.8%
-                    new    24,539/yr, day  94, own cash 2,099 /  7,870, year 1  18,762, red 13.5% | profit +11%
+                    new    23,682/yr, day  95, own cash 2,099 /  7,870, year 1  18,137, red 13.9% | profit +7%
   slow bad  16-23 today  12,680/yr, day 126, own cash 3,148 / 13,365, year 1   8,607, red 29.0%
-                    new    13,753/yr, day 102, own cash 2,858 / 11,464, year 1   9,844, red 23.2% | profit +8%
+                    new    13,493/yr, day 102, own cash 2,936 / 11,543, year 1   9,773, red 24.0% | profit +6%
   slow bad  24-26 today  14,530/yr, day 123, own cash 2,624 / 10,854, year 1   9,705, red 26.2%
-                    new    16,132/yr, day 114, own cash 2,624 /  8,920, year 1  10,901, red 20.9% | profit +11%
+                    new    15,398/yr, day 114, own cash 2,624 /  9,156, year 1  10,493, red 21.9% | profit +6%
   quick 66   16-23 today  14,227/yr, day 121, own cash 3,148 / 12,018, year 1  10,320, red 24.5%
-                    new    16,061/yr, day  95, own cash 2,624 / 11,018, year 1  12,458, red 19.9% | profit +13%
+                    new    15,732/yr, day  95, own cash 2,624 / 11,018, year 1  12,213, red 20.5% | profit +11%
   quick 66   24-26 today  16,539/yr, day 121, own cash 3,056 / 10,494, year 1  12,106, red 26.2%
-                    new    19,194/yr, day 102, own cash 2,520 /  9,214, year 1  13,731, red 21.4% | profit +16%
+                    new    18,373/yr, day 102, own cash 2,579 /  9,445, year 1  13,419, red 21.8% | profit +11%
   quick full 16-23 today  17,749/yr, day 106, own cash 2,624 / 10,205, year 1  13,985, red 19.4%
-                    new    19,599/yr, day  88, own cash 2,624 /  9,242, year 1  15,764, red 17.1% | profit +10%
+                    new    19,221/yr, day  88, own cash 2,624 /  9,445, year 1  15,413, red 17.4% | profit +8%
   quick full 24-26 today  22,832/yr, day 107, own cash 2,127 /  9,445, year 1  17,384, red 19.4%
-                    new    26,333/yr, day  88, own cash 2,099 /  7,606, year 1  20,785, red 14.5% | profit +15%
+                    new    25,407/yr, day  88, own cash 2,099 /  7,751, year 1  19,992, red 15.4% | profit +11%
   quick bad  16-23 today  13,661/yr, day 122, own cash 3,148 / 12,193, year 1   9,858, red 25.5%
-                    new    15,376/yr, day  95, own cash 2,816 / 11,484, year 1  11,372, red 22.2% | profit +13%
+                    new    15,052/yr, day  98, own cash 2,852 / 11,543, year 1  11,201, red 22.5% | profit +10%
   quick bad  24-26 today  14,844/yr, day 126, own cash 3,148 / 11,019, year 1  10,149, red 28.6%
-                    new    16,219/yr, day 112, own cash 2,624 / 11,019, year 1  11,597, red 25.4% | profit +9%
-  RESULT BrightFunded PASS
+                    new    15,493/yr, day 112, own cash 2,624 / 11,321, year 1  10,865, red 26.2% | profit +4%
+  RESULT BrightFunded FAIL: quick bad 24-26 own cash
 FTMO Swing Arm(end=0, er=1.15, rf0=0.75, m=0.0, pause=9.0, nwait=False, on=('wait', 'proc', 'arrive', 'daybal', 'open', 'news', 'minpay'))
   slow 66   16-23 today   9,261/yr, day 193, own cash 1,782 /  6,534, year 1   4,778, red 32.9%
                     new    10,051/yr, day 164, own cash 1,782 /  5,940, year 1   6,141, red 28.7% | profit +9%
