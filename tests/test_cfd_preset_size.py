@@ -9,7 +9,7 @@ def test_size_and_magic():
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
             rest = f.stem[len(key) + 1:]
-            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead"):
+            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead"):
                 continue
             t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
             m = re.search(r"(\d+)k$", key)
@@ -93,6 +93,7 @@ def test_challenge_risk_by_band():
     lines = (OUT.parents[1] / "docs/jx_runs/cfdstate_s1_20261225.txt").read_text().splitlines()
     todo = [(tab, k + e, lev) for firm, k, lev in (("FTMO", "ftmo10k_challenge", "6.0"), ("AIFO", "aifo10k_challenge", "20.0"))
             for tab, e in zip(json.loads(next(x for x in lines if "PICK|" + firm in x).split("|")[2]), (".set", "_phase2.set"))]
+    todo = [([min(x * 1.15, .024) for x in tab] if f.startswith("ftmo") else tab, f, lev) for tab, f, lev in todo]      # CFDEQUAL: FTMO x 1.15, at most 2.4%
     for tab, f, lev in todo:
         t = read(OUT / f)
         got = [float(x) for k in ("InpChalClean", "InpChalMessy") for x in t[k].split("/")]
@@ -106,14 +107,14 @@ def test_clean_mornings_only():
     from scripts.cfd_presets import AFTER, CLEAN
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4),
-            "ftmo_swing": ("1.125", 5), "ftmo10k": ("1.125", 5), "aifo10k": ("1.125", 5)}
+            "ftmo_swing": ("1.125", 5), "ftmo10k": ("0.84375", 5), "aifo10k": ("1.125", 5), "finotive10k": ("1.0", 2), "fxify10k": ("0.5", 1)}
     assert set(want) == set(CLEAN)
     # CFDCLEAN2: filter and size only once a payout was made; limits: Finotive's 2% strike, Blueberry 4%, FXIFY 4%, FundingPips 3%
-    late = {"finotive_1phase": 2, "finotive10k": 2, "finotive_pro": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fxify10k": 4, "fundingpips": 3}
+    late = {"finotive_1phase": 2, "finotive_pro": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fundingpips": 3}
     assert set(late) == set(AFTER) - set(CLEAN)
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
-            if f.stem[len(key) + 1:] not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead"):
+            if f.stem[len(key) + 1:] not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead"):
                 continue
             t = read(f)
             on = t["InpIsFunded"] == "true" and (key in CLEAN or key in AFTER and f.stem.endswith("_after_first_payout"))
@@ -127,6 +128,11 @@ def test_clean_mornings_only():
     assert [x["InpRiskPct"] for x in a] == ["1.4", "1.1", "1.4"] and {x["InpMaxLev"] for x in a} == {"15.0"}
     c = [read(OUT / f"aifo10k_funded{x}.set") for x in ("", "_after_first_payout", "_once_1264_ahead")]
     assert [x["InpRiskPct"] for x in c] == ["1.125", "1.5", "2.25"] and {x["InpMaxLev"] for x in c} == {"20.0"} and {x["InpAccountSize"] for x in c} == {"10000.0"}
+    q = {k: [read(OUT / f"{k}_{x}.set") for x in v] for k, v in {"finotive10k": ("challenge", "funded", "funded_after_first_payout"), "fxify10k": ("challenge", "funded", "funded_after_first_payout"),
+                                                                  "ftmo10k": ("challenge", "funded", "funded_after_first_payout", "funded_once_392_ahead")}.items()}      # CFDEQUAL
+    assert [x["InpMaxLev"] for x in q["finotive10k"]] == ["12.0"] * 3 and [x["InpMaxLev"] for x in q["fxify10k"]] == ["6.6667"] * 3 and [x["InpMaxLev"] for x in q["ftmo10k"]] == ["6.0"] + ["10.0"] * 3
+    assert [x["InpRiskPct"] for x in q["finotive10k"][1:]] == ["1.0", "1.5"] and q["finotive10k"][0]["InpEvalRiskPct"] == "2.4" and [x["InpPausePct"] for x in q["finotive10k"]] == ["0.0", "5.0", "5.0"]
+    assert [x["InpRiskPct"] for x in q["ftmo10k"][1:]] == ["0.84375", "0.9", "1.125"] and [x["InpRiskPct"] for x in q["fxify10k"][1:]] == ["0.5", "0.75"]
     p = [read(OUT / f"blueberry_prime10k_{x}.set") for x in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout")]      # CFDFAIR; Blueberry's daily limit is 4%
     assert [float(p[i][k]) for i, k in enumerate(("InpEvalRiskPct", "InpEvalRiskPct", "InpRiskPct", "InpRiskPct"))] == [2.4, 2.4, .9375, 2.34375] and {x["InpMaxLev"] for x in p} == {"8.0"}
     b = read(OUT / "fundingpips5k_funded.set")

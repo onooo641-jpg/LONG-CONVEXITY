@@ -1,0 +1,10 @@
+FXIFY Pay Later 200K 10K {'c': 1.0}
+  slow  16-23 today  1,105/yr, day 137 (slow 361), own cash  168 /   504, mean   201, year 1    589, red 27.3%, fees/yr   250
+             new    1,646/yr, day 133 (slow 317), own cash   94 /   392, mean   161, year 1  1,016, red 18.9%, fees/yr   305 | profit +49.0%, mean cash -19.9%
+  slow  24-26 today  1,167/yr, day 127 (slow 324), own cash  128 /   425, mean   170, year 1    723, red 21.2%, fees/yr   215
+             new    1,861/yr, day 119 (slow 242), own cash   89 /   257, mean   120, year 1  1,320, red 10.3%, fees/yr   277 | profit +59.5%, mean cash -29.3%
+  quick 16-23 today  1,165/yr, day 130 (slow 346), own cash  168 /   509, mean   206, year 1    661, red 25.4%, fees/yr   260
+             new    1,767/yr, day 126 (slow 304), own cash   94 /   374, mean   159, year 1  1,160, red 16.4%, fees/yr   316 | profit +51.7%, mean cash -22.5%
+  quick 24-26 today  1,168/yr, day 121 (slow 323), own cash  168 /   430, mean   178, year 1    701, red 21.8%, fees/yr   225
+             new    1,981/yr, day 112 (slow 234), own cash   89 /   257, mean   120, year 1  1,420, red  9.5%, fees/yr   285 | profit +69.6%, mean cash -32.7%
+RESULT FXIFY Pay Later 200K 10K: PASS

@@ -2850,3 +2850,4 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 - **2026-12-25 CFDMAX:** the best possible funded policy is simple (clean mornings, one bigger size, little pause). Switched on only when far ahead it costs no cash, but the gain fails in 2024-26 at CMC and FTMO; AIFO is a near miss (+18 to +23%).
 - **2026-12-25 AIFO $10K:** Jx accepted the bigger size once 16 fees ahead. 4,178 / 4,875 a year at no commission; passes up to $5 a lot. Files `aifo10k_*` made.
 - **2026-12-25 CFDFAIR:** Jx suspected FundingPips only leads because it was tuned more. Same width of tuning at the other ten: Audacity and Blueberry Prime improve, Finotive and CMC were already near their best. FundingPips still leads.
+- **2026-12-25 CFDEQUAL:** Jx was right that the others were not tuned to the same degree: AIFO's 40% margin cap had been used almost everywhere. With one standard Finotive, FTMO and FXIFY improve. FundingPips keeps its lead even at 13.3x.

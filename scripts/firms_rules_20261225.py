@@ -398,7 +398,7 @@ CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO 
 LATE = {"Finotive 1-Phase": (1.5, 1.), "Blueberry Prime": (1.5, 1.), "CMC Direct": (1.25, .75), "FundingPips Flex": (1.5, 1.), "Audacity Ability One": (1.25, 1.), "Finotive 1-Phase Pro": (1., 1.)}
 
 
-def setup(clean=True, late=True, days=True, state=True, ahead=True, fair=True):
+def setup(clean=True, late=True, days=True, state=True, ahead=True, fair=True, equal=True):
     """adds the $10K accounts and FundingPips $100K; -> the settings in use per account"""
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
@@ -438,6 +438,13 @@ def setup(clean=True, late=True, days=True, state=True, ahead=True, fair=True):
                 now["Audacity Ability One 10K"] = replace(a, er=1.3, rf=1.5, rf0=1., rf2=1.25, pause=.05, m=.02, cf=.5, cf2=.5)
                 a = now["Blueberry Prime 10K"]
                 now["Blueberry Prime 10K"] = replace(a, er=1.2, rf0=.75, rf2=a.rf2 * 1.25)
+            if fair and equal:                                              # CFDEQUAL: size caps at two-thirds of the margin (Finotive 12x), re-tuned
+                a = now["Finotive 1-Phase 10K"]
+                now["Finotive 1-Phase 10K"] = replace(a, er=1.2, m=.02, pause=.05, cf=.5, lv=(12., 12.))
+                a = now["FTMO Swing 10K"]
+                now["FTMO Swing 10K"] = replace(a, rf0=.75, rf2=.8, pause=9., cf2=.5, ask=True, lv=(6, 10.), g2=(4, 1.25, 9.), tab=((.024,) * 4 + (.023, .023, .023, .024), (.023, .023, .024, .024, 0., 0., 0., .023)))
+                a = now["FXIFY Pay Later 200K 10K"]
+                now["FXIFY Pay Later 200K 10K"] = replace(a, cf=.5, ask=True, lv=(20 / 3, 20 / 3))
     return now
 
 

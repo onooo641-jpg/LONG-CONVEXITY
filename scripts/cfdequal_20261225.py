@@ -43,7 +43,7 @@ def make(n, a, d):
 
 def runner():
     many, _ = C.runner()
-    now = R.setup()
+    now = R.setup(equal=False)
     return many, {n: now[n] for n in ACC}
 
 

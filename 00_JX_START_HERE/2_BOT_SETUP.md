@@ -27,9 +27,14 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 ## New in v1.35 (25 Dec): challenge size by balance, FTMO $10K. Download the bot and all settings files again
 
 - New inputs `InpChalClean` and `InpChalMessy`: four challenge risks for four balance bands: far below the start, a bit below it, above it, and past half of the target. The size never goes up after a loss.
-- **FTMO $10K:** `ftmo10k_challenge` uses 2.25% on clean mornings and 2% to 2.4% on messy ones; `ftmo10k_challenge_phase2` uses 2% to 2.25% on clean mornings and skips messy ones until half of the target is reached. The 6x size limit stays, so the real loss at the stop is usually about 1.3%.
+- **FTMO $10K:** `ftmo10k_challenge` uses 2.4% on clean mornings and 2.3% to 2.4% on messy ones; `ftmo10k_challenge_phase2` uses 2.3% to 2.4% on clean mornings and skips messy ones until half of the target is reached. The challenge keeps the 6x size limit, so the real loss at the stop is usually under 1%.
 - FTMO still wants 4 trading days per phase: open and close one tiny trade by hand on each missing day.
 - **AIFO $10K (files added 25 Dec), in this order:** `aifo10k_challenge`, `aifo10k_challenge_phase2`, `aifo10k_funded`, `aifo10k_funded_after_first_payout`, and `aifo10k_funded_once_1264_ahead` once payouts are $1,264 more than all fees. Go back one file if you drop below $1,264. **Before buying:** open their free trial and send the US100 Specification screenshot (commission, contract size). Up to $5 a lot at contract size 1 is fine.
+- **Finotive, FTMO and FXIFY $10K changed (25 Dec, bigger size limit). Download these files again:**
+  - **Finotive:** `finotive10k_challenge` (2.4%), `finotive10k_funded` (1%, clean mornings only), `finotive10k_funded_after_first_payout` (1.5%). Size limit 12 times the account; Finotive's own is 12.5. Ask for a payout only from $200 profit; the bot pauses at +5% until you're paid.
+  - **FTMO:** `ftmo10k_challenge`, `ftmo10k_challenge_phase2`, `ftmo10k_funded` (0.84%), `ftmo10k_funded_after_first_payout` (0.9%, new), `ftmo10k_funded_once_392_ahead` (1.125%, new) once payouts are $392 more than all fees. Funded size limit 10 times the account; no more pause at +3%.
+  - **FXIFY:** `fxify10k_challenge` (1.5%), `fxify10k_funded` (0.5%), `fxify10k_funded_after_first_payout` (0.75%). Size limit 6.67 times the account.
+  - FTMO and FXIFY ban "overleveraging" without a number. At any warning, stop the bot and tell me.
 - AIFO wants 3 trading days per phase: open and close one tiny trade by hand on each missing day. Buy one AIFO account only. It allows a VPS with a fixed IP, so your PC wouldn't have to be on.
 - **CMC $10K:** numbers are ready; the files come when that account can be used.
 - All other files behave as before.
@@ -47,11 +52,11 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 
 | Account | Funded risk until the first payout | After it, clean mornings only |
 |---|---|---|
-| Finotive 1-Phase ($100K, and new `finotive10k` files) | 1.0% | 1.5% |
+| Finotive 1-Phase ($100K; the $10K has its own settings, see above) | 1.0% | 1.5% |
 | Finotive 1-Phase Pro $100K | 1.25% | 1.25% |
 | Blueberry Prime ($100K, $50K) | 1.25% | 1.875% |
 | Blueberry Prime $10K (`blueberry_prime10k` files, changed 25 Dec: challenge 2.4%; download them again) | 0.94% | 2.34% |
-| FXIFY Pay Later $10K | 0.5% | 0.75% |
+| FXIFY Pay Later $10K (since 25 Dec clean mornings only from the first funded day) | 0.5% | 0.75% |
 | FundingPips $100K | 0.9% | 1.35% |
 
 - New input **`InpClockLots`** (0.01): if the first funded morning is messy, the bot makes one smallest-size trade so that the payout clock starts. It happens once per account.
@@ -121,7 +126,7 @@ Both have two challenge phases, so load a new file each time you move up:
 3. funded: `ftmo_swing_funded` / `brightfunded_funded`
 
 - FTMO: choose account type **Swing** at checkout. Risk 0.75% in the challenge ($10K files: by balance, see v1.35) and 1.125% funded, only on clean mornings; size limit 6x.
-- **FTMO $10K (new, 24 Dec):** use `ftmo10k_challenge`, `ftmo10k_challenge_phase2`, `ftmo10k_funded`. Challenge risk depends on the balance (see v1.35), and the funded bot pauses at +3% until you've been paid. It starts again by itself after the payout.
+- **FTMO $10K (new, 24 Dec):** use `ftmo10k_challenge`, `ftmo10k_challenge_phase2`, `ftmo10k_funded`. Settings changed on 25 Dec: see the top of this page.
 - **Buying a $10K account? Use a file with `10k` in its name:** `fundingpips10k`, `ftmo10k`, `wsfunded10k`, `blueberry_flex10k`, `fxify10k`. For a FundingPips $5K, use `fundingpips5k`. The files without a size are for $100K accounts and would trade 10 times too big. Always check that `InpAccountSize` matches your account.
 - FTMO wants 4 trading days per phase. If the bot reaches the target sooner, it stops; open and close one tiny trade by hand on each missing day.
 - BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk **1.95% in both challenge phases, 1.41% funded until the first payout, then 1.875%** (changed 25 Dec: download the files again), size limit 8x, 3 profitable days per phase (the bot waits for them).
