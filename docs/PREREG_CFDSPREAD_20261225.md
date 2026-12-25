@@ -10,3 +10,10 @@ Lists: P; P+FTMO; P+FTMO+Finotive. Reserve left after buying at another firm: 8 
 **Stage 2 (seeds 153-158):** PASS as CFDLADDER against the reference: both markets profit +10%; days, typical and 95% own cash not higher; first-year typical not lower; red after year 1 at most +1 point; higher at full and half edge; bad-stops stress not lower. Then one repeat.
 Also reported: what is left when FundingPips stops paying after one year (information; one firm failing is the risk the spread is meant to cut).
 Rule facts: FTMO warns against "account rolling": one account, and in practice stop there after three failed challenges in a row. Finotive bans VPN and remote desktop.
+
+## Result: FAIL at stage 1
++12% to +36% profit (2016-23), own cash and days unchanged, but the typical first year is lower in every arm ($2,447 -> $1,110-2,109): the money goes into fees before year end.
+
+## Addendum A (before running, the last one): wait for a bigger pot
+Beyond four FundingPips accounts, a purchase must leave 32 or 48 FundingPips fees ($2,464 / $3,696) in the pot. What is bought: (a) FundingPips $10K accounts 5 to 8; (b) P+FTMO+Finotive; (c) FundingPips 5 to 8 first, then P+FTMO+Finotive. Six arms. Fresh seeds: stage 1 161, 162; stage 2 163-168. Reference, choice and PASS rule unchanged.
+Rule fact: $400K allocation in total at FundingPips, eight $10K = $80K (CFDSPLIT). Four was Jx's Copy Trader link limit, not an account limit; each account runs its own bot.

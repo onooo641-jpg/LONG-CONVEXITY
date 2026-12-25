@@ -1,0 +1,9 @@
+news rule: 10 of 2990 trades
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1 ('P', 8) |  7,395 ->   8,280 (+12%) | days 63 -> 63 | own cash 154 -> 154, bad 597 -> 597 | year 1 2,447 -> 1,656, bad -102 -> -103 | red 6.5% -> 6.5% | fees/yr 1,483 -> 2,171
+STAGE 1 ('P', 16) |  7,395 ->   8,356 (+13%) | days 63 -> 63 | own cash 154 -> 154, bad 597 -> 597 | year 1 2,447 -> 2,109, bad -102 -> -103 | red 6.5% -> 6.5% | fees/yr 1,483 -> 2,167
+STAGE 1 ('PT', 8) |  7,395 ->   8,737 (+18%) | days 63 -> 63 | own cash 154 -> 154, bad 597 -> 597 | year 1 2,447 -> 1,379, bad -102 -> -103 | red 6.5% -> 6.5% | fees/yr 1,483 -> 2,447
+STAGE 1 ('PT', 16) |  7,395 ->   8,892 (+20%) | days 63 -> 63 | own cash 154 -> 154, bad 597 -> 597 | year 1 2,447 -> 1,925, bad -102 -> -103 | red 6.5% -> 6.5% | fees/yr 1,483 -> 2,462
+STAGE 1 ('PTF', 8) |  7,395 ->   9,751 (+32%) | days 63 -> 63 | own cash 154 -> 154, bad 597 -> 616 | year 1 2,447 -> 1,110, bad -102 -> -103 | red 6.5% -> 6.5% | fees/yr 1,483 -> 3,364
+STAGE 1 ('PTF', 16) |  7,395 ->  10,024 (+36%) | days 63 -> 63 | own cash 154 -> 154, bad 597 -> 597 | year 1 2,447 -> 1,572, bad -102 -> -103 | red 6.5% -> 6.5% | fees/yr 1,483 -> 3,404
+RESULT: no arm keeps own cash and first year, FAIL

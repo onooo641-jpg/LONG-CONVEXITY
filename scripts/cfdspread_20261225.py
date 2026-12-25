@@ -1,7 +1,8 @@
 """CFDSPREAD (docs/PREREG_CFDSPREAD_20261225.md): four FundingPips $10K from payouts, then $10K accounts at other firms from the same pot.
-CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdspread_20261225"""
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdspread_20261225   (ADD=1: Addendum A)"""
 import copy
 import multiprocessing as mp
+import os
 
 import numpy as np
 
@@ -12,7 +13,11 @@ R, C, G, T, X, TS, FEE = L.R, L.C, L.G, L.T, L.X, L.TS, L.FEE
 OTHER = {"P": "Blueberry Prime 2-Step 100K", "T": "FTMO 2-Step Swing 100K", "F": "Finotive 1-Phase 100K"}
 PRICE = {"FP": FEE, **{k: B.P[n][10] for k, n in OTHER.items()}}
 PAY = lambda v: v / 10 - (15 if v / 10 < 500 else 0)
-ARMS = [("", 8)] + [(f, n) for f in ("P", "PT", "PTF") for n in (8, 16)]
+ARMS = [("", 8, 4)] + [(f, n, 4) for f in ("P", "PT", "PTF") for n in (8, 16)]                # other firms, fees left in the pot, FundingPips accounts at most
+S1, S2 = (151, 152), range(153, 159)
+if os.environ.get("ADD"):                                                   # Addendum A
+    ARMS = ARMS[:1] + [(f, n, m) for f, m in (("", 8), ("PTF", 4), ("PTF", 8)) for n in (32, 48)]
+    S1, S2 = (161, 162), range(163, 169)
 
 
 def firm(k):
@@ -28,7 +33,7 @@ def firm(k):
     return P, fr, G["skip"] if skip else None
 
 
-def book(days, life, first, fs, need, stop=None):
+def book(days, life, first, fs, need, m, stop=None):
     """dated cash flows. first = events of Jx's own FundingPips account; life(firm, i) = one account bought on trading day i"""
     n, flow, out, ends = len(days), np.zeros(len(days) + 5), [], {}
     dead = lambda k, w: stop is not None and k == "FP" and TS(w) > stop       # FundingPips stops paying (information run)
@@ -51,6 +56,11 @@ def book(days, life, first, fs, need, stop=None):
                 e, end = life("FP", i + 1)
                 add("FP", e, i + 1)
                 fp.append(end)
+            continue
+        if len(fp) < m - 1 and pot - FEE >= need * FEE and not dead("FP", days[i]):
+            e, end = life("FP", i + 1)
+            add("FP", e, i + 1)
+            fp.append(end)
             continue
         for k in fs:
             if ends.get(k, 0) <= i and pot - PRICE[k] >= need * FEE:
@@ -114,7 +124,7 @@ def job(j):
 
 def main():
     X.setup()
-    S1, S2, Q, base = (151, 152), range(153, 159), L.Q, ARMS[0]
+    Q, base = L.Q, ARMS[0]
     with mp.get_context("fork").Pool(4) as p:
         r = dict(p.imap_unordered(job, [("66", Q[0], s, ARMS) for s in S1]))
         g = lambda a, e=("66", Q[0]), S=S1, z=0: np.concatenate([r[(*e, s)][(a, z)] for s in S])
