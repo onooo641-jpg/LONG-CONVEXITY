@@ -2847,3 +2847,4 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 - **2026-12-25 CFDSTATE (Jx: less capital on the $10K accounts, same profit and days):** challenge size by balance band and cleanness, fitted exactly on 2016-23. FTMO, AIFO, CMC pass (own cash -13 to -25%, profit +8 to +16%, faster); FundingPips is at its floor (two fees, $145). FTMO is in bot v1.35.
 - **2026-12-25 CFDFUND:** funded size by balance before the first payout saves almost no own cash (at most 7% before losing profit or days). Closed.
 - **2026-12-25 CFDTRY:** safer challenges after the 2nd to 4th failed try at FundingPips $10K cut the bad-case cash by up to 24%, but cost profit and days. Not used.
+- **2026-12-25 CFDMAX:** the best possible funded policy is simple (clean mornings, one bigger size, little pause). Switched on only when far ahead it costs no cash, but the gain fails in 2024-26 at CMC and FTMO; AIFO is a near miss (+18 to +23%).

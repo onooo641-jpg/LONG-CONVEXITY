@@ -637,3 +637,4 @@ Not a separate idea, so not numbered.
 | CFDSTATE | Challenge risk by balance band and cleanness, $10K accounts | `docs/PREREG_CFDSTATE_20261225.md` | **PASS** FTMO, AIFO, CMC (less own cash, faster, more profit). FAIL Audacity, BrightFunded; no arm at the other six |
 | CFDFUND | Funded size by balance until the first payout, $10K accounts | `docs/PREREG_CFDFUND_20261225.md` | **FAIL** (no arm at ten; Audacity slower in 2024-26) |
 | CFDTRY | Safer challenges only after failed tries, FundingPips $10K | `docs/PREREG_CFDTRY_20261225.md` | **FAIL** (always less profit and a longer slow case) |
+| CFDMAX | Bigger clean-morning funded trades once payouts cover G fees, $10K accounts | `docs/PREREG_CFDMAX_20261225.md` | **FAIL** (AIFO near miss, +18 to +23%; CMC and FTMO gain nothing in 2024-26) |

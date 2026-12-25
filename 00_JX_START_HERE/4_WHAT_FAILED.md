@@ -15,6 +15,8 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 **FundingPips $10K, safer challenges only after failed tries (25 Dec):** from the third try on, the bad-case cash falls from $579 to $477, but profit is 1.5% lower and the slowest histories take 44 days longer.
 
+**Bigger funded trades only once payouts are far ahead of fees (25 Dec):** FTMO (+5% in 2016-23, -1% in 2024-26) and CMC (+19%, then only +1% to +3%) fail. FundingPips gains 3% to 4%, under the 5% I require. **AIFO is a near miss:** 1.5 times the size once $1,264 ahead gives +18% to +23% everywhere, but one test needed $4 more typical own cash. I will look at it again if AIFO can be used.
+
 **FundingPips $10K, faster first payout (25 Dec):** closing the trade as soon as a small payout (1.3% to 4%) is secured, at 0.8% to 1.7% risk. With slow payouts the first money comes 6 to 10 days sooner with 1% to 3% more profit. With quick payouts in 2024-26 it loses about 2% if the edge is fully intact, or needs more bad-case cash at the bigger sizes. Doing the same for later payouts lowers profit.
 
 **FundingPips $10K (25 Dec):** dropping a badly losing funded account and buying a new one costs 16% to 45% of the profit. Challenge risk above 1.7% is up to 9 days faster but needs $77 to $231 more of your own cash. Later payouts from 3% or an earlier step-up earn more, but own cash goes up a little. On Demand (100% split) needs 7 winning days per payout, no day above 35% of the profit, and gives strikes for losses over 1%.

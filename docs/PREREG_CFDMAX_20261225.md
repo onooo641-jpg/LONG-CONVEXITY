@@ -16,3 +16,5 @@
 **Amendment 2 (a follow-up after seeing stage 1, disclosed as such; the only one).** The misses come from histories that fall back after the switch. Later switch: G = 16 / 24 / 32 fees, size x1.5 / x2 / cap, no pause; AIFO, CMC, FTMO, FXIFY. **Stage 1c:** fresh seeds 1041-1048, 2016-23, slow, same rule (nothing worse, profit at least +5%), highest profit. **Stage 2:** fresh seeds 1049-1060, all cells, the strict rule above unchanged (nothing worse in any cell, profit at least +3% in every 57% cell). Whatever stage 2 says is final.
 
 **Stage 1c picks:** AIFO 16 fees x1.5; CMC 32 fees x2.5; FTMO 24 fees x2; FXIFY none.
+
+**Stage 2: FAIL at all three (final).** AIFO +18 to +23% in all twelve cells, same days, losing years and bad case, but one cell had typical own cash 218 -> 222 and year 1 2,892 -> 2,876: near miss, not adopted, kept as an option for when AIFO can be used. CMC +19% in 2016-23 but only +1.4 to +2.5% in 2024-26. FTMO +5% in 2016-23, -1% in 2024-26.
