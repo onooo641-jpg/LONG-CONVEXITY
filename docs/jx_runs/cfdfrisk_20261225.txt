@@ -1,0 +1,103 @@
+news rule: 10 of 2990 trades
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+STAGE 1, seeds 31-32 | profit/yr | days | fees 95% | within $750 | out of pocket | year 1 typical / bad | fees/yr | first payout | red after year 1
+  10K | 57% | 16-23 | 0.8%, pause kept |   2,343 |  59 |   462 |  98.8% |   154 |   2,064 /     -11 |   472 |   423 |  5.2% | bad case out of pocket 509 | +0%
+  10K | 57% | 16-23 | 1.0%, pause kept |   3,009 |  59 |   462 |  98.8% |   154 |   2,626 /     166 |   584 |   423 |  3.8% | bad case out of pocket 530 | +28%
+  10K | 57% | 16-23 | 1.0%, pause only until payout 1 |   2,941 |  59 |   462 |  98.8% |   154 |   2,482 /     -92 |   592 |   423 |  6.0% | bad case out of pocket 616 | +25%
+  10K | 57% | 16-23 | 1.2%, pause kept |   3,507 |  59 |   462 |  98.8% |   154 |   3,135 /     301 |   683 |   423 |  3.2% | bad case out of pocket 539 | +50%
+  10K | 57% | 16-23 | 1.2%, pause only until payout 1 |   3,469 |  59 |   462 |  98.8% |   154 |   3,028 /    -169 |   699 |   423 |  6.0% | bad case out of pocket 617 | +48%
+  10K | 57% | 16-23 | 1.4%, pause kept |   4,030 |  59 |   462 |  98.8% |   154 |   3,384 /     416 |   751 |   423 |  3.0% | bad case out of pocket 539 | +72%
+  10K | 57% | 16-23 | 1.4%, pause only until payout 1 |   3,918 |  59 |   462 |  98.8% |   166 |   3,226 /      81 |   776 |   423 |  4.8% | bad case out of pocket 638 | +67%
+  10K | 57% | 24-26 | 0.8%, pause kept |   2,441 |  67 |   539 |  99.2% |   154 |   2,006 /     -51 |   372 |   408 |  5.5% | bad case out of pocket 539 | +0%
+  10K | 57% | 24-26 | 1.0%, pause kept |   3,084 |  67 |   539 |  99.2% |   154 |   2,616 /      48 |   469 |   409 |  4.5% | bad case out of pocket 540 | +26%
+  10K | 57% | 24-26 | 1.0%, pause only until payout 1 |   2,751 |  67 |   539 |  99.2% |   154 |   2,326 /    -202 |   479 |   409 |  6.8% | bad case out of pocket 558 | +13%
+  10K | 57% | 24-26 | 1.2%, pause kept |   3,706 |  67 |   539 |  99.2% |   154 |   3,107 /     162 |   555 |   409 |  4.0% | bad case out of pocket 558 | +52%
+  10K | 57% | 24-26 | 1.2%, pause only until payout 1 |   3,314 |  67 |   539 |  99.2% |   154 |   2,631 /    -245 |   569 |   409 |  6.5% | bad case out of pocket 616 | +36%
+  10K | 57% | 24-26 | 1.4%, pause kept |   4,177 |  67 |   539 |  99.2% |   154 |   3,456 /     193 |   635 |   411 |  3.5% | bad case out of pocket 586 | +71%
+  10K | 57% | 24-26 | 1.4%, pause only until payout 1 |   3,696 |  67 |   539 |  99.2% |   154 |   3,065 /    -247 |   657 |   409 |  7.0% | bad case out of pocket 616 | +51%
+  10K | bad | 16-23 | 0.8%, pause kept |   2,299 |  59 |   539 |  98.5% |   154 |   1,949 /     -12 |   507 |   420 |  5.2% | bad case out of pocket 570 | +0%
+  10K | bad | 16-23 | 1.0%, pause kept |   2,853 |  59 |   539 |  98.2% |   154 |   2,423 /     180 |   669 |   415 |  3.8% | bad case out of pocket 610 | +24%
+  10K | bad | 16-23 | 1.0%, pause only until payout 1 |   2,720 |  59 |   539 |  98.0% |   215 |   2,256 /    -242 |   697 |   419 |  8.5% | bad case out of pocket 695 | +18%
+  10K | bad | 16-23 | 1.2%, pause kept |   3,372 |  59 |   539 |  98.2% |   154 |   2,852 /     151 |   762 |   422 |  4.2% | bad case out of pocket 616 | +47%
+  10K | bad | 16-23 | 1.2%, pause only until payout 1 |   3,261 |  59 |   539 |  98.0% |   231 |   2,701 /    -250 |   795 |   420 |  9.2% | bad case out of pocket 740 | +42%
+  10K | bad | 16-23 | 1.4%, pause kept |   3,923 |  59 |   539 |  98.2% |   154 |   3,141 /     388 |   822 |   422 |  2.5% | bad case out of pocket 581 | +71%
+  10K | bad | 16-23 | 1.4%, pause only until payout 1 |   3,706 |  59 |   539 |  98.0% |   231 |   3,028 /    -197 |   866 |   420 |  7.5% | bad case out of pocket 740 | +61%
+  10K | bad | 24-26 | 0.8%, pause kept |   2,302 |  66 |   616 |  97.0% |   154 |   1,912 /    -128 |   449 |   421 |  6.2% | bad case out of pocket 693 | +0%
+  10K | bad | 24-26 | 1.0%, pause kept |   2,656 |  66 |   616 |  97.0% |   160 |   2,186 /    -256 |   641 |   420 |  7.0% | bad case out of pocket 757 | +15%
+  10K | bad | 24-26 | 1.0%, pause only until payout 1 |   1,806 |  66 |   616 |  97.0% |   231 |   1,486 /    -583 |   710 |   420 | 13.8% | bad case out of pocket 972 | -22%
+  10K | bad | 24-26 | 1.2%, pause kept |   3,221 |  66 |   616 |  97.0% |   154 |   2,683 /    -188 |   712 |   421 |  6.5% | bad case out of pocket 770 | +40%
+  10K | bad | 24-26 | 1.2%, pause only until payout 1 |   2,227 |  66 |   616 |  97.0% |   231 |   1,813 /    -616 |   793 |   421 | 14.2% | bad case out of pocket 991 | -3%
+  10K | bad | 24-26 | 1.4%, pause kept |   3,769 |  66 |   616 |  97.0% |   160 |   3,113 /    -131 |   778 |   420 |  5.5% | bad case out of pocket 756 | +64%
+  10K | bad | 24-26 | 1.4%, pause only until payout 1 |   2,563 |  66 |   616 |  97.0% |   231 |   2,019 /    -616 |   865 |   421 | 14.2% | bad case out of pocket 1,057 | +11%
+  25K | 57% | 16-23 | 0.8%, pause kept |   5,659 |  55 | 1,530 |  61.3% |   510 |   4,956 /    -509 | 1,533 |   801 |  8.2% | bad case out of pocket 1,785 | +0%
+  25K | 57% | 16-23 | 1.0%, pause kept |   6,974 |  55 | 1,530 |  61.3% |   510 |   6,287 /    -217 | 1,854 |   798 |  6.0% | bad case out of pocket 1,785 | +23%
+  25K | 57% | 16-23 | 1.0%, pause only until payout 1 |   6,855 |  55 | 1,530 |  61.3% |   510 |   5,749 /  -1,227 | 1,929 |   801 | 10.5% | bad case out of pocket 2,441 | +21%
+  25K | 57% | 16-23 | 1.2%, pause kept |   7,763 |  57 | 1,530 |  61.3% |   510 |   6,942 /    -347 | 2,104 |   805 |  6.2% | bad case out of pocket 1,785 | +37%
+  25K | 57% | 16-23 | 1.2%, pause only until payout 1 |   7,935 |  57 | 1,530 |  61.3% |   510 |   6,714 /  -1,260 | 2,210 |   805 | 10.2% | bad case out of pocket 2,333 | +40%
+  25K | 57% | 16-23 | 1.4%, pause kept |   8,653 |  57 | 1,530 |  61.3% |   510 |   7,871 /    -262 | 2,254 |   805 |  5.5% | bad case out of pocket 1,785 | +53%
+  25K | 57% | 16-23 | 1.4%, pause only until payout 1 |   8,637 |  57 | 1,530 |  61.3% |   592 |   7,313 /  -1,147 | 2,382 |   805 |  8.8% | bad case out of pocket 2,427 | +53%
+  25K | 57% | 24-26 | 0.8%, pause kept |   6,040 |  57 | 1,530 |  68.8% |   510 |   5,232 /     122 | 1,193 |   752 |  4.8% | bad case out of pocket 1,785 | +0%
+  25K | 57% | 24-26 | 1.0%, pause kept |   7,478 |  57 | 1,530 |  68.8% |   510 |   6,445 /     307 | 1,515 |   752 |  3.8% | bad case out of pocket 1,543 | +24%
+  25K | 57% | 24-26 | 1.0%, pause only until payout 1 |   6,982 |  57 | 1,530 |  68.8% |   510 |   5,719 /    -393 | 1,568 |   752 |  6.2% | bad case out of pocket 1,785 | +16%
+  25K | 57% | 24-26 | 1.2%, pause kept |   8,394 |  57 | 1,530 |  68.8% |   510 |   7,122 /     691 | 1,810 |   752 |  3.2% | bad case out of pocket 1,543 | +39%
+  25K | 57% | 24-26 | 1.2%, pause only until payout 1 |   7,823 |  57 | 1,530 |  68.8% |   510 |   6,488 /    -593 | 1,909 |   752 |  7.2% | bad case out of pocket 1,843 | +30%
+  25K | 57% | 24-26 | 1.4%, pause kept |   9,154 |  57 | 1,530 |  68.8% |   510 |   7,759 /     900 | 1,982 |   752 |  4.0% | bad case out of pocket 1,765 | +52%
+  25K | 57% | 24-26 | 1.4%, pause only until payout 1 |   8,415 |  57 | 1,530 |  68.8% |   510 |   7,147 /    -860 | 2,124 |   752 |  7.5% | bad case out of pocket 1,946 | +39%
+  25K | bad | 16-23 | 0.8%, pause kept |   5,473 |  54 | 1,785 |  60.2% |   510 |   4,731 /    -510 | 1,643 |   794 |  7.2% | bad case out of pocket 1,945 | +0%
+  25K | bad | 16-23 | 1.0%, pause kept |   6,828 |  54 | 1,785 |  60.2% |   510 |   6,034 /    -484 | 1,956 |   794 |  7.0% | bad case out of pocket 2,023 | +25%
+  25K | bad | 16-23 | 1.0%, pause only until payout 1 |   6,632 |  54 | 1,785 |  60.2% |   619 |   5,529 /  -1,643 | 2,045 |   787 | 11.8% | bad case out of pocket 2,606 | +21%
+  25K | bad | 16-23 | 1.2%, pause kept |   7,650 |  55 | 1,785 |  60.2% |   510 |   7,006 /    -515 | 2,226 |   798 |  7.2% | bad case out of pocket 1,942 | +40%
+  25K | bad | 16-23 | 1.2%, pause only until payout 1 |   7,729 |  55 | 1,785 |  60.2% |   757 |   6,603 /  -1,576 | 2,346 |   798 | 12.2% | bad case out of pocket 2,762 | +41%
+  25K | bad | 16-23 | 1.4%, pause kept |   8,525 |  55 | 1,785 |  60.2% |   510 |   7,462 /    -384 | 2,434 |   798 |  6.0% | bad case out of pocket 1,942 | +56%
+  25K | bad | 16-23 | 1.4%, pause only until payout 1 |   8,060 |  55 | 1,785 |  60.2% |   765 |   6,977 /  -1,448 | 2,632 |   798 | 12.8% | bad case out of pocket 2,588 | +47%
+  25K | bad | 24-26 | 0.8%, pause kept |   5,583 |  60 | 1,785 |  61.8% |   510 |   4,735 /    -266 | 1,401 |   768 |  6.8% | bad case out of pocket 2,040 | +0%
+  25K | bad | 24-26 | 1.0%, pause kept |   6,981 |  60 | 1,785 |  61.8% |   510 |   5,992 /      46 | 1,768 |   768 |  5.0% | bad case out of pocket 2,041 | +25%
+  25K | bad | 24-26 | 1.0%, pause only until payout 1 |   6,286 |  60 | 1,785 |  61.8% |   510 |   5,201 /    -953 | 1,825 |   768 | 10.5% | bad case out of pocket 2,520 | +13%
+  25K | bad | 24-26 | 1.2%, pause kept |   7,853 |  60 | 1,785 |  61.8% |   510 |   6,611 /    -105 | 2,073 |   768 |  5.8% | bad case out of pocket 2,040 | +41%
+  25K | bad | 24-26 | 1.2%, pause only until payout 1 |   7,053 |  60 | 1,785 |  61.8% |   526 |   5,813 /  -1,087 | 2,203 |   768 | 11.2% | bad case out of pocket 2,554 | +26%
+  25K | bad | 24-26 | 1.4%, pause kept |   7,851 |  60 | 1,785 |  61.8% |   510 |   6,451 /    -267 | 2,424 |   768 |  5.8% | bad case out of pocket 2,112 | +41%
+  25K | bad | 24-26 | 1.4%, pause only until payout 1 |   6,406 |  60 | 1,785 |  61.8% |   765 |   5,136 /  -1,865 | 2,656 |   768 | 12.5% | bad case out of pocket 3,094 | +15%
+chosen on 2016-23: 1.4%, pause kept
+STAGE 2, seeds 33-38
+  10K | 57%     | 16-23 | 0.8%, pause kept |   2,285 |  60 |   539 |  98.3% |   154 |   2,019 /    -193 |   477 |   414 |  6.8% | bad case out of pocket 616 | +0%
+  10K | 57%     | 16-23 | 1.4%, pause kept |   3,915 |  60 |   539 |  98.3% |   154 |   3,367 /      29 |   751 |   414 |  4.8% | bad case out of pocket 616 | +71%
+  10K | 57%     | 24-26 | 0.8%, pause kept |   2,373 |  71 |   462 |  99.2% |   154 |   2,038 /       1 |   374 |   409 |  5.0% | bad case out of pocket 539 | +0%
+  10K | 57%     | 24-26 | 1.4%, pause kept |   4,057 |  71 |   462 |  99.0% |   154 |   3,508 /     210 |   646 |   410 |  3.7% | bad case out of pocket 550 | +71%
+  10K | full    | 16-23 | 0.8%, pause kept |   2,687 |  57 |   462 |  98.7% |   154 |   2,410 /     136 |   454 |   433 |  4.0% | bad case out of pocket 539 | +0%
+  10K | full    | 16-23 | 1.4%, pause kept |   4,479 |  57 |   462 |  98.7% |   154 |   4,002 /     406 |   742 |   434 |  2.8% | bad case out of pocket 540 | +67%
+  10K | full    | 24-26 | 0.8%, pause kept |   3,022 |  59 |   385 |  99.8% |   154 |   2,784 /     327 |   335 |   420 |  2.7% | bad case out of pocket 391 | +0%
+  10K | full    | 24-26 | 1.4%, pause kept |   5,070 |  59 |   385 |  99.7% |   154 |   4,591 /     827 |   620 |   429 |  1.9% | bad case out of pocket 462 | +68%
+  10K | half    | 16-23 | 0.8%, pause kept |   2,210 |  65 |   539 |  98.2% |   154 |   1,902 /    -214 |   482 |   411 |  7.0% | bad case out of pocket 616 | +0%
+  10K | half    | 16-23 | 1.4%, pause kept |   3,810 |  65 |   539 |  98.2% |   154 |   3,247 /      10 |   754 |   417 |  5.0% | bad case out of pocket 646 | +72%
+  10K | half    | 24-26 | 0.8%, pause kept |   2,261 |  73 |   462 |  99.1% |   154 |   1,982 /    -146 |   383 |   402 |  7.4% | bad case out of pocket 549 | +0%
+  10K | half    | 24-26 | 1.4%, pause kept |   3,886 |  73 |   462 |  98.9% |   154 |   3,335 /       9 |   649 |   406 |  4.8% | bad case out of pocket 613 | +72%
+  10K | bad     | 16-23 | 0.8%, pause kept |   2,238 |  61 |   539 |  97.8% |   154 |   1,945 /    -233 |   512 |   414 |  7.1% | bad case out of pocket 685 | +0%
+  10K | bad     | 16-23 | 1.4%, pause kept |   3,854 |  61 |   539 |  97.8% |   154 |   3,235 /     -15 |   819 |   414 |  5.2% | bad case out of pocket 693 | +72%
+  10K | bad     | 24-26 | 0.8%, pause kept |   2,235 |  68 |   616 |  97.4% |   231 |   1,872 /    -253 |   453 |   411 |  7.9% | bad case out of pocket 693 | +0%
+  10K | bad     | 24-26 | 1.4%, pause kept |   3,682 |  68 |   616 |  97.2% |   231 |   3,055 /     -51 |   792 |   420 |  5.1% | bad case out of pocket 739 | +65%
+  10K | strikes | 16-23 | 0.8%, pause kept |   2,047 |  60 |   539 |  98.3% |   154 |   1,772 /    -258 |   478 |   401 |  7.7% | bad case out of pocket 639 | +0%
+  10K | strikes | 16-23 | 1.4%, pause kept |     109 |  61 |   539 |  97.5% |   778 |      24 /  -1,037 | 1,331 |   401 | 48.4% | bad case out of pocket 2,456 | -95%
+  10K | strikes | 24-26 | 0.8%, pause kept |   2,358 |  71 |   462 |  99.2% |   154 |   1,993 /     -18 |   374 |   402 |  5.2% | bad case out of pocket 539 | +0%
+  10K | strikes | 24-26 | 1.4%, pause kept |     225 |  71 |   470 |  98.3% |   651 |      95 /    -977 | 1,210 |   401 | 45.2% | bad case out of pocket 2,230 | -90%
+RESULT 10K 1.4%, pause kept: FAIL: 24-26 bad out of pocket
+  25K | 57%     | 16-23 | 0.8%, pause kept |   5,582 |  58 | 1,785 |  62.6% |   510 |   4,836 /    -719 | 1,556 |   831 |  7.6% | bad case out of pocket 2,040 | +0%
+  25K | 57%     | 16-23 | 1.4%, pause kept |   8,700 |  58 | 1,785 |  62.6% |   510 |   7,590 /    -255 | 2,254 |   831 |  6.1% | bad case out of pocket 2,040 | +56%
+  25K | 57%     | 24-26 | 0.8%, pause kept |   5,915 |  60 | 1,530 |  67.2% |   510 |   5,232 /     -92 | 1,194 |   755 |  5.4% | bad case out of pocket 1,530 | +0%
+  25K | 57%     | 24-26 | 1.4%, pause kept |   8,921 |  60 | 1,530 |  67.2% |   510 |   8,085 /     321 | 2,015 |   757 |  4.3% | bad case out of pocket 1,620 | +51%
+  25K | full    | 16-23 | 0.8%, pause kept |   6,465 |  52 | 1,530 |  66.2% |   510 |   5,897 /     -72 | 1,484 |   826 |  5.5% | bad case out of pocket 1,785 | +0%
+  25K | full    | 16-23 | 1.4%, pause kept |   9,913 |  52 | 1,530 |  66.2% |   510 |   8,829 /     443 | 2,207 |   827 |  4.2% | bad case out of pocket 1,789 | +53%
+  25K | full    | 24-26 | 0.8%, pause kept |   7,483 |  52 | 1,275 |  72.1% |   510 |   6,845 /   1,186 | 1,064 |   803 |  2.7% | bad case out of pocket 1,275 | +0%
+  25K | full    | 24-26 | 1.4%, pause kept |  11,397 |  52 | 1,275 |  71.9% |   510 |  10,415 /   2,063 | 1,933 |   807 |  1.8% | bad case out of pocket 1,275 | +52%
+  25K | half    | 16-23 | 0.8%, pause kept |   5,400 |  60 | 1,785 |  61.4% |   510 |   4,722 /    -702 | 1,572 |   831 |  8.2% | bad case out of pocket 2,040 | +0%
+  25K | half    | 16-23 | 1.4%, pause kept |   8,455 |  60 | 1,785 |  61.4% |   510 |   7,305 /    -409 | 2,270 |   833 |  6.5% | bad case out of pocket 2,040 | +57%
+  25K | half    | 24-26 | 0.8%, pause kept |   5,693 |  64 | 1,530 |  66.2% |   510 |   5,051 /     -80 | 1,218 |   759 |  5.3% | bad case out of pocket 1,530 | +0%
+  25K | half    | 24-26 | 1.4%, pause kept |   8,544 |  64 | 1,530 |  66.1% |   510 |   7,677 /     -15 | 2,032 |   759 |  5.2% | bad case out of pocket 1,738 | +50%
+  25K | bad     | 16-23 | 0.8%, pause kept |   5,439 |  58 | 1,785 |  60.6% |   510 |   4,669 /    -752 | 1,654 |   841 |  8.3% | bad case out of pocket 2,187 | +0%
+  25K | bad     | 16-23 | 1.4%, pause kept |   8,441 |  58 | 1,785 |  60.6% |   510 |   7,150 /    -478 | 2,438 |   841 |  6.2% | bad case out of pocket 2,259 | +55%
+  25K | bad     | 24-26 | 0.8%, pause kept |   5,464 |  65 | 1,785 |  58.2% |   510 |   4,783 /    -521 | 1,420 |   754 |  7.4% | bad case out of pocket 2,040 | +0%
+  25K | bad     | 24-26 | 1.4%, pause kept |   7,771 |  65 | 1,785 |  58.2% |   636 |   6,827 /    -830 | 2,458 |   754 |  7.8% | bad case out of pocket 2,295 | +42%
+  25K | strikes | 16-23 | 0.8%, pause kept |   5,186 |  58 | 1,785 |  62.3% |   510 |   4,470 /    -736 | 1,558 |   793 |  8.2% | bad case out of pocket 2,040 | +0%
+  25K | strikes | 16-23 | 1.4%, pause kept |     -54 |  58 | 1,785 |  62.2% | 2,567 |    -246 /  -3,388 | 4,107 |   793 | 52.8% | bad case out of pocket 7,391 | -101%
+  25K | strikes | 24-26 | 0.8%, pause kept |   5,462 |  60 | 1,530 |  67.1% |   510 |   4,845 /    -133 | 1,196 |   744 |  5.8% | bad case out of pocket 1,530 | +0%
+  25K | strikes | 24-26 | 1.4%, pause kept |    -252 |  60 | 1,530 |  67.0% | 2,800 |    -360 /  -3,271 | 3,945 |   744 | 57.4% | bad case out of pocket 7,500 | -105%
+RESULT 25K 1.4%, pause kept: FAIL: 24-26 bad out of pocket

@@ -1,6 +1,7 @@
 """CFDFRISK (docs/PREREG_CFDFRISK_20261225.md): FundingPips funded risk per trade after the first payout, with the real lot tiers.
-CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdfrisk_20261225"""
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -u -m scripts.cfdfrisk_20261225   (FRISK=A: Addendum A, 1.4% only once two fees ahead)"""
 import multiprocessing as mp
+import os
 
 import numpy as np
 
@@ -12,12 +13,59 @@ Q = ("16-23", "24-26")
 
 
 def key(arm, k, tr, q, s, strike=False):
-    rk, off = arm
-    return (k, CAP[k], rk, tr, strike, q, s, 1, PZ[k], off)
+    rk, off, *big = arm
+    return (k, CAP[k], rk, tr, strike, q, s, 1, PZ[k], off, *big)
 
 
 def run(p, ks):
-    return dict(p.imap_unordered(R.job, sorted(set(ks), key=str)))
+    return dict(p.imap_unordered(job, sorted(set(ks), key=str)))
+
+
+def job(j):
+    """an 11th field = big risk: from the first moment payouts minus fees reach two fees, scale the 0.8% funded trades up to it"""
+    if len(j) == 10:
+        return R.job(j)
+    *k0, big = j
+    k, fee, unit = j[0], R.SIZES[j[0]][1], R.CONTRACT * R.STEP * 100 / j[0]
+    sim0, cj = R.SIM0, R.A.job
+
+    def wrap(x):                                                            # called by R.job after its own frame and sim are in place
+        inner, small = G["sim"], C.frame
+
+        def frame(P, lv, rk, extra=0.0):
+            o = small(P, lv, rk, extra)
+            if rk == j[2]:
+                d = G["real"]
+                u8, u14 = (np.floor(np.minimum(r * P["size"] / d.S, lv * P["size"] / d.px).to_numpy() / unit + 1e-9) * unit for r in (rk, big))
+                o["ratio"] = np.divide(u14, u8, out=np.ones_like(u8), where=u8 > 0)
+            return o
+
+        def sim(tf, *a, **kw):
+            r = inner(tf, *a, **kw)
+            if "ratio" not in tf:
+                return r
+            c, t0 = 0., None
+            for w, v in sorted(r[4], key=lambda e: e[0]):
+                c += -fee if v < 0 else v * k / 100 - (15 if v * k / 100 < 500 else 0)
+                if v > 0 and c >= 2 * fee:
+                    t0 = np.datetime64(w, "ns")
+                    break
+            if t0 is None:
+                return r
+            f, late = tf.copy(), tf.entry_ts.dt.tz_localize(None).to_numpy() > t0
+            for z in R.COL:
+                f[z] = np.where(late, tf[z] * tf.ratio, tf[z])
+            q = inner(f, *a, **kw)
+            old, new = ([(w, v) for w, v in y[4] if np.datetime64(w, "ns") <= t0] for y in (r, q))
+            assert old == new, (old[-3:], new[-3:])
+            return q
+        G["sim"], C.frame = sim, frame
+        return cj(x)
+    R.A.job = wrap
+    try:
+        return j, R.job(tuple(k0))[1]
+    finally:
+        R.A.job, R.SIM0 = cj, sim0
 
 
 def show(name, o, base):
@@ -45,8 +93,10 @@ def main():
     CAP = {k: R.cap(k, px0) for k in PZ}
     base = (.008, 0)
     arms = [(rk, off) for rk in (.010, .012, .014) for off in (0, 1)]
-    nm = lambda a: f"{a[0]:.1%}, pause {'only until payout 1' if a[1] else 'kept'}"
-    with mp.get_context("fork").Pool(3) as p:
+    nm = lambda a: f"0.8%, then {a[2]:.1%} once two fees ahead" if len(a) > 2 else f"{a[0]:.1%}, pause {'only until payout 1' if a[1] else 'kept'}"
+    if os.environ.get("FRISK") == "A":
+        return stage2(base, (.008, 0, .014), nm, range(41, 47))
+    with mp.get_context("fork").Pool(4) as p:
         r = run(p, [key(a, k, e, q, x) for a in [base] + arms for k in PZ for e in ("66", "bad") for q in Q for x in (31, 32)])
         z = lambda a, k, e, q, ss: np.concatenate([r[key(a, k, e, q, x)] for x in ss])
         print("STAGE 1, seeds 31-32 | " + R.HEAD)
@@ -61,10 +111,15 @@ def main():
             return print("RESULT: FAIL, no arm holds the bad-stops stress in 2016-23")
         best = max(ok, key=lambda a: rel(a, "66"))
         print("chosen on 2016-23:", nm(best))
-        S2 = range(33, 39)
+    stage2(base, best, nm, range(33, 39))
+
+
+def stage2(base, best, nm, S2):
+    with mp.get_context("fork").Pool(4) as p:
         r = run(p, [key(a, k, e, q, x) for a in (base, best) for k in PZ for e in ("66", "full", "half", "bad") for q in Q for x in S2]
                 + [key(a, k, "66", q, x, True) for a in (base, best) for k in PZ for q in Q for x in S2])
-    print("STAGE 2, seeds 33-38")
+    z = lambda a, k, e, q, ss: np.concatenate([r[key(a, k, e, q, x)] for x in ss])
+    print(f"STAGE 2, seeds {S2[0]}-{S2[-1]}")
     for k in PZ:
         bad, st = [], []
         for e in ("66", "full", "half", "bad", "strikes"):

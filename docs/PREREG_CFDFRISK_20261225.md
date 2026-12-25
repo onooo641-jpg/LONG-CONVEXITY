@@ -13,3 +13,11 @@ Jx: at least 10% more profit, no more capital, no slower payout. This is on top 
 - **Stage 1 (choose, seeds 31, 32):** the arm with the highest 2016-23 profit relative to the baseline, averaged over both sizes, among arms that pass the bad-stops stress there (1% of stops lose 2.5 times the plan: profit at least the baseline's under the same stress). One arm for both sizes.
 - **Stage 2 (judge, fresh seeds 33-38, chosen arm only), per size, PASS if in BOTH markets:** profit at least +10%; typical and bad (95%) out of pocket not higher; first year typical not lower; share in the red after year 1 at most 1 point higher; full edge higher; half the edge not lower; bad-stops stress not lower (average of both markets).
 - Shown, no verdict: what happens if FundingPips did apply strikes to Bi-Weekly accounts.
+
+## Result (seeds 31-38): FAIL on the strict rule, by $11
+Chosen: 1.4%, pause kept. $10K at 57%: $2,285 -> $3,915 (+71%) and $2,373 -> $4,057 (+71%); $25K +56% / +51%. First year, share in the red, days, typical own cash, half edge, full edge and bad stops all as good or better. **One check fails in 2024-26: the bad-case (95%) own cash, $539 -> $550 on the $10K, $1,530 -> $1,620 on the $25K.** If strikes did apply to Bi-Weekly accounts, the profit would be gone (-90% to -105%).
+
+## Addendum A (written after seeing the above, before running): bigger only once ahead
+Cause: right after payout 1 a failed account can still cost own money, and bigger trades fail a little sooner.
+- **Rule:** until payout 1 today's setting; after it 0.8% with the tiers (CFDTIER); **1.4% only once payouts received minus all fees paid is at least two challenge fees** ($154 on the $10K, $510 on the $25K). The switch stays on. Known in time: both are money already moved.
+- Hand-picked after a result, so judged on **fresh seeds 41-46 only**, same checks and same pass bar as stage 2, against the same baseline. No other arm is run.
