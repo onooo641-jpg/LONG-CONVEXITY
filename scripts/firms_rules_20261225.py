@@ -5,6 +5,7 @@ import itertools
 import json
 import math
 import multiprocessing as mp
+import os
 import sys
 from dataclasses import dataclass, replace
 
@@ -85,8 +86,7 @@ def load():
     p = N.load()
     if "cal2" in p:
         return p
-    import pandas as pd
-
+    os.environ.update(CFDAUDIT4="AC", CFDUS100="1", CFDLEVER_QUOTE="prev", CFDLEVER_OUT="data/public/cfdlever_us100_eaquote_path.csv")   # the import below insists on them
     import scripts.cfdnews2_20261223 as N2
     r = p["real"]
     ny = r.ex.dt.tz_localize("UTC").dt.tz_convert("America/New_York")
@@ -339,6 +339,8 @@ def table():
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
     arms["WSFunded Ultra"] = replace(arms["WSFunded Ultra"], er=1.2)        # the correction in the pre-registration
     now = {n: arms[n] if f"RESULT {n} PASS" in txt else Arm() for n in FIRMS}
+    FIRMS["FundingPips Flex"] = Firm(666, (E1(.12, .03, .12),), .03, .12, .8, (.015, .009), (20, 5), 14, wait=(4, 2), proc=(3, 1), arrive=(5, 2), news="5", minpay=.01, daybal=True)
+    now["FundingPips Flex"] = Arm(nwait=True)
     for n, f in P10.items():
         F = FIRMS[n]
         FIRMS[n + " 10K"] = replace(F, size=1e4, fee=float(f), act=79. if F.act else 0., reset=2. * f if F.reset else 0., minpay=max(F.minpay, 50. / 1e4 if "FXIFY" in n or "FTMO" in n or "CMC" in n else .01))

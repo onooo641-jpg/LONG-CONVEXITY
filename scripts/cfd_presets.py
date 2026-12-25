@@ -21,7 +21,7 @@ COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, In
 FIRMS = {
     "finotive_pro": ("Finotive 1-Phase Pro", 935, 1.25, 2.0, 0, 0, 0.0, 0.125,
                      {"both": {"InpMaxLev": 10.0}}, 6020001),   # limit off (CFDOOS); cap 10x as tested (firm's notional limit 12.5x at 100K)
-    "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.25, 2.0, 60, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020002),   # limit off (CFDOOS); cap 8x as tested (indices 1:20)
+    "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.25, 2.4, 60, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020002),   # CFDRULES3: challenge 2.4% (firm: at most 2.5% a trade idea); limit off (CFDOOS); cap 8x as tested (indices 1:20)
     "finotive_1phase": ("Finotive 1-Phase", 935, 1.0, 2.0, 0, 0, 0.0, 0.125,
                         {"both": {"InpMaxLev": 10.0}}, 6020003),   # soft stop off (TICKHARNESS B3)
     "funderpro": ("FunderPro Classic", 935, 1.0, 1.5, 0, 0, 1.5, 0.125,   # limit off (TICKHARNESS B2)
@@ -62,7 +62,7 @@ FIRMS = {
     # CFDBIG2 (23 Dec): two-phase firms, a separate file for phase 2
     "ftmo10k": ("FTMO 2-Step Swing 10K", 935, 0.75, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 6.0}}, 6020034),      # CFDSPEED5: faster first payout
     "ftmo_swing": ("FTMO 2-Step Swing", 935, 0.75, 0.75, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 6.0}}, 6020013),
-    "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.25, 1.5, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
+    "brightfunded": ("BrightFunded 2-Step Bright", 935, 0.9375, 1.95, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
@@ -72,11 +72,13 @@ PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": 
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
 PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
 # v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured. 10K: 3% and challenge risk 1.7% since CFDRULES2 (25 Dec)
-PAUSE = {"ftmo10k": 3.0, "fundingpips10k": 3.0, "fundingpips3pct10k": 3.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
+PAUSE = {"wsfunded": 5.0, "ftmo10k": 3.0, "fundingpips10k": 3.0, "fundingpips3pct10k": 3.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
 # CFDTIER B (24 Dec): after the first payout, 0.8% risk with the size FundingPips' lot tiers allow (contract 20; margin at most 2/3 of the account).
 # The pause stays on (Addendum C). 50K: +8% / +21%, under the 10% bar, so it keeps its one funded file.
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
 AHEAD = {"fundingpips10k": 1.4}                             # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
+AFTER = {"brightfunded": 1.25}                              # CFDRULES3: funded risk after the first payout
+NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpNewsWait", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
@@ -97,6 +99,8 @@ def _small(src, key, label, magic, size=10000.0):
 
 _small("wsfunded", "wsfunded10k", "WSFunded Ultra 10K", 6020035)
 _small("fundingpips10k", "fundingpips5k", "FundingPips 1-Step Flex 5K", 6020037, 5000.0)      # CFDEVENLESS
+FIRMS["fundingpips5k"] = (*FIRMS["fundingpips5k"][:3], 1.5, *FIRMS["fundingpips5k"][4:])      # the 5K was tested with 1.5% and a pause at 5% only
+PAUSE["fundingpips5k"] = 5.0
 _small("blueberry_flex", "blueberry_flex10k", "Blueberry Flex 1-Step 10K", 6020036)
 
 
@@ -106,7 +110,7 @@ def fmt(v):
     return str(v)
 
 
-def preset(key, funded, phase2=False, stage2=False, ahead=False):
+def preset(key, funded, phase2=False, stage2=False, ahead=False, after=False):
     label, entry, rf, rc, hold, lim, soft, f, extra, magic = FIRMS[key]
     p = dict(COMMON)
     p.update(InpProgram=f"{label} {'funded' if funded else 'challenge'}", InpEntryHHMM=entry, InpF=f,
@@ -121,10 +125,12 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False):
         p.update({k: v for k, v in extra.items() if k != "both"})
     if funded and key in PAUSE:
         p.update(InpPausePct=PAUSE[key])
-    if funded and key.startswith("fundingpips"):                # CFDRULES2: profit closed in a news window is deducted
+    if funded and key.startswith(NEWSWAIT):
         p.update(InpNewsWait="true")
     if stage2:
         p.update(InpProgram=f"{label} funded after payout 1", InpRiskPct=0.8, InpMaxLev=STAGE2[key])
+    if after:
+        p.update(InpProgram=f"{label} funded after payout 1", InpRiskPct=AFTER[key])
     if ahead:
         p.update(InpProgram=f"{label} funded, $300 ahead", InpRiskPct=AHEAD[key])
     assert set(ORDER) == set(p), set(ORDER) ^ set(p)
@@ -151,6 +157,10 @@ def main():
         if key in STAGE2:
             path = OUT / f"{key}_funded_after_first_payout.set"
             path.write_bytes(b"\xff\xfe" + preset(key, True, stage2=True).encode("utf-16-le"))
+            print(path.name)
+        if key in AFTER:
+            path = OUT / f"{key}_funded_after_first_payout.set"
+            path.write_bytes(b"\xff\xfe" + preset(key, True, after=True).encode("utf-16-le"))
             print(path.name)
         if key in AHEAD:
             path = OUT / f"{key}_funded_once_300_ahead.set"

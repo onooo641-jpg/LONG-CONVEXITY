@@ -58,6 +58,19 @@ def test_fundingpips_10k_speed_and_news_wait():
     assert (c["InpEvalRiskPct"], c["InpMaxLev"], c["InpPassPct"]) == ("1.7", "15.8", "12.0")
     for f in OUT.glob("*.set"):
         t = read(f)
-        assert (t["InpNewsWait"] == "true") == (f.name.startswith("fundingpips") and t["InpIsFunded"] == "true"), f.name
+        assert (t["InpNewsWait"] == "true") == (f.name.startswith(("fundingpips", "wsfunded", "brightfunded")) and t["InpIsFunded"] == "true"), f.name
         if f.name.startswith("fundingpips10k_funded"):
             assert t["InpPausePct"] == "3.0", f.name
+
+
+def test_firms_changed_by_cfdrules3():
+    """WSFunded stays under its 2.5% limit per trade idea; BrightFunded risks less until the first payout."""
+    read = lambda f: dict(x.split("=", 1) for x in (OUT / f).read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    for k in ("wsfunded", "wsfunded10k"):
+        assert read(f"{k}_challenge.set")["InpEvalRiskPct"] == read(f"{k}_challenge_phase2.set")["InpEvalRiskPct"] == "2.4"
+        assert read(f"{k}_funded.set")["InpPausePct"] == "5.0"
+    a, b = read("brightfunded_funded.set"), read("brightfunded_funded_after_first_payout.set")
+    assert {x for x in a if a[x] != b[x]} == {"InpProgram", "InpRiskPct"}
+    assert (a["InpRiskPct"], b["InpRiskPct"], read("brightfunded_challenge.set")["InpEvalRiskPct"]) == ("0.9375", "1.25", "1.95")
+    c = read("fundingpips5k_challenge.set")
+    assert (c["InpEvalRiskPct"], read("fundingpips5k_funded.set")["InpPausePct"]) == ("1.5", "5.0")
