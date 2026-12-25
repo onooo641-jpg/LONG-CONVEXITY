@@ -24,7 +24,7 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 | Own cash used, bad case (1 in 20) | $585 / $539 | $563 / $539 | not higher |
 
 - **Why it works:** a failed account still costs $77, but each winning trade pays more. The old 5x size limit was hiding this. By then you are using their money, not yours.
-- **The one real risk: FundingPips' 1% strike rule.** Their page lists it only under the "On Demand" payout option, and we use Bi-Weekly. If they applied it to us anyway, almost all the profit would go (-84% to -88%). So at the first warning, go back to file 3 the same day.
+- **The one real risk: FundingPips' 1% strike rule.** Their page (15 Dec) lists it only under the "On Demand" payout option, and we use Bi-Weekly. But its example mentions an 80% split, which is the Bi-Weekly one, and a comparison site says it is unpublished for Bi-Weekly. If they applied it to us, almost all the profit would go (-84% to -88%). **So confirm it with FundingPips before you load file 4.** Until then file 3 is the safe one.
 - **It took three tries.** Going to 1.4% straight after the first payout, and once $154 ahead, both raised the bad-case cash by $11 to $52, so they failed. This version passed on fresh random histories and gave the same result when repeated.
 - **$25K: not changed.** It gained 49%, but missed the cash check by $1 to $4.
 - Files and steps: [bot setup page](2_BOT_SETUP.md).
@@ -623,7 +623,7 @@ Full prices, no discounts, spreads 1 point worse, 2 fresh test runs:
 | $1,000 (old plan) | 79% | 20% | $36,500 | $136,300 | 63% / 36% |
 
 **The plan:**
-1. Buy one FundingPips **$10K with the 2% daily limit** ($77; 24 Dec, was the 3% one at $111). If it fails, buy it again. After its first payout, load `fundingpips10k_funded_after_first_payout`; once $308 ahead, `fundingpips10k_funded_once_300_ahead`. The table above uses the full edge; see "Last checks before the free trial" for 66%.
+1. Buy one FundingPips **$10K with the 2% daily limit** ($77; 24 Dec, was the 3% one at $111). If it fails, buy it again. After its first payout, load `fundingpips10k_funded_after_first_payout`; once $308 ahead and the strike rule is confirmed, `fundingpips10k_funded_once_300_ahead`. The table above uses the full edge; see "Last checks before the free trial" for 66%.
 2. After each payout, add at most one account per payout received, in this order:
    - **FundingPips**, sized by your cash: $10K from $333, $25K from $765, $50K from $1,059, $100K from $5,000. Keep the smaller ones open and add a bigger one each time, up to $400K in total (new, 24 Dec). **No FundingPips account open? Then buy the $10K as soon as you have $111** (new, 24 Dec; at $350 it is your choice).
    - **FXIFY Pay Later** ($5): $10K from about $245 cash, $25K from $560, $50K from $1,040. You pay $79 / $184 / $345 only if you pass.

@@ -30,7 +30,7 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 2. Funded, until the first payout is in your hands: `fundingpips10k_funded`.
 3. **After the first payout: `fundingpips10k_funded_after_first_payout`.** Load it on a day with no open trade.
 
-4. **$10K only: `fundingpips10k_funded_once_300_ahead`.** Load it once FundingPips has paid you at least **$308 more than all the fees you paid it**. Example: two $77 fees and payouts of $462 or more. Keep using it from then on.
+4. **$10K only: `fundingpips10k_funded_once_300_ahead`.** First confirm with FundingPips: "On 1 Step Flex with the Bi-Weekly 80% cycle, does the 1% striking system apply?" Only if the answer is no, load it once FundingPips has paid you at least **$308 more than all the fees you paid it**. Example: two $77 fees and payouts of $462 or more. Keep using it from then on.
 
 - **Go back to file 3 the same day if FundingPips ever shows a warning or strike for a loss above 1%.** File 4 risks 1.4% a trade ($140 on a $10K), above that line. FundingPips' page lists the strike rule only under the "On Demand" payout option.
 - **Choose Bi-Weekly 80%, never On Demand,** when the funded account opens.
