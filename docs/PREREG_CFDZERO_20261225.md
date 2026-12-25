@@ -1,0 +1,17 @@
+# CFDZERO (25 Dec 2026): is the FundingPips profit a bug?
+
+Jx: "How do I know it isn't a miscalculation bug or failure on figure or hallucinations making it look like its profitable".
+
+**A second program written from zero** (`scripts/zero_20261225.py`): imports only numpy, pandas and the standard library, reads only the raw NQ one-minute files, and shares no code with the engine that made the figures. It walks day by day and decides each trade from bars that had already closed.
+- **Trade:** 09:30 open against the 09:34 bar's close gives the side; entry at the 09:35 open; stop 0.125 x the median 09:30-15:55 range of the previous 20 days; target 8 stops; out at 15:55; stop first if one bar holds both.
+- **Costs:** 0.0075% of price + 1 point (at today's price level), stop fills 6.6% beyond the stop (average seen on ticks).
+- **Account:** FundingPips 1-Step Flex $10K, 2% daily limit, $77, 12% target, 12% loss limit, open losses count, 80% every 14 days from 1% profit, $15 payout fee under $500, winners closed 09:55-10:05 count zero on funded accounts, always buy again after a fail. Challenge 1.5% risk (20x cap), funded 0.9% (5x cap); also the new file (0.8%, 15x after payout 1). Lots in 0.01 of a 20-contract. FX 0.985.
+
+**Checks, fixed now**
+1. **Same trades?** Against the engine's own list: same side on at least 99% of shared days; average result per trade within 0.03 of a stop distance in 2016-23.
+2. **Same account profit?** Full edge, 200 shuffled histories of the same length, no pause: within 15% of the engine's $2,254 / $2,311 (2016-23 / 2024-26).
+3. **Does the program make money out of nothing?** 40 runs with coin-flip sides (same stops, targets, costs). Coin flips must average a loss per trade, and the real rule must beat at least 95% of them on account profit in both markets. Report what coin flips earn at account level honestly, even if it is above zero.
+4. **Does it use the future?** Yesterday's side used for today must lose the edge.
+5. **Real calendar order**, no shuffling: buy on the first trading day of every month, follow one year; share of starts in profit.
+
+Any failed check is reported to Jx as such and the figures are put on hold.
