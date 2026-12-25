@@ -1,0 +1,5 @@
+best price from 1-minute bars / table: median 1.000, 5-95% 0.96-1.13
+losers' best price cut by {'full': [np.float64(1.0)], '66': [np.float64(0.932), np.float64(0.959)], 'half': [np.float64(0.921), np.float64(0.953)], 'bad': [np.float64(0.932), np.float64(0.959)]}
+1x the stop: reached in 51% of trades, middle time 9:40, inside a news window 48%
+2x the stop: reached in 35% of trades, middle time 9:48, inside a news window 60%
+3x the stop: reached in 27% of trades, middle time 10:01, inside a news window 47%

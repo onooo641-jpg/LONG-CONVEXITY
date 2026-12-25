@@ -2,9 +2,11 @@
 Shares only the trade table and the shuffled weeks with the old engine. Needs data/cache/fp2_prep.pkl:
 CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -m scripts.fp10k_20261225 prep
 then: uv run python -u -m scripts.fp10k_20261225 rules | stage1 | stage2 [ARM]   (check against the old engine: scripts/fp10k_check_20261225.py)"""
+import bisect
 import datetime as dt
 import math
 import multiprocessing as mp
+import os
 import pickle
 import sys
 from dataclasses import dataclass, replace
@@ -15,6 +17,7 @@ PREP = "data/cache/fp2_prep.pkl"
 K, UNIT, CONTRACT_FEE = 10_000., .2, 15.                                    # account; smallest position (0.01 lot x contract 20); transfer cost under $500
 FEE2, FEE3 = 77., 111.
 DAY = 1440
+NW_FIX = os.environ.get("NW_FIX", "1") == "1"                               # 0 = the runs before the news-wait fix
 POOLS = {"16-23": ("2016-01-01", "2024-01-01"), "24-26": ("2024-01-01", None)}
 _P = {}
 
@@ -52,6 +55,9 @@ class Arm:
     qc: float = -9.                                                         # drop a challenge at or below this balance
     qf: float = -9.                                                         # drop a funded account at or below this balance
     slip: float = 0.                                                        # stress: share of losing trades that fill 20% beyond the stop
+    L1: float = 0.                                                          # CFDLOCK: close the trade at this balance until the first payout (0 = off)
+    L2: float = 0.                                                          # the same after it, 2% version
+    rq: bool = False                                                        # on the due date ask before trading
     qg: float = 4.                                                          # only with this many fees ahead
 
 
@@ -80,8 +86,63 @@ def load():
         _P["slip"] = np.random.default_rng(5).random(len(r))
         _P["speech"] = np.random.default_rng(3).random(len(r)) < .03
         _P["ix"] = {w: np.flatnonzero(d["wk"] == w).tolist() for w in set(d["wk"])}
+        _P["pth"] = _path(r)
+        _P["cut"] = _cut(d["TR"], r)
         _P["t"] = {e: {c: t[c].to_numpy(float).tolist() for c in ("S", "px", "pts", "mae", "mfe")} for e, t in d["TR"].items()}
     return _P
+
+
+def _path(r):
+    """row -> (best open profit so far as a share of the final best, New York minute, profit at the open two minutes after each news window), raw index points, from 1-minute bars"""
+    from ict import data as D
+    b = D.load("1m", False)[["ts", "open", "high", "low"]]
+    ts = b.ts.dt.tz_convert("UTC").dt.tz_localize(None).to_numpy().astype("datetime64[m]").astype("int64")
+    ny = b.ts.dt.tz_convert("America/New_York")
+    nm = (ny.dt.hour * 60 + ny.dt.minute).to_numpy()
+    op, hi, lo = (b[c].to_numpy(float) for c in ("open", "high", "low"))
+    fv, ad = r.mfe.to_numpy(float), r.mae.to_numpy(float)
+    out = []
+    for i, (e, x) in enumerate(zip(r.ent.to_numpy().astype("datetime64[m]").astype("int64"), r.ex.to_numpy().astype("datetime64[m]").astype("int64"))):
+        a, z = np.searchsorted(ts, (e + 1, x + 1))                                    # `ent` is the signal minute: the entry is the next open
+        z = max(z, a + 1)
+        o = op[a]
+        up, dn = hi[a:z].max() - o, o - lo[a:z].min()
+        d = 1. if abs(up - fv[i]) + abs(dn - ad[i]) <= abs(dn - fv[i]) + abs(up - ad[i]) else -1.    # the side whose best and worst price fit the table
+        fav = np.maximum.accumulate((hi[a:z] - o) if d > 0 else (o - lo[a:z])).clip(0)
+        after = {end: (d * (op[a:z][nm[a:z] >= end + 1][0] - o) if (nm[a:z] >= end + 1).any() else None) for end in (590, 605)}
+        top = float(fav[-1]) or 1.
+        out.append(((fav / top).tolist(), nm[a:z].tolist(), after, top))
+    return out
+
+
+def _cut(TR, r):
+    """the winners' haircut of each table against the full one, by period; used on the losers' best price"""
+    y = np.array([str(x)[:4] for x in r.day])
+    out = {}
+    for e, t in TR.items():
+        c = np.ones(len(r))
+        for m in (y < "2024", y >= "2024"):
+            k = m & (TR["full"].pts.to_numpy() > 5 * r.S.to_numpy())
+            c[m] = np.median(t.pts.to_numpy()[k] / TR["full"].pts.to_numpy()[k])
+        out[e] = np.minimum(c, 1.).tolist()
+    return out
+
+
+def lock(p, i, edge, u, need, cost, net, loser, mfe):
+    """result of a trade that is closed when it has made `need` dollars after costs"""
+    if loser:
+        mfe *= p["cut"][edge][i]
+    if mfe < need + cost:
+        return net
+    rel, minute, after, top = p["pth"][i]
+    k = min(bisect.bisect_left(rel, (need + cost) / mfe - 1e-9), len(rel) - 1)
+    m = minute[k]
+    end = 590 if 580 <= m <= 590 else 605 if 595 <= m <= 605 else 0
+    if not end:
+        return 0. if p["speech"][i] else need
+    if after[end] is None:                                                  # the trade was over inside the window
+        return net
+    return u * (after[end] * mfe / u / top - 1) - cost
 
 
 def _newswait(r, m):
@@ -89,13 +150,18 @@ def _newswait(r, m):
     import pandas as pd
 
     from ict import data as D
-    b = D.load("1m", False)[["ts", "open"]].set_index("ts")["open"]
-    b.index = b.index.tz_convert("UTC").tz_localize(None)
+    bars = D.load("1m", False)[["ts", "open", "high", "low"]].set_index("ts")
+    bars.index = bars.index.tz_convert("UTC").tz_localize(None)
+    b = bars["open"]
     o, px0 = {}, float(r.px.iloc[-1])
     for i in np.flatnonzero((r.pts > 0).to_numpy() & (((m >= 580) & (m <= 590)) | ((m >= 595) & (m <= 605)))):
         end = 590 if m[i] <= 590 else 605
-        x0, x1, x2 = (b.asof(z) for z in (r.ent.iloc[i], r.ex.iloc[i], r.ex.iloc[i] + pd.Timedelta(minutes=int(end + 1 - m[i]))))
-        o[int(i)] = (np.sign(x1 - x0) * (x2 - x1) - r.px.iloc[i] / px0) / r.pts.iloc[i]
+        x0, x1, x2 = (b.asof(z) for z in (r.ent.iloc[i] + pd.Timedelta(minutes=1), r.ex.iloc[i], r.ex.iloc[i] + pd.Timedelta(minutes=int(end + 1 - m[i]))))
+        d, seg = np.sign(x1 - x0), bars.loc[r.ent.iloc[i] + pd.Timedelta(minutes=1):r.ex.iloc[i]]
+        best = seg.high.max() - x0 if d > 0 else x0 - seg.low.min()
+        # fixed 25 Dec: from the target price (never beyond the bars' best price), not from the open of the minute it was hit in; equals the MT5 replay on its 6 trades
+        gain = d * (x2 - x0) - min(r.pts.iloc[i], best) if NW_FIX else d * (x2 - x1)
+        o[int(i)] = (gain - r.px.iloc[i] / px0) / r.pts.iloc[i]
     return o
 
 
@@ -197,6 +263,13 @@ def run(path, a, edge="66"):
                     continue
             if due is None:
                 due = t0 + 14 * DAY
+            if a.rq and a.open and t0 >= due and bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):
+                pay(t0, t0)                                                 # ask first, no trade that day
+                req_n += 1
+                done = wd_add(day, a.proc)
+                start_day = done + 1
+                due = (done + 14) * DAY + t0 % DAY
+                continue
             if bal >= ((a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
                 continue
         # today's position
@@ -208,6 +281,7 @@ def run(path, a, edge="66"):
         cost = u * frac * PX[i]
         net, mae, mfe = u * PTS[i] - cost, u * MAE[i], u * MFE[i]
         nw = p["nw"].get(i) if a.nwait and funded else None
+        net0 = net
         if nw is not None and net > 0:
             net = u * PTS[i] * (1 + nw) - cost
         elif net > 0 and (old_news[i] or (funded and (a.news == 2 and p["cal"][i] or a.news == 1 and (p["zone"][i] or p["speech"][i])))):
@@ -216,6 +290,9 @@ def run(path, a, edge="66"):
             need = .1205 * K - bal
             if need > 0 and mfe >= need + cost:
                 net = need
+        lk = 0. if not funded or (three and not (first_chain and t0 <= paid)) else a.L1 if first_chain and t0 <= paid else a.L2
+        if lk and lk * K > bal:
+            net = lock(p, i, edge, u, lk * K - bal, cost, net, net0 <= 0, mfe)
         limit = (.03 if three else .02) * (K + bal if a.daybal else K)
         if a.slip and net < 0 and p["slip"][i] < a.slip:                    # CFDMORE stress: this stop fills 20% worse
             net -= .2 * rk_usd(u, S[i])
