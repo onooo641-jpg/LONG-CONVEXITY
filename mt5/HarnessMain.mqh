@@ -88,6 +88,12 @@ void OnStart()
          if(stopHit) H_Close(DEAL_REASON_SL, H_sl);
          else if(tgtHit) H_Close(DEAL_REASON_TP, H_tp);
          H_Flush();
+         if(H_pos && InpNewsWait && GlobalVariableCheck(gvWaitTp) && GlobalVariableGet(gvWaitTp) > 0)   // v1.31 test: the live bot also sees the prices inside the minute
+           {
+            H_px = H_dir > 0 ? H_bars[i].high : H_bars[i].low;
+            EA_OnTimer();
+            H_Flush();
+           }
         }
      }
    EA_OnDeinit(0);
