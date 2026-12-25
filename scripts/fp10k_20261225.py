@@ -59,6 +59,8 @@ class Arm:
     L2: float = 0.                                                          # the same after it, 2% version
     rq: bool = False                                                        # on the due date ask before trading
     qg: float = 4.                                                          # only with this many fees ahead
+    cc: float = 0.                                                          # CFDAGREE: least cleanness of the opening move in challenges (0 = take every trade)
+    cf: float = 0.                                                          # the same on funded accounts
 
 
 OLD = dict(wait=0, proc=0, arrive=0, daybal=False, open=False, news=0)
@@ -272,6 +274,8 @@ def run(path, a, edge="66"):
                 continue
             if bal >= ((a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
                 continue
+        if (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if funded else a.cc):
+            continue                                                        # messy opening move: no trade
         # today's position
         rk = er if not funded else a.rf3 if three else (locked if locked is not None else a.rf1 if t0 > big else a.rf0)
         lev = cap if funded else (40 / 3 if three else a.levc)

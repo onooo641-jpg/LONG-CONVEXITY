@@ -25,3 +25,11 @@ Clean = |close - open| / (high - low) of 09:30-09:36, known at 09:36.
 **Part P, use it per phase:** the least cleanness is 0, 0.3, 0.4 or 0.5 in challenges and, separately, on funded accounts. Where funded trades are filtered, all funded trades still have one size per file, so the size may go up a little: first file 0.9% (5x) or 1.4% (15.84x), second 0.8 or 1.1%, third 1.4 or 1.7%. 2016-23, seeds 701-702, registered checks (profit +5%, days, cash, first year, red).
 **Part W, wait until it is clean:** on a messy morning look again at fixed later times, all outside the news windows: signal known at 09:38, 09:51, 10:06, 10:16, 10:31; enter at the first of them where the move since 09:30 is at least 0.5 (also 0.4, 0.6) clean, same stop, target 8 stops, flat 15:55. Priced from NQ 1-minute bars, stop before target inside one bar. Kill if these later trades average less than +0.20 stops (today's average) or have t < 1.5 on 2016-23, or are negative in one half.
 **Then stage 2 as registered** on at most two versions, first look at 2024-26. Extra bar there because the threshold was found on 2016-23: clean minus messy trades must be positive in 2024-26 too.
+
+**Amendment 1 results (2016-23):** Part W fails (later trades +0.02 to +0.15 stops, t at most 1.6, one half negative). Part P: the filter belongs on the funded account only (clean at least 0.5, or 0.4; every trade still taken in challenges): 16 of 100 pass, +19% to +32%.
+
+## Stage 2, fixed before looking at 2024-26
+Two versions, both: every trade in challenges; on funded accounts only when the opening move is at least 0.5 clean.
+- **A:** funded sizes 1.4% (15.84x) until the first payout, 1.1%, 1.4%. (The 1.7% third file earned a little more but 1.2 x 1.7% is over the 2% daily limit, so it is not used.)
+- **B:** today's sizes, 0.9% (5x), 0.8%, 1.4%.
+Checks as registered (seeds 711-722; 57% / full / bad stops; slow and quick; both markets), plus days not higher. Extra: (1) clean minus messy raw result positive in 2024-26; (2) for information, the same split where the threshold was not found: NQ 2010-15 and ES, YM, RTY 2016-26, same entry, stop and target from futures bars; (3) stress: 5% of stops fill 20% worse. If A and B both pass, A is used if it earns at least 3% more than B in both markets, otherwise B.

@@ -1,0 +1,4 @@
+calibration: normal entry from bars +0.206 stops against +0.201 in the table, same sign 99.7%
+clean 0.4: later trades 704, average +0.031 (1 point worse at today's stop), t +0.3, halves +0.02 +0.04 | by look 09:38 37% +0.05, 09:51 36% +0.11, 10:06 16% -0.11, 10:16 6% +0.17, 10:31 4% +0.06
+clean 0.5: later trades 791, average +0.023 (1 point worse at today's stop), t +0.3, halves -0.08 +0.12 | by look 09:38 31% +0.14, 09:51 34% +0.01, 10:06 18% -0.12, 10:16 9% +0.33, 10:31 7% -0.09
+clean 0.6: later trades 765, average +0.149 (1 point worse at today's stop), t +1.6, halves -0.10 +0.38 | by look 09:38 26% +0.33, 09:51 35% +0.12, 10:06 19% -0.17, 10:16 11% +0.35, 10:31 9% +0.37
