@@ -6,20 +6,28 @@
 
 ## Your plan: one FundingPips $10K, bought again if it fails
 
-| | Now | Before this change | Old settings, same rules |
+| | Now | Before the clean-morning rule | Old settings, same rules |
 |---|---|---|---|
-| Profit a year | **$5,140 / $5,420** | $4,080 / $4,600 | $3,570 / $3,600 |
-| Days from the first purchase to money in hand, typical | **59 / 52** | 63 / 58 | 85 / 91 |
-| Slow case (1 in 10 take longer) | **143 / 119** | 157 / 147 | 238 / 242 |
-| First payout, typical | **$440 / $430** | $260 / $250 | $440 / $420 |
-| First year, typical | **$3,720 / $4,180** | $2,540 / $3,030 | $2,410 / $2,250 |
-| Own cash, typical | **$154** | $154 | $154 |
-| Own cash, bad case (1 in 20) | **$545 / $462** | $616 / $462 | $647 / $602 |
-| Down after year 1 | **2.5% / 0.6%** | 7.0% / 4.1% | 9.7% / 10.2% |
+| Profit a year | **$5,340 / $5,780** | $4,080 / $4,600 | $3,570 / $3,600 |
+| Days from the first purchase to money in hand, typical | **57 / 51** | 63 / 58 | 85 / 91 |
+| Slow case (1 in 10 take longer) | **144 / 109** | 157 / 147 | 238 / 242 |
+| First payout, typical | **$440 / $500** | $260 / $250 | $440 / $420 |
+| First year, typical | **$4,010 / $4,530** | $2,540 / $3,030 | $2,410 / $2,250 |
+| Own cash, typical | **$145** | $154 | $154 |
+| Own cash, bad case (1 in 20) | **$579 / $434** | $616 / $462 | $647 / $602 |
+| Down after year 1 | **1.8% / 0.6%** | 7.0% / 4.1% | 9.7% / 10.2% |
 
-If FundingPips is quick (account opens in 2 working days, payouts in 2), it is about 46 to 52 days and about $5,800 to $6,000 a year. One first payout in ten is under about $150. It covers all fees paid until then in 8 to 9 of 10 cases.
+If FundingPips is quick (account opens in 2 working days, payouts in 2), it is about 44 to 49 days and about $6,000 to $6,200 a year. One first payout in ten is under about $150. It covers all fees paid until then in 8 to 9 of 10 cases.
 
-### The latest improvement: skip messy mornings on the funded account
+### The latest improvement: three waiting days cut out, for free
+On the same random histories: **+3% / +7% profit, 1 to 4 days faster, typical own cash $154 to $145.**
+- **The evening your funded account opens (and after every payout, when trading is switched on again):** let the bot run that same evening. If it opens too late for the bot, make one 0.01-lot US100 trade by hand and close it after 5 minutes, not near big news. The 14 days start at the first trade.
+- **Payout day:** ask for the payout even if the bot didn't trade that morning, as soon as at least $100 is there.
+- **After a failure:** use the reset button within 7 days. It is 12% cheaper after a failed challenge, 7% after a failed funded account.
+
+About 24 days go into passing, then 18 to 20 days are fixed by FundingPips' own rules, so little waiting is left to cut.
+
+### Before that: skip messy mornings on the funded account
 The bot looks at how the price moved in the first six minutes. If the move covers at least half of the range of those minutes, the morning is "clean". If the price went up and down a lot, it is "messy".
 
 | Average result per trade, in units of the risk | Clean mornings | Messy mornings |
@@ -62,13 +70,13 @@ All of this passed on 2,400 new random histories per market, at the slow and the
 <!-- table 10K -->
 | Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| FundingPips 1-Step Flex $10K | Ready | $77 | **$5,132 / $5,415** | 59 / 52 | 143 / 120 | $438 / $425 | $154 / $154 | $542 / $462 | $3,730 / $4,185 | 2.5 / 0.6 | $871 / $688 | 589 / 787 |
-| Blueberry Prime 2-Step $10K | Ready | $112 | **$3,509 / $3,485** | 84 / 85 | 198 / 197 | $544 / $504 | $401 / $336 | $1,456 / $1,232 | $2,803 / $2,805 | 10.4 / 7.2 | $918 / $677 | 382 / 515 |
-| BrightFunded Bright $10K | Ready | $96 | **$2,010 / $1,990** | 98 / 94 | 254 / 240 | $354 / $356 | $384 / $384 | $1,728 / $1,344 | $1,532 / $1,574 | 22.9 / 18.6 | $970 / $782 | 207 / 254 |
-| FTMO 2-Step Swing $10K | Ready | $98 | **$1,517 / $1,779** | 147 / 136 | 406 / 373 | $263 / $257 | $294 / $196 | $1,048 / $882 | $1,065 / $1,276 | 24.0 / 19.4 | $398 / $303 | 381 / 587 |
+| FundingPips 1-Step Flex $10K | Ready | $77 | **$5,338 / $5,783** | 57 / 51 | 144 / 109 | $443 / $501 | $145 / $145 | $579 / $434 | $4,005 / $4,530 | 1.8 / 0.6 | $859 / $677 | 621 / 854 |
+| Blueberry Prime 2-Step $10K | Ready | $112 | **$3,618 / $3,547** | 80 / 80 | 198 / 189 | $534 / $492 | $336 / $336 | $1,344 / $1,080 | $2,975 / $2,911 | 8.8 / 6.5 | $873 / $644 | 414 / 551 |
+| BrightFunded Bright $10K | Ready | $96 | **$2,001 / $1,978** | 98 / 94 | 254 / 240 | $354 / $356 | $384 / $384 | $1,728 / $1,344 | $1,492 / $1,495 | 22.9 / 18.5 | $963 / $774 | 208 / 256 |
+| FTMO 2-Step Swing $10K | Ready | $98 | **$1,645 / $1,842** | 130 / 133 | 379 / 333 | $262 / $253 | $294 / $196 | $1,058 / $881 | $1,183 / $1,337 | 21.9 / 17.5 | $428 / $311 | 384 / 592 |
 | Blueberry Flex 1-Step $10K | Ready | $155 | **$942 / $1,487** | 177 / 155 | 465 / 416 | $285 / $248 | $465 / $310 | $1,323 / $957 | $413 / $919 | 39.0 / 28.5 | $590 / $498 | 160 / 299 |
 | FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,122 / $1,121** | 126 / 129 | 329 / 331 | $316 / $283 | $168 / $135 | $437 / $430 | $664 / $634 | 23.1 / 21.8 | $250 / $217 | 449 / 517 |
-| Finotive 1-Phase $10K | ⚠ payouts cut in some reviews | $110 | **$3,535 / $3,888** | 44 / 42 | 112 / 115 | $292 / $264 | $330 / $330 | $1,320 / $990 | $3,150 / $3,352 | 6.4 / 3.5 | $1,499 / $1,254 | 236 / 310 |
+| Finotive 1-Phase $10K | ⚠ payouts cut in some reviews | $110 | **$3,537 / $3,906** | 44 / 42 | 112 / 115 | $292 / $264 | $330 / $330 | $1,320 / $990 | $3,162 / $3,366 | 6.2 / 3.6 | $1,507 / $1,269 | 235 / 308 |
 | WSFunded Ultra $10K | ⚠ "4 days" rule unclear | $79 | **$2,658 / $2,740** | 91 / 92 | 234 / 219 | $418 / $406 | $237 / $237 | $948 / $664 | $2,221 / $2,250 | 10.5 / 8.2 | $591 / $430 | 450 / 637 |
 | AIFO 2-Step $10K | Waiting: commission | $79 | **$3,231 / $3,532** | 78 / 78 | 193 / 165 | $352 / $348 | $237 / $158 | $878 / $632 | $2,609 / $2,997 | 9.2 / 4.6 | $651 / $495 | 496 / 714 |
 | CMC Direct $10K | Waiting: commission, bot rebuild | $149 | **$2,460 / $2,890** | 39 / 43 | 107 / 115 | $200 / $212 | $600 / $489 | $2,677 / $1,758 | $2,197 / $2,449 | 17.0 / 10.0 | $2,679 / $2,059 | 92 / 140 |
@@ -87,6 +95,9 @@ All of this passed on 2,400 new random histories per market, at the slow and the
 |---|---|
 | **Venus, WSFunded, BrightFunded, FTMO, AIFO** | Skipping messy mornings from the first funded day passed: +33% to +75% at $100K, up to +133% at $10K, where fees weigh more |
 | **Finotive (both), Blueberry Prime, CMC, Audacity, FXIFY $10K, FundingPips $100K** (new) | Skipping them **only after the first payout** passed: +8% to +44% at $100K, +24% to +66% at $10K. The first payout comes on the same day as before |
+| **FTMO $10K** (new) | 1.3% risk in phase 1 and 1.0% in phase 2: 9 to 18 days faster, +4% to +8%, no extra cash |
+| **Blueberry Prime** (new) | After a failed phase 2, pay the reset (normal price): you stay in phase 2. 2 to 5 days faster, +1% to +4%, typical own cash $448 to $336 at $10K in 2016-23 |
+| AIFO $10K (new) | Bigger challenge trades would be 6 to 14 days faster and +11% to +14%, but one own-cash check failed twice, so not used |
 | Blueberry Flex, FXIFY $200K | Not used: poorer in 2024-26, or more losing first years |
 | **CMC, AIFO, WSFunded, BrightFunded** (earlier today) | New settings passed: 9 to 31 days faster and +5% to +33% profit, no extra cash |
 | Venus, FTMO (earlier today) | Better on average too (+4% to +21%, 14 to 33 days faster), but one own-cash check failed, so not used |

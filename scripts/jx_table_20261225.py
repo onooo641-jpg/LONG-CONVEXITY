@@ -21,10 +21,9 @@ def rows():
         x = [y.strip() for y in l.split("|", 4)]
         if len(x) == 5 and x[2] == "slow" and x[3] == "now":
             o[(x[0], x[1])] = PAT.search(x[4]).groups()
-    f = (RUN / "cfdclean2_clock_20261225.txt").read_text().split("RESULT slow clock waits")[1].split("RESULT slow smallest")[0].splitlines()
-    for i, l in enumerate(f):
-        if l.startswith("slow "):
-            o[("FundingPips Flex 10K", l.split()[1])] = PAT.search(f[i + 1]).groups()
+    for l in (RUN / "cfddays_strict_20261225.txt").read_text().splitlines():
+        if l.startswith("FundingPips 10K slow"):
+            o[("FundingPips Flex 10K", l.split()[3])] = PAT.search(l).groups()
     return o
 
 

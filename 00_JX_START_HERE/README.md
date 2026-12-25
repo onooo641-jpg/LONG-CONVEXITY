@@ -15,7 +15,7 @@ simulations, raw data and logs. You never need to open it.
 | 7 | [Older results](7_OLDER_RESULTS.md) | The old long dashboard. Its figures are out of date |
 
 **Bot files to download.** They stay in `mt5/` because the GitHub jobs build and test them from there:
-- [`OpeningDriveScaled.mq5`](../mt5/OpeningDriveScaled.mq5): the bot (v1.33).
+- [`OpeningDriveScaled.mq5`](../mt5/OpeningDriveScaled.mq5): the bot (v1.34).
 - [`early_close_2026_27.csv`](../mt5/early_close_2026_27.csv): US half-days. Put it in `MQL5\Files`.
 
 These pages are kept up to date after every result.

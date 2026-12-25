@@ -40,3 +40,5 @@ The 95% own-cash figure moves in steps of one fee and 1,200 histories can't sett
 **Result amendment 4 (`cfddays_ph3`):** FTMO $10K **PASS** (+7.9 / +3.8% slow, +8.1 / +4.1% quick; days 147/140 -> 129/130, 140/129 -> 126/120; own cash not higher in any cell). AIFO $10K **FAIL, final**: own cash $158 -> $195 in one cell (quick, 2024-26), otherwise +11 to +14% and 6-14 days faster.
 
 **Note before running:** the P2 reset at Blueberry Prime $100K ($812, the same terms and the same price ratio): one run of the part C check with policy P2, seeds 865-870; adopted there only if it passes.
+
+**Result:** Blueberry Prime $100K with P2 **PASS** (+1.1 to +3.1%, 3-6 days faster, own cash not higher). **Bot v1.34 in MetaTrader (run 51779476942):** 53 smallest trades in 1,096 days, one per booked payout, none missed, exits identical, older parts unchanged.

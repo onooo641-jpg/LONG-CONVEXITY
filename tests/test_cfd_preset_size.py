@@ -76,6 +76,13 @@ def test_firms_changed_by_cfdrules3():
     assert (c["InpEvalRiskPct"], read("fundingpips5k_funded.set")["InpPausePct"]) == ("1.5", "5.0")
 
 
+def test_ftmo10k_phase_sizes():
+    """CFDDAYS: 1.3% in phase 1, 1.0% in phase 2; a 20% worse stop stays inside FTMO's 5% daily limit."""
+    read = lambda f: dict(x.split("=", 1) for x in (OUT / f).read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    a, b = read("ftmo10k_challenge.set"), read("ftmo10k_challenge_phase2.set")
+    assert (a["InpEvalRiskPct"], b["InpEvalRiskPct"], a["InpPassPct"], b["InpPassPct"]) == ("1.3", "1.0", "10.0", "5.0")
+
+
 def test_clean_mornings_only():
     """CFDAGREE: the filter is on in the funded files that passed and nowhere else, with the funded risks tested; a 20% worse stop stays inside every daily limit."""
     from scripts.cfd_presets import AFTER, CLEAN

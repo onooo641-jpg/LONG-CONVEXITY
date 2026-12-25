@@ -384,7 +384,7 @@ CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO 
 LATE = {"Finotive 1-Phase": (1.5, 1.), "Blueberry Prime": (1.5, 1.), "CMC Direct": (1.25, .75), "FundingPips Flex": (1.5, 1.), "Audacity Ability One": (1.25, 1.), "Finotive 1-Phase Pro": (1., 1.)}
 
 
-def setup(clean=True, late=True):
+def setup(clean=True, late=True, days=True):
     """adds the $10K accounts and FundingPips $100K; -> the settings in use per account"""
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
@@ -407,6 +407,12 @@ def setup(clean=True, late=True):
                 now[m] = replace(now[m], cf2=.5, rf2=x, rf0=f)
         now["FXIFY Pay Later 200K 10K"] = replace(now["FXIFY Pay Later 200K 10K"], cf2=.5, rf2=1.5)
         now = {n: replace(a, st=1) for n, a in now.items()}
+    if clean and late and days:                                             # CFDDAYS
+        now["FTMO Swing 10K"] = replace(now["FTMO Swing 10K"], er=1.3 / .75, ph2=1. / 1.3)
+        for n in ("Blueberry Prime", "Blueberry Prime 10K"):
+            now[n] = replace(now[n], rs="2")
+        for n in ("Finotive 1-Phase", "Finotive 1-Phase 10K", "Finotive 1-Phase Pro", "FundingPips Flex"):
+            now[n] = replace(now[n], ask=True)
     return now
 
 
