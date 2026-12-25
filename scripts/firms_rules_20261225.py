@@ -88,6 +88,7 @@ class Arm:
     ph2: float = 1.                                                         # CFDDAYS amendment 3: x the challenge risk in phase 2
     cyc: int = -1                                                           # -1 = as the firm says, 0 / 1 = off / on; 2 = on, smallest trade only on the account's first morning
     tab: tuple = ()                                                         # CFDSTATE: per phase 8 challenge risks: clean mornings in four balance bands, then messy ones (0 = no trade)
+    com: float = 0.                                                         # AIFOCOST: extra cost in index points a trade at an index of 29,919
     g2: tuple = ()                                                          # CFDMAX: (fees ahead, x the funded risk, pause) while payouts received minus fees paid is at least that much
     fb: tuple = ()                                                          # CFDFUND: x the funded risk until the account's first payout: below the start, to +2%, above
     rs: str = ""                                                            # CFDDAYS C: Blueberry also resets a failed "1", "12", "2" phase; "f" = only until the first payout ever
@@ -119,7 +120,7 @@ def run(path, F, a, edge="66"):
     p = N._P
     T, ent, ex = p["t"][edge], p["ent"], p["ex"]
     S, PX, PTS, MAE, MFE = (T[c] for c in ("S", "px", "pts", "mae", "mfe"))
-    frac, K = p["FRAC"], F.size
+    frac, K = p["FRAC"] + a.com / 29919.25, F.size
     lo, hi = (int(np.datetime64(x, "m").astype("int64")) for x in (p["LO"], p["HI"]))
     on = a.on if a.end >= 0 else ()
     e = max(a.end, 0)
@@ -396,7 +397,7 @@ CLEAN = {"Venus 1-Step": 1.5, "WSFunded Ultra": 1.5, "BrightFunded": 1.5, "FTMO 
 LATE = {"Finotive 1-Phase": (1.5, 1.), "Blueberry Prime": (1.5, 1.), "CMC Direct": (1.25, .75), "FundingPips Flex": (1.5, 1.), "Audacity Ability One": (1.25, 1.), "Finotive 1-Phase Pro": (1., 1.)}
 
 
-def setup(clean=True, late=True, days=True, state=True):
+def setup(clean=True, late=True, days=True, state=True, ahead=True):
     """adds the $10K accounts and FundingPips $100K; -> the settings in use per account"""
     txt = open("docs/jx_runs/firms_stage2_20261225.txt").read()
     arms = {x.split("|")[0].split("ARM")[1].strip(): Arm(**json.loads(x.split("|")[1])) for x in open("docs/jx_runs/firms_stage1_20261225.txt") if " ARM " in x}
@@ -429,6 +430,8 @@ def setup(clean=True, late=True, days=True, state=True):
             if "PICK|" in l and "Audacity" not in l:
                 n, t = l.strip().split("|")[1:]
                 now[n] = replace(now[n], tab=tuple(map(tuple, json.loads(t))))
+        if state and ahead:
+            now["AIFO 2-Step 10K"] = replace(now["AIFO 2-Step 10K"], g2=(16, 1.5, 9.))     # CFDMAX: accepted by Jx (missed the strict rule by $4 of own cash in one cell)
     return now
 
 
