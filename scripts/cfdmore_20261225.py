@@ -64,7 +64,7 @@ def part_b(good, drops, G=None, SS=(401, 402, 403), S2=range(404, 410)):
         print(row(a, o, b, checks(o, b, ALL(r2, a, "bad", Q, S2), bb) + late(o, b)))
 
 
-def stage2(a, quick, SS=range(411, 423)):
+def stage2(a, quick, SS=range(441, 453)):   # seeds 411-422 for the 2.6 / 2.5% version
     A, B = (replace(x, **(N.QUICK if quick else {})) for x in (a, BASE))
     E = ("66", "full", "half", "bad")
     J = {(o, n): replace(x, open=o) for o in (True, False) for n, x in (("new", A), ("today", B))}
@@ -82,10 +82,22 @@ def stage2(a, quick, SS=range(411, 423)):
         print(f"RESULT {'quick' if quick else 'slow'} {'open' if o else 'lost'}:", "PASS" if not bad else "FAIL: " + "; ".join(bad))
 
 
+def slip():
+    A = {"today 2.0 / 2.2": BASE, "2.4 / 2.4": replace(BASE, p3=.12, rf3=.024, er3=.024, m3=.01), "2.6 / 2.5": replace(BASE, p3=.12, rf3=.025, er3=.026, m3=.01)}
+    P, SS = (0., .02, .05, .10, .20), range(441, 445)
+    r = N.many([(replace(a, slip=p), "66", q, s) for a in A.values() for p in P for q in N.POOLS for s in SS])
+    for p in P:
+        for n, a in A.items():
+            o = [ALL(r, replace(a, slip=p), "66", q, SS) for q in N.POOLS]
+            print(f"{p:4.0%} of losses fill 20% worse | {n:16s} | {o[0][:, 0].mean():5,.0f} / {o[1][:, 0].mean():5,.0f} a year | year 1 {np.median(o[0][:, 4]):5,.0f} / {np.median(o[1][:, 4]):5,.0f}")
+
+
 if __name__ == "__main__":
     MODE, REST = sys.argv[1], sys.argv[2:]
     N.load()
-    if MODE == "a":
+    if MODE == "slip":
+        slip()
+    elif MODE == "a":
         part_a()
     elif MODE == "c":
         part_c()

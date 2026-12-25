@@ -3,6 +3,8 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**FundingPips $10K (25 Dec):** dropping a badly losing funded account and buying a new one costs 16% to 45% of the profit. Challenge risk above 1.7% is up to 9 days faster but needs $77 to $231 more of your own cash. Later payouts from 3% or an earlier step-up earn more, but own cash goes up a little. On Demand (100% split) needs 7 winning days per payout, no day above 35% of the profit, and gives strikes for losses over 1%.
+
 **Latest (25 Dec), faster first payout under all rules:** Venus and FTMO were 14 to 33 days faster and made more, but typical or bad-case own cash was one fee higher in one market. Audacity was faster but made 1% less in 2024-26. Blueberry Flex was faster with no more profit. Nothing better was found at Finotive (both), Blueberry Prime and FXIFY.
 
 ## Strategies

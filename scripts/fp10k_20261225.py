@@ -51,6 +51,7 @@ class Arm:
     n3: float = 8.                                                          # fees ahead for the 3% version
     qc: float = -9.                                                         # drop a challenge at or below this balance
     qf: float = -9.                                                         # drop a funded account at or below this balance
+    slip: float = 0.                                                        # stress: share of losing trades that fill 20% beyond the stop
     qg: float = 4.                                                          # only with this many fees ahead
 
 
@@ -76,6 +77,7 @@ def load():
         _P["cal"] = (ten & (dom >= 19) & (dom <= 27)) | ((m >= 580) & (m <= 590) & (n13 | ((dom >= 20) & (dom <= 25)))) | (early & (((m >= 835) & (m <= 845)) | ((m >= 865) & (m <= 935)))) | (g.random(len(r)) < .02)
         _P["nw"] = _newswait(r, m)
         _P["late"] = _P["cal"] & (m < 950) & np.array([i not in _P["nw"] for i in range(len(r))])
+        _P["slip"] = np.random.default_rng(5).random(len(r))
         _P["speech"] = np.random.default_rng(3).random(len(r)) < .03
         _P["ix"] = {w: np.flatnonzero(d["wk"] == w).tolist() for w in set(d["wk"])}
         _P["t"] = {e: {c: t[c].to_numpy(float).tolist() for c in ("S", "px", "pts", "mae", "mfe")} for e, t in d["TR"].items()}
@@ -134,6 +136,11 @@ def wd_add(day, n):
         if (day + 3) % 7 < 5:                                               # 1970-01-01 was a Thursday
             n -= 1
     return day
+
+
+def rk_usd(u, stop):
+    """dollars lost at the stop"""
+    return u * stop
 
 
 def run(path, a, edge="66"):
@@ -210,6 +217,9 @@ def run(path, a, edge="66"):
             if need > 0 and mfe >= need + cost:
                 net = need
         limit = (.03 if three else .02) * (K + bal if a.daybal else K)
+        if a.slip and net < 0 and p["slip"][i] < a.slip:                    # CFDMORE stress: this stop fills 20% worse
+            net -= .2 * rk_usd(u, S[i])
+            mae += .2 * rk_usd(u, S[i])
         t1 = ex[i] + sh * DAY
         dead = bal - mae <= -.12 * K or mae >= limit
         if dead or (bal + net <= (a.qf if funded else a.qc) * K and pot >= a.qg * FEE2):    # breach (or dropped): buy again at once

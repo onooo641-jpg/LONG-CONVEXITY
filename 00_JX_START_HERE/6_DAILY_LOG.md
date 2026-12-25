@@ -16,9 +16,10 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Re-buy the 3% daily-limit $10K ($111) once $616 ahead | 25 Dec | +27% / +22% a year, one account | Ready, two new files |
 | Reset button after a failure: 12% or 7% cheaper | 25 Dec | Bad-case own cash about $40 to $85 lower | Use it |
 | Missing firm rules added, bot waits out news minutes, challenge 1.7%, pause at 3% | 25 Dec | First payout 25 to 31 days sooner, +2% / +16% a year | In the bot and files |
+| Bigger sizes on the 3% version, used once $616 ahead | 25 Dec | +13% / +14% a year, same own cash and days | In the files |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 
-Two figures mean 2016-23 / 2024-26. All gains except the new last-but-one row were measured before the missing rules were added.
+Two figures mean 2016-23 / 2024-26. All gains except the two rows above the last one were measured before the missing rules were added.
 
 ---
 
@@ -27,10 +28,11 @@ Two figures mean 2016-23 / 2024-26. All gains except the new last-but-one row we
 
 **Worked**
 - **New FundingPips $10K settings under all rules:** first money in about 60 days (1 in 10 takes over about 150, was 240), $3,650 / $4,190 a year, same typical own cash.
+- **FundingPips $10K, bigger sizes once $616 ahead:** another +13% / +14% ($4,170 / $4,810 a year), same own cash and days. The first year hardly changes.
 - **Same check at the other firms:** new settings at CMC, AIFO, WSFunded and BrightFunded, 9 to 31 days faster and +10% to +33%.
 - **Bot v1.31** waits out news minutes. **Dashboard rewritten** as one short page; the old one is [older results](7_OLDER_RESULTS.md).
 
-**Failed:** faster settings at Venus, FTMO, Blueberry Flex and Audacity (each missed one check); nothing better at Finotive, Blueberry Prime and FXIFY.
+**Failed:** dropping a badly losing account for a fresh one (-16% to -45% on funded accounts), challenge risk above 1.7%, stepping up sooner (more own cash), On Demand 100% payouts (needs 7 winning days and gives strikes); faster settings at Venus, FTMO, Blueberry Flex and Audacity (each missed one check); nothing better at Finotive, Blueberry Prime and FXIFY.
 
 **Earlier the same day** (figures before the missing rules were added)
 

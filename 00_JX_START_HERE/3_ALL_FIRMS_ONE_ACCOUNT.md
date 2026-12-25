@@ -6,7 +6,7 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 <!-- table 10K -->
 | Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| FundingPips 1-Step Flex $10K | Ready | $77 | **$3,646 / $4,191** | 60 / 60 | 154 / 142 | $260 / $250 | $154 / $154 | $616 / $462 | $2,617 / $2,845 | 6.9 / 3.2 | $1,054 / $958 | 346 / 437 |
+| FundingPips 1-Step Flex $10K | Ready | $77 | **$4,171 / $4,809** | 60 / 57 | 162 / 148 | $263 / $254 | $154 / $154 | $616 / $462 | $2,597 / $3,185 | 6.1 / 3.5 | $1,289 / $1,152 | 324 / 417 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$2,805 / $2,810** | 84 / 85 | 198 / 197 | $544 / $504 | $448 / $448 | $1,525 / $1,344 | $2,349 / $2,160 | 14.0 / 13.8 | $1,316 / $1,201 | 213 / 234 |
 | Blueberry Flex 1-Step $10K | Ready | $155 | **$942 / $1,487** | 177 / 155 | 465 / 416 | $285 / $248 | $465 / $310 | $1,323 / $957 | $413 / $919 | 39.0 / 28.5 | $590 / $498 | 160 / 299 |
 | BrightFunded Bright $10K | Ready | $96 | **$898 / $1,282** | 105 / 116 | 310 / 310 | $357 / $392 | $668 / $519 | $2,465 / $1,850 | $419 / $686 | 37.9 / 32.2 | $1,163 / $1,009 | 77 / 127 |

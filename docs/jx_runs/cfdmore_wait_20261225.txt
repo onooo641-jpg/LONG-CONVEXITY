@@ -1,0 +1,18 @@
+16-23 opens after 0 working days | today 4,116 | new 4,735 | +15.0% | year 1 2,737 -> 3,059
+16-23 opens after 1 working days | today 3,961 | new 4,599 | +16.1% | year 1 2,699 -> 2,763
+16-23 opens after 2 working days | today 3,846 | new 4,397 | +14.3% | year 1 2,529 -> 2,555
+16-23 opens after 3 working days | today 3,855 | new 4,317 | +12.0% | year 1 2,623 -> 2,645
+16-23 opens after 4 working days | today 3,725 | new 4,236 | +13.7% | year 1 2,403 -> 2,515
+16-23 opens after 5 working days | today 3,518 | new 3,918 | +11.4% | year 1 2,318 -> 2,371
+16-23 opens after 6 working days | today 3,502 | new 3,861 | +10.3% | year 1 2,310 -> 2,244
+16-23 opens after 7 working days | today 3,439 | new 3,803 | +10.6% | year 1 2,253 -> 2,256
+16-23 average gain +12.9%, lowest +10.3%, highest +16.1%
+24-26 opens after 0 working days | today 4,370 | new 4,830 | +10.5% | year 1 3,152 -> 3,139
+24-26 opens after 1 working days | today 4,309 | new 4,794 | +11.3% | year 1 2,946 -> 3,096
+24-26 opens after 2 working days | today 4,093 | new 5,077 | +24.0% | year 1 2,838 -> 3,156
+24-26 opens after 3 working days | today 4,080 | new 4,797 | +17.6% | year 1 2,941 -> 3,168
+24-26 opens after 4 working days | today 4,096 | new 4,702 | +14.8% | year 1 3,019 -> 3,146
+24-26 opens after 5 working days | today 4,451 | new 4,906 | +10.2% | year 1 3,220 -> 3,286
+24-26 opens after 6 working days | today 4,230 | new 4,935 | +16.7% | year 1 3,063 -> 3,308
+24-26 opens after 7 working days | today 4,328 | new 5,007 | +15.7% | year 1 3,028 -> 3,244
+24-26 average gain +15.1%, lowest +10.2%, highest +24.0%

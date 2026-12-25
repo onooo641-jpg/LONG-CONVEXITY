@@ -22,3 +22,10 @@
 
 **Amendment 1 result (`cfdmore_c`):** all 12 finalists pass on new shuffles, +15% to +18%, own cash and days unchanged. Chosen by the rule: pause 12%, funded 2.5%, challenge 2.6%, requests from 5%, drop a challenge at -10%, all on the 3% version only.
 **Written before stage 2:** the drop rule and the 5% request add under 1% and need hand work and an extra purchase. The simpler twin (pause 12%, funded 2.5%, challenge 2.6%, requests from 1%, no dropping) is confirmed alongside. If both pass, the twin is used.
+
+**Stage 2 result (seeds 411-422, `cfdmore_stage2_*`, twin repeated identically):** both versions PASS at slow and quick official times when the payout date stays open, and quick with lost dates. **Slow with lost dates misses**: twin +11.9% / +8.0% (bar +10%), first-year typical 2024-26 3,227 -> 3,176. So: a pass only where the date stays open.
+Twin, slow, open: 3,676 -> 4,171 / 4,204 -> 4,809 (+13.5 / +14.4%); days 60 / 57, own cash 154 (616 / 462) unchanged; year 1 2,474 -> 2,597 / 3,117 -> 3,185; fees/yr 1,056 -> 1,289 / 954 -> 1,152.
+**Odd value checked (`cfdmore_wait`):** quick 2024-26 shows +23%. The gain is +10% to +24% for every opening time of 0-7 working days (average +12.9 / +15.1%); 2 days happens to catch good dates. Not a bug; not used as a headline.
+**Used:** the twin, in the `fundingpips3pct10k` files. Condition: the missed-date rule will be known from the first payouts, well before these files are needed; if dates are lost, the gain is 8-12%.
+
+**Safety check failed after stage 2 (test `test_three_percent_files`, written for CFDONE): 1.2 x the risk must stay under the 3% daily limit.** 2.5% and 2.6% do not (3.0 / 3.12%); not adopted as such, and the check is not loosened. **Amendment 2 (before running):** one restricted version, funded 2.4% and challenge 2.4% (1.2 x = 2.88%), pause 12%, everything else as the twin. Same stage 2 on new seeds 441-452, slow and quick, open and lost, same PASS. Plus a slip stress for today (2.0 / 2.2), 2.4 / 2.4 and 2.6 / 2.5: 0, 2, 5, 10, 20% of losing trades fill 20% worse than the stop (random, numpy seed 5), seeds 441-444.

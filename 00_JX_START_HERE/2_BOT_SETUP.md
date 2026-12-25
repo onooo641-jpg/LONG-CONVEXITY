@@ -42,7 +42,7 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 **Every payout:** request it on the first day the dashboard allows it, as soon as at least $100 is there. FundingPips switches trading off itself while it processes the payout (1 to 3 working days), so leave the bot on: it skips those days.
 
 4. **$10K only: `fundingpips10k_funded_once_300_ahead`.** Load it once FundingPips has paid you at least **$308 more than all the fees you paid it**. Example: two $77 fees and payouts of $462 or more. Keep using it from then on. No question needed: FundingPips' page says the strike rule applies to On Demand only, and we use Bi-Weekly.
-5. **If an account fails while you are at least $616 ahead:** buy the **3% daily-limit** $10K ($111). Challenge file `fundingpips3pct10k_challenge`, funded file `fundingpips3pct10k_funded` from the first funded day. Never use these two files on the $77 account: its 2% daily limit would close it.
+5. **If an account fails while you are at least $616 ahead:** buy the **3% daily-limit** $10K ($111). Challenge file `fundingpips3pct10k_challenge`, funded file `fundingpips3pct10k_funded` from the first funded day. **Download both again (25 Dec):** they now risk 2.6% in the challenge and 2.5% funded, and pause at 12%. Never use these two files on the $77 account: its 2% daily limit would close it.
 6. **If an account fails while you are less than $616 ahead:** press **reset** on the dashboard within 7 days (12% off after a failed challenge, 7% off after a failed funded account). It starts again at step 1 with the same 2% limit. Use file 3 for the funded part, or file 4 if you are still $308 ahead.
 
 - **The reminder (25 Dec):** Claude can't see your FundingPips account. Tell Claude in the chat each time you pay a fee or receive a payout, for example "paid $77" or "payout $320". Claude keeps the count in `fundingpips_money.csv`, tells you which file to load, and says so when you are far enough ahead.
@@ -58,7 +58,7 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 ## New in v1.30 (24 Dec): pauses once your first payout is safe
 
 - New input **`InpPausePct`**: on the funded account, no new trades while the profit is at or above this %. When the payout is taken, the balance drops back and the bot starts again by itself.
-- Set to **3** in the funded files of FundingPips $10K, $25K, $50K and FTMO $10K, **5** in FundingPips $5K and WSFunded, and 0 (off) everywhere else.
+- Set to **3** in the funded files of FundingPips $10K, $25K, $50K and FTMO $10K, **12** in the 3% daily-limit FundingPips $10K, **5** in FundingPips $5K and WSFunded, and 0 (off) everywhere else.
 - **Request the payout on the pay day.** The bot stays paused until the money has left the account.
 - **Leave the pause on after the first payout.** It also helped in later payout periods.
 - **Two FundingPips accounts:** run the same file on each, in its own MetaTrader 5 window. No trade copier.
