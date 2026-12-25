@@ -1,0 +1,80 @@
+Finotive 1-Phase Pro       16-23 today's figures           38,263/yr, day  46, own cash 2,742 /  9,140, year 1  34,064, red  3.2% | +0.0%
+Finotive 1-Phase Pro       16-23 strict clock, bot v1.34   38,146/yr, day  46, own cash 2,742 /  9,140, year 1  33,987, red  3.3% | -0.3%
+Finotive 1-Phase Pro       16-23 strict clock, bot v1.33   37,818/yr, day  46, own cash 2,742 /  9,140, year 1  33,792, red  3.2% | -1.2%
+Finotive 1-Phase Pro       24-26 today's figures           41,413/yr, day  45, own cash 2,405 /  8,226, year 1  36,873, red  2.2% | +0.0%
+Finotive 1-Phase Pro       24-26 strict clock, bot v1.34   41,256/yr, day  45, own cash 2,399 /  8,226, year 1  36,592, red  2.3% | -0.4%
+Finotive 1-Phase Pro       24-26 strict clock, bot v1.33   41,092/yr, day  45, own cash 2,399 /  8,226, year 1  36,430, red  2.4% | -0.8%
+Venus 1-Step               16-23 today's figures           55,984/yr, day  67, own cash   450 /  2,250, year 1  49,039, red  1.4% | +0.0%
+Venus 1-Step               16-23 strict clock, bot v1.34   55,867/yr, day  67, own cash   450 /  2,250, year 1  48,860, red  1.4% | -0.2%
+Venus 1-Step               16-23 strict clock, bot v1.33   55,707/yr, day  67, own cash   450 /  2,250, year 1  48,451, red  1.4% | -0.5%
+Venus 1-Step               24-26 today's figures           58,548/yr, day  66, own cash   450 /  1,800, year 1  50,552, red  1.2% | +0.0%
+Venus 1-Step               24-26 strict clock, bot v1.34   58,522/yr, day  66, own cash   450 /  1,800, year 1  50,851, red  1.1% | -0.0%
+Venus 1-Step               24-26 strict clock, bot v1.33   58,791/yr, day  66, own cash   450 /  1,800, year 1  51,026, red  1.2% | +0.4%
+BrightFunded               16-23 today's figures           24,603/yr, day  99, own cash 2,099 /  7,870, year 1  18,854, red 12.0% | +0.0%
+BrightFunded               16-23 strict clock, bot v1.34   24,509/yr, day  99, own cash 2,099 /  7,870, year 1  19,159, red 12.3% | -0.4%
+BrightFunded               16-23 strict clock, bot v1.33   24,549/yr, day  99, own cash 2,099 /  7,870, year 1  19,203, red 12.2% | -0.2%
+BrightFunded               24-26 today's figures           24,201/yr, day  91, own cash 1,574 /  6,296, year 1  19,767, red  9.2% | +0.0%
+BrightFunded               24-26 strict clock, bot v1.34   23,740/yr, day  91, own cash 1,574 /  6,296, year 1  19,599, red  9.7% | -1.9%
+BrightFunded               24-26 strict clock, bot v1.33   23,996/yr, day  91, own cash 1,574 /  6,296, year 1  19,192, red  9.6% | -0.8%
+FundingPips Flex           16-23 today's figures           22,159/yr, day  74, own cash 1,332 /  4,662, year 1  18,772, red  3.4% | +0.0%
+FundingPips Flex           16-23 strict clock, bot v1.34   21,978/yr, day  74, own cash 1,332 /  4,662, year 1  18,511, red  3.5% | -0.8%
+FundingPips Flex           16-23 strict clock, bot v1.33   22,005/yr, day  74, own cash 1,332 /  4,662, year 1  18,827, red  3.8% | -0.7%
+FundingPips Flex           24-26 today's figures           20,692/yr, day  71, own cash 1,332 /  3,996, year 1  18,587, red  3.5% | +0.0%
+FundingPips Flex           24-26 strict clock, bot v1.34   20,450/yr, day  71, own cash 1,332 /  3,996, year 1  18,389, red  3.6% | -1.2%
+FundingPips Flex           24-26 strict clock, bot v1.33   20,564/yr, day  71, own cash 1,332 /  3,996, year 1  18,352, red  3.4% | -0.6%
+Finotive 1-Phase 10K       16-23 today's figures            3,519/yr, day  46, own cash   330 /  1,320, year 1   3,106, red  7.3% | +0.0%
+Finotive 1-Phase 10K       16-23 strict clock, bot v1.34    3,508/yr, day  46, own cash   330 /  1,320, year 1   3,072, red  7.2% | -0.3%
+Finotive 1-Phase 10K       16-23 strict clock, bot v1.33    3,502/yr, day  46, own cash   330 /  1,320, year 1   3,014, red  7.8% | -0.5%
+Finotive 1-Phase 10K       24-26 today's figures            3,837/yr, day  43, own cash   330 /  1,014, year 1   3,342, red  5.0% | +0.0%
+Finotive 1-Phase 10K       24-26 strict clock, bot v1.34    3,811/yr, day  43, own cash   330 /  1,014, year 1   3,297, red  4.8% | -0.7%
+Finotive 1-Phase 10K       24-26 strict clock, bot v1.33    3,829/yr, day  43, own cash   330 /  1,019, year 1   3,362, red  5.2% | -0.2%
+Blueberry Prime 10K        16-23 today's figures            3,470/yr, day  86, own cash   448 /  1,344, year 1   2,685, red  9.9% | +0.0%
+Blueberry Prime 10K        16-23 strict clock, bot v1.34    3,461/yr, day  86, own cash   448 /  1,344, year 1   2,687, red  9.8% | -0.2%
+Blueberry Prime 10K        16-23 strict clock, bot v1.33    3,459/yr, day  86, own cash   448 /  1,344, year 1   2,709, red 10.0% | -0.3%
+Blueberry Prime 10K        24-26 today's figures            3,490/yr, day  87, own cash   336 /  1,120, year 1   2,848, red  6.0% | +0.0%
+Blueberry Prime 10K        24-26 strict clock, bot v1.34    3,487/yr, day  87, own cash   336 /  1,120, year 1   2,855, red  6.2% | -0.1%
+Blueberry Prime 10K        24-26 strict clock, bot v1.33    3,491/yr, day  87, own cash   336 /  1,120, year 1   2,848, red  6.0% | +0.0%
+Blueberry Flex 10K         16-23 today's figures              966/yr, day 182, own cash   465 /  1,240, year 1     425, red 38.2% | +0.0%
+Blueberry Flex 10K         16-23 strict clock, bot v1.34      955/yr, day 182, own cash   465 /  1,240, year 1     474, red 38.8% | -1.1%
+Blueberry Flex 10K         16-23 strict clock, bot v1.33      955/yr, day 182, own cash   465 /  1,240, year 1     474, red 38.8% | -1.1%
+Blueberry Flex 10K         24-26 today's figures            1,427/yr, day 156, own cash   310 /    930, year 1     851, red 27.3% | +0.0%
+Blueberry Flex 10K         24-26 strict clock, bot v1.34    1,424/yr, day 156, own cash   310 /    930, year 1     840, red 27.4% | -0.2%
+Blueberry Flex 10K         24-26 strict clock, bot v1.33    1,424/yr, day 156, own cash   310 /    930, year 1     840, red 27.4% | -0.2%
+WSFunded Ultra 10K         16-23 today's figures            2,719/yr, day  93, own cash   237 /    869, year 1   2,243, red 10.2% | +0.0%
+WSFunded Ultra 10K         16-23 strict clock, bot v1.34    2,719/yr, day  93, own cash   237 /    869, year 1   2,224, red 10.0% | -0.0%
+WSFunded Ultra 10K         16-23 strict clock, bot v1.33    2,673/yr, day  93, own cash   237 /    869, year 1   2,163, red 10.1% | -1.7%
+WSFunded Ultra 10K         24-26 today's figures            2,724/yr, day  91, own cash   158 /    632, year 1   2,293, red  7.2% | +0.0%
+WSFunded Ultra 10K         24-26 strict clock, bot v1.34    2,715/yr, day  91, own cash   158 /    632, year 1   2,235, red  7.3% | -0.3%
+WSFunded Ultra 10K         24-26 strict clock, bot v1.33    2,699/yr, day  91, own cash   158 /    632, year 1   2,154, red  7.2% | -0.9%
+BrightFunded 10K           16-23 today's figures            1,981/yr, day 101, own cash   473 /  1,581, year 1   1,372, red 22.8% | +0.0%
+BrightFunded 10K           16-23 strict clock, bot v1.34    1,984/yr, day 101, own cash   480 /  1,640, year 1   1,398, red 22.9% | +0.2%
+BrightFunded 10K           16-23 strict clock, bot v1.33    1,991/yr, day 101, own cash   480 /  1,632, year 1   1,428, red 23.2% | +0.5%
+BrightFunded 10K           24-26 today's figures            2,016/yr, day  94, own cash   384 /  1,336, year 1   1,519, red 18.2% | +0.0%
+BrightFunded 10K           24-26 strict clock, bot v1.34    1,979/yr, day  94, own cash   384 /  1,344, year 1   1,495, red 18.8% | -1.9%
+BrightFunded 10K           24-26 strict clock, bot v1.33    2,021/yr, day  94, own cash   384 /  1,344, year 1   1,482, red 18.3% | +0.3%
+FTMO Swing 10K             16-23 today's figures            1,560/yr, day 150, own cash   294 /    882, year 1   1,038, red 22.7% | +0.0%
+FTMO Swing 10K             16-23 strict clock, bot v1.34    1,560/yr, day 150, own cash   294 /    882, year 1   1,031, red 22.5% | -0.0%
+FTMO Swing 10K             16-23 strict clock, bot v1.33    1,582/yr, day 150, own cash   294 /    882, year 1   1,014, red 23.2% | +1.4%
+FTMO Swing 10K             24-26 today's figures            1,745/yr, day 142, own cash   196 /    784, year 1   1,243, red 18.8% | +0.0%
+FTMO Swing 10K             24-26 strict clock, bot v1.34    1,759/yr, day 142, own cash   196 /    784, year 1   1,254, red 19.0% | +0.8%
+FTMO Swing 10K             24-26 strict clock, bot v1.33    1,788/yr, day 142, own cash   196 /    784, year 1   1,243, red 18.8% | +2.5%
+AIFO 2-Step 10K            16-23 today's figures            3,260/yr, day  84, own cash   237 /    869, year 1   2,725, red  9.2% | +0.0%
+AIFO 2-Step 10K            16-23 strict clock, bot v1.34    3,212/yr, day  84, own cash   237 /    869, year 1   2,681, red  9.7% | -1.5%
+AIFO 2-Step 10K            16-23 strict clock, bot v1.33    3,246/yr, day  84, own cash   237 /    869, year 1   2,605, red  9.8% | -0.4%
+AIFO 2-Step 10K            24-26 today's figures            3,525/yr, day  74, own cash   158 /    632, year 1   2,843, red  6.0% | +0.0%
+AIFO 2-Step 10K            24-26 strict clock, bot v1.34    3,512/yr, day  74, own cash   158 /    632, year 1   2,906, red  5.8% | -0.4%
+AIFO 2-Step 10K            24-26 strict clock, bot v1.33    3,523/yr, day  74, own cash   158 /    632, year 1   2,889, red  5.8% | -0.1%
+Audacity Ability One 10K   16-23 today's figures            1,684/yr, day 214, own cash   553 /  2,054, year 1     687, red 28.6% | +0.0%
+Audacity Ability One 10K   16-23 strict clock, bot v1.34    1,690/yr, day 214, own cash   553 /  2,054, year 1     680, red 28.6% | +0.4%
+Audacity Ability One 10K   16-23 strict clock, bot v1.33    1,688/yr, day 214, own cash   553 /  2,054, year 1     680, red 28.6% | +0.2%
+Audacity Ability One 10K   24-26 today's figures            2,365/yr, day 172, own cash   395 /  1,659, year 1   1,694, red 20.5% | +0.0%
+Audacity Ability One 10K   24-26 strict clock, bot v1.34    2,350/yr, day 172, own cash   395 /  1,659, year 1   1,675, red 20.5% | -0.7%
+Audacity Ability One 10K   24-26 strict clock, bot v1.33    2,363/yr, day 172, own cash   395 /  1,659, year 1   1,700, red 20.5% | -0.1%
+FundingPips 10K slow 16-23 trade by hand after each payout  5,338/yr | first money day   57 (10/25/75/90%: 29/39/93/144), requested day  50 | first payout  443 | own cash 145 /  579 | year 1 4,005 /   453 | red  1.8% | fees/yr   859
+                          only the bot's trade            5,267/yr | first money day   57 (10/25/75/90%: 29/39/93/144), requested day  50 | first payout  443 | own cash 145 /  579 | year 1 4,030 /   447 | red  1.7% | fees/yr   851 | -1.3%
+FundingPips 10K slow 24-26 trade by hand after each payout  5,783/yr | first money day   51 (10/25/75/90%: 30/36/77/109), requested day  44 | first payout  501 | own cash 145 /  434 | year 1 4,530 / 1,137 | red  0.6% | fees/yr   677
+                          only the bot's trade            5,655/yr | first money day   51 (10/25/75/90%: 30/36/77/109), requested day  44 | first payout  501 | own cash 145 /  434 | year 1 4,465 / 1,109 | red  0.6% | fees/yr   666 | -2.2%
+FundingPips 10K quick 16-23 trade by hand after each payout  5,991/yr | first money day   49 (10/25/75/90%: 22/30/80/134), requested day  45 | first payout  427 | own cash 145 /  538 | year 1 4,669 /   614 | red  1.8% | fees/yr   957
+                          only the bot's trade            5,894/yr | first money day   49 (10/25/75/90%: 22/30/80/134), requested day  45 | first payout  427 | own cash 145 /  558 | year 1 4,487 /   561 | red  1.6% | fees/yr   944 | -1.6%
+FundingPips 10K quick 24-26 trade by hand after each payout  6,215/yr | first money day   44 (10/25/75/90%: 24/31/70/102), requested day  42 | first payout  407 | own cash 145 /  370 | year 1 5,014 / 1,266 | red  0.3% | fees/yr   773
+                          only the bot's trade            6,090/yr | first money day   44 (10/25/75/90%: 24/31/70/102), requested day  42 | first payout  407 | own cash 145 /  370 | year 1 4,884 / 1,267 | red  0.3% | fees/yr   755 | -2.0%
