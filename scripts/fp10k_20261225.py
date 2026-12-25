@@ -71,6 +71,7 @@ class Arm:
     tk: float = 0.                                                          # CFDTRY: `tab` only while more than this many fees are out of pocket (0 = always)
     g2: tuple = ()                                                          # CFDMAX: (fees ahead, funded risk, pause) on the 2% version while at least that many fees ahead
     fb: tuple = ()                                                          # CFDFUND: x rf00 by balance until the first payout: below the start, to +2%, above
+    kp: tuple = ()                                                          # CFDKEEP10: (fees ahead, share of the account left in it at a payout)
     cyc: bool = False                                                       # CFDDAYS: later cycles count from the first trade after the payout
     ask: bool = False                                                       # CFDDAYS A1: on a due day without a trade (messy morning) ask for the payout that day
     now: bool = False                                                       # CFDDAYS A2: the clock starts with a smallest trade on the day the account opens
@@ -240,14 +241,23 @@ def run(path, a, edge="66"):
     funded, bal, due, start_day = False, 0., None, -1
     er = a.first3 if three else a.er
 
+    base = 0.
+
+    def part():
+        """what a request can take now (0 = nothing): all above the cushion, else the smallest request without touching the cushion so far"""
+        least = max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9)
+        keep = a.kp[1] * K if a.kp and pot >= a.kp[0] * FEE2 else 0.
+        return bal - keep if bal - keep >= least else least if a.kp and bal - least >= base else 0.
+
     def pay(minute, when):
-        nonlocal bal, pot, big, paid
+        nonlocal bal, pot, big, paid, base
         paid = min(paid, when)                                              # sizes change from the next trade on
-        v = .8 * bal
+        x = part()
+        v = .8 * x
         v -= CONTRACT_FEE if v < 500 else 0.
         w = when if not a.arrive else wd_add(when // DAY, a.arrive) * DAY + 720
         req.append(minute)
-        bal = 0.
+        bal = base = bal - x if a.kp else 0.
         if a.arrive:
             coming.append((w, v))
         else:
@@ -270,7 +280,7 @@ def run(path, a, edge="66"):
                 continue
             if not a.open:
                 while due is not None and due <= t0:
-                    if bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9) - 0.:
+                    if part():
                         pay(due, due)
                         req_n += 1
                         if a.proc:
@@ -281,17 +291,17 @@ def run(path, a, edge="66"):
             tiny = due is None
             if due is None:
                 due = t0 + 14 * DAY
-            if a.rq and a.open and t0 >= due and bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):
+            if a.rq and a.open and t0 >= due and part():
                 pay(t0, t0)                                                 # ask first, no trade that day
                 req_n += 1
                 done = wd_add(day, a.proc)
                 start_day = done + 1
                 due = None if a.cyc else (done + 14) * DAY + t0 % DAY
                 continue
-            if bal >= (a.g2[2] if a.g2 and not three and t0 > paid and pot >= a.g2[0] * FEE2 else (a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
+            if bal - base >= (a.g2[2] if a.g2 and not three and t0 > paid and pot >= a.g2[0] * FEE2 else (a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
                 continue
         if (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if funded else a.cc):
-            if funded and a.ask and a.open and t0 >= due and bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):
+            if funded and a.ask and a.open and t0 >= due and part():
                 pay(t0, t0)
                 req_n += 1
                 done = wd_add(day, a.proc)
@@ -360,7 +370,7 @@ def run(path, a, edge="66"):
             ev.append((t1, -fee))
             pot -= fee
             er = a.er3 if three else a.er
-            funded, bal, due, start_day = False, 0., None, -1
+            funded, bal, due, start_day, base = False, 0., None, -1, 0.
             continue
         bal += net
         if not funded:
@@ -371,7 +381,7 @@ def run(path, a, edge="66"):
                     due = (start_day - 1 + 14) * DAY
                     bal -= 1.
             continue
-        if a.open and t1 >= due and bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):    # request after today's close
+        if a.open and t1 >= due and part():    # request after today's close
             pay(t1, t1)
             req_n += 1
             done = wd_add(day, a.proc)
@@ -379,7 +389,7 @@ def run(path, a, edge="66"):
             due = None if a.cyc else (done + 14) * DAY + t0 % DAY
     if funded and not a.open:
         while due is not None and due <= hi:
-            if bal >= max((a.m1 if not req_n else a.m3 if three and a.m3 else a.m2) * K, 1e-9):
+            if part():
                 pay(due, due)
                 req_n += 1
             due += 14 * DAY

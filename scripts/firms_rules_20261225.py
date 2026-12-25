@@ -88,6 +88,7 @@ class Arm:
     ph2: float = 1.                                                         # CFDDAYS amendment 3: x the challenge risk in phase 2
     cyc: int = -1                                                           # -1 = as the firm says, 0 / 1 = off / on; 2 = on, smallest trade only on the account's first morning
     tab: tuple = ()                                                         # CFDSTATE: per phase 8 challenge risks: clean mornings in four balance bands, then messy ones (0 = no trade)
+    kp: tuple = ()                                                          # CFDKEEP10: (fees ahead, share of the account left in it at a payout)
     lv: tuple = ()                                                          # CFDEQUAL: size caps x the account, challenge and funded (empty = the firm's)
     com: float = 0.                                                         # AIFOCOST: extra cost in index points a trade at an index of 29,919
     g2: tuple = ()                                                          # CFDMAX: (fees ahead, x the funded risk, pause) while payouts received minus fees paid is at least that much
@@ -138,23 +139,31 @@ def run(path, F, a, edge="66"):
     bal = peak = best = 0.
     days = pd = strikes = npay = 0
     struck, due, start, ever = False, None, -1, False
+    kept = now_t = 0
 
     def fresh():
-        nonlocal bal, peak, best, days, pd, strikes, struck, due, npay
-        bal = peak = best = 0.
+        nonlocal bal, peak, best, days, pd, strikes, struck, due, npay, kept
+        bal = peak = best = kept = 0.
         days = pd = strikes = npay = 0
         struck, due = False, None
 
+    def part():
+        """what a request can take now (0 = nothing), above the firm's own buffer"""
+        b, m = bal - F.buffer * K, max(least, F.thr * K if F.qdays else 1e-9)
+        keep = a.kp[1] * K if a.kp and sum(v for w, v in ev if w <= now_t) >= a.kp[0] * F.fee else 0.
+        return b - keep if b - keep >= m else m if a.kp and b - m >= kept else 0.
+
     def ready():
         if F.qdays:
-            return pd >= F.qdays and bal - F.buffer * K >= max(least, F.thr * K)
-        return bal >= max(least, 1e-9) and days >= F.days and pd >= F.pdays and (not F.cons or best <= F.cons * bal)
+            return pd >= F.qdays and part() > 0
+        return part() > 0 and days >= F.days and pd >= F.pdays and (not F.cons or best <= F.cons * bal)
 
     def pay(t):
-        nonlocal bal, best, days, pd, struck, npay, peak, ever
+        nonlocal bal, best, days, pd, struck, npay, peak, ever, kept
         ever = True
+        x = part()
         w = t if not arrive else N.wd_add(t // DAY, arrive) * DAY + 720
-        v = (F.strike[2] if struck else F.split) * (bal - F.buffer * K)
+        v = (F.strike[2] if struck else F.split) * x
         v -= 15. if K < 5e4 and v < 500 else 0.                             # transfer cost on small payouts (assumption)
         reqs.append(t)
         npay += 1
@@ -162,7 +171,8 @@ def run(path, F, a, edge="66"):
             ev.append((w, v))
             if F.refund and npay == 1:
                 ev.append((w, F.fee))
-        bal = F.buffer * K
+        kept = bal - F.buffer * K - x if a.kp else 0.
+        bal = F.buffer * K + kept
         if F.trail:
             peak = max(peak, F.dd * K)                                      # the floor locks at the start
         best, days, pd, struck = 0., 0, 0, False
@@ -171,6 +181,7 @@ def run(path, F, a, edge="66"):
         if F.skip and p["skip"][i]:
             continue
         t0, t1 = ent[i] + sh * DAY, ex[i] + sh * DAY
+        now_t = t0
         if t0 < lo or t0 >= hi:
             continue
         day = t0 // DAY
@@ -190,7 +201,7 @@ def run(path, F, a, edge="66"):
                 due = t0 + (F.every if npay else first) * DAY
                 tiny = tiny and not (npay and a.cyc == 2)
         ahead = bool(a.g2) and funded and ever and sum(v for w, v in ev if w <= t0) >= a.g2[0] * F.fee
-        if funded and bal - F.buffer * K >= (a.g2[2] if ahead else a.pause) * K and not ready():
+        if funded and bal - F.buffer * K - kept >= (a.g2[2] if ahead else a.pause) * K and not ready():
             days += 0                                                       # the bot waits for the date
             if not (opn and not F.qdays and t0 >= due):
                 continue
