@@ -32,6 +32,8 @@ Two figures mean 2016-23 / 2024-26.
 
 **Failed or just missed:** the same "trade bigger once ahead" idea at Finotive, FTMO, BrightFunded, Blueberry, WSFunded, AIFO and Audacity; a separate size for phase 2; bigger FundingPips challenges once ahead (-25%).
 
+**Option for later:** once about $3,800 ahead, up to eight FundingPips $10K plus one each at three other firms: +88% / +91%, but the typical first year is $107 to $188 lower.
+
 ## 24 December
 **Worked**
 - **Bigger funded size after the first payout** at FundingPips: $10K +18% / +35%, $25K +13% / +26% (figures after the 25 December correction).

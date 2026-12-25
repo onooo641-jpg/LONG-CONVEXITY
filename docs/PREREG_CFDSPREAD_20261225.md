@@ -17,3 +17,6 @@ Rule facts: FTMO warns against "account rolling": one account, and in practice s
 ## Addendum A (before running, the last one): wait for a bigger pot
 Beyond four FundingPips accounts, a purchase must leave 32 or 48 FundingPips fees ($2,464 / $3,696) in the pot. What is bought: (a) FundingPips $10K accounts 5 to 8; (b) P+FTMO+Finotive; (c) FundingPips 5 to 8 first, then P+FTMO+Finotive. Six arms. Fresh seeds: stage 1 161, 162; stage 2 163-168. Reference, choice and PASS rule unchanged.
 Rule fact: $400K allocation in total at FundingPips, eight $10K = $80K (CFDSPLIT). Four was Jx's Copy Trader link limit, not an account limit; each account runs its own bot.
+
+## Result of Addendum A: FAIL (first year), no further version
+Chosen: up to eight FundingPips, then Prime, FTMO and Finotive, 48 fees left in the pot. Stage 2: $7,134 -> $13,411 (+88%) / $7,695 -> $14,686 (+91%); days, own cash and red share unchanged; higher at every edge and in the stress. But the typical first year is lower ($2,938 -> $2,750 / $3,154 -> $3,047). FAIL by the rule; kept as an option for Jx, not adopted, not repeated. If FundingPips stopped paying after a year: $1,571 -> $2,240 / $1,656 -> $2,409.

@@ -38,6 +38,23 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 - Tested first with less left in the pot ($0 to $462): those versions failed my checks by a little. $616 passed on new random histories, and the repeat run was identical.
 - **2% risk in the challenge once ahead: no.** It loses 25%, because one losing trade hits the $10K's 2% daily limit.
 
+### Option for later: beyond four $10K accounts (25 Dec)
+
+**Nothing to do now. This only matters once you are about $3,800 ahead, usually around the end of the first year or later.** From then on, payouts can buy FundingPips $10K accounts 5 to 8, then one $10K each at Blueberry Prime ($112), FTMO Swing ($98) and Finotive 1-Phase ($110). Each purchase must leave about $3,700 in the pot.
+
+| At 57% of the edge, 2016-23 / 2024-26 | Up to four | Up to eight plus three other firms |
+|---|---|---|
+| Profit a year, long-run average | $7,130 / $7,700 | **$13,410 / $14,690 (+88% / +91%)** |
+| First year, typical | $2,940 / $3,150 | $2,750 / $3,050 |
+| Own cash, typical / bad case | $154 / $616 and $539 | same |
+| Days to first payout | 64 / 65 | same |
+
+- **It failed my strict rule,** because the typical first year is $107 to $188 lower. So it is your choice, not a recommendation, and it was not run a second time.
+- **Up to 11 accounts is more work:** each firm has its own login, file and rules. FundingPips accounts 5 to 8 alone gave about two thirds of the extra profit in the first stage.
+- **Buying other firms earlier** gave +12% to +36%, but cut the typical first year by $340 to $1,340.
+- FTMO dislikes buying account after account: one account only, and stop there after three failed challenges in a row. Finotive bans VPN and remote desktop, and some reviews say payouts were cut.
+- If FundingPips stopped paying after a year, the total would still be small either way: about $2,200 to $2,400 a year against $1,600.
+
 ## CMC Direct can make about twice as much, same cash (25 Dec, not FundingPips)
 
 **The rule:** trade exactly as now until CMC has paid you more than you paid it, by two fees ($1,098). From then on, run its **challenges** at 2% risk instead of 1%. Funded accounts stay at 1%. If the lead ever drops below $1,098, go back to 1%.

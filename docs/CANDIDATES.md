@@ -625,3 +625,4 @@ Not a separate idea, so not numbered.
 | CFDAHEAD2 / CFDP2 | Later size-up; separate phase 2 size | `docs/PREREG_CFDAHEAD2_20261225.md` | FAIL everywhere (Finotive +12-14%, BrightFunded +14-16%, both on own cash) |
 | CFDHOUSE | Challenges bigger once the firm has paid you | `docs/PREREG_CFDHOUSE_20261225.md` | PASS at CMC Direct $100K (+81% / +99%), a waiting firm; FTMO, AIFO and Venus near misses |
 | CFDLADDER | FundingPips $10K: payouts buy up to three more; bigger challenge once ahead | `docs/PREREG_CFDLADDER_20261225.md` | PASS with 8 fees left in the pot (+211% / +217%, same own cash and days; third version tried, confirmed on fresh seeds); smaller pots and 2% challenge risk FAIL |
+| CFDSPREAD | After four FundingPips $10K, the pot buys $10K accounts at other firms and FundingPips 5-8 | `docs/PREREG_CFDSPREAD_20261225.md` | FAIL on the typical first year (-$107 to -$188); +88% / +91% long run, own cash and days unchanged: option for Jx |
