@@ -50,7 +50,7 @@ def stage1():
     print("chosen", ok[0] if ok else None)
 
 
-def stage2(a=None, SS=range(211, 217)):
+def stage2(a=None, SS=range(231, 243)):
     a = a or eval("N.Arm(" + sys.argv[2] + ")")
     if len(sys.argv) > 3:                                                   # quick end of the official times
         a, T = replace(a, **N.QUICK), replace(TODAY, **N.QUICK)
@@ -68,3 +68,20 @@ def stage2(a=None, SS=range(211, 217)):
                 bad += [f"{e} {q} {c}" for c in checks(o, b, None, None) if e == "66" or c == "profit"]
                 bad += [f"{q} days"] if e == "66" and (N.med(o[:, 2]) >= N.med(b[:, 2]) if x is a else N.med(o[:, 2]) > N.med(b[:, 2])) else []
         print(f"RESULT {nm}:", "PASS" if not bad else "FAIL: " + "; ".join(bad))
+
+
+def follow():
+    """Amendment 2"""
+    G = [N.Arm(er=e, rf00=f, lv00=5. if f == .009 else 15.84, m2=b, pause=c, nwait=True) for e in (.015, .016, .017) for f in (.009, .010, .012, .014) for b in (.01, .05) for c in (.03, .05)]
+    Q, SS = "16-23", range(221, 227)
+    r = N.many([(a, e, Q, s) for a in [TODAY, *G, replace(TODAY, nwait=True)] for e in ("66", "bad") for s in SS])
+    b, bb = (ALL(r, TODAY, e, Q, SS) for e in ("66", "bad"))
+    print("today            |", N.line(b))
+    print("today + news wait|", N.line(ALL(r, replace(TODAY, nwait=True), "66", Q, SS)))
+    ok = []
+    for a in sorted(G, key=lambda a: (N.med(ALL(r, a, "66", Q, SS)[:, 2]), -ALL(r, a, "66", Q, SS)[:, 0].mean())):
+        o = ALL(r, a, "66", Q, SS)
+        c = checks(o, b, ALL(r, a, "bad", Q, SS), bb)
+        ok += [a] if not c else []
+        print(f"{a.er:.1%} / {a.rf00:.1%} / later {a.m2:.0%} / pause {a.pause:.0%} |", N.line(o), "|", c or "PASSES")
+    print("chosen", ok[0] if ok else None)

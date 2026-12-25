@@ -42,3 +42,6 @@ At most one follow-up arm set, judged on fresh seeds.
 **Known at the decision:** the clock and the current price.
 **Arms:** news wait on; date stays open; challenge 1.5 / 1.6 / 1.7%; funded before the first payout 0.9% (5x) / 1.0 / 1.2 / 1.4%; later requests from 1% or 5%; pause at 3% or 5%. First request 1%.
 **Choice** on 2016-23, seeds 221-226 (1,200 histories), all checks of stage 1, fewest typical days. **Confirmation** seeds 231-242 (2,400 a market), stage 2 checks, slow and quick ends, date open and date lost, comparison = the plan as run today. Also reported: the news wait alone. No further follow-up in this pre-registration.
+
+**Choice (`fp10k_follow_20261225.txt`):** challenge 1.7%, funded 0.9% (5x) before the first payout, pause at 3% until the payout date, later requests from 5%, news wait. 87 -> 57 days, $3,531 -> $3,785, own cash $154 / $627 (today $154 / $693).
+**Written before the confirmation:** the bot pauses at one fixed level, so "pause 3% but later requests from 5%" needs extra bot logic. The simpler twin (later requests from 1%; also passed the choice, same 57 days) is confirmed alongside. If both pass, the twin is used; if only one passes, that one.

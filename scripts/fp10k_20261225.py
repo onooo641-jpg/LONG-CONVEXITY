@@ -41,6 +41,8 @@ class Arm:
     open: bool = True                                                       # the payout date stays open
     news: int = 2                                                           # 1 = harsh (every day), 2 = calendar (Amendment 1)
 
+    nwait: bool = False                                                     # Amendment 2: no target exit 09:40-09:50 and 09:55-10:05 on the funded account
+
 
 OLD = dict(wait=0, proc=0, arrive=0, daybal=False, open=False, news=0)
 QUICK = dict(wait=2, proc=1, arrive=2)
@@ -62,10 +64,27 @@ def load():
         early = ny.dt.date.map(lambda x: x in fomc).to_numpy(bool)
         g = np.random.default_rng(3)
         _P["cal"] = (ten & (dom >= 19) & (dom <= 27)) | ((m >= 580) & (m <= 590) & (n13 | ((dom >= 20) & (dom <= 25)))) | (early & (((m >= 835) & (m <= 845)) | ((m >= 865) & (m <= 935)))) | (g.random(len(r)) < .02)
+        _P["nw"] = _newswait(r, m)
+        _P["late"] = _P["cal"] & (m < 950) & np.array([i not in _P["nw"] for i in range(len(r))])
         _P["speech"] = np.random.default_rng(3).random(len(r)) < .03
         _P["ix"] = {w: np.flatnonzero(d["wk"] == w).tolist() for w in set(d["wk"])}
         _P["t"] = {e: {c: t[c].to_numpy(float).tolist() for c in ("S", "px", "pts", "mae", "mfe")} for e, t in d["TR"].items()}
     return _P
+
+
+def _newswait(r, m):
+    """row -> index points gained by leaving at the first minute after the window instead of at the target inside it (1 point worse at today's price)"""
+    import pandas as pd
+
+    from ict import data as D
+    b = D.load("1m", False)[["ts", "open"]].set_index("ts")["open"]
+    b.index = b.index.tz_convert("UTC").tz_localize(None)
+    o, px0 = {}, float(r.px.iloc[-1])
+    for i in np.flatnonzero((r.pts > 0).to_numpy() & (((m >= 580) & (m <= 590)) | ((m >= 595) & (m <= 605)))):
+        end = 590 if m[i] <= 590 else 605
+        x0, x1, x2 = (b.asof(z) for z in (r.ent.iloc[i], r.ex.iloc[i], r.ex.iloc[i] + pd.Timedelta(minutes=int(end + 1 - m[i]))))
+        o[int(i)] = (np.sign(x1 - x0) * (x2 - x1) - r.px.iloc[i] / px0) / r.pts.iloc[i]
+    return o
 
 
 def _fomc():
@@ -171,7 +190,10 @@ def run(path, a, edge="66"):
         u = math.floor(min(rk * K / S[i], lev * K / PX[i]) / UNIT + 1e-9) * UNIT
         cost = u * frac * PX[i]
         net, mae, mfe = u * PTS[i] - cost, u * MAE[i], u * MFE[i]
-        if net > 0 and (old_news[i] or (funded and (a.news == 2 and p["cal"][i] or a.news == 1 and (p["zone"][i] or p["speech"][i])))):
+        nw = p["nw"].get(i) if a.nwait and funded else None
+        if nw is not None and net > 0:
+            net = u * PTS[i] * (1 + nw) - cost
+        elif net > 0 and (old_news[i] or (funded and (a.news == 2 and p["cal"][i] or a.news == 1 and (p["zone"][i] or p["speech"][i])))):
             net = 0.
         if not funded:                                                      # the bot closes at the target (+0.05%)
             need = .1205 * K - bal
@@ -266,4 +288,4 @@ if __name__ == "__main__":
     else:
         load()
         import scripts.fp10k_speed_20261225 as Z
-        {"rules": rules, "stage1": Z.stage1, "stage2": Z.stage2}[sys.argv[1]]()
+        {"rules": rules, "stage1": Z.stage1, "stage2": Z.stage2, "follow": Z.follow}[sys.argv[1]]()
