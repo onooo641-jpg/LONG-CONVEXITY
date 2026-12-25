@@ -46,7 +46,7 @@ def part_c():
 
 def part_b(good, drops, G=None, SS=(401, 402, 403), S2=range(404, 410)):
     g, G = np.random.default_rng(1), G or {}
-    while len(G) < 200:
+    while good and len(G) < 200:
         k = {x: float(g.choice((getattr(BASE, x), *vs))) for x, vs in good.items()}
         k.update(drops[g.integers(len(drops))])
         G[fix(replace(BASE, **k))] = 1
