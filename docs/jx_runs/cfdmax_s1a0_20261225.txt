@@ -1,0 +1,66 @@
+FundingPips 10K: 32 arms, 32 without more cash or days
+   today               5,274/yr, day  57 (slow 137), own cash  145 /   511, mean   203, year 1  4,164, red  1.8%, fees/yr   870
+    2 x0.0162 9.00    5,494/yr, day  57 (slow 137), own cash  145 /   511, mean   203, year 1  4,659, red  2.2%, fees/yr   900 | +4.2%
+   GO|FundingPips 10K|[2, 0.0162, 9.0]
+    2 x0.0162 0.06    5,468/yr, day  57 (slow 137), own cash  145 /   511, mean   203, year 1  4,589, red  2.2%, fees/yr   902 | +3.7%
+   GO|FundingPips 10K|[2, 0.0162, 0.06]
+    4 x0.0162 9.00    5,458/yr, day  57 (slow 137), own cash  145 /   511, mean   204, year 1  4,420, red  2.2%, fees/yr   895 | +3.5%
+   GO|FundingPips 10K|[4, 0.0162, 9.0]
+    4 x0.0162 0.06    5,427/yr, day  57 (slow 137), own cash  145 /   511, mean   204, year 1  4,498, red  2.0%, fees/yr   898 | +2.9%
+   GO|FundingPips 10K|[4, 0.0162, 0.06]
+    8 x0.0162 9.00    5,426/yr, day  57 (slow 137), own cash  145 /   511, mean   203, year 1  4,545, red  1.8%, fees/yr   891 | +2.9%
+   GO|FundingPips 10K|[8, 0.0162, 9.0]
+    2 x0.0162 0.03    5,417/yr, day  57 (slow 137), own cash  145 /   511, mean   203, year 1  4,434, red  2.2%, fees/yr   900 | +2.7%
+   GO|FundingPips 10K|[2, 0.0162, 0.03]
+Blueberry Flex 10K: 4 arms, 4 without more cash or days
+   today                 920/yr, day 186 (slow 478), own cash  465 / 1,221, mean   531, year 1    405, red 39.0%, fees/yr   584
+    2 x1 0.06      920/yr, day 186 (slow 478), own cash  465 / 1,221, mean   531, year 1    405, red 39.0%, fees/yr   584 | +0.0%
+   GO|Blueberry Flex 10K|[2, 1.0, 0.06]
+    4 x1 0.06      920/yr, day 186 (slow 478), own cash  465 / 1,221, mean   531, year 1    405, red 39.0%, fees/yr   584 | +0.0%
+   GO|Blueberry Flex 10K|[4, 1.0, 0.06]
+    8 x1 0.06      920/yr, day 186 (slow 478), own cash  465 / 1,221, mean   531, year 1    405, red 39.0%, fees/yr   584 | +0.0%
+   GO|Blueberry Flex 10K|[8, 1.0, 0.06]
+   12 x1 0.06      920/yr, day 186 (slow 478), own cash  465 / 1,221, mean   531, year 1    405, red 39.0%, fees/yr   584 | +0.0%
+   GO|Blueberry Flex 10K|[12, 1.0, 0.06]
+BrightFunded 10K: 36 arms, 24 without more cash or days
+   today               2,028/yr, day  95 (slow 228), own cash  384 / 1,545, mean   568, year 1  1,620, red 20.2%, fees/yr   958
+    2 x1 0.06    2,028/yr, day  95 (slow 228), own cash  384 / 1,545, mean   568, year 1  1,620, red 20.2%, fees/yr   958 | +0.0%
+   GO|BrightFunded 10K|[2, 1.0, 0.06]
+    4 x1 0.06    2,028/yr, day  95 (slow 228), own cash  384 / 1,545, mean   568, year 1  1,620, red 20.2%, fees/yr   958 | +0.0%
+   GO|BrightFunded 10K|[4, 1.0, 0.06]
+    8 x1 0.06    2,028/yr, day  95 (slow 228), own cash  384 / 1,545, mean   568, year 1  1,620, red 20.2%, fees/yr   958 | +0.0%
+   GO|BrightFunded 10K|[8, 1.0, 0.06]
+   12 x1 0.06    2,028/yr, day  95 (slow 228), own cash  384 / 1,545, mean   568, year 1  1,620, red 20.2%, fees/yr   958 | +0.0%
+   GO|BrightFunded 10K|[12, 1.0, 0.06]
+    8 x1.25 0.06    2,006/yr, day  95 (slow 228), own cash  384 / 1,545, mean   569, year 1  1,638, red 20.5%, fees/yr   987 | -1.1%
+   GO|BrightFunded 10K|[8, 1.25, 0.06]
+    8 x1.25 9.00    2,006/yr, day  95 (slow 228), own cash  384 / 1,545, mean   569, year 1  1,638, red 20.5%, fees/yr   987 | -1.1%
+   GO|BrightFunded 10K|[8, 1.25, 9.0]
+AIFO 2-Step 10K: 44 arms, 44 without more cash or days
+   today               3,479/yr, day  67 (slow 177), own cash  237 /   761, mean   281, year 1  3,256, red  6.2%, fees/yr   608
+    2 x2.2 0.06    4,969/yr, day  67 (slow 177), own cash  237 /   718, mean   286, year 1  3,976, red  7.8%, fees/yr   870 | +42.8%
+   GO|AIFO 2-Step 10K|[2, 2.2, 0.06]
+    2 x2.2 9.00    4,969/yr, day  67 (slow 177), own cash  237 /   718, mean   286, year 1  3,976, red  7.8%, fees/yr   870 | +42.8%
+   GO|AIFO 2-Step 10K|[2, 2.2, 9.0]
+    4 x2.2 0.06    4,927/yr, day  67 (slow 177), own cash  237 /   761, mean   286, year 1  3,813, red  8.2%, fees/yr   865 | +41.6%
+   GO|AIFO 2-Step 10K|[4, 2.2, 0.06]
+    4 x2.2 9.00    4,927/yr, day  67 (slow 177), own cash  237 /   761, mean   286, year 1  3,813, red  8.2%, fees/yr   865 | +41.6%
+   GO|AIFO 2-Step 10K|[4, 2.2, 9.0]
+    8 x2.2 0.06    4,869/yr, day  67 (slow 177), own cash  237 /   761, mean   282, year 1  3,790, red  6.2%, fees/yr   855 | +40.0%
+   GO|AIFO 2-Step 10K|[8, 2.2, 0.06]
+    8 x2.2 9.00    4,869/yr, day  67 (slow 177), own cash  237 /   761, mean   282, year 1  3,790, red  6.2%, fees/yr   855 | +40.0%
+   GO|AIFO 2-Step 10K|[8, 2.2, 9.0]
+Audacity Ability One 10K: 36 arms, 36 without more cash or days
+   today               1,650/yr, day 205 (slow 612), own cash  553 / 1,975, mean   741, year 1    747, red 29.0%, fees/yr   660
+   12 x1.75 9.00    1,724/yr, day 205 (slow 612), own cash  553 / 1,975, mean   742, year 1    743, red 29.0%, fees/yr   708 | +4.4%
+   GO|Audacity Ability One 10K|[12, 1.75, 9.0]
+    8 x1.92 9.00    1,717/yr, day 205 (slow 612), own cash  553 / 1,975, mean   745, year 1    690, red 29.5%, fees/yr   713 | +4.0%
+   GO|Audacity Ability One 10K|[8, 1.92, 9.0]
+   12 x1.92 9.00    1,717/yr, day 205 (slow 612), own cash  553 / 1,975, mean   744, year 1    731, red 29.0%, fees/yr   708 | +4.0%
+   GO|Audacity Ability One 10K|[12, 1.92, 9.0]
+    8 x1.75 9.00    1,710/yr, day 205 (slow 612), own cash  553 / 1,975, mean   743, year 1    694, red 29.5%, fees/yr   712 | +3.6%
+   GO|Audacity Ability One 10K|[8, 1.75, 9.0]
+    4 x1.75 9.00    1,709/yr, day 205 (slow 612), own cash  553 / 1,975, mean   745, year 1    655, red 29.5%, fees/yr   714 | +3.6%
+   GO|Audacity Ability One 10K|[4, 1.75, 9.0]
+    4 x1.92 9.00    1,706/yr, day 205 (slow 612), own cash  553 / 1,975, mean   746, year 1    655, red 29.2%, fees/yr   717 | +3.4%
+   GO|Audacity Ability One 10K|[4, 1.92, 9.0]

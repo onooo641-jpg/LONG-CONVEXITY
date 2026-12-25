@@ -1,0 +1,70 @@
+WSFunded Ultra 10K: 32 arms, 32 without more cash or days
+   today               2,718/yr, day  92 (slow 227), own cash  237 /   869, mean   323, year 1  2,204, red 11.2%, fees/yr   589
+    2 x1.28 0.05    2,760/yr, day  92 (slow 227), own cash  237 /   869, mean   322, year 1  2,319, red 10.8%, fees/yr   612 | +1.5%
+   GO|WSFunded Ultra 10K|[2, 1.2799999999999998, 0.05]
+    2 x1.25 0.05    2,753/yr, day  92 (slow 227), own cash  237 /   869, mean   321, year 1  2,292, red 10.8%, fees/yr   611 | +1.3%
+   GO|WSFunded Ultra 10K|[2, 1.25, 0.05]
+    4 x1.28 0.05    2,752/yr, day  92 (slow 227), own cash  237 /   869, mean   323, year 1  2,319, red 11.0%, fees/yr   612 | +1.2%
+   GO|WSFunded Ultra 10K|[4, 1.2799999999999998, 0.05]
+    2 x1.28 0.06    2,751/yr, day  92 (slow 227), own cash  237 /   869, mean   323, year 1  2,244, red 10.8%, fees/yr   614 | +1.2%
+   GO|WSFunded Ultra 10K|[2, 1.2799999999999998, 0.06]
+    2 x1.25 0.06    2,747/yr, day  92 (slow 227), own cash  237 /   869, mean   322, year 1  2,213, red 10.8%, fees/yr   612 | +1.1%
+   GO|WSFunded Ultra 10K|[2, 1.25, 0.06]
+    4 x1.28 0.06    2,745/yr, day  92 (slow 227), own cash  237 /   869, mean   323, year 1  2,244, red 11.0%, fees/yr   613 | +1.0%
+   GO|WSFunded Ultra 10K|[4, 1.2799999999999998, 0.06]
+Blueberry Prime 10K: 36 arms, 36 without more cash or days
+   today               3,604/yr, day  77 (slow 197), own cash  336 / 1,213, mean   485, year 1  3,147, red  9.8%, fees/yr   858
+    4 x1.5 9.00    3,709/yr, day  77 (slow 197), own cash  336 / 1,213, mean   488, year 1  3,243, red 10.2%, fees/yr   910 | +2.9%
+   GO|Blueberry Prime 10K|[4, 1.5, 9.0]
+    4 x1.76 9.00    3,709/yr, day  77 (slow 197), own cash  336 / 1,213, mean   489, year 1  3,227, red 10.5%, fees/yr   920 | +2.9%
+   GO|Blueberry Prime 10K|[4, 1.7599999999999998, 9.0]
+    2 x1.5 9.00    3,708/yr, day  77 (slow 197), own cash  336 / 1,213, mean   489, year 1  3,219, red 10.8%, fees/yr   915 | +2.9%
+   GO|Blueberry Prime 10K|[2, 1.5, 9.0]
+    4 x1.75 9.00    3,708/yr, day  77 (slow 197), own cash  336 / 1,213, mean   489, year 1  3,227, red 10.5%, fees/yr   920 | +2.9%
+   GO|Blueberry Prime 10K|[4, 1.75, 9.0]
+    2 x1.76 9.00    3,707/yr, day  77 (slow 197), own cash  336 / 1,213, mean   489, year 1  3,200, red 11.0%, fees/yr   924 | +2.9%
+   GO|Blueberry Prime 10K|[2, 1.7599999999999998, 9.0]
+    2 x1.75 9.00    3,707/yr, day  77 (slow 197), own cash  336 / 1,213, mean   489, year 1  3,200, red 11.0%, fees/yr   924 | +2.8%
+   GO|Blueberry Prime 10K|[2, 1.75, 9.0]
+FTMO Swing 10K: 68 arms, 68 without more cash or days
+   today               1,868/yr, day 116 (slow 276), own cash  196 /   784, mean   301, year 1  1,457, red 14.0%, fees/yr   388
+    8 x2 0.03    1,977/yr, day 116 (slow 276), own cash  196 /   784, mean   301, year 1  1,459, red 14.0%, fees/yr   436 | +5.8%
+   GO|FTMO Swing 10K|[8, 2.0, 0.03]
+    8 x2 0.06    1,977/yr, day 116 (slow 276), own cash  196 /   784, mean   301, year 1  1,459, red 14.0%, fees/yr   436 | +5.8%
+   GO|FTMO Swing 10K|[8, 2.0, 0.06]
+    8 x2 9.00    1,977/yr, day 116 (slow 276), own cash  196 /   784, mean   301, year 1  1,459, red 14.0%, fees/yr   436 | +5.8%
+   GO|FTMO Swing 10K|[8, 2.0, 9.0]
+    8 x1.75 0.03    1,976/yr, day 116 (slow 276), own cash  196 /   784, mean   301, year 1  1,463, red 14.0%, fees/yr   434 | +5.8%
+   GO|FTMO Swing 10K|[8, 1.75, 0.03]
+    8 x1.75 0.06    1,976/yr, day 116 (slow 276), own cash  196 /   784, mean   301, year 1  1,463, red 14.0%, fees/yr   434 | +5.8%
+   GO|FTMO Swing 10K|[8, 1.75, 0.06]
+    8 x1.75 9.00    1,976/yr, day 116 (slow 276), own cash  196 /   784, mean   301, year 1  1,463, red 14.0%, fees/yr   434 | +5.8%
+   GO|FTMO Swing 10K|[8, 1.75, 9.0]
+CMC Direct 10K: 44 arms, 18 without more cash or days
+   today               2,932/yr, day  42 (slow  94), own cash  596 / 2,070, mean   764, year 1  2,672, red 11.8%, fees/yr 2,481
+    8 x2.5 0.06    4,143/yr, day  42 (slow  94), own cash  596 / 2,070, mean   780, year 1  2,725, red 12.2%, fees/yr 3,235 | +41.3%
+   GO|CMC Direct 10K|[8, 2.5, 0.06]
+    8 x2.5 9.00    4,143/yr, day  42 (slow  94), own cash  596 / 2,070, mean   780, year 1  2,725, red 12.2%, fees/yr 3,235 | +41.3%
+   GO|CMC Direct 10K|[8, 2.5, 9.0]
+   12 x2.5 0.06    3,990/yr, day  42 (slow  94), own cash  596 / 2,070, mean   768, year 1  2,430, red 12.0%, fees/yr 3,175 | +36.1%
+   GO|CMC Direct 10K|[12, 2.5, 0.06]
+   12 x2.5 9.00    3,990/yr, day  42 (slow  94), own cash  596 / 2,070, mean   768, year 1  2,430, red 12.0%, fees/yr 3,175 | +36.1%
+   GO|CMC Direct 10K|[12, 2.5, 9.0]
+   12 x2 0.06    3,604/yr, day  42 (slow  94), own cash  596 / 2,070, mean   765, year 1  2,399, red 12.0%, fees/yr 3,043 | +22.9%
+   GO|CMC Direct 10K|[12, 2.0, 0.06]
+   12 x2 9.00    3,604/yr, day  42 (slow  94), own cash  596 / 2,070, mean   765, year 1  2,399, red 12.0%, fees/yr 3,043 | +22.9%
+   GO|CMC Direct 10K|[12, 2.0, 9.0]
+FXIFY Pay Later 200K 10K: 44 arms, 28 without more cash or days
+   today               1,099/yr, day 143 (slow 352), own cash  170 /   488, mean   197, year 1    643, red 24.0%, fees/yr   251
+    2 x1.5 9.00    1,196/yr, day 143 (slow 352), own cash  170 /   488, mean   198, year 1    652, red 25.2%, fees/yr   270 | +8.8%
+   GO|FXIFY Pay Later 200K 10K|[2, 1.5, 9.0]
+    8 x1.5 9.00    1,195/yr, day 143 (slow 352), own cash  170 /   488, mean   197, year 1    652, red 24.5%, fees/yr   270 | +8.8%
+   GO|FXIFY Pay Later 200K 10K|[8, 1.5, 9.0]
+    4 x1.5 9.00    1,195/yr, day 143 (slow 352), own cash  170 /   488, mean   198, year 1    652, red 25.2%, fees/yr   270 | +8.7%
+   GO|FXIFY Pay Later 200K 10K|[4, 1.5, 9.0]
+   12 x1.25 9.00    1,158/yr, day 143 (slow 352), own cash  170 /   488, mean   197, year 1    643, red 24.8%, fees/yr   264 | +5.4%
+   GO|FXIFY Pay Later 200K 10K|[12, 1.25, 9.0]
+    2 x1.25 9.00    1,158/yr, day 143 (slow 352), own cash  168 /   488, mean   197, year 1    643, red 25.0%, fees/yr   264 | +5.4%
+   GO|FXIFY Pay Later 200K 10K|[2, 1.25, 9.0]
+    4 x1.25 9.00    1,157/yr, day 143 (slow 352), own cash  168 /   488, mean   197, year 1    643, red 25.0%, fees/yr   264 | +5.3%
+   GO|FXIFY Pay Later 200K 10K|[4, 1.25, 9.0]
