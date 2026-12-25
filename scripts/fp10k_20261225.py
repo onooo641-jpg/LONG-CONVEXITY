@@ -1,0 +1,269 @@
+"""CFDRULES2 (docs/PREREG_CFDRULES2_20261225.md): one FundingPips 1-Step Flex $10K at a time, written from the official rules in real dollars.
+Shares only the trade table and the shuffled weeks with the old engine. Needs data/cache/fp2_prep.pkl:
+CFDAUDIT4=AC CFDUS100=1 CFDLEVER_QUOTE=prev CFDLEVER_OUT=data/public/cfdlever_us100_eaquote_path.csv uv run python -m scripts.fp10k_20261225 prep
+then: uv run python -u -m scripts.fp10k_20261225 rules | stage1 | stage2 [ARM]   (check against the old engine: scripts/fp10k_check_20261225.py)"""
+import datetime as dt
+import math
+import multiprocessing as mp
+import pickle
+import sys
+from dataclasses import dataclass, replace
+
+import numpy as np
+
+PREP = "data/cache/fp2_prep.pkl"
+K, UNIT, CONTRACT_FEE = 10_000., .2, 15.                                    # account; smallest position (0.01 lot x contract 20); transfer cost under $500
+FEE2, FEE3 = 77., 111.
+DAY = 1440
+POOLS = {"16-23": ("2016-01-01", "2024-01-01"), "24-26": ("2024-01-01", None)}
+_P = {}
+
+
+@dataclass(frozen=True)
+class Arm:
+    er: float = .015                                                        # challenge risk, $77 version
+    rf00: float = .009                                                      # funded risk before the first payout, at most lv00 x the account (file 2)
+    lv00: float = 5.
+    rf0: float = .008                                                       # funded risk before 4 fees ahead (file 3)
+    rf1: float = .014                                                       # after
+    v3: bool = True                                                         # re-buy the 3% version once 8 fees ahead
+    er3: float = .02
+    rf3: float = .022
+    first3: float = 0.                                                      # >0: the first account is the 3% version at this challenge risk
+    m1: float = .01                                                         # smallest first request, share of the account
+    m2: float = .01
+    pause: float = .05
+    # official rules (False/0 = old engine)
+    wait: int = 4                                                           # working days between the pass and a tradable funded account
+    proc: int = 3                                                           # working days without trading after a request
+    arrive: int = 5                                                         # working days from the request to the money
+    daybal: bool = True                                                     # daily limit on the day's starting balance
+    open: bool = True                                                       # the payout date stays open
+    news: int = 2                                                           # 1 = harsh (every day), 2 = calendar (Amendment 1)
+
+
+OLD = dict(wait=0, proc=0, arrive=0, daybal=False, open=False, news=0)
+QUICK = dict(wait=2, proc=1, arrive=2)
+
+
+def load():
+    if not _P:
+        d = pickle.load(open(PREP, "rb"))
+        r = d["real"]
+        mins = lambda s: (s.to_numpy().astype("datetime64[m]").astype("int64")).tolist()
+        _P.update(d, ent=mins(r.ent), ex=mins(r.ex))
+        ny = r.ex.dt.tz_localize("UTC").dt.tz_convert("America/New_York")
+        m = (ny.dt.hour * 60 + ny.dt.minute).to_numpy()
+        _P["zone"] = ((m >= 595) & (m <= 605)) | ((m >= 835) & (m <= 845))
+        day = [x for x in r.day]
+        fomc, bd = _fomc(), [_bday(x) for x in day]
+        dom = np.array([x.day for x in day])
+        n13, ten = np.isin(bd, (1, 3)), (m >= 595) & (m <= 605)
+        early = ny.dt.date.map(lambda x: x in fomc).to_numpy(bool)
+        g = np.random.default_rng(3)
+        _P["cal"] = (ten & (dom >= 19) & (dom <= 27)) | ((m >= 580) & (m <= 590) & (n13 | ((dom >= 20) & (dom <= 25)))) | (early & (((m >= 835) & (m <= 845)) | ((m >= 865) & (m <= 935)))) | (g.random(len(r)) < .02)
+        _P["speech"] = np.random.default_rng(3).random(len(r)) < .03
+        _P["ix"] = {w: np.flatnonzero(d["wk"] == w).tolist() for w in set(d["wk"])}
+        _P["t"] = {e: {c: t[c].to_numpy(float).tolist() for c in ("S", "px", "pts", "mae", "mfe")} for e, t in d["TR"].items()}
+    return _P
+
+
+def _fomc():
+    import json
+    mon = {x: i for i, x in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+    out = set()
+    for f in ("fomc_hist", "fomc_calendar"):
+        d = json.load(open(f"data/public/{f}.json"))
+        out |= {dt.date(x["year"], mon[x["month_end"][:3]], x["day_end"]) for x in (d["meetings"] if isinstance(d, dict) else d)}
+    return out
+
+
+def _bday(x):
+    """how many weekdays of the month have passed, including x"""
+    return sum(dt.date(x.year, x.month, k).weekday() < 5 for k in range(1, x.day + 1))
+
+
+def paths(q, seed, n=200):
+    """the old engine's shuffles: blocks of four consecutive weeks, drawn with replacement -> lists of (row, shift in days)"""
+    p = load()
+    lo = dt.date.fromisoformat(p["LO"])
+    w0 = lo - dt.timedelta(lo.weekday())
+    slot = [w0 + dt.timedelta(7 * k) for k in range(148)]
+    a, b = POOLS[q]
+    w = [x for x in sorted(p["ix"]) if x >= dt.date.fromisoformat(a) and (b is None or x < dt.date.fromisoformat(b))]
+    rng, out = np.random.default_rng(seed), []
+    for _ in range(n):
+        s = [w[(j + c) % len(w)] for j in rng.integers(0, len(w), len(slot) // 4 + 1) for c in range(4)][:len(slot)]
+        out.append([(i, (t - v).days) for t, v in zip(slot, s) for i in p["ix"][v]])
+    return out
+
+
+def wd_add(day, n):
+    """calendar day number (days since 1970) n working days after `day`"""
+    while n:
+        day += 1
+        if (day + 3) % 7 < 5:                                               # 1970-01-01 was a Thursday
+            n -= 1
+    return day
+
+
+def run(path, a, edge="66"):
+    """-> list of (minute, dollars); fees negative at the purchase, payouts positive at arrival; and the request minutes"""
+    p = load()
+    T, ent, ex = p["t"][edge], p["ent"], p["ex"]
+    S, PX, PTS, MAE, MFE = (T[c] for c in ("S", "px", "pts", "mae", "mfe"))
+    cap, frac, old_news = p["cap"], p["FRAC"], p["NEWS"]
+    lo, hi = (int(np.datetime64(x, "m").astype("int64")) for x in (p["LO"], p["HI"]))
+    three = a.first3 > 0
+    ev = [(lo, -(FEE3 if three else FEE2))]
+    req, coming, pot, paid = [], [], ev[0][1], math.inf
+    first_chain, locked, big = True, None, math.inf                            # locked: funded risk fixed at the purchase (old engine, after the first re-buy beyond 8 fees)
+    funded, bal, due, start_day = False, 0., None, -1
+    er = a.first3 if three else a.er
+
+    def pay(minute, when):
+        nonlocal bal, pot, big, paid
+        paid = min(paid, when)                                              # sizes change from the next trade on
+        v = .8 * bal
+        v -= CONTRACT_FEE if v < 500 else 0.
+        w = when if not a.arrive else wd_add(when // DAY, a.arrive) * DAY + 720
+        req.append(minute)
+        bal = 0.
+        if a.arrive:
+            coming.append((w, v))
+        else:
+            ev.append((w, v))
+            pot += v
+            big = min(big, w) if pot >= 4 * FEE2 else big
+        ev.append((w, v)) if a.arrive and w < hi else None
+
+    for i, sh in path:
+        t0 = ent[i] + sh * DAY
+        if t0 < lo or t0 >= hi:
+            continue
+        day = t0 // DAY
+        while coming and coming[0][0] <= t0:
+            w, v = coming.pop(0)
+            pot += v
+            big = min(big, w) if pot >= 4 * FEE2 else big
+        if funded:
+            if day < start_day:
+                continue
+            if not a.open:
+                while due is not None and due <= t0:
+                    if bal >= max((a.m1 if not req_n else a.m2) * K, 1e-9) - 0.:
+                        pay(due, due)
+                        req_n += 1
+                        if a.proc:
+                            start_day = wd_add(due // DAY, a.proc) + 1
+                    due += 14 * DAY
+                if day < start_day:
+                    continue
+            if due is None:
+                due = t0 + 14 * DAY
+            if bal >= a.pause * K and not (a.open and t0 >= due):
+                continue
+        # today's position
+        rk = er if not funded else a.rf3 if three else (locked if locked is not None else a.rf1 if t0 > big else a.rf0)
+        lev = cap if funded else (40 / 3 if three else 20.)
+        if funded and first_chain and t0 <= paid:
+            rk, lev = a.rf00, a.lv00
+        u = math.floor(min(rk * K / S[i], lev * K / PX[i]) / UNIT + 1e-9) * UNIT
+        cost = u * frac * PX[i]
+        net, mae, mfe = u * PTS[i] - cost, u * MAE[i], u * MFE[i]
+        if net > 0 and (old_news[i] or (funded and (a.news == 2 and p["cal"][i] or a.news == 1 and (p["zone"][i] or p["speech"][i])))):
+            net = 0.
+        if not funded:                                                      # the bot closes at the target (+0.05%)
+            need = .1205 * K - bal
+            if need > 0 and mfe >= need + cost:
+                net = need
+        limit = (.03 if three else .02) * (K + bal if a.daybal else K)
+        t1 = ex[i] + sh * DAY
+        if bal - mae <= -.12 * K or mae >= limit:                           # breach: buy again at once
+            if pot >= 8 * FEE2 and a.v3:
+                first_chain, three = False, True
+            elif not first_chain or three:
+                three = False
+            locked = None if first_chain else (a.rf1 if pot >= 4 * FEE2 else a.rf0)
+            fee = FEE3 if three else FEE2
+            ev.append((t1, -fee))
+            pot -= fee
+            er = a.er3 if three else a.er
+            funded, bal, due, start_day = False, 0., None, -1
+            continue
+        bal += net
+        if not funded:
+            if bal >= .12 * K:
+                funded, bal, due, req_n = True, 0., None, 0
+                start_day = wd_add(day, a.wait) + 1 if a.wait else -1
+            continue
+        if a.open and t1 >= due and bal >= max((a.m1 if not req_n else a.m2) * K, 1e-9):    # request after today's close
+            pay(t1, t1)
+            req_n += 1
+            done = wd_add(day, a.proc)
+            start_day = done + 1
+            due = (done + 14) * DAY + t0 % DAY
+    if funded and not a.open:
+        while due is not None and due <= hi:
+            if bal >= max((a.m1 if not req_n else a.m2) * K, 1e-9):
+                pay(due, due)
+                req_n += 1
+            due += 14 * DAY
+    ev.sort(key=lambda x: x[0])
+    return ev, req, lo
+
+
+def stats(r):
+    """profit/yr, fees before the first payout, day the first payout arrives, own cash, first 365 days, fees/yr, first payout, day of the first request"""
+    ev, req, lo = r
+    x = np.array([v for _, v in ev])
+    d = np.array([(m - lo) // DAY for m, _ in ev])
+    k = np.flatnonzero(x > 0)
+    y = _P["YRS"]
+    return (x.sum() / y * .985, -x[:k[0]].sum() if len(k) else np.inf, d[k[0]] if len(k) else np.inf, max(0., -np.cumsum(x).min()), x[d <= 365].sum(),
+            -x[x < 0].sum() / y, x[k[0]] if len(k) else np.nan, (req[0] - lo) // DAY if req else np.inf)
+
+
+def job(j):
+    a, e, q, s = j
+    return j, np.array([stats(run(p, a, e)) for p in paths(q, s)])
+
+
+def many(jobs):
+    with mp.get_context("fork").Pool(4) as p:
+        return dict(p.imap_unordered(job, sorted(set(jobs), key=str), chunksize=1))
+
+
+med = lambda v, x=.5: float(np.sort(v)[int(np.ceil(x * len(v))) - 1])
+
+
+def line(o):
+    return (f"{o[:, 0].mean():6,.0f}/yr | first money day {med(o[:, 2]):4.0f} (10/25/75/90%: {med(o[:, 2], .1):.0f}/{med(o[:, 2], .25):.0f}/{med(o[:, 2], .75):.0f}/{med(o[:, 2], .9):.0f}), requested day {med(o[:, 7]):3.0f}"
+            f" | first payout {np.nanmedian(o[:, 6]):4.0f} | own cash {med(o[:, 3]):3.0f} / {med(o[:, 3], .95):4.0f} | year 1 {np.median(o[:, 4]):5,.0f} / {np.percentile(o[:, 4], 5):5,.0f} | red {np.mean(o[:, 4] < 0):5.1%} | fees/yr {o[:, 5].mean():5,.0f}")
+
+
+def rules():
+    base = Arm(**OLD)
+    steps = [("old rules", base)]
+    for n, k in (("funded account opens on working day 5", dict(wait=4)), ("no trading while a payout is processed", dict(proc=3)), ("money 5 working days after the request", dict(arrive=5)),
+                 ("daily limit on the day's balance", dict(daybal=True)), ("news calendar", dict(news=2)), ("harsh news rule", dict(news=1)), ("payout date stays open", dict(open=True, proc=0))):
+        steps.append(("only: " + n, replace(base, **k)))
+    steps += [(f"ALL official, {t}, {d}", replace(Arm(), open=o, **k)) for t, k in (("slow", {}), ("quick", QUICK)) for d, o in (("lost dates", False), ("date stays open", True))]
+    steps.append(("ALL official, slow, lost dates, harsh news", replace(Arm(), open=False, news=1)))
+    r = many([(a, "66", q, s) for _, a in steps for q in POOLS for s in range(201, 204)])
+    for q in POOLS:
+        for n, a in steps:
+            print(f"{q} | {n:45s} | {line(np.concatenate([r[(a, '66', q, s)] for s in range(201, 204)]))}")
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "prep":
+        import scripts.cfdfrisk_20261225 as X
+        X.setup()
+        R = X.R
+        real = R.G["real"]
+        pickle.dump(dict(TR=R.TR, NEWS=R.NEWS, cap=X.CAP[10], FRAC=R.T.FP.FRAC, YRS=R.T.YRS, LO=R.C.LO, HI=R.C.HI, wk=np.array([R.T.FP.week(d) for d in real.day]), real=real), open(PREP, "wb"))
+    else:
+        load()
+        import scripts.fp10k_speed_20261225 as Z
+        {"rules": rules, "stage1": Z.stage1, "stage2": Z.stage2}[sys.argv[1]]()
