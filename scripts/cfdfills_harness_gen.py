@@ -33,8 +33,11 @@ RUNS = {"us": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"j
         # v1.32: only clean opening moves
         "clean": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_clean.csv"', InpMinClean="0.5"),
         # v1.33: nothing counts as clean, so only the first morning of a cycle is traded, with the smallest size (v1.34: a payout is booked every 21 days)
-        "clock": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_clock.csv"', InpMinClean="1.01", InpClockLots="0.01")}
-BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us", "pause": "us", "nwait": "us", "clean": "us", "clock": "us"}
+        "clock": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_clock.csv"', InpMinClean="1.01", InpClockLots="0.01"),
+        # v1.35: challenge risk by balance band and cleanness (test numbers, every band different)
+        "bands": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_bands.csv"', InpIsFunded="false", InpEvalRiskPct="3.0", InpPassPct="10.0",
+                      InpChalClean='"0.6/0.8/1.0/1.2"', InpChalMessy='"0/0.3/0.5/0.7"')}
+BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us", "pause": "us", "nwait": "us", "clean": "us", "clock": "us", "bands": "us"}
 
 
 def main(outdir: str) -> None:
@@ -52,7 +55,7 @@ def main(outdir: str) -> None:
             assert n == 1, (name, n)
         (out / f"EaUnderTest_{tag}.mqh").write_text(s, encoding="utf-8")
         (out / f"EaHarness_{tag}.mq5").write_text(
-            {"pass": "#define H_PASS 0.075\n", "pause": "#define H_PAUSE\n", "clock": "#define H_CLOCK\n"}.get(tag, "") + f'#define BARS_FILE "us100dk_{BARS[tag]}_m1.csv"\n'
+            {"pass": "#define H_PASS 0.075\n", "bands": "#define H_PASS 0.10\n", "pause": "#define H_PAUSE\n", "clock": "#define H_CLOCK\n"}.get(tag, "") + f'#define BARS_FILE "us100dk_{BARS[tag]}_m1.csv"\n'
             f'#include "SimBroker.mqh"\n#include "EaUnderTest_{tag}.mqh"\n#include "HarnessMain.mqh"\n',
             encoding="utf-8")
         print(f"wrote EaHarness_{tag}.mq5 + EaUnderTest_{tag}.mqh")

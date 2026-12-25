@@ -1,4 +1,4 @@
-"""Write MT5 .set presets for OpeningDriveScaled.mq5 v1.34 from the 2_BOT_SETUP table (CFDLEVER, 2026-12-19).
+"""Write MT5 .set presets for OpeningDriveScaled.mq5 v1.35 from the 2_BOT_SETUP table (CFDLEVER, 2026-12-19).
 
 uv run python -m scripts.cfd_presets  -> 00_JX_START_HERE/presets/<firm>_<challenge|funded>.set (UTF-16LE, as MT5 saves them)
 """
@@ -9,7 +9,7 @@ OUT = Path(__file__).resolve().parents[1] / "00_JX_START_HERE" / "presets"
 
 COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, InpAnchorTrigger="true",
               InpSoftStopH=0.0, InpLimitSec=0, InpLimitAtMid="false", InpMinHoldSec=0, InpMaxLev=0.0,
-              InpPassPct=0.0, InpPassMinDays=0, InpPassDayPct=0.5, InpPassCommLot=0.0, InpPausePct=0.0, InpNewsWait="false", InpMinClean=0.0, InpClockLots=0.0,
+              InpPassPct=0.0, InpPassMinDays=0, InpPassDayPct=0.5, InpPassCommLot=0.0, InpPausePct=0.0, InpNewsWait="false", InpMinClean=0.0, InpClockLots=0.0, InpChalClean="", InpChalMessy="", InpChalLossPct=10.0,
               InpCatStopMult=5.0, InpAccountSize=100000.0, InpFlatHHMM=1555, InpRangeDays=20, InpLateMinutes=3,
               InpMaxSpreadPts=6.0, InpPriceToIndex=1.0, InpServerUsDst="true", InpServerEuDst="false",
               InpServerGmtOffsetMin=-1, InpTradeEnabled="true", InpNewsFile="", InpNewsMinutes=0,
@@ -72,6 +72,8 @@ PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": 
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
 PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
 # v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured. 10K: 3% and challenge risk 1.7% since CFDRULES2 (25 Dec)
+# CFDSTATE: challenge risk by balance band (clean, messy), phase 1 and phase 2; written to the file as InpEvalRiskPct too (the highest clean one) so that it reads honestly
+BANDS = {"ftmo10k": (("2.25/2.25/2.25/2.25", "2/2/2/2.4"), ("2/2/2.25/2.25", "0/0/0/2"))}
 RISKP2 = {"ftmo10k": 1.0}                                   # CFDDAYS: challenge risk in phase 2 where it differs from phase 1
 PAUSE = {"wsfunded": 5.0, "ftmo10k": 3.0, "fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
 # CFDTIER B (24 Dec): after the first payout, 0.8% risk with the size FundingPips' lot tiers allow (contract 20; margin at most 2/3 of the account).
@@ -84,7 +86,7 @@ NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct 
 # v1.32 (CFDAGREE, 25 Dec): funded trades only when the opening move covers at least half of its own range; the funded risks above were raised with it
 CLEAN = ("fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k")
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
-         "InpEvalRiskPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpNewsWait", "InpMinClean", "InpClockLots", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
+         "InpEvalRiskPct", "InpChalClean", "InpChalMessy", "InpChalLossPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpNewsWait", "InpMinClean", "InpClockLots", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
          "InpLateMinutes", "InpMaxSpreadPts", "InpPriceToIndex", "InpServerUsDst", "InpServerEuDst",
          "InpServerGmtOffsetMin", "InpTradeEnabled", "InpNewsFile", "InpNewsMinutes", "InpEarlyCloseFile",
@@ -127,6 +129,9 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False, after=False):
         p.update(InpPassPct=PASS[key][0], InpPassMinDays=PASS[key][1])
     if phase2:
         p.update(InpPassPct=PHASE2[key][0], InpPassMinDays=PHASE2[key][1], InpProgram=f"{label} challenge phase 2", InpEvalRiskPct=RISKP2.get(key, rc))
+    if key in BANDS and not funded:
+        a, b = BANDS[key][phase2]
+        p.update(InpChalClean=a, InpChalMessy=b)
     p.update(extra.get("both", {}))
     if funded:
         p.update({k: v for k, v in extra.items() if k != "both"})
@@ -147,7 +152,7 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False, after=False):
     named = re.search(r"(\d+)k$", key)                       # a file named for a size must carry that size (24 Dec: ftmo10k first had $100K)
     assert p["InpAccountSize"] == (int(named[1]) * 1000 if named else 100_000), (key, p["InpAccountSize"])
     assert len({v[-1] for v in FIRMS.values()}) == len(FIRMS), "magic numbers must be unique"
-    head = [f"; OpeningDriveScaled v1.34 preset: {label}, {'funded' if funded else 'challenge'} "
+    head = [f"; OpeningDriveScaled v1.35 preset: {label}, {'funded' if funded else 'challenge'} "
             "(00_JX_START_HERE/2_BOT_SETUP.md)",
             "; Set InpLinkOn=true (same InpLinkFolder on every chart) if Z or another CFD bot runs on this PC."]
     return "\r\n".join(head + [f"{k}={fmt(p[k])}" for k in ORDER]) + "\r\n"

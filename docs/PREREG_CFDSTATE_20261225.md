@@ -17,3 +17,6 @@ At WSFunded, BrightFunded and FundingPips some arms lowered the own cash but too
 
 **Amendment 1, stage 1:** one pick, BrightFunded (mean own cash -20%, funded risk before the first payout x0.6375 of the base; its "steady position sizes" clause = risk). FundingPips, WSFunded, both Blueberry, Finotive, FXIFY: no arm; closed.
 **Placebo (written before running), for every account that passes stage 2:** 20 random shuffles of the clean labels over the days, the funded rule and today's plan keep the real labels, only the challenge table reads the shuffled ones; seeds 841-842, slow. The real label must have a lower mean own cash than at least 19 of 20 in both markets.
+
+**Amendment 1, stage 2:** BrightFunded **FAIL** (slower and less profit in 2016-23 at the quick end). **Placebo:** real labels beat 20/20 and 20/20 (FTMO), 20/20 and 20/20 (AIFO), 19/20 and 20/20 (CMC): PASS. Adopted: FTMO $10K (bot v1.35 `InpChalClean`, `InpChalMessy`); AIFO and CMC in the figures and noted for when they open.
+**Bot check in MetaTrader (written before the run):** test table with a different number in every band; the balance, band, cleanness, size and skipped mornings must equal a separate Python account on every day.

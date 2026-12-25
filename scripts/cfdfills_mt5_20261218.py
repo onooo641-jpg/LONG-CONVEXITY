@@ -410,6 +410,45 @@ def compareclock(jus: str, jp: str) -> None:
     print(f"  trades {len(e)} in {(al[-1] - al[0]).days} days (about one per 21 days), lots {sorted(set(f[9] for f in e))}, first {e[0][1][:10]} (first day of the plain run {min(plain)}), days between trades {min(gap, default=0)}-{max(gap, default=0)}, missed {late}, exits as in the plain run {same} of {len(x)}, mornings skipped {len(sk)}")
 
 
+def comparebands(ref: str, jc: str, jb: str) -> None:
+    """v1.35: size by balance band and cleanness (test table 0.6/0.8/1.0/1.2 clean, 0/0.3/0.5/0.7 messy; target 10%, loss 10%) against a separate account in Python."""
+    print("\n== Challenge risk by balance band and cleanness (InpChalClean / InpChalMessy)")
+    if not Path(jb).exists():
+        print("  no journal")
+        return
+    ev = lambda p, k: {f[1][:10].replace(".", "-"): f for f in (x.split(",") for x in Path(p).read_text(encoding="latin-1").splitlines()[1:]) if len(f) > 4 and f[3] == k}
+    band, entry, ex, clean = ev(jb, "band"), ev(jb, "entry"), ev(jb, "exit"), ev(jc, "clean")
+    S = pd.read_csv(ref).set_index("date").S
+    T = {True: (.6, .8, 1., 1.2), False: (0., .3, .5, .7)}
+    bal, bad, use, size, resets = 1e5, [], {}, 1e5, 0
+    for d in sorted(band):
+        c, r, b = float(band[d][4]), float(band[d][5]), float(band[d][6])
+        if abs(b - bal) > .02:                                              # only a lost or a passed account may start again
+            if abs(b - size) < .01 and (bal <= .9 * size + .01 or bal >= 1.1 * size - .01):
+                bal, resets = b, resets + 1
+            else:
+                bad.append((d, f"balance EA {b:,.2f} python {bal:,.2f}"))
+                bal = b
+        x = bal / size * 100 - 100
+        k = 0 if x <= -10 / 3 else 1 if x < -1e-7 else 2 if x < 5 - 1e-7 else 3
+        want = T[c >= .5][k]
+        use[c >= .5, k] = use.get((c >= .5, k), 0) + 1
+        if abs(want - r) > 1e-9 or d in clean and abs(float(clean[d][4]) - c) > 1e-6:
+            bad.append((d, f"risk EA {r} python {want}, clean {c}"))
+        if bal >= 1.1 * size - .01:                                         # passed: the bot waits
+            if d in entry:
+                bad.append((d, "traded after the pass"))
+        elif (want > 0) != (d in entry):
+            bad.append((d, f"risk {want}, trade {d in entry}"))
+        elif d in entry and d in S.index:
+            lots = np.floor(want / 100 * size / S[d] / .01 + 1e-9) * .01
+            if abs(lots - float(entry[d][9])) > .0101:
+                bad.append((d, f"lots EA {entry[d][9]} python {lots:.2f}"))
+        if d in ex:
+            bal += float(ex[d][6])
+    print(f"  mornings {len(band)}, trades {len(entry)}, new accounts {resets}, use of the bands (clean, band): {dict(sorted(use.items()))}, mistakes {len(bad)} {bad[:5]}")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "--csv":
@@ -424,6 +463,8 @@ if __name__ == "__main__":
         comparepause(a[1])
     elif a[0] == "--comparewait":
         comparewait(*a[1:4])
+    elif a[0] == "--comparebands":
+        comparebands(*a[1:4])
     elif a[0] == "--compareclock":
         compareclock(*a[1:3])
     elif a[0] == "--compareclean":

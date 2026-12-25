@@ -1,1 +1,1 @@
-run 14: v1.34 smallest trade after every payout booking 2026-12-25T11:41:29Z
+run 15: v1.35 challenge risk by balance band 2026-12-25T12:09:33Z

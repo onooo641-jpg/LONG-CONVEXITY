@@ -1,0 +1,10 @@
+BrightFunded 10K ((0.024, 0.024, 0.024, 0.024, 0.0225, 0.0225, 0.024, 0.024), (0.019, 0.019, 0.019, 0.0225, 0.0, 0.0, 0.0, 0.0075)) first funded risk 1.195%, pause 9.0
+  slow  16-23 today  2,026/yr, day  95 (slow 247), own cash  405 / 1,697, mean   585, year 1  1,442, red 22.2%, fees/yr   953
+             new    2,058/yr, day  94 (slow 252), own cash  384 / 1,344, mean   477, year 1  1,500, red 20.3%, fees/yr   812 | profit +1.6%, mean cash -18%
+  slow  24-26 today  2,025/yr, day  95 (slow 234), own cash  384 / 1,335, mean   474, year 1  1,534, red 16.9%, fees/yr   767
+             new    2,240/yr, day  93 (slow 218), own cash  288 /   864, mean   339, year 1  1,739, red 12.2%, fees/yr   603 | profit +10.6%, mean cash -28%
+  quick 16-23 today  2,169/yr, day  81 (slow 219), own cash  384 / 1,617, mean   583, year 1  1,605, red 20.0%, fees/yr 1,029
+             new    2,135/yr, day  88 (slow 228), own cash  384 / 1,344, mean   480, year 1  1,635, red 17.7%, fees/yr   878 | profit -1.6%, mean cash -18%
+  quick 24-26 today  2,209/yr, day  85 (slow 206), own cash  351 / 1,156, mean   445, year 1  1,744, red 14.2%, fees/yr   805
+             new    2,321/yr, day  85 (slow 205), own cash  288 /   864, mean   339, year 1  1,852, red 11.8%, fees/yr   646 | profit +5.1%, mean cash -24%
+RESULT BrightFunded 10K: FAIL: slow 66 16-23 slow case; quick 66 16-23 days; quick 66 16-23 slow case; quick 66 16-23 profit; quick full 16-23 profit

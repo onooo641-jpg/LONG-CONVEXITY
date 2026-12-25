@@ -44,10 +44,15 @@
 //| InpClockLots (docs/PREREG_CFDCLEAN2_20261225.md): a messy morning |
 //|   is traded once with this size when the funded account has no   |
 //|   trade yet, because the payout clock starts at the first trade. |
+//| InpChalClean / InpChalMessy (docs/PREREG_CFDSTATE_20261225.md):  |
+//|   challenge risk by balance band, "a/b/c/d" in % of the account: |
+//|   below -1/3 of InpChalLossPct, below the start, to half of      |
+//|   InpPassPct, above. Clean (0.5 or more) and messy mornings; 0 = |
+//|   no trade. Never larger in a lower band. Empty = InpEvalRiskPct.|
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.34"
+#property version   "1.35"
 
 
 #include <Trade/Trade.mqh>
@@ -62,6 +67,9 @@ input double InpM              = 1.0;    // 1.0 for 20-pt programs, 1.5 for Goat
 input double InpRiskPct        = 1.0;    // FUNDED: % of InpAccountSize lost at the stop
 input double InpEvalRiskPct    = 1.5;    // CHALLENGE: % lost at the stop while InpIsFunded=false (0 = same as InpRiskPct)
 input bool   InpIsFunded       = false;  // set true on the funded account
+input string InpChalClean      = "";     // v1.35 CHALLENGE: risk % on clean mornings in four balance bands, "a/b/c/d" (empty = InpEvalRiskPct always)
+input string InpChalMessy      = "";     // v1.35 CHALLENGE: the same on messy mornings (0 = no trade)
+input double InpChalLossPct    = 10;     // v1.35 CHALLENGE: the firm's maximum loss in %, for the lowest band
 input double InpPassPct        = 0;      // v1.29 CHALLENGE: pass target in % of InpAccountSize; the trade closes when it is reached. 0 = off
 input int    InpPassMinDays    = 0;      // v1.29 CHALLENGE: profitable days the firm needs before a pass (0 = none)
 input double InpPassDayPct     = 0.5;    // v1.29 CHALLENGE: a profitable day = at least this % of InpAccountSize
@@ -521,6 +529,16 @@ bool HasTraded()
    return false;
   }
 
+// v1.35: challenge risk for this morning; -1 = the inputs are not four numbers
+double ChalRisk(double clean)
+  {
+   string p[];
+   if(StringSplit(clean >= 0.5 ? InpChalClean : InpChalMessy, '/', p) != 4 || InpPassPct <= 0 || InpChalLossPct <= 0) return -1;
+   double b = AccountInfoDouble(ACCOUNT_BALANCE) / InpAccountSize * 100.0 - 100.0;
+   int k = b <= -InpChalLossPct / 3.0 ? 0 : b < -0.0000001 ? 1 : b < InpPassPct / 2.0 - 0.0000001 ? 2 : 3;
+   return StringToDouble(p[k]);
+  }
+
 double RiskPctNow() { return (InpIsFunded || InpEvalRiskPct <= 0) ? InpRiskPct : InpEvalRiskPct; }
 
 bool LimitPending();
@@ -819,7 +837,16 @@ void TryEntry(datetime nyNow)
    double tickVal = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_VALUE);
    double tickSize = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_SIZE);
    double perPointPerLot = tickVal / tickSize / InpPriceToIndex;     // account currency per index point per 1.0 lot
-   double wantPerPoint = RiskPctNow() / 100.0 * InpAccountSize / S;
+   double riskPct = RiskPctNow();
+   if(!InpIsFunded && InpMode == 0 && InpChalClean != "")     // v1.35
+     {
+      double c = OpeningClean(o930, sClose, sigMin);          // a failed look-up (-1) counts as messy
+      riskPct = ChalRisk(c);
+      Journal("band", DoubleToString(c, 4), DoubleToString(riskPct, 4), DoubleToString(AccountInfoDouble(ACCOUNT_BALANCE), 2));
+      if(riskPct < 0) { Journal("skip", "InpChalClean / InpChalMessy need four numbers"); return; }
+      if(riskPct == 0) { Journal("skip", "messy opening move (challenge)", DoubleToString(c, 4)); return; }
+     }
+   double wantPerPoint = riskPct / 100.0 * InpAccountSize / S;
    double step = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP);
    double vmin = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MIN), vmax = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MAX);
    double lots = MathFloor(wantPerPoint / perPointPerLot / step) * step;

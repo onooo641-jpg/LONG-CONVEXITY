@@ -1,0 +1,8 @@
+FTMO Swing 10K     16-23: mean own cash real   321, shuffled average   364, best   335; beaten 20 of 20
+FTMO Swing 10K     24-26: mean own cash real   231, shuffled average   280, best   251; beaten 20 of 20
+AIFO 2-Step 10K    16-23: mean own cash real   266, shuffled average   309, best   273; beaten 20 of 20
+AIFO 2-Step 10K    24-26: mean own cash real   190, shuffled average   257, best   200; beaten 20 of 20
+CMC Direct 10K     16-23: mean own cash real   802, shuffled average   901, best   742; beaten 19 of 20
+CMC Direct 10K     24-26: mean own cash real   556, shuffled average   769, best   606; beaten 20 of 20
+BrightFunded 10K   16-23: mean own cash real   509, shuffled average   589, best   551; beaten 20 of 20
+BrightFunded 10K   24-26: mean own cash real   317, shuffled average   413, best   336; beaten 20 of 20
