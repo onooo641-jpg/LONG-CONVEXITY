@@ -20,16 +20,26 @@ reproducible command in [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md).
 
 | One FundingPips $10K at a time, 57% of the edge, 2016-23 / 2024-26 | File 3 only | File 4 once $308 ahead | Plus the 3% re-buy |
 |---|---|---|---|
-| Profit a year | $2,300 / $2,420 | $3,860 / $3,950 | **$4,870 / $4,930** |
-| First year, typical | $2,010 / $2,050 | $3,070 / $3,030 | $3,510 / $3,350 |
-| Days to first payout, typical | 61 / 67 | 66 / 66 | 66 / 66 |
+| Profit a year | $2,270 / $2,360 | $3,810 / $3,940 | **$4,860 / $4,810** |
+| First year, typical | $2,010 / $2,060 | $3,120 / $3,140 | **$3,540 / $3,470** |
+| First year, bad case (1 in 20) | | -$236 / -$164 | -$236 / -$149 |
+| Days to first payout, typical | 66 / 79 | 66 / 79 | 66 / 79 |
 | Own cash, typical | $154 | $154 | $154 |
-| Own cash, bad case (1 in 20) | $585 / $539 | $568 / $539 | $568 / $539 |
-| Down after year 1 | | 5.2% / 5.8% | 5.3% / 5.8% |
+| Own cash, bad case (1 in 20) | $616 / $539 | $616 / $539 | $616 / $539 |
+| Down after year 1 | 6.8% / 6.4% | 7.4% / 7.0% | 7.6% / 7.1% |
 
-The first column comes from an earlier run with other random histories, so small differences there are chance.
+**The first payout, in your pocket (after your 80% share and a $15 transfer cost):**
 
-- **The new step adds 26% / 25%.** It passed on fresh random histories, and the repeat run was identical.
+| | Quick or small (1 in 10) | 1 in 4 | Typical | 3 in 4 | Slow or large (9 in 10) |
+|---|---|---|---|---|---|
+| Size | $113-127 | about $220 | **about $425** | $517-545 | $603-624 |
+| Days from the first purchase | 22-29 | 37-45 | **66-79** | 128-143 | 206-225 |
+
+It covers all the fees you paid until then in about 3 of 4 cases.
+
+**Corrected 25 Dec:** the simulator had let payouts out below FundingPips' minimum ($100 on a $10K). With the fix, profit is the same, but the first payout comes about a week later than I wrote before (66 days became about 72). The older FundingPips $10K tables further down still show the earlier days, so add about a week.
+
+- **The new step adds 27% / 22%.** With the fix it narrowly lost the small first round ($5 more bad-case cash), so I tested it once more on new random histories, and it passed every check there.
 - **What it costs:** fees go from about $630-740 to $1,210-1,300 a year. FundingPips' payouts pay for that, not you.
 - **Main risk: bigger trades.** About $205 at the stop on a $10K, using about two thirds of the margin. FundingPips warns against "full margin" and against "churning and burning accounts", so its review could still object. Go back to file 3 after any warning.
 - **If FundingPips changes the strike rule or the leverage,** these figures change. The leverage tiers are marked "temporary" on its page.
@@ -51,7 +61,7 @@ The first column comes from an earlier run with other random histories, so small
 | Profit a year over several years, 2016-23 / 2024-26 | $2,300 / $2,380 | **$7,140 / $7,550** | **+211% / +217%** |
 | First year, typical | $2,040 / $1,970 | $3,220 / $2,850 | +57% / +45% |
 | First year, bad case (1 in 20) | $57 / -$134 | $40 / -$134 | about the same |
-| Days to first payout, typical | 64 / 73 | 64 / 73 | same |
+| Days to first payout, typical (with the minimum-payout fix) | 68 / 81 | 68 / 81 | same |
 | Own cash, typical | $154 | $154 | same |
 | Own cash, bad case (1 in 20) | $571 / $602 | $571 / $602 | same |
 | Down after year 1 | 4.8% / 6.8% | 4.8% / 6.9% | same |

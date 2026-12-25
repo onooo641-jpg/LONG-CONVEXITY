@@ -1,0 +1,11 @@
+news rule: 10 of 2990 trades
+stop-outs 2024-26 on ticks: loss / stop distance average 1.066, 99% 1.19, worst 2.90
+PASS CHECK | 57% | 16-23 |  3,810 ->   4,855 (+27%) | days 66 -> 66 | own cash 154 -> 154, bad 616 -> 616 | year 1 3,123 -> 3,535, bad -236 -> -236 | red 7.4% -> 7.6% | fees/yr 738 -> 1,292
+PASS CHECK | 57% | 24-26 |  3,939 ->   4,814 (+22%) | days 79 -> 79 | own cash 154 -> 154, bad 539 -> 539 | year 1 3,139 -> 3,468, bad -164 -> -149 | red 7.0% -> 7.1% | fees/yr 626 -> 1,209
+PASS CHECK | full | 16-23 |  4,366 ->   5,587 (+28%) | days 60 -> 60 | own cash 154 -> 154, bad 539 -> 539 | year 1 3,692 -> 4,225, bad 64 -> 50 | red 4.2% -> 4.2% | fees/yr 728 -> 1,309
+PASS CHECK | full | 24-26 |  4,965 ->   6,233 (+26%) | days 65 -> 65 | own cash 154 -> 154, bad 462 -> 462 | year 1 4,236 -> 4,927, bad 397 -> 315 | red 2.7% -> 2.8% | fees/yr 607 -> 1,224
+PASS CHECK | half | 16-23 |  3,701 ->   4,754 (+28%) | days 66 -> 66 | own cash 154 -> 154, bad 624 -> 624 | year 1 2,994 -> 3,423, bad -268 -> -268 | red 7.6% -> 7.9% | fees/yr 740 -> 1,288
+PASS CHECK | half | 24-26 |  3,786 ->   4,602 (+22%) | days 79 -> 79 | own cash 154 -> 154, bad 591 -> 616 | year 1 3,004 -> 3,203, bad -246 -> -246 | red 7.7% -> 7.9% | fees/yr 629 -> 1,211
+PASS CHECK | bad | 16-23 |  3,745 ->   4,736 (+26%) | days 66 -> 66 | own cash 154 -> 154, bad 693 -> 693 | year 1 3,038 -> 3,433, bad -293 -> -293 | red 7.6% -> 7.6% | fees/yr 804 -> 1,364
+PASS CHECK | bad | 24-26 |  3,572 ->   4,494 (+26%) | days 78 -> 78 | own cash 231 -> 231, bad 693 -> 693 | year 1 2,789 -> 3,092, bad -346 -> -346 | red 8.8% -> 9.2% | fees/yr 761 -> 1,338
+RESULT: PASS

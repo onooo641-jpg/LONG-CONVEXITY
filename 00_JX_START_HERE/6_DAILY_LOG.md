@@ -13,7 +13,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Bigger funded size after the first payout (file 3) | 24 Dec | +18% / +35% a year | Ready |
 | 1.4% risk once $308 ahead (file 4) | 25 Dec | +68% / +67% a year | Ready (strike rule is On Demand only) |
 | Payouts buy up to three more $10K, each time you are $693 ahead | 25 Dec | +211% / +217% a year | Optional: this is more accounts |
-| Re-buy the 3% daily-limit $10K ($111) once $616 ahead | 25 Dec | +26% / +25% a year, one account | Ready, two new files |
+| Re-buy the 3% daily-limit $10K ($111) once $616 ahead | 25 Dec | +27% / +22% a year, one account | Ready, two new files |
 | Reset button after a failure: 12% or 7% cheaper | 25 Dec | Bad-case own cash about $40 to $85 lower | Use it |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 
@@ -23,7 +23,7 @@ Two figures mean 2016-23 / 2024-26.
 
 ## 25 December
 **Worked**
-- **One $10K, no extra accounts: re-buy the 3% daily-limit version once $616 ahead:** +26% / +25% on top of file 4, same own cash and same days.
+- **One $10K, no extra accounts: re-buy the 3% daily-limit version once $616 ahead:** +27% / +22% on top of file 4, same own cash and same days.
 - **Strike question answered** from FundingPips' own page.
 - **One FundingPips $10K, then up to three more bought by payouts:** +211% / +217% a year, same own cash and same days. Works with the files you have now.
 - **FundingPips $10K, 1.4% risk once $308 ahead:** +68% / +67%, same cash and same days. The strike rule turned out to be for On Demand only, so it is allowed.
@@ -31,6 +31,7 @@ Two figures mean 2016-23 / 2024-26.
 - **CMC Direct $100K, bigger challenges once it has paid you:** +81% / +99%, same cash. Not usable until Malaysia, commission and a bot rebuild are settled.
 
 **Checked**
+- **Simulator mistake found and fixed:** payouts below FundingPips' $100 minimum were allowed. Profit is unchanged, but the first payout takes about 72 days, not 66. The $10K results were run again and still pass.
 - Rebuilt the bot's profit from raw prices with new code: no calculation bug.
 - Found one mistake in some 24 December checks (entry one minute early). The share of the edge that survives went from 66% to **57%**, and the pages were corrected.
 

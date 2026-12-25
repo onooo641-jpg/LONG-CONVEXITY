@@ -17,3 +17,5 @@ FundingPips pays only from 1% of the account ($100 on a $10K). `A.book()` never 
 
 **Re-run with the fix (`docs/jx_runs/cfdone_minpay_20261225.txt`):** stage 1 now drops V 2.2% (95% own cash $616 -> $621 on 400 histories) and picks 1.6% on the $77 version, which passes (+7% / +9%). V 2.2% on the stage 2 seeds with the fix: +26% / +25%, own cash and days unchanged.
 **Confirmation, written before running:** V 2.2% only, fix in, fresh seeds 181-186 (1,200 histories per market), all PASS checks. PASS = it stays adopted. FAIL = it is withdrawn and 1.6% on the $77 version takes its place. Final either way.
+
+**Confirmation result: PASS, final.** $3,810 -> $4,855 (+27%) / $3,939 -> $4,814 (+22%); days 66 / 79, own cash $154 typical, $616 / $539 bad unchanged; red +0.2 / +0.1 points. Stays adopted.
