@@ -2,7 +2,7 @@ name: auto_pc
 on:
   push:
     branches: [claude/ict-trading-resources-ugh07b]
-    paths: ['00_JX_START_HERE/auto_pc/**', 'tests/ps/**', '.github/workflows/auto_pc.yml']
+    paths: ['00_JX_START_HERE/auto_pc/**', '00_JX_START_HERE/OpeningDriveBot.zip', 'tests/ps/**', '.github/workflows/auto_pc.yml']
 permissions:
   contents: read
 jobs:
@@ -17,3 +17,16 @@ jobs:
             tests/ps
       - shell: powershell
         run: ./tests/ps/auto_pc.ps1
+  setup:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            00_JX_START_HERE
+            tests/ps
+      - shell: powershell
+        run: |
+          Expand-Archive 00_JX_START_HERE\OpeningDriveBot.zip "$env:RUNNER_TEMP\my folder"
+          ./tests/ps/setup_mt5.ps1 "$env:RUNNER_TEMP\my folder\OpeningDriveBot"

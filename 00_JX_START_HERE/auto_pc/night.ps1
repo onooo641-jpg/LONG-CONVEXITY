@@ -79,6 +79,15 @@ function Enter-Sleep([double]$NeedIdle = 10) {
     [void][Windows.Forms.Application]::SetSuspendState('Suspend', $false, $false)
 }
 
+# one file on the desktop that says in plain words what to do
+function Write-Status {
+    try {
+        . (Join-Path $PSScriptRoot 'setup.ps1')
+        $s = Get-Status @(Read-Journals) 10000
+        [IO.File]::WriteAllLines((Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOT STATUS.txt'), [string[]]@($s.Say, '', "Trades so far: $($s.Trades)", "Result: $($s.Sum.ToString('+0.00;-0.00;0.00'))", "Last trade: $($s.Last)", "Updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm')"))
+    } catch { Say "status file not written: $($_.Exception.Message)" }
+}
+
 function Start-Night {
     $ny = Get-Ny; $m = $ny.Hour * 60 + $ny.Minute
     if ($ny.DayOfWeek -in 'Saturday', 'Sunday' -or $m -lt 540 -or $m -gt 580) { Say "New York time is $($ny.ToString('HH:mm')): not the right hour"; Enter-Sleep; return }
@@ -95,6 +104,7 @@ function Start-Night {
         if ($sure -lt 3) { continue }                                                         # three minutes in a row
         if ($a -eq 'warn-open') { Say 'PROBLEM: the bot still shows an open trade after 16:15 New York. The PC stays on. Check MT5.'; return }
         if ($a -eq 'warn-nothing') { Say 'WARNING: the bot wrote nothing by 10:00 New York. US holiday, or MT5 is not connected.' } else { Say 'the bot is done for tonight' }
+        Write-Status
         Enter-Sleep
         return
     }
