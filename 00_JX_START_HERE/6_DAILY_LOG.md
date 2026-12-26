@@ -34,7 +34,9 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 
 ## 26 December
 
-**What if the edge is gone?** FundingPips $10K still made $2,829 / $1,897 a year with no edge and $1,716 / $981 with a losing one, against $5,221 / $5,778 as planned. New suggested stop rule: no payout after $539 of fees means stop. Two public tests of a similar opening strategy found no profit after normal trading costs.
+**What if the edge is gone?** FundingPips $10K still made $2,829 / $1,897 a year with no edge and $1,716 / $981 with a losing one, against $5,221 / $5,778 as planned. New suggested stop rule: no payout after $539 of fees means stop. 
+
+**Do outside tests agree?** Yes. A public test of a similar strategy found +0.131 before costs and +0.002 after; our code gives +0.142 and +0.001. Our bot stays positive at those costs since 2021, but not in 2015-20.
 - **One account, FundingPips first and AIFO later:** when the account fails and payouts are far enough ahead of fees, buy a bigger AIFO account instead of another $10K. Average a year $5,101 / $5,861 becomes $23,163 / $25,849, same first payout day. Missed my strict rule in one of four checks, and AIFO's commission is still unknown.
 - **Adding to a winning trade:** tested for one account at all 11 firms. Failed: more own cash or no gain.
 - **One account that grows from its own payouts:** when the $10K fails and payouts have built up, buy the $25K, $50K or $100K instead. FundingPips: average $5,236 / $5,658 a year becomes $10,483 / $10,162, same first payout and own cash. The first year is 6% to 12% lower, so it fails my strict rule and is optional. Only FTMO passed.

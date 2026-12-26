@@ -32,6 +32,16 @@ What is left without an edge comes from the account's rules: a failed account co
 
 **Suggested stop rule:** no payout after $539 of fees (about 7 accounts) means stop and re-check, don't buy an 8th.
 
+### Do outside tests agree with ours? (26 Dec)
+Someone else tested a published strategy close to ours on the Nasdaq, 2015 to June 2026. I ran the same rule on our data. Average result per trade, in stops:
+
+| Published strategy | Their test | Our code |
+|---|---|---|
+| Before costs | +0.131 | +0.142 |
+| After 2.5 points of cost | +0.002 | +0.001 |
+
+So our backtest code matches an outsider's. Costs killed that strategy. Our bot at the same 2.5 points, by period: 2015-17 **-0.38**, 2018-20 **-0.05**, 2021-23 **+0.16**, 2024-26 **+0.20**. A flat 2.5 points is harsh for the early years, when the index was far lower. **What to watch:** the spread, and another weak stretch like 2015-17.
+
 ### Hidden costs, checked at every firm (26 Dec)
 Two things were missing. Both are fixed in every $10K figure on this page:
 - **A trade's own cost counts toward the loss limit.** Profit falls 0% to 1% at most firms, 1% to 2% at Finotive, up to 5% at CMC and 4% to 6% at Audacity. FundingPips: -0.8% / 0%, but typical own cash in 2016-23 is $203, not $145.

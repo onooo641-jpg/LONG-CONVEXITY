@@ -2871,3 +2871,6 @@ CFDPAP: "Other types?" -> pay-after-pass checked as a type. ForRealFunding looke
 
 ## 2026-12-26 CFDZERO
 FundingPips $10K without an edge: docs/PREREG_CFDZERO_20261226.md. Edge today after costs, in stops: clean mornings +0.26 / +0.46 full (t 2.84 / 2.79), all mornings +0.07 / +0.14 (t 1.15 / 1.37). Search snippets only (pages blocked): MQL5 blog 776235 (paper's ORB on five indices: NQ +0.06R at best 2021-26 after CFD costs) and QuantConnect 21814 (NQ ORB failed out of sample).
+
+## 2026-12-26 CFDPAPER
+Public re-tests read in full (hosts www.mql5.com, www.quantconnect.com allowed by Jx). Outside test reproduced on our data and code; see docs/PREREG_CFDPAPER_20261226.md.

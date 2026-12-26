@@ -1,0 +1,39 @@
+PAPER'S RULE on our NQ, 2015 - June 2026 (outside test: gross +0.131, net +0.002, random direction beaten by 0.124)
+  gross                                           2810 trades | average +0.142 | t +3.1 | winners 24%
+  net, 2.5 points a trade                         2601 trades | average +0.001 | t +0.0 | winners 24%
+  net, our cost 0.0075% of price                  2810 trades | average +0.096 | t +2.1 | winners 24%
+  stop, median points 23; better than random direction by +0.087
+OUR BOT on the same data, 2015 - 28 Oct 2026; stop, median points 20, in 2026 44
+all mornings
+  2015-2026, our cost                             2909 trades | average +0.148 | t +2.9 | winners 19%
+  2015-2026, 2.5 points a trade                   2909 trades | average -0.017 | t -0.3 | winners 18%
+  2015-2017, our cost                              716 trades | average +0.032 | t +0.3 | winners 17%
+  2015-2017, 2.5 points a trade                    716 trades | average -0.379 | t -3.8 | winners 16%
+  2018-2020, our cost                              744 trades | average +0.110 | t +1.1 | winners 18%
+  2018-2020, 2.5 points a trade                    744 trades | average -0.054 | t -0.5 | winners 18%
+  2021-2023, our cost                              748 trades | average +0.220 | t +2.2 | winners 20%
+  2021-2023, 2.5 points a trade                    748 trades | average +0.162 | t +1.6 | winners 20%
+  2024-2026, our cost                              701 trades | average +0.228 | t +2.2 | winners 20%
+  2024-2026, 2.5 points a trade                    701 trades | average +0.203 | t +1.9 | winners 20%
+clean mornings
+  2015-2026, our cost                             1446 trades | average +0.392 | t +5.0 | winners 22%
+  2015-2026, 2.5 points a trade                   1446 trades | average +0.223 | t +2.9 | winners 22%
+  2015-2017, our cost                              369 trades | average +0.206 | t +1.4 | winners 20%
+  2015-2017, 2.5 points a trade                    369 trades | average -0.203 | t -1.4 | winners 19%
+  2018-2020, our cost                              374 trades | average +0.440 | t +2.8 | winners 22%
+  2018-2020, 2.5 points a trade                    374 trades | average +0.273 | t +1.7 | winners 22%
+  2021-2023, our cost                              375 trades | average +0.351 | t +2.3 | winners 22%
+  2021-2023, 2.5 points a trade                    375 trades | average +0.293 | t +2.0 | winners 22%
+  2024-2026, our cost                              328 trades | average +0.593 | t +3.5 | winners 26%
+  2024-2026, 2.5 points a trade                    328 trades | average +0.568 | t +3.3 | winners 26%
+messy mornings
+  2015-2026, our cost                             1463 trades | average -0.094 | t -1.4 | winners 15%
+  2015-2026, 2.5 points a trade                   1463 trades | average -0.254 | t -3.9 | winners 15%
+  2015-2017, our cost                              347 trades | average -0.153 | t -1.2 | winners 14%
+  2015-2017, 2.5 points a trade                    347 trades | average -0.566 | t -4.3 | winners 13%
+  2018-2020, our cost                              370 trades | average -0.223 | t -1.9 | winners 14%
+  2018-2020, 2.5 points a trade                    370 trades | average -0.385 | t -3.2 | winners 14%
+  2021-2023, our cost                              373 trades | average +0.088 | t +0.6 | winners 18%
+  2021-2023, 2.5 points a trade                    373 trades | average +0.030 | t +0.2 | winners 18%
+  2024-2026, our cost                              373 trades | average -0.093 | t -0.7 | winners 15%
+  2024-2026, 2.5 points a trade                    373 trades | average -0.118 | t -0.9 | winners 15%
