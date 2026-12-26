@@ -1,0 +1,51 @@
+Finotive 1-Phase 10K   slow  16-23 base    3,881 | day  45 | cash  330 /  1215 | year 1  3,448 | red  6.0% | fees 1,743 | no trade  33%
+Finotive 1-Phase 10K   slow  16-23 relay   4,497 | day  45 | cash  330 /  1225 | year 1  3,667 | red  6.5% | fees 2,348 | no trade  14% | +15.9% not worse
+Finotive 1-Phase 10K   slow  16-23 edge full  4,323 ->  5,039
+Finotive 1-Phase 10K   slow  16-23 edge bad   3,765 ->  4,349
+Finotive 1-Phase 10K   slow  24-26 base    4,590 | day  43 | cash  220 /   909 | year 1  4,039 | red  2.7% | fees 1,425 | no trade  38%
+Finotive 1-Phase 10K   slow  24-26 relay   5,340 | day  43 | cash  220 /   903 | year 1  4,432 | red  2.9% | fees 2,104 | no trade  18% | +16.3% not worse
+Finotive 1-Phase 10K   slow  24-26 edge full  5,447 ->  6,418
+Finotive 1-Phase 10K   slow  24-26 edge bad   4,238 ->  4,824
+Finotive 1-Phase 10K   quick 16-23 base    3,975 | day  39 | cash  330 /  1217 | year 1  3,541 | red  5.5% | fees 1,791 | no trade  31%
+Finotive 1-Phase 10K   quick 16-23 relay   4,566 | day  39 | cash  330 /  1221 | year 1  3,886 | red  5.7% | fees 2,385 | no trade  13% | +14.9% not worse
+Finotive 1-Phase 10K   quick 16-23 edge full  4,434 ->  5,119
+Finotive 1-Phase 10K   quick 16-23 edge bad   3,874 ->  4,413
+Finotive 1-Phase 10K   quick 24-26 base    4,631 | day  37 | cash  277 /   947 | year 1  4,169 | red  2.5% | fees 1,453 | no trade  37%
+Finotive 1-Phase 10K   quick 24-26 relay   5,318 | day  37 | cash  285 /   947 | year 1  4,625 | red  2.5% | fees 2,165 | no trade  17% | +14.8% ['own cash']
+Finotive 1-Phase 10K   quick 24-26 edge full  5,526 ->  6,429
+Finotive 1-Phase 10K   quick 24-26 edge bad   4,280 ->  4,819
+RESULT2 Finotive 1-Phase 10K R 4 M 1.0: FAIL: quick 24-26 own cash
+WSFunded Ultra 10K     slow  16-23 base    2,580 | day  95 | cash  237 /   885 | year 1  2,038 | red 10.9% | fees   571 | no trade  37%
+WSFunded Ultra 10K     slow  16-23 relay   2,998 | day  95 | cash  237 /   885 | year 1  2,083 | red 11.0% | fees   834 | no trade  17% | +16.2% not worse
+WSFunded Ultra 10K     slow  16-23 edge full  2,920 ->  3,455
+WSFunded Ultra 10K     slow  16-23 edge bad   2,541 ->  2,955
+WSFunded Ultra 10K     slow  24-26 base    2,747 | day  93 | cash  158 /   632 | year 1  2,240 | red  6.6% | fees   413 | no trade  42%
+WSFunded Ultra 10K     slow  24-26 relay   3,158 | day  93 | cash  158 /   632 | year 1  2,249 | red  6.7% | fees   679 | no trade  19% | +15.0% not worse
+WSFunded Ultra 10K     slow  24-26 edge full  3,413 ->  4,009
+WSFunded Ultra 10K     slow  24-26 edge bad   2,701 ->  3,072
+WSFunded Ultra 10K     quick 16-23 base    2,792 | day  86 | cash  237 /   948 | year 1  2,340 | red  9.7% | fees   615 | no trade  33%
+WSFunded Ultra 10K     quick 16-23 relay   3,150 | day  86 | cash  237 /   948 | year 1  2,352 | red  9.8% | fees   875 | no trade  13% | +12.8% not worse
+WSFunded Ultra 10K     quick 16-23 edge full  3,138 ->  3,604
+WSFunded Ultra 10K     quick 16-23 edge bad   2,740 ->  3,077
+WSFunded Ultra 10K     quick 24-26 base    2,818 | day  85 | cash  158 /   711 | year 1  2,381 | red  6.3% | fees   443 | no trade  38%
+WSFunded Ultra 10K     quick 24-26 relay   3,115 | day  85 | cash  158 /   711 | year 1  2,374 | red  6.3% | fees   706 | no trade  15% | +10.6% not worse
+WSFunded Ultra 10K     quick 24-26 edge full  3,522 ->  3,990
+WSFunded Ultra 10K     quick 24-26 edge bad   2,718 ->  2,977
+RESULT2 WSFunded Ultra 10K R 8 M 1.0: PASS
+FXIFY Pay Later 200K 10K slow  16-23 base    1,583 | day 135 | cash   94 /   377 | year 1    980 | red 18.2% | fees   307 | no trade  45%
+FXIFY Pay Later 200K 10K slow  16-23 relay   1,642 | day 135 | cash   94 /   377 | year 1    989 | red 19.1% | fees   325 | no trade  43% | +3.7% ['red']
+FXIFY Pay Later 200K 10K slow  16-23 edge full  1,818 ->  1,892
+FXIFY Pay Later 200K 10K slow  16-23 edge bad   1,555 ->  1,609
+FXIFY Pay Later 200K 10K slow  24-26 base    1,882 | day 119 | cash   89 /   257 | year 1  1,325 | red 10.0% | fees   277 | no trade  49%
+FXIFY Pay Later 200K 10K slow  24-26 relay   1,960 | day 119 | cash   89 /   257 | year 1  1,332 | red 10.2% | fees   289 | no trade  47% | +4.1% not worse
+FXIFY Pay Later 200K 10K slow  24-26 edge full  2,366 ->  2,476
+FXIFY Pay Later 200K 10K slow  24-26 edge bad   1,856 ->  1,932
+FXIFY Pay Later 200K 10K quick 16-23 base    1,710 | day 127 | cash   94 /   366 | year 1  1,109 | red 16.2% | fees   318 | no trade  43%
+FXIFY Pay Later 200K 10K quick 16-23 relay   1,714 | day 127 | cash   94 /   366 | year 1  1,103 | red 16.9% | fees   325 | no trade  42% | +0.2% ['red']
+FXIFY Pay Later 200K 10K quick 16-23 edge full  1,956 ->  1,967
+FXIFY Pay Later 200K 10K quick 16-23 edge bad   1,666 ->  1,677
+FXIFY Pay Later 200K 10K quick 24-26 base    1,997 | day 113 | cash   89 /   257 | year 1  1,402 | red  9.8% | fees   284 | no trade  47%
+FXIFY Pay Later 200K 10K quick 24-26 relay   2,026 | day 113 | cash   89 /   257 | year 1  1,395 | red 10.0% | fees   290 | no trade  46% | +1.5% not worse
+FXIFY Pay Later 200K 10K quick 24-26 edge full  2,531 ->  2,558
+FXIFY Pay Later 200K 10K quick 24-26 edge bad   1,962 ->  1,991
+RESULT2 FXIFY Pay Later 200K 10K R 4 M 0.0: FAIL: slow 16-23 red; quick 16-23 red; quick 16-23 gain; quick 24-26 gain

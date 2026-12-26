@@ -60,3 +60,5 @@ Settled from the firm's own page (23 Dec): **Finotive** US100 commission is 0%.
 - **Nothing found anywhere:** Primetime, Warbux, OnePass, Pip Traders.
 
 **Futures firms (26 Dec, only when you get to them):** Lucid's payout route is answered: WorkMarket lists Malaysian bank accounts. Topstep's 50K is only open to you if you had an account there before 15 Dec.
+
+**Only if you ever go to WSFunded** (about $400 a year at stake): "May I hold a funded account and a challenge at the same time if my own bot trades only one of them on any day and never copies a trade?" No need to ask now.

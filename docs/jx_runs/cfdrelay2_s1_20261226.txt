@@ -1,0 +1,208 @@
+Finotive 1-Phase 10K     16-23 base         3,874 | day  45 | cash  330 /  1150 | year 1  3,352 | red  6.3% | fees 1,739 | no trade  33%
+Finotive 1-Phase 10K     24-26 base         4,525 | day  45 | cash  325 /   968 | year 1  3,948 | red  3.3% | fees 1,433 | no trade  38%
+Finotive 1-Phase 10K     16-23 R4  M1.0     4,456 | day  45 | cash  330 /  1150 | year 1  3,548 | red  6.3% | fees 2,359 | no trade  14% | +15.0% not worse
+Finotive 1-Phase 10K     24-26 R4  M1.0     5,285 | day  45 | cash  330 /   980 | year 1  4,268 | red  3.2% | fees 2,107 | no trade  18% | +16.8% not worse
+Finotive 1-Phase 10K     16-23 R4  M0.5     4,212 | day  45 | cash  330 /  1178 | year 1  3,456 | red  5.8% | fees 2,167 | no trade  11% | +8.7% not worse
+Finotive 1-Phase 10K     24-26 R4  M0.5     4,983 | day  45 | cash  330 /   980 | year 1  3,964 | red  3.5% | fees 1,920 | no trade  13% | +10.1% not worse
+Finotive 1-Phase 10K     16-23 R4  M0.0     3,922 | day  45 | cash  330 /  1175 | year 1  3,422 | red  6.2% | fees 1,810 | no trade  31% | +1.2% not worse
+Finotive 1-Phase 10K     24-26 R4  M0.0     4,595 | day  45 | cash  325 /   980 | year 1  3,851 | red  3.3% | fees 1,485 | no trade  37% | +1.6% ['year 1']
+Finotive 1-Phase 10K     16-23 R8  M1.0     4,424 | day  45 | cash  330 /  1150 | year 1  3,578 | red  6.5% | fees 2,337 | no trade  15% | +14.2% not worse
+Finotive 1-Phase 10K     24-26 R8  M1.0     5,243 | day  45 | cash  325 /   968 | year 1  4,007 | red  3.3% | fees 2,083 | no trade  19% | +15.9% not worse
+Finotive 1-Phase 10K     16-23 R8  M0.5     4,207 | day  45 | cash  330 /  1150 | year 1  3,498 | red  6.3% | fees 2,148 | no trade  12% | +8.6% not worse
+Finotive 1-Phase 10K     24-26 R8  M0.5     4,962 | day  45 | cash  325 /   968 | year 1  3,867 | red  3.3% | fees 1,903 | no trade  14% | +9.7% ['year 1']
+Finotive 1-Phase 10K     16-23 R8  M0.0     3,925 | day  45 | cash  330 /  1150 | year 1  3,416 | red  6.3% | fees 1,807 | no trade  32% | +1.3% not worse
+Finotive 1-Phase 10K     24-26 R8  M0.0     4,592 | day  45 | cash  325 /   968 | year 1  3,865 | red  3.3% | fees 1,484 | no trade  37% | +1.5% ['year 1']
+Finotive 1-Phase 10K     16-23 R16 M1.0     4,373 | day  45 | cash  330 /  1152 | year 1  3,419 | red  6.3% | fees 2,285 | no trade  17% | +12.9% not worse
+Finotive 1-Phase 10K     24-26 R16 M1.0     5,185 | day  45 | cash  325 /   968 | year 1  3,894 | red  3.3% | fees 2,033 | no trade  20% | +14.6% not worse
+Finotive 1-Phase 10K     16-23 R16 M0.5     4,163 | day  45 | cash  330 /  1152 | year 1  3,344 | red  6.3% | fees 2,114 | no trade  14% | +7.5% not worse
+Finotive 1-Phase 10K     24-26 R16 M0.5     4,925 | day  45 | cash  325 /   968 | year 1  3,827 | red  3.3% | fees 1,864 | no trade  16% | +8.9% ['year 1']
+Finotive 1-Phase 10K     16-23 R16 M0.0     3,923 | day  45 | cash  330 /  1150 | year 1  3,433 | red  6.3% | fees 1,801 | no trade  32% | +1.2% not worse
+Finotive 1-Phase 10K     24-26 R16 M0.0     4,576 | day  45 | cash  325 /   968 | year 1  3,901 | red  3.3% | fees 1,482 | no trade  37% | +1.1% not worse
+PICK2|Finotive 1-Phase 10K|4,1.0
+Blueberry Prime 10K      16-23 base         3,568 | day  93 | cash  445 /  1232 | year 1  2,610 | red 12.0% | fees   906 | no trade  39%
+Blueberry Prime 10K      24-26 base         3,583 | day  91 | cash  336 /   896 | year 1  2,807 | red  6.2% | fees   630 | no trade  43%
+Blueberry Prime 10K      16-23 R4  M1.0     3,887 | day  93 | cash  432 /  1232 | year 1  2,689 | red 11.7% | fees 1,240 | no trade  23% | +8.9% not worse
+Blueberry Prime 10K      24-26 R4  M1.0     3,854 | day  91 | cash  336 /   896 | year 1  2,546 | red  6.0% | fees   927 | no trade  28% | +7.6% ['year 1']
+Blueberry Prime 10K      16-23 R4  M0.5     3,760 | day  93 | cash  440 /  1232 | year 1  2,584 | red 11.8% | fees 1,202 | no trade  19% | +5.4% not worse
+Blueberry Prime 10K      24-26 R4  M0.5     3,789 | day  91 | cash  336 /   896 | year 1  2,509 | red  6.0% | fees   925 | no trade  24% | +5.8% ['year 1']
+Blueberry Prime 10K      16-23 R4  M0.0     3,575 | day  93 | cash  445 /  1232 | year 1  2,502 | red 12.0% | fees   979 | no trade  37% | +0.2% ['year 1']
+Blueberry Prime 10K      24-26 R4  M0.0     3,567 | day  91 | cash  336 /   896 | year 1  2,697 | red  6.2% | fees   679 | no trade  42% | -0.5% ['year 1']
+Blueberry Prime 10K      16-23 R8  M1.0     3,863 | day  93 | cash  445 /  1232 | year 1  2,538 | red 12.0% | fees 1,227 | no trade  24% | +8.2% ['year 1']
+Blueberry Prime 10K      24-26 R8  M1.0     3,824 | day  91 | cash  336 /   896 | year 1  2,536 | red  6.2% | fees   920 | no trade  28% | +6.7% ['year 1']
+Blueberry Prime 10K      16-23 R8  M0.5     3,756 | day  93 | cash  448 /  1232 | year 1  2,519 | red 12.0% | fees 1,185 | no trade  20% | +5.3% ['year 1']
+Blueberry Prime 10K      24-26 R8  M0.5     3,759 | day  91 | cash  336 /   896 | year 1  2,514 | red  6.2% | fees   916 | no trade  25% | +4.9% ['year 1']
+Blueberry Prime 10K      16-23 R8  M0.0     3,575 | day  93 | cash  445 /  1232 | year 1  2,492 | red 12.0% | fees   980 | no trade  37% | +0.2% ['year 1']
+Blueberry Prime 10K      24-26 R8  M0.0     3,571 | day  91 | cash  336 /   896 | year 1  2,695 | red  6.2% | fees   677 | no trade  42% | -0.3% ['year 1']
+Blueberry Prime 10K      16-23 R16 M1.0     3,813 | day  93 | cash  445 /  1232 | year 1  2,492 | red 12.0% | fees 1,189 | no trade  26% | +6.8% ['year 1']
+Blueberry Prime 10K      24-26 R16 M1.0     3,798 | day  91 | cash  336 /   896 | year 1  2,610 | red  6.2% | fees   894 | no trade  30% | +6.0% ['year 1']
+Blueberry Prime 10K      16-23 R16 M0.5     3,715 | day  93 | cash  445 /  1232 | year 1  2,494 | red 12.0% | fees 1,156 | no trade  22% | +4.1% ['year 1']
+Blueberry Prime 10K      24-26 R16 M0.5     3,749 | day  91 | cash  336 /   896 | year 1  2,603 | red  6.2% | fees   886 | no trade  27% | +4.6% ['year 1']
+Blueberry Prime 10K      16-23 R16 M0.0     3,567 | day  93 | cash  445 /  1232 | year 1  2,498 | red 12.0% | fees   975 | no trade  37% | -0.1% ['year 1']
+Blueberry Prime 10K      24-26 R16 M0.0     3,561 | day  91 | cash  336 /   896 | year 1  2,660 | red  6.2% | fees   676 | no trade  43% | -0.6% ['year 1']
+PICK2|Blueberry Prime 10K|none
+Blueberry Flex 10K       16-23 base           850 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   586 | no trade  30%
+Blueberry Flex 10K       24-26 base         1,379 | day 177 | cash  310 /  1013 | year 1    813 | red 30.3% | fees   493 | no trade  33%
+Blueberry Flex 10K       16-23 R4  M1.0       808 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   631 | no trade  30% | -4.9% not worse
+Blueberry Flex 10K       24-26 R4  M1.0     1,334 | day 177 | cash  310 /  1013 | year 1    718 | red 30.3% | fees   543 | no trade  32% | -3.3% ['year 1']
+Blueberry Flex 10K       16-23 R4  M0.5       809 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   631 | no trade  30% | -4.8% not worse
+Blueberry Flex 10K       24-26 R4  M0.5     1,329 | day 177 | cash  310 /  1013 | year 1    713 | red 30.3% | fees   542 | no trade  32% | -3.6% ['year 1']
+Blueberry Flex 10K       16-23 R4  M0.0       811 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   630 | no trade  30% | -4.6% not worse
+Blueberry Flex 10K       24-26 R4  M0.0     1,332 | day 177 | cash  310 /  1013 | year 1    713 | red 30.3% | fees   544 | no trade  33% | -3.4% ['year 1']
+Blueberry Flex 10K       16-23 R8  M1.0       814 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   624 | no trade  30% | -4.2% not worse
+Blueberry Flex 10K       24-26 R8  M1.0     1,335 | day 177 | cash  310 /  1013 | year 1    813 | red 30.3% | fees   540 | no trade  32% | -3.2% not worse
+Blueberry Flex 10K       16-23 R8  M0.5       813 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   624 | no trade  30% | -4.3% not worse
+Blueberry Flex 10K       24-26 R8  M0.5     1,329 | day 177 | cash  310 /  1013 | year 1    813 | red 30.3% | fees   538 | no trade  32% | -3.6% not worse
+Blueberry Flex 10K       16-23 R8  M0.0       815 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   623 | no trade  30% | -4.1% not worse
+Blueberry Flex 10K       24-26 R8  M0.0     1,329 | day 177 | cash  310 /  1013 | year 1    813 | red 30.3% | fees   539 | no trade  33% | -3.6% not worse
+Blueberry Flex 10K       16-23 R16 M1.0       824 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   610 | no trade  30% | -3.1% not worse
+Blueberry Flex 10K       24-26 R16 M1.0     1,342 | day 177 | cash  310 /  1013 | year 1    813 | red 30.3% | fees   532 | no trade  33% | -2.7% not worse
+Blueberry Flex 10K       16-23 R16 M0.5       823 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   610 | no trade  30% | -3.1% not worse
+Blueberry Flex 10K       24-26 R16 M0.5     1,339 | day 177 | cash  310 /  1013 | year 1    813 | red 30.3% | fees   531 | no trade  33% | -2.9% not worse
+Blueberry Flex 10K       16-23 R16 M0.0       824 | day 198 | cash  465 /  1285 | year 1    244 | red 42.7% | fees   610 | no trade  30% | -3.1% not worse
+Blueberry Flex 10K       24-26 R16 M0.0     1,339 | day 177 | cash  310 /  1013 | year 1    813 | red 30.3% | fees   532 | no trade  33% | -2.9% not worse
+PICK2|Blueberry Flex 10K|none
+WSFunded Ultra 10K       16-23 base         2,629 | day  88 | cash  237 /   869 | year 1  2,173 | red 10.7% | fees   575 | no trade  38%
+WSFunded Ultra 10K       24-26 base         2,728 | day  99 | cash  237 /   711 | year 1  2,218 | red  9.7% | fees   415 | no trade  42%
+WSFunded Ultra 10K       16-23 R4  M1.0     3,082 | day  88 | cash  237 /   869 | year 1  2,253 | red 10.7% | fees   850 | no trade  16% | +17.2% not worse
+WSFunded Ultra 10K       24-26 R4  M1.0     3,146 | day  99 | cash  237 /   711 | year 1  2,268 | red 10.3% | fees   679 | no trade  18% | +15.3% ['red']
+WSFunded Ultra 10K       16-23 R4  M0.5     2,962 | day  88 | cash  237 /   869 | year 1  2,224 | red 10.7% | fees   811 | no trade  14% | +12.7% not worse
+WSFunded Ultra 10K       24-26 R4  M0.5     3,085 | day  99 | cash  237 /   711 | year 1  2,178 | red 10.2% | fees   655 | no trade  16% | +13.1% not worse
+WSFunded Ultra 10K       16-23 R4  M0.0     2,757 | day  88 | cash  237 /   869 | year 1  2,177 | red 10.5% | fees   656 | no trade  33% | +4.9% not worse
+WSFunded Ultra 10K       24-26 R4  M0.0     2,952 | day  99 | cash  237 /   711 | year 1  2,261 | red  9.7% | fees   468 | no trade  38% | +8.2% not worse
+WSFunded Ultra 10K       16-23 R8  M1.0     3,044 | day  88 | cash  237 /   869 | year 1  2,192 | red 10.7% | fees   839 | no trade  17% | +15.8% not worse
+WSFunded Ultra 10K       24-26 R8  M1.0     3,144 | day  99 | cash  237 /   711 | year 1  2,251 | red  9.7% | fees   668 | no trade  19% | +15.2% not worse
+WSFunded Ultra 10K       16-23 R8  M0.5     2,917 | day  88 | cash  237 /   869 | year 1  2,187 | red 10.7% | fees   801 | no trade  15% | +11.0% not worse
+WSFunded Ultra 10K       24-26 R8  M0.5     3,069 | day  99 | cash  237 /   711 | year 1  2,212 | red  9.7% | fees   644 | no trade  18% | +12.5% not worse
+WSFunded Ultra 10K       16-23 R8  M0.0     2,739 | day  88 | cash  237 /   869 | year 1  2,149 | red 10.7% | fees   654 | no trade  33% | +4.2% not worse
+WSFunded Ultra 10K       24-26 R8  M0.0     2,910 | day  99 | cash  237 /   711 | year 1  2,148 | red  9.7% | fees   467 | no trade  38% | +6.7% ['year 1']
+WSFunded Ultra 10K       16-23 R16 M1.0     2,985 | day  88 | cash  237 /   869 | year 1  2,086 | red 10.7% | fees   815 | no trade  19% | +13.5% ['year 1']
+WSFunded Ultra 10K       24-26 R16 M1.0     3,088 | day  99 | cash  237 /   711 | year 1  2,180 | red  9.7% | fees   646 | no trade  21% | +13.2% not worse
+WSFunded Ultra 10K       16-23 R16 M0.5     2,874 | day  88 | cash  237 /   869 | year 1  2,135 | red 10.7% | fees   783 | no trade  17% | +9.3% not worse
+WSFunded Ultra 10K       24-26 R16 M0.5     3,052 | day  99 | cash  237 /   711 | year 1  2,221 | red  9.7% | fees   624 | no trade  20% | +11.9% not worse
+WSFunded Ultra 10K       16-23 R16 M0.0     2,734 | day  88 | cash  237 /   869 | year 1  2,127 | red 10.7% | fees   647 | no trade  33% | +4.0% ['year 1']
+WSFunded Ultra 10K       24-26 R16 M0.0     2,878 | day  99 | cash  237 /   711 | year 1  2,175 | red  9.7% | fees   465 | no trade  38% | +5.5% not worse
+PICK2|WSFunded Ultra 10K|8,1.0
+BrightFunded 10K         16-23 base         1,937 | day  94 | cash  415 /  1588 | year 1  1,434 | red 21.3% | fees   966 | no trade  29%
+BrightFunded 10K         24-26 base         2,017 | day  99 | cash  384 /  1440 | year 1  1,512 | red 20.5% | fees   777 | no trade  32%
+BrightFunded 10K         16-23 R4  M1.0     2,059 | day  94 | cash  431 /  1632 | year 1  1,293 | red 22.0% | fees 1,281 | no trade  12% | +6.3% ['own cash', 'mean cash', 'year 1', 'red']
+BrightFunded 10K         24-26 R4  M1.0     2,137 | day  99 | cash  384 /  1430 | year 1  1,423 | red 20.7% | fees 1,110 | no trade  13% | +5.9% ['year 1']
+BrightFunded 10K         16-23 R4  M0.5     2,023 | day  94 | cash  480 /  1632 | year 1  1,403 | red 22.5% | fees 1,199 | no trade  11% | +4.4% ['own cash', 'mean cash', 'year 1', 'red']
+BrightFunded 10K         24-26 R4  M0.5     2,176 | day  99 | cash  384 /  1430 | year 1  1,442 | red 20.8% | fees 1,023 | no trade  12% | +7.9% ['year 1']
+BrightFunded 10K         16-23 R4  M0.0     1,943 | day  94 | cash  431 /  1588 | year 1  1,366 | red 21.7% | fees 1,034 | no trade  26% | +0.3% ['own cash', 'year 1']
+BrightFunded 10K         24-26 R4  M0.0     2,079 | day  99 | cash  384 /  1440 | year 1  1,454 | red 20.3% | fees   816 | no trade  30% | +3.1% ['year 1']
+BrightFunded 10K         16-23 R8  M1.0     2,047 | day  94 | cash  431 /  1588 | year 1  1,309 | red 21.3% | fees 1,262 | no trade  13% | +5.7% ['own cash', 'year 1']
+BrightFunded 10K         24-26 R8  M1.0     2,131 | day  99 | cash  384 /  1440 | year 1  1,367 | red 20.3% | fees 1,086 | no trade  14% | +5.6% ['year 1']
+BrightFunded 10K         16-23 R8  M0.5     2,018 | day  94 | cash  417 /  1588 | year 1  1,363 | red 21.5% | fees 1,185 | no trade  12% | +4.2% ['year 1']
+BrightFunded 10K         24-26 R8  M0.5     2,167 | day  99 | cash  384 /  1440 | year 1  1,393 | red 20.3% | fees 1,004 | no trade  13% | +7.4% ['year 1']
+BrightFunded 10K         16-23 R8  M0.0     1,952 | day  94 | cash  417 /  1588 | year 1  1,401 | red 21.3% | fees 1,031 | no trade  27% | +0.8% ['year 1']
+BrightFunded 10K         24-26 R8  M0.0     2,066 | day  99 | cash  384 /  1440 | year 1  1,425 | red 20.5% | fees   815 | no trade  30% | +2.4% ['year 1']
+BrightFunded 10K         16-23 R16 M1.0     2,011 | day  94 | cash  387 /  1588 | year 1  1,401 | red 21.3% | fees 1,217 | no trade  16% | +3.8% ['year 1']
+BrightFunded 10K         24-26 R16 M1.0     2,099 | day  99 | cash  384 /  1440 | year 1  1,457 | red 20.5% | fees 1,040 | no trade  17% | +4.1% ['year 1']
+BrightFunded 10K         16-23 R16 M0.5     1,985 | day  94 | cash  416 /  1588 | year 1  1,401 | red 21.3% | fees 1,152 | no trade  15% | +2.5% ['year 1']
+BrightFunded 10K         24-26 R16 M0.5     2,111 | day  99 | cash  384 /  1440 | year 1  1,486 | red 20.5% | fees   971 | no trade  16% | +4.6% not worse
+BrightFunded 10K         16-23 R16 M0.0     1,941 | day  94 | cash  415 /  1588 | year 1  1,426 | red 21.3% | fees 1,023 | no trade  27% | +0.2% not worse
+BrightFunded 10K         24-26 R16 M0.0     2,060 | day  99 | cash  384 /  1440 | year 1  1,495 | red 20.5% | fees   813 | no trade  31% | +2.1% not worse
+PICK2|BrightFunded 10K|none
+FXIFY Pay Later 200K 10K 16-23 base         1,568 | day 134 | cash   98 /   391 | year 1    928 | red 18.0% | fees   309 | no trade  45%
+FXIFY Pay Later 200K 10K 24-26 base         1,847 | day 126 | cash   89 /   262 | year 1  1,267 | red 11.2% | fees   275 | no trade  49%
+FXIFY Pay Later 200K 10K 16-23 R4  M1.0     1,795 | day 134 | cash   97 /   402 | year 1  1,015 | red 18.7% | fees   378 | no trade  33% | +14.5% ['red']
+FXIFY Pay Later 200K 10K 24-26 R4  M1.0     2,243 | day 126 | cash   89 /   262 | year 1  1,376 | red 12.2% | fees   339 | no trade  36% | +21.5% ['red']
+FXIFY Pay Later 200K 10K 16-23 R4  M0.5     1,749 | day 134 | cash   99 /   400 | year 1    950 | red 18.8% | fees   362 | no trade  28% | +11.6% ['red']
+FXIFY Pay Later 200K 10K 24-26 R4  M0.5     2,169 | day 126 | cash   89 /   262 | year 1  1,354 | red 12.5% | fees   329 | no trade  30% | +17.5% ['red']
+FXIFY Pay Later 200K 10K 16-23 R4  M0.0     1,621 | day 134 | cash   99 /   391 | year 1    950 | red 18.5% | fees   328 | no trade  44% | +3.4% not worse
+FXIFY Pay Later 200K 10K 24-26 R4  M0.0     1,946 | day 126 | cash   89 /   262 | year 1  1,254 | red 11.7% | fees   288 | no trade  47% | +5.4% not worse
+FXIFY Pay Later 200K 10K 16-23 R8  M1.0     1,792 | day 134 | cash   99 /   404 | year 1  1,015 | red 18.8% | fees   377 | no trade  33% | +14.3% ['bad-case cash', 'red']
+FXIFY Pay Later 200K 10K 24-26 R8  M1.0     2,241 | day 126 | cash   89 /   262 | year 1  1,354 | red 12.0% | fees   339 | no trade  36% | +21.4% ['red']
+FXIFY Pay Later 200K 10K 16-23 R8  M0.5     1,747 | day 134 | cash   99 /   400 | year 1    950 | red 18.7% | fees   362 | no trade  28% | +11.5% ['red']
+FXIFY Pay Later 200K 10K 24-26 R8  M0.5     2,168 | day 126 | cash   89 /   262 | year 1  1,348 | red 12.3% | fees   329 | no trade  30% | +17.4% ['red']
+FXIFY Pay Later 200K 10K 16-23 R8  M0.0     1,620 | day 134 | cash   99 /   391 | year 1    950 | red 18.5% | fees   327 | no trade  44% | +3.3% not worse
+FXIFY Pay Later 200K 10K 24-26 R8  M0.0     1,947 | day 126 | cash   89 /   262 | year 1  1,246 | red 11.5% | fees   288 | no trade  47% | +5.4% not worse
+FXIFY Pay Later 200K 10K 16-23 R16 M1.0     1,786 | day 134 | cash   99 /   401 | year 1    999 | red 19.0% | fees   377 | no trade  34% | +13.9% ['red']
+FXIFY Pay Later 200K 10K 24-26 R16 M1.0     2,238 | day 126 | cash   89 /   262 | year 1  1,350 | red 11.8% | fees   338 | no trade  36% | +21.2% ['red']
+FXIFY Pay Later 200K 10K 16-23 R16 M0.5     1,740 | day 134 | cash   97 /   400 | year 1    948 | red 18.5% | fees   361 | no trade  28% | +11.0% not worse
+FXIFY Pay Later 200K 10K 24-26 R16 M0.5     2,164 | day 126 | cash   89 /   262 | year 1  1,331 | red 12.2% | fees   329 | no trade  31% | +17.2% ['red']
+FXIFY Pay Later 200K 10K 16-23 R16 M0.0     1,616 | day 134 | cash   99 /   391 | year 1    950 | red 18.5% | fees   327 | no trade  44% | +3.1% not worse
+FXIFY Pay Later 200K 10K 24-26 R16 M0.0     1,949 | day 126 | cash   89 /   262 | year 1  1,246 | red 11.5% | fees   288 | no trade  47% | +5.5% not worse
+PICK2|FXIFY Pay Later 200K 10K|4,0.0
+FTMO Swing 10K           16-23 base         2,131 | day 107 | cash  196 /   784 | year 1  1,572 | red 13.3% | fees   455 | no trade  37%
+FTMO Swing 10K           24-26 base         2,553 | day 130 | cash  196 /   588 | year 1  1,731 | red 13.3% | fees   322 | no trade  42%
+FTMO Swing 10K           16-23 R4  M1.0     2,356 | day 107 | cash  196 /   784 | year 1  1,507 | red 13.3% | fees   639 | no trade  22% | +10.6% ['year 1']
+FTMO Swing 10K           24-26 R4  M1.0     2,827 | day 130 | cash  196 /   588 | year 1  1,658 | red 13.3% | fees   516 | no trade  24% | +10.7% ['year 1']
+FTMO Swing 10K           16-23 R4  M0.5     2,331 | day 107 | cash  196 /   784 | year 1  1,492 | red 13.5% | fees   632 | no trade  21% | +9.4% ['year 1']
+FTMO Swing 10K           24-26 R4  M0.5     2,809 | day 130 | cash  196 /   588 | year 1  1,658 | red 13.3% | fees   515 | no trade  23% | +10.0% ['year 1']
+FTMO Swing 10K           16-23 R4  M0.0     2,246 | day 107 | cash  196 /   784 | year 1  1,486 | red 13.3% | fees   542 | no trade  32% | +5.4% ['year 1']
+FTMO Swing 10K           24-26 R4  M0.0     2,601 | day 130 | cash  196 /   588 | year 1  1,642 | red 13.3% | fees   398 | no trade  36% | +1.9% ['year 1']
+FTMO Swing 10K           16-23 R8  M1.0     2,341 | day 107 | cash  196 /   784 | year 1  1,448 | red 13.3% | fees   628 | no trade  23% | +9.9% ['year 1']
+FTMO Swing 10K           24-26 R8  M1.0     2,804 | day 130 | cash  196 /   588 | year 1  1,630 | red 13.3% | fees   507 | no trade  25% | +9.8% ['year 1']
+FTMO Swing 10K           16-23 R8  M0.5     2,307 | day 107 | cash  196 /   784 | year 1  1,448 | red 13.3% | fees   620 | no trade  22% | +8.3% ['year 1']
+FTMO Swing 10K           24-26 R8  M0.5     2,792 | day 130 | cash  196 /   588 | year 1  1,635 | red 13.3% | fees   503 | no trade  24% | +9.4% ['year 1']
+FTMO Swing 10K           16-23 R8  M0.0     2,227 | day 107 | cash  196 /   784 | year 1  1,474 | red 13.3% | fees   536 | no trade  32% | +4.5% ['year 1']
+FTMO Swing 10K           24-26 R8  M0.0     2,611 | day 130 | cash  196 /   588 | year 1  1,646 | red 13.3% | fees   394 | no trade  37% | +2.3% ['year 1']
+FTMO Swing 10K           16-23 R16 M1.0     2,308 | day 107 | cash  196 /   784 | year 1  1,556 | red 13.3% | fees   609 | no trade  25% | +8.3% not worse
+FTMO Swing 10K           24-26 R16 M1.0     2,761 | day 130 | cash  196 /   588 | year 1  1,665 | red 13.3% | fees   486 | no trade  27% | +8.1% ['year 1']
+FTMO Swing 10K           16-23 R16 M0.5     2,280 | day 107 | cash  196 /   784 | year 1  1,560 | red 13.3% | fees   600 | no trade  24% | +7.0% not worse
+FTMO Swing 10K           24-26 R16 M0.5     2,728 | day 130 | cash  196 /   588 | year 1  1,663 | red 13.3% | fees   483 | no trade  27% | +6.8% ['year 1']
+FTMO Swing 10K           16-23 R16 M0.0     2,209 | day 107 | cash  196 /   784 | year 1  1,563 | red 13.3% | fees   525 | no trade  33% | +3.7% not worse
+FTMO Swing 10K           24-26 R16 M0.0     2,603 | day 130 | cash  196 /   588 | year 1  1,668 | red 13.3% | fees   387 | no trade  38% | +1.9% ['year 1']
+PICK2|FTMO Swing 10K|none
+CMC Direct 10K           16-23 base         2,485 | day  37 | cash  596 /  2228 | year 1  2,036 | red 14.3% | fees 2,586 | no trade  50%
+CMC Direct 10K           24-26 base         2,918 | day  39 | cash  489 /  1686 | year 1  2,385 | red 10.8% | fees 2,028 | no trade  54%
+CMC Direct 10K           16-23 R4  M1.0     2,472 | day  37 | cash  596 /  2221 | year 1  1,900 | red 15.2% | fees 2,885 | no trade  46% | -0.5% ['year 1', 'red']
+CMC Direct 10K           24-26 R4  M1.0     3,209 | day  39 | cash  492 /  1686 | year 1  2,444 | red 10.7% | fees 2,291 | no trade  49% | +10.0% not worse
+CMC Direct 10K           16-23 R4  M0.5     2,471 | day  37 | cash  596 /  2221 | year 1  1,900 | red 15.2% | fees 2,885 | no trade  46% | -0.6% ['year 1', 'red']
+CMC Direct 10K           24-26 R4  M0.5     3,207 | day  39 | cash  492 /  1686 | year 1  2,439 | red 10.7% | fees 2,290 | no trade  49% | +9.9% not worse
+CMC Direct 10K           16-23 R4  M0.0     2,453 | day  37 | cash  596 /  2221 | year 1  1,854 | red 15.5% | fees 2,873 | no trade  47% | -1.3% ['year 1', 'red']
+CMC Direct 10K           24-26 R4  M0.0     3,155 | day  39 | cash  492 /  1675 | year 1  2,406 | red 10.7% | fees 2,269 | no trade  50% | +8.1% not worse
+CMC Direct 10K           16-23 R8  M1.0     2,462 | day  37 | cash  596 /  2221 | year 1  1,871 | red 14.5% | fees 2,856 | no trade  47% | -0.9% ['year 1']
+CMC Direct 10K           24-26 R8  M1.0     3,165 | day  39 | cash  489 /  1686 | year 1  2,356 | red 10.7% | fees 2,272 | no trade  50% | +8.5% not worse
+CMC Direct 10K           16-23 R8  M0.5     2,460 | day  37 | cash  596 /  2221 | year 1  1,871 | red 14.5% | fees 2,855 | no trade  47% | -1.0% ['year 1']
+CMC Direct 10K           24-26 R8  M0.5     3,162 | day  39 | cash  489 /  1686 | year 1  2,355 | red 10.7% | fees 2,272 | no trade  50% | +8.3% not worse
+CMC Direct 10K           16-23 R8  M0.0     2,452 | day  37 | cash  596 /  2228 | year 1  1,846 | red 14.8% | fees 2,845 | no trade  47% | -1.3% ['year 1']
+CMC Direct 10K           24-26 R8  M0.0     3,126 | day  39 | cash  497 /  1686 | year 1  2,345 | red 10.8% | fees 2,252 | no trade  50% | +7.1% not worse
+CMC Direct 10K           16-23 R16 M1.0     2,436 | day  37 | cash  596 /  2228 | year 1  2,038 | red 14.5% | fees 2,804 | no trade  47% | -2.0% not worse
+CMC Direct 10K           24-26 R16 M1.0     3,109 | day  39 | cash  489 /  1686 | year 1  2,380 | red 10.8% | fees 2,236 | no trade  50% | +6.5% not worse
+CMC Direct 10K           16-23 R16 M0.5     2,436 | day  37 | cash  596 /  2228 | year 1  2,038 | red 14.5% | fees 2,803 | no trade  47% | -2.0% not worse
+CMC Direct 10K           24-26 R16 M0.5     3,107 | day  39 | cash  489 /  1686 | year 1  2,380 | red 10.8% | fees 2,236 | no trade  50% | +6.5% not worse
+CMC Direct 10K           16-23 R16 M0.0     2,439 | day  37 | cash  596 /  2228 | year 1  2,046 | red 14.5% | fees 2,794 | no trade  48% | -1.9% not worse
+CMC Direct 10K           24-26 R16 M0.0     3,060 | day  39 | cash  489 /  1686 | year 1  2,385 | red 10.8% | fees 2,219 | no trade  51% | +4.9% not worse
+PICK2|CMC Direct 10K|none
+Audacity Ability One 10K 16-23 base         4,062 | day 148 | cash  395 /  1624 | year 1  2,626 | red 14.8% | fees 1,184 | no trade  41%
+Audacity Ability One 10K 24-26 base         4,899 | day 128 | cash  316 /  1027 | year 1  3,423 | red 10.2% | fees 1,034 | no trade  44%
+Audacity Ability One 10K 16-23 R4  M1.0     4,813 | day 148 | cash  395 /  1580 | year 1  2,506 | red 15.2% | fees 1,605 | no trade  25% | +18.5% ['year 1']
+Audacity Ability One 10K 24-26 R4  M1.0     6,118 | day 128 | cash  316 /  1027 | year 1  3,302 | red 10.7% | fees 1,495 | no trade  26% | +24.9% ['year 1']
+Audacity Ability One 10K 16-23 R4  M0.5     4,441 | day 148 | cash  395 /  1609 | year 1  2,459 | red 15.5% | fees 1,435 | no trade  19% | +9.3% ['year 1', 'red']
+Audacity Ability One 10K 24-26 R4  M0.5     5,658 | day 128 | cash  316 /  1027 | year 1  3,211 | red 10.7% | fees 1,297 | no trade  18% | +15.5% ['year 1']
+Audacity Ability One 10K 16-23 R4  M0.0     4,436 | day 148 | cash  395 /  1659 | year 1  2,495 | red 15.2% | fees 1,295 | no trade  37% | +9.2% ['year 1']
+Audacity Ability One 10K 24-26 R4  M0.0     5,406 | day 128 | cash  316 /  1027 | year 1  3,300 | red 10.5% | fees 1,113 | no trade  40% | +10.3% ['year 1']
+Audacity Ability One 10K 16-23 R8  M1.0     4,772 | day 148 | cash  395 /  1580 | year 1  2,534 | red 15.8% | fees 1,595 | no trade  26% | +17.5% ['year 1', 'red']
+Audacity Ability One 10K 24-26 R8  M1.0     6,101 | day 128 | cash  316 /  1027 | year 1  3,565 | red  9.8% | fees 1,475 | no trade  27% | +24.5% not worse
+Audacity Ability One 10K 16-23 R8  M0.5     4,432 | day 148 | cash  395 /  1609 | year 1  2,555 | red 16.0% | fees 1,428 | no trade  20% | +9.1% ['year 1', 'red']
+Audacity Ability One 10K 24-26 R8  M0.5     5,630 | day 128 | cash  316 /  1027 | year 1  3,360 | red 10.7% | fees 1,291 | no trade  19% | +14.9% not worse
+Audacity Ability One 10K 16-23 R8  M0.0     4,402 | day 148 | cash  395 /  1624 | year 1  2,567 | red 15.3% | fees 1,292 | no trade  37% | +8.4% ['year 1']
+Audacity Ability One 10K 24-26 R8  M0.0     5,374 | day 128 | cash  316 /  1027 | year 1  3,422 | red 10.5% | fees 1,115 | no trade  40% | +9.7% not worse
+Audacity Ability One 10K 16-23 R16 M1.0     4,646 | day 148 | cash  395 /  1624 | year 1  2,543 | red 15.2% | fees 1,547 | no trade  28% | +14.4% ['year 1']
+Audacity Ability One 10K 24-26 R16 M1.0     5,907 | day 128 | cash  316 /  1027 | year 1  3,233 | red 10.2% | fees 1,433 | no trade  29% | +20.6% ['year 1']
+Audacity Ability One 10K 16-23 R16 M0.5     4,365 | day 148 | cash  395 /  1624 | year 1  2,524 | red 15.5% | fees 1,401 | no trade  23% | +7.5% ['year 1', 'red']
+Audacity Ability One 10K 24-26 R16 M0.5     5,509 | day 128 | cash  316 /  1027 | year 1  3,252 | red 10.2% | fees 1,269 | no trade  22% | +12.4% ['year 1']
+Audacity Ability One 10K 16-23 R16 M0.0     4,368 | day 148 | cash  395 /  1624 | year 1  2,576 | red 15.0% | fees 1,286 | no trade  37% | +7.5% not worse
+Audacity Ability One 10K 24-26 R16 M0.0     5,346 | day 128 | cash  316 /  1027 | year 1  3,286 | red 10.2% | fees 1,107 | no trade  41% | +9.1% ['year 1']
+PICK2|Audacity Ability One 10K|none
+FundingPips 10K          16-23 base         6,711 | day  56 | cash  145 /   583 | year 1  4,531 | red  2.2% | fees 1,353 | no trade  27%
+FundingPips 10K          24-26 base         7,114 | day  51 | cash  145 /   370 | year 1  4,878 | red  0.2% | fees 1,159 | no trade  31%
+FundingPips 10K          16-23 R4  M0.5     6,238 | day  56 | cash  145 /   583 | year 1  4,143 | red  2.2% | fees 1,212 | no trade  22% | -7.1% ['year 1']
+FundingPips 10K          24-26 R4  M0.5     6,713 | day  51 | cash  145 /   370 | year 1  4,665 | red  0.3% | fees   997 | no trade  25% | -5.6% ['year 1']
+FundingPips 10K          16-23 R4  M0.0     5,842 | day  56 | cash  145 /   583 | year 1  3,868 | red  2.0% | fees 1,018 | no trade  41% | -13.0% ['year 1']
+FundingPips 10K          24-26 R4  M0.0     6,359 | day  51 | cash  145 /   370 | year 1  4,434 | red  0.3% | fees   780 | no trade  47% | -10.6% ['year 1']
+FundingPips 10K          16-23 R8  M1.0     6,770 | day  56 | cash  145 /   583 | year 1  4,528 | red  2.3% | fees 1,371 | no trade  28% | +0.9% not worse
+FundingPips 10K          24-26 R8  M1.0     7,218 | day  51 | cash  145 /   370 | year 1  5,034 | red  0.2% | fees 1,186 | no trade  31% | +1.5% not worse
+FundingPips 10K          16-23 R8  M0.5     6,229 | day  56 | cash  145 /   583 | year 1  4,116 | red  2.3% | fees 1,226 | no trade  22% | -7.2% ['year 1']
+FundingPips 10K          24-26 R8  M0.5     6,805 | day  51 | cash  145 /   370 | year 1  4,801 | red  0.2% | fees 1,015 | no trade  26% | -4.3% not worse
+FundingPips 10K          16-23 R8  M0.0     5,888 | day  56 | cash  145 /   583 | year 1  4,000 | red  2.3% | fees 1,033 | no trade  42% | -12.3% ['year 1']
+FundingPips 10K          24-26 R8  M0.0     6,532 | day  51 | cash  145 /   370 | year 1  4,677 | red  0.2% | fees   808 | no trade  47% | -8.2% ['year 1']
+FundingPips 10K          16-23 R16 M1.0     6,710 | day  56 | cash  145 /   583 | year 1  4,336 | red  2.3% | fees 1,360 | no trade  29% | -0.0% ['year 1']
+FundingPips 10K          24-26 R16 M1.0     7,263 | day  51 | cash  145 /   370 | year 1  4,889 | red  0.2% | fees 1,186 | no trade  32% | +2.1% not worse
+FundingPips 10K          16-23 R16 M0.5     6,235 | day  56 | cash  145 /   583 | year 1  4,099 | red  2.3% | fees 1,224 | no trade  24% | -7.1% ['year 1']
+FundingPips 10K          24-26 R16 M0.5     6,853 | day  51 | cash  145 /   370 | year 1  4,786 | red  0.2% | fees 1,028 | no trade  27% | -3.7% not worse
+FundingPips 10K          16-23 R16 M0.0     5,925 | day  56 | cash  145 /   583 | year 1  4,043 | red  2.3% | fees 1,043 | no trade  42% | -11.7% ['year 1']
+FundingPips 10K          24-26 R16 M0.0     6,554 | day  51 | cash  145 /   370 | year 1  4,599 | red  0.2% | fees   830 | no trade  47% | -7.9% ['year 1']
+PICK2|FundingPips 10K|none

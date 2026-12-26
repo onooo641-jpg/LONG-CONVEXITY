@@ -1124,3 +1124,4 @@ Raw output for every command above is in `docs/jx_runs/`.
 | CFDXFER $10K accounts with $10 + 2% off every payout | FundingPips 5,175 / 5,610; others in the file; -2% to -4% | `XFER=10,.02 uv run python -u -m scripts.cfdxfer_20261226 [fp]` | docs/jx_runs/cfdxfer_20261226.txt |
 | CFDRELAY FundingPips $10K + spare, slow | 6,863 / 7,058 vs 5,331 / 5,753; own cash 145, day 57 / 51 unchanged | `uv run python -u -m scripts.cfdrelay_20261226 s2 FundingPips` (x2 identical) | docs/jx_runs/cfdrelay_s2_20261226.txt |
 | CFDRELAY payouts a year, gaps, transfer costs | 8.1 / 9.1 to 11.3 / 12.5 | `[XFER=10,.02] ... cfdrelay_20261226 extra` | docs/jx_runs/cfdrelay_extra_20261226.txt |
+| CFDRELAY2 WSFunded $10K + spare (R 8) | 2,998 / 3,158 vs 2,580 / 2,747 slow; quick +12.8 / +10.6% | `uv run python -u -m scripts.cfdrelay_20261226 t2 WSFunded` (x2 identical) | docs/jx_runs/cfdrelay2_s2_20261226.txt |

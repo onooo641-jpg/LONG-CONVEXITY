@@ -53,7 +53,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 | Taking small wins to collect "profitable days" faster at FXIFY and Blueberry (23 Dec) | Fail | It cuts the big winners that make the money. |
 | Filling firms up with copies of the same account (23 Dec) | Not used | Triples profit only if firms never stop paying; earns less if each firm stops at $25-50K. |
 | FundingPips 1-Step Labs (CFDLABS) | Fail | A 1% daily loss limit that counts open losses doesn't fit a strategy that loses about 80% of its trades. |
-| **A spare $10K challenge for evenings the main account sits out** (26 Dec) | Passed only at FundingPips | Finotive (+16% to +18%) and WSFunded (+11% to +17%) just missed: slightly more losing first years, and a bit more own cash at Finotive. Blueberry Prime, FTMO, Audacity, BrightFunded, CMC, FXIFY: a weaker first year, more own cash or more losing first years. Blueberry Flex earns less. AIFO allows one account only |
+| **A spare $10K challenge for evenings the main account sits out**, other firms, two tries (26 Dec) | Only FundingPips usable | WSFunded passed the numbers but its coordination rule is in the way. Finotive missed by $8 of own cash. The others: weaker first year, more losing first years or no gain. Letting the spare skip messy mornings or trade them smaller did not help: it earned less |
 | **Paid upgrades from the first day** (26 Dec) | Need more cash | BrightFunded +17% to +31%, AIFO +5% to +12%, but every failed try costs 30% to 55% more. CMC and Blueberry Prime gain nothing |
 
 ## Prop firms that are out

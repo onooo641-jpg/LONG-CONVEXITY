@@ -38,6 +38,22 @@ Your funded account makes no trade on about half of all evenings: a payout is be
 - **The catch:** you hold two accounts and buy about five more a year (13 / 12 instead of 8 / 7). FundingPips bans "churning and burning accounts" without giving a number, so this comes a bit closer to that line.
 - **Not in the bot yet.** The two bots must tell each other who trades. It is your choice, and there is time until the first payout.
 
+**The same spare at your other $10K accounts (nine settings each, second try):**
+
+| $10K account | Profit with the spare | Why not |
+|---|---|---|
+| **FundingPips** | **+19% to +29%** | **Passed, and the rules allow it** |
+| WSFunded | +11% to +16% | Passed the numbers, but WSFunded bans accounts that "coordinate their trading activity" once one is funded. Don't use it unless they say it's fine |
+| Finotive | +15% to +16% | Missed in one of four checks: typical own cash $277 to $285 |
+| Audacity | +18% / +25% | First year about 3% lower in 2016-23, slightly more losing first years |
+| FXIFY | +15% / +22% | About 1 more losing first year in 100 |
+| Blueberry Prime | +9% / +8% | First year 9% lower in 2024-26 |
+| FTMO | +8% / +8% | First year 4% lower in 2024-26, and FTMO warns against rolling accounts |
+| BrightFunded | +6% / +6% | First year 6% to 10% lower, a bit more own cash |
+| CMC | 0% / +10% | Nothing gained in 2016-23 |
+| Blueberry Flex | -5% / -3% | Earns less |
+| AIFO | not tested | One account only |
+
 ### Before that: three waiting days cut out, for free
 On the same random histories: **+3% / +7% profit, 1 to 4 days faster, typical own cash $154 to $145.**
 - **The evening your funded account opens (and after every payout, when trading is switched on again):** let the bot run that same evening. If it opens too late for the bot, make one 0.01-lot US100 trade by hand and close it after 5 minutes, not near big news. The 14 days start at the first trade.

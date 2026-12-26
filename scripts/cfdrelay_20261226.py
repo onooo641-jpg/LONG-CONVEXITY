@@ -221,9 +221,10 @@ if __name__ == "__main__":
                             fail += [f"{t} {q} {e} profit"] if w[:, 0].mean() < o[:, 0].mean() else []
             print(f"RESULT {n} keep {kk}:", "PASS" if not fail else "FAIL: " + "; ".join(fail), flush=True)
     if mode == "extra":                                                     # what it looks like, and stresses that cannot change the verdict
-        F, a = V[FP]
+        n, R_ = (FP, 4) if len(ARGS) < 2 else (next(x for x in V if x.startswith(ARGS[1])), int(ARGS[2]))
+        F, a = V[n]
         for q in N.POOLS:
-            for lab, keep, full in (("now", None, 0), ("relay", 4, 0), ("relay, late replacements at full price", 4, 1)):
+            for lab, keep, full in (("now", None, 0), ("relay", R_, 0), *((("relay, late replacements at full price", 4, 1),) if n == FP else ())):
                 out, gap, npay, two, buys = [], [], [], [], []
                 for s in (953, 954, 955):
                     for p in N.paths(q, s):
