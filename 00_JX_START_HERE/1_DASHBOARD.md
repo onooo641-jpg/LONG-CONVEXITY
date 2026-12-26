@@ -322,7 +322,7 @@ Some firms sell extras at checkout for a percentage of the fee. I tested every o
 
 ## Waiting on you
 1. **FundingPips free trial on your PC** from Monday 28 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01), and the bot's journal after 5 to 10 trades. Run `auto_pc/2_TEST_WAKE.bat` once.
-2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$620** ready in total.
+2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).
 3. **CMC (optional):** nothing to do now. The commission is found. The bot would first have to be rebuilt for its platform.
 
 Tell me "paid $77" or "payout $250" each time. I keep the count and tell you which file is next.
