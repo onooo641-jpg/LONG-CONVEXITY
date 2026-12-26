@@ -1,0 +1,22 @@
+edge 66: average per trade in stops +0.029, slip of the common stop 1.74 points
+  add 0.5 at +1, stop 0      added on 51% of days, 76% of those stopped | difference 2015 -0.342 | 2016-19 -0.435  2020-23 -0.186 | F out  C out
+  add 1 at +1, stop 0        added on 51% of days, 76% of those stopped | difference 2015 -0.529 | 2016-19 -0.584  2020-23 -0.232 | F out  C out
+  add 0.5 at +2, stop 0      added on 35% of days, 61% of those stopped | difference 2015 -0.255 | 2016-19 -0.118  2020-23 +0.035 | F out  C out
+  add 0.5 at +2, stop 1      added on 35% of days, 79% of those stopped | difference 2015 -0.178 | 2016-19 -0.207  2020-23 -0.017 | F out  C out
+  add 1 at +2, stop 0        added on 35% of days, 61% of those stopped | difference 2015 -0.409 | 2016-19 -0.173  2020-23 +0.056 | F out  C out
+  add 1 at +2, stop 1        added on 35% of days, 79% of those stopped | difference 2015 -0.306 | 2016-19 -0.292  2020-23 -0.013 | F out  C out
+  add 0.5 at +3, stop 0      added on 27% of days, 44% of those stopped | difference 2015 -0.201 | 2016-19 -0.065  2020-23 +0.068 | F out  C stays
+  add 0.5 at +3, stop 2      added on 27% of days, 78% of those stopped | difference 2015 -0.140 | 2016-19 -0.256  2020-23 -0.041 | F out  C out
+  add 1 at +3, stop 0        added on 27% of days, 44% of those stopped | difference 2015 -0.303 | 2016-19 -0.087  2020-23 +0.090 | F out  C stays
+  add 1 at +3, stop 2        added on 27% of days, 78% of those stopped | difference 2015 -0.223 | 2016-19 -0.341  2020-23 -0.056 | F out  C out
+edge full: average per trade in stops +0.070, slip of the common stop 1.74 points
+  add 0.5 at +1, stop 0      added on 51% of days, 76% of those stopped | difference 2015 -0.342 | 2016-19 -0.446  2020-23 -0.192 | F out  C out
+  add 1 at +1, stop 0        added on 51% of days, 76% of those stopped | difference 2015 -0.529 | 2016-19 -0.586  2020-23 -0.227 | F out  C out
+  add 0.5 at +2, stop 0      added on 35% of days, 61% of those stopped | difference 2015 -0.255 | 2016-19 -0.110  2020-23 +0.046 | F out  C out
+  add 0.5 at +2, stop 1      added on 35% of days, 79% of those stopped | difference 2015 -0.178 | 2016-19 -0.221  2020-23 -0.026 | F out  C out
+  add 1 at +2, stop 0        added on 35% of days, 61% of those stopped | difference 2015 -0.409 | 2016-19 -0.149  2020-23 +0.084 | F out  C out
+  add 1 at +2, stop 1        added on 35% of days, 79% of those stopped | difference 2015 -0.306 | 2016-19 -0.296  2020-23 -0.012 | F out  C out
+  add 0.5 at +3, stop 0      added on 27% of days, 44% of those stopped | difference 2015 -0.201 | 2016-19 -0.051  2020-23 +0.085 | F out  C stays
+  add 0.5 at +3, stop 2      added on 27% of days, 78% of those stopped | difference 2015 -0.140 | 2016-19 -0.276  2020-23 -0.054 | F out  C out
+  add 1 at +3, stop 0        added on 27% of days, 44% of those stopped | difference 2015 -0.303 | 2016-19 -0.055  2020-23 +0.125 | F out  C stays
+  add 1 at +3, stop 2        added on 27% of days, 78% of those stopped | difference 2015 -0.223 | 2016-19 -0.355  2020-23 -0.060 | F out  C out

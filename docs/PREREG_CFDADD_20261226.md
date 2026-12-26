@@ -14,3 +14,9 @@ x 1, 2, 3; s 0.5, 1; stop 0 or x-1 (the same at x = 1): 10 arms, each in the cha
 - **Stage 2 (seeds 433-438), both markets, slow and quick:** `worse()` empty in all four, profit +3% or 3 days sooner in every cell, profit not lower at the full and the bad edge. If C and F both pass at a firm, the pair is tested once on seeds 439-442, same bar.
 - After a pass, before adoption: real ticks for the add's fill, firm rules on adding to a position, bot code and MT5 replay.
 Command: `COSTLIM=1 uv run python -u -m scripts.cfdadd_20261226 s0 | check | s1 | s2`
+
+## Correction after stage 0, before any account run
+Stage 0 charged slips in fixed points (1 + 1.74), which is 0.34 of a stop in 2016-19 (stop 8 points) and 0.08 in 2024-26 (stop 35). The bot's own tables charge its stops about 9% of the stop in every period. Now the common stop and the add (also a stop order) both slip by the table's own share of the stop. In 2024-26 that is about 3 points each, so harsher there than registered, milder in 2016-19. First output kept in `cfdadd_s0_20261226.txt`. Bars and arms unchanged.
+
+## Stage 0 result (`cfdadd_s0b_20261226.txt`)
+F: no arm above 0 in both halves at the 57% edge: out. C: +2 and +3 stops, both sizes, stop at the first entry go to stage 1.

@@ -56,7 +56,7 @@ def setup():
     for e, T in p["t"].items():
         pts, mfe = np.array(T["pts"]), np.array(T["mfe"])
         lose = pts < 0
-        slip = max(1., float(np.mean(-pts[lose & (pts < -.9 * S)] - S[lose & (pts < -.9 * S)])))
+        slip = float(np.mean(-pts[lose & (pts < -.9 * S)] / S[lose & (pts < -.9 * S)] - 1))      # share of the stop
         win = np.where(raw.pts.to_numpy(float) > 0, pts / np.where(raw.pts > 0, raw.pts, 1.), 1.)
         p["add"][e] = (np.clip(win, 0, 1), mfe / np.maximum(raw.mfe.to_numpy(float), 1e-9), slip)
 
@@ -77,9 +77,9 @@ def grow(i, edge, q, room, ph, net, mae, mfe, cost, step=0.):
     win, top, slip = p["add"][edge]
     px, leave, before, best, worst = w
     T = p["t"][edge]
-    extra = m * (p["FRAC"] * T["px"][i] + 1.)                                           # the add's spread and one point worse fill
+    extra = m * (p["FRAC"] * T["px"][i] + slip * T["S"][i])                               # the add's spread and its own slip
     if leave is not None:
-        end = leave - slip
+        end = leave - slip * T["S"][i]
         net = q * end + m * (end - px) - cost - extra
     else:
         end = T["pts"][i]                                                               # target or 15:55, haircut included
@@ -120,6 +120,7 @@ def many(jobs):
 
 
 show = lambda o: f"{o[:, 0].mean():6,.0f} | day {N.med(o[:, 2]):3.0f} | cash {N.med(o[:, 3]):4.0f} / {N.med(o[:, 3], .95):5.0f} | year 1 {np.median(o[:, 4]):6,.0f} | red {np.mean(o[:, 4] < 0):5.1%}"
+C_ARMS, F_ARMS = [(2, .5, 0), (2, 1., 0), (3, .5, 0), (3, 1., 0)], []                             # what stage 0 left (cfdadd_s0b)
 name = lambda k: "-" if k is None else f"add {k[1]:g} at +{k[0]}, stop {k[2]}"
 
 if __name__ == "__main__":
@@ -131,7 +132,7 @@ if __name__ == "__main__":
             T = N._P["t"][e]
             S = np.array(T["S"])
             base = np.array(T["pts"]) - N._P["FRAC"] * np.array(T["px"])
-            print(f"edge {e}: average per trade in stops {np.mean((base / S)[(yr >= 2016) & (yr <= 2023)]):+.3f}, slip of the common stop {N._P['add'][e][2]:.2f} points")
+            print(f"edge {e}: average per trade in stops {np.mean((base / S)[(yr >= 2016) & (yr <= 2023)]):+.3f}, slip of the common stop {N._P['add'][e][2]:.1%} of the stop")
             for k in ARMS:
                 NOW.clear()
                 NOW[0] = k
@@ -146,3 +147,18 @@ if __name__ == "__main__":
         for n, (F, a) in V.items():
             bad = sum(not np.allclose(N.stats(C.World(p, F, a, "66", None).run()), N.stats(R.run_add(p, F, a) if F else N.run_add(p, a)), equal_nan=True) for q in N.POOLS for p in N.paths(q, 431, 30))
             print(n, "different", bad, "of 60", flush=True)
+    G = [(None, None)] + [(k, None) for k in ARMS if k in C_ARMS] + [(None, k) for k in ARMS if k in F_ARMS] if ARGS[0] in ("s1", "s2") else []
+    if ARGS[0] == "s1":
+        sel = [n for n in V if len(ARGS) < 2 or any(n.startswith(x) for x in ARGS[1].split(","))]
+        r = many([(n, 0, c, f, "66", "16-23", s) for n in sel for c, f in G for s in (431, 432)])
+        for n in sel:
+            al = lambda g: np.concatenate([r[n, 0, *g, "66", "16-23", s] for s in (431, 432)])
+            o, ok = al((None, None)), {}
+            print(f"{n:24s} now                          {show(o)}")
+            for g in G[1:]:
+                w = al(g)
+                bad, up, d = X.worse(o, w), w[:, 0].mean() / o[:, 0].mean() - 1, N.med(o[:, 2]) - N.med(w[:, 2])
+                print(f"{n:24s} {'C' if g[0] else 'F'} {name(g[0] or g[1]):26s} {show(w)} | {up:+.1%}, {d:+.0f} days sooner {bad or 'not worse'}")
+                if not bad and (up >= .03 or d >= 3):
+                    ok.setdefault("C" if g[0] else "F", {})[g] = up
+            print(f"PICK {n}: {({k: name((max(v, key=v.get))[0] or (max(v, key=v.get))[1]) for k, v in ok.items()}) or 'none'}", flush=True)
