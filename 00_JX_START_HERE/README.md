@@ -14,7 +14,9 @@ simulations, raw data and logs. You never need to open it.
 | 6 | [Daily log](6_DAILY_LOG.md) | What we did each day, what worked and what failed |
 | 7 | [Older results](7_OLDER_RESULTS.md) | The old long dashboard. Its figures are out of date |
 
-**Bot files to download.** They stay in `mt5/` because the GitHub jobs build and test them from there:
+**For your PC, one download:** [`OpeningDriveBot.zip`](OpeningDriveBot.zip). Unpack it and double-click START.bat ([steps](2_BOT_SETUP.md)).
+
+**The same files one by one (not needed with the ZIP).** They stay in `mt5/` because the GitHub jobs build and test them from there:
 - [`OpeningDriveScaled.mq5`](../mt5/OpeningDriveScaled.mq5): the bot (v1.37).
 - [`early_close_2026_27.csv`](../mt5/early_close_2026_27.csv): US half-days. Put it in `MQL5\Files`.
 
