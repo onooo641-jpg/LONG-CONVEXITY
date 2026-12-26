@@ -1,4 +1,4 @@
-"""CFDTHREE part B: COSTLIM=1 uv run python -u -m scripts.cfdthreeb_20261226 fit FILE | s1 FILE | s2 FILE L,M ... | info slow|quick"""
+"""CFDTHREE part B: COSTLIM=1 uv run python -u -m scripts.cfdthreeb_20261226 fit FILE | s1 FILE | s2 FILE L,M ... | info slow|quick | even"""
 import itertools
 import multiprocessing as mp
 import pickle
@@ -29,6 +29,20 @@ def job(j):
     return j, np.array([N.stats(N.run_b(p, a, e)) for p in N.paths(q, sd)])
 
 
+def even(j):
+    k, z, q, y = j
+    a, out = C.ends(None, B.V, z), []
+    B.OPT[0], B.CAPX[0] = k or None, 40 / 3 if k else None
+    a = replace(a, first3=.024) if k else a
+    for p in N.paths(q, y):
+        ev, _, lo = N.run_b(p, a, "66")
+        x, d = np.array([v for _, v in ev]), np.array([(m - lo) // N.DAY for m, _ in ev])
+        c, w = np.cumsum(x), np.flatnonzero(x > 0)
+        e = np.flatnonzero(c > 0)
+        out.append((d[e[0]] if len(e) else np.inf, *(x[w[i]] if len(w) > i else np.nan for i in (0, 1)), d[w[1]] if len(w) > 1 else np.inf, *(x[d <= n].sum() for n in (30, 60, 90, 120, 180, 365))))
+    return j, np.array(out)
+
+
 def many(jobs):
     with mp.get_context("fork").Pool(4) as p:
         return dict(p.imap_unordered(job, jobs, chunksize=1))
@@ -47,6 +61,15 @@ CASH = {"own cash", "bad-case cash", "mean cash"}
 if __name__ == "__main__":
     C.R.load()
     B.V, POL = C.arms()[C.FP][1], {}
+    if ARGS[0] == "even":                                                   # day the payouts received first cover all fees paid, and money in hand by day
+        N.__dict__["act"] = fixed
+        with mp.get_context("fork").Pool(4) as p:
+            r = dict(p.imap_unordered(even, [(k, z, q, y) for k in (0, 1) for z in (0, 1) for q in N.POOLS for y in range(1531, 1535)]))
+        for z, q, k in itertools.product((0, 1), N.POOLS, (0, 1)):
+            x = np.concatenate([r[(k, z, q, y)] for y in range(1531, 1535)])
+            print(q, ("slow", "quick")[z], ("plan ", "fixed")[k], f"fees covered: typical day {N.med(x[:, 0]):3.0f}, 1 in 10 {N.med(x[:, 0], .9):3.0f} | first payout ${np.nanmedian(x[:, 1]):.0f}, second ${np.nanmedian(x[:, 2]):.0f} on day {N.med(x[:, 3]):.0f} | money after fees, average: "
+                  + ", ".join(f"day {d} ${v:,.0f}" for d, v in zip((30, 60, 90, 120, 180, 365), x[:, 4:].mean(0))) + f" | losing after a year {np.mean(x[:, 9] < 0):.1%}")
+        sys.exit()
     if ARGS[0] == "info":                                                   # info slow|quick
         N.__dict__["act"], POL = fixed, {"fixed": 1}
         z, SS = ("slow", "quick").index(ARGS[1]), range(1531, 1535)

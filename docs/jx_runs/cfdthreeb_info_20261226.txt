@@ -1,0 +1,24 @@
+16-23 slow 66   plan   5,255 | day  56 mean  69.5 | cash  149 /  656 | year 1  3,925 | red  1.8% | first  444 | request day mean   63 30:12% 40:32% 50:44% 60:56% 90:76% 
+                 fixed  5,345 | day  43 mean  55.1 | cash  209 /  720 | year 1  3,979 | red  4.1% | first   68 | request day mean   48 30:19% 40:46% 50:61% 60:73% 90:87% | +1.7% -14.5 days ['own cash', 'bad-case cash', 'mean cash', 'red']
+16-23 slow full plan   5,846 | day  52 mean  66.0 | cash  149 /  587 | year 1  4,409 | red  1.5% | first  480 | request day mean   59 30:12% 40:35% 50:48% 60:60% 90:79% 
+                 fixed  5,943 | day  42 mean  52.3 | cash  209 /  681 | year 1  4,576 | red  2.9% | first   68 | request day mean   45 30:20% 40:47% 50:62% 60:75% 90:90% | +1.7% -13.7 days ['own cash', 'bad-case cash', 'mean cash', 'red']
+16-23 slow bad  plan   5,041 | day  56 mean  71.0 | cash  222 /  869 | year 1  3,680 | red  4.5% | first  444 | request day mean   64 30:12% 40:32% 50:44% 60:56% 90:74% 
+                 fixed  5,103 | day  43 mean  54.4 | cash  217 /  914 | year 1  3,793 | red  5.5% | first   68 | request day mean   47 30:19% 40:46% 50:60% 60:73% 90:88% | +1.2% -16.6 days ['bad-case cash', 'mean cash', 'red']
+24-26 slow 66   plan   5,736 | day  52 mean  64.1 | cash  145 /  511 | year 1  4,493 | red  0.6% | first  515 | request day mean   57 30:9% 40:30% 50:48% 60:60% 90:81% 
+                 fixed  5,875 | day  42 mean  50.8 | cash  209 /  539 | year 1  4,668 | red  0.5% | first   68 | request day mean   44 30:20% 40:45% 50:66% 60:76% 90:92% | +2.4% -13.3 days ['own cash', 'bad-case cash', 'mean cash']
+24-26 slow full plan   6,781 | day  49 mean  60.3 | cash  145 /  438 | year 1  5,381 | red  0.4% | first  470 | request day mean   53 30:12% 40:32% 50:52% 60:65% 90:84% 
+                 fixed  7,016 | day  39 mean  47.8 | cash  188 /  511 | year 1  5,744 | red  0.2% | first   68 | request day mean   41 30:23% 40:50% 50:68% 60:80% 90:94% | +3.5% -12.5 days ['own cash', 'bad-case cash', 'mean cash']
+24-26 slow bad  plan   5,563 | day  50 mean  63.7 | cash  222 /  656 | year 1  4,367 | red  0.5% | first  468 | request day mean   57 30:10% 40:32% 50:51% 60:64% 90:82% 
+                 fixed  5,693 | day  42 mean  51.7 | cash  209 /  632 | year 1  4,588 | red  0.9% | first   68 | request day mean   45 30:20% 40:44% 50:65% 60:75% 90:90% | +2.3% -12.0 days ['mean cash']
+16-23 quick 66   plan   5,811 | day  46 mean  60.0 | cash  149 /  615 | year 1  4,411 | red  1.8% | first  439 | request day mean   57 30:28% 40:41% 50:53% 60:64% 90:82% 
+                 fixed  5,911 | day  36 mean  46.9 | cash  209 /  726 | year 1  4,702 | red  2.8% | first   68 | request day mean   44 30:38% 40:56% 50:69% 60:78% 90:92% | +1.7% -13.1 days ['own cash', 'bad-case cash', 'mean cash', 'red']
+16-23 quick full plan   6,467 | day  45 mean  57.0 | cash  149 /  579 | year 1  5,128 | red  1.2% | first  467 | request day mean   54 30:30% 40:46% 50:57% 60:68% 90:84% 
+                 fixed  6,570 | day  36 mean  45.2 | cash  209 /  685 | year 1  5,412 | red  1.8% | first   68 | request day mean   42 30:40% 40:59% 50:72% 60:80% 90:92% | +1.6% -11.8 days ['own cash', 'bad-case cash', 'mean cash']
+16-23 quick bad  plan   5,626 | day  46 mean  60.6 | cash  222 /  805 | year 1  4,338 | red  3.1% | first  428 | request day mean   58 30:28% 40:42% 50:54% 60:65% 90:81% 
+                 fixed  5,726 | day  36 mean  47.3 | cash  216 /  865 | year 1  4,607 | red  4.2% | first   68 | request day mean   44 30:38% 40:55% 50:69% 60:77% 90:91% | +1.8% -13.3 days ['bad-case cash', 'mean cash', 'red']
+24-26 quick 66   plan   6,110 | day  46 mean  57.7 | cash  145 /  471 | year 1  4,957 | red  0.2% | first  412 | request day mean   55 30:24% 40:42% 50:55% 60:66% 90:84% 
+                 fixed  6,258 | day  35 mean  43.5 | cash  209 /  556 | year 1  5,259 | red  0.5% | first   68 | request day mean   40 30:46% 40:61% 50:74% 60:81% 90:93% | +2.4% -14.2 days ['own cash', 'bad-case cash', 'mean cash']
+24-26 quick full plan   7,368 | day  43 mean  53.7 | cash  145 /  438 | year 1  6,188 | red  0.0% | first  452 | request day mean   51 30:28% 40:46% 50:60% 60:72% 90:88% 
+                 fixed  7,593 | day  31 mean  39.0 | cash  188 /  507 | year 1  6,422 | red  0.4% | first   68 | request day mean   36 30:48% 40:67% 50:79% 60:87% 90:97% | +3.0% -14.7 days ['own cash', 'bad-case cash', 'mean cash']
+24-26 quick bad  plan   5,958 | day  44 mean  56.6 | cash  169 /  583 | year 1  4,805 | red  0.4% | first  413 | request day mean   54 30:26% 40:44% 50:57% 60:69% 90:84% 
+                 fixed  6,107 | day  36 mean  44.4 | cash  209 /  666 | year 1  5,099 | red  0.8% | first   68 | request day mean   41 30:45% 40:60% 50:72% 60:80% 90:92% | +2.5% -12.2 days ['own cash', 'bad-case cash', 'mean cash']

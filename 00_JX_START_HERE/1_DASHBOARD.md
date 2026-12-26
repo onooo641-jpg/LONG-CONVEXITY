@@ -71,6 +71,20 @@ I don't suggest these. Replacing live accounts could also look like "churning ac
 
 The faster rules take a tiny payout early. None kept the plan's profit. About 27 of the days are FundingPips' own steps when it is slow: opening the account (6), the 14-day wait, and paying out (7).
 
+**A faster version you could choose (26 Dec, not adopted):** buy the $111 account (3% daily limit) until the first payout, 2.4% challenge trades, then small 0.8% funded trades that stop as soon as the 1% needed for a payout is there. 800 fresh histories per market; ranges run from FundingPips quick to FundingPips at its slowest, 2016-23 and 2024-26.
+
+| | Your plan ($77) | Faster version ($111) |
+|---|---|---|
+| First payout, typical day | 46-56 | **35-43** |
+| First payout amount | $412-515 | **$68** |
+| Payouts have covered all fees, typical day | **50-58** | 65-85 |
+| Own cash, typical | $145-149 | $209 |
+| Own cash, 1 in 20 | $471-656 | $539-726 |
+| Profit a year | $5,255-6,110 | $5,345-6,258 |
+| First years that lose | 0.2%-1.8% | 0.5%-4.1% |
+
+It did not pass my test (more own cash, more losing first years). The first money comes 10 to 13 days sooner (typical), but your fees are covered 15 to 27 days later.
+
 **Accounts with no challenge (26 Dec):** Finotive ($500) and Blueberry ($400) allow bots, but a big win alone can't be paid out (Finotive) or five winning days are needed (Blueberry). The fast versions pay around day 22-36 but lose money on average. The best version earns $983 to $1,791 a year and typically needs $2,000 to $2,836 of your own cash.
 
 **Tested and not used:** letting a winning challenge trade run on to the pass level (2 days sooner, but more losing first years), and challenge trades of 1.75% or 1.8% (1 to 7 days sooner, but more cash needed and slightly less profit).

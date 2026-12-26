@@ -9,6 +9,8 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 **FundingPips $10K, the best possible size and target for every balance and day (26 Dec):** 15 calculated rules. At best the first payout comes 8 to 9 days sooner (typical), but it is about $94 instead of $434, and profit falls 3% to 5%. This is the limit for the bot's trade on this account.
 
+**The $111 FundingPips $10K (3% daily limit) for a faster first payout (26 Dec):** 32 fixed versions: none sooner, but 4% to 7% more profit with about $60 more own cash. 12 calculated versions and one simple one: 10 to 18 days sooner, but a first payout of $68 to $99, more own cash, and fees covered later.
+
 **Accounts with no challenge (26 Dec):** Finotive Instant and Blueberry Instant Elite, 180 settings. The fast ones pay around day 22 to 36 but lose money; the best earns $983 / $1,791 a year and typically needs $2,000 to $2,836 of own cash. The other firms' instant accounts ban bots or limit one day to 15-20% of the profit.
 
 **Picking the mornings (25 Dec):** 14 rules were tried. Trading only when the S&P, Dow or Russell agree, when the overnight or pre-market move agrees, or when volume is high makes the account slower and mostly poorer. Waiting until a messy morning turns clean earns about nothing. Only "skip messy mornings on the funded account" worked, and that is now in the bot. At firms where it made the first payout slower, the bot starts it only after the first payout.

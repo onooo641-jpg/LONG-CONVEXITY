@@ -2888,3 +2888,6 @@ Jx (26 Dec): no buying before the trial is finished. The trial is back to 5-10 t
 
 ## 2026-12-26 CFDBEST
 Lower limit for the first payout: docs/PREREG_CFDBEST_20261226.md (FAIL stage 1).
+
+## 2026-12-26 CFDTHREE
+The $111 account for a faster first payout: docs/PREREG_CFDTHREE_20261226.md (FAIL; one version kept as a choice for Jx).
