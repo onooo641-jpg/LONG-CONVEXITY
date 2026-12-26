@@ -1,0 +1,94 @@
+CMC Direct 10K today                2,561/yr, day  39 (slow 106), own cash  596 / 2,376, mean   865, year 1  2,151, red 16.4%, fees/yr 2,586
+  none: best without any drawback
+  none: best where only own cash is higher
+  top of all:
+                                    2,632/yr, day  39 (slow 106), own cash  817 / 3,001, mean 1,109, year 1  2,182, red 19.4%, fees/yr 3,103 | +2.8%
+      {"up": ["split"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash', 'red']
+                                    2,372/yr, day  37 (slow 102), own cash 1,006 / 3,784, mean 1,380, year 1  1,947, red 23.8%, fees/yr 3,599 | -7.4%
+      {"up": ["split", "days"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+                                    2,296/yr, day  37 (slow 102), own cash  857 / 3,066, mean 1,109, year 1  1,931, red 21.2%, fees/yr 3,066 | -10.4%
+      {"up": ["days"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+AIFO 2-Step 10K today               4,244/yr, day  73 (slow 177), own cash  237 /   711, mean   270, year 1  3,091, red  5.2%, fees/yr   745
+  none: best without any drawback
+GO|AIFO 2-Step 10K|{"up": ["fast", "split"], "m": null, "z": null}
+  best where only own cash i        4,737/yr, day  73 (slow 177), own cash  308 /   924, mean   354, year 1  3,541, red  5.6%, fees/yr 1,032 | +11.6%
+      {"up": ["fast", "split"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash']
+  best where only own cash i        4,737/yr, day  73 (slow 177), own cash  308 /   924, mean   354, year 1  3,541, red  5.6%, fees/yr 1,032 | +11.6%
+      {"up": ["fast", "split"], "m": null, "z": 0.05} ['own cash', 'bad-case cash', 'mean cash']
+  best where only own cash i        4,737/yr, day  73 (slow 177), own cash  308 /   924, mean   354, year 1  3,541, red  5.6%, fees/yr 1,032 | +11.6%
+      {"up": ["fast", "split"], "m": null, "z": 0.08} ['own cash', 'bad-case cash', 'mean cash']
+  best where only own cash i        4,737/yr, day  73 (slow 177), own cash  308 /   924, mean   354, year 1  3,541, red  5.6%, fees/yr 1,032 | +11.6%
+      {"up": ["fast", "split"], "m": null, "z": 9.0} ['own cash', 'bad-case cash', 'mean cash']
+  top of all:
+                                    4,786/yr, day  77 (slow 185), own cash  308 /   924, mean   356, year 1  3,583, red  5.4%, fees/yr 1,030 | +12.8%
+      {"up": ["fast", "split"], "m": 0.02, "z": null} ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash']
+                                    4,786/yr, day  77 (slow 185), own cash  308 /   924, mean   356, year 1  3,583, red  5.4%, fees/yr 1,030 | +12.8%
+      {"up": ["fast", "split"], "m": 0.02, "z": 0.05} ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash']
+                                    4,786/yr, day  77 (slow 185), own cash  308 /   924, mean   356, year 1  3,583, red  5.4%, fees/yr 1,030 | +12.8%
+      {"up": ["fast", "split"], "m": 0.02, "z": 0.08} ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash']
+Blueberry Prime 10K today           3,642/yr, day  94 (slow 200), own cash  356 / 1,344, mean   499, year 1  2,576, red 10.8%, fees/yr   903
+  none: best without any drawback
+  none: best where only own cash is higher
+  top of all:
+                                    3,489/yr, day  98 (slow 210), own cash  468 / 1,613, mean   617, year 1  2,370, red 12.9%, fees/yr 1,095 | -4.2%
+      {"up": ["week"], "m": 0.02, "z": null} ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+                                    3,489/yr, day  98 (slow 210), own cash  468 / 1,613, mean   617, year 1  2,370, red 12.9%, fees/yr 1,095 | -4.2%
+      {"up": ["week"], "m": 0.02, "z": 9.0} ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+                                    3,486/yr, day 109 (slow 245), own cash  538 / 1,613, mean   638, year 1  2,414, red 14.5%, fees/yr 1,087 | -4.3%
+      {"up": ["week"], "m": 0.05, "z": null} ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+Audacity Ability One 10K today      4,190/yr, day 141 (slow 344), own cash  395 / 1,580, mean   571, year 1  2,496, red 15.8%, fees/yr 1,187
+  none: best without any drawback
+GO|Audacity Ability One 10K|{"m": 0.1, "z": 9.0}
+  best where only own cash i        4,431/yr, day 134 (slow 340), own cash  395 / 1,659, mean   562, year 1  2,791, red 15.5%, fees/yr 1,270 | +5.8%
+      {"m": 0.1, "z": 9.0} ['bad-case cash']
+  best where only own cash i        4,431/yr, day 134 (slow 340), own cash  395 / 1,659, mean   562, year 1  2,791, red 15.5%, fees/yr 1,270 | +5.7%
+      {"m": 0.02, "z": 9.0} ['bad-case cash']
+  best where only own cash i        4,431/yr, day 134 (slow 340), own cash  395 / 1,659, mean   562, year 1  2,791, red 15.5%, fees/yr 1,270 | +5.7%
+      {"m": 0.05, "z": 9.0} ['bad-case cash']
+  top of all:
+                                    4,431/yr, day 134 (slow 340), own cash  395 / 1,659, mean   562, year 1  2,791, red 15.5%, fees/yr 1,270 | +5.8%
+      {"m": 0.1, "z": 9.0} ['bad-case cash']
+                                    4,431/yr, day 134 (slow 340), own cash  395 / 1,659, mean   562, year 1  2,791, red 15.5%, fees/yr 1,270 | +5.7%
+      {"m": 0.02, "z": 9.0} ['bad-case cash']
+                                    4,431/yr, day 134 (slow 340), own cash  395 / 1,659, mean   562, year 1  2,791, red 15.5%, fees/yr 1,270 | +5.7%
+      {"m": 0.05, "z": 9.0} ['bad-case cash']
+Finotive 1-Phase 10K today          4,027/yr, day  45 (slow 116), own cash  330 / 1,264, mean   452, year 1  3,563, red  6.2%, fees/yr 1,738
+GO|Finotive 1-Phase 10K|{"lc": 16.0, "lf": 20.0, "c": 0.8, "g": 1.0}
+  best without any drawback         4,295/yr, day  44 (slow 109), own cash  330 / 1,215, mean   451, year 1  3,659, red  4.8%, fees/yr 1,899 | +6.6%
+      {"lc": 16.0, "lf": 20.0, "c": 0.8, "g": 1.0} []
+  best without any drawback         4,277/yr, day  44 (slow 109), own cash  330 / 1,252, mean   446, year 1  3,712, red  4.9%, fees/yr 1,859 | +6.2%
+      {"lc": 16.0, "lf": 16.0, "c": 0.8, "g": 1.0} []
+GO|Finotive 1-Phase 10K|{"lc": 26.666666666666668, "lf": 20.0, "c": 1.15, "g": 1.0}
+  best where only own cash i        4,767/yr, day  37 (slow  95), own cash  330 / 1,260, mean   480, year 1  4,248, red  4.2%, fees/yr 2,178 | +18.4%
+      {"lc": 26.666666666666668, "lf": 20.0, "c": 1.15, "g": 1.0} ['mean cash']
+  best where only own cash i        4,745/yr, day  37 (slow  95), own cash  330 / 1,225, mean   475, year 1  4,233, red  4.1%, fees/yr 2,125 | +17.8%
+      {"lc": 26.666666666666668, "lf": 16.0, "c": 1.15, "g": 1.0} ['mean cash']
+  best where only own cash i        4,694/yr, day  39 (slow  99), own cash  330 / 1,225, mean   476, year 1  4,181, red  4.4%, fees/yr 2,110 | +16.6%
+      {"lc": 20.0, "lf": 20.0, "c": 1.15, "g": 1.0} ['mean cash']
+  best where only own cash i        4,692/yr, day  37 (slow  95), own cash  386 / 1,473, mean   539, year 1  4,142, red  6.6%, fees/yr 2,522 | +16.5%
+      {"lc": 26.666666666666668, "lf": 20.0, "c": 1.15, "g": 1.2} ['own cash', 'bad-case cash', 'mean cash']
+  top of all:
+                                    4,767/yr, day  37 (slow  95), own cash  330 / 1,260, mean   480, year 1  4,248, red  4.2%, fees/yr 2,178 | +18.4%
+      {"lc": 26.666666666666668, "lf": 20.0, "c": 1.15, "g": 1.0} ['mean cash']
+                                    4,745/yr, day  37 (slow  95), own cash  330 / 1,225, mean   475, year 1  4,233, red  4.1%, fees/yr 2,125 | +17.8%
+      {"lc": 26.666666666666668, "lf": 16.0, "c": 1.15, "g": 1.0} ['mean cash']
+                                    4,694/yr, day  39 (slow  99), own cash  330 / 1,225, mean   476, year 1  4,181, red  4.4%, fees/yr 2,110 | +16.6%
+      {"lc": 20.0, "lf": 20.0, "c": 1.15, "g": 1.0} ['mean cash']
+BrightFunded 10K today              2,000/yr, day  99 (slow 261), own cash  446 / 1,759, mean   618, year 1  1,415, red 21.8%, fees/yr   965
+  none: best without any drawback
+GO|BrightFunded 10K|{"up": ["days", "split", "back"], "m": null, "z": null}
+  best where only own cash i        2,536/yr, day  80 (slow 206), own cash  595 / 2,633, mean   864, year 1  1,875, red 20.6%, fees/yr 1,521 | +26.8%
+      {"up": ["days", "split", "back"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash']
+  best where only own cash i        2,463/yr, day  80 (slow 206), own cash  538 / 2,419, mean   800, year 1  1,772, red 21.2%, fees/yr 1,373 | +23.1%
+      {"up": ["days", "split"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash']
+  best where only own cash i        2,295/yr, day  80 (slow 206), own cash  518 / 2,275, mean   743, year 1  1,715, red 19.9%, fees/yr 1,324 | +14.8%
+      {"up": ["days", "back"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash']
+  best where only own cash i        2,222/yr, day  80 (slow 206), own cash  461 / 2,024, mean   678, year 1  1,608, red 20.2%, fees/yr 1,177 | +11.1%
+      {"up": ["days"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash']
+  top of all:
+                                    2,536/yr, day  80 (slow 206), own cash  595 / 2,633, mean   864, year 1  1,875, red 20.6%, fees/yr 1,521 | +26.8%
+      {"up": ["days", "split", "back"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash']
+                                    2,463/yr, day  80 (slow 206), own cash  538 / 2,419, mean   800, year 1  1,772, red 21.2%, fees/yr 1,373 | +23.1%
+      {"up": ["days", "split"], "m": null, "z": null} ['own cash', 'bad-case cash', 'mean cash']
+                                    2,340/yr, day  84 (slow 213), own cash  691 / 3,110, mean 1,056, year 1  1,587, red 23.5%, fees/yr 1,846 | +17.0%
+      {"up": ["week", "days", "split", "back"], "m": 0.02, "z": null} ['own cash', 'bad-case cash', 'mean cash', 'red']

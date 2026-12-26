@@ -31,3 +31,9 @@ All combinations. Where the cycle gets shorter, the smallest request (1, 2, 3, 5
 Repeat once if it passes. Corrections run first and are the "today" of B and C.
 
 **Known at each decision:** upgrades are bought before the first trade; requests use only the balance and days so far. Third-look rule: CMC, BrightFunded and Audacity sizes are not searched again.
+
+## Amendment after stage 1, before any of this was run: part D
+Stage 1: upgrades bought from day one need more own cash at every firm (AIFO +12%, BrightFunded +27% profit; CMC and Blueberry no gain).
+**D. Buy the plain account first; buy the upgraded one only when, on the day of a purchase, payouts received are ahead of all fees by at least 1, 2, 4, 8 or 16 plain fees.**
+Known then: money received and paid so far. All upgrade combinations x the five levels at BrightFunded, CMC, AIFO, Blueberry Prime; no other setting changes.
+Same stage 1 (2016-23, seeds 1371-1374) and stage 2 rules (seeds 1381-1392). Only "no drawback" arms go on; there is no option class here.

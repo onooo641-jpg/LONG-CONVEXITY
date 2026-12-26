@@ -1,0 +1,6 @@
+today 16-23                         2,619/yr, day 100 (slow 253), own cash  237 /   939, mean   343, year 1  2,051, red 11.7%, fees/yr   570
+90% split, free 16-23               3,029/yr, day 100 (slow 253), own cash  237 /   886, mean   338, year 1  2,395, red 10.5%, fees/yr   570 | +15.6%
+   breaks even at 72% of the fee
+today 24-26                         2,716/yr, day  92 (slow 225), own cash  158 /   711, mean   254, year 1  2,366, red  6.4%, fees/yr   416
+90% split, free 24-26               3,123/yr, day  92 (slow 225), own cash  158 /   662, mean   251, year 1  2,738, red  5.7%, fees/yr   416 | +15.0%
+   breaks even at 98% of the fee

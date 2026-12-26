@@ -53,7 +53,14 @@ def arms(n, a):
                     x = replace(a, m=a.m if m is None else m, pause=a.pause if z is None else z)
                     if x.pause >= x.m:
                         o.setdefault(json.dumps(dict(up=ups, m=m, z=z)), (v, x))
-    return {k: v for k, v in o.items() if v != (n, a)}
+    if n in UP:
+        for k in range(1, len(UP[n]) + 1):                                  # part D
+            for ups in itertools.combinations(UP[n], k):
+                for h in (1, 2, 4, 8, 16):
+                    v = f"{n} later{h} +" + "+".join(ups)
+                    R.FIRMS[v] = replace(R.FIRMS[n], up=(h, firm(n, ups)))
+                    o[json.dumps(dict(later=h, up=ups))] = v, a
+    return {k: v for k, v in o.items() if v != (n, a) and (MODE[0] != "d1" or "later" in k)}
 
 
 def show(t, w, o=None):
@@ -74,7 +81,7 @@ def s1(n, now):
     for t, ok in (("best without any drawback", lambda b: not b), ("best where only own cash is higher", lambda b: all("cash" in y for y in b))):
         c = [x for x in L if ok(x[3]) and x[0] >= .03]
         for i, (g, k, w, b) in enumerate(c[:4]):
-            if not i:
+            if not i and (MODE[0] != "d1" or not b):
                 print(f"GO|{n}|{k}")
             show("  " + t[:26], w, o)
             print("     ", k, b)
@@ -88,7 +95,7 @@ def s1(n, now):
 
 def s2(n, now):
     A, SS = arms(n, now[n]), range(1381, 1393)
-    go = list(dict.fromkeys(l.strip().split("|")[2] for l in open(OUT.format("s1")) if l.startswith(f"GO|{n}|")))
+    go = list(dict.fromkeys(l.strip().split("|")[2] for l in open(OUT.format("d1" if MODE[0] == "d2" else "s1")) if l.startswith(f"GO|{n}|") and ("later" in l) == (MODE[0] == "d2")))
     va = {"today": (n, now[n]), **{k: A[k] for k in go}}
     r = R.many([(v, replace(a, end=z), e, q, s) for v, a in va.values() for e in ("66", "full", "bad") for z in ((0, 1) if e == "66" else (0,)) for q in N.POOLS for s in SS])
     f = lambda k, z, e, q: np.concatenate([r[(va[k][0], replace(va[k][1], end=z), e, q, s)] for s in SS])
@@ -137,7 +144,7 @@ def main():
             show(f"90% split, free {q}", w, o)
             print(f"   breaks even at {(w[:, 0].mean() - o[:, 0].mean()) / o[:, 5].mean():.0%} of the fee")
     else:
-        {"s1": s1, "s2": s2}[MODE[0]](MODE[1], now)
+        {"s1": s1, "s2": s2, "d1": s1, "d2": s2}[MODE[0]](MODE[1], now)
 
 
 main()

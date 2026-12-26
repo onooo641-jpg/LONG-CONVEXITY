@@ -53,6 +53,7 @@ class Firm:
     daybal: bool = False
     com: float = 0.                                                         # commission, round trip, in index points at an index of 29,919
     hi: tuple = ()                                                          # Audacity: (profit in the request, split from there on)
+    up: tuple = ()                                                          # CFDUPGRADE: (plain fees ahead, the upgraded Firm bought from then on)
     back: float = 0.                                                        # refund at the first payout if not the whole fee (upgrades are not refunded)
 
 
@@ -146,6 +147,7 @@ def run(path, F, a, edge="66"):
     days = pd = strikes = npay = 0
     struck, due, start, ever = False, None, -1, False
     kept = now_t = 0
+    plain = F
     luck = random.Random(zlib.crc32(repr(path[:60]).encode())) if a.cut else None
 
     def fresh():
@@ -278,6 +280,8 @@ def run(path, F, a, edge="66"):
                 fresh()
                 start = N.wd_add(day, wait) + 1 if wait else -1
             else:
+                if plain.up:
+                    F = plain.up[1] if sum(v for w, v in ev if w <= t1) >= plain.up[0] * plain.fee else plain
                 ev.append((t1, -F.fee))
                 used, ph, start = False, 0, -1
                 fresh()

@@ -1,0 +1,16 @@
+Audacity Ability One 10K old 16-23  3,503/yr, day 140 (slow 346), own cash  395 / 1,659, mean   587, year 1  1,986, red 19.2%, fees/yr 1,186
+Audacity Ability One 10K old 24-26  4,110/yr, day 119 (slow 277), own cash  237 /   948, mean   356, year 1  2,894, red  7.9%, fees/yr 1,036
+Audacity Ability One 10K 16-23      4,155/yr, day 140 (slow 346), own cash  395 / 1,659, mean   573, year 1  2,494, red 16.3%, fees/yr 1,190
+Audacity Ability One 10K 24-26      4,801/yr, day 119 (slow 277), own cash  237 /   948, mean   351, year 1  3,635, red  6.9%, fees/yr 1,043
+Audacity Ability One old 16-23     18,594/yr, day 207 (slow 574), own cash 3,843 / 14,823, mean 5,084, year 1  8,890, red 25.8%, fees/yr 4,589
+Audacity Ability One old 24-26     25,083/yr, day 169 (slow 491), own cash 2,745 / 12,078, mean 4,091, year 1 20,396, red 19.4%, fees/yr 3,645
+Audacity Ability One 16-23         21,669/yr, day 207 (slow 574), own cash 3,843 / 14,823, mean 5,071, year 1 10,612, red 25.8%, fees/yr 4,589
+Audacity Ability One 24-26         28,871/yr, day 169 (slow 491), own cash 2,745 / 12,078, mean 4,090, year 1 23,785, red 19.3%, fees/yr 3,645
+Blueberry Prime 10K old 16-23       3,640/yr, day  80 (slow 192), own cash  336 / 1,120, mean   471, year 1  2,772, red  9.8%, fees/yr   904
+Blueberry Prime 10K old 24-26       3,644/yr, day  78 (slow 172), own cash  336 /   896, mean   373, year 1  3,109, red  4.3%, fees/yr   630
+Blueberry Prime 10K 16-23           3,578/yr, day  93 (slow 205), own cash  383 / 1,133, mean   490, year 1  2,589, red 10.9%, fees/yr   904
+Blueberry Prime 10K 24-26           3,583/yr, day  91 (slow 185), own cash  336 /   896, mean   379, year 1  2,925, red  5.0%, fees/yr   630
+Blueberry Flex 10K old 16-23          912/yr, day 184 (slow 485), own cash  465 / 1,240, mean   533, year 1    299, red 40.7%, fees/yr   590
+Blueberry Flex 10K old 24-26        1,461/yr, day 150 (slow 389), own cash  310 /   930, mean   372, year 1    853, red 25.1%, fees/yr   485
+Blueberry Flex 10K 16-23              897/yr, day 197 (slow 498), own cash  465 / 1,240, mean   533, year 1    246, red 42.1%, fees/yr   590
+Blueberry Flex 10K 24-26            1,434/yr, day 163 (slow 402), own cash  310 /   930, mean   372, year 1    772, red 27.1%, fees/yr   485
