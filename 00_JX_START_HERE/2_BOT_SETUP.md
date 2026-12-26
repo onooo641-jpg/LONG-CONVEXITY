@@ -324,7 +324,7 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
    in dry-run), mainly to check timing, restarts and the link on a live clock.
 
 ## Before any purchase (in order)
-1. Free trial at FundingPips with trading on. Send Claude the US100 Specification screenshot and the journal after the first trade (Monday 28 Dec). If it's clean, buy on Tuesday 29 Dec.
+1. Free trial at FundingPips with trading on. Send Claude the US100 Specification screenshot and the journal after 5 to 10 trades.
 2. Compare the demo fills with the backtest: average slippage at entry and at the stop (the model assumes 1.5 points round trip).
 3. Keep it on your own PC (no VPS at FundingPips or Goat). The PC must be on from 09:30 to 16:00 New York
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).

@@ -36,11 +36,10 @@ You can't know before you start. Count how many accounts fail before the first p
 ### Getting the first payout sooner (26 Dec)
 | What you do | Effect |
 |---|---|
-| **Set up on 27 Dec, one clean trial evening on 28 Dec, buy on 29 Dec** | **7 to 14 days sooner** than the old plan (buying 5-12 Jan). No change to profit or cash. More evenings would mostly repeat the same check, and the money at risk is one $77 account |
 | **Have ID and proof of address ready, sign the agreement the day it arrives, request the payout the first day it's allowed** | Avoids adding your own delay to theirs. If FundingPips is also quick (2 working days to open, 2 to pay), the typical first payout is day **44-49** instead of **49-56** |
 | Which weekday you start on | Makes no clear difference (1 to 5 days, no pattern) |
 
-**A clean evening:** the bot opened one trade with the right size and a stop, the spread was 4 points or less, and the journal shows no error. If it isn't clean, don't buy until I've checked it.
+**A clean evening:** the bot opened one trade with the right size and a stop, the spread was 4 points or less, and the journal shows no error. Buy only after the full trial (5 to 10 trades).
 
 **Chance of having the first payout (days after buying, 2016-23 / 2024-26):**
 
@@ -368,7 +367,7 @@ Some firms sell extras at checkout for a percentage of the fee. I tested every o
 | Lucid, Topstep, Elevate, TTP (futures) | No figure changes. Money comes about 2 working days later than shown |
 
 ## Waiting on you
-1. **FundingPips free trial on your PC** set up on Sunday 27 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01) that day, and the bot's journal after the first trade on **Monday 28 Dec**. If it's clean, buy on **Tuesday 29 Dec** before 10:35pm. Run `auto_pc/2_TEST_WAKE.bat` once on 27 Dec.
+1. **FundingPips free trial on your PC** from Monday 28 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01), and the bot's journal after 5 to 10 trades. Then buy, around 5 to 12 January. Run `auto_pc/2_TEST_WAKE.bat` once.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).
 3. **CMC (optional):** nothing to do now. The commission is found. The bot would first have to be rebuilt for its platform.
 
