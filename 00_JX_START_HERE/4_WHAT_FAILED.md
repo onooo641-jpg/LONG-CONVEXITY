@@ -59,6 +59,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 | Firm | Why |
 |---|---|
+| Topstep 50K, for new traders in Malaysia | Since 15 Dec 2026 they can only buy Challenges (Topstep's own eligibility page). Traders already active before that keep full access. |
 | TFW Rapid PRO | The EA needs approval, and identical trades across accounts count as copy trading. |
 | The Trading Pit (TTP) | Site is blocked in Malaysia. Z there was also over the cash bar. |
 | DayTraders | Minimum-activity rule (#847). Z's profit there comes from Z, not the firm's rules (#857). |

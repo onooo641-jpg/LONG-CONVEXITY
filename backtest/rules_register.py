@@ -99,7 +99,7 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
     },
     # ------------------------------------------------------------------ Topstep $3K Challenge, own streams (#853)
     "Topstep $3K Challenge (own streams #853)": {
-        "malaysia_access": ("ok", TS + "8284116", "Malaysia not on Topstep's ineligible list."),
+        "malaysia_access": ("ok", TS + "8284116", "New traders in Malaysia may still buy Challenges (up to 5 of each type a month since 15 Dec 2026)."),
         "bots_own_strategy": ("ok", TS + "10305426", "Bots via TopstepX API from own device; no 'unfair technology'."),
         "coordination_other_people": ("risk", TS + "10296582", "Bans trading the same/opposite strategy with others; "
                                       "NY streams vs the friend (Q1/Q17 to Topstep)."),
@@ -134,7 +134,7 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
     },
     # ------------------------------------------------------------------ Topstep 50K Consistency, the friend's strategy
     "Topstep 50K Consistency (friend's strategy)": {
-        "malaysia_access": ("ok", TS + "8284116", "Malaysia not on Topstep's ineligible list."),
+        "malaysia_access": ("risk", TS + "8284116", "Since 15 Dec 2026 new traders in Malaysia can buy Challenges only, no Trading Combine; traders active before that are not affected."),
         "bots_own_strategy": ("ok", TS + "10305426", "API bots from own device allowed."),
         "coordination_other_people": ("risk", TS + "10296582", "'Trade the same or opposite strategy simultaneously' with "
                                       "others is coordinated trading. Jx (2026-12-09): the friend will not trade until 2028, so no simultaneous "
@@ -168,7 +168,7 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
     },
     # ------------------------------------------------------------------ Topstep 50K Consistency, Jx's own Asia/London streams (#885)
     "Topstep 50K Consistency (own Asia/London streams #885)": {
-        "malaysia_access": ("ok", TS + "8284116", "Malaysia not on Topstep's ineligible list."),
+        "malaysia_access": ("risk", TS + "8284116", "Since 15 Dec 2026 new traders in Malaysia can buy Challenges only, no Trading Combine; traders active before that are not affected."),
         "bots_own_strategy": ("ok", TS + "11187768", "API bots (own or third-party) from own device allowed."),
         "coordination_other_people": ("ok", TS + "10296582", "Jx's own session strategies, Asia/London only; the friend's "
                                       "bot trades NY hours (entries to 15:30, flat 16:00 ET), so no same/opposite trades "
@@ -198,7 +198,7 @@ REGISTER: dict[str, dict[str, tuple[str, str, str]]] = {
     },
     # ------------------------------------------------------------------ Topstep 50K Consistency, Jx's own independent strategies (#888)
     "Topstep 50K Consistency (own independent strategies #888)": {
-        "malaysia_access": ("ok", TS + "8284116", "Malaysia not on Topstep's ineligible list."),
+        "malaysia_access": ("risk", TS + "8284116", "Since 15 Dec 2026 new traders in Malaysia can buy Challenges only, no Trading Combine; traders active before that are not affected."),
         "bots_own_strategy": ("ok", TS + "11187768", "API bots (own or third-party) from own device allowed."),
         "coordination_other_people": ("risk", TS + "10296582", "Same/opposite strategy with others is banned; "
                                       "#888 keeps only streams below 10% same/opposite overlap with the friend (#884 bands)."),

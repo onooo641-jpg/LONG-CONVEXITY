@@ -1,5 +1,5 @@
 firm,product,automation,evidence,source,malaysia,model_key
-Topstep,50K,full_bots,verified-in-repo,README.md / bridge docs (TopstepX API in live use),"eligible (official ineligible list, updated 2026-11-17)",topstep50
+Topstep,50K,full_bots,verified-in-repo,README.md / bridge docs (TopstepX API in live use),"new traders in Malaysia: Challenges only since 2026-12-15 (help.topstep.com 8284116; seen by the radar from 17 Dec); active traders not affected",topstep50
 Lucid Trading,LucidFlex 50K,full_bots,verified,support.lucidtrading.com 'Other trading activities': 'Automated trading systems and trade copiers are permitted',"eligible (official restricted list, 2026-10-08)",lucidflex50
 MyFundedFutures,Rapid EOD 50K,full_bots,verified-in-repo,PREREG_ROUND3_20261120 (Fair Play page),"RESTRICTED (own help centre: Restricted Countries Policy, 2026-10-14)",mffu_rapid50
 Tradeify,Select Flex 50K,full_bots_conditional,verified,"tradeify.co funded-trader-agreement 6.6: bots permitted only under conditions (sole ownership, no cross-firm use, no HFT)",RESTRICTED (Jx 2026-11-22),tradeify_flex50

@@ -107,7 +107,7 @@ One backtest history, not a promise.
 <!-- end table 10K -->
 
 - **FundingPips is still the best first account:** most profit for very little own cash. Only Finotive and CMC pay faster, and both need more cash. Only FXIFY needs less cash, and it earns about a third as much.
-- Venus and Finotive Pro: no $10K price found. $100K table and the four futures firms: [all firms](3_ALL_FIRMS_ONE_ACCOUNT.md).
+- Venus and Finotive Pro: no $10K price found. $100K table and the four futures firms: [all firms](3_ALL_FIRMS_ONE_ACCOUNT.md). **Topstep** no longer sells its 50K account to new traders in Malaysia (since 15 Dec). **Lucid** no longer pays out in crypto.
 - Since 25 Dec every firm here is tuned with the same size rule and the same depth, FundingPips included.
 - **Checked 25-26 Dec, your three questions:** Finotive, CMC and WSFunded, see [the check below](#finotive-cmc-and-wsfunded-checked-26-dec).
 - **Audacity $10K is now $4,233 / $4,892** (was $3,585 / $4,192): I had missed a rule on its own page. You keep 85%, not 75%, when the profit you ask for is at least 10% of the account. Its commission is $10 a lot; if one lot is $10 or $20 a point it still makes about $3,900 to $4,600. At $1 a point it is not worth buying.

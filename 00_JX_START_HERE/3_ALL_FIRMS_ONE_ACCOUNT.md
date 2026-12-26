@@ -44,6 +44,9 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 - Some firms give no opening or processing time (Finotive, Blueberry, BrightFunded, FXIFY and Audacity in part). There I assumed 2 to 3 working days.
 
 ## The 4 futures accounts (strategy Z)
+- **Topstep changed its rules on 15 December:** new traders in Malaysia can only buy its small Challenges, not the 50K account below. If you already had an active Topstep account, nothing changes for you.
+- **Lucid removed crypto as a payout method around 18 December.** Its page still offers WorkMarket (bank transfer or PayPal) to international traders. I haven't confirmed that WorkMarket pays to Malaysia, so check it before you buy.
+
 These are at the **full** edge, because the 57% was only measured for the CFD bot. Compare them with care.
 
 | Account | Price | Profit a year, 2024-26 | 2016-23 | Days to first money, typical / slow | First payout | Worst losing stretch, typical / bad | All fees a year |
@@ -51,7 +54,7 @@ These are at the **full** edge, because the 57% was only measured for the CFD bo
 | Lucid Flex 50K | $80 with code ($115 list) | **$5,938** | $1,513 | 74 / 244 | $1,615 | $1,762 / $3,053 | $2,522 |
 | Elevate X Standard 50K | $29 a month + $53 at the pass | **$4,017** | $1,032 | 131 / 381 | $1,746 | $3,126 / $5,196 | $3,182 |
 | TTP Prime 50K | $99 | **$3,886** | -$165 | 97 / 306 | $1,164 | $2,091 / $3,531 | $2,099 |
-| Topstep 50K | $49 a month + $149 at the pass | **$3,549** | -$113 | 111 / 341 | $1,660 | $3,058 / $4,775 | $3,320 |
+| Topstep 50K (only if you joined Topstep before 15 Dec) | $49 a month + $149 at the pass | **$3,549** | -$113 | 111 / 341 | $1,660 | $3,058 / $4,775 | $3,320 |
 
 ---
 
@@ -81,7 +84,7 @@ Money in dollars. Simulated averages for one account each, 2024-26; nothing has 
 | Lucid Flex 50K | Futures (Z) | Passes | $80 with code ($115 list) | not measured | not measured | not measured | 5,938 | - | 1,513 | 1,430 | 2% | 2,522 | 235 | 1,762 / 3,053 | 340 | 871 / 2,000 / 4,270 | 72 / 242 | 1,615 |
 | Elevate X Standard 50K | Futures (Z) | Passes | $29 a month + $53 at the pass | not measured | not measured | not measured | 4,017 | - | 1,032 | -696 | 13% | 3,182 | 126 | 3,126 / 5,196 | 130 | 1,407 / 3,886 / 7,084 | 128 / 378 | 1,746 |
 | TTP Prime 50K | Futures (Z) | Passes | $99 | not measured | not measured | not measured | 3,886 | - | -165 | -689 | 9% | 2,099 | 185 | 2,091 / 3,531 | 190 | 1,503 / 3,771 / not reached | 95 / 304 | 1,164 |
-| Topstep 50K | Futures (Z) | Passes | $49 a month + $149 at the pass | not measured | not measured | not measured | 3,549 | - | -113 | -1,061 | 17% | 3,320 | 107 | 3,058 / 4,775 | 120 | 1,907 / 3,571 / 5,250 | 109 / 339 | 1,660 |
+| Topstep 50K | Futures (Z) | ⚠ only if you joined before 15 Dec | $49 a month + $149 at the pass | not measured | not measured | not measured | 3,549 | - | -113 | -1,061 | 17% | 3,320 | 107 | 3,058 / 4,775 | 120 | 1,907 / 3,571 / 5,250 | 109 / 339 | 1,660 |
 
 - **Profit** already has all fees taken off. "Weaker market" is 2016-23 (CFD rows also with spreads 1 point worse). "Losing run" = an account that loses money over the nearly three simulated years.
 - **Worst losing stretch** = the most fees paid between payouts at any time; bad case = 1 in 10. Own money from day one is typically a third to a half of it. **Fees to a first payout** use the worse of the two markets.

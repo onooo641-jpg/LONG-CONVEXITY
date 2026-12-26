@@ -11,7 +11,7 @@ INFO = {"FundingPips Flex": ("FundingPips 1-Step Flex", "Ready", "$666", "$77"),
         "FTMO Swing": ("FTMO 2-Step Swing", "Ready", "$594", "$98"), "CMC Direct": ("CMC Direct", "Waiting: bot rebuild, Malaysia not confirmed", "$549", "$149"), "AIFO 2-Step": ("AIFO 2-Step", "Waiting: commission", "$449", "$79"),
         "Audacity Ability One": ("Audacity Ability One", "Waiting: lot size", "$549", "$79")}
 FUT = [("Lucid Flex 50K", "$80 with code ($115 list)", "5,938", "1,513", "74 / 244", "1,615", "1,762 / 3,053", "2,522"), ("Elevate X Standard 50K", "$29 a month + $53 at the pass", "4,017", "1,032", "131 / 381", "1,746", "3,126 / 5,196", "3,182"),
-       ("TTP Prime 50K", "$99", "3,886", "-165", "97 / 306", "1,164", "2,091 / 3,531", "2,099"), ("Topstep 50K", "$49 a month + $149 at the pass", "3,549", "-113", "111 / 341", "1,660", "3,058 / 4,775", "3,320")]
+       ("TTP Prime 50K", "$99", "3,886", "-165", "97 / 306", "1,164", "2,091 / 3,531", "2,099"), ("Topstep 50K (only if you joined Topstep before 15 Dec)", "$49 a month + $149 at the pass", "3,549", "-113", "111 / 341", "1,660", "3,058 / 4,775", "3,320")]
 PAT = re.compile(r"([\d,-]+)/yr \| first money day\s+(\d+) \(10/25/75/90%: (\d+)/\d+/\d+/(\d+)\).*first payout\s+(\d+) \| own cash\s+(\d+) /\s+(\d+) \| year 1\s+([\d,-]+) /.*red\s+([\d.]+)% \| fees/yr\s+([\d,]+)")
 
 
@@ -67,7 +67,7 @@ def main():
         w = csv.writer(f)
         w.writerow(["Type"] + [h + (", 2016-23 / 2024-26" if i > 2 else "") for i, h in enumerate(HEAD)])
         w.writerows([["CFD"] + x for x in t10 + t100])
-        w.writerows([["Futures (Z), full edge", n, "Passes", pr, f"{b} / {a}", "- / " + d.split(" / ")[0], "- / " + d.split(" / ")[1], "- / " + fp, "- / " + c.split(" / ")[0], "- / " + c.split(" / ")[1], "-", "-", "- / " + fee, f"- / {100 * float(a.replace(',', '')) / float(fee.replace(',', '')):.0f}"]
+        w.writerows([["Futures (Z), full edge", n, "Only if you joined before 15 Dec 2026" if n.startswith("Topstep") else "Passes", pr, f"{b} / {a}", "- / " + d.split(" / ")[0], "- / " + d.split(" / ")[1], "- / " + fp, "- / " + c.split(" / ")[0], "- / " + c.split(" / ")[1], "-", "-", "- / " + fee, f"- / {100 * float(a.replace(',', '')) / float(fee.replace(',', '')):.0f}"]
                      for n, pr, a, b, d, fp, c, fee in FUT])
     put("1_DASHBOARD.md", "table 10K", md(t10))
     put("3_ALL_FIRMS_ONE_ACCOUNT.md", "table 10K", md(t10))

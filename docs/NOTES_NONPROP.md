@@ -5,6 +5,23 @@ Earlier non-prop entries (before 2026-11-21) are in `docs/NOTES_JX.md`; the liqu
 verdict sections ("Liquidation test #100: verdict", "Liquidation shadow test: …") stay there as registered.
 New non-prop write-ups start below.
 
+## Radar week 6 (2026-12-26, also covers week 5)
+
+Non-prop work is still parked by Jx (2026-12-07): no scanner work, no staged tests, no near-miss review. Week 5 (19 Dec) had no section of its own. Page diffs run from the 11 Dec run to the 25 Dec run (1,947 changed files, 513 of them new).
+
+- **Runs:** every daily run from 16 to 25 Dec succeeded. Today's had not run yet at 04:23 UTC.
+- **Counts (25 Dec):** 1,420 reward pools, 803 Merkl campaigns, 59 governance hits, 2,324 of 2,390 pages fetched, 81 candidates ranked, 20 with all five filter parts verified; near-miss table 41,985 rows (cumulative).
+- **Top by reward APR:** Morpho SARGT 25.5% and Aerodrome USDC-USDT 15.0% (both fail F1/F2), Mento AUSD-USDM 12.9% and Stake DAO PYUSD-crvUSD 10.7% (both fail F2), Curve PYUSD-crvUSD 10.5%.
+- **Test queue (90-day realised):** Bluefin USDSUI-USDC 11.5% (#203 FAIL), Ember USDC 11.5% (#588 FAIL), Morpho BITMXN 9.1%. All below the 12% bar, so no new test even if unparked.
+- **Topstep, material:** since 15 Dec new traders in Malaysia and the other "Elevated Business Risk Regions" can buy Challenges only (up to 5 of each type a month), no Trading Combines or resets. "Already active with Topstep? You're not affected." (help.topstep.com 8284116; Malaysia absent in the 16 Dec run, present from 17 Dec.) The 50K figures stand only for someone who joined before 15 Dec. Missed for 9 days: the check-ins looked at rule and price wording, not at country lists.
+- **Lucid, material:** the crypto payout method (BTC, ETH, LTC, USDT, USDC) disappeared from "Payout Methods" between the 17 and 18 Dec runs. Left for international traders: WorkMarket (bank transfer or PayPal) and Echlon (staged roll-out). Malaysia support at either: not verified.
+- **Other firms in the tables:** no rule change found on the crawled pages of WSFunded, Blueberry, Audacity and FXIFY (Pay Later text matches the model: 8% trailing, 7 profitable days, $50 minimum). BrightFunded changed only its Instant and futures products, The Trading Pit only its Stocks product. FundingPips, AIFO, CMC, Venus and Elevate are not in this crawl. Several WSFunded and Finotive pages are new to the crawl, so there is no earlier copy to compare.
+- **DayTraders (not in the plan):** the EOD evaluation drawdown now keeps trailing and never stops at the start; Pro activation is a one-time $5.
+- **Automation policy:** no firm newly allows bots. Top One Futures now bans bots, EAs and automated systems in its terms (already manual-only here). QT Funded: EAs only with written approval in advance.
+- **Malaysia elsewhere:** FundedNext still restricts it (terms page, 25 Dec).
+- **Promos (not used in any figure):** Topstep referral 50% until 31 Dec, FFN 70% with NEXUS, BrightFunded 35%.
+- **Tests:** none. **Flag to Jx: no non-prop flag;** the Topstep and Lucid changes are reported as rule changes.
+
 ## Radar week 4 (2026-12-12)
 
 Non-prop work is parked by Jx (2026-12-07), so steps 1, 3 and 4 (scanner fixes, test queue, near-miss review) were
