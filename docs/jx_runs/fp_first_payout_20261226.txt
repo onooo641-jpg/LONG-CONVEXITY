@@ -1,0 +1,12 @@
+16-23 slow | first day 10/50/90% [ 29.    36.    56.    86.25 127.  ] | by day 30/45/60/90/120/180 ['13%', '41%', '56%', '76%', '89%', '97%']
+   first amount 10/25/50/75/90% [154. 283. 444. 662. 829.] mean 493.0 | fees before it median 147.0 90% 449.0 | first payout above fees so far 81%
+   payouts in year 1 [ 4.  8. 12.] typical size 509.0 | net after 90/180/365 days median [ 358. 1356. 3772.] 10% [-370.  -48.  901.] | gap to second 20.0
+16-23 quick | first day 10/50/90% [ 22.  29.  46.  74. 116.] | by day 30/45/60/90/120/180 ['27%', '49%', '64%', '81%', '90%', '97%']
+   first amount 10/25/50/75/90% [170. 292. 430. 616. 829.] mean 491.0 | fees before it median 145.0 90% 442.0 | first payout above fees so far 80%
+   payouts in year 1 [ 5.  9. 13.] typical size 516.0 | net after 90/180/365 days median [ 440. 1671. 4717.] 10% [-367.   68. 1175.] | gap to second 17.0
+24-26 slow | first day 10/50/90% [ 30.    36.    51.    77.25 109.  ] | by day 30/45/60/90/120/180 ['12%', '42%', '63%', '83%', '92%', '98%']
+   first amount 10/25/50/75/90% [142. 286. 519. 671. 809.] mean 492.0 | fees before it median 145.0 90% 367.0 | first payout above fees so far 86%
+   payouts in year 1 [ 6.  9. 13.] typical size 517.0 | net after 90/180/365 days median [ 524. 1729. 4570.] 10% [-290.  306. 1935.] | gap to second 20.0
+24-26 quick | first day 10/50/90% [ 23.    30.75  46.    72.   102.  ] | by day 30/45/60/90/120/180 ['25%', '50%', '66%', '85%', '93%', '98%']
+   first amount 10/25/50/75/90% [142. 266. 408. 607. 767.] mean 454.0 | fees before it median 145.0 90% 367.0 | first payout above fees so far 82%
+   payouts in year 1 [ 6. 10. 15.] typical size 489.0 | net after 90/180/365 days median [ 540. 1918. 5132.] 10% [-226.  311. 1981.] | gap to second 18.0

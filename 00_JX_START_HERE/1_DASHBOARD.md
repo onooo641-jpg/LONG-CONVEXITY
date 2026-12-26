@@ -34,6 +34,19 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
+### FundingPips $10K: when and how much is the first payout (26 Dec)
+Days counted from the purchase. Ranges cover 2016-23 and 2024-26, slow and quick payouts, after the 80% split and before currency costs.
+
+| | Typical | Middle half of cases | 1 in 10 worse than |
+|---|---|---|---|
+| First payout arrives | day 46 to 56 | day 29 to 86 | day 102 to 127 |
+| Amount | $408 to $519 | $266 to $671 | $142 to $170 |
+| Own fees paid before it | about $147 | | $367 to $449 |
+
+- Paid by day 30: 12% to 27%. By day 60: 56% to 66%. By day 90: 76% to 85%.
+- After that about every 17 to 20 days while the account lives, with gaps when it fails: typically 8 to 10 payouts in the first year, about $500 each.
+- Kept after fees, typical: $358 to $540 after 3 months, $1,356 to $1,918 after 6, $3,772 to $5,132 after 12.
+
 ### One account only: start with a $10K, later replace it with AIFO (26 Dec, best plan on paper, not confirmed yet)
 Never more than one account at a time. The first account and first payout stay exactly as planned.
 
