@@ -27,6 +27,8 @@
 //| InpPassPct (docs/PREREG_CFDBIG_20261223.md): in the challenge the|
 //|   trade is closed as soon as it brings the account to the pass   |
 //|   target; no more trades after that until InpIsFunded=true.      |
+//| InpPairOn (docs/PREREG_CFDALIVE_20261226.md): two accounts of the |
+//|   same owner on one PC, same direction, at most one trades a day.|
 //| InpPausePct (docs/PREREG_CFDCOAST_20261224.md): on the funded    |
 //|   account no new trade while the closed profit is at least this  |
 //|   % of the account; goes on by itself once the payout is taken.  |
@@ -52,7 +54,7 @@
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.35"
+#property version   "1.36"
 
 
 #include <Trade/Trade.mqh>
@@ -109,6 +111,10 @@ input string InpLinkFolder     = "lc_positions";   // under the terminals' commo
 input string InpEngineId       = "cfd:account1";   // unique per account, e.g. cfd:fundingpips1
 input int    InpClaimWaitSec   = 2;      // wait after the claim before re-reading (all bots)
 input int    InpZWaitSec       = 10;     // wait instead when a futures order rests on the opposite side
+input bool   InpPairOn         = false;  // v1.36: two accounts on this PC share the days, at most one of them trades a day
+input int    InpPairRank       = 1;      // v1.36: 1 = the account bought first, 2 = the spare. The two bots need different numbers
+input string InpPairFolder     = "lc_pair";  // v1.36: under the terminals' common Files folder; the same in both bots
+input int    InpPairQuietDays  = 14;     // v1.36: an account without a trade for this many days goes first (firms close accounts after 30)
 
 CTrade trade;
 // v1.26: a trade call counts as done only when the server says so (retcode), not on the bool alone
@@ -210,7 +216,7 @@ void Journal(string what, string a = "", string b = "", string c = "", string d 
    FileSeek(fh, 0, SEEK_END);
    datetime utc = NowUtc();
    FileWrite(fh, TimeToString(utc, TIME_DATE | TIME_SECONDS), TimeToString(UtcToNy(utc), TIME_DATE | TIME_SECONDS),
-             InpProgram, what, a, b, c, d, e, f, g, h, i, j);
+             InpProgram + (InpPairOn ? " #" + IntegerToString(InpPairRank) : ""), what, a, b, c, d, e, f, g, h, i, j);
    FileClose(fh);
   }
 
@@ -793,6 +799,112 @@ void LimitCheck()
    SendMarket(dir, lots, pDist, "limit gone (state " + IntegerToString((int)state) + "): market");
   }
 
+//---------------------------------------------------------------- v1.36: two accounts share the days (docs/PREREG_CFDALIVE_20261226.md)
+// One file per account, <folder>/rank<n>.csv: day,rank,funded,last trade (New York day number),state. States: ready|claim|traded|out.
+// Order for the day, from both files: an account quiet for InpPairQuietDays first (longest pause first), then funded before
+// challenge, then rank 1. The first decides as always and writes "traded" or "out"; the other acts only on "out".
+// No file of today from the other bot (it is not running) = go alone. A file of today without an answer = no trade.
+string pairDay = "", pairState = "";
+long   pairLast = 0;
+bool   pairSent = false;                                    // an order was sent today (also when it failed: then the other stays out)
+
+string PairFile(int rank) { return InpPairFolder + "\\rank" + IntegerToString(rank) + ".csv"; }
+
+long PairDayNo(datetime server) { return (long)UtcToNy(BarUtc(server)) / 86400; }   // New York day number, the same on every broker's clock
+
+long PairLastTrade()                                        // last deal of this bot; without one, the first booking of the account
+  {
+   if(!HistorySelect(0, TimeCurrent() + 86400)) return PairDayNo(TimeCurrent());
+   int n = HistoryDealsTotal();
+   for(int i = n - 1; i >= 0; i--)
+     {
+      ulong tk = HistoryDealGetTicket(i);
+      if(tk != 0 && HistoryDealGetInteger(tk, DEAL_MAGIC) == InpMagic) return PairDayNo((datetime)HistoryDealGetInteger(tk, DEAL_TIME));
+     }
+   ulong t0 = n > 0 ? HistoryDealGetTicket(0) : 0;
+   return PairDayNo(t0 != 0 ? (datetime)HistoryDealGetInteger(t0, DEAL_TIME) : TimeCurrent());
+  }
+
+// 1 = the row of today, 0 = none of today, -1 = there but unreadable
+int PairRead(int rank, bool &funded, long &last, string &state)
+  {
+   if(!FileIsExist(PairFile(rank), FILE_COMMON)) return 0;
+   for(int tries = 0; tries < 5; tries++)
+     {
+      int fh = FileOpen(PairFile(rank), FILE_READ | FILE_TXT | FILE_ANSI | FILE_COMMON | FILE_SHARE_READ | FILE_SHARE_WRITE);
+      if(fh != INVALID_HANDLE)
+        {
+         string line = FileReadString(fh), f[];
+         FileClose(fh);
+         if(StringSplit(line, ',', f) == 5)
+           {
+            if(f[0] != pairDay) return 0;
+            funded = f[2] == "1"; last = StringToInteger(f[3]); state = f[4];
+            return 1;
+           }
+        }
+      Sleep(100);
+     }
+   return -1;
+  }
+
+bool PairWrite(string state)
+  {
+   string tmp = InpPairFolder + "\\rank" + IntegerToString(InpPairRank) + ".tmp";
+   int fh = FileOpen(tmp, FILE_WRITE | FILE_TXT | FILE_ANSI | FILE_COMMON);
+   bool ok = fh != INVALID_HANDLE;
+   if(ok)
+     {
+      ok = FileWriteString(fh, pairDay + "," + IntegerToString(InpPairRank) + "," + (InpIsFunded ? "1" : "0") + "," + IntegerToString(pairLast) + "," + state) > 0;
+      FileClose(fh);
+      ok = ok && FileMove(tmp, FILE_COMMON, PairFile(InpPairRank), FILE_REWRITE | FILE_COMMON);
+     }
+   Journal("pair", ok ? state : "write FAILED", state, IntegerToString(pairLast), ok ? "" : IntegerToString(GetLastError()));
+   if(ok) pairState = state;
+   return ok;
+  }
+
+void PairDaily(datetime nyNow)                              // once a day and after every start of the bot
+  {
+   string today = NyDay(nyNow);
+   if(!InpPairOn || pairDay == today) return;
+   pairDay = today;
+   pairLast = PairLastTrade();
+   bool fu; long la; string st = "";
+   bool decided = GlobalVariableCheck(gvDay) && TimeToString((datetime)GlobalVariableGet(gvDay), TIME_DATE) == today;
+   int got = PairRead(InpPairRank, fu, la, st);
+   // restart during the day: keep an answer already given; if unsure whether an order went out, say "traded"
+   if(got == 1 && (st == "traded" || st == "out")) { PairWrite(st); return; }
+   PairWrite(decided || got < 0 || st == "claim" ? "traded" : "ready");
+  }
+
+// 1 = decide now, 0 = wait for the other account, -1 = no trade today
+int PairGate()
+  {
+   if(pairState != "ready") return pairState == "claim" ? 1 : -1;
+   bool fu = false; long la = 0; string st = "";
+   int got = PairRead(3 - InpPairRank, fu, la, st);
+   if(got < 0) return 0;                                    // looks again next second
+   if(got == 1)
+     {
+      if(st == "traded" || st == "claim") { Journal("skip", "pair: the other account has today's trade"); return -1; }
+      if(st != "out")
+        {
+         long now = (long)StringToTime(pairDay) / 86400, q = InpPairQuietDays;
+         bool qm = now - pairLast >= q, qo = now - la >= q, first = InpPairRank == 1;
+         if(InpIsFunded != fu) first = InpIsFunded;
+         if(qm && qo && pairLast != la) first = pairLast < la;
+         else if(qm != qo) first = qm;
+         if(!first) return 0;
+        }
+     }
+   if(!PairWrite("claim")) { Journal("skip", "pair: own file not writable"); return -1; }
+   if(got == 0) Sleep(1000);                                // the other bot may be starting this very second
+   if(PairRead(3 - InpPairRank, fu, la, st) == 1 && (st == "traded" || (st == "claim" && InpPairRank == 2)))
+     { Journal("skip", "pair: the other account was quicker"); return -1; }
+   return 1;
+  }
+
 //---------------------------------------------------------------- the day's decision
 void TryEntry(datetime nyNow)
   {
@@ -904,6 +1016,7 @@ void TryEntry(datetime nyNow)
    trade.SetExpertMagicNumber(InpMagic);
    trade.SetDeviationInPoints(50);
    double sl0 = hard, tp0 = tp;
+   pairSent = true;                                           // v1.36
    double lim = 0;
    if(InpLimitSec > 0)                                        // v1.25: limit at the signal-time quote
      {
@@ -955,9 +1068,30 @@ void TryEntry(datetime nyNow)
            DoubleToString(sl, _Digits), DoubleToString(tp, _Digits), DoubleToString(lots, 2));
   }
 
+// v1.36: TryEntry with the pair's order around it
+void DayEntry(datetime nyNow)
+  {
+   if(!InpPairOn) { TryEntry(nyNow); return; }
+   string today = NyDay(nyNow);
+   if(GlobalVariableCheck(gvDay) && TimeToString((datetime)GlobalVariableGet(gvDay), TIME_DATE) == today) return;
+   int sigMin = HhmmToMin(InpEntryHHMM), m = NyMinutes(nyNow);
+   if(m < sigMin + 1) return;
+   if(m <= sigMin + 1 + InpLateMinutes)                       // later than that TryEntry says "late" itself
+     {
+      int g = PairGate();
+      if(g == 0) return;
+      if(g < 0) { GlobalVariableSet(gvDay, (double)StringToTime(today)); if(pairState != "traded" && pairState != "out") PairWrite("out"); return; }
+     }
+   else if(pairState == "ready") Journal("pair", "no answer from the other account in time");
+   pairSent = false;
+   TryEntry(nyNow);
+   PairWrite(pairSent ? "traded" : "out");
+  }
+
 //---------------------------------------------------------------- events
 int OnInit()
   {
+   if(InpPairOn && (InpMode != 0 || InpPairRank < 1 || InpPairRank > 2)) { Print("pair: needs InpMode 0 and InpPairRank 1 or 2"); return INIT_PARAMETERS_INCORRECT; }
    gvDay = "OD_" + IntegerToString(InpMagic) + "_" + _Symbol;
    gvHoldOn = gvDay + "_HOLD_ON"; gvHoldSl = gvDay + "_HOLD_SL"; gvHoldTp = gvDay + "_HOLD_TP";
    gvSoft = gvDay + "_SOFT"; gvHard = gvDay + "_HARD"; gvWaitTp = gvDay + "_WAIT_TP"; gvWaitHit = gvDay + "_WAIT_HIT";
@@ -989,6 +1123,7 @@ void OnTimer()
    MqlDateTime t; TimeToStruct(ny, t);
    if(t.day_of_week == 0 || t.day_of_week == 6) return;
    int m = NyMinutes(ny);
+   PairDaily(ny);
    LimitCheck();
    HoldCheck();
    NewsWaitCheck(m);
@@ -996,7 +1131,7 @@ void OnTimer()
    if(InpLinkOn && linkState == "open" && !HavePosition() && !LimitPending()) LinkPublish(0, "flat", (long)NowUtc());
    int flatAt = FlatAtMin(ny);
    if(HavePosition() && m >= flatAt) { CloseAll(flatAt <= HhmmToMin(InpFlatHHMM) ? "early-close flat" : "15:55 flat"); return; }
-   if(m >= 570 && m < MathMin(HhmmToMin(InpFlatHHMM), flatAt)) TryEntry(ny);
+   if(m >= 570 && m < MathMin(HhmmToMin(InpFlatHHMM), flatAt)) DayEntry(ny);
   }
 
 void OnTradeTransaction(const MqlTradeTransaction &tx, const MqlTradeRequest &rq, const MqlTradeResult &rs)

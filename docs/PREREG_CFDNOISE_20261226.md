@@ -6,3 +6,6 @@
 **Stage 1, unseen data:** NQ 2010-15 and NQ January 2024 - October 2026. Continue only if the extra trades (messy and after-stop together) average above 0 in both, and t >= 2.0 on both together. S&P and Dow 2010-26 are reported, not used. Also reported: entering one minute later, double cost, and 25 instead of 14 days / marks every 15 minutes (neighbours).
 **Stage 2, accounts (only if stage 1 holds):** all eleven $10K accounts, corrected engine, the second trade priced at the smaller of 57% and (unseen average / 2016-23 average) of its edge and 1 point worse. Official limits: planned losses of both trades together stay inside the daily limit; the second trade is never bigger than the first of that day. FundingPips' 2% daily limit leaves no room after a stop, so only messy mornings there. News windows as for the bot. Not worse by `cfdfair.worse()` and profit +3%, new shuffles, both markets, slow and quick, full and bad edge.
 **Stage 3:** ticks for 2024-26 and the MT5 build before it is used.
+
+## Result (26 Dec 2026): FAIL at stage 1
+Unseen NQ years together +0.049 stops a trade, t 0.55 (2010-15 +0.066, 2024-26 +0.027), against +0.182 on the years where it was found; one minute later or double cost: zero. No account test. The 2016-23 result was luck of looking.

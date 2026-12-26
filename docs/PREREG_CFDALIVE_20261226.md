@@ -8,3 +8,7 @@ CFDHIDDEN showed that CFDRELAY, CFDRELAY2 and CFDCROSS missed a rule: an account
 
 ## Result (26 Dec 2026)
 Old loss limits: PASS at 10 mains, FAIL at FundingPips + FundingPips (typical own cash 145 to 149 in slow 2016-23, bad-case cash in quick 2016-23). After CFDHIDDEN part D the same test was run on the corrected engine (same seeds, no rule changed): **PASS at all 11**. Because the engine changed after the first look, FundingPips + FundingPips is reported as borderline.
+
+## Bot build (v1.36, written before the replay run)
+Two bots on one PC exchange one small file each. Order per day as tested: quiet for 14 days first, then funded, then bought first. The first says "traded" or "out"; the other trades only after "out" (1 to 3 seconds later). Other bot not running that day: go alone. Running but silent: no trade.
+Check (MT5 replay on 2023-26 US100 bars, the harness plays the other account in nine situations, restart at 10:00 every day): who trades and at which minute must equal an independent Python account on every day, and the trades must be the plain bot's. Bar: 0 mistakes. All earlier checks (us, eu, h2, pass, pause, nwait, clean, clock, bands) must stay at 0.

@@ -36,8 +36,10 @@ RUNS = {"us": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"j
         "clock": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_clock.csv"', InpMinClean="1.01", InpClockLots="0.01"),
         # v1.35: challenge risk by balance band and cleanness (test numbers, every band different)
         "bands": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_bands.csv"', InpIsFunded="false", InpEvalRiskPct="3.0", InpPassPct="10.0",
-                      InpChalClean='"0.6/0.8/1.0/1.2"', InpChalMessy='"0/0.3/0.5/0.7"')}
-BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us", "pause": "us", "nwait": "us", "clean": "us", "clock": "us", "bands": "us"}
+                      InpChalClean='"0.6/0.8/1.0/1.2"', InpChalMessy='"0/0.3/0.5/0.7"'),
+        # v1.36: two accounts share the days; the harness plays the other one
+        "pair": dict(InpServerUsDst="true", InpServerEuDst="false", InpJournal='"journal_pair.csv"', InpPairOn="true", InpPairRank="2")}
+BARS = {"us": "us", "eu": "eu", "h2": "us", "pass": "us", "pause": "us", "nwait": "us", "clean": "us", "clock": "us", "bands": "us", "pair": "us"}
 
 
 def main(outdir: str) -> None:
@@ -55,7 +57,7 @@ def main(outdir: str) -> None:
             assert n == 1, (name, n)
         (out / f"EaUnderTest_{tag}.mqh").write_text(s, encoding="utf-8")
         (out / f"EaHarness_{tag}.mq5").write_text(
-            {"pass": "#define H_PASS 0.075\n", "bands": "#define H_PASS 0.10\n", "pause": "#define H_PAUSE\n", "clock": "#define H_CLOCK\n"}.get(tag, "") + f'#define BARS_FILE "us100dk_{BARS[tag]}_m1.csv"\n'
+            {"pass": "#define H_PASS 0.075\n", "bands": "#define H_PASS 0.10\n", "pause": "#define H_PAUSE\n", "clock": "#define H_CLOCK\n", "pair": "#define H_PAIR\n"}.get(tag, "") + f'#define BARS_FILE "us100dk_{BARS[tag]}_m1.csv"\n'
             f'#include "SimBroker.mqh"\n#include "EaUnderTest_{tag}.mqh"\n#include "HarnessMain.mqh"\n',
             encoding="utf-8")
         print(f"wrote EaHarness_{tag}.mq5 + EaUnderTest_{tag}.mqh")

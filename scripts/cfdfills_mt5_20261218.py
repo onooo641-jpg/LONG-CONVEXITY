@@ -410,6 +410,54 @@ def compareclock(jus: str, jp: str) -> None:
     print(f"  trades {len(e)} in {(al[-1] - al[0]).days} days (about one per 21 days), lots {sorted(set(f[9] for f in e))}, first {e[0][1][:10]} (first day of the plain run {min(plain)}), days between trades {min(gap, default=0)}-{max(gap, default=0)}, missed {late}, exits as in the plain run {same} of {len(x)}, mornings skipped {len(sk)}")
 
 
+def comparepair(jus: str, jp: str) -> None:
+    """v1.36: one trade a day over two accounts. The harness played the other account; who trades and when is worked out here again."""
+    print("\n== Two accounts share the days (InpPairOn, rank 2, funded; the harness is the other account)")
+    ev = {}
+    for name, p in (("us", jus), ("pair", jp)):
+        for l in open(p, encoding="utf-8", errors="replace"):
+            f = l.rstrip("\r\n").split(",")
+            if len(f) > 4 and f[3] in ("scenario", "entry", "exit", "pair"):
+                ev.setdefault((name, f[1][:10]), {}).setdefault(f[3], []).append((f[1][11:16], *f[4:]))
+    days = sorted(d for n, d in ev if n == "pair" and "scenario" in ev[n, d])
+    # scenario -> other account: funded, days since its last trade, answer (None = file not of today)
+    O = {0: None, 1: (1, 1, "out"), 2: (1, 1, "traded"), 3: (1, 1, None), 4: (0, 1, None), 5: (0, 25, "traded"), 6: (0, 25, "out"), 7: (1, 1, "claim"), 8: (1, 1, "traded")}
+    last, bad, n, cnt = None, [], 0, {}
+    for d in days:
+        e = ev["pair", d]
+        sc, day = int(e["scenario"][0][1]), pd.Timestamp(d.replace(".", "-"))
+        base = ev.get(("us", d), {})
+        can = [x for x in base.get("entry", []) if x[1] == "ok"]
+        mine = (day - last).days if last is not None else 0
+        o = O[sc]
+        if o is None:
+            want = "09:36"
+        elif o[2] == "claim":
+            want = None
+        else:
+            first = mine >= 14 > o[1] or not (o[1] >= 14 and mine < 14) and (mine > o[1] if mine >= 14 and o[1] >= 14 else not o[0])
+            want = "09:36" if first else "09:37" if o[2] == "out" else None
+        got = [x for x in e.get("entry", []) if x[1] == "ok"]
+        if want and can or got:
+            n += 1
+        if not can and not got:
+            continue
+        cnt[sc, want] = cnt.get((sc, want), 0) + 1
+        if [x[0] for x in got] != ([want] if want else []):
+            bad.append((d, sc, f"traded {[x[0] for x in got]}, expected {want}"))
+        elif want == "09:36" and (got[0][3:6] != can[0][3:6] or e.get("exit") != base.get("exit")) and [x[2:4] for x in e.get("exit", [])] != [x[2:4] for x in base.get("exit", [])]:
+            bad.append((d, sc, "not the same trade as the bot alone"))
+        state = e["pair"][-1][1] if "pair" in e else None                        # after the restart at 10:00
+        if state != ("traded" if got else "out"):
+            bad.append((d, sc, f"file says {state}"))
+        if got:
+            last = pd.Timestamp(d.replace(".", "-"))
+    print(f"  days {len(days)}, trades {n}, situations (scenario, entry): {dict(sorted(cnt.items(), key=str))}")
+    print(f"  mistakes {len(bad)} (bar 0)")
+    for b in bad[:20]:
+        print("   ", b)
+
+
 def comparebands(ref: str, jc: str, jb: str) -> None:
     """v1.35: size by balance band and cleanness (test table 0.6/0.8/1.0/1.2 clean, 0/0.3/0.5/0.7 messy; target 10%, loss 10%) against a separate account in Python."""
     print("\n== Challenge risk by balance band and cleanness (InpChalClean / InpChalMessy)")
@@ -466,6 +514,8 @@ if __name__ == "__main__":
         comparepause(a[1])
     elif a[0] == "--comparewait":
         comparewait(*a[1:4])
+    elif a[0] == "--comparepair":
+        comparepair(*a[1:3])
     elif a[0] == "--comparebands":
         comparebands(*a[1:4])
     elif a[0] == "--compareclock":

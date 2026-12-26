@@ -32,8 +32,49 @@ bool     H_sat = false;
 datetime H_passT = 0;
 #endif
 
+#ifdef H_PAIR                                             // v1.36 test: the harness plays the other account (rank 1); the bot under test is rank 2, funded
+string H_pday = "";
+int    H_k = -1, H_sc = 0;
+void H_Row(string state, bool funded, int quiet)
+  {
+   int fh = FileOpen(InpPairFolder + "\\rank1.csv", FILE_WRITE | FILE_TXT | FILE_ANSI | FILE_COMMON);
+   if(fh == INVALID_HANDLE) { H_Log("partner file failed"); return; }
+   FileWriteString(fh, H_pday + ",1," + (funded ? "1" : "0") + "," + IntegerToString((long)StringToTime(H_pday) / 86400 - quiet) + "," + state);
+   FileClose(fh);
+  }
+// 0 not running today, 1 first / "out", 2 first / "traded", 3 first / never answers, 4 only a challenge, 5 quiet challenge / "traded",
+// 6 quiet challenge / "out", 7 has claimed the day, 8 (16 days in a row) first / "traded"
+void H_Partner()
+  {
+   datetime ny = UtcToNy(NowUtc());
+   int m = NyMinutes(ny);
+   MqlDateTime t; TimeToStruct(ny, t);
+   if(t.day_of_week == 0 || t.day_of_week == 6) return;
+   bool chal = H_sc == 4 || H_sc == 5 || H_sc == 6;
+   int quiet = H_sc == 5 || H_sc == 6 ? 25 : 1;
+   if(NyDay(ny) != H_pday && m >= 540 && m < 575)
+     {
+      H_pday = NyDay(ny); H_k++;
+      int c = H_k % 40;
+      H_sc = c < 24 ? c % 8 : 8;
+      chal = H_sc == 4 || H_sc == 5 || H_sc == 6; quiet = H_sc == 5 || H_sc == 6 ? 25 : 1;
+      Journal("scenario", IntegerToString(H_sc));
+      if(H_sc != 0) H_Row(H_sc == 7 ? "claim" : "ready", !chal, quiet);      // 0: yesterday's file (or none) stays
+     }
+   if(m == 577 && NyDay(ny) == H_pday)
+     {
+      if(H_sc == 1 || H_sc == 6) H_Row("out", !chal, quiet);
+      if(H_sc == 2 || H_sc == 5 || H_sc == 8) H_Row("traded", !chal, quiet);
+     }
+   if(m == 600) { pairDay = ""; pairState = ""; }          // as after a restart of the bot at 10:00
+  }
+#endif
+
 void OnStart()
   {
+#ifdef H_PAIR
+   FileDelete(InpPairFolder + "\\rank1.csv", FILE_COMMON); FileDelete(InpPairFolder + "\\rank2.csv", FILE_COMMON);
+#endif
    FileDelete(InpJournal + ".harness.txt", FILE_COMMON);
    FileDelete(InpJournal);
    GlobalVariablesDeleteAll("OD_");
@@ -89,6 +130,9 @@ void OnStart()
 #endif
         }
       H_i = i; H_now = H_bars[i].time; H_px = H_bars[i - 1].close;
+#ifdef H_PAIR
+      H_Partner();
+#endif
       EA_OnTimer();
       H_Flush();
       if(H_pos)
