@@ -18,3 +18,12 @@ E1 size rounded down to 0.01 lot at the firms where the simulator does not round
 
 ## Result, addendum 2 (26 Dec 2026)
 Rounding 0 to -5%, one evening in ten missed -6 to -12%, bad stops -5 to -42% (Audacity worst; measured tick slip is 0.88 points on average, 99% 6.2, against about 8.4 on 20% of losers here), all plus real costs -19 to -32%. No account turns negative.
+
+**Addendum 3 (26 Dec, before running; Jx: leaving the rest to the trial is irresponsible):**
+F1 the $100K table with the trade's cost inside the loss limits (same seeds as that table; replaces it under the same 1% rule).
+F2 limit audit of the settings in use now, $10K and $100K: per trade the planned loss at the stop, the worst open loss with cost, and position / account, separately for challenge and funded, against each firm's written per-trade and margin limits. Any breach of a written limit is a bug: the size is capped at the limit and the figures replaced.
+**F2 reading (before running F1/F3):** within the written limits: FundingPips Flex (strikes On Demand only), WSFunded (2.5% counts the planned stop; max 2.4%), Blueberry Prime (excluded from the 1.5% rule, article 14072474), Finotive (30x at $10K, used 12x; 2% funded strike modelled), AIFO (40% margin = 20x). Not in the simulator: FXIFY funded 1% closed + floating loss per day (hard breach), Blueberry Flex 1% live loss (first time closes the trade, second time the account).
+**F3:** both added as an immediate loss of the account (for Flex harsher than the rule) from then on.
+
+## Result, addendum 3 (26 Dec 2026)
+$100K -0 to -2.3% (Flex -5 / -8.5%); $10K Flex -15.2 / -7.8%, FXIFY -0.2 / -0.1%. Identical on repeat. The spare still passes at both (`cfdalive_limits`). No other size is above a written limit.

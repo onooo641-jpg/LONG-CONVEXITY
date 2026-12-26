@@ -1,0 +1,48 @@
+Finotive 1-Phase 10K       challenge planned loss 1.66% / 99% 2.40% / max 2.40% | worst open loss 99% 2.79% / max 5.58% | position x account 12.0 / max 12.0 | open loss over 1% 84%, 2% 34.1%, 2.5% 18.3%
+Finotive 1-Phase 10K       funded    planned loss 1.50% / 99% 1.50% / max 1.50% | worst open loss 99% 1.81% / max 2.07% | position x account 10.2 / max 12.0 | open loss over 1% 79%, 2% 0.2%, 2.5% 0.0%
+Blueberry Prime 10K        challenge planned loss 1.12% / 99% 2.40% / max 2.40% | worst open loss 99% 2.61% / max 3.72% | position x account 8.0 / max 8.0 | open loss over 1% 66%, 2% 10.2%, 2.5% 3.1%
+Blueberry Prime 10K        funded    planned loss 1.08% / 99% 2.34% / max 2.34% | worst open loss 99% 2.58% / max 2.86% | position x account 8.0 / max 8.0 | open loss over 1% 64%, 2% 9.1%, 2.5% 2.3%
+Blueberry Flex 10K         challenge planned loss 0.75% / 99% 0.75% / max 0.75% | worst open loss 99% 0.92% / max 2.21% | position x account 5.3 / max 8.0 | open loss over 1% 0%, 2% 0.1%, 2.5% 0.0%
+Blueberry Flex 10K         funded    planned loss 0.75% / 99% 0.75% / max 0.75% | worst open loss 99% 0.93% / max 2.21% | position x account 5.3 / max 8.0 | open loss over 1% 0%, 2% 0.1%, 2.5% 0.0%
+WSFunded Ultra 10K         challenge planned loss 1.15% / 99% 2.40% / max 2.40% | worst open loss 99% 2.62% / max 3.72% | position x account 8.0 / max 8.0 | open loss over 1% 68%, 2% 10.8%, 2.5% 3.8%
+WSFunded Ultra 10K         funded    planned loss 1.10% / 99% 1.88% / max 1.88% | worst open loss 99% 2.13% / max 2.40% | position x account 8.0 / max 8.0 | open loss over 1% 62%, 2% 6.6%, 2.5% 0.0%
+BrightFunded 10K           challenge planned loss 1.14% / 99% 1.95% / max 1.95% | worst open loss 99% 2.20% / max 3.72% | position x account 8.0 / max 8.0 | open loss over 1% 67%, 2% 11.0%, 2.5% 0.1%
+BrightFunded 10K           funded    planned loss 1.09% / 99% 1.88% / max 1.88% | worst open loss 99% 2.09% / max 2.40% | position x account 8.0 / max 8.0 | open loss over 1% 60%, 2% 4.0%, 2.5% 0.0%
+FXIFY Pay Later 200K 10K   challenge planned loss 0.89% / 99% 1.50% / max 1.50% | worst open loss 99% 1.70% / max 3.10% | position x account 6.7 / max 6.7 | open loss over 1% 40%, 2% 0.1%, 2.5% 0.1%
+FXIFY Pay Later 200K 10K   funded    planned loss 0.75% / 99% 0.75% / max 0.75% | worst open loss 99% 0.91% / max 1.03% | position x account 4.9 / max 6.7 | open loss over 1% 0%, 2% 0.0%, 2.5% 0.0%
+FTMO Swing 10K             challenge planned loss 0.84% / 99% 2.30% / max 2.40% | worst open loss 99% 2.37% / max 3.08% | position x account 6.0 / max 6.0 | open loss over 1% 35%, 2% 2.7%, 2.5% 0.6%
+FTMO Swing 10K             funded    planned loss 1.12% / 99% 1.13% / max 1.13% | worst open loss 99% 1.36% / max 1.55% | position x account 7.4 / max 10.0 | open loss over 1% 65%, 2% 0.0%, 2.5% 0.0%
+AIFO 2-Step 10K            challenge planned loss 1.75% / 99% 2.40% / max 2.40% | worst open loss 99% 2.88% / max 3.69% | position x account 13.2 / max 20.0 | open loss over 1% 87%, 2% 43.1%, 2.5% 32.5%
+AIFO 2-Step 10K            funded    planned loss 1.69% / 99% 2.25% / max 2.25% | worst open loss 99% 2.65% / max 3.10% | position x account 12.0 / max 20.0 | open loss over 1% 84%, 2% 29.2%, 2.5% 9.8%
+CMC Direct 10K             challenge planned loss 2.00% / 99% 2.00% / max 2.00% | worst open loss 99% 2.48% / max 2.83% | position x account 13.9 / max 20.0 | open loss over 1% 88%, 2% 64.8%, 2.5% 0.8%
+CMC Direct 10K             funded    planned loss 1.25% / 99% 1.25% / max 1.25% | worst open loss 99% 1.60% / max 1.77% | position x account 8.4 / max 20.0 | open loss over 1% 75%, 2% 0.0%, 2.5% 0.0%
+Audacity Ability One 10K   challenge planned loss 1.49% / 99% 1.50% / max 1.50% | worst open loss 99% 1.85% / max 4.41% | position x account 10.6 / max 20.0 | open loss over 1% 85%, 2% 0.3%, 2.5% 0.1%
+Audacity Ability One 10K   funded    planned loss 2.25% / 99% 2.25% / max 2.25% | worst open loss 99% 2.70% / max 3.10% | position x account 13.1 / max 20.0 | open loss over 1% 84%, 2% 52.0%, 2.5% 17.3%
+FundingPips 10K            challenge planned loss 1.70% / 99% 2.40% / max 2.40% | worst open loss 99% 2.77% / max 6.14% | position x account 13.1 / max 15.8 | open loss over 1% 87%, 2% 36.1%, 2.5% 18.1%
+FundingPips 10K            funded    planned loss 1.85% / 99% 2.40% / max 2.40% | worst open loss 99% 2.78% / max 3.28% | position x account 13.9 / max 15.8 | open loss over 1% 87%, 2% 42.2%, 2.5% 23.9%
+Finotive 1-Phase           challenge planned loss 1.40% / 99% 2.00% / max 2.00% | worst open loss 99% 2.33% / max 4.65% | position x account 10.0 / max 10.0 | open loss over 1% 78%, 2% 22.4%, 2.5% 0.3%
+Finotive 1-Phase           funded    planned loss 1.36% / 99% 1.50% / max 1.50% | worst open loss 99% 1.80% / max 2.95% | position x account 10.0 / max 10.0 | open loss over 1% 75%, 2% 0.2%, 2.5% 0.0%
+Finotive 1-Phase Pro       challenge planned loss 1.37% / 99% 2.00% / max 2.00% | worst open loss 99% 2.33% / max 4.65% | position x account 10.0 / max 10.0 | open loss over 1% 78%, 2% 21.6%, 2.5% 0.3%
+Finotive 1-Phase Pro       funded    planned loss 1.25% / 99% 1.25% / max 1.25% | worst open loss 99% 1.51% / max 3.69% | position x account 8.7 / max 10.0 | open loss over 1% 74%, 2% 0.0%, 2.5% 0.0%
+Venus 1-Step               challenge planned loss 1.00% / 99% 1.00% / max 1.00% | worst open loss 99% 1.25% / max 2.95% | position x account 7.0 / max 18.9 | open loss over 1% 80%, 2% 0.0%, 2.5% 0.0%
+Venus 1-Step               funded    planned loss 1.50% / 99% 1.50% / max 1.50% | worst open loss 99% 1.84% / max 2.07% | position x account 10.4 / max 20.0 | open loss over 1% 80%, 2% 0.2%, 2.5% 0.0%
+Blueberry Prime            challenge planned loss 1.13% / 99% 2.00% / max 2.00% | worst open loss 99% 2.23% / max 3.72% | position x account 8.0 / max 8.0 | open loss over 1% 65%, 2% 9.8%, 2.5% 0.1%
+Blueberry Prime            funded    planned loss 1.12% / 99% 1.88% / max 1.88% | worst open loss 99% 2.12% / max 3.69% | position x account 8.0 / max 8.0 | open loss over 1% 64%, 2% 6.7%, 2.5% 0.0%
+Blueberry Flex             challenge planned loss 0.75% / 99% 0.75% / max 0.75% | worst open loss 99% 0.92% / max 2.21% | position x account 5.3 / max 8.0 | open loss over 1% 0%, 2% 0.1%, 2.5% 0.0%
+Blueberry Flex             funded    planned loss 0.75% / 99% 0.75% / max 0.75% | worst open loss 99% 0.93% / max 2.21% | position x account 5.3 / max 8.0 | open loss over 1% 0%, 2% 0.1%, 2.5% 0.0%
+WSFunded Ultra             challenge planned loss 1.14% / 99% 2.40% / max 2.40% | worst open loss 99% 2.62% / max 3.72% | position x account 8.0 / max 8.0 | open loss over 1% 67%, 2% 10.7%, 2.5% 3.6%
+WSFunded Ultra             funded    planned loss 1.10% / 99% 1.88% / max 1.88% | worst open loss 99% 2.13% / max 2.40% | position x account 8.0 / max 8.0 | open loss over 1% 62%, 2% 6.7%, 2.5% 0.0%
+BrightFunded               challenge planned loss 1.15% / 99% 1.95% / max 1.95% | worst open loss 99% 2.20% / max 3.72% | position x account 8.0 / max 8.0 | open loss over 1% 68%, 2% 11.2%, 2.5% 0.1%
+BrightFunded               funded    planned loss 1.08% / 99% 1.88% / max 1.88% | worst open loss 99% 2.09% / max 2.40% | position x account 8.0 / max 8.0 | open loss over 1% 60%, 2% 4.0%, 2.5% 0.0%
+FXIFY Pay Later 200K       challenge planned loss 0.55% / 99% 1.36% / max 1.50% | worst open loss 99% 1.43% / max 1.86% | position x account 4.0 / max 4.0 | open loss over 1% 7%, 2% 0.0%, 2.5% 0.0%
+FXIFY Pay Later 200K       funded    planned loss 0.50% / 99% 0.50% / max 0.50% | worst open loss 99% 0.60% / max 1.47% | position x account 3.4 / max 4.0 | open loss over 1% 0%, 2% 0.0%, 2.5% 0.0%
+FTMO Swing                 challenge planned loss 0.75% / 99% 0.75% / max 0.75% | worst open loss 99% 0.91% / max 2.21% | position x account 5.2 / max 6.0 | open loss over 1% 0%, 2% 0.1%, 2.5% 0.0%
+FTMO Swing                 funded    planned loss 0.84% / 99% 1.12% / max 1.13% | worst open loss 99% 1.31% / max 1.53% | position x account 6.0 / max 6.0 | open loss over 1% 33%, 2% 0.0%, 2.5% 0.0%
+AIFO 2-Step                challenge planned loss 1.30% / 99% 1.30% / max 1.30% | worst open loss 99% 1.61% / max 3.83% | position x account 9.2 / max 20.0 | open loss over 1% 84%, 2% 0.1%, 2.5% 0.1%
+AIFO 2-Step                funded    planned loss 1.50% / 99% 1.50% / max 1.50% | worst open loss 99% 1.82% / max 2.07% | position x account 9.3 / max 20.0 | open loss over 1% 82%, 2% 0.2%, 2.5% 0.0%
+CMC Direct                 challenge planned loss 1.30% / 99% 1.30% / max 1.30% | worst open loss 99% 1.68% / max 3.87% | position x account 9.3 / max 20.0 | open loss over 1% 84%, 2% 0.1%, 2.5% 0.1%
+CMC Direct                 funded    planned loss 1.25% / 99% 1.25% / max 1.25% | worst open loss 99% 1.60% / max 2.23% | position x account 8.2 / max 20.0 | open loss over 1% 75%, 2% 0.0%, 2.5% 0.0%
+Audacity Ability One       challenge planned loss 1.00% / 99% 1.00% / max 1.00% | worst open loss 99% 1.20% / max 2.95% | position x account 7.0 / max 8.0 | open loss over 1% 64%, 2% 0.1%, 2.5% 0.1%
+Audacity Ability One       funded    planned loss 1.00% / 99% 1.25% / max 1.25% | worst open loss 99% 1.48% / max 2.95% | position x account 8.0 / max 8.0 | open loss over 1% 63%, 2% 0.0%, 2.5% 0.0%
+FundingPips Flex           challenge planned loss 1.50% / 99% 1.50% / max 1.50% | worst open loss 99% 1.86% / max 4.42% | position x account 9.8 / max 20.0 | open loss over 1% 86%, 2% 0.3%, 2.5% 0.1%
+FundingPips Flex           funded    planned loss 0.70% / 99% 1.35% / max 1.35% | worst open loss 99% 1.50% / max 2.33% | position x account 5.0 / max 5.0 | open loss over 1% 21%, 2% 0.0%, 2.5% 0.0%

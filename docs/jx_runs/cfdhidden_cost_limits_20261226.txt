@@ -1,0 +1,4 @@
+Blueberry Flex 10K       16-23 A today:    783/yr day 186 cash  471 red 43.6% | B realistic:    743/yr day 186 cash  505 red 44.4% | C harsh:    551/yr day 193 cash  685 red 49.5% | break-even +4.1 points
+Blueberry Flex 10K       24-26 A today:  1,350/yr day 168 cash  333 red 31.9% | B realistic:  1,309/yr day 168 cash  360 red 32.8% | C harsh:  1,031/yr day 175 cash  514 red 38.4% | break-even +4.2 points
+FXIFY Pay Later 200K 10K 16-23 A today:  1,615/yr day 130 cash   94 red 18.5% | B realistic:  1,555/yr day 130 cash   96 red 19.0% | C harsh:  1,418/yr day 133 cash  111 red 21.6% | break-even +10.6 points
+FXIFY Pay Later 200K 10K 24-26 A today:  1,827/yr day 121 cash   89 red 10.9% | B realistic:  1,763/yr day 121 cash   91 red 11.4% | C harsh:  1,617/yr day 121 cash   98 red 14.1% | break-even +9.6 points

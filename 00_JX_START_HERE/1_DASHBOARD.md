@@ -28,6 +28,8 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **Second check, same day:** missing 1 evening in 10 costs about 6% to 12%. If 1 losing trade in 5 filled 20% worse, FundingPips would earn about 17% less (real ticks were far milder). With all of that plus real costs, FundingPips earns 28% to 29% less and every $10K account is still profitable. [Table](3_ALL_FIRMS_ONE_ACCOUNT.md#second-check-what-else-could-cost-you-26-dec).
 
+**Third check:** every trade size against every firm's written limits. FundingPips is inside them. Two rules were missing and are now in: Blueberry Flex's 1% live loss (5% to 15% less profit) and FXIFY's 1% a day (under 1% less at $10K). The $100K accounts are corrected too: 0% to 2% less.
+
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
 ### Option: a FundingPips spare for the evenings the main account sits out (26 Dec, corrected)
@@ -44,8 +46,8 @@ A second challenge ($77, FundingPips) trades only when the main account doesn't.
 | WSFunded Ultra | $2,537 / $2,710 | **$4,137 / $4,472** | 94 / 98 | $237 / $237 | $237 / $237 | $2,589 / $2,949 |
 | FTMO 2-Step Swing | $2,077 / $2,584 | **$3,469 / $4,079** | 114 / 114 | $196 / $196 | $196 / $196 | $1,963 / $2,499 |
 | BrightFunded Bright | $1,883 / $2,026 | **$3,527 / $3,922** | 100 / 101 | $480 / $384 | $408 / $384 | $1,948 / $2,177 |
-| FXIFY Pay Later | $1,557 / $1,872 | **$2,927 / $3,638** | 133 / 119 | $99 / $89 | $99 / $89 | $1,200 / $1,612 |
-| Blueberry Flex 1-Step | $877 / $1,457 | **$2,310 / $3,292** | 197 / 168 | $465 / $310 | $465 / $310 | $352 / $1,175 |
+| FXIFY Pay Later | $1,550 / $1,867 | **$2,933 / $3,635** | 133 / 119 | $99 / $89 | $99 / $89 | $1,197 / $1,603 |
+| Blueberry Flex 1-Step | $743 / $1,368 | **$2,222 / $3,192** | 197 / 168 | $465 / $310 | $465 / $310 | $224 / $1,071 |
 
 - **All 11 passed** with the 30-day rule and the corrected loss limit: nothing worse, slow and quick payouts, weaker and stronger edge.
 - **The bot must let an account go first when it hasn't traded for 14 days.** Without that, 1 to 3 accounts a year would be closed for inactivity. My first version missed this.
@@ -132,8 +134,8 @@ One backtest history, not a promise.
 | WSFunded Ultra $10K | Ready | $79 | **$2,610 / $2,674** | 92 / 94 | 242 / 221 | $444 / $382 | $237 / $237 | $909 / $632 | $2,145 / $2,148 | 9.5 / 8.6 | $577 / $422 | 452 / 634 |
 | FTMO 2-Step Swing $10K | Ready | $98 | **$2,137 / $2,485** | 113 / 116 | 290 / 266 | $229 / $244 | $196 / $196 | $882 / $588 | $1,531 / $1,835 | 13.8 / 9.6 | $464 / $327 | 461 / 760 |
 | BrightFunded Bright $10K | Ready | $96 | **$1,980 / $1,962** | 95 / 94 | 254 / 239 | $353 / $355 | $384 / $384 | $1,728 / $1,345 | $1,463 / $1,440 | 23.9 / 18.6 | $973 / $782 | 203 / 251 |
-| FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,618 / $1,829** | 130 / 121 | 312 / 246 | $516 / $421 | $94 / $89 | $376 / $260 | $1,080 / $1,301 | 18.2 / 10.8 | $312 / $280 | 519 / 653 |
-| Blueberry Flex 1-Step $10K | Ready | $155 | **$923 / $1,464** | 186 / 168 | 478 / 434 | $283 / $249 | $465 / $310 | $1,354 / $931 | $318 / $838 | 40.6 / 29.4 | $592 / $502 | 156 / 292 |
+| FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,615 / $1,827** | 130 / 121 | 312 / 246 | $516 / $421 | $94 / $89 | $380 / $262 | $1,075 / $1,304 | 18.5 / 10.9 | $318 / $281 | 508 / 650 |
+| Blueberry Flex 1-Step $10K | Ready | $155 | **$783 / $1,350** | 186 / 168 | 491 / 429 | $290 / $247 | $471 / $333 | $1,454 / $1,085 | $227 / $734 | 43.6 / 31.9 | $677 / $559 | 116 / 242 |
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,470 / $5,117** | 67 / 65 | 175 / 141 | $368 / $339 | $219 / $158 | $727 / $474 | $3,446 / $3,886 | 6.6 / 2.6 | $996 / $806 | 449 / 635 |
 | Finotive 1-Phase $10K | ⚠ payout cuts reported, buy later | $110 | **$3,852 / $4,500** | 43 / 43 | 115 / 98 | $359 / $333 | $330 / $220 | $1,336 / $880 | $3,523 / $3,881 | 6.6 / 1.9 | $1,760 / $1,442 | 219 / 312 |
 | Audacity Ability One $10K | Waiting: lot size | $79 | **$4,058 / $4,613** | 134 / 121 | 344 / 281 | $1,533 / $1,484 | $395 / $237 | $1,659 / $1,027 | $2,993 / $3,332 | 15.2 / 9.9 | $1,218 / $1,101 | 333 / 419 |

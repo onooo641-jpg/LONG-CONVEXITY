@@ -70,6 +70,8 @@ def idle(j):
 if __name__ == "__main__":
     R.load()
     V = C.arms()
+    if len(ARGS) > 1:
+        V = {n: x for n, x in V.items() if any(n.startswith(y) for y in ARGS[1].split(","))}
     BASE = N._P["FRAC"]
     seeds = lambda n: range(871, 877) if n == FP else range(311, 315)
     if ARGS[0] == "cost":

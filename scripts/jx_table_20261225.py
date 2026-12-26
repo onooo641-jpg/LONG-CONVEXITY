@@ -28,6 +28,10 @@ def rows():
         x = [y.strip() for y in l.split("|", 4)]
         assert (x[0], x[1]) in o, x[:2]
         o[(x[0], x[1])] = PAT.search(x[4]).groups()
+    for l in (RUN / "firms_limits_20261226.txt").read_text().splitlines():      # CFDHIDDEN addendum 3: $100K with the same fix, and the 1% limits at FXIFY and Blueberry Flex
+        x = [y.strip() for y in l.split("|", 4)]
+        assert (x[0], x[1]) in o, x[:2]
+        o[(x[0], x[1])] = PAT.search(x[4]).groups()
     return o
 
 

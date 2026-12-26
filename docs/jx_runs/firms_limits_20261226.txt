@@ -1,0 +1,30 @@
+Blueberry Flex 10K | 16-23 | slow | now | 783/yr | first money day 186 (10/25/75/90%: 72/112/312/491) | first payout 290 | own cash 471 / 1454 | year 1 227 / - | red 43.6% | fees/yr 677
+Blueberry Flex 10K | 24-26 | slow | now | 1,350/yr | first money day 168 (10/25/75/90%: 71/106/280/429) | first payout 247 | own cash 333 / 1085 | year 1 734 / - | red 31.9% | fees/yr 559
+FXIFY Pay Later 200K 10K | 16-23 | slow | now | 1,615/yr | first money day 130 (10/25/75/90%: 78/95/211/312) | first payout 516 | own cash 94 / 380 | year 1 1,075 / - | red 18.5% | fees/yr 318
+FXIFY Pay Later 200K 10K | 24-26 | slow | now | 1,827/yr | first money day 121 (10/25/75/90%: 79/95/165/246) | first payout 421 | own cash 89 / 262 | year 1 1,304 / - | red 10.9% | fees/yr 281
+Finotive 1-Phase | 16-23 | slow | now | 41,844/yr | first money day 44 (10/25/75/90%: 21/28/71/112) | first payout 3114 | own cash 1950 / 6890 | year 1 39,193 / - | red 2.0% | fees/yr 8,998
+Finotive 1-Phase | 24-26 | slow | now | 45,229/yr | first money day 42 (10/25/75/90%: 22/28/72/115) | first payout 2792 | own cash 1950 / 5200 | year 1 39,834 / - | red 0.9% | fees/yr 7,547
+Finotive 1-Phase Pro | 16-23 | slow | now | 37,947/yr | first money day 43 (10/25/75/90%: 21/25/71/122) | first payout 3664 | own cash 2742 / 9140 | year 1 34,995 / - | red 3.8% | fees/yr 10,262
+Finotive 1-Phase Pro | 24-26 | slow | now | 41,662/yr | first money day 44 (10/25/75/90%: 22/25/72/119) | first payout 3346 | own cash 2742 / 7329 | year 1 37,123 / - | red 1.2% | fees/yr 8,617
+Venus 1-Step | 16-23 | slow | now | 55,782/yr | first money day 67 (10/25/75/90%: 29/39/109/176) | first payout 4422 | own cash 450 / 2250 | year 1 52,062 / - | red 1.6% | fees/yr 1,668
+Venus 1-Step | 24-26 | slow | now | 59,110/yr | first money day 66 (10/25/75/90%: 31/39/109/164) | first payout 5121 | own cash 450 / 1350 | year 1 51,483 / - | red 0.4% | fees/yr 1,140
+Blueberry Prime | 16-23 | slow | now | 38,052/yr | first money day 92 (10/25/75/90%: 52/66/141/193) | first payout 5077 | own cash 2436 / 8896 | year 1 31,789 / - | red 6.9% | fees/yr 6,388
+Blueberry Prime | 24-26 | slow | now | 36,807/yr | first money day 92 (10/25/75/90%: 53/70/136/198) | first payout 4554 | own cash 2436 / 7308 | year 1 30,378 / - | red 4.6% | fees/yr 4,704
+Blueberry Flex | 16-23 | slow | now | 11,390/yr | first money day 186 (10/25/75/90%: 72/112/312/491) | first payout 3046 | own cash 2505 / 6680 | year 1 6,160 / - | red 30.1% | fees/yr 3,646
+Blueberry Flex | 24-26 | slow | now | 16,738/yr | first money day 168 (10/25/75/90%: 71/106/280/429) | first payout 2615 | own cash 1670 / 5845 | year 1 10,761 / - | red 21.6% | fees/yr 3,011
+WSFunded Ultra | 16-23 | slow | now | 28,464/yr | first money day 91 (10/25/75/90%: 45/60/148/235) | first payout 4234 | own cash 1587 / 5819 | year 1 24,169 / - | red 5.9% | fees/yr 3,843
+WSFunded Ultra | 24-26 | slow | now | 28,513/yr | first money day 93 (10/25/75/90%: 46/63/147/214) | first payout 3819 | own cash 1587 / 4232 | year 1 23,003 / - | red 6.4% | fees/yr 2,808
+BrightFunded | 16-23 | slow | now | 24,702/yr | first money day 92 (10/25/75/90%: 44/59/156/240) | first payout 3119 | own cash 2099 / 7870 | year 1 19,552 / - | red 11.9% | fees/yr 5,280
+BrightFunded | 24-26 | slow | now | 23,600/yr | first money day 93 (10/25/75/90%: 45/59/149/232) | first payout 3300 | own cash 1574 / 6296 | year 1 19,003 / - | red 10.6% | fees/yr 4,243
+FXIFY Pay Later 200K | 16-23 | slow | now | 17,229/yr | first money day 126 (10/25/75/90%: 59/77/219/325) | first payout 6584 | own cash 2068 / 5180 | year 1 12,717 / - | red 15.5% | fees/yr 3,960
+FXIFY Pay Later 200K | 24-26 | slow | now | 17,746/yr | first money day 130 (10/25/75/90%: 60/84/221/344) | first payout 6233 | own cash 2068 / 6108 | year 1 12,359 / - | red 18.9% | fees/yr 3,913
+FTMO Swing | 16-23 | slow | now | 14,297/yr | first money day 183 (10/25/75/90%: 64/99/333/553) | first payout 2467 | own cash 1782 / 5940 | year 1 8,562 / - | red 27.1% | fees/yr 2,036
+FTMO Swing | 24-26 | slow | now | 17,137/yr | first money day 164 (10/25/75/90%: 65/98/277/470) | first payout 2482 | own cash 1188 / 4158 | year 1 11,253 / - | red 21.0% | fees/yr 1,585
+AIFO 2-Step | 16-23 | slow | now | 35,483/yr | first money day 78 (10/25/75/90%: 38/51/123/196) | first payout 3677 | own cash 1347 / 4939 | year 1 29,632 / - | red 4.6% | fees/yr 3,744
+AIFO 2-Step | 24-26 | slow | now | 37,984/yr | first money day 78 (10/25/75/90%: 42/52/115/165) | first payout 3656 | own cash 898 / 3143 | year 1 32,758 / - | red 2.0% | fees/yr 2,843
+CMC Direct | 16-23 | slow | now | 34,933/yr | first money day 39 (10/25/75/90%: 16/23/70/109) | first payout 1963 | own cash 1647 / 7322 | year 1 32,191 / - | red 2.9% | fees/yr 10,789
+CMC Direct | 24-26 | slow | now | 35,597/yr | first money day 39 (10/25/75/90%: 16/24/71/115) | first payout 2045 | own cash 1647 / 6039 | year 1 32,302 / - | red 1.8% | fees/yr 8,393
+Audacity Ability One | 16-23 | slow | now | 21,875/yr | first money day 205 (10/25/75/90%: 63/109/353/599) | first payout 14481 | own cash 3843 / 14823 | year 1 11,450 / - | red 24.4% | fees/yr 4,619
+Audacity Ability One | 24-26 | slow | now | 28,693/yr | first money day 168 (10/25/75/90%: 56/98/301/504) | first payout 13946 | own cash 2745 / 11529 | year 1 20,721 / - | red 18.5% | fees/yr 3,663
+FundingPips Flex | 16-23 | slow | now | 22,597/yr | first money day 71 (10/25/75/90%: 32/45/109/168) | first payout 2702 | own cash 1332 / 4662 | year 1 19,926 / - | red 3.2% | fees/yr 2,146
+FundingPips Flex | 24-26 | slow | now | 21,522/yr | first money day 71 (10/25/75/90%: 36/44/113/175) | first payout 2549 | own cash 1332 / 3996 | year 1 18,712 / - | red 2.2% | fees/yr 1,251

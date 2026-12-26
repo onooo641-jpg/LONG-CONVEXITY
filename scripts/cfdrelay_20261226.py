@@ -170,6 +170,10 @@ def arms():
     now = R.setup()
     A.rules()
     v = {n: (R.FIRMS[n], now[n]) for n in now if n.endswith("10K")}
+    if COSTLIM:                                                             # CFDHIDDEN F3: 1% limits as an immediate loss of the account
+        for n in ("FXIFY Pay Later 200K 10K", "Blueberry Flex 10K"):
+            F, x = v[n]
+            v[n] = (replace(F, daily=.01, evals=tuple((e[0], .01, *e[2:]) for e in F.evals) if "Flex" in n else F.evals), x)
     v[FP] = (None, replace(A.BASE, st=1, ask=True, now=True, rs=2, **A.VER["A"]))
     return v
 

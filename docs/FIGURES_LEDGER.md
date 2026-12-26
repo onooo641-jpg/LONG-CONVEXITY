@@ -1131,3 +1131,5 @@ Raw output for every command above is in `docs/jx_runs/`.
 | CFDHIDDEN real / harsh costs, break-even points | table on page 3 | `COSTLIM=1 uv run python -u -m scripts.cfdhidden_20261226 cost` | docs/jx_runs/cfdhidden_cost_fixed_20261226.txt |
 | CFDALIVE main + FundingPips spare with the 30-day rule | 11 of 11 PASS, table on page 1 | `COSTLIM=1 uv run python -u -m scripts.cfdalive_20261226 "Finotive,Blueberry,WSFunded,BrightFunded,FXIFY,FTMO,AIFO,CMC,Audacity,FundingPips"` (x2 identical) | docs/jx_runs/cfdalive_20261226.txt |
 | CFDHIDDEN addendum 2: rounding, missed evenings, bad stops | table on page 3 | `uv run python -u -m scripts.cfdhidden2_20261226` | docs/jx_runs/cfdhidden2_20261226.txt |
+| $100K accounts (cost in the limits) and the 1% limits at FXIFY / Blueberry Flex | tables on page 3 | `uv run python -u -m scripts.cfdlimits_20261226 table "range(311, 315)"` (x2 identical) | docs/jx_runs/firms_limits_20261226.txt |
+| Limit audit of all trade sizes | page 3 | `uv run python -u -m scripts.cfdlimits_20261226 audit` | docs/jx_runs/cfdlimits_audit_20261226.txt |
