@@ -168,6 +168,7 @@ function Show-Menu {
         Write-Host '  5  Make the report for Claude (a file on the desktop)'
         Write-Host '  6  Test that the PC wakes up by itself (it sleeps for about 4 minutes)'
         Write-Host '  7  Stop waking the PC'
+        Write-Host '  8  The bot is gone from the chart: start it again'
         Write-Host '  0  Close this window'
         $c = (Read-Host 'Type a number').Trim()
         try {
@@ -175,6 +176,7 @@ function Show-Menu {
             elseif ($Stages.Contains($c)) { Set-Stage $c }
             elseif ($c -eq '5') { Write-Host "Saved: $(New-Report). Send that file to Claude." -ForegroundColor Green }
             elseif ($c -eq '6') { & (Join-Path $PSScriptRoot 'install.ps1') -Test }
+            elseif ($c -eq '8') { Write-Host "Bot: $(Repair-Bot (Select-Terminal) 30)" }
             elseif ($c -eq '7') { & (Join-Path $PSScriptRoot 'install.ps1') -Remove }
         } catch { Write-Host "STOPPED: $($_.Exception.Message)" -ForegroundColor Red }
     }

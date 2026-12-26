@@ -165,6 +165,7 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False, after=False):
         p.update(InpProgram=f"{label} funded after payout 1", InpRiskPct=AFTER[key])
     if ahead:
         p.update(InpProgram=f"{label} funded, ${AT[key]} ahead", InpRiskPct=AHEAD[key])
+    p["InpProgram"] = p["InpProgram"].replace(",", "")         # the journal is comma-separated: a comma here shifts every column (26 Dec)
     assert set(ORDER) == set(p), set(ORDER) ^ set(p)
     named = re.search(r"(\d+)k$", key)                       # a file named for a size must carry that size (24 Dec: ftmo10k first had $100K)
     assert p["InpAccountSize"] == (int(named[1]) * 1000 if named else 100_000), (key, p["InpAccountSize"])
@@ -190,7 +191,7 @@ def main():
             usd, risk = BUDGET[key]
             path = OUT / f"{key}_challenge_budget{usd}.set"
             t = re.sub(r"InpEvalRiskPct=.*?\r", f"InpEvalRiskPct={fmt(risk)}\r", preset(key, False))
-            path.write_bytes(b"\xff\xfe" + re.sub(r"(InpProgram=.*?)\r", rf"\1, ${usd} budget\r", t).encode("utf-16-le"))
+            path.write_bytes(b"\xff\xfe" + re.sub(r"(InpProgram=.*?)\r", rf"\1 ${usd} budget\r", t).encode("utf-16-le"))
             print(path.name)
         if key in STAGE2:
             path = OUT / f"{key}_funded_after_first_payout.set"

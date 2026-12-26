@@ -154,9 +154,10 @@ function Start-Night {
     Set-Awake $true
     if ((Find-Journals).Count -eq 0) { Say 'PROBLEM: the bot journal was not found. Is the bot on a chart in MT5?' }
     Start-Mt5
-    $sure = 0
+    $sure = 0; $min = 0
     while ($true) {
         Start-Sleep -Seconds 60
+        if ((++$min % 10) -eq 0 -and @(Get-Terminals | Where-Object { (Test-Path (Join-Path $_.Data 'openingdrive_start.ini')) -and -not (Test-Bot $_) }).Count) { Say 'the bot is gone: starting it again'; Start-Mt5 }
         $ny = Get-Ny; $a = Get-Action (Get-BotState @(Read-Journals) $ny) ($ny.Hour * 60 + $ny.Minute)
         if ($a -eq 'stay') { $sure = 0; continue }
         $sure++

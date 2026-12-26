@@ -32,6 +32,13 @@ def test_after_payout_files():
         assert margin <= size * 2 / 3, (key, margin)
 
 
+def test_no_comma_in_the_label():
+    """The bot's journal is comma-separated and starts with this label: a comma shifts the columns, and the PC could sleep during a trade."""
+    for f in OUT.glob("*.set"):
+        t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+        assert "," not in t["InpProgram"], f.name
+
+
 def test_budget_file():
     """CFD154: the $154-budget challenge file differs from the plan's only in name and risk (1.4%)."""
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))

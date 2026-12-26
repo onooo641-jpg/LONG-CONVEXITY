@@ -33,7 +33,7 @@ It installs the bot, finds the Nasdaq symbol, loads the right settings, switches
 **What happens at night:** the PC wakes at 10:12pm Malaysia time (9:12pm in US summer time), Monday to Friday, checks that the bot is running and restarts it if not. The bot trades at 10:36pm. The PC sleeps about 3 minutes after the trade closes: about 2 hours on an average night, until about 5am on about 1 night in 8. If you are using the PC, it stays on.
 - `BOT STATUS.txt` on the desktop says in one line what to do: nothing, target reached, payout ready, or a problem.
 - `night_log.txt` in the bot's folder shows each night, with PROBLEM or WARNING if something was wrong.
-- If the PC was restarted: log in to Windows. The bot comes back at the next wake-up.
+- If the PC or MT5 was restarted: log in to Windows. The bot comes back at the next wake-up, or right away with START.bat, choice **8**.
 - If the trial isn't $10K, START.bat adjusts the size by itself.
 - **Windows test of START.bat still running (26 Dec).** Wait for the result here before using it.
 
