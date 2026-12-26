@@ -1,0 +1,55 @@
+Finotive 1-Phase 10K     now   3,852 median  3,810 | day  45 slow 121 | cash  330 /  1320 | year 1  3,361 | red  7.5% | $100K bought/yr 0.0, 0% of days | worst fall bad case  2,133
+Finotive 1-Phase 10K     M=0  28,946 median 28,339 | day  45 slow 121 | cash  440 /  1502 | year 1  4,431 | red 16.5% | $100K bought/yr 9.4, 67% of days | worst fall bad case  9,100 | +651% ['own cash', 'bad-case cash', 'mean cash', 'red'] | below the $10K result 5%
+Finotive 1-Phase 10K     M=1  26,674 median 25,750 | day  45 slow 121 | cash  341 /  1321 | year 1  2,537 | red  7.8% | $100K bought/yr 8.6, 61% of days | worst fall bad case  8,617 | +592% ['own cash', 'mean cash', 'year 1'] | below the $10K result 8%
+Finotive 1-Phase 10K     M=2  25,162 median 24,781 | day  45 slow 121 | cash  330 /  1321 | year 1  1,994 | red  7.5% | $100K bought/yr 8.0, 57% of days | worst fall bad case  9,100 | +553% ['year 1'] | below the $10K result 8%
+PICK Finotive 1-Phase 10K:none
+Blueberry Prime 10K      now   3,597 median  3,486 | day  93 slow 199 | cash  425 /  1319 | year 1  2,550 | red 14.2% | $100K bought/yr 0.0, 0% of days | worst fall bad case  1,553
+Blueberry Prime 10K      M=0  21,016 median 21,108 | day  93 slow 199 | cash  508 /  1546 | year 1  1,868 | red 22.5% | $100K bought/yr 2.3, 53% of days | worst fall bad case  8,120 | +484% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | below the $10K result 14%
+Blueberry Prime 10K      M=1  18,977 median 19,259 | day  93 slow 199 | cash  448 /  1344 | year 1  1,806 | red 15.8% | $100K bought/yr 2.1, 47% of days | worst fall bad case  7,308 | +428% ['own cash', 'mean cash', 'year 1', 'red'] | below the $10K result 16%
+Blueberry Prime 10K      M=2  16,923 median 15,936 | day  93 slow 199 | cash  443 /  1338 | year 1  1,984 | red 14.8% | $100K bought/yr 1.9, 42% of days | worst fall bad case  7,308 | +370% ['own cash', 'mean cash', 'year 1'] | below the $10K result 19%
+PICK Blueberry Prime 10K:none
+Blueberry Flex 10K       now     828 median    724 | day 185 slow 492 | cash  465 /  1550 | year 1    315 | red 42.0% | $100K bought/yr 0.0, 0% of days | worst fall bad case  1,550
+Blueberry Flex 10K       M=0   3,420 median    628 | day 185 slow 492 | cash  620 /  1638 | year 1    134 | red 44.2% | $100K bought/yr 0.7, 26% of days | worst fall bad case  4,175 | +313% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | below the $10K result 34%
+Blueberry Flex 10K       M=1   2,085 median    478 | day 185 slow 492 | cash  465 /  1550 | year 1    312 | red 42.0% | $100K bought/yr 0.5, 15% of days | worst fall bad case  4,175 | +152% ['mean cash'] | below the $10K result 32%
+Blueberry Flex 10K       M=2   1,467 median    614 | day 185 slow 492 | cash  465 /  1550 | year 1    312 | red 42.0% | $100K bought/yr 0.3, 9% of days | worst fall bad case  3,340 | +77% not worse | below the $10K result 25%
+PICK Blueberry Flex 10K:2
+WSFunded Ultra 10K       now   2,671 median  2,503 | day 101 slow 260 | cash  237 /   924 | year 1  2,079 | red 12.0% | $100K bought/yr 0.0, 0% of days | worst fall bad case  1,264
+WSFunded Ultra 10K       M=0  16,945 median 15,841 | day 101 slow 260 | cash  316 /   948 | year 1  1,229 | red 17.0% | $100K bought/yr 4.2, 55% of days | worst fall bad case  5,819 | +534% ['own cash', 'mean cash', 'year 1', 'red'] | below the $10K result 16%
+WSFunded Ultra 10K       M=1  15,541 median 13,976 | day 101 slow 260 | cash  237 /   948 | year 1  1,172 | red 12.2% | $100K bought/yr 3.8, 50% of days | worst fall bad case  5,401 | +482% ['mean cash', 'year 1'] | below the $10K result 16%
+WSFunded Ultra 10K       M=2  14,134 median 12,585 | day 101 slow 260 | cash  237 /   924 | year 1  1,383 | red 12.0% | $100K bought/yr 3.4, 44% of days | worst fall bad case  5,290 | +429% ['year 1'] | below the $10K result 21%
+PICK WSFunded Ultra 10K:none
+BrightFunded 10K         now   2,044 median  1,887 | day  98 slow 247 | cash  480 /  1737 | year 1  1,309 | red 23.0% | $100K bought/yr 0.0, 0% of days | worst fall bad case  2,016
+BrightFunded 10K         M=0  12,618 median  9,290 | day  98 slow 247 | cash  576 /  1805 | year 1    421 | red 36.0% | $100K bought/yr 4.7, 46% of days | worst fall bad case  7,346 | +517% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | below the $10K result 25%
+BrightFunded 10K         M=1  11,045 median  6,800 | day  98 slow 247 | cash  480 /  1824 | year 1    692 | red 24.8% | $100K bought/yr 4.0, 39% of days | worst fall bad case  6,529 | +440% ['bad-case cash', 'mean cash', 'year 1', 'red'] | below the $10K result 28%
+BrightFunded 10K         M=2   9,968 median  5,522 | day  98 slow 247 | cash  480 /  1737 | year 1    977 | red 23.0% | $100K bought/yr 3.5, 35% of days | worst fall bad case  6,296 | +388% ['mean cash', 'year 1'] | below the $10K result 30%
+PICK BrightFunded 10K:none
+FXIFY Pay Later 200K 10K now   1,631 median  1,581 | day 136 slow 352 | cash  104 /   425 | year 1  1,013 | red 21.2% | $100K bought/yr 0.0, 0% of days | worst fall bad case    593
+FXIFY Pay Later 200K 10K M=0   8,201 median  5,288 | day 136 slow 352 | cash  121 /   425 | year 1    559 | red 22.0% | $100K bought/yr 2.8, 43% of days | worst fall bad case  4,156 | +403% ['own cash', 'mean cash', 'year 1', 'red'] | below the $10K result 30%
+FXIFY Pay Later 200K 10K M=1   6,140 median  2,438 | day 136 slow 352 | cash  104 /   425 | year 1    998 | red 21.2% | $100K bought/yr 2.0, 30% of days | worst fall bad case  4,141 | +276% not worse | below the $10K result 28%
+FXIFY Pay Later 200K 10K M=2   4,410 median  1,309 | day 136 slow 352 | cash  104 /   425 | year 1  1,013 | red 21.2% | $100K bought/yr 1.3, 20% of days | worst fall bad case  3,206 | +170% not worse | below the $10K result 28%
+PICK FXIFY Pay Later 200K 10K:1
+FTMO Swing 10K           now   2,200 median  2,153 | day 113 slow 294 | cash  196 /   882 | year 1  1,502 | red 17.8% | $100K bought/yr 0.0, 0% of days | worst fall bad case    987
+FTMO Swing 10K           M=0   7,488 median  5,100 | day 113 slow 294 | cash  226 /   905 | year 1    732 | red 22.2% | $100K bought/yr 1.8, 48% of days | worst fall bad case  3,662 | +240% ['own cash', 'mean cash', 'year 1', 'red'] | below the $10K result 30%
+FTMO Swing 10K           M=1   6,695 median  4,148 | day 113 slow 294 | cash  196 /   882 | year 1    970 | red 17.8% | $100K bought/yr 1.6, 42% of days | worst fall bad case  3,564 | +204% ['year 1'] | below the $10K result 31%
+FTMO Swing 10K           M=2   6,047 median  3,491 | day 113 slow 294 | cash  196 /   882 | year 1  1,307 | red 17.8% | $100K bought/yr 1.4, 37% of days | worst fall bad case  3,564 | +175% ['year 1'] | below the $10K result 32%
+PICK FTMO Swing 10K:none
+AIFO 2-Step 10K          now   4,520 median  4,318 | day  73 slow 179 | cash  237 /   743 | year 1  3,245 | red  6.8% | $100K bought/yr 0.0, 0% of days | worst fall bad case  1,612
+AIFO 2-Step 10K          M=0  25,947 median 24,852 | day  73 slow 179 | cash  249 /   869 | year 1  4,723 | red 12.0% | $100K bought/yr 5.9, 70% of days | worst fall bad case  5,388 | +474% ['own cash', 'bad-case cash', 'mean cash', 'red'] | below the $10K result 4%
+AIFO 2-Step 10K          M=1  24,815 median 23,666 | day  73 slow 179 | cash  237 /   790 | year 1  3,951 | red  7.2% | $100K bought/yr 5.7, 67% of days | worst fall bad case  5,388 | +449% ['bad-case cash', 'mean cash'] | below the $10K result 5%
+AIFO 2-Step 10K          M=2  23,437 median 22,538 | day  73 slow 179 | cash  237 /   785 | year 1  3,344 | red  6.8% | $100K bought/yr 5.4, 63% of days | worst fall bad case  5,388 | +419% ['bad-case cash', 'mean cash'] | below the $10K result 7%
+PICK AIFO 2-Step 10K:none
+CMC Direct 10K           now   2,566 median  2,440 | day  39 slow 115 | cash  596 /  2385 | year 1  2,116 | red 17.8% | $100K bought/yr 0.0, 0% of days | worst fall bad case  3,343
+CMC Direct 10K           M=0  21,708 median 21,203 | day  39 slow 115 | cash  998 /  2753 | year 1  1,589 | red 32.5% | $100K bought/yr 11.4, 58% of days | worst fall bad case  9,882 | +746% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | below the $10K result 15%
+CMC Direct 10K           M=1  19,438 median 17,517 | day  39 slow 115 | cash  800 /  2583 | year 1    971 | red 23.0% | $100K bought/yr 10.2, 52% of days | worst fall bad case  9,882 | +657% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | below the $10K result 16%
+CMC Direct 10K           M=2  17,972 median 16,225 | day  39 slow 115 | cash  669 /  2430 | year 1  1,225 | red 19.2% | $100K bought/yr 9.4, 48% of days | worst fall bad case  8,784 | +600% ['own cash', 'mean cash', 'year 1', 'red'] | below the $10K result 18%
+PICK CMC Direct 10K:none
+Audacity Ability One 10K now   4,050 median  3,842 | day 137 slow 353 | cash  474 /  1580 | year 1  2,409 | red 17.2% | $100K bought/yr 0.0, 0% of days | worst fall bad case  2,765
+Audacity Ability One 10K M=0  12,248 median  9,089 | day 137 slow 353 | cash  711 /  1942 | year 1    526 | red 32.0% | $100K bought/yr 4.5, 50% of days | worst fall bad case  7,686 | +202% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | below the $10K result 38%
+Audacity Ability One 10K M=1  11,713 median  7,984 | day 137 slow 353 | cash  553 /  1738 | year 1    824 | red 25.0% | $100K bought/yr 4.2, 46% of days | worst fall bad case  8,235 | +189% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | below the $10K result 39%
+Audacity Ability One 10K M=2  11,031 median  7,162 | day 137 slow 353 | cash  474 /  1580 | year 1  1,227 | red 17.5% | $100K bought/yr 3.9, 43% of days | worst fall bad case  7,686 | +172% ['mean cash', 'year 1'] | below the $10K result 40%
+PICK Audacity Ability One 10K:none
+FundingPips 10K          now   5,303 median  5,242 | day  53 slow 137 | cash  177 /   724 | year 1  3,762 | red  3.0% | $100K bought/yr 0.0, 0% of days | worst fall bad case  1,366
+FundingPips 10K          M=0  16,067 median 15,507 | day  53 slow 137 | cash  222 /   728 | year 1  4,341 | red  8.0% | $100K bought/yr 2.4, 68% of days | worst fall bad case  3,996 | +203% ['own cash', 'mean cash', 'red'] | below the $10K result 6%
+FundingPips 10K          M=1  15,130 median 14,644 | day  53 slow 137 | cash  222 /   724 | year 1  3,469 | red  3.5% | $100K bought/yr 2.3, 63% of days | worst fall bad case  4,210 | +185% ['own cash', 'year 1', 'red'] | below the $10K result 6%
+FundingPips 10K          M=2  14,388 median 13,644 | day  53 slow 137 | cash  177 /   724 | year 1  3,159 | red  3.0% | $100K bought/yr 2.2, 59% of days | worst fall bad case  3,996 | +171% ['year 1'] | below the $10K result 8%
+PICK FundingPips 10K:none

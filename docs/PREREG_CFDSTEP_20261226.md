@@ -9,3 +9,11 @@ Jx: "I primarily want to improve on 1 account now not when 2 accounts."
 **Rules check:** one account at a time, no extra accounts, no copying; sizes are the firms' normal products. A bigger account is a bigger payout request: more likely to be looked at (not priced).
 
 Before any run: at FXIFY ($200K, $5 + $1,029 on passing) "its fee" means both together.
+
+## Stage 1 result
+Profit x2 to x8 everywhere, same first payout day, but `worse()` is empty only at Blueberry Flex (M 2) and FXIFY (M 1). Elsewhere the first year is lower or own cash higher: one jump from $10K to $100K takes a $450-$835 bite out of the first payouts.
+
+## Second look (declared as such, written before running): climb in steps
+Rungs $10K, $25K, $50K, $100K. When the account fails, buy the largest size whose price p leaves at least M x p of the payouts-minus-fees after paying it; $10K otherwise. So at most 1/(1+M) of what has been earned is spent on one purchase. M = 2, 4, 8.
+$25K and $50K use the $100K settings and rules (all percentages) and the list prices in `scripts/cfdbestsize_20261224.py`; Blueberry's reset is 2 x the price, firm minimum payouts in dollars are rescaled. FundingPips $25K/$50K: 5x funded limit as at $100K, which is lower than their lot tiers allow, so cautious.
+Stage 1 seeds 421-422 (2016-23, slow), stage 2 seeds 423-426, same bars. **Tie-break fixed now:** best profit among the M that are "not worse". No third look at this idea.
