@@ -26,6 +26,8 @@ Two things were missing. Both are fixed in every $10K figure on this page:
 
 With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) FundingPips earns **$5,102 / $5,590**. In the **harsh case** (also 8% Malaysian service tax, 3% on payouts and fills 1 point worse again) it earns $4,713 / $5,285. Every $10K account stays profitable in both. All firms: [cost list](3_ALL_FIRMS_ONE_ACCOUNT.md#every-cost-at-every-firm-26-dec).
 
+**Second check, same day:** missing 1 evening in 10 costs about 6% to 12%. If 1 losing trade in 5 filled 20% worse, FundingPips would earn about 17% less (real ticks were far milder). With all of that plus real costs, FundingPips earns 28% to 29% less and every $10K account is still profitable. [Table](3_ALL_FIRMS_ONE_ACCOUNT.md#second-check-what-else-could-cost-you-26-dec).
+
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
 ### Option: a FundingPips spare for the evenings the main account sits out (26 Dec, corrected)

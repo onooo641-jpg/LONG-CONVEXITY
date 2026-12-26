@@ -304,6 +304,28 @@ Profit a year, 2016-23 / 2024-26:
 | Income tax | **No** | May well apply. The foreign-income exemption generally needs tax paid abroad. Ask a tax agent or LHDN |
 | A firm that pays late, cuts or refuses a payout | **No** | The biggest risk left. No table can price it |
 
+### Second check: what else could cost you (26 Dec)
+Change in yearly profit, 2016-23 / 2024-26:
+
+| $10K account | Size rounded to 0.01 lot | You miss 1 evening in 10 | 1 losing trade in 5 fills 20% worse | All of it, plus real costs |
+|---|---|---|---|---|
+| FundingPips | already in | -10% / -9% | -17% / -16% | **-29% / -28%** |
+| AIFO | -1% / -2% | -10% / -9% | -6% / -5% | **-19% / -19%** |
+| Audacity | -2% / -1% | -9% / -6% | -23% / -42% | **-29% / -29%** |
+| Finotive | -2% / -1% | -10% / -9% | -9% / -11% | **-23% / -22%** |
+| Blueberry Prime | 0% / -4% | -12% / -11% | -6% / -8% | **-22% / -24%** |
+| CMC | -2% / 0% | -7% / -7% | -9% / -9% | **-23% / -20%** |
+| WSFunded | +1% / -4% | -9% / -9% | -5% / -9% | **-20% / -22%** |
+| FTMO | -3% / -5% | -10% / -12% | -8% / -11% | **-20% / -27%** |
+| BrightFunded | -2% / -4% | -10% / -11% | -17% / -14% | **-28% / -30%** |
+| FXIFY | -3% / -4% | -9% / -9% | -8% / -7% | **-21% / -25%** |
+| Blueberry Flex | -5% / -5% | -12% / -10% | -19% / -12% | **-32% / -28%** |
+
+- **Every account stays profitable with all of it together.**
+- **Bad stop fills are by far the harshest test here.** On 730 real tick trades the stop filled 0.9 points worse on average, and only about 1 in 100 filled more than 6 points worse. This test takes about 8 points on one losing trade in five. A firm's own server can differ, so the trial must show it.
+- **Audacity is the most fragile:** its trade size sits close to its loss limit.
+- **Prices are the normal ones, not sale prices.** FundingPips $77 (third-party list), Finotive $110 and WSFunded $79 (earlier third-party list), BrightFunded EUR 87. Blueberry, CMC, Audacity, AIFO and FTMO are from their own pages. Lucid's $80 needs a code ($115 without).
+
 **$100K accounts:** not rerun with the loss-limit fix. Expect up to about 6% less.
 
 **Futures (Z), my estimate, 2024-26, without extra bad fills:**
