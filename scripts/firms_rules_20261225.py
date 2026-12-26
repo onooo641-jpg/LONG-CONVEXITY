@@ -52,6 +52,8 @@ class Firm:
     minpay: float = .001
     daybal: bool = False
     com: float = 0.                                                         # commission, round trip, in index points at an index of 29,919
+    hi: tuple = ()                                                          # Audacity: (profit in the request, split from there on)
+    back: float = 0.                                                        # refund at the first payout if not the whole fee (upgrades are not refunded)
 
 
 E1 = lambda t, d, m, days=0, pd=0: (t, d, m, days, pd)
@@ -59,8 +61,8 @@ FIRMS = {
     "Finotive 1-Phase": Firm(650, (E1(.10, .04, .075, 0, 3),), .04, .075, .8, (.02, .01), (10, 10), 7, first=0, strike=(.02, 5, .1), arrive=(5, 1), minpay=.01, daybal=True),
     "Finotive 1-Phase Pro": Firm(914, (E1(.10, .04, .08, 0, 3),), .04, .08, .8, (.02, .0125), (10, 10), 7, first=0, strike=(.02, 5, .1), arrive=(5, 1), minpay=.01, daybal=True),
     "Venus 1-Step": Firm(450, (E1(.08, .06, .15),), .06, .15, .95, (.01, .01), (20, 20), 14, days=5, proc=(2, 1), arrive=(4, 2), minpay=100 / .95 / 1e5, cyc=True),
-    "Blueberry Prime": Firm(812, (E1(.08, .04, .10), E1(.06, .04, .10)), .04, .10, .8, (.02, .0125), (8, 8), 14, pdays=3, reset=1624.),
-    "Blueberry Flex": Firm(835, (E1(.12, .03, .12),), .03, .12, .85, (.0075, .0075), (8, 8), 14, reset=1670., skip=True, minpay=.01),
+    "Blueberry Prime": Firm(812, (E1(.08, .04, .10), E1(.06, .04, .10)), .04, .10, .8, (.02, .0125), (8, 8), 14, pdays=3, reset=1624., arrive=(14, 2)),
+    "Blueberry Flex": Firm(835, (E1(.12, .03, .12),), .03, .12, .85, (.0075, .0075), (8, 8), 14, reset=1670., skip=True, minpay=.01, arrive=(14, 2)),
     "WSFunded Ultra": Firm(529, (E1(.10, .05, .10, 4), E1(.05, .05, .10, 4)), .05, .10, .8, (.02, .0125), (8, 8), 10, first=15, days=4, wait=(5, 2), proc=(2, 1), arrive=(2, 1), news="5", daybal=True),
     "BrightFunded": Firm(524.7, (E1(.08, .04, .08, 0, 3), E1(.05, .04, .08, 0, 3)), .04, .08, .8, (.015, .0125), (8, 8), 14, wait=(3, 1), proc=(1, 0), arrive=(3, 1), news="5", cyc=True),
     "FXIFY Pay Later 200K": Firm(5, (E1(.05, .04, .08),), .04, .08, .9, (.015, .005), (4, 4), 0, first=0, size=2e5, trail=True, qdays=7, buffer=.02, thr=.005, act=1029., wait=(3, 1), proc=(3, 1), news="2",
@@ -68,7 +70,7 @@ FIRMS = {
     "FTMO Swing": Firm(594, (E1(.10, .05, .10, 4), E1(.05, .05, .10, 4)), .05, .10, .8, (.0075, .0075), (6, 6), 14, refund=True, pwait=(2, 1), proc=(2, 1), arrive=(4, 2), minpay=.0005),
     "AIFO 2-Step": Firm(449, (E1(.08, .05, .10, 3), E1(.05, .05, .10, 3)), .05, .10, .8, (.01, .01), (20, 20), 14, wait=(1, 1), proc=(3, 1), arrive=(6, 2), news="fomc", daybal=True),
     "CMC Direct": Firm(549, (E1(.10, .04, .06, 3),), .04, .06, .8, (.01, .01), (20, 20), 1, first=0, refund=True, wait=(2, 2), proc=(1, 1), arrive=(3, 1), minpay=.0005, daybal=True, com=1.496),
-    "Audacity Ability One": Firm(549, (E1(.10, .03, .06),), .03, .06, .75, (.01, .01), (8, 8), 14, cons=.5, proc=(3, 1)),
+    "Audacity Ability One": Firm(549, (E1(.10, .03, .06),), .03, .06, .75, (.01, .01), (8, 8), 14, cons=.5, proc=(3, 1), hi=(.10, .85)),
 }
 REG = {"Finotive 1-Phase Pro": "Finotive 1-Phase Pro 100K", "Venus 1-Step": "Venus 1-Step 100K", "Finotive 1-Phase": "Finotive 1-Phase 100K", "Blueberry Prime": "Blueberry Prime 2-Step 100K",
        "WSFunded Ultra": "WSFunded Ultra 100K", "BrightFunded": "BrightFunded Bright 100K", "FXIFY Pay Later 200K": "FXIFY Pay Later 200K", "Blueberry Flex": "Blueberry Flex 1-Step 100K",
@@ -168,7 +170,7 @@ def run(path, F, a, edge="66"):
         ever = True
         x = part()
         w = t if not arrive else N.wd_add(t // DAY, arrive) * DAY + 720
-        v = (F.strike[2] if struck else F.split) * x
+        v = (F.strike[2] if struck else F.hi[1] if F.hi and x >= F.hi[0] * K - 1e-6 else F.split) * x
         if a.cut and luck.random() < a.cut[0]:
             v = a.cut[1] * x
         v -= 15. if K < 5e4 and 0 < v < 500 else 0.                             # transfer cost on small payouts (assumption)
@@ -177,7 +179,7 @@ def run(path, F, a, edge="66"):
         if w < hi or not arrive:
             ev.append((w, v))
             if F.refund and npay == 1:
-                ev.append((w, F.fee))
+                ev.append((w, F.back or F.fee))
         kept = bal - F.buffer * K - x if a.kp else 0.
         bal = F.buffer * K + kept
         if F.trail:
