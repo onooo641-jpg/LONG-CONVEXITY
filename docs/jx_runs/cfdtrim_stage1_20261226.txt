@@ -1,0 +1,99 @@
+Finotive 1-Phase 10K     challenge x1.00 funded x0.94 | normal -0.9%, bad stops +2.4% | day 44 (44) cash 330 (330) | too little
+Finotive 1-Phase 10K     challenge x1.00 funded x0.88 | normal -5.6%, bad stops -2.3% | day 44 (44) cash 330 (330) | ['year 1']
+Finotive 1-Phase 10K     challenge x0.94 funded x1.00 | normal -0.5%, bad stops +0.7% | day 43 (44) cash 330 (330) | ['red']
+Finotive 1-Phase 10K     challenge x0.94 funded x0.94 | normal -1.2%, bad stops +2.8% | day 44 (44) cash 330 (330) | ['bad-case cash', 'red']
+Finotive 1-Phase 10K     challenge x0.94 funded x0.88 | normal -5.9%, bad stops -1.2% | day 44 (44) cash 302 (330) | ['year 1', 'red']
+Finotive 1-Phase 10K     challenge x0.88 funded x1.00 | normal -2.8%, bad stops -2.6% | day 44 (44) cash 330 (330) | ['year 1', 'red']
+Finotive 1-Phase 10K     challenge x0.88 funded x0.94 | normal -3.1%, bad stops -0.4% | day 44 (44) cash 330 (330) | ['year 1', 'red']
+Finotive 1-Phase 10K     challenge x0.88 funded x0.88 | normal -7.4%, bad stops -4.4% | day 44 (44) cash 301 (330) | ['year 1', 'red']
+BEST Finotive 1-Phase 10K: none
+Blueberry Prime 10K      challenge x1.00 funded x0.94 | normal -1.7%, bad stops -0.7% | day 86 (86) cash 336 (336) | too little
+Blueberry Prime 10K      challenge x1.00 funded x0.88 | normal -2.9%, bad stops -3.0% | day 86 (86) cash 336 (336) | too little
+Blueberry Prime 10K      challenge x0.94 funded x1.00 | normal -0.7%, bad stops -0.4% | day 87 (86) cash 336 (336) | ['red']
+Blueberry Prime 10K      challenge x0.94 funded x0.94 | normal -2.2%, bad stops -0.9% | day 87 (86) cash 336 (336) | too little
+Blueberry Prime 10K      challenge x0.94 funded x0.88 | normal -4.0%, bad stops -2.9% | day 87 (86) cash 336 (336) | too little
+Blueberry Prime 10K      challenge x0.88 funded x1.00 | normal -0.8%, bad stops -0.9% | day 87 (86) cash 336 (336) | too little
+Blueberry Prime 10K      challenge x0.88 funded x0.94 | normal -2.1%, bad stops -1.5% | day 87 (86) cash 336 (336) | too little
+Blueberry Prime 10K      challenge x0.88 funded x0.88 | normal -3.9%, bad stops -3.6% | day 87 (86) cash 336 (336) | too little
+BEST Blueberry Prime 10K: none
+Blueberry Flex 10K       challenge x1.00 funded x0.94 | normal +6.8%, bad stops -172.2% | day 184 (183) cash 465 (465) | ['slow case']
+Blueberry Flex 10K       challenge x1.00 funded x0.88 | normal +0.7%, bad stops -171.1% | day 189 (183) cash 465 (465) | ['days']
+Blueberry Flex 10K       challenge x0.94 funded x1.00 | normal +0.2%, bad stops -98.7% | day 200 (183) cash 465 (465) | ['days', 'slow case', 'year 1']
+Blueberry Flex 10K       challenge x0.94 funded x0.94 | normal +6.0%, bad stops -232.7% | day 200 (183) cash 465 (465) | ['days', 'slow case', 'year 1']
+Blueberry Flex 10K       challenge x0.94 funded x0.88 | normal -1.1%, bad stops -228.1% | day 200 (183) cash 465 (465) | ['days', 'slow case', 'year 1']
+Blueberry Flex 10K       challenge x0.88 funded x1.00 | normal -8.0%, bad stops -100.0% | day 214 (183) cash 465 (465) | ['days', 'slow case', 'year 1', 'red']
+Blueberry Flex 10K       challenge x0.88 funded x0.94 | normal -0.6%, bad stops -225.4% | day 214 (183) cash 465 (465) | ['days', 'slow case', 'year 1', 'red']
+Blueberry Flex 10K       challenge x0.88 funded x0.88 | normal -6.9%, bad stops -221.7% | day 214 (183) cash 436 (465) | ['days', 'slow case', 'year 1', 'red']
+BEST Blueberry Flex 10K: none
+WSFunded Ultra 10K       challenge x1.00 funded x0.94 | normal -1.3%, bad stops -0.6% | day 93 (93) cash 237 (237) | too little
+WSFunded Ultra 10K       challenge x1.00 funded x0.88 | normal -2.8%, bad stops -1.8% | day 92 (93) cash 237 (237) | ['year 1']
+WSFunded Ultra 10K       challenge x0.94 funded x1.00 | normal -0.5%, bad stops -0.3% | day 94 (93) cash 237 (237) | ['slow case']
+WSFunded Ultra 10K       challenge x0.94 funded x0.94 | normal -1.9%, bad stops -1.1% | day 93 (93) cash 237 (237) | too little
+WSFunded Ultra 10K       challenge x0.94 funded x0.88 | normal -3.7%, bad stops -1.8% | day 92 (93) cash 237 (237) | ['year 1']
+WSFunded Ultra 10K       challenge x0.88 funded x1.00 | normal -0.4%, bad stops -2.7% | day 93 (93) cash 237 (237) | ['slow case', 'bad-case cash', 'mean cash']
+WSFunded Ultra 10K       challenge x0.88 funded x0.94 | normal -1.7%, bad stops -3.6% | day 93 (93) cash 237 (237) | ['slow case', 'bad-case cash']
+WSFunded Ultra 10K       challenge x0.88 funded x0.88 | normal -3.8%, bad stops -3.5% | day 92 (93) cash 237 (237) | ['slow case', 'bad-case cash', 'red']
+BEST WSFunded Ultra 10K: none
+BrightFunded 10K         challenge x1.00 funded x0.94 | normal -1.7%, bad stops -0.2% | day 95 (95) cash 429 (418) | ['own cash', 'year 1', 'red']
+BrightFunded 10K         challenge x1.00 funded x0.88 | normal -1.5%, bad stops -0.9% | day 95 (95) cash 403 (418) | ['year 1', 'red']
+BrightFunded 10K         challenge x0.94 funded x1.00 | normal -1.0%, bad stops +2.0% | day 100 (95) cash 476 (418) | ['days', 'own cash', 'mean cash', 'year 1', 'red']
+BrightFunded 10K         challenge x0.94 funded x0.94 | normal -2.5%, bad stops +2.0% | day 95 (95) cash 480 (418) | ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+BrightFunded 10K         challenge x0.94 funded x0.88 | normal -3.1%, bad stops +1.1% | day 95 (95) cash 480 (418) | ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+BrightFunded 10K         challenge x0.88 funded x1.00 | normal -3.0%, bad stops +0.7% | day 98 (95) cash 407 (418) | ['days', 'slow case', 'bad-case cash', 'mean cash', 'year 1', 'red']
+BrightFunded 10K         challenge x0.88 funded x0.94 | normal -3.7%, bad stops +2.1% | day 95 (95) cash 429 (418) | ['slow case', 'own cash', 'mean cash', 'year 1', 'red']
+BrightFunded 10K         challenge x0.88 funded x0.88 | normal -3.5%, bad stops +0.5% | day 95 (95) cash 384 (418) | ['slow case', 'bad-case cash', 'mean cash', 'year 1', 'red']
+BEST BrightFunded 10K: none
+FXIFY Pay Later 200K 10K challenge x1.00 funded x0.94 | normal -6.2%, bad stops -2.2% | day 133 (133) cash 99 (104) | ['year 1', 'red']
+FXIFY Pay Later 200K 10K challenge x1.00 funded x0.88 | normal -12.5%, bad stops -9.7% | day 133 (133) cash 94 (104) | ['year 1', 'red']
+FXIFY Pay Later 200K 10K challenge x0.94 funded x1.00 | normal +0.1%, bad stops -0.4% | day 133 (133) cash 104 (104) | too little
+FXIFY Pay Later 200K 10K challenge x0.94 funded x0.94 | normal -6.1%, bad stops -3.2% | day 133 (133) cash 99 (104) | ['year 1', 'red']
+FXIFY Pay Later 200K 10K challenge x0.94 funded x0.88 | normal -12.5%, bad stops -9.9% | day 133 (133) cash 94 (104) | ['year 1', 'red']
+FXIFY Pay Later 200K 10K challenge x0.88 funded x1.00 | normal +0.2%, bad stops -0.9% | day 133 (133) cash 104 (104) | too little
+FXIFY Pay Later 200K 10K challenge x0.88 funded x0.94 | normal -6.1%, bad stops -3.6% | day 133 (133) cash 99 (104) | ['year 1', 'red']
+FXIFY Pay Later 200K 10K challenge x0.88 funded x0.88 | normal -12.5%, bad stops -10.1% | day 133 (133) cash 94 (104) | ['year 1', 'red']
+BEST FXIFY Pay Later 200K 10K: none
+FTMO Swing 10K           challenge x1.00 funded x0.94 | normal -3.0%, bad stops -1.7% | day 121 (121) cash 196 (196) | too little
+FTMO Swing 10K           challenge x1.00 funded x0.88 | normal -7.6%, bad stops -7.0% | day 121 (121) cash 196 (196) | ['year 1']
+FTMO Swing 10K           challenge x0.94 funded x1.00 | normal +0.3%, bad stops -0.4% | day 123 (121) cash 196 (196) | ['days']
+FTMO Swing 10K           challenge x0.94 funded x0.94 | normal -3.2%, bad stops -2.0% | day 121 (121) cash 196 (196) | too little
+FTMO Swing 10K           challenge x0.94 funded x0.88 | normal -7.9%, bad stops -7.1% | day 121 (121) cash 196 (196) | ['year 1']
+FTMO Swing 10K           challenge x0.88 funded x1.00 | normal -0.5%, bad stops -1.5% | day 127 (121) cash 196 (196) | ['days', 'mean cash']
+FTMO Swing 10K           challenge x0.88 funded x0.94 | normal -3.6%, bad stops -3.3% | day 123 (121) cash 196 (196) | ['days']
+FTMO Swing 10K           challenge x0.88 funded x0.88 | normal -8.1%, bad stops -7.8% | day 123 (121) cash 196 (196) | ['days', 'year 1']
+BEST FTMO Swing 10K: none
+AIFO 2-Step 10K          challenge x1.00 funded x0.94 | normal -2.6%, bad stops -4.0% | day 70 (71) cash 158 (237) | ['red']
+AIFO 2-Step 10K          challenge x1.00 funded x0.88 | normal -4.4%, bad stops -5.5% | day 70 (71) cash 158 (237) | ['red']
+AIFO 2-Step 10K          challenge x0.94 funded x1.00 | normal -0.7%, bad stops -2.0% | day 71 (71) cash 237 (237) | ['slow case', 'mean cash']
+AIFO 2-Step 10K          challenge x0.94 funded x0.94 | normal -2.8%, bad stops -4.4% | day 71 (71) cash 158 (237) | ['slow case', 'red']
+AIFO 2-Step 10K          challenge x0.94 funded x0.88 | normal -5.1%, bad stops -7.4% | day 71 (71) cash 158 (237) | ['slow case', 'red']
+AIFO 2-Step 10K          challenge x0.88 funded x1.00 | normal -5.3%, bad stops -4.6% | day 74 (71) cash 237 (237) | ['days', 'slow case', 'bad-case cash', 'mean cash', 'year 1', 'red']
+AIFO 2-Step 10K          challenge x0.88 funded x0.94 | normal -7.0%, bad stops -7.4% | day 73 (71) cash 230 (237) | ['days', 'slow case', 'bad-case cash', 'mean cash', 'year 1', 'red']
+AIFO 2-Step 10K          challenge x0.88 funded x0.88 | normal -8.9%, bad stops -9.9% | day 73 (71) cash 201 (237) | ['days', 'slow case', 'year 1', 'red']
+BEST AIFO 2-Step 10K: none
+CMC Direct 10K           challenge x1.00 funded x0.94 | normal -1.7%, bad stops -5.3% | day 38 (39) cash 596 (596) | ['year 1']
+CMC Direct 10K           challenge x1.00 funded x0.88 | normal +0.2%, bad stops -2.1% | day 39 (39) cash 596 (596) | ['year 1']
+CMC Direct 10K           challenge x0.94 funded x1.00 | normal -4.6%, bad stops -3.7% | day 42 (39) cash 596 (596) | ['days', 'bad-case cash', 'mean cash', 'year 1']
+CMC Direct 10K           challenge x0.94 funded x0.94 | normal -7.2%, bad stops -8.4% | day 39 (39) cash 596 (596) | ['bad-case cash', 'year 1']
+CMC Direct 10K           challenge x0.94 funded x0.88 | normal -4.4%, bad stops -4.5% | day 39 (39) cash 596 (596) | ['slow case', 'year 1']
+CMC Direct 10K           challenge x0.88 funded x1.00 | normal -6.7%, bad stops -0.3% | day 43 (39) cash 596 (596) | ['days', 'bad-case cash', 'year 1', 'red']
+CMC Direct 10K           challenge x0.88 funded x0.94 | normal -8.9%, bad stops -6.7% | day 42 (39) cash 596 (596) | ['days', 'year 1']
+CMC Direct 10K           challenge x0.88 funded x0.88 | normal -6.0%, bad stops -2.2% | day 43 (39) cash 596 (596) | ['days', 'year 1']
+BEST CMC Direct 10K: none
+Audacity Ability One 10K challenge x1.00 funded x0.94 | normal +0.9%, bad stops +17.6% | day 141 (136) cash 371 (395) | ['days', 'red']
+Audacity Ability One 10K challenge x1.00 funded x0.88 | normal -0.7%, bad stops +17.0% | day 136 (136) cash 316 (395) | ['slow case', 'year 1', 'red']
+Audacity Ability One 10K challenge x0.94 funded x1.00 | normal -2.6%, bad stops -2.4% | day 141 (136) cash 395 (395) | ['days']
+Audacity Ability One 10K challenge x0.94 funded x0.94 | normal -1.0%, bad stops +14.4% | day 141 (136) cash 395 (395) | ['days', 'slow case']
+Audacity Ability One 10K challenge x0.94 funded x0.88 | normal -3.9%, bad stops +14.1% | day 136 (136) cash 316 (395) | ['slow case', 'year 1', 'red']
+Audacity Ability One 10K challenge x0.88 funded x1.00 | normal -9.2%, bad stops -7.4% | day 144 (136) cash 395 (395) | ['days', 'slow case', 'bad-case cash', 'year 1', 'red']
+Audacity Ability One 10K challenge x0.88 funded x0.94 | normal -9.4%, bad stops +7.3% | day 143 (136) cash 395 (395) | ['days', 'slow case', 'year 1', 'red']
+Audacity Ability One 10K challenge x0.88 funded x0.88 | normal -12.6%, bad stops +6.8% | day 143 (136) cash 316 (395) | ['days', 'slow case', 'year 1', 'red']
+BEST Audacity Ability One 10K: none
+FundingPips 10K          challenge x1.00 funded x0.94 | normal -4.6%, bad stops +5.7% | day 51 (51) cash 145 (145) | ['year 1']
+FundingPips 10K          challenge x1.00 funded x0.88 | normal -10.1%, bad stops +4.2% | day 51 (51) cash 145 (145) | ['year 1']
+FundingPips 10K          challenge x0.94 funded x1.00 | normal -2.3%, bad stops -2.3% | day 58 (51) cash 145 (145) | ['days', 'slow case', 'red']
+FundingPips 10K          challenge x0.94 funded x0.94 | normal -6.7%, bad stops +3.7% | day 58 (51) cash 145 (145) | ['days', 'slow case', 'year 1', 'red']
+FundingPips 10K          challenge x0.94 funded x0.88 | normal -10.3%, bad stops +3.9% | day 58 (51) cash 145 (145) | ['days', 'slow case', 'year 1', 'red']
+FundingPips 10K          challenge x0.88 funded x1.00 | normal -5.3%, bad stops -3.9% | day 63 (51) cash 145 (145) | ['days', 'slow case', 'year 1', 'red']
+FundingPips 10K          challenge x0.88 funded x0.94 | normal -10.1%, bad stops +1.1% | day 63 (51) cash 145 (145) | ['days', 'slow case', 'year 1', 'red']
+FundingPips 10K          challenge x0.88 funded x0.88 | normal -13.2%, bad stops +3.4% | day 63 (51) cash 145 (145) | ['days', 'slow case', 'year 1', 'red']
+BEST FundingPips 10K: none

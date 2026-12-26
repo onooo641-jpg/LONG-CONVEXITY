@@ -24,7 +24,7 @@ def cut(n, c, f):
 def job(j):
     n, c, f, z, e, q, s, sl = j
     F, a = cut(n, c, f)
-    F, a = C.ends(F, a, z)
+    a = C.ends(F, a, z)
     R.STEP, R.SLIP, N.SLIP = 0., sl, sl
     return j, np.array([N.stats(R.run_e(p, F, a, e) if F else N.run_e(p, a, e)) for p in N.paths(q, s)])
 
