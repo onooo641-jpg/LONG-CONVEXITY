@@ -1,0 +1,18 @@
+9,192 settings; sessions A 1834, B 1000, C 725
+
+control (sign since 09:30, 09:36 to 15:55, the bot's own idea without target):
+ q   e    x     s   nA    mA    tA  nB    mB    tB  nC    mC    tC
+ 1 936 1555 0.125 1791 0.038 0.601 997 0.071 0.899 723 0.096 1.010
+ 1 936 1555 0.250 1791 0.028 0.681 997 0.070 1.323 723 0.057 0.884
+ 1 936 1555 0.500 1791 0.025 1.011 997 0.020 0.623 723 0.054 1.407
+
+t >= 3.0 on 2010-19: 0 | t <= -3.0 before.. 3433
+with neighbours >= 1.5: 0
+
+candidates chosen on 2010-19, then 2020-23 and 2024-26
+Empty DataFrame
+Columns: [sig, q, entry, x, s, nA, mA, tA, near, mB, tB, mC, tC]
+Index: []
+
+
+rank correlation of t (2010-19 vs 2020-23, 2020-23 vs 2024-26): 0.531 0.437
