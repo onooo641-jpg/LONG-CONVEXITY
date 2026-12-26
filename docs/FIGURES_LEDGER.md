@@ -1157,3 +1157,5 @@ Raw output for every command above is in `docs/jx_runs/`.
 | Price of a faster first payout, chance of a payout by day | dashboard | `COSTLIM=1 uv run python -m scripts.fp_speedprice_20261226` (x2 identical) | docs/jx_runs/fp_speedprice_20261226.txt |
 | Fastest possible first payout at FundingPips $10K (CFDBEST) | dashboard, what failed | `COSTLIM=1 uv run python -u -m scripts.cfdbest_20261226 fit <file>` then `s1 <file>` | docs/jx_runs/cfdbest_s1_20261226.txt |
 | $111 account for a faster first payout (CFDTHREE) | dashboard, what failed | `COSTLIM=1 uv run python -u -m scripts.cfdthree_20261226 s1`; `scripts.cfdthreeb_20261226 fit <file>`, `s1 <file>`, `info slow`, `info quick`, `even` | docs/jx_runs/cfdthree_s1_20261226.txt, cfdthreeb_s1/info/even_20261226.txt |
+| Fewer failed fees (CFDFEWFEES) | dashboard, what failed | `COSTLIM=1 uv run python -u -m scripts.cfdfewfees_20261226 s1` | docs/jx_runs/cfdfewfees_s1_20261226.txt |
+| Chance of a payout for each budget | dashboard | `COSTLIM=1 uv run python -m scripts.fp_budget_20261226` (x2 identical) | docs/jx_runs/fp_budget_20261226.txt |

@@ -1,0 +1,12 @@
+16-23 first fee -0% | fees up to the first payout within budget: $80 29%, $150 51%, $225 63%, $300 76%, $400 83%, $500 89%, $600 95%, $700 97%
+                    | most own cash ever used within budget: $80 28%, $150 50%, $225 62%, $300 74%, $400 82%, $500 88%, $600 94%, $700 96%
+                    | own cash used by day 0/30/60/90: typical 77/145/145/149, 1 in 20 77/367/434/511
+24-26 first fee -0% | fees up to the first payout within budget: $80 38%, $150 61%, $225 74%, $300 86%, $400 92%, $500 95%, $600 99%, $700 99%
+                    | most own cash ever used within budget: $80 37%, $150 60%, $225 74%, $300 86%, $400 92%, $500 95%, $600 99%, $700 99%
+                    | own cash used by day 0/30/60/90: typical 77/145/145/145, 1 in 20 77/290/367/434
+16-23 first fee -22% | fees up to the first payout within budget: $80 29%, $150 51%, $225 65%, $300 76%, $400 83%, $500 92%, $600 95%, $700 97%
+                    | most own cash ever used within budget: $80 28%, $150 50%, $225 64%, $300 75%, $400 82%, $500 92%, $600 94%, $700 96%
+                    | own cash used by day 0/30/60/90: typical 60/128/128/132, 1 in 20 60/350/417/494
+24-26 first fee -22% | fees up to the first payout within budget: $80 38%, $150 61%, $225 76%, $300 86%, $400 92%, $500 97%, $600 99%, $700 99%
+                    | most own cash ever used within budget: $80 37%, $150 60%, $225 75%, $300 86%, $400 92%, $500 97%, $600 99%, $700 99%
+                    | own cash used by day 0/30/60/90: typical 60/128/128/128, 1 in 20 60/273/350/417

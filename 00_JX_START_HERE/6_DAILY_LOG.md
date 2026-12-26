@@ -38,6 +38,8 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 
 **Faster first payout:** the trial stays at 5 to 10 trades (Jx: no early buying), so only the time from buying to payout counts. Tested and dropped: letting the winning challenge trade run on to the pass level, replacing a losing challenge early, accounts with no challenge at Finotive and Blueberry, and the calculated best trade size and target for every balance (8 to 9 days sooner, but a $94 first payout and 3% to 5% less profit). The $111 account with a 3% daily limit can pay a first $68 about 10 to 13 days sooner, but covers its fees later: kept as a choice, not adopted.
 
+**Less capital:** a calculated challenge rule with fewer failures saves cash but pays later, so it was dropped. Added a table with the chance of a payout for each budget, and the first-purchase discount codes.
+
 **How to tell a good start from a bad one:** measured from 3,200 simulated histories, by how many FundingPips accounts fail before the first payout. Table on the dashboard.
 
 **What if the edge is gone?** FundingPips $10K still made $2,829 / $1,897 a year with no edge and $1,716 / $981 with a losing one, against $5,221 / $5,778 as planned. New suggested stop rule: no payout after $539 of fees means stop. 

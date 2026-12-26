@@ -2891,3 +2891,6 @@ Lower limit for the first payout: docs/PREREG_CFDBEST_20261226.md (FAIL stage 1)
 
 ## 2026-12-26 CFDTHREE
 The $111 account for a faster first payout: docs/PREREG_CFDTHREE_20261226.md (FAIL; one version kept as a choice for Jx).
+
+## 2026-12-26 CFDFEWFEES
+Less own cash at FundingPips $10K: docs/PREREG_CFDFEWFEES_20261226.md (FAIL stage 1). Budget table: docs/jx_runs/fp_budget_20261226.txt.

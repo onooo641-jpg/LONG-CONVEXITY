@@ -6,3 +6,5 @@
 **Known at the decision:** closed balance and the opening six minutes.
 **Stage 1** (`COSTLIM=1`, 2016-23, slow, seeds 1541-1543): an arm goes on if mean own cash is at least 5% lower, mean profit not lower and `cfdfair.worse()` empty (typical and bad-case cash, days, slow case, year 1, losing first years). Pick: lowest mean own cash.
 **Stage 2** (seeds 1551-1554, both pools, slow and quick, edges 66 / full / bad): the same in every edge-66 cell except that lower mean cash is enough (no 5%); profit at full and bad at most 1% lower. A pass is repeated and built into the bot. No second look.
+
+**Result: FAIL at stage 1, PICK none.** 1.4-1.55%: mean own cash -18% to -26%, but 11-18 days later and profit -1.2% to -3.0%. 1.2%: worse still. 1.7% with calculated targets: no change. Closed.

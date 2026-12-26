@@ -33,6 +33,23 @@ You can't know before you start. Count how many accounts fail before the first p
 - **A failure doesn't make the next account worse.** After any number of failures the first payout typically came 46 to 61 days later.
 - **These odds assume the edge is still there.** Without an edge, no payout after $539 of fees is 2 to 4 times as common. That is why it is the point to stop and re-check.
 
+### How much cash do I really need? (26 Dec)
+You start with $77 (about $60 with a working first-purchase code) and pay again only when a challenge fails. Chance that the first payout arrives before the fees go over your budget, FundingPips $10K at its slowest, 1,000 histories per market:
+
+| Budget for fees | 2016-23 | 2024-26 |
+|---|---|---|
+| $80 (one try) | 29% | 38% |
+| $150 | 51% | 61% |
+| $225 | 63% | 74% |
+| $300 | 76% | 86% |
+| $400 | 83% | 92% |
+| $500 | 89% | 95% |
+| $600 | 95% | 99% |
+
+Typical own cash used: $77 on day 0, $145 by day 30, still $145-149 by day 90. 1 in 20: $290-367 by day 30, $434-511 by day 90.
+
+**Tested for less cash (26 Dec):** smaller challenge trades with the best target for every balance. Average own cash falls 18% to 26%, but the first payout comes 11 to 18 days later and profit falls 1% to 3%. Not used.
+
 ### Getting the first payout sooner (26 Dec)
 | What you do | Effect |
 |---|---|
