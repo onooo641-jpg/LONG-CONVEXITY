@@ -35,7 +35,7 @@ It installs the bot, finds the Nasdaq symbol, loads the right settings, switches
 - `night_log.txt` in the bot's folder shows each night, with PROBLEM or WARNING if something was wrong.
 - If the PC or MT5 was restarted: log in to Windows. The bot comes back at the next wake-up, or right away with START.bat, choice **8**.
 - If the trial isn't $10K, START.bat adjusts the size by itself.
-- **Windows test of START.bat still running (26 Dec).** Wait for the result here before using it.
+- **Tested (26 Dec)** on a Windows server with a real MT5: setup from the ZIP, switching from challenge to funded, exactly one bot on the chart, the restart after MT5 was closed, the report. **Not tested:** FundingPips' own login and symbol, and whether your PC wakes up. START.bat checks the first two itself and stops with a message if something doesn't fit; choice 6 tests the third.
 
 ## By hand (only if START.bat doesn't work)
 **1. Open the trial and MT5**
