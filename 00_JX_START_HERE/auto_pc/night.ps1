@@ -40,8 +40,9 @@ function Get-Action([string]$State, [int]$M) {
 
 function Find-Journals { @(Get-ChildItem "$env:APPDATA\MetaQuotes\Terminal\*\MQL5\Files\opening_drive_journal.csv" -ErrorAction SilentlyContinue) }
 
-function Read-Journals {
+function Read-Journals([string]$Only = '') {
     foreach ($j in Find-Journals) {
+        if ($Only -and $j.FullName -ne $Only) { continue }
         try {
             $s = New-Object IO.FileStream($j.FullName, 'Open', 'Read', 'ReadWrite')
             $r = New-Object IO.StreamReader($s); $t = $r.ReadToEnd(); $r.Close()
@@ -50,13 +51,71 @@ function Read-Journals {
     }
 }
 
+# every MT5 on this PC that has been opened once
+function Get-Terminals {
+    foreach ($o in @(Get-ChildItem "$env:APPDATA\MetaQuotes\Terminal\*\origin.txt" -ErrorAction SilentlyContinue)) {
+        $root = (Get-Content $o.FullName -Raw).Trim()
+        if (Test-Path (Join-Path $root 'terminal64.exe')) {
+            [pscustomobject]@{ Root = $root; Exe = (Join-Path $root 'terminal64.exe'); Data = $o.Directory.FullName }
+        }
+    }
+}
+function Get-Proc($T) { @(Get-Process terminal64 -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $T.Exe }) }
+function Close-Terminal($T) {
+    foreach ($p in Get-Proc $T) {
+        [void]$p.CloseMainWindow()
+        if (-not $p.WaitForExit(20000)) { Stop-Process -Id $p.Id -Force; [void]$p.WaitForExit(10000) }      # a window in MT5 blocks closing
+    }
+}
+
+# Starts MT5 on a new, empty chart page with one robot on one chart, so the bot can never be on two charts.
+function Start-Robot($T, [string]$Expert, [string]$Symbol, [string]$SetName) {
+    $page = 'OpeningDrive_' + (Get-Date -Format 'yyyyMMdd_HHmmss')
+    New-Item -ItemType Directory -Force (Join-Path $T.Data "MQL5\Profiles\Charts\$page") | Out-Null
+    $l = @('[Charts]', "ProfileLast=$page", '[Experts]', 'AllowLiveTrading=1', 'AllowDllImport=0', 'Enabled=1', 'Account=0', 'Profile=0', '[StartUp]', "Expert=$Expert", "Symbol=$Symbol", 'Period=M1')
+    if ($SetName) { $l += "ExpertParameters=$SetName" }
+    $ini = Join-Path $T.Data 'openingdrive_start.ini'
+    [IO.File]::WriteAllLines($ini, $l, [Text.Encoding]::Unicode)
+    foreach ($old in @(Get-ChildItem (Join-Path $T.Data 'MQL5\Profiles\Charts\OpeningDrive_*') | Sort-Object Name -Descending | Select-Object -Skip 3)) { Remove-Item $old.FullName -Recurse }
+    Start-Process $T.Exe -ArgumentList "/config:`"$ini`"" | Out-Null
+    Start-Sleep -Seconds 1
+}
+
+# Is the bot really running in this MT5? It writes a start line each time it is loaded.
+function Test-Bot($T) {
+    $p = @(Get-Proc $T)
+    if (-not $p.Count) { return $false }
+    $since = $p[0].StartTime.ToUniversalTime().AddSeconds(-5)
+    $f = Join-Path $T.Data 'MQL5\Files\opening_drive_journal.csv'
+    if (-not (Test-Path $f)) { return $false }
+    foreach ($l in @(Read-Journals $f)) {
+        $x = $l.Split(',')
+        if ($x.Count -gt 4 -and $x[3] -eq 'start' -and [DateTime]::ParseExact($x[0], 'yyyy.MM.dd HH:mm:ss', [Globalization.CultureInfo]::InvariantCulture) -ge $since) { return $true }
+    }
+    return $false
+}
+
+# MT5 closed, or open without the bot (after a Windows restart): start it again with the bot on its chart.
+function Repair-Bot($T, [int]$Wait = 90) {
+    $ini = Join-Path $T.Data 'openingdrive_start.ini'
+    if (-not (Test-Path $ini)) { return 'not set up with START.bat' }
+    $h = @{}; foreach ($l in Get-Content $ini -Encoding Unicode) { $k, $v = $l -split '=', 2; $h[$k] = $v }
+    if ($h['Expert'] -ne 'OpeningDriveScaled') { return 'setup was not finished' }
+    if (Test-Bot $T) { return 'running' }
+    if (@(Get-Proc $T).Count) { for ($i = 0; $i -lt $Wait / 3 -and -not (Test-Bot $T); $i++) { Start-Sleep -Seconds 3 }; if (Test-Bot $T) { return 'running' } }
+    Close-Terminal $T
+    Start-Robot $T $h['Expert'] $h['Symbol'] $h['ExpertParameters']
+    for ($i = 0; $i -lt $Wait / 3 -and -not (Test-Bot $T); $i++) { Start-Sleep -Seconds 3 }
+    if (Test-Bot $T) { return 'restarted' } else { return 'FAILED' }
+}
+
 function Start-Mt5 {
-    foreach ($j in Find-Journals) {
-        $o = Join-Path $j.Directory.Parent.Parent.FullName 'origin.txt'
-        if (-not (Test-Path $o)) { continue }
-        $exe = Join-Path (Get-Content $o -Raw).Trim() 'terminal64.exe'
-        if ((Test-Path $exe) -and -not (Get-Process terminal64 -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $exe })) {
-            Say "MT5 was closed: starting $exe"; Start-Process $exe
+    foreach ($t in @(Get-Terminals)) {
+        if (Test-Path (Join-Path $t.Data 'openingdrive_start.ini')) {
+            $r = Repair-Bot $t
+            Say $(if ($r -in 'running', 'restarted') { "bot $r" } else { "PROBLEM: bot $r" })
+        } elseif ((Test-Path (Join-Path $t.Data 'MQL5\Files\opening_drive_journal.csv')) -and -not @(Get-Proc $t).Count) {
+            Say "MT5 was closed: starting $($t.Exe)"; Start-Process $t.Exe
         }
     }
 }

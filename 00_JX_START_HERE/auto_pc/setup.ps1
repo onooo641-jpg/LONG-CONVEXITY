@@ -20,40 +20,11 @@ function Get-Src([string]$Name) {
     throw "File missing: $Name. Unpack the whole ZIP first, then start START.bat from the unpacked folder."
 }
 
-# every MT5 on this PC that has been opened once
-function Get-Terminals {
-    foreach ($o in @(Get-ChildItem "$env:APPDATA\MetaQuotes\Terminal\*\origin.txt" -ErrorAction SilentlyContinue)) {
-        $root = (Get-Content $o.FullName -Raw).Trim()
-        if (Test-Path (Join-Path $root 'terminal64.exe')) {
-            [pscustomobject]@{ Root = $root; Exe = (Join-Path $root 'terminal64.exe'); Data = $o.Directory.FullName }
-        }
-    }
-}
-function Get-Proc($T) { @(Get-Process terminal64 -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $T.Exe }) }
-function Close-Terminal($T) {
-    foreach ($p in Get-Proc $T) {
-        [void]$p.CloseMainWindow()
-        if (-not $p.WaitForExit(30000)) { throw 'MT5 did not close. Close it yourself (File > Exit), then try again.' }
-    }
-}
-
 # the settings text with the account size of this account
 function Convert-Set([string]$Text, [double]$Size) { [regex]::Replace($Text, '(?m)^InpAccountSize=[^\r\n]*', "InpAccountSize=$($Size.ToString('0.0', [Globalization.CultureInfo]::InvariantCulture))") }
 function Get-Size([double]$Balance) {
     foreach ($s in 5000, 10000, 25000, 50000, 100000, 200000) { if ([Math]::Abs($Balance / $s - 1) -le 0.13) { return [double]$s } }
     return 0.0
-}
-
-# Starts MT5 on a new, empty chart page with one robot on one chart, so the bot can never be on two charts.
-function Start-Robot($T, [string]$Expert, [string]$Symbol, [string]$SetName) {
-    $page = 'OpeningDrive_' + (Get-Date -Format 'yyyyMMdd_HHmmss')
-    New-Item -ItemType Directory -Force (Join-Path $T.Data "MQL5\Profiles\Charts\$page") | Out-Null
-    $l = @('[Charts]', "ProfileLast=$page", '[Experts]', 'AllowLiveTrading=1', 'AllowDllImport=0', 'Enabled=1', 'Account=0', 'Profile=0', '[StartUp]', "Expert=$Expert", "Symbol=$Symbol", 'Period=M1')
-    if ($SetName) { $l += "ExpertParameters=$SetName" }
-    $ini = Join-Path $T.Data 'openingdrive_start.ini'
-    [IO.File]::WriteAllLines($ini, $l, [Text.Encoding]::Unicode)
-    Start-Process $T.Exe -ArgumentList "/config:`"$ini`"" | Out-Null
-    Start-Sleep -Seconds 1
 }
 
 function Read-Probe([string]$Path) {

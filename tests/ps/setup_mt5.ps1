@@ -49,14 +49,20 @@ try {
     foreach ($k in '1', '2') {
         Set-Stage $k
         Get-Content (Join-Path $files 'pc_probe.txt') | ForEach-Object { Write-Host "   probe $_" }
-        Check "stage $k one start" (Starts).Count 1
-        Write-Host "   $((Starts)[0])"
+        Check "stage $k one start" @(Starts).Count 1
+        Write-Host "   $(@(Starts)[0])"
+        Check "stage $k bot running" (Repair-Bot $t) 'running'
         Close-Terminal $t
-        Check "stage $k one chart saved" (Charts).Count 1
-        # the PC restarts, MT5 is opened normally (as night.ps1 does): the same single bot must come back, still allowed to trade
-        Start-Process $t.Exe; Start-Sleep 45
-        Check "stage $k bot back after a normal start" (Starts).Count 2
-        Check "stage $k same settings after a normal start" ((Starts)[1] -match $(if ($k -eq '1') { 'risk 1\.40 challenge' } else { 'risk 1\.40 funded' })) 'True'
+        # MT5 opened by hand after a restart, then the nightly check
+        Start-Process $t.Exe; Start-Sleep 20
+        Write-Host "   bot back by itself after a normal start: $(Test-Bot $t); charts $(@(Charts).Count)"
+        Check "stage $k bot there after the nightly check" ((Repair-Bot $t 30) -in 'running', 'restarted') 'True'
+        Close-Terminal $t
+        $b = @(Starts).Count
+        Check "stage $k started from closed" (Repair-Bot $t) 'restarted'
+        Start-Sleep 15
+        Check "stage $k exactly one bot" (@(Starts).Count - $b) 1
+        Check "stage $k same settings" (@(Starts)[-1] -match $(if ($k -eq '1') { 'risk 1\.40 challenge' } else { 'risk 1\.40 funded' })) 'True'
         Close-Terminal $t
         foreach ($c in Charts) { $x = Get-Content $c.FullName -Raw; Write-Host ("   chart " + (([regex]::Matches($x, '(?m)^(symbol|name|expertmode|InpAccountSize|InpIsFunded|InpEvalRiskPct|InpRiskPct)=.*$') | ForEach-Object { $_.Value.Trim() }) -join ' | ')) }
         Select-String -Path (Join-Path $t.Data 'config\common.ini') -Pattern '^(AllowLiveTrading|Enabled|Account|Profile|ProfileLast)=' -Encoding unicode | ForEach-Object { Write-Host "   common.ini $($_.Line)" }
@@ -65,6 +71,6 @@ try {
     $r = New-Report; Check 'report' ((Get-Content $r -Raw) -match 'contract_size=20.00' -and (Get-Content $r -Raw) -match ',start,') 'True'
     Write-Status; Check 'status file' (Test-Path (Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOT STATUS.txt')) 'True'
 } catch { Write-Host "FAIL $($_.Exception.Message)  $($_.InvocationInfo.PositionMessage)"; $fail++ }
-Get-ChildItem (Join-Path $t.Data 'logs\*.log'), (Join-Path $t.Data 'MQL5\Logs\*.log') -ErrorAction SilentlyContinue | ForEach-Object { Write-Host "-- $($_.Name)"; Get-Content $_.FullName -Encoding Unicode | Select-Object -Last 45 | ForEach-Object { Write-Host "   $_" } }
+Get-ChildItem (Join-Path $t.Data 'logs\2*.log'), (Join-Path $t.Data 'MQL5\Logs\*.log') -ErrorAction SilentlyContinue | ForEach-Object { Write-Host "-- $($_.Name)"; Get-Content $_.FullName -Encoding Unicode | Select-String -Pattern 'Experts|config|set file|exit|rror' | Select-Object -Last 40 | ForEach-Object { Write-Host "   $_" } }
 if ($fail) { throw "$fail checks failed" }
 Write-Host 'ALL OK'
