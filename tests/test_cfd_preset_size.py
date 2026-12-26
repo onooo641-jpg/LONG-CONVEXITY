@@ -9,7 +9,7 @@ def test_size_and_magic():
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
             rest = f.stem[len(key) + 1:]
-            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead", "funded_once_632_ahead"):
+            if rest not in ("challenge", "challenge_budget154", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead", "funded_once_632_ahead"):
                 continue
             t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
             m = re.search(r"(\d+)k$", key)
@@ -30,6 +30,14 @@ def test_after_payout_files():
             margin += max(0., min(lots, hi) - lo) * 20 * 29919 / v
             lo = hi
         assert margin <= size * 2 / 3, (key, margin)
+
+
+def test_budget_file():
+    """CFD154: the $154-budget challenge file differs from the plan's only in name and risk (1.4%)."""
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    a, b = read(OUT / "fundingpips10k_challenge.set"), read(OUT / "fundingpips10k_challenge_budget154.set")
+    assert {k for k in a if a[k] != b[k]} == {"InpProgram", "InpEvalRiskPct"} and a.keys() == b.keys()
+    assert (b["InpEvalRiskPct"], b["InpIsFunded"]) == ("1.4", "false")
 
 
 def test_ahead_file():

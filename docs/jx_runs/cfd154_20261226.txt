@@ -1,0 +1,25 @@
+16-23 slow 66   1.7% | payout 50.1%, typical day 36, $419 | paid by day 30 11%, day 45 35%, day 60 45%, day 90 49% | after a year: average $2,277, typical $-142, below zero 52%
+16-23 slow 66   1.4% | payout 59.5%, typical day 44, $446 | paid by day 30 6%, day 45 32%, day 60 43%, day 90 55% | after a year: average $2,582, typical $1,853, below zero 41%
+16-23 slow full 1.7% | payout 52.1%, typical day 36, $432 | paid by day 30 12%, day 45 38%, day 60 46%, day 90 52% | after a year: average $2,583, typical $638, below zero 49%
+16-23 slow full 1.4% | payout 62.0%, typical day 44, $476 | paid by day 30 8%, day 45 33%, day 60 46%, day 90 57% | after a year: average $2,919, typical $2,402, below zero 39%
+16-23 slow bad  1.7% | payout 45.4%, typical day 36, $432 | paid by day 30 11%, day 45 34%, day 60 42%, day 90 44% | after a year: average $1,997, typical $-145, below zero 58%
+16-23 slow bad  1.4% | payout 57.1%, typical day 44, $449 | paid by day 30 6%, day 45 31%, day 60 42%, day 90 54% | after a year: average $2,391, typical $1,408, below zero 44%
+24-26 slow 66   1.7% | payout 61.5%, typical day 42, $448 | paid by day 30 10%, day 45 39%, day 60 51%, day 90 60% | after a year: average $3,048, typical $3,044, below zero 40%
+24-26 slow 66   1.4% | payout 73.2%, typical day 51, $421 | paid by day 30 8%, day 45 31%, day 60 50%, day 90 66% | after a year: average $3,490, typical $3,709, below zero 28%
+24-26 slow full 1.7% | payout 63.5%, typical day 42, $450 | paid by day 30 12%, day 45 42%, day 60 54%, day 90 62% | after a year: average $3,670, typical $4,030, below zero 38%
+24-26 slow full 1.4% | payout 77.0%, typical day 50, $464 | paid by day 30 9%, day 45 34%, day 60 55%, day 90 71% | after a year: average $4,343, typical $4,801, below zero 23%
+24-26 slow bad  1.7% | payout 50.7%, typical day 38, $462 | paid by day 30 10%, day 45 36%, day 60 44%, day 90 50% | after a year: average $2,430, typical $-135, below zero 51%
+24-26 slow bad  1.4% | payout 65.9%, typical day 50, $420 | paid by day 30 8%, day 45 29%, day 60 47%, day 90 60% | after a year: average $3,121, typical $3,197, below zero 35%
+16-23 quick 66   1.7% | payout 51.2%, typical day 30, $406 | paid by day 30 26%, day 45 41%, day 60 46%, day 90 50% | after a year: average $2,690, typical $-104, below zero 50%
+16-23 quick 66   1.4% | payout 60.5%, typical day 38, $413 | paid by day 30 20%, day 45 40%, day 60 50%, day 90 57% | after a year: average $3,081, typical $2,268, below zero 41%
+16-23 quick full 1.7% | payout 53.2%, typical day 30, $436 | paid by day 30 27%, day 45 43%, day 60 48%, day 90 52% | after a year: average $3,083, typical $1,092, below zero 48%
+16-23 quick full 1.4% | payout 62.4%, typical day 37, $429 | paid by day 30 20%, day 45 41%, day 60 51%, day 90 59% | after a year: average $3,475, typical $2,787, below zero 39%
+16-23 quick bad  1.7% | payout 47.5%, typical day 29, $410 | paid by day 30 26%, day 45 39%, day 60 44%, day 90 46% | after a year: average $2,383, typical $-145, below zero 56%
+16-23 quick bad  1.4% | payout 57.5%, typical day 37, $424 | paid by day 30 19%, day 45 38%, day 60 48%, day 90 55% | after a year: average $2,844, typical $1,828, below zero 44%
+24-26 quick 66   1.7% | payout 59.9%, typical day 35, $407 | paid by day 30 23%, day 45 43%, day 60 53%, day 90 59% | after a year: average $3,228, typical $2,997, below zero 41%
+24-26 quick 66   1.4% | payout 70.9%, typical day 45, $403 | paid by day 30 15%, day 45 36%, day 60 52%, day 90 65% | after a year: average $3,665, typical $3,867, below zero 30%
+24-26 quick full 1.7% | payout 61.8%, typical day 32, $455 | paid by day 30 27%, day 45 47%, day 60 56%, day 90 61% | after a year: average $4,048, typical $4,338, below zero 39%
+24-26 quick full 1.4% | payout 75.9%, typical day 44, $457 | paid by day 30 18%, day 45 42%, day 60 59%, day 90 71% | after a year: average $4,760, typical $5,228, below zero 25%
+24-26 quick bad  1.7% | payout 50.0%, typical day 32, $415 | paid by day 30 22%, day 45 39%, day 60 45%, day 90 50% | after a year: average $2,632, typical $-145, below zero 52%
+24-26 quick bad  1.4% | payout 63.5%, typical day 44, $401 | paid by day 30 15%, day 45 34%, day 60 49%, day 90 59% | after a year: average $3,225, typical $3,192, below zero 38%
+RESULT PASS

@@ -19,6 +19,23 @@
 
 If FundingPips is quick (account opens in 2 working days, payouts in 2), it is about 44 to 49 days and about $6,000 to $6,200 a year. One first payout in ten is under about $150. It covers all fees paid until then in 8 to 9 of 10 cases.
 
+### Your budget: $154 (26 Dec)
+$154 pays for **two tries**: $77, then one reset at $68 = $145. For this budget use **`fundingpips10k_challenge_budget154`** (1.4% per challenge trade instead of 1.7%). Checked on fresh histories, FundingPips at its slowest, stopping for good when the next fee doesn't fit:
+
+| | 1.7% (open-budget file) | **1.4% (your file)** |
+|---|---|---|
+| Chance of a payout before the $154 is gone | 50% / 61% | **59% / 73%** |
+| If it comes, typical day | 36 / 42 | 44 / 51 |
+| If it comes, typical amount | $419 / $448 | $446 / $421 |
+| Paid by day 45 | 35% / 39% | 32% / 31% |
+| Paid by day 60 | 45% / 51% | 43% / 50% |
+| Paid by day 90 | 49% / 60% | **55% / 66%** |
+| Money after one year, average | $2,277 / $3,048 | **$2,582 / $3,490** |
+| Below zero after one year | 52% / 40% | **41% / 28%** |
+
+- **If both tries fail, stop.** The loss is about $145.
+- The figures below are for an open budget (1.7% file, buying again after every failure).
+
 ### How do I tell if it's going well or badly? (26 Dec)
 You can't know before you start. Count how many accounts fail before the first payout. 1,600 simulated histories per period; two figures mean 2016-23 / 2024-26.
 
@@ -33,7 +50,7 @@ You can't know before you start. Count how many accounts fail before the first p
 - **A failure doesn't make the next account worse.** After any number of failures the first payout typically came 46 to 61 days later.
 - **These odds assume the edge is still there.** Without an edge, no payout after $539 of fees is 2 to 4 times as common. That is why it is the point to stop and re-check.
 
-### How much cash do I really need? (26 Dec)
+### How much cash do I really need? (26 Dec, open budget, 1.7% file)
 You start with $77 (about $60 with a working first-purchase code) and pay again only when a challenge fails. Chance that the first payout arrives before the fees go over your budget, FundingPips $10K at its slowest, 1,000 histories per market:
 
 | Budget for fees | 2016-23 | 2024-26 |

@@ -40,6 +40,8 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 
 **Less capital:** a calculated challenge rule with fewer failures saves cash but pays later, so it was dropped. Added a table with the chance of a payout for each budget, and the first-purchase discount codes.
 
+**Budget set at $154:** new settings file with 1.4% challenge trades. The chance of a payout before the money is gone rises from 50% / 61% to 59% / 73%.
+
 **How to tell a good start from a bad one:** measured from 3,200 simulated histories, by how many FundingPips accounts fail before the first payout. Table on the dashboard.
 
 **What if the edge is gone?** FundingPips $10K still made $2,829 / $1,897 a year with no edge and $1,716 / $981 with a losing one, against $5,221 / $5,778 as planned. New suggested stop rule: no payout after $539 of fees means stop. 

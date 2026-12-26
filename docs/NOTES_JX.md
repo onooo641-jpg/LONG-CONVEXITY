@@ -2894,3 +2894,6 @@ The $111 account for a faster first payout: docs/PREREG_CFDTHREE_20261226.md (FA
 
 ## 2026-12-26 CFDFEWFEES
 Less own cash at FundingPips $10K: docs/PREREG_CFDFEWFEES_20261226.md (FAIL stage 1). Budget table: docs/jx_runs/fp_budget_20261226.txt.
+
+## 2026-12-26 CFD154
+Jx prepares $154 only: 1.4% challenge file, docs/PREREG_CFD154_20261226.md (PASS).

@@ -91,6 +91,7 @@ AHEAD = {"audacity10k": 2.25, "fundingpips10k": 1.4, "aifo10k": 2.25, "ftmo10k":
 AT = {"audacity10k": 632, "fundingpips10k": 300, "aifo10k": 1264, "ftmo10k": 392}               # dollars ahead for that file (FundingPips: $308; AIFO: 16 fees of $79)
 # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
 AFTER = {"audacity10k": 1.5, "audacity": 1.25, "aifo10k": 1.5, "ftmo10k": 0.9, "brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 2.34375, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
+BUDGET = {"fundingpips10k": (154, 1.4)}                   # CFD154 (26 Dec): challenge risk when own money stops at $154
 NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)
 # v1.32 (CFDAGREE, 25 Dec): funded trades only when the opening move covers at least half of its own range; the funded risks above were raised with it
 CLEAN = ("audacity10k", "fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "aifo10k", "finotive10k", "fxify10k")
@@ -184,6 +185,12 @@ def main():
         if key in PHASE2:
             path = OUT / f"{key}_challenge_phase2.set"
             path.write_bytes(b"\xff\xfe" + preset(key, False, True).encode("utf-16-le"))
+            print(path.name)
+        if key in BUDGET:
+            usd, risk = BUDGET[key]
+            path = OUT / f"{key}_challenge_budget{usd}.set"
+            t = re.sub(r"InpEvalRiskPct=.*?\r", f"InpEvalRiskPct={fmt(risk)}\r", preset(key, False))
+            path.write_bytes(b"\xff\xfe" + re.sub(r"(InpProgram=.*?)\r", rf"\1, ${usd} budget\r", t).encode("utf-16-le"))
             print(path.name)
         if key in STAGE2:
             path = OUT / f"{key}_funded_after_first_payout.set"

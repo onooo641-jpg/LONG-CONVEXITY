@@ -14,7 +14,7 @@ You need a **Windows PC** and MetaTrader 5 (MT5) for desktop. The phone app can'
 3. In MT5: **File > Login to Trade Account**. Use the login, password and server from FundingPips.
 
 **2. Put the files in place**
-1. Get the files: [bot](../mt5/OpeningDriveScaled.mq5), [half-days file](../mt5/early_close_2026_27.csv), [settings](presets/fundingpips10k_challenge.set). On each page, press the download button.
+1. Get the files: [bot](../mt5/OpeningDriveScaled.mq5), [half-days file](../mt5/early_close_2026_27.csv), [settings for your $154 budget](presets/fundingpips10k_challenge_budget154.set). On each page, press the download button.
 2. In MT5: **File > Open Data Folder**, then open `MQL5`.
 3. Copy `OpeningDriveScaled.mq5` into `Experts` and `early_close_2026_27.csv` into `Files`.
 
@@ -26,12 +26,12 @@ You need a **Windows PC** and MetaTrader 5 (MT5) for desktop. The phone app can'
 1. In MT5: **Ctrl+M**, right-click, **Show All**, find the Nasdaq 100 (US100 or NDX100), right-click it, **Chart Window**. Set the chart to **M1**.
 2. **Ctrl+N**, open **Expert Advisors**, drag `OpeningDriveScaled` onto the chart. If it isn't there, right-click the list and press **Refresh**.
 3. **Common** tab: tick **Allow Algo Trading**.
-4. **Inputs** tab: **Load**, choose `fundingpips10k_challenge.set`. If the trial isn't $10K, change `InpAccountSize` to the trial's size, otherwise the bot thinks it has already passed and never trades. Press **OK**.
+4. **Inputs** tab: **Load**, choose `fundingpips10k_challenge_budget154.set`. If the trial isn't $10K, change `InpAccountSize` to the trial's size, otherwise the bot thinks it has already passed and never trades. Press **OK**.
 5. Turn on **Algo Trading** in the top toolbar (green).
 
 **5. Check it**
 - The bot's name is in the top right corner of the chart.
-- **File > Open Data Folder > MQL5 > Files > `opening_drive_journal.csv`** has a `start` line that says `challenge`, `risk 1.70` and `server offset 120 min` (180 in US summer time).
+- **File > Open Data Folder > MQL5 > Files > `opening_drive_journal.csv`** has a `start` line that says `challenge`, `risk 1.40` and `server offset 120 min` (180 in US summer time).
 - The **Experts** tab at the bottom shows no red errors.
 
 **Trading nights:** MT5 open and the PC on from before 10:30pm Malaysia time, Monday to Friday (9:30pm in US summer time), until the trade closes, at the latest about 5am. The next section lets the PC wake and sleep by itself.
@@ -129,7 +129,7 @@ Only needed if you buy a second account. Which firm first: see the [dashboard ta
 
 ## FundingPips $10K and $25K: which file, when (25 Dec)
 
-1. Challenge: `fundingpips10k_challenge`.
+1. Challenge: **`fundingpips10k_challenge_budget154`** (1.4%, for your $154 budget; also after a reset). `fundingpips10k_challenge` (1.7%) is only for an open budget.
 2. Funded, until the first payout is in your hands: `fundingpips10k_funded`.
 3. **After the first payout: `fundingpips10k_funded_after_first_payout`.** Load it on a day with no open trade.
 
@@ -329,7 +329,7 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
 3. Keep it on your own PC (no VPS at FundingPips or Goat). The PC must be on from 09:30 to 16:00 New York
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).
 4. Proof of ownership: keep `mt5/OpeningDriveScaled.mq5` and the repo history; FundingPips and Goat may ask for source code.
-5. Only then buy: one FundingPips 1 Step Flex **10K with the 2% daily limit** (about $77, files `fundingpips10k_challenge` / `fundingpips10k_funded`), also if you start with $1,000 or more (24 Dec). From 25K up take the 3% limit. Then one more account after each payout (plan on the dashboard).
+5. Only then buy: one FundingPips 1 Step Flex **10K with the 2% daily limit** (about $77, files `fundingpips10k_challenge_budget154` / `fundingpips10k_funded`), also if you start with $1,000 or more (24 Dec). From 25K up take the 3% limit. Then one more account after each payout (plan on the dashboard).
 
 ## Early-close file (v1.23, required)
 Copy `mt5/early_close_2026_27.csv` into the terminal's `MQL5/Files` and set `InpEarlyCloseFile` = `early_close_2026_27.csv`
