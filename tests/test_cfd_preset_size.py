@@ -9,7 +9,7 @@ def test_size_and_magic():
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
             rest = f.stem[len(key) + 1:]
-            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead"):
+            if rest not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead", "funded_once_632_ahead"):
                 continue
             t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
             m = re.search(r"(\d+)k$", key)
@@ -107,14 +107,14 @@ def test_clean_mornings_only():
     from scripts.cfd_presets import AFTER, CLEAN
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4),
-            "ftmo_swing": ("1.125", 5), "ftmo10k": ("0.84375", 5), "aifo10k": ("1.125", 5), "finotive10k": ("1.0", 2), "fxify10k": ("0.5", 1)}
+            "ftmo_swing": ("1.125", 5), "ftmo10k": ("0.84375", 5), "aifo10k": ("1.125", 5), "finotive10k": ("1.0", 2), "fxify10k": ("0.5", 1), "audacity10k": ("1.05", 3)}
     assert set(want) == set(CLEAN)
     # CFDCLEAN2: filter and size only once a payout was made; limits: Finotive's 2% strike, Blueberry 4%, FXIFY 4%, FundingPips 3%
-    late = {"finotive_1phase": 2, "finotive_pro": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fundingpips": 3}
+    late = {"finotive_1phase": 2, "finotive_pro": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fundingpips": 3, "audacity": 3}
     assert set(late) == set(AFTER) - set(CLEAN)
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
-            if f.stem[len(key) + 1:] not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead"):
+            if f.stem[len(key) + 1:] not in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead", "funded_once_632_ahead"):
                 continue
             t = read(f)
             on = t["InpIsFunded"] == "true" and (key in CLEAN or key in AFTER and f.stem.endswith("_after_first_payout"))
@@ -135,5 +135,7 @@ def test_clean_mornings_only():
     assert [x["InpRiskPct"] for x in q["ftmo10k"][1:]] == ["0.84375", "0.9", "1.125"] and [x["InpRiskPct"] for x in q["fxify10k"][1:]] == ["0.5", "0.75"]
     p = [read(OUT / f"blueberry_prime10k_{x}.set") for x in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout")]      # CFDFAIR; Blueberry's daily limit is 4%
     assert [float(p[i][k]) for i, k in enumerate(("InpEvalRiskPct", "InpEvalRiskPct", "InpRiskPct", "InpRiskPct"))] == [2.4, 2.4, .9375, 2.34375] and {x["InpMaxLev"] for x in p} == {"8.0"}
+    u = [read(OUT / f"audacity10k_{x}.set") for x in ("challenge", "funded", "funded_after_first_payout", "funded_once_632_ahead")]      # CFDKEEP10 part S, CFDSPECS
+    assert [x["InpRiskPct"] for x in u[1:]] == ["1.05", "1.5", "2.25"] and u[0]["InpEvalRiskPct"] == "1.5" and {x["InpMaxLev"] for x in u} == {"20.0"} and [x["InpPausePct"] for x in u] == ["0.0", "5.0", "5.0", "5.0"]
     b = read(OUT / "fundingpips5k_funded.set")
     assert (b["InpRiskPct"], b["InpMaxLev"], b["InpMinClean"]) == ("0.9", "5.0", "0.0")

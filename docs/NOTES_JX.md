@@ -2874,3 +2874,6 @@ FundingPips $10K without an edge: docs/PREREG_CFDZERO_20261226.md. Edge today af
 
 ## 2026-12-26 CFDPAPER
 Public re-tests read in full (hosts www.mql5.com, www.quantconnect.com allowed by Jx). Outside test reproduced on our data and code; see docs/PREREG_CFDPAPER_20261226.md.
+
+## 2026-12-26 CFDSPECS
+Audacity verified on its own feed (contract 10, spread 2.2 at 09:36) and ready with presets `audacity10k_*`, `audacity_*`. FundingPips spread from propspread.com 1.6 to 3.05. See docs/PREREG_CFDSPECS_20261226.md.

@@ -9,7 +9,7 @@ rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 You need a **Windows PC** and MetaTrader 5 (MT5) for desktop. The phone app can't run bots.
 
 **1. Open the trial and MT5**
-1. Start the free trial on fundingpips.com. Choose **MT5** and **$10K** if it is offered.
+1. Start the free trial on fundingpips.com. Choose **2 Step Standard**, **MT5** and **$10K**. It lasts 14 days. The 1 Step plan you will buy isn't offered as a trial, but the prices and spreads are the same.
 2. Install MT5 with FundingPips' own download link if they give one, otherwise from metatrader5.com.
 3. In MT5: **File > Login to Trade Account**. Use the login, password and server from FundingPips.
 
@@ -83,6 +83,7 @@ Only needed if you buy a second account. Which firm first: see the [dashboard ta
   - **FXIFY:** `fxify10k_challenge` (1.5%), `fxify10k_funded` (0.5%), `fxify10k_funded_after_first_payout` (0.75%). Size limit 6.67 times the account.
   - FTMO and FXIFY ban "overleveraging" without a number. At any warning, stop the bot and tell me.
 - **AIFO upgrades (26 Dec):** when an account ends and your AIFO payouts are at least **$632 more than all AIFO fees**, tick **90% split** and **Fast Payout** when you buy the next one (about $103 instead of $79). Below $632 ahead, buy the plain one. Bot files stay the same. With Fast Payout you can ask every day after the first payout.
+- **Audacity $10K (files added 26 Dec), in this order:** `audacity10k_challenge`, `audacity10k_funded`, `audacity10k_funded_after_first_payout`, and `audacity10k_funded_once_632_ahead` once payouts are $632 more than all fees. Put the bot on **TECH100**. $100K: `audacity_challenge`, `audacity_funded`, `audacity_funded_after_first_payout`.
 - **Audacity $10K:** ask for a payout when the profit is at least 10% ($1,000) if you can: you then keep 85% instead of 75%. The bot files don't change.
 - AIFO wants 3 trading days per phase: open and close one tiny trade by hand on each missing day. Buy one AIFO account only. It allows a VPS with a fixed IP, so your PC wouldn't have to be on.
 - **CMC $10K:** numbers are ready, commission included. It needs a bot for its own platform (Match-Trader), so there are no files yet.

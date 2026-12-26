@@ -1147,3 +1147,6 @@ Raw output for every command above is in `docs/jx_runs/`.
 | FundingPips $10K: first payout day, size, chances by day | chat answer, dashboard | `COSTLIM=1 uv run python -m scripts.fp_first_payout_20261226` (x2 identical) | docs/jx_runs/fp_first_payout_20261226.txt |
 | FundingPips $10K without a trading edge (CFDZERO) | chat answer, dashboard | `COSTLIM=1 uv run python -m scripts.cfdzero_20261226` (x2 identical) | docs/jx_runs/cfdzero_20261226.txt |
 | Published rule and outside re-test on our data (CFDPAPER) | chat answer, dashboard | `uv run python -m scripts.cfdpaper_20261226` (x2 identical) | docs/jx_runs/cfdpaper_20261226.txt |
+| Audacity with its real commission ($10K, $100K) | table on page 3, dashboard | `COSTLIM=1 uv run python -m scripts.audacity_com_20261226` (x2 identical) | docs/jx_runs/audacity_com_20261226.txt |
+| Audacity contract size, real spread, bot on its ticks (CFDSPECS) | dashboard | `.github/workflows/mt5_specs.yml` run 3 (live prices, not repeatable to the digit) | docs/jx_runs/mt5_specs_20261226.txt |
+| Measured NAS100 spreads FundingPips, FTMO | dashboard | https://www.propspread.com/research/data/weekly.csv (CC BY 4.0) | docs/PREREG_CFDSPECS_20261226.md |

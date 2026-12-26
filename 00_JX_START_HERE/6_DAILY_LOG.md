@@ -23,8 +23,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | FundingPips: first trade on the day the account opens, payout request on days without a trade, reset price counted | 25 Dec | +3% / +7% a year, 1 to 4 days faster, typical own cash $154 to $145 | Do it by hand, see bot setup v1.34 |
 | FTMO, AIFO, CMC $10K: challenge size by balance and clean mornings | 25 Dec | Average own cash 13% to 25% lower, +8% to +16% a year, 2 to 15 days faster | FTMO in bot v1.35 and the files |
 | Finotive, FTMO, FXIFY $10K: same trade-size rule and tuning depth as FundingPips | 25 Dec | Finotive +13% to +19%, FTMO +14% to +25%, FXIFY +49% to +70% a year; own cash the same or lower | In the files |
-| Audacity $10K: bigger size cap, second try | 25 Dec | +54% to +82% a year, 24 to 55 days faster, own cash not higher | Waits on its lot size |
-| Audacity and Blueberry Prime $10K: full re-tune like FundingPips | 25 Dec | Audacity +15% to +25% a year with 21% to 39% less average own cash; Blueberry Prime +0.4% to +3% with 4% to 12% less | Blueberry in the files; Audacity waits on its lot size |
+| Audacity $10K: bigger size cap, second try | 25 Dec | +54% to +82% a year, 24 to 55 days faster, own cash not higher | In the files (26 Dec) |
+| Audacity and Blueberry Prime $10K: full re-tune like FundingPips | 25 Dec | Audacity +15% to +25% a year with 21% to 39% less average own cash; Blueberry Prime +0.4% to +3% with 4% to 12% less | In the files |
 | Blueberry Prime: pay the phase 2 reset | 25 Dec | +1% to +4% a year, 2 to 5 days faster, less own cash | Use it if phase 2 fails |
 | PC wakes itself, trades and goes back to sleep | 24 Dec | You don't have to be awake | Test it on your PC |
 
@@ -33,6 +33,8 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 ---
 
 ## 26 December
+
+**Verified at the firms:** Audacity's lot size is $10 a point and its real spread is 2.2 points at the bot's entry (38 days), so the backtest's costs hold there. With its commission it makes $3,656 / $4,157 a year at $10K; bot files are ready. FundingPips' measured spread was 1.6 to 3.05 points, FTMO's 1.55. FundingPips' free trial lasts 14 days and offers 2 Step Standard, not the 1 Step plan.
 
 **What if the edge is gone?** FundingPips $10K still made $2,829 / $1,897 a year with no edge and $1,716 / $981 with a losing one, against $5,221 / $5,778 as planned. New suggested stop rule: no payout after $539 of fees means stop. 
 

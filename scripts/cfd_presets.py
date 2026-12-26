@@ -65,12 +65,15 @@ FIRMS = {
     "aifo10k": ("AIFO 2-Step 10K", 935, 1.125, 2.4, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}}, 6020041),    # CFDSTATE + CFDMAX (accepted by Jx 25 Dec); 20x = 40% margin at 1:50, AIFO's limit
     "ftmo_swing": ("FTMO 2-Step Swing", 935, 1.125, 0.75, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 6.0}}, 6020013),
     "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.40625, 1.95, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
+    # CFDSPECS (26 Dec): contract size 10, $10 a lot. $10K: CFDKEEP10 part S; $100K: the settings in the table
+    "audacity10k": ("Audacity Ability One 10K", 935, 1.05, 1.5, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}}, 6020042),
+    "audacity": ("Audacity Ability One", 935, 1.0, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020043),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
 PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fundingpips10k": (12.0, 0), "fundingpips3pct10k": (12.0, 0), "fundingpips25k": (12.0, 0), "fxify50k": (5.0, 0), "fxify25k": (5.0, 0), "fxify10k": (5.0, 0),
         "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "aifo10k": (8.0, 0), "ftmo10k": (10.0, 0), "brightfunded": (8.0, 3),
-        "blueberry_flex": (12.0, 0), "wsfunded": (10.0, 0),
+        "blueberry_flex": (12.0, 0), "audacity10k": (10.0, 0), "audacity": (10.0, 0), "wsfunded": (10.0, 0),
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
 PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "aifo10k": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
 # v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured. 10K: 3% and challenge risk 1.7% since CFDRULES2 (25 Dec)
@@ -78,18 +81,19 @@ PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded
 BANDS = {"ftmo10k": (("2.4/2.4/2.4/2.4", "2.3/2.3/2.3/2.4"), ("2.3/2.3/2.4/2.4", "0/0/0/2.3")),
          "aifo10k": (("2.4/2.4/2.4/2.4", "0/0/1.25/1.25"), ("1.75/1.75/2.4/2.4", "0/0/1/1"))}
 RISKP2 = {"ftmo10k": 1.0}                                   # CFDDAYS: challenge risk in phase 2 where it differs from phase 1
-PAUSE = {"wsfunded": 5.0, "fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
+COMM = {"audacity10k": 10.0, "audacity": 10.0}             # $ per lot, round trip: the pass target is then set after commission
+PAUSE = {"audacity10k": 5.0, "wsfunded": 5.0, "fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
 # CFDTIER B (24 Dec): after the first payout, 0.8% risk with the size FundingPips' lot tiers allow (contract 20; margin at most 2/3 of the account).
 # The pause stays on (Addendum C). 50K: +8% / +21%, under the 10% bar, so it keeps its one funded file.
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
 RISK2 = {"fundingpips10k": 1.1, "fundingpips25k": 0.8}      # funded risk after the first payout (10K: CFDAGREE, was 0.8)
-AHEAD = {"fundingpips10k": 1.4, "aifo10k": 2.25, "ftmo10k": 1.125}
-AT = {"fundingpips10k": 300, "aifo10k": 1264, "ftmo10k": 392}               # dollars ahead for that file (FundingPips: $308; AIFO: 16 fees of $79)
+AHEAD = {"audacity10k": 2.25, "fundingpips10k": 1.4, "aifo10k": 2.25, "ftmo10k": 1.125}
+AT = {"audacity10k": 632, "fundingpips10k": 300, "aifo10k": 1264, "ftmo10k": 392}               # dollars ahead for that file (FundingPips: $308; AIFO: 16 fees of $79)
 # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
-AFTER = {"aifo10k": 1.5, "ftmo10k": 0.9, "brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 2.34375, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
+AFTER = {"audacity10k": 1.5, "audacity": 1.25, "aifo10k": 1.5, "ftmo10k": 0.9, "brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 2.34375, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
 NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)
 # v1.32 (CFDAGREE, 25 Dec): funded trades only when the opening move covers at least half of its own range; the funded risks above were raised with it
-CLEAN = ("fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "aifo10k", "finotive10k", "fxify10k")
+CLEAN = ("audacity10k", "fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "aifo10k", "finotive10k", "fxify10k")
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpChalClean", "InpChalMessy", "InpChalLossPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpNewsWait", "InpMinClean", "InpClockLots", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",
@@ -138,7 +142,7 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False, after=False):
              InpRiskPct=rf, InpEvalRiskPct=rc, InpIsFunded="true" if funded else "false", InpMinHoldSec=hold,
              InpLimitSec=lim, InpSoftStopH=soft, InpMagic=magic, InpEngineId=f"cfd:{key}1")
     if key in PASS and not funded:
-        p.update(InpPassPct=PASS[key][0], InpPassMinDays=PASS[key][1])
+        p.update(InpPassPct=PASS[key][0], InpPassMinDays=PASS[key][1], InpPassCommLot=COMM.get(key, 0.0))
     if phase2:
         p.update(InpPassPct=PHASE2[key][0], InpPassMinDays=PHASE2[key][1], InpProgram=f"{label} challenge phase 2", InpEvalRiskPct=RISKP2.get(key, rc))
     if key in BANDS and not funded:

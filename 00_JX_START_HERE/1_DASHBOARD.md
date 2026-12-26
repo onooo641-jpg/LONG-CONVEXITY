@@ -32,7 +32,23 @@ What is left without an edge comes from the account's rules: a failed account co
 
 **Suggested stop rule:** no payout after $539 of fees (about 7 accounts) means stop and re-check, don't buy an 8th.
 
-### Do outside tests agree with ours? (26 Dec)
+### Real spreads checked at the firms (26 Dec)
+The backtest charges a **2.1-point** spread plus **1 point** for bad fills on every trade.
+
+| Firm | Real US100 spread | Source | Result |
+|---|---|---|---|
+| **Audacity** | **2.2** at the bot's entry, worst 2.4 on 38 days since 3 Nov. Stops filled 1.25 points worse on average | Its own public test login | Matches the backtest |
+| **FundingPips** | **1.6** in two weeks of August, **3.05** in one week of September (all-day averages) | [Prop Spread](https://www.propspread.com/providers/fundingpips), which records the firms' demo feeds | Better than charged in August; the September week uses up the bad-fill point |
+| **FTMO** | **1.55** (three weeks, all-day average) | Prop Spread | Better than the backtest |
+| **FXIFY** | **1.1** (one last quote only) plus $6 a lot | Prop Spread | Looks fine, thin evidence |
+| Blueberry, BrightFunded, WSFunded | Not read: their test logins didn't connect | - | No change |
+| Finotive, Venus, AIFO, CMC | No public source found | - | No change |
+
+- **Audacity now has its real commission: $3,656 / $4,157 a year** at $10K (was $4,058 / $4,613 at $0). One lot is $10 a point. Its bot files are ready.
+- **On Audacity's own prices** the bot would have made +27 times its risk on those 38 days (26% winners). Far too few days to prove an edge.
+- **Still open at FundingPips:** the spread exactly at 22:36 Malaysia time. Your free trial shows that.
+
+## Do outside tests agree with ours? (26 Dec)
 Someone else tested a published strategy close to ours on the Nasdaq, 2015 to June 2026. I ran the same rule on our data. Average result per trade, in stops:
 
 | Published strategy | Their test | Our code |
@@ -53,7 +69,7 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **Third check:** every trade size against every firm's written limits. FundingPips is inside them. Two rules were missing and are now in: Blueberry Flex's 1% live loss (5% to 15% less profit) and FXIFY's 1% a day (under 1% less at $10K). The $100K accounts are corrected too: 0% to 2% less.
 
-**The old $354,300 total** (all 10 ready $100K accounts at once, 24 Dec) is now **$299,444 a year** in 2024-26 and $283,680 in 2016-23, after card and payout fees. The main reason is the smaller edge (57%), not the hidden costs.
+**The old $354,300 total** (all 10 ready $100K accounts at once, 24 Dec) is now **$299,444 a year** in 2024-26 and $283,680 in 2016-23, after card and payout fees. The main reason is the smaller edge (57%), not the hidden costs. Audacity $100K became ready on 26 Dec and is not in that total: $25,677 / $19,712 more, before payout fees.
 
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
@@ -231,6 +247,7 @@ One backtest history, not a promise.
 | Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | FundingPips 1-Step Flex $10K | Ready | $77 | **$5,294 / $5,783** | 56 / 50 | 136 / 106 | $443 / $518 | $203 / $145 | $663 / $438 | $4,037 / $4,556 | 2.2 / 0.6 | $898 / $704 | 590 / 821 |
+| Audacity Ability One $10K | Ready | $79 | **$3,656 / $4,157** | 137 / 127 | 352 / 305 | $1,539 / $1,476 | $395 / $316 | $1,817 / $1,122 | $2,396 / $2,677 | 17.4 / 11.8 | $1,282 / $1,149 | 285 / 362 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$3,644 / $3,491** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,862 / $2,685 | 9.5 / 5.9 | $919 / $647 | 397 / 540 |
 | WSFunded Ultra $10K | Ready | $79 | **$2,610 / $2,674** | 92 / 94 | 242 / 221 | $444 / $382 | $237 / $237 | $909 / $632 | $2,145 / $2,148 | 9.5 / 8.6 | $577 / $422 | 452 / 634 |
 | FTMO 2-Step Swing $10K | Ready | $98 | **$2,137 / $2,485** | 113 / 116 | 290 / 266 | $229 / $244 | $196 / $196 | $882 / $588 | $1,531 / $1,835 | 13.8 / 9.6 | $464 / $327 | 461 / 760 |
@@ -239,7 +256,6 @@ One backtest history, not a promise.
 | Blueberry Flex 1-Step $10K | Ready | $155 | **$783 / $1,350** | 186 / 168 | 491 / 429 | $290 / $247 | $471 / $333 | $1,454 / $1,085 | $227 / $734 | 43.6 / 31.9 | $677 / $559 | 116 / 242 |
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,470 / $5,117** | 67 / 65 | 175 / 141 | $368 / $339 | $219 / $158 | $727 / $474 | $3,446 / $3,886 | 6.6 / 2.6 | $996 / $806 | 449 / 635 |
 | Finotive 1-Phase $10K | ⚠ payout cuts reported, buy later | $110 | **$3,852 / $4,500** | 43 / 43 | 115 / 98 | $359 / $333 | $330 / $220 | $1,336 / $880 | $3,523 / $3,881 | 6.6 / 1.9 | $1,760 / $1,442 | 219 / 312 |
-| Audacity Ability One $10K | Passes, settings files to build | $79 | **$3,656 / $4,157** | 137 / 127 | 352 / 305 | $1,539 / $1,476 | $395 / $316 | $1,817 / $1,122 | $2,396 / $2,677 | 17.4 / 11.8 | $1,282 / $1,149 | 285 / 362 |
 | CMC Direct $10K | Waiting: bot rebuild, Malaysia not confirmed | $149 | **$2,486 / $2,784** | 37 / 42 | 107 / 105 | $247 / $172 | $596 / $447 | $2,585 / $1,674 | $2,302 / $2,474 | 15.6 / 12.0 | $2,650 / $2,128 | 94 / 131 |
 <!-- end table 10K -->
 
@@ -248,7 +264,7 @@ One backtest history, not a promise.
 - Venus and Finotive Pro: no $10K price found. $100K table and the four futures firms: [all firms](3_ALL_FIRMS_ONE_ACCOUNT.md). **Topstep** no longer sells its 50K account to new traders in Malaysia (since 15 Dec). **Lucid** pays Malaysia by bank transfer through WorkMarket, no longer in crypto.
 - Since 25 Dec every firm here is tuned with the same size rule and the same depth, FundingPips included.
 - **Checked 25-26 Dec, your three questions:** Finotive, CMC and WSFunded, see [the check below](#finotive-cmc-and-wsfunded-checked-26-dec).
-- **Audacity $10K rose to $4,233 / $4,892** (was $3,585 / $4,192; $4,058 / $4,613 since the loss-limit fix): I had missed a rule on its own page. You keep 85%, not 75%, when the profit you ask for is at least 10% of the account. Its commission is $10 a lot; if one lot is $10 or $20 a point it still makes about $3,900 to $4,600. At $1 a point it is not worth buying.
+- **Audacity $10K rose to $4,233 / $4,892** (was $3,585 / $4,192; $4,058 / $4,613 since the loss-limit fix; **$3,656 / $4,157** with its real commission, 26 Dec): I had missed a rule on its own page. You keep 85%, not 75%, when the profit you ask for is at least 10% of the account. Its commission is $10 a lot and one lot is $10 a point (read from its own test login), so 1 point a trade.
 - **AIFO $10K rose to $4,515 / $5,152** (was $4,178 / $4,875; $4,470 / $5,117 since the loss-limit fix), same own cash and same first payout: once you are ahead, buy the next account with two paid upgrades. See [paid upgrades](#paid-upgrades-26-dec).
 - **Blueberry** is about 2% lower and its first money 10 to 15 days later: its help page now says some payouts take 7 to 14 working days.
 - The gains at the other firms come from the same trades as at FundingPips. They are not extra proof that the rule works.

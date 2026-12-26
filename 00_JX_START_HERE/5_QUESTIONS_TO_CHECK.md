@@ -1,15 +1,15 @@
 # Questions only Jx can check (updated 26 Dec 2026)
 
-A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Audacity: length unread), so take the US100 Specification screenshot the day you open each trial, and open a trial only when you have 10 minutes for it. Each firm is priced the same day. No support emails needed.
+A screenshot is enough for every item. **Free trials expire** (FundingPips: 14 days; AIFO: 30 days), so take the US100 Specification screenshot the day you open each trial, and open a trial only when you have 10 minutes for it. Each firm is priced the same day. No support emails needed.
 
 ## Free trial links (26 Dec)
 Open one at a time: most expire. Only FundingPips is needed for the plan.
 
 | Firm | Free trial | Lasts | When |
 |---|---|---|---|
-| **FundingPips** | [fundingpips.com](https://fundingpips.com/), log in, Free Trial | 14 days (review site) | **Mon 28 Dec** |
+| **FundingPips** | [fundingpips.com](https://fundingpips.com/), log in, Free Trial | 14 days (its own help page). Choose **2 Step Standard, $10K** (1 Step isn't offered). Not possible while you hold a paid account | **Mon 28 Dec** |
 | **AIFO** | [app.aifo.com](https://app.aifo.com/challenges?productType=free) | 30 days | Next: its commission decides |
-| **Audacity** | [free trial page](https://audacity.capital/prop-firm-free-trial/) | No limit | Any time: lot size of TECH100 |
+| **Audacity** | [free trial page](https://audacity.capital/prop-firm-free-trial/) | No limit | Not needed: lot size and spread checked 26 Dec |
 | **FTMO** | [trader.ftmo.com/free-trial](https://trader.ftmo.com/free-trial) | 14 days, repeatable | Only before buying there |
 | **Finotive** | [log in](https://finotivefunding.com/login) (its FAQ lists free trials) | Not read | Only before buying there |
 | **Blueberry** | No trial for our account; [public account to see spreads](https://help.blueberryfunded.com/en/articles/17059938-do-you-offer-trial-accounts) | - | Only before buying there |
@@ -21,14 +21,17 @@ Open one at a time: most expire. Only FundingPips is needed for the plan.
 
 The 1% strike rule does not apply to Bi-Weekly rewards. FundingPips' own 1 Step Flex page: "Consistency Score and Striking System apply to On Demand only." Choose **Bi-Weekly 80%** when the funded account opens, never On Demand.
 
-## A. Two checks left
+## A. One check left
 
 In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100cash), choose **Specification**, take a screenshot.
 
 | # | Firm | How to get in | What I need | What it's worth |
 |---|---|---|---|---|
 | 1 | **AIFO** | Free trial (30 days): register, Dashboard, **+**, Free Trial | Specification screenshot | $10K account: $4,515 / $5,152 a year at $0, $3,312 / $3,896 at $5 a lot (contract size 1). Passes up to $5 |
-| 2 | **Audacity** | Free trial (no card, no ID, no time limit): audacity.capital/prop-firm-free-trial/ | Contract size of TECH100 only (Malaysia is not on its banned list) | Commission is $10/lot. $10K account: $3,945 / $4,450 a year if a lot is $10 per point, $4,072 / $4,605 at $20. At $1 it isn't worth buying ($1,566 / $1,678, and about 4 in 10 first years lose) |
+
+**Audacity: answered (26 Dec).** Read from its own public test login: one TECH100 lot is $10 per point, so its $10 commission is 1 point. Its real spread at the bot's entry was 2.2 points on all 38 days since 3 November.
+
+**Blueberry and BrightFunded: spread not read.** Their public test logins did not connect from our server (tried twice). WSFunded's published login is refused by its own server. Nothing changes for them.
 
 Optional: **Venus** (passes at every commission tested up to $10/lot; its real question is whether it pays, see the dashboard).
 
