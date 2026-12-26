@@ -1,0 +1,8 @@
+trades 2053 in 2016-23, still open at 15:55 all years 333, can be held in 2016-23 177
+check: profit at 15:55 against the trade list, median gap 0.010 stops, 95% 0.064
+y 1 all          n  177 | 0 bp -0.111 (t -0.78) | 2 bp -0.243 (t -1.71) | 3 bp -0.310 (t -2.18) | long -0.063 short -0.195 | cut 69%
+y 1 in profit    n  169 | 0 bp -0.161 (t -1.16) | 2 bp -0.294 (t -2.11) | 3 bp -0.360 (t -2.59) | long -0.082 short -0.309 | cut 71%
+y 1 2+ stops up  n  122 | 0 bp -0.315 (t -2.46) | 2 bp -0.445 (t -3.48) | 3 bp -0.510 (t -4.00) | long -0.235 short -0.498 | cut 70%
+y 2 all          n  177 | 0 bp -0.031 (t -0.17) | 2 bp -0.164 (t -0.90) | 3 bp -0.230 (t -1.26) | long +0.038 short -0.154 | cut 51%
+y 2 in profit    n  169 | 0 bp -0.078 (t -0.42) | 2 bp -0.210 (t -1.14) | 3 bp -0.277 (t -1.50) | long +0.022 short -0.265 | cut 53%
+y 2 2+ stops up  n  122 | 0 bp -0.275 (t -1.41) | 2 bp -0.405 (t -2.08) | 3 bp -0.470 (t -2.42) | long -0.179 short -0.496 | cut 52%
