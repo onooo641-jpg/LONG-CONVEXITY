@@ -2,6 +2,7 @@
 The adopted simulators are turned into step-by-step accounts by editing their source text; `check` proves the edit changes nothing with the spare off."""
 import inspect
 import multiprocessing as mp
+import os
 import re
 import sys
 from dataclasses import replace
@@ -31,8 +32,13 @@ MESSY = """        if not funded and W.spare and p["eff"][i] < .5:              
 """
 
 
+COSTLIM = bool(os.environ.get("COSTLIM"))                                  # CFDHIDDEN part D: the trade's own cost counts toward the loss limits
+
+
 def gen_firms():
     s = inspect.getsource(R.run)
+    if COSTLIM:
+        s = sub(s, "q * MAE[i], q * MFE[i]", "q * MAE[i] + cost, q * MFE[i]")
     s = sub(s, 'def run(path, F, a, edge="66"):', 'def gen_f(W, F, a, edge="66", second=False):')
     s = sub(s, "ev, reqs = [(lo, -F.fee)], []", "ev, reqs = W.ev, W.req")
     s = sub(s, "repr(path[:60])", "repr(W.path[:60])")
@@ -53,6 +59,8 @@ def gen_firms():
 
 def gen_fp():
     s = inspect.getsource(N.run)
+    if COSTLIM:
+        s = sub(s, "u * MAE[i], u * MFE[i]", "u * MAE[i] + cost, u * MFE[i]")
     s = sub(s, 'def run(path, a, edge="66"):', 'def gen_p(W, a, edge="66", second=False):')
     s = sub(s, "    three = a.first3 > 0\n", "    three = a.first3 > 0 or second and W.pt >= a.n3 * FEE2 and a.v3\n")
     s = sub(s, "    ev = [(lo, -(FEE3 if three else FEE2))]\n    req, coming, pot, paid = [], [], ev[0][1], math.inf\n    first_chain, locked, big = True, None, math.inf",

@@ -5,3 +5,6 @@ CFDHIDDEN showed that CFDRELAY, CFDRELAY2 and CFDCROSS missed a rule: an account
 **Fix, fixed value, no grid:** an account without a trade for 14 days or more goes first that day; otherwise the order stays (funded first, then older). It still trades only when its own rules allow. Known at each decision: dates of past trades.
 **Cells:** all 11 mains with a FundingPips spare (R = 4), seeds 1051-1056 (fresh), both periods, slow and quick, edges 57% / full / bad. Compared with the main account alone under the same rule. "No fix" is shown at the 57% edge for information.
 **PASS** as in CFDCROSS stage 2: "not worse" and at least +3% in all four 57% cells, profit not lower with the full and the bad edge. Passes repeated.
+
+## Result (26 Dec 2026)
+Old loss limits: PASS at 10 mains, FAIL at FundingPips + FundingPips (typical own cash 145 to 149 in slow 2016-23, bad-case cash in quick 2016-23). After CFDHIDDEN part D the same test was run on the corrected engine (same seeds, no rule changed): **PASS at all 11**. Because the engine changed after the first look, FundingPips + FundingPips is reported as borderline.

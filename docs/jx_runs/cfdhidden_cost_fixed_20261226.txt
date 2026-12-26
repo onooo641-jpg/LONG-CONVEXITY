@@ -1,0 +1,22 @@
+Finotive 1-Phase 10K     16-23 A today:  3,852/yr day  43 cash  330 red  6.6% | B realistic:  3,667/yr day  43 cash  338 red  7.4% | C harsh:  3,169/yr day  43 cash  365 red 10.6% | break-even +11.2 points
+Finotive 1-Phase 10K     24-26 A today:  4,500/yr day  43 cash  220 red  1.9% | B realistic:  4,319/yr day  43 cash  225 red  2.1% | C harsh:  3,747/yr day  44 cash  322 red  3.8% | break-even +10.6 points
+Blueberry Prime 10K      16-23 A today:  3,644/yr day  91 cash  336 red  9.5% | B realistic:  3,501/yr day  91 cash  344 red  9.9% | C harsh:  3,180/yr day  92 cash  495 red 14.6% | break-even +19.8 points
+Blueberry Prime 10K      24-26 A today:  3,491/yr day  92 cash  336 red  5.9% | B realistic:  3,365/yr day  92 cash  344 red  6.1% | C harsh:  3,060/yr day  93 cash  371 red  9.2% | break-even +18.1 points
+Blueberry Flex 10K       16-23 A today:    923/yr day 186 cash  465 red 40.6% | B realistic:    885/yr day 186 cash  477 red 41.9% | C harsh:    680/yr day 198 cash  514 red 47.6% | break-even +7.7 points
+Blueberry Flex 10K       24-26 A today:  1,464/yr day 168 cash  310 red 29.4% | B realistic:  1,424/yr day 168 cash  318 red 30.6% | C harsh:  1,200/yr day 172 cash  343 red 35.4% | break-even +11.3 points
+WSFunded Ultra 10K       16-23 A today:  2,610/yr day  92 cash  237 red  9.5% | B realistic:  2,525/yr day  92 cash  243 red 10.0% | C harsh:  2,306/yr day  98 cash  262 red 14.8% | break-even +19.6 points
+WSFunded Ultra 10K       24-26 A today:  2,674/yr day  94 cash  237 red  8.6% | B realistic:  2,600/yr day  94 cash  243 red  8.9% | C harsh:  2,377/yr day 100 cash  262 red 10.9% | break-even +17.7 points
+BrightFunded 10K         16-23 A today:  1,980/yr day  95 cash  384 red 23.9% | B realistic:  1,889/yr day  95 cash  394 red 25.1% | C harsh:  1,560/yr day  99 cash  530 red 29.9% | break-even +10.4 points
+BrightFunded 10K         24-26 A today:  1,962/yr day  94 cash  384 red 18.6% | B realistic:  1,884/yr day  94 cash  394 red 19.5% | C harsh:  1,625/yr day  98 cash  424 red 24.8% | break-even +10.0 points
+FXIFY Pay Later 200K 10K 16-23 A today:  1,618/yr day 130 cash   94 red 18.2% | B realistic:  1,559/yr day 130 cash   96 red 18.8% | C harsh:  1,430/yr day 133 cash  109 red 21.2% | break-even +inf points
+FXIFY Pay Later 200K 10K 24-26 A today:  1,829/yr day 121 cash   89 red 10.8% | B realistic:  1,765/yr day 121 cash   91 red 11.2% | C harsh:  1,624/yr day 121 cash   98 red 14.1% | break-even +inf points
+FTMO Swing 10K           16-23 A today:  2,137/yr day 113 cash  196 red 13.8% | B realistic:  2,078/yr day 113 cash  201 red 14.2% | C harsh:  1,880/yr day 115 cash  260 red 18.0% | break-even +17.5 points
+FTMO Swing 10K           24-26 A today:  2,485/yr day 116 cash  196 red  9.6% | B realistic:  2,427/yr day 116 cash  201 red  9.6% | C harsh:  2,193/yr day 122 cash  217 red 14.4% | break-even +16.2 points
+AIFO 2-Step 10K          16-23 A today:  4,470/yr day  67 cash  219 red  6.6% | B realistic:  4,306/yr day  67 cash  229 red  6.9% | C harsh:  3,956/yr day  72 cash  262 red  9.9% | break-even +inf points
+AIFO 2-Step 10K          24-26 A today:  5,117/yr day  65 cash  158 red  2.6% | B realistic:  4,937/yr day  65 cash  162 red  2.8% | C harsh:  4,525/yr day  66 cash  175 red  3.8% | break-even +inf points
+CMC Direct 10K           16-23 A today:  2,486/yr day  37 cash  596 red 15.6% | B realistic:  2,314/yr day  37 cash  611 red 17.4% | C harsh:  1,927/yr day  37 cash  801 red 24.6% | break-even +11.0 points
+CMC Direct 10K           24-26 A today:  2,784/yr day  42 cash  447 red 12.0% | B realistic:  2,645/yr day  42 cash  458 red 13.4% | C harsh:  2,290/yr day  42 cash  659 red 18.1% | break-even +14.2 points
+Audacity Ability One 10K 16-23 A today:  4,058/yr day 134 cash  395 red 15.2% | B realistic:  3,898/yr day 134 cash  405 red 16.6% | C harsh:  3,376/yr day 140 cash  489 red 22.1% | break-even +10.9 points
+Audacity Ability One 10K 24-26 A today:  4,613/yr day 121 cash  237 red  9.9% | B realistic:  4,446/yr day 121 cash  243 red 10.0% | C harsh:  3,874/yr day 126 cash  349 red 15.6% | break-even +11.1 points
+FundingPips 10K          16-23 A today:  5,294/yr day  56 cash  203 red  2.2% | B realistic:  5,102/yr day  56 cash  211 red  2.4% | C harsh:  4,713/yr day  56 cash  245 red  5.0% | break-even +10.3 points
+FundingPips 10K          24-26 A today:  5,783/yr day  50 cash  145 red  0.6% | B realistic:  5,590/yr day  50 cash  148 red  0.8% | C harsh:  5,285/yr day  49 cash  245 red  0.8% | break-even +9.5 points

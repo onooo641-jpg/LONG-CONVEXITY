@@ -7,3 +7,8 @@ Known at each decision as before; costs are taken where they fall (fee at purcha
 - **Break-even:** on top of B, the extra index points per trade at which profit is zero (steps 0, 2, 4, 6, 8, 10, 12, 16, 20; linear between).
 - **Inactivity:** longest time between two trades of the same account (30 days at most firms, AIFO freezes at 21, closes at 30): for each account alone, and for the FundingPips spare (same firm and beside AIFO / Finotive).
 Income tax is not modelled: it depends on Jx's income and on LHDN's view.
+
+**Addendum (26 Dec, before running):** the simulators compare the loss limits with the open price loss only; firms count commission and spread too. Part D: same runs as A with the trade's full cost added to its worst open loss (the harsh reading), all 11 accounts, both periods. If profit falls by more than 1% anywhere, the corrected figures replace the table and are repeated.
+
+## Result (26 Dec 2026)
+Inactivity: 0 to 0.1% of accounts alone, 3 to 18% with a spare. Part D: -0 to -5.7%; the corrected figures replaced the table, confirmed by a second program. Real costs -2 to -7%, harsh -9 to -26% against the corrected table; all accounts positive. Break-even 8 to 20+ extra points a trade.

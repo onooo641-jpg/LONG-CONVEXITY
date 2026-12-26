@@ -1,0 +1,22 @@
+Finotive 1-Phase 10K     16-23 before  3,943/yr day  43 cash  330 /  1292 year 1  3,599 red  6.8% | cost in the limits  3,852/yr day  43 cash  330 /  1336 year 1  3,523 red  6.6% | -2.3%
+Finotive 1-Phase 10K     24-26 before  4,543/yr day  43 cash  220 /   852 year 1  3,948 red  1.9% | cost in the limits  4,500/yr day  43 cash  220 /   880 year 1  3,881 red  1.9% | -1.0%
+Blueberry Prime 10K      16-23 before  3,658/yr day  91 cash  336 /  1232 year 1  2,862 red  9.6% | cost in the limits  3,644/yr day  91 cash  336 /  1232 year 1  2,862 red  9.5% | -0.4%
+Blueberry Prime 10K      24-26 before  3,498/yr day  92 cash  336 /  1008 year 1  2,686 red  6.0% | cost in the limits  3,491/yr day  92 cash  336 /  1008 year 1  2,685 red  5.9% | -0.2%
+Blueberry Flex 10K       16-23 before    926/yr day 190 cash  465 /  1323 year 1    336 red 40.6% | cost in the limits    923/yr day 186 cash  465 /  1354 year 1    318 red 40.6% | -0.3%
+Blueberry Flex 10K       24-26 before  1,465/yr day 168 cash  310 /   957 year 1    838 red 29.6% | cost in the limits  1,464/yr day 168 cash  310 /   931 year 1    838 red 29.4% | -0.1%
+WSFunded Ultra 10K       16-23 before  2,629/yr day  93 cash  237 /   948 year 1  2,154 red  9.5% | cost in the limits  2,610/yr day  92 cash  237 /   909 year 1  2,145 red  9.5% | -0.8%
+WSFunded Ultra 10K       24-26 before  2,686/yr day  94 cash  237 /   632 year 1  2,184 red  8.6% | cost in the limits  2,674/yr day  94 cash  237 /   632 year 1  2,148 red  8.6% | -0.5%
+BrightFunded 10K         16-23 before  2,001/yr day  98 cash  384 /  1728 year 1  1,492 red 22.9% | cost in the limits  1,980/yr day  95 cash  384 /  1728 year 1  1,463 red 23.9% | -1.0%
+BrightFunded 10K         24-26 before  1,978/yr day  94 cash  384 /  1344 year 1  1,495 red 18.5% | cost in the limits  1,962/yr day  94 cash  384 /  1345 year 1  1,440 red 18.6% | -0.8%
+FXIFY Pay Later 200K 10K 16-23 before  1,622/yr day 130 cash   94 /   376 year 1  1,081 red 18.0% | cost in the limits  1,618/yr day 130 cash   94 /   376 year 1  1,080 red 18.2% | -0.2%
+FXIFY Pay Later 200K 10K 24-26 before  1,838/yr day 120 cash   89 /   258 year 1  1,307 red 10.8% | cost in the limits  1,829/yr day 121 cash   89 /   260 year 1  1,301 red 10.8% | -0.5%
+FTMO Swing 10K           16-23 before  2,138/yr day 113 cash  196 /   882 year 1  1,549 red 14.0% | cost in the limits  2,137/yr day 113 cash  196 /   882 year 1  1,531 red 13.8% | -0.0%
+FTMO Swing 10K           24-26 before  2,486/yr day 116 cash  196 /   533 year 1  1,861 red  9.6% | cost in the limits  2,485/yr day 116 cash  196 /   588 year 1  1,835 red  9.6% | -0.0%
+AIFO 2-Step 10K          16-23 before  4,515/yr day  67 cash  166 /   711 year 1  3,481 red  6.0% | cost in the limits  4,470/yr day  67 cash  219 /   727 year 1  3,446 red  6.6% | -1.0%
+AIFO 2-Step 10K          24-26 before  5,152/yr day  65 cash  158 /   474 year 1  3,918 red  2.1% | cost in the limits  5,117/yr day  65 cash  158 /   474 year 1  3,886 red  2.6% | -0.7%
+CMC Direct 10K           16-23 before  2,487/yr day  37 cash  596 /  2437 year 1  2,250 red 15.4% | cost in the limits  2,486/yr day  37 cash  596 /  2585 year 1  2,302 red 15.6% | -0.1%
+CMC Direct 10K           24-26 before  2,918/yr day  42 cash  447 /  1578 year 1  2,589 red 10.6% | cost in the limits  2,784/yr day  42 cash  447 /  1674 year 1  2,474 red 12.0% | -4.6%
+Audacity Ability One 10K 16-23 before  4,233/yr day 134 cash  395 /  1580 year 1  3,065 red 15.5% | cost in the limits  4,058/yr day 134 cash  395 /  1659 year 1  2,993 red 15.2% | -4.1%
+Audacity Ability One 10K 24-26 before  4,892/yr day 121 cash  237 /   948 year 1  3,514 red  8.6% | cost in the limits  4,613/yr day 121 cash  237 /  1027 year 1  3,332 red  9.9% | -5.7%
+FundingPips 10K          16-23 before  5,338/yr day  57 cash  145 /   579 year 1  4,005 red  1.8% | cost in the limits  5,294/yr day  56 cash  203 /   663 year 1  4,037 red  2.2% | -0.8%
+FundingPips 10K          24-26 before  5,783/yr day  51 cash  145 /   434 year 1  4,530 red  0.6% | cost in the limits  5,783/yr day  50 cash  145 /   438 year 1  4,556 red  0.6% | +0.0%
