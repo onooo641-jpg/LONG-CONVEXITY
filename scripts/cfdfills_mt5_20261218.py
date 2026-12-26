@@ -410,9 +410,9 @@ def compareclock(jus: str, jp: str) -> None:
     print(f"  trades {len(e)} in {(al[-1] - al[0]).days} days (about one per 21 days), lots {sorted(set(f[9] for f in e))}, first {e[0][1][:10]} (first day of the plain run {min(plain)}), days between trades {min(gap, default=0)}-{max(gap, default=0)}, missed {late}, exits as in the plain run {same} of {len(x)}, mornings skipped {len(sk)}")
 
 
-def comparepair(jus: str, jp: str) -> None:
+def comparepair(jus: str, jp: str, both: str = "") -> None:
     """v1.36: one trade a day over two accounts. The harness played the other account; who trades and when is worked out here again."""
-    print("\n== Two accounts share the days (InpPairOn, rank 2, funded; the harness is the other account)")
+    print("\n== Two accounts share the days (InpPairOn, rank 2, funded; the harness is the other account" + (", InpPairBoth)" if both else ")"))
     ev = {}
     for name, p in (("us", jus), ("pair", jp)):
         for l in open(p, encoding="utf-8", errors="replace"):
@@ -430,7 +430,7 @@ def comparepair(jus: str, jp: str) -> None:
         can = [x for x in base.get("entry", []) if x[1] == "ok"]
         mine = (day - last).days if last is not None else 0
         o = O[sc]
-        if o is None:
+        if o is None or both and o[0]:
             want = "09:36"
         elif o[2] == "claim":
             want = None
@@ -515,7 +515,7 @@ if __name__ == "__main__":
     elif a[0] == "--comparewait":
         comparewait(*a[1:4])
     elif a[0] == "--comparepair":
-        comparepair(*a[1:3])
+        comparepair(*a[1:4])
     elif a[0] == "--comparebands":
         comparebands(*a[1:4])
     elif a[0] == "--compareclock":

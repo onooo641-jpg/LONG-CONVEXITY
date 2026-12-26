@@ -28,7 +28,9 @@
 //|   trade is closed as soon as it brings the account to the pass   |
 //|   target; no more trades after that until InpIsFunded=true.      |
 //| InpPairOn (docs/PREREG_CFDALIVE_20261226.md): two accounts of the |
-//|   same owner on one PC, same direction, at most one trades a day.|
+//|   same owner on one PC, same direction, at most one trades a day;|
+//|   InpPairBoth (docs/PREREG_CFDORDER_20261226.md): once both are  |
+//|   funded, both may trade.                                        |
 //| InpPausePct (docs/PREREG_CFDCOAST_20261224.md): on the funded    |
 //|   account no new trade while the closed profit is at least this  |
 //|   % of the account; goes on by itself once the payout is taken.  |
@@ -54,7 +56,7 @@
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.36"
+#property version   "1.37"
 
 
 #include <Trade/Trade.mqh>
@@ -114,6 +116,7 @@ input int    InpZWaitSec       = 10;     // wait instead when a futures order re
 input bool   InpPairOn         = false;  // v1.36: two accounts on this PC share the days, at most one of them trades a day
 input int    InpPairRank       = 1;      // v1.36: 1 = the account bought first, 2 = the spare. The two bots need different numbers
 input string InpPairFolder     = "lc_pair";  // v1.36: under the terminals' common Files folder; the same in both bots
+input bool   InpPairBoth       = true;   // v1.37: once both accounts are funded, both may take the morning's trade (only with InpPairOn)
 input int    InpPairQuietDays  = 14;     // v1.36: an account without a trade for this many days goes first (firms close accounts after 30)
 
 CTrade trade;
@@ -803,6 +806,7 @@ void LimitCheck()
 // One file per account, <folder>/rank<n>.csv: day,rank,funded,last trade (New York day number),state. States: ready|claim|traded|out.
 // Order for the day, from both files: an account quiet for InpPairQuietDays first (longest pause first), then funded before
 // challenge, then rank 1. The first decides as always and writes "traded" or "out"; the other acts only on "out".
+// v1.37 InpPairBoth: if both accounts are funded, neither waits for the other.
 // No file of today from the other bot (it is not running) = go alone. A file of today without an answer = no trade.
 string pairDay = "", pairState = "";
 long   pairLast = 0;
@@ -885,6 +889,7 @@ int PairGate()
    bool fu = false; long la = 0; string st = "";
    int got = PairRead(3 - InpPairRank, fu, la, st);
    if(got < 0) return 0;                                    // looks again next second
+   if(got == 1 && InpPairBoth && InpIsFunded && fu) return 1;
    if(got == 1)
      {
       if(st == "traded" || st == "claim") { Journal("skip", "pair: the other account has today's trade"); return -1; }

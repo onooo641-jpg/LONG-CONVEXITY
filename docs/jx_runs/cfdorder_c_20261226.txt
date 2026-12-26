@@ -1,0 +1,9 @@
+Blueberry Prime 10K      slow  16-23 now  4,562 | day  91 slow 203 | cash  336 /  1232 | year 1  2,892 | red  9.6% | bought/yr 10.3 | no trade 26%, two trades 0% | worst fall bad case 1,568
+Blueberry Prime 10K      slow  16-23 new  6,358 | day  57 slow 134 | cash  149 /   718 | year 1  3,738 | red  3.9% | bought/yr 13.2 | no trade 22%, two trades 11% | worst fall bad case 1,745 | +39.4% not worse
+Blueberry Prime 10K      slow  24-26 now  4,585 | day  93 slow 186 | cash  336 /   896 | year 1  3,276 | red  4.1% | bought/yr  8.3 | no trade 31%, two trades 0% | worst fall bad case 1,106
+Blueberry Prime 10K      slow  24-26 new  6,704 | day  51 slow 113 | cash  145 /   511 | year 1  4,663 | red  0.8% | bought/yr 11.2 | no trade 25%, two trades 12% | worst fall bad case 1,421 | +46.2% not worse
+Blueberry Prime 10K      quick 16-23 now  4,777 | day  71 slow 177 | cash  336 /  1232 | year 1  3,171 | red  7.6% | bought/yr 10.8 | no trade 24%, two trades 0% | worst fall bad case 1,577
+Blueberry Prime 10K      quick 16-23 new  6,765 | day  50 slow 120 | cash  149 /   660 | year 1  4,373 | red  2.4% | bought/yr 13.8 | no trade 19%, two trades 12% | worst fall bad case 1,851 | +41.6% not worse
+Blueberry Prime 10K      quick 24-26 now  4,712 | day  71 slow 169 | cash  336 /   896 | year 1  3,512 | red  4.6% | bought/yr  8.4 | no trade 29%, two trades 0% | worst fall bad case 1,120
+Blueberry Prime 10K      quick 24-26 new  6,970 | day  46 slow 109 | cash  145 /   511 | year 1  4,910 | red  0.6% | bought/yr 11.8 | no trade 22%, two trades 13% | worst fall bad case 1,412 | +47.9% not worse
+RESULT C both Blueberry Prime 10K: PASS

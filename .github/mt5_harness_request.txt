@@ -1,1 +1,1 @@
-run 17: two accounts share the days (v1.36)
+run 18: two funded accounts both trade (v1.37)

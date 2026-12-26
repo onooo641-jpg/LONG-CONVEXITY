@@ -113,7 +113,7 @@ jobs:
           New-Item -ItemType Directory -Force -Path "$mql5\Files" | Out-Null
           Copy-Item "$env:GITHUB_WORKSPACE\bars\early_close_test.csv" "$mql5\Files\" -Force
           New-Item -ItemType Directory -Force -Path "$env:GITHUB_WORKSPACE\out" | Out-Null
-          foreach ($tag in @("us", "eu", "h2", "pass", "pause", "nwait", "clean", "clock", "bands", "pair")) {
+          foreach ($tag in @("us", "eu", "h2", "pass", "pause", "nwait", "clean", "clock", "bands", "pair", "pairb")) {
             $f = "$mql5\Scripts\EaHarness_$tag.mq5"
             Start-Process "$root\metaeditor64.exe" -ArgumentList "/portable /compile:`"$f`" /log:`"$env:RUNNER_TEMP\c_$tag.log`"" -Wait
             $ok = Test-Path ($f -replace '\.mq5$', '.ex5')
@@ -171,6 +171,7 @@ jobs:
             uv run python -u -m scripts.cfdfills_mt5_20261218 --compareclock got/out/journal_us.csv got/out/journal_clock.csv 2>&1 | grep -v '^warning:';
             uv run python -u -m scripts.cfdfills_mt5_20261218 --comparebands bars/ref_trades.csv got/out/journal_clean.csv got/out/journal_bands.csv 2>&1 | grep -v '^warning:';
             uv run python -u -m scripts.cfdfills_mt5_20261218 --comparepair got/out/journal_us.csv got/out/journal_pair.csv 2>&1 | grep -v '^warning:';
+            uv run python -u -m scripts.cfdfills_mt5_20261218 --comparepair got/out/journal_us.csv got/out/journal_pairb.csv both 2>&1 | grep -v '^warning:';
             echo "run ${{ github.run_id }}"; } > $f
           cat $f
           mkdir -p data/public && cp got/out/journal_us.csv data/public/cfdfills_harness_journal_us.csv 2>/dev/null || true

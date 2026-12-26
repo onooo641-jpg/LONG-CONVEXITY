@@ -21,3 +21,7 @@ Stage 1 (2016-23, slow, seeds 361-362): `worse()` empty and at least +3% against
 **B stage 1 picks:** `both` FundingPips, Blueberry Prime, WSFunded; `free` Finotive, FTMO, FXIFY; none at the other five. **Stage 2:** `both` PASS at FundingPips and Blueberry Prime, FAIL WSFunded (first year, one cell); `free` FAIL Finotive and FTMO (FXIFY still running when this was written).
 **Part D (new question, no choice left):** `both` is the only arm that passed. With FundingPips bought first and X second, `both` against one trade a day, all ten X. Bars as in B stage 2, seeds 381-384. Baseline = part A's order.
 **Part E (second try, labelled as such):** `both` passed stage 1 at Finotive and FXIFY as mains but was not picked because `free` earned more. X first, `both` against now, seeds 391-394, same bars. If it fails there is no third try.
+
+**Part C (Blueberry Prime, FundingPips first and `both`, against today's advice): PASS.** FXIFY `free` finished: **PASS**.
+**Bot (v1.37, `InpPairBoth`), written before the replay:** as v1.36, but if both files say funded, neither waits. MT5 replay "pairb" with the nine situations: bar 0 mistakes, and all earlier checks stay at 0.
+**Rule read again:** FundingPips article 34505029138449: "If you are copying trades between your own accounts in the same direction, this is permitted."
