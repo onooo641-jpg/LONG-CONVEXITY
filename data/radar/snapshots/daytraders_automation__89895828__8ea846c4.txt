@@ -122,7 +122,7 @@ Related Articles
 Connecting to Rithmic Services
 Can't Login, Rithmic
 ArcTrader Crypto Demo Account
-Supported Platforms
+Connecting VolFix to Rithmic
 Logging In and Credentials
 On this page
 Before You Start

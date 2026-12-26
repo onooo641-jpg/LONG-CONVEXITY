@@ -22,7 +22,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Intraday Trail Accounts Trail Pro Account Trail Pro Account
 Trail Pro Account at a glance: drawdown, contracts, payout rules and how to activate.
-Updated today
+Updated this week
 Copy for LLM
 A Trail Pro Account is the simulated funded account you unlock by passing a Trail evaluation. It keeps the evaluation's drawdown type and contract limits.
 At a glance

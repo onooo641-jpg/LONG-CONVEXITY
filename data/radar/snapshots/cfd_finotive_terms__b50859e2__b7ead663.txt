@@ -117,7 +117,7 @@ Di Finotive Funding, kami mengutamakan pengalaman pembayaran yang
 boleh dipercayai dan cekap untuk pedagang kami.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,678,252.78'
+$refs.odometer.textContent = '24,678,334.79'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24678252.78)
+odometer.update(24678334.79)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >

@@ -7,7 +7,7 @@ General Rules
 Path to Trading Live
 Path to Trading Live
 How you move from a sim funded account to Pre-Live and Live trading: the transition, live account parameters, scaling, payout policy, and FAQ.
-Updated today
+Updated yesterday
 Table of contents
 The following outlines your path to becoming a live trader at Top One Futures without any need to risk your own personal funds: a clear path to live , daily payouts , no maximum withdrawal limits , the consistency rule removed , and the ability to scale up to 5 live accounts .
 Transitioning to Pre-Live / Live

@@ -72,9 +72,9 @@ Trail Consistency · Static Consistency · EOD Consistency · S2F Consistency ·
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
 S2L Consistency
-Maximum Number of Accounts
 Plan Comparison Overview
 Payout Rules for All Accounts
+Pro Account and S2F Rules (Simulated Funded)
 Evaluation Rules for All Accounts
 On this page
 How it's calculated

@@ -77,7 +77,7 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Understanding Account Colors in rTrader Pro
 Handling Technical Issues and Managing Positions in rTrader Pro
-rTrader Pro Copier
+Connect WealthCharts to Rithmic
 Connecting ATAS to Rithmic
 How to Manage Risk with Rithmic's Auto Liquidate Criteria
 On this page

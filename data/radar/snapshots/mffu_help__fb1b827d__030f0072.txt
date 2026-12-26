@@ -125,7 +125,7 @@ Q. What if my dashboard is not updating and I need a payout?
 You can request manual payouts by contacting support if your dashboard is not updating or you encounter issues.
 Related Articles
 Understanding Live Funded Account at MyFunded Futures
-Flex Plan - $50,000 / A Comprehensive Guide
+Legacy Pro Plan Sim-Funded and Live Account Highlights
 Rapid EOD with DLL - A Detailed Look
 Blue Row Desk - Comprehensive FAQ
 Eval to Live (2StepLive and 1StepLive) - Comprehensive FAQ
