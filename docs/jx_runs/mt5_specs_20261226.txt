@@ -1,26 +1,75 @@
-== audacity run 51944229121 2026-12-26T11:58:55.4251418+00:00
+== audacity run 51944990155 2026-12-26T12:07:18.2436769+00:00
 terminal: AudaCity Global MT5 Terminal
-D:\a\LONG-CONVEXITY\LONG-CONVEXITY\scripts\mt5_specs_20261226.py:78: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
-  w = b[(b.t >= "2026-11-03") & (b.t.dt.dayofweek < 5)]
+D:\a\LONG-CONVEXITY\LONG-CONVEXITY\scripts\mt5_specs_20261226.py:78: Pandas4Warning: Series.dt.weekday is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
+  w = b[(b.t >= "2026-11-03") & (b.t.dt.weekday < 5)]
 published login found: True | server AudaCityGlobal-Live
 connected: True (1, 'Success')
 account: currency USD, leverage 1:30, trading allowed False, company AudaCity Global Limited, server AudaCityGlobal-Live
 45 symbols; Nasdaq: ['TECH100']
   TECH100 | US Tech 100 | LFEEDS\Spot Index\TECH100 | contract size 10.0 | lots 0.01 step 0.01 max 10.0 limit 0.0 | tick 0.1 worth 1.0 | stops level 0 freeze 0 point 0.1 | bid 0.0 ask 0.0 | mode 4 exec 2 calc 4 | margin of 1 lot 0.33 => 1:0 | swap -120.01/11.83
 index trades in the test account's history: 0 []
-TECH100: bars 87913 from 2026-09-28 01:00:00 | busiest jump at server 02:00 => server is New York -7.50 h (winter)
-  jump is not on 09:30, stop for this symbol
+TECH100: bars 87913 from 2026-09-28 01:00:00 | server is New York +7 h in winter; jump at the open x3.8, next best [(6, 1.5), (-4, 1.2)]
+  spread at 09:36:00                 38 quotes/days | median 2.20 mean 2.24 90% 2.30 worst 2.40
+  spread 09:36-09:41              60878 quotes/days | median 2.20 mean 2.25 90% 2.40 worst 2.60
+  spread 10:00-15:55             194049 quotes/days | median 2.20 mean 2.25 90% 2.40 worst 4.30
+  bot's trade on these ticks: 38 days, sum +27.1, average +0.71, winners 26%; stops filled worse by, median 0.89, mean 1.25, worst 4.02 points; median stop 64.4
+       day side morning   entry  stop     R  slip
+2026-11-03  buy   messy 28181.0 45.29 -1.01  0.61
+2026-11-04  buy   messy 28344.6 45.29  8.00   NaN
+2026-11-05 sell   clean 27867.8 49.01  8.00   NaN
+2026-11-06 sell   clean 26948.2 49.01 -1.01  0.49
+2026-11-09  buy   clean 27407.3 52.14  8.00   NaN
+2026-11-10  buy   messy 27688.1 59.06 -1.04  2.34
+2026-11-11 sell   messy 28211.1 66.51 -1.01  0.39
+2026-11-12  buy   clean 28123.9 63.01  2.39   NaN
+2026-11-13 sell   clean 28182.8 63.01  8.00   NaN
+2026-11-16 sell   clean 27446.0 63.01 -1.00  0.29
+2026-11-17 sell   clean 27191.6 63.01 -1.01  0.89
+2026-11-18 sell   clean 27069.9 65.69 -1.05  3.51
+2026-11-19  buy   clean 27698.1 65.69 -1.03  1.91
+2026-11-20 sell   clean 26112.5 65.83 -1.00  0.17
+2026-11-23 sell   messy 26598.8 70.46 -1.02  1.74
+2026-11-24 sell   messy 26199.4 73.55 -1.02  1.25
+2026-11-25 sell   clean 25138.1 73.55 -1.00  0.25
+2026-11-26  buy   clean 26240.0 76.51 -1.02  1.69
+2026-11-27 sell   clean 26287.7 76.51 -1.01  0.89
+2026-11-30  buy   clean 27041.8 76.26 -1.00  0.14
+2026-12-01 sell   messy 27139.3 73.55 -1.00  0.25
+2026-12-02 sell   messy 27316.6 73.55 -1.02  1.55
+2026-12-03  buy   clean 27349.5 73.55  2.69   NaN
+2026-12-04  buy   clean 27237.7 67.59 -1.02  1.51
+2026-12-07 sell   messy 26527.4 67.59 -1.01  0.41
+2026-12-08  buy   clean 26631.7 62.96 -1.00  0.24
+2026-12-09  buy   clean 26722.1 62.01 -1.00  0.29
+2026-12-10  buy   clean 26777.2 62.77 -1.06  3.73
+2026-12-11  buy   messy 26064.2 62.77 -1.03  1.83
+2026-12-14  buy   clean 26550.0 62.77 -1.00  0.13
+2026-12-15 sell   messy 26134.1 66.64 -1.03  2.06
+2026-12-16 sell   messy 26084.8 62.77 -1.06  4.02
+2026-12-17  buy   clean 26816.0 66.64  8.00   NaN
+2026-12-18  buy   messy 27311.3 66.64  7.54   NaN
+2026-12-21 sell   messy 27977.4 66.64  1.95   NaN
+2026-12-22 sell   clean 27536.4 62.77  0.26   NaN
+2026-12-23  buy   messy 27565.7 61.36 -1.02  1.24
+2026-12-24  buy   messy 28011.3 59.86 -0.26   NaN
+-- terminal log, network lines (account numbers removed)
+  QE	0	12:08:24.361	Terminal	Windows Server 2025 build 26100, 4 x AMD EPYC 9V74 80-Core, AVX2, 12 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
+  OD	0	12:08:26.404	Network	'***': authorized on AudaCityGlobal-Live through Access Point 1
 
-== blueberry run 51944229121 2026-12-26T11:59:04.9917876+00:00
+== blueberry run 51944990155 2026-12-26T12:07:11.1654468+00:00
 terminal: Blueberry Markets MetaTrader 5
 published login found: True | server BlueBerryMarketsSVG-Live
 connected: False (-10005, 'IPC timeout')
 second try: False (-10005, 'IPC timeout')
 no account, stop
+-- terminal log, network lines (account numbers removed)
+  HI	0	12:08:10.204	Terminal	Windows Server 2025 build 26100, 4 x Intel Xeon 6973P-C, AVX2, 12 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
 
-== brightfunded run 51944229121 2026-12-26T11:58:52.6811573+00:00
+== brightfunded run 51944990155 2026-12-26T12:07:15.1617095+00:00
 terminal: MetaTrader 5
 published login found: True | server BrightFunded-Server
 connected: False (-10005, 'IPC timeout')
 second try: False (-10005, 'IPC timeout')
 no account, stop
+-- terminal log, network lines (account numbers removed)
+  DR	0	12:08:24.062	Terminal	Windows Server 2025 build 26100, 4 x INTEL XEON PLATINUM 8573C, AVX2, 12 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
