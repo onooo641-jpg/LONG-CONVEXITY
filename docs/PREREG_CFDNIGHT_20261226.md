@@ -22,3 +22,6 @@ None left = FAIL, closed. A survivor goes to an account test at the eleven $10K 
 **Decision times.** Enter, direction, stop, size: only bars closed before the entry minute. Exit: stop or clock. No day is dropped after the fact (sessions without a bar at entry are skipped, known then).
 
 Command: `uv run python -u -m scripts.cfdnight_20261226` -> `docs/jx_runs/cfdnight_20261226.txt`
+
+## Result (26 Dec 2026): FAIL at stage 1
+0 of 9,192 settings reach t 3.0 on 2010-19 net of 1.5 bp, so nothing went to 2020-26 as a candidate. The control (the bot's own idea without target) is positive in all three periods. The stored NQ file has gaps in 2010-13 (1,834 sessions used before 2020). Closed.

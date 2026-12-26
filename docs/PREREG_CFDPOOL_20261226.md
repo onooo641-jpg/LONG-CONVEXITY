@@ -8,3 +8,6 @@ Ridge, penalty rows / 10, standardised per market on the training years. Trained
 Shown for information: rank correlation of score and result.
 **Stage 2 (survivor only):** account engine at the eleven $10K accounts, COSTLIM=1, `worse()` empty, profit +3%, first look at 2024-26. One try; no other models or cut-offs afterwards.
 Command: `uv run python -u -m scripts.cfdpool_20261226` -> `docs/jx_runs/cfdpool_20261226.txt`
+
+## Result (26 Dec 2026): FAIL at stage 1, both uses
+8,868 rows by 2023. Rank correlation of score and result -0.012. (a) clean: taken +0.350, skipped +0.384, t -0.18. (b) messy top third: -0.003, t -0.02. Clean +0.362 against messy -0.056 stays the only useful fact. Closed.

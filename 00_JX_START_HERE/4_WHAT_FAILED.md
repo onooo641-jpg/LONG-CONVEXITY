@@ -3,6 +3,12 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**A deeper search for a better trade (26 Dec, evening):**
+- A second trade a day, at any hour, day or night: 9,192 versions over 16 years. None was good enough.
+- Keeping a winning challenge trade open overnight: it gives back 0.1 to 0.3 of a stop on average, before overnight fees.
+- A model that learned good and bad mornings from four index markets: no better than the bot's present "clean morning" rule.
+- FundingPips' 1 Step Lite account: no longer sold, and worth far less per dollar of fee than the $77 account.
+
 **FundingPips $10K, letting a challenge winner run on (26 Dec):** after a losing trade, one full win stops just short of the 12% target, so the trade was left open until the pass level. Best version: 2 days sooner and 0.3% more profit, but more losing first years. Challenge risk of 1.75% or 1.8%: 1 to 7 days sooner, but more cash needed and less profit.
 
 **FundingPips $10K, replacing a losing challenge early (26 Dec):** 12 versions. Up to 10 days sooner, but it needs $80 or more extra own cash whenever it saves more than a few days, and profit falls 1% to 4%.

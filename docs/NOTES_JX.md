@@ -2900,3 +2900,6 @@ Jx prepares $154 only: 1.4% challenge file, docs/PREREG_CFD154_20261226.md (PASS
 
 ## 2026-12-26 CFD154B
 No better use of $154 found: docs/PREREG_CFD154B_20261226.md.
+
+## 2026-12-26 (late): three deeper looks for more edge at one $10K account, none passes
+CFDNIGHT (second trade at any hour), CFDEVE (overnight hold in the challenge), CFDPOOL (morning score from four markets). Also checked: Lite accounts out; reset prices in the engine (12% / 7% off, never two in a row) agree with the official page. No setting changed.

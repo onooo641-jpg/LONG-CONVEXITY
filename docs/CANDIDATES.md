@@ -667,3 +667,7 @@ Not a separate idea, so not numbered.
 | CFDFEWFEES | Fixed challenge size with the calculated best target per balance, for fewer failed fees (FundingPips $10K) | `docs/PREREG_CFDFEWFEES_20261226.md` | FAIL stage 1: 18-26% less own cash, but 11-18 days later and 1-3% less profit |
 | CFD154 | 1.4% challenge trades for a hard $154 budget (FundingPips $10K) | `docs/PREREG_CFD154_20261226.md` | PASS: payout chance 50/61% -> 59/73%; own settings file |
 | CFD154B | Other sizes and the other firms for a $154 budget | `docs/PREREG_CFD154B_20261226.md` | FAIL stage 1: none beats FundingPips 1.4% / 1.4% on both chance and money |
+| CFDNIGHT | Any second independent US100 trade, any hour of the day (9,192 settings, 2010-26) | `docs/PREREG_CFDNIGHT_20261226.md` | FAIL stage 1: 0 settings reach t 3 on 2010-19 |
+| CFDEVE | Challenge only: hold a trade still open at 15:55 overnight | `docs/PREREG_CFDEVE_20261226.md` | KILLED stage 0: -0.11 stops before swap, -0.24 after |
+| CFDPOOL | Morning score learned from NQ, ES, YM and RTY together | `docs/PREREG_CFDPOOL_20261226.md` | FAIL stage 1: rank correlation -0.01, nothing beyond the clean rule |
+| FundingPips 1 Step Lite / 2 Step Lite | Desk check | `docs/PREREG_CFDNIGHT_20261226.md` | OUT: 1 Step Lite no longer offered (official, 17 Dec); no-edge value $100 per $116 and $40 per $76, against $480 per $77 for 1-Step Flex $10K |

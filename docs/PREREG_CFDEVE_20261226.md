@@ -13,3 +13,6 @@ only trades at least 2 stops up; 6 arms.
 **Stage 0 (kill only), trades of the bot's own list 2016-23:** extra result of holding, in stops, against closing at 15:55. KILL if no y = 1 arm has mean >= +0.05 with t >= 1.0 at 2 bp. 2024-26 is not printed at this stage.
 **Stage 1/2** if it lives: the plan engine with COSTLIM=1, `worse()` empty, profit not lower, mean first-payout day at least 2 lower, then fresh seeds in both periods, as CFDRUN.
 Command: `uv run python -u -m scripts.cfdeve_20261226 s0` -> `docs/jx_runs/cfdeve_20261226.txt`
+
+## Result (26 Dec 2026): KILLED at stage 0
+177 trades of 2016-23 could be held. With y = 1 holding costs 0.24 stops a trade at 2 bp (t -1.7), 0.11 before any swap; trades 2+ stops up lose 0.32 before swap (t -2.5). No arm positive. 2024-26 not looked at. Closed.
