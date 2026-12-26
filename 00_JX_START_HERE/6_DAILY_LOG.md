@@ -32,6 +32,7 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 ---
 
 ## 26 December
+- **Transfer costs priced at all 11 $10K accounts:** $10 + 2% per payout lowers the yearly profit by about 2% to 4%. The order of the firms stays the same.
 - **New weekly warning:** a check of country lists and payout methods. On the December pages it would have caught both the Topstep and the Lucid change.
 - **Weekly rule check:** Topstep closed its 50K account to new traders in Malaysia on 15 December, confirmed on its live page. Lucid no longer pays in crypto; it pays Malaysian bank accounts through WorkMarket for RM24.25 plus 2% to 3%. Nothing else found that changes a figure.
 - **Paid upgrades, every firm that publishes a price:** AIFO's 90% split and daily payouts pass if bought only once $632 ahead (+4% to +9%, no extra cash, same first payout). BrightFunded earns more with extras but needs more cash; CMC and Blueberry don't gain.

@@ -107,6 +107,7 @@ One backtest history, not a promise.
 <!-- end table 10K -->
 
 - **FundingPips is still the best first account:** most profit for very little own cash. Only Finotive and CMC pay faster, and both need more cash. Only FXIFY needs less cash, and it earns about a third as much.
+- **Payout transfers cost about 2% to 4% of the yearly profit** at every firm (FundingPips $5,338 / $5,783 becomes $5,175 / $5,610). Details at the bottom of [all firms](3_ALL_FIRMS_ONE_ACCOUNT.md).
 - Venus and Finotive Pro: no $10K price found. $100K table and the four futures firms: [all firms](3_ALL_FIRMS_ONE_ACCOUNT.md). **Topstep** no longer sells its 50K account to new traders in Malaysia (since 15 Dec). **Lucid** pays Malaysia by bank transfer through WorkMarket, no longer in crypto.
 - Since 25 Dec every firm here is tuned with the same size rule and the same depth, FundingPips included.
 - **Checked 25-26 Dec, your three questions:** Finotive, CMC and WSFunded, see [the check below](#finotive-cmc-and-wsfunded-checked-26-dec).

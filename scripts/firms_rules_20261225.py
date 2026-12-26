@@ -105,6 +105,8 @@ class Arm:
     on: tuple = ("wait", "proc", "arrive", "daybal", "open", "news", "minpay")
 
 
+XFER = tuple(map(float, os.environ["XFER"].split(","))) if os.environ.get("XFER") else ()      # "10,.02" = $10 + 2% of every payout
+
 def load():
     p = N.load()
     if "cal2" in p:
@@ -175,7 +177,7 @@ def run(path, F, a, edge="66"):
         v = (F.strike[2] if struck else F.hi[1] if F.hi and x >= F.hi[0] * K - 1e-6 else F.split) * x
         if a.cut and luck.random() < a.cut[0]:
             v = a.cut[1] * x
-        v -= 15. if K < 5e4 and 0 < v < 500 else 0.                             # transfer cost on small payouts (assumption)
+        v -= (XFER[0] + XFER[1] * v if v > 0 else 0.) if XFER else 15. if K < 5e4 and 0 < v < 500 else 0.  # transfer cost: assumption, or CFDXFER's what-if
         reqs.append(t)
         npay += 1
         if w < hi or not arrive:

@@ -15,6 +15,7 @@ import numpy as np
 
 PREP = "data/cache/fp2_prep.pkl"
 K, UNIT, CONTRACT_FEE = 10_000., .2, 15.                                    # account; smallest position (0.01 lot x contract 20); transfer cost under $500
+XFER = tuple(map(float, os.environ["XFER"].split(","))) if os.environ.get("XFER") else ()      # CFDXFER: "10,.02" = $10 + 2% of every payout
 FEE2, FEE3 = 77., 111.
 DAY = 1440
 NW_FIX = os.environ.get("NW_FIX", "1") == "1"                               # 0 = the runs before the news-wait fix
@@ -254,7 +255,7 @@ def run(path, a, edge="66"):
         paid = min(paid, when)                                              # sizes change from the next trade on
         x = part()
         v = .8 * x
-        v -= CONTRACT_FEE if v < 500 else 0.
+        v -= (XFER[0] + XFER[1] * v if v > 0 else 0.) if XFER else CONTRACT_FEE if v < 500 else 0.
         w = when if not a.arrive else wd_add(when // DAY, a.arrive) * DAY + 720
         req.append(minute)
         bal = base = bal - x if a.kp else 0.

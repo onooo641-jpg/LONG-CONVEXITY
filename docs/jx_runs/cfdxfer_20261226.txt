@@ -1,0 +1,12 @@
+columns: account, 2016-23, 2024-26 | left = table's assumption ($15 off payouts under $500), right = $10 + 2% off every payout
+["FundingPips 10K", 5338, 5783]	["FundingPips 10K", 5175, 5610]
+["Finotive 1-Phase 10K", 3943, 4543]	["Finotive 1-Phase 10K", 3800, 4397]
+["Blueberry Prime 10K", 3658, 3498]	["Blueberry Prime 10K", 3538, 3388]
+["Blueberry Flex 10K", 926, 1465]	["Blueberry Flex 10K", 902, 1437]
+["WSFunded Ultra 10K", 2629, 2686]	["WSFunded Ultra 10K", 2559, 2623]
+["BrightFunded 10K", 2001, 1978]	["BrightFunded 10K", 1933, 1919]
+["FXIFY Pay Later 200K 10K", 1622, 1838]	["FXIFY Pay Later 200K 10K", 1570, 1781]
+["FTMO Swing 10K", 2138, 2486]	["FTMO Swing 10K", 2090, 2436]
+["AIFO 2-Step 10K", 4515, 5152]	["AIFO 2-Step 10K", 4370, 4989]
+["CMC Direct 10K", 2487, 2918]	["CMC Direct 10K", 2381, 2832]
+["Audacity Ability One 10K", 4233, 4892]	["Audacity Ability One 10K", 4099, 4745]

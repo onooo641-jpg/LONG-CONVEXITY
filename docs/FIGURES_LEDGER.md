@@ -1121,3 +1121,4 @@ Raw output for every command above is in `docs/jx_runs/`.
 | CFDUPGRADE stage 1, d1, s2 (all firms) | BrightFunded +17 to +31% with more own cash; Finotive bigger size +15 to +20%, mean cash +4 to +14% | `... cfdupgrade_20261226 s1/d1/s2 "<account>"` | docs/jx_runs/cfdupgrade_{s1,d1,s2}_20261226.txt |
 | CFDUPGRADE commission: AIFO $5 a lot; Audacity $10 a lot at $20 / $10 / $1 a point | 3,312 / 3,896; 4,072 / 4,605, 3,945 / 4,450, 1,566 / 1,678 | `... cfdupgrade_20261226 cost` | docs/jx_runs/cfdupgrade_cost_20261226.txt |
 | CFDUPGRADE WSFunded 90% split, break-even price | 72% / 98% of the fee | `... cfdupgrade_20261226 wsf` | docs/jx_runs/cfdupgrade_wsf_20261226.txt |
+| CFDXFER $10K accounts with $10 + 2% off every payout | FundingPips 5,175 / 5,610; others in the file; -2% to -4% | `XFER=10,.02 uv run python -u -m scripts.cfdxfer_20261226 [fp]` | docs/jx_runs/cfdxfer_20261226.txt |

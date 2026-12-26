@@ -40,7 +40,7 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 
 - **FundingPips $100K uses two funded files.** The $10K does better for its price, because FundingPips gives small positions more leverage.
 - CMC includes its real commission since 26 Dec ($25 per $1 million each way). AIFO and Audacity assume none. AIFO $10K includes its two paid upgrades, bought once $632 ahead; at $5 a lot: $3,312 / $3,896. Audacity $10K at its $10 a lot: $3,945 / $4,450 if a lot is $10 a point, $4,072 / $4,605 at $20, only $1,566 / $1,678 at $1. Venus and Finotive have the ⚠ point shown. Finotive $10K if 1 payout in 4 is cut to 10%: $2,617 / $3,183.
-- Payouts under $500 have $15 taken off (assumed transfer cost). At $10K the smallest payout is $100 ($50 at FXIFY, FTMO and CMC).
+- Payouts under $500 have $15 taken off (assumed transfer cost), larger ones nothing. Real costs are in the transfer table at the bottom of this page. At $10K the smallest payout is $100 ($50 at FXIFY, FTMO and CMC).
 - Some firms give no opening or processing time (Finotive, Blueberry, BrightFunded, FXIFY and Audacity in part). There I assumed 2 to 3 working days.
 
 ## The 4 futures accounts (strategy Z)
@@ -263,3 +263,22 @@ Sources (all reproducible):
   FundingPips leverage: `docs/jx_runs/cfdfplev_20261218.txt`; settings: `00_JX_START_HERE/2_BOT_SETUP.md`
 - Futures first payout: `uv run python -u -m scripts.futfirstpay_20261218` -> `docs/jx_runs/futfirstpay_20261218.txt`
 - Futures $/yr and cash: `uv run python -m scripts.propsearch10_20261215` -> `docs/jx_runs/propsearch10_20261215.txt`
+
+## What payout transfers cost (26 Dec)
+Test: **$10 + 2% off every payout** at every firm, close to what Rise publishes ($10 per bank withdrawal plus 1.1% to 1.9% exchange; I found no ringgit-specific price). It is taken from payouts, never paid upfront. Profit a year, 2016-23 / 2024-26:
+
+| $10K account | How it pays | In the table | With real transfer costs |
+|---|---|---|---|
+| FundingPips | Card, crypto, or bank/Rise from $500 | $5,338 / $5,783 | **$5,175 / $5,610** |
+| AIFO 2-Step | Same way you bought. Crypto has network fees; its bank list has no ringgit | $4,515 / $5,152 | **$4,370 / $4,989** |
+| Audacity Ability One | USDC crypto, or Rise from $1,000 | $4,233 / $4,892 | **$4,099 / $4,745** |
+| Finotive 1-Phase | Finotive Pay, cost not published | $3,943 / $4,543 | **$3,800 / $4,397** |
+| Blueberry Prime | Rise, or USDC/USDT | $3,658 / $3,498 | **$3,538 / $3,388** |
+| CMC Direct | At least one route per country has its sending cost paid by CMC | $2,487 / $2,918 | **$2,381 / $2,832** |
+| WSFunded Ultra | Crypto under $500, Rise above | $2,629 / $2,686 | **$2,559 / $2,623** |
+| FTMO Swing | No FTMO commission; bank or crypto cost can still apply | $2,138 / $2,486 | **$2,090 / $2,436** |
+| BrightFunded | Bank in euros or USDC (third-party page) | $2,001 / $1,978 | **$1,933 / $1,919** |
+| FXIFY Pay Later | Rise | $1,622 / $1,838 | **$1,570 / $1,781** |
+| Blueberry Flex | Rise, or USDC/USDT | $926 / $1,465 | **$902 / $1,437** |
+
+Futures: The Trading Pit takes 1% of the payout; Elevate pays by wire or ACH from $500 (cost not stated); Lucid is RM24.25 plus 2% to 3%. Venus pays in crypto only.
