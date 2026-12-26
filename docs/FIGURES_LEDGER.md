@@ -1155,3 +1155,4 @@ Raw output for every command above is in `docs/jx_runs/`.
 | First payout by start weekday and firm speed | dashboard | `COSTLIM=1 uv run python -m scripts.fp_calendar_20261226` (x2 identical) | docs/jx_runs/fp_calendar_20261226.txt |
 | Losing challenge dropped early; instant accounts (CFDDROP) | dashboard, what failed | `COSTLIM=1 uv run python -u -m scripts.cfddrop_20261226 a1` / `b` | docs/jx_runs/cfddrop_a1_20261226.txt, cfddrop_b_20261226.txt |
 | Price of a faster first payout, chance of a payout by day | dashboard | `COSTLIM=1 uv run python -m scripts.fp_speedprice_20261226` (x2 identical) | docs/jx_runs/fp_speedprice_20261226.txt |
+| Fastest possible first payout at FundingPips $10K (CFDBEST) | dashboard, what failed | `COSTLIM=1 uv run python -u -m scripts.cfdbest_20261226 fit <file>` then `s1 <file>` | docs/jx_runs/cfdbest_s1_20261226.txt |

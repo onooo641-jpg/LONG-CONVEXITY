@@ -61,6 +61,16 @@ You can't know before you start. Count how many accounts fail before the first p
 
 I don't suggest these. Replacing live accounts could also look like "churning accounts", which FundingPips bans.
 
+**The fastest this account can be (26 Dec):** I calculated the best trade size and target for every balance and every day of the 14-day wait, then ran 15 such rules through the simulator (2016-23, FundingPips at its slowest).
+
+| | Typical first payout | Average | First payout | Profit a year | First years that lose |
+|---|---|---|---|---|---|
+| Your plan | day 51 | day 66 | $434 | $5,122 | 1.8% |
+| Same typical and bad-case cash, faster | day 43 | day 54 | $94 | $4,954 | 3.2% |
+| Fastest possible, more cash | day 42 | day 52 | $93 | $4,882 | 4.5% |
+
+The faster rules take a tiny payout early. None kept the plan's profit. About 27 of the days are FundingPips' own steps when it is slow: opening the account (6), the 14-day wait, and paying out (7).
+
 **Accounts with no challenge (26 Dec):** Finotive ($500) and Blueberry ($400) allow bots, but a big win alone can't be paid out (Finotive) or five winning days are needed (Blueberry). The fast versions pay around day 22-36 but lose money on average. The best version earns $983 to $1,791 a year and typically needs $2,000 to $2,836 of your own cash.
 
 **Tested and not used:** letting a winning challenge trade run on to the pass level (2 days sooner, but more losing first years), and challenge trades of 1.75% or 1.8% (1 to 7 days sooner, but more cash needed and slightly less profit).

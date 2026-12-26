@@ -2885,3 +2885,6 @@ Faster first payout: docs/PREREG_CFDRUN_20261226.md (FAIL). Trial shortened to t
 Still faster first payout: docs/PREREG_CFDDROP_20261226.md (FAIL both parts). Trial cut to one clean evening (28 Dec), buying 29 Dec.
 
 Jx (26 Dec): no buying before the trial is finished. The trial is back to 5-10 trades; speed work is only on purchase to payout.
+
+## 2026-12-26 CFDBEST
+Lower limit for the first payout: docs/PREREG_CFDBEST_20261226.md (FAIL stage 1).
