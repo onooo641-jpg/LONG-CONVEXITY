@@ -1,4 +1,4 @@
-# Questions only Jx can check (updated 25 Dec 2026)
+# Questions only Jx can check (updated 26 Dec 2026)
 
 A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Audacity: length unread), so take the US100 Specification screenshot the day you open each trial, and open a trial only when you have 10 minutes for it. Each firm is priced the same day. No support emails needed.
 
@@ -6,7 +6,7 @@ A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Au
 
 The 1% strike rule does not apply to Bi-Weekly rewards. FundingPips' own 1 Step Flex page: "Consistency Score and Striking System apply to On Demand only." Choose **Bi-Weekly 80%** when the funded account opens, never On Demand.
 
-## A. Three checks left (23 Dec, after reading the firms' own websites)
+## A. Two checks left
 
 In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100cash), choose **Specification**, take a screenshot.
 
@@ -14,11 +14,14 @@ In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100
 |---|---|---|---|---|
 | 1 | **AIFO** | Free trial (30 days): register, Dashboard, **+**, Free Trial | Specification screenshot | $10K account: $4,178 / $4,875 a year at $0, $2,934 / $3,655 at $5 a lot (contract size 1). Passes up to $5 |
 | 2 | **Audacity** | Free trial (no card, no ID, no time limit): audacity.capital/prop-firm-free-trial/ | Contract size of TECH100 only (Malaysia is not on its banned list) | Commission is $10/lot. $10K account: $3,201 / $3,733 a year if a lot is $10 per point, $3,335 / $3,856 at $20. At $1 it isn't worth buying ($1,055 / $1,359, and about half of first years lose) |
-| 3 | **CMC Funded** | cmcmarketsfunded.com, sign up with an email code | Symbol Info of US100 (NDAQ100.cmc). Is Malaysia accepted? Its terms promise a country list, but no page shows one | **About $43-47K/yr at $0, $30K at $5/lot, $24K at $8/lot** with the new rule (25 Dec). Now worth the most of the three |
 
 Optional: **Venus** (passes at every commission tested up to $10/lot; its real question is whether it pays, see the dashboard).
 
-**WSFunded, only if you buy it (24 Dec):** does its dashboard count 4 *trading* days or 4 *profitable* days per phase? Trading days: set `InpMaxLev` to 12, worth about $14K/yr more. Profitable days: leave it at 8 and tell me. Everything else there is settled ($0 on indices, 1:20 on Ultra, Malaysia not banned).
+**WSFunded: answered (25 Dec).** The Ultra plan's own rules page says 4 trading days. $0 on indices, 1:20, Malaysia not banned. Nothing to check.
+
+**CMC: commission answered (25 Dec).** $25 per $1 million traded, each way, on every symbol, from its own lesson on trading costs. Malaysia is not on the banned list shown by a review site (Iran, North Korea, Syria, Cuba, three Ukrainian regions, US), but CMC's own list isn't published. That only matters once the bot is rebuilt for its platform.
+
+**Finotive: checked (25 Dec).** No open rule question. The risk is its own reviews, which can cut a payout to 10%; only a real payout would show how it treats this bot.
 
 **Blueberry prices found (23 Dec):** Prime $100K $812 ($50K $406), Flex $100K $835. Make sure the bot approval names **Prime**.
 

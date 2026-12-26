@@ -31,12 +31,12 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 - FTMO still wants 4 trading days per phase: open and close one tiny trade by hand on each missing day.
 - **AIFO $10K (files added 25 Dec), in this order:** `aifo10k_challenge`, `aifo10k_challenge_phase2`, `aifo10k_funded`, `aifo10k_funded_after_first_payout`, and `aifo10k_funded_once_1264_ahead` once payouts are $1,264 more than all fees. Go back one file if you drop below $1,264. **Before buying:** open their free trial and send the US100 Specification screenshot (commission, contract size). Up to $5 a lot at contract size 1 is fine.
 - **Finotive, FTMO and FXIFY $10K changed (25 Dec, bigger size limit). Download these files again:**
-  - **Finotive:** `finotive10k_challenge` (2.4%), `finotive10k_funded` (1%, clean mornings only), `finotive10k_funded_after_first_payout` (1.5%). Size limit 12 times the account; Finotive's own is 12.5. Ask for a payout only from $200 profit; the bot pauses at +5% until you're paid.
+  - **Finotive:** `finotive10k_challenge` (2.4%), `finotive10k_funded` (1%, clean mornings only), `finotive10k_funded_after_first_payout` (1.5%). Size limit 12 times the account; Finotive's own is 30 at $10K (12.5 at $100K). Ask for a payout only from $200 profit; the bot pauses at +5% until you're paid.
   - **FTMO:** `ftmo10k_challenge`, `ftmo10k_challenge_phase2`, `ftmo10k_funded` (0.84%), `ftmo10k_funded_after_first_payout` (0.9%, new), `ftmo10k_funded_once_392_ahead` (1.125%, new) once payouts are $392 more than all fees. Funded size limit 10 times the account; no more pause at +3%.
   - **FXIFY:** `fxify10k_challenge` (1.5%), `fxify10k_funded` (0.5%), `fxify10k_funded_after_first_payout` (0.75%). Size limit 6.67 times the account.
   - FTMO and FXIFY ban "overleveraging" without a number. At any warning, stop the bot and tell me.
 - AIFO wants 3 trading days per phase: open and close one tiny trade by hand on each missing day. Buy one AIFO account only. It allows a VPS with a fixed IP, so your PC wouldn't have to be on.
-- **CMC $10K:** numbers are ready; the files come when that account can be used.
+- **CMC $10K:** numbers are ready, commission included. It needs a bot for its own platform (Match-Trader), so there are no files yet.
 - All other files behave as before.
 
 ## New in v1.34 (25 Dec): less waiting. Download the bot and all settings files again
@@ -117,7 +117,7 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 
 ## WSFunded: two things (24 Dec)
 - It wants 4 trading days per phase. If the bot reaches the target sooner, it stops: open one tiny trade by hand on each missing day, **with a stop loss, and hold it for more than 60 seconds** (shorter trades are banned).
-- Keep `InpMaxLev` at 8. Change it to 12 (challenge, phase 2 and funded files) only if the WSFunded dashboard counts every trading day, not just profitable ones. The dashboard page explains why.
+- Its Ultra rules page says 4 trading days, not profitable days (checked 25 Dec). Keep `InpMaxLev` at 8 unless you choose the bigger size: it earns more, but about 1 more first year in 100 loses.
 
 ## New firms (23 Dec): FTMO Swing and BrightFunded, three files each
 Both have two challenge phases, so load a new file each time you move up:

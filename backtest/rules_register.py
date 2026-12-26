@@ -1073,7 +1073,7 @@ _FIN_COMMON = {
                          "floating included, hard breach."),
     "funded_drawdown_lock": ("modelled", FT + " s7.5", "Static max DD from initial balance: 1-Step 7.5%, 1-Step Pro 8.0%; "
                              "floating included."),
-    "scaling_plan_contract_caps": ("modelled", FT + " s6.4/s7.6", "Notional Volume Limit 1,250% of 100K ($1.25M) = 12.5x; "
+    "scaling_plan_contract_caps": ("modelled", FT + " s6.4/s7.6", "Notional Volume Limit 1,250% of 100K ($1.25M) = 12.5x (3,000% = 30x at $10K); "
         "breach = strike + reset (challenge). Model caps notional at 10x (stricter). Leverage 1:40 does not bind."),
     "move_to_live_or_callup": ("ok", FT + " s12.6", "Finotive may require a mandatory payout of all profits; no live move."),
     "activity_inactivity": ("ok", FT + " s7.20", "30 calendar days without a trade closes; bot trades every US day."),
@@ -1090,7 +1090,7 @@ _FIN_COMMON = {
     "stacking_gambling_rolling": ("risk", FT + " s7.25/7.26", "All-or-nothing sizing and 'increasing volume after a loss' "
         "are gambling indicators. Fixed 1-2% risk; lot size moves with volatility (1/S), up on 14.5% of post-loss days, "
         "never >1.25x. 7.16: trades may be reset in heightened volatility if profit is concentrated in one symbol and "
-        "direction (discretionary; not modelled)."),
+        " direction (discretionary). Reviews cut payouts to 10% (7.24-7.26); priced in CFDVERIFY."),
 }
 REGISTER["Finotive 1-Phase Pro 100K (CFD bot)"] = {**_FIN_COMMON,
     "fees_price_reset_activation": ("modelled", "finotivefunding.com", "$914 list in model sweeps; HOLIDAY65 $319.90."),
@@ -1164,7 +1164,7 @@ REGISTER["WSFunded Ultra 2-Phase 100K (CFD bot)"] = {
     "fees_price_reset_activation": ("modelled", "wsfunded.com/en/", "$529 list / promo codes."),
     "commission": ("ok", "help.wsfunded.com (pages updated 14 Dec 2026)", "'$0 per lot for indices' on MT5, cTrader and MatchTrader; raw spread, no mark-up."),
     "eval_target_drawdown": ("modelled", WU, "Phase 1 10%, phase 2 5%; max DD 10% static incl. floating."),
-    "eval_consistency_min_days_time_limit": ("risk", WU, "4 minimum trading days per phase; no time limit "
+    "eval_consistency_min_days_time_limit": ("ok", WU + " + wsfunded.com/en/faq (25 Dec)", "4 minimum trading days per phase; no time limit "
         "(CFDAUDIT4 CTX 'wsf'; help page, FAQ and challenge list all say trading days). Only the shop's plan box says 'Minimum "
         "profitable days 4': priced 24 Dec (CFDSWAP): 28.5K if >= 0.5% days per phase, 19.3K if also per payout, against 33.9K."),
     "daily_loss_limit": ("modelled", WU, "5% of floating equity with a trade open, else start-of-day closed balance."),
@@ -1279,8 +1279,8 @@ REGISTER["CMC Funded Direct 100K (CFD bot)"] = {
     "purchase_limits_availability": ("ok", CMC, "On sale; Classic $99-$499 shown."),
     "fees_price_reset_activation": ("modelled", CMC + " /articles", "Direct 100K $549 official ($599 used in the run: "
                                     "conservative). Fee refunded at pass (modelled at the 1st payout)."),
-    "commission": ("risk", "cmcmarketsfunded.com/instruments (checked 19 Dec by the firm)", "'Trading costs for each instrument are in the platform, under Symbol "
-                   "Info' (NDAQ100.cmc). $0 $29.5K/yr; $8/lot RT $8.4K (ratio under 2)."),
+    "commission": ("modelled", "cmcmarketsfunded.com/academy, spreads and trading costs (25 Dec)", "$25 per $1M of position value each way, on "
+        "every symbol = 0.005% round trip (about 1.5 points on US100). Mark-up on some symbols is not published."),
     "eval_target_drawdown": ("modelled", CMC, "Direct: 10% target, 6% fixed max loss."),
     "eval_consistency_min_days_time_limit": ("modelled", CMC, "3 minimum trading days; no time limit; no consistency."),
     "daily_loss_limit": ("modelled", CMC, "4% of start-of-day equity, on equity (open loss counts)."),

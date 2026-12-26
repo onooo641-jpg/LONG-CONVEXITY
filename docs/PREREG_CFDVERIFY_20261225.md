@@ -17,3 +17,7 @@ at least 0.5% per phase; the same per phase and per payout; and funded accounts 
 
 **Known at each decision:** as in the base simulator; the cut is drawn after the request, the bot never sees it in advance.
 **Data:** same 57% edge, 1 point worse, slow official times, pools 2016-23 / 2024-26, seeds 1361-1368 (1,600 histories a cell). A is repeated once (adopted).
+
+## Written after the runs
+- C, opening days: the FAQ states that funded accounts are activated only on Wednesdays and Sundays. That is an official wait, so it goes into the model as a correction
+  (5 working days slow, 2 quick; was 2 / 1). It lowers WSFunded by 1-2%. It was listed above as information only.

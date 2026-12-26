@@ -50,6 +50,8 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 
 - **Same search depth everywhere, last round:** Audacity $10K passes on its second try ($3,585 / $4,192 a year, first money in 134 / 121 days instead of 177 / 155). FundingPips was searched just as deeply and gains only 2.7%, so it stays. Leaving a cushion in the account fails everywhere. BrightFunded and CMC: nothing used.
 
+- **Finotive, CMC and WSFunded checked on their own pages (finished 26 Dec):** CMC's commission found ($25 per $1 million each way): its $10K goes from $2,856 / $3,248 to $2,487 / $2,918. WSFunded's "4 days" are trading days; its opening days (Wednesday, Sunday) are now in the figures, 1% to 2% lower. Finotive's payout cuts to 10% are real and written in its terms, so it isn't the place to start. I had also read Finotive's size limit for $100K as if it were for $10K (12.5 instead of 30 times); the bot stayed under both.
+
 **Third mistake found and fixed the same day:** FundingPips starts the 14 days at the first trade, but my simulator started them even when the bot skipped the first morning. That made the clean-morning figures one day too fast. The bot now makes one 0.01-lot trade on a messy first morning, which brings the figures back. Audacity and Finotive Pro had passed only because of this mistake, so they now use the rule only after the first payout.
 
 **Second, smaller mistake found and fixed:** the profit after a news wait was counted from a slightly too good price. It cost 2% to 4% at FundingPips and WSFunded and 3% to 5% at BrightFunded. It now matches the bot's replay on real prices. All settings were checked again on new random histories and stay.

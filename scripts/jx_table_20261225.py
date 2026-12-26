@@ -5,10 +5,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 J, RUN = ROOT / "00_JX_START_HERE", ROOT / "docs/jx_runs"
-INFO = {"FundingPips Flex": ("FundingPips 1-Step Flex", "Ready", "$666", "$77"), "Venus 1-Step": ("Venus 1-Step", "⚠ no proof it pays", "$450", ""), "Finotive 1-Phase Pro": ("Finotive 1-Phase Pro", "⚠ payouts cut in some reviews", "$914", ""),
-        "Finotive 1-Phase": ("Finotive 1-Phase", "⚠ payouts cut in some reviews", "$650", "$110"), "Blueberry Prime": ("Blueberry Prime 2-Step", "Ready", "$812", "$112"), "WSFunded Ultra": ("WSFunded Ultra", "⚠ \"4 days\" rule unclear", "$529", "$79"),
+INFO = {"FundingPips Flex": ("FundingPips 1-Step Flex", "Ready", "$666", "$77"), "Venus 1-Step": ("Venus 1-Step", "⚠ no proof it pays", "$450", ""), "Finotive 1-Phase Pro": ("Finotive 1-Phase Pro", "⚠ payout cuts reported, buy later", "$914", ""),
+        "Finotive 1-Phase": ("Finotive 1-Phase", "⚠ payout cuts reported, buy later", "$650", "$110"), "Blueberry Prime": ("Blueberry Prime 2-Step", "Ready", "$812", "$112"), "WSFunded Ultra": ("WSFunded Ultra", "Ready", "$529", "$79"),
         "FXIFY Pay Later 200K": ("FXIFY Pay Later", "Ready", "$5 + $1,029 at the pass", "$5 + $79 at the pass"), "BrightFunded": ("BrightFunded Bright", "Ready", "$525", "$96"), "Blueberry Flex": ("Blueberry Flex 1-Step", "Ready", "$835", "$155"),
-        "FTMO Swing": ("FTMO 2-Step Swing", "Ready", "$594", "$98"), "CMC Direct": ("CMC Direct", "Waiting: commission, bot rebuild", "$549", "$149"), "AIFO 2-Step": ("AIFO 2-Step", "Waiting: commission", "$449", "$79"),
+        "FTMO Swing": ("FTMO 2-Step Swing", "Ready", "$594", "$98"), "CMC Direct": ("CMC Direct", "Waiting: bot rebuild, Malaysia not confirmed", "$549", "$149"), "AIFO 2-Step": ("AIFO 2-Step", "Waiting: commission", "$449", "$79"),
         "Audacity Ability One": ("Audacity Ability One", "Waiting: lot size", "$549", "$79")}
 FUT = [("Lucid Flex 50K", "$80 with code ($115 list)", "5,938", "1,513", "74 / 244", "1,615", "1,762 / 3,053", "2,522"), ("Elevate X Standard 50K", "$29 a month + $53 at the pass", "4,017", "1,032", "131 / 381", "1,746", "3,126 / 5,196", "3,182"),
        ("TTP Prime 50K", "$99", "3,886", "-165", "97 / 306", "1,164", "2,091 / 3,531", "2,099"), ("Topstep 50K", "$49 a month + $149 at the pass", "3,549", "-113", "111 / 341", "1,660", "3,058 / 4,775", "3,320")]

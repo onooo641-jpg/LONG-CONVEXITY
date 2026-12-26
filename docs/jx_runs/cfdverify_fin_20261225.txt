@@ -1,0 +1,14 @@
+Finotive 1-Phase 10K 0% of payouts cut to 10%  16-23  3,899/yr, day  46 (slow 122), own cash  330 / 1,210, mean   465, year 1  3,365, red  6.8%, fees/yr 1,723
+Finotive 1-Phase 10K 0% of payouts cut to 10%  24-26  4,522/yr, day  43 (slow 102), own cash  220 /   880, mean   349, year 1  4,166, red  2.1%, fees/yr 1,433
+Finotive 1-Phase 10K 10% of payouts cut to 10% 16-23  3,398/yr, day  46 (slow 122), own cash  360 / 1,282, mean   500, year 1  2,887, red  8.1%, fees/yr 1,723
+Finotive 1-Phase 10K 10% of payouts cut to 10% 24-26  3,989/yr, day  43 (slow 102), own cash  263 /   956, mean   366, year 1  3,697, red  3.2%, fees/yr 1,433
+Finotive 1-Phase 10K 25% of payouts cut to 10% 16-23  2,617/yr, day  46 (slow 122), own cash  440 / 1,578, mean   581, year 1  2,201, red 13.8%, fees/yr 1,723
+Finotive 1-Phase 10K 25% of payouts cut to 10% 24-26  3,183/yr, day  43 (slow 102), own cash  330 / 1,077, mean   399, year 1  2,902, red  5.6%, fees/yr 1,433
+Finotive 1-Phase 10K 50% of payouts cut to 10% 16-23  1,375/yr, day  46 (slow 122), own cash  611 / 2,139, mean   808, year 1    947, red 28.1%, fees/yr 1,723
+Finotive 1-Phase 10K 50% of payouts cut to 10% 24-26  1,850/yr, day  43 (slow 102), own cash  394 / 1,457, mean   516, year 1  1,555, red 14.4%, fees/yr 1,433
+Finotive 1-Phase 10K 100% of payouts cut to 10% 16-23 -1,140/yr, day  46 (slow 122), own cash 3,337 / 4,924, mean 3,350, year 1 -1,268, red 98.6%, fees/yr 1,723
+Finotive 1-Phase 10K 100% of payouts cut to 10% 24-26   -829/yr, day  43 (slow 102), own cash 2,491 / 3,915, mean 2,493, year 1   -914, red 96.1%, fees/yr 1,433
+Finotive 1-Phase 10K 25% of payouts cut to 0%  16-23  2,476/yr, day  58 (slow 150), own cash  440 / 1,692, mean   610, year 1  2,049, red 14.8%, fees/yr 1,723
+Finotive 1-Phase 10K 25% of payouts cut to 0%  24-26  3,037/yr, day  50 (slow 123), own cash  330 / 1,100, mean   413, year 1  2,764, red  6.1%, fees/yr 1,433
+Finotive 1-Phase 10K 50% of payouts cut to 0%  16-23  1,096/yr, day  74 (slow 199), own cash  728 / 2,502, mean   946, year 1    641, red 33.9%, fees/yr 1,723
+Finotive 1-Phase 10K 50% of payouts cut to 0%  24-26  1,560/yr, day  65 (slow 169), own cash  440 / 1,650, mean   595, year 1  1,287, red 18.6%, fees/yr 1,433

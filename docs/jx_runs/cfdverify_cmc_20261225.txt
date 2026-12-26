@@ -1,0 +1,12 @@
+CMC Direct 10K $0                              16-23  2,849/yr, day  38 (slow 108), own cash  596 / 2,173, mean   780, year 1  2,371, red 14.1%, fees/yr 2,482
+CMC Direct 10K $0                              24-26  3,227/yr, day  37 (slow 101), own cash  447 / 1,550, mean   558, year 1  2,989, red  6.4%, fees/yr 1,920
+CMC Direct 10K fee                             16-23  2,490/yr, day  38 (slow 112), own cash  596 / 2,438, mean   860, year 1  2,044, red 17.2%, fees/yr 2,591
+CMC Direct 10K fee                             24-26  2,918/yr, day  39 (slow 106), own cash  447 / 1,639, mean   622, year 1  2,659, red  9.1%, fees/yr 2,028
+CMC Direct 10K fee+1                           16-23  2,410/yr, day  39 (slow 113), own cash  626 / 2,384, mean   884, year 1  1,980, red 17.8%, fees/yr 2,620
+CMC Direct 10K fee+1                           24-26  2,684/yr, day  42 (slow 106), own cash  465 / 1,713, mean   659, year 1  2,353, red 10.8%, fees/yr 2,129
+CMC Direct $0                                  16-23 38,161/yr, day  42 (slow 109), own cash 1,647 / 6,588, mean 2,482, year 1 34,384, red  2.4%, fees/yr 9,796
+CMC Direct $0                                  24-26 38,777/yr, day  37 (slow  98), own cash 1,647 / 4,941, mean 1,921, year 1 36,324, red  1.1%, fees/yr 7,581
+CMC Direct fee                                 16-23 34,700/yr, day  43 (slow 114), own cash 2,196 / 7,445, mean 2,777, year 1 31,270, red  4.0%, fees/yr 10,461
+CMC Direct fee                                 24-26 36,227/yr, day  37 (slow 100), own cash 1,647 / 5,299, mean 2,038, year 1 33,602, red  1.3%, fees/yr 8,004
+CMC Direct fee+1                               16-23 33,514/yr, day  43 (slow 116), own cash 2,196 / 7,814, mean 2,894, year 1 30,043, red  4.1%, fees/yr 10,793
+CMC Direct fee+1                               24-26 33,450/yr, day  42 (slow 112), own cash 1,647 / 6,039, mean 2,280, year 1 30,540, red  2.0%, fees/yr 8,513

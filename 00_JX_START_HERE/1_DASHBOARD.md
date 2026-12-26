@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 25 December 2026)
+# DASHBOARD: start here (updated 26 December 2026)
 
 **Status:** nothing trades real money yet. Every number is from a backtest on real prices with 57% of the measured edge, fills 1 point worse, and the slowest payout times the firm states. Two figures mean 2016-23 / 2024-26.
 
@@ -95,22 +95,30 @@ One backtest history, not a promise.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | FundingPips 1-Step Flex $10K | Ready | $77 | **$5,338 / $5,783** | 57 / 51 | 144 / 109 | $443 / $501 | $145 / $145 | $579 / $434 | $4,005 / $4,530 | 1.8 / 0.6 | $859 / $677 | 621 / 854 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$3,724 / $3,554** | 78 / 79 | 177 / 193 | $427 / $380 | $336 / $336 | $1,232 / $1,008 | $3,020 / $2,829 | 9.2 / 5.2 | $906 / $639 | 411 / 556 |
+| WSFunded Ultra $10K | Ready | $79 | **$2,629 / $2,686** | 93 / 94 | 235 / 221 | $440 / $385 | $237 / $237 | $948 / $632 | $2,154 / $2,184 | 9.5 / 8.6 | $567 / $416 | 464 / 646 |
 | FTMO 2-Step Swing $10K | Ready | $98 | **$2,138 / $2,486** | 113 / 116 | 290 / 263 | $230 / $242 | $196 / $196 | $882 / $533 | $1,549 / $1,861 | 14.0 / 9.6 | $459 / $324 | 466 / 767 |
 | BrightFunded Bright $10K | Ready | $96 | **$2,001 / $1,978** | 98 / 94 | 254 / 240 | $354 / $356 | $384 / $384 | $1,728 / $1,344 | $1,492 / $1,495 | 22.9 / 18.5 | $963 / $774 | 208 / 256 |
 | FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,622 / $1,838** | 130 / 120 | 312 / 246 | $514 / $420 | $94 / $89 | $376 / $258 | $1,081 / $1,307 | 18.0 / 10.8 | $310 / $278 | 523 / 661 |
 | Blueberry Flex 1-Step $10K | Ready | $155 | **$942 / $1,487** | 177 / 155 | 465 / 416 | $285 / $248 | $465 / $310 | $1,323 / $957 | $413 / $919 | 39.0 / 28.5 | $590 / $498 | 160 / 299 |
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,178 / $4,875** | 67 / 65 | 171 / 141 | $371 / $339 | $160 / $158 | $711 / $474 | $3,224 / $3,617 | 6.0 / 2.1 | $747 / $593 | 559 / 822 |
-| Finotive 1-Phase $10K | ⚠ payouts cut in some reviews | $110 | **$3,943 / $4,543** | 43 / 43 | 113 / 98 | $359 / $333 | $330 / $220 | $1,292 / $852 | $3,599 / $3,948 | 6.8 / 1.9 | $1,738 / $1,431 | 227 / 317 |
-| WSFunded Ultra $10K | ⚠ "4 days" rule unclear | $79 | **$2,658 / $2,740** | 91 / 92 | 234 / 219 | $418 / $406 | $237 / $237 | $948 / $664 | $2,221 / $2,250 | 10.5 / 8.2 | $591 / $430 | 450 / 637 |
+| Finotive 1-Phase $10K | ⚠ payout cuts reported, buy later | $110 | **$3,943 / $4,543** | 43 / 43 | 113 / 98 | $359 / $333 | $330 / $220 | $1,292 / $852 | $3,599 / $3,948 | 6.8 / 1.9 | $1,738 / $1,431 | 227 / 317 |
 | Audacity Ability One $10K | Waiting: lot size | $79 | **$3,585 / $4,192** | 134 / 121 | 350 / 282 | $1,353 / $1,309 | $395 / $237 | $1,659 / $948 | $2,327 / $2,892 | 18.5 / 10.6 | $1,183 / $1,034 | 303 / 405 |
-| CMC Direct $10K | Waiting: commission, bot rebuild | $149 | **$2,856 / $3,248** | 37 / 38 | 105 / 102 | $251 / $168 | $550 / $447 | $2,089 / $1,370 | $2,660 / $2,854 | 12.5 / 7.0 | $2,490 / $1,917 | 115 / 169 |
+| CMC Direct $10K | Waiting: bot rebuild, Malaysia not confirmed | $149 | **$2,487 / $2,918** | 37 / 42 | 108 / 105 | $260 / $172 | $596 / $447 | $2,437 / $1,578 | $2,250 / $2,589 | 15.4 / 10.6 | $2,601 / $2,031 | 96 / 144 |
 <!-- end table 10K -->
 
 - **FundingPips is still the best first account:** most profit for very little own cash. Only Finotive and CMC pay faster, and both need more cash. Only FXIFY needs less cash, and it earns about a third as much.
 - Venus and Finotive Pro: no $10K price found. $100K table and the four futures firms: [all firms](3_ALL_FIRMS_ONE_ACCOUNT.md).
 - Since 25 Dec every firm here is tuned with the same size rule and the same depth, FundingPips included.
-- **Newest change: Audacity $10K** went from $2,088 / $2,713 to **$3,585 / $4,192** a year and pays about 35 to 45 days sooner, with about the same own cash. Its commission is $10 a lot; if one lot is $10 or $20 a point it still makes about $3,200 to $3,900. At $1 a point it is not worth buying.
+- **Checked 25-26 Dec, your three questions:** Finotive, CMC and WSFunded, see [the check below](#finotive-cmc-and-wsfunded-checked-26-dec).
+- **Audacity $10K** went from $2,088 / $2,713 to **$3,585 / $4,192** a year and pays about 35 to 45 days sooner, with about the same own cash. Its commission is $10 a lot; if one lot is $10 or $20 a point it still makes about $3,200 to $3,900. At $1 a point it is not worth buying.
 - The gains at the other firms come from the same trades as at FundingPips. They are not extra proof that the rule works.
+
+### Finotive, CMC and WSFunded checked (26 Dec)
+| Firm | What I found | Verdict |
+|---|---|---|
+| **Finotive** | It pays people: its own page lists $24.7 million in total and recent payouts, two of them to Malaysians. But most of the listed ones are Instant accounts, and many traders write in 2026 that their payout was cut to 10%. Its terms allow that after its own review ("gambling", "not like live trading"), and it can also remove trades when most profit is in one market and direction. The bot breaks none of its fixed rules | **Don't start here.** $3,943 / $4,543 a year if nothing is cut, $3,398 / $3,989 if 1 payout in 10 is cut, $2,617 / $3,183 at 1 in 4, $1,375 / $1,850 at half. It loses money if about 8 in 10 are cut. Nobody publishes the real share |
+| **CMC** | Commission found on its own page: $25 per $1 million traded, each way, on every symbol. I had used $0. Bots are allowed. Malaysia: a review site's list of banned countries doesn't name it; CMC's own list isn't shown anywhere | **Still good on paper, now $2,487 / $2,918** (was $2,856 / $3,248). Not usable yet: the bot must be rebuilt for its platform. The firm is new and has almost no reviews |
+| **WSFunded** | "4 days" means 4 **trading** days on the Ultra plan's own rules page. The "profitable days" wording is explained only for the Instant plans, though the shop box uses it for Ultra too. $0 commission on indices confirmed, Malaysia not banned. New: funded accounts open only on Wednesdays and Sundays, now included | **Ready.** $2,629 / $2,686. If the shop box were right after all: about $2,290 / $2,610 and first money about 50 to 60 days later, still a profit. Some traders report refused payouts here too |
 
 **Tried last and not used:** closing the trade as soon as a small payout is secured. With slow payouts the first money comes 6 to 10 days sooner and the slow case about 30 to 40 days sooner. With quick payouts it earns about 2% less in 2024-26 if the edge is fully intact. My rule was no loss anywhere, so the bot stays as it is.
 
@@ -144,7 +152,7 @@ One backtest history, not a promise.
 ## Waiting on you
 1. **FundingPips free trial on your PC** from Monday 28 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01), and the bot's journal after 5 to 10 trades. Run `auto_pc/2_TEST_WAKE.bat` once.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$620** ready in total.
-3. **CMC (optional):** sign up free, check that Malaysia is accepted, and screenshot the US100 symbol info.
+3. **CMC (optional):** nothing to do now. The commission is found. The bot would first have to be rebuilt for its platform.
 
 Tell me "paid $77" or "payout $250" each time. I keep the count and tell you which file is next.
 
