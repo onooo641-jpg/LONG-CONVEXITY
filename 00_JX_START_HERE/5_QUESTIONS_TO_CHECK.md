@@ -2,6 +2,21 @@
 
 A screenshot is enough for every item. **Free trials expire** (AIFO: 30 days; Audacity: length unread), so take the US100 Specification screenshot the day you open each trial, and open a trial only when you have 10 minutes for it. Each firm is priced the same day. No support emails needed.
 
+## Free trial links (26 Dec)
+Open one at a time: most expire. Only FundingPips is needed for the plan.
+
+| Firm | Free trial | Lasts | When |
+|---|---|---|---|
+| **FundingPips** | [fundingpips.com](https://fundingpips.com/), log in, Free Trial | 14 days (review site) | **Mon 28 Dec** |
+| **AIFO** | [app.aifo.com](https://app.aifo.com/challenges?productType=free) | 30 days | Next: its commission decides |
+| **Audacity** | [free trial page](https://audacity.capital/prop-firm-free-trial/) | No limit | Any time: lot size of TECH100 |
+| **FTMO** | [trader.ftmo.com/free-trial](https://trader.ftmo.com/free-trial) | 14 days, repeatable | Only before buying there |
+| **Finotive** | [log in](https://finotivefunding.com/login) (its FAQ lists free trials) | Not read | Only before buying there |
+| **Blueberry** | No trial for our account; [public account to see spreads](https://help.blueberryfunded.com/en/articles/17059938-do-you-offer-trial-accounts) | - | Only before buying there |
+| **BrightFunded** | No trial found; [one free $1K challenge](https://help.brightfunded.com/en/articles/15946298-brightfunded-free-1k-challenge-f1kc) with real payouts, bot not tested on it | - | Optional, one per person |
+| **WSFunded, FXIFY, Venus** | None found | - | - |
+| **CMC** | Terms mention one | - | Not useful yet: the bot can't run there |
+
 ## FundingPips: answered, nothing to ask (25 Dec)
 
 The 1% strike rule does not apply to Bi-Weekly rewards. FundingPips' own 1 Step Flex page: "Consistency Score and Striking System apply to On Demand only." Choose **Bi-Weekly 80%** when the funded account opens, never On Demand.
