@@ -19,6 +19,19 @@
 
 If FundingPips is quick (account opens in 2 working days, payouts in 2), it is about 44 to 49 days and about $6,000 to $6,200 a year. One first payout in ten is under about $150. It covers all fees paid until then in 8 to 9 of 10 cases.
 
+### What if the edge is gone? (26 Dec)
+One FundingPips $10K, same settings. Two figures mean 2016-23 / 2024-26.
+
+| Trading edge | Profit a year | First payout, typical day | First year ends in a loss | No payout after $539 of fees |
+|---|---|---|---|---|
+| As planned (57% of the measured edge) | $5,221 / $5,778 | 53 / 50 | 2% / 0.2% | 7% / 3% |
+| None | $2,829 / $1,897 | 66 / 66 | 11% / 12% | 13% / 11% |
+| Losing: clean mornings lose 0.10 stops a trade | $1,716 / $981 | 78 / 77 | 19% / 28% | 18% / 17% |
+
+What is left without an edge comes from the account's rules: a failed account costs you the fee, a winning one pays 80%. It needs FundingPips to keep paying and to keep these rules.
+
+**Suggested stop rule:** no payout after $539 of fees (about 7 accounts) means stop and re-check, don't buy an 8th.
+
 ### Hidden costs, checked at every firm (26 Dec)
 Two things were missing. Both are fixed in every $10K figure on this page:
 - **A trade's own cost counts toward the loss limit.** Profit falls 0% to 1% at most firms, 1% to 2% at Finotive, up to 5% at CMC and 4% to 6% at Audacity. FundingPips: -0.8% / 0%, but typical own cash in 2016-23 is $203, not $145.

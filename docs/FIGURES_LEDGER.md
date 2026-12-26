@@ -1145,3 +1145,4 @@ Raw output for every command above is in `docs/jx_runs/`.
 | Add to winners (CFDADD) | failed list | `COSTLIM=1 uv run python -u -m scripts.cfdadd_20261226 s0`; `s1` | docs/jx_runs/cfdadd_s0b, cfdadd_s1 (cfdadd_s0 = first cost version, corrected) |
 | One account, FundingPips then AIFO (CFDHOP) | dashboard table | `COSTLIM=1 uv run python -u -m scripts.cfdhop_20261226 s1`; `s2 "AIFO:4"` (x2 identical); `com`; `all` | docs/jx_runs/cfdhop_{s1,s2,com,all}_20261226.txt |
 | FundingPips $10K: first payout day, size, chances by day | chat answer, dashboard | `COSTLIM=1 uv run python -m scripts.fp_first_payout_20261226` (x2 identical) | docs/jx_runs/fp_first_payout_20261226.txt |
+| FundingPips $10K without a trading edge (CFDZERO) | chat answer, dashboard | `COSTLIM=1 uv run python -m scripts.cfdzero_20261226` (x2 identical) | docs/jx_runs/cfdzero_20261226.txt |
