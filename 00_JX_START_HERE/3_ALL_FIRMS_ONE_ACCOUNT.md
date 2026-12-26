@@ -44,8 +44,8 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 - Some firms give no opening or processing time (Finotive, Blueberry, BrightFunded, FXIFY and Audacity in part). There I assumed 2 to 3 working days.
 
 ## The 4 futures accounts (strategy Z)
-- **Topstep changed its rules on 15 December:** new traders in Malaysia can only buy its small Challenges, not the 50K account below. If you already had an active Topstep account, nothing changes for you.
-- **Lucid removed crypto as a payout method around 18 December.** Its page still offers WorkMarket (bank transfer or PayPal) to international traders. I haven't confirmed that WorkMarket pays to Malaysia, so check it before you buy.
+- **Topstep changed its rules on 15 December (confirmed on its live page, 26 Dec):** new traders in Malaysia can only buy its small Challenges, not the 50K account below. If you already had an active Topstep account, nothing changes for you.
+- **Lucid can still pay you in Malaysia, but not in crypto.** It pays through WorkMarket, whose fee table lists Malaysian bank accounts: RM24.25 per transfer plus 2% to 3% for the currency exchange, 1 to 12 days. That takes roughly $200 to $300 a year off the $5,938 below (my estimate, not in the table). PayPal is the second route. I found no report from a Malaysian trader who was paid this way.
 
 These are at the **full** edge, because the 57% was only measured for the CFD bot. Compare them with care.
 

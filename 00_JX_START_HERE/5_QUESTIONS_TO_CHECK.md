@@ -59,4 +59,4 @@ Settled from the firm's own page (23 Dec): **Finotive** US100 commission is 0%.
 - **Hola Prime:** ~$4K/yr ($8/lot, 5 lots max, 20% EA add-on, 50% challenge consistency).
 - **Nothing found anywhere:** Primetime, Warbux, OnePass, Pip Traders.
 
-**Futures firms (26 Dec, only when you get to them):** before buying Lucid, check that WorkMarket can pay a Malaysian bank account or PayPal. Topstep's 50K is only open to you if you had an account there before 15 Dec.
+**Futures firms (26 Dec, only when you get to them):** Lucid's payout route is answered: WorkMarket lists Malaysian bank accounts. Topstep's 50K is only open to you if you had an account there before 15 Dec.
