@@ -75,14 +75,14 @@ def main(firm, exe):
             continue
         b = pd.concat(parts, ignore_index=True)
         b["t"] = pd.to_datetime(b.time, unit="s")
-        w = b[(b.t >= "2026-11-03") & (b.t.dt.dayofweek < 5)]
-        v = w.groupby(w.t.dt.hour * 60 + w.t.dt.minute).tick_volume.median().reindex(range(1440)).fillna(0)
-        r = (v.rolling(10).mean().shift(-9) + 1) / (v.shift(1).rolling(10).mean() + 1)
-        o = int(r[v > v.quantile(.6)].idxmax())
-        off = (o - 570) / 60
-        print(f"{s.name}: bars {len(b)} from {b.t.iloc[0]} | busiest jump at server {o // 60:02d}:{o % 60:02d} => server is New York {off:+.2f} h (winter)")
-        if abs(off - round(off)) > .01:
-            print("  jump is not on 09:30, stop for this symbol")
+        w = b[(b.t >= "2026-11-03") & (b.t.dt.weekday < 5)]
+        v = (w.high - w.low).groupby(w.t.dt.hour * 60 + w.t.dt.minute).median().reindex(range(1440))
+        jump = {h: v.reindex([(570 + 60 * h + k) % 1440 for k in range(5)]).mean() / v.reindex([(570 + 60 * h - k) % 1440 for k in range(1, 11)]).mean() for h in range(-12, 12)}
+        top = sorted(jump, key=lambda h: -np.nan_to_num(jump[h]))[:3]                            # the New York open: 5-minute price range against the 10 minutes before
+        off = top[0]
+        print(f"{s.name}: bars {len(b)} from {b.t.iloc[0]} | server is New York {off:+d} h in winter; jump at the open x{jump[off]:.1f}, next best {[(h, round(float(jump[h]), 1)) for h in top[1:]]}")
+        if jump[off] < 1.7:
+            print("  no clear open, stop for this symbol")
             continue
         b["ny"] = b.t - pd.Timedelta(hours=round(off))
         late = b[(b.ny.dt.hour * 60 + b.ny.dt.minute).between(570, 955)]

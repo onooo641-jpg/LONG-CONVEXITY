@@ -53,6 +53,8 @@ jobs:
           "terminal: $($term.Directory.Name)" | Tee-Object -FilePath $out -Append
           $env:PYTHONIOENCODING = "utf-8"
           python scripts/mt5_specs_20261226.py ${{ matrix.firm }} "$($term.FullName)" 2>&1 | Tee-Object -FilePath $out -Append
+          "-- terminal log, network lines (account numbers removed)" | Tee-Object -FilePath $out -Append
+          Get-ChildItem "$env:APPDATA\MetaQuotes\Terminal\*\logs\*.log", "$($term.Directory.FullName)\logs\*.log" -ErrorAction SilentlyContinue | ForEach-Object { Get-Content $_.FullName -Encoding Unicode | Select-String -Pattern "Network|server|authoriz" | Select-Object -Last 12 | ForEach-Object { ("  " + $_.Line) -replace "'\d+'", "'***'" } } | Tee-Object -FilePath $out -Append
       - uses: actions/upload-artifact@v4
         with:
           name: specs-${{ matrix.firm }}

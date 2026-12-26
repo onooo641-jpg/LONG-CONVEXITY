@@ -1455,8 +1455,8 @@ REGISTER["Audacity Ability One 100K (CFD bot)"] = {
     "account_caps": ("ok", AUD1, "Funded purchase up to $100,000; book uses one 100K."),
     "purchase_limits_availability": ("ok", AUD1, "On sale: Ability One 100K $549 list ($439 at the current 20% offer)."),
     "fees_price_reset_activation": ("modelled", AUD1, "$549 one-time (list price modelled); a breached account is lost."),
-    "commission": ("risk", "audacity.capital/trading-assets live table (23 Dec)", "TECH100 $5 per lot per side ($10 round trip), live spread 2.2 points. Contract size "
-                   "still not shown: at $1 per point it loses money, at $10 per point about $13.9K/yr."),
+    "commission": ("modelled", "audacity.capital/trading-assets (23 Dec) + its published read-only MT5 login (26 Dec)", "TECH100 $5 per lot per side; "
+                   "contract size 10, so $10 round trip = 1 point. At most 10 lots per order."),
     "eval_target_drawdown": ("modelled", AUD1, "10% target, 6% static maximum drawdown."),
     "eval_consistency_min_days_time_limit": ("modelled", AUD, "No consistency in the evaluation; no minimum days; no time limit."),
     "daily_loss_limit": ("modelled", AUD1, "3% static daily drawdown."),

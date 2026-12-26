@@ -10,3 +10,5 @@ Jx: "Go verify what you need first for all the firms."
 Command: `.github/workflows/mt5_specs.yml` (`scripts/mt5_specs_20261226.py`)
 
 **After run 1 (before any spread was seen):** Audacity connected: TECH100 contract size **10**, lots 0.01 to 10 per order, so it stays in. Its price history was refused as one big request; now asked week by week. WSFunded's published login is refused by its server: left as it is. BrightFunded also publishes a "demo/spread" login (help article 10855521): added. FundingPips bans VPS, so its spread test account is not used from here.
+
+**After run 2 (still no spread seen):** the 09:30 minute was looked for in tick volume and landed on 02:00 server time. Now: the whole-hour shift where the first five minutes' price range jumps most against the ten minutes before (tested on our NQ bars: 3.4x at the right hour, 1.3x at the next).

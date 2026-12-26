@@ -9,7 +9,7 @@ INFO = {"FundingPips Flex": ("FundingPips 1-Step Flex", "Ready", "$666", "$77"),
         "Finotive 1-Phase": ("Finotive 1-Phase", "⚠ payout cuts reported, buy later", "$650", "$110"), "Blueberry Prime": ("Blueberry Prime 2-Step", "Ready", "$812", "$112"), "WSFunded Ultra": ("WSFunded Ultra", "Ready", "$529", "$79"),
         "FXIFY Pay Later 200K": ("FXIFY Pay Later", "Ready", "$5 + $1,029 at the pass", "$5 + $79 at the pass"), "BrightFunded": ("BrightFunded Bright", "Ready", "$525", "$96"), "Blueberry Flex": ("Blueberry Flex 1-Step", "Ready", "$835", "$155"),
         "FTMO Swing": ("FTMO 2-Step Swing", "Ready", "$594", "$98"), "CMC Direct": ("CMC Direct", "Waiting: bot rebuild, Malaysia not confirmed", "$549", "$149"), "AIFO 2-Step": ("AIFO 2-Step", "Waiting: commission", "$449", "$79"),
-        "Audacity Ability One": ("Audacity Ability One", "Waiting: lot size", "$549", "$79")}
+        "Audacity Ability One": ("Audacity Ability One", "Passes, settings files to build", "$549", "$79")}
 FUT = [("Lucid Flex 50K", "$80 with code ($115 list)", "5,938", "1,513", "74 / 244", "1,615", "1,762 / 3,053", "2,522"), ("Elevate X Standard 50K", "$29 a month + $53 at the pass", "4,017", "1,032", "131 / 381", "1,746", "3,126 / 5,196", "3,182"),
        ("TTP Prime 50K", "$99", "3,886", "-165", "97 / 306", "1,164", "2,091 / 3,531", "2,099"), ("Topstep 50K (only if you joined Topstep before 15 Dec)", "$49 a month + $149 at the pass", "3,549", "-113", "111 / 341", "1,660", "3,058 / 4,775", "3,320")]
 PAT = re.compile(r"([\d,-]+)/yr \| first money day\s+(\d+) \(10/25/75/90%: (\d+)/\d+/\d+/(\d+)\).*first payout\s+(\d+) \| own cash\s+(\d+) /\s+(\d+) \| year 1\s+([\d,-]+) /.*red\s+([\d.]+)% \| fees/yr\s+([\d,]+)")
@@ -32,6 +32,11 @@ def rows():
         x = [y.strip() for y in l.split("|", 4)]
         assert (x[0], x[1]) in o, x[:2]
         o[(x[0], x[1])] = PAT.search(x[4]).groups()
+    for l in (RUN / "audacity_com_20261226.txt").read_text().splitlines():      # CFDSPECS: contract size 10, so $10 a lot = 1 point
+        x = [y.strip() for y in l.split("|", 4)]
+        if "no commission" not in x[0]:
+            assert (x[0], x[1]) in o, x[:2]
+            o[(x[0], x[1])] = PAT.search(x[4]).groups()
     return o
 
 
