@@ -32,7 +32,8 @@ class Step:
 
     def failed(self, k, t, fee):
         self.debt[k] = fee
-        big = self.M is not None and self.pot(t) - self.spec[1][0].fee >= self.M * self.spec[1][0].fee
+        cost = self.spec[1][0].fee + self.spec[1][0].act                    # FXIFY: $5 now, $1,029 after the pass
+        big = self.M is not None and self.pot(t) - cost >= self.M * cost
         self.next = 1 if big else 0
         self.when = t
 

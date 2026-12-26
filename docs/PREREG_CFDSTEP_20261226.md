@@ -7,3 +7,5 @@ Jx: "I primarily want to improve on 1 account now not when 2 accounts."
 **Stage 1 (2016-23, slow, seeds 411-412):** `cfdfair.worse()` empty and profit +10% or more; the best M per firm goes on.
 **Stage 2 (seeds 413-416):** all four cells `worse()` empty and +10%, profit with the full and bad edge not lower. Shown, not a criterion: the bad-case fall of money already earned, and the share of 2.8-year histories that end below the $10K account's result. Passes are repeated.
 **Rules check:** one account at a time, no extra accounts, no copying; sizes are the firms' normal products. A bigger account is a bigger payout request: more likely to be looked at (not priced).
+
+Before any run: at FXIFY ($200K, $5 + $1,029 on passing) "its fee" means both together.
