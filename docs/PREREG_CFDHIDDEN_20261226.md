@@ -1,0 +1,9 @@
+# CFDHIDDEN: hidden-cost audit of every $10K account (26 Dec 2026)
+
+Jx: "maybe there's thousands of hidden cost but you missed all of them, for all firms too". **What-if: no pass or fail, no setting changes.** Same settings and seeds as the main table (311-314; FundingPips 871-876), slow times, 57% edge.
+Known at each decision as before; costs are taken where they fall (fee at purchase, payout at arrival, trading cost per trade).
+- **A** table today. **B realistic:** purchases +2.5% (Malaysian card fee on USD, third-party 1-2.5%), payouts -$10 -2%.
+- **C harsh:** purchases +10.5% (card + 8% service tax on foreign digital services), payouts -$10 -3%, and 1 more index point lost on every trade (on top of the 1 point worse and the 57% edge already in the table).
+- **Break-even:** on top of B, the extra index points per trade at which profit is zero (steps 0, 2, 4, 6, 8, 10, 12, 16, 20; linear between).
+- **Inactivity:** longest time between two trades of the same account (30 days at most firms, AIFO freezes at 21, closes at 30): for each account alone, and for the FundingPips spare (same firm and beside AIFO / Finotive).
+Income tax is not modelled: it depends on Jx's income and on LHDN's view.
