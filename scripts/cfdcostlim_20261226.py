@@ -1,6 +1,10 @@
-"""CFDHIDDEN part D: the trade's own cost counts toward the loss limits. uv run python -u -m scripts.cfdcostlim_20261226"""
+"""CFDHIDDEN part D: the trade's own cost counts toward the loss limits. uv run python -u -m scripts.cfdcostlim_20261226 [table]
+`table` prints the corrected rows in the format scripts/jx_table_20261225.py reads."""
 import inspect
 import multiprocessing as mp
+import sys
+
+ARGS = sys.argv[1:]
 
 import numpy as np
 
@@ -28,6 +32,11 @@ if __name__ == "__main__":
         r = dict(p.imap_unordered(job, [(n, q, s, k) for n in V for q in N.POOLS for s in seeds(n) for k in (0, 1)]))
     for n in V:
         for q in N.POOLS:
+            if ARGS == ["table"]:
+                x = np.concatenate([r[(n, q, s, 1)] for s in seeds(n)])
+                d = [N.med(x[:, 2], v) for v in (.1, .25, .75, .9)]
+                print(f"{'FundingPips Flex 10K' if n == C.FP else n} | {q} | slow | now | {x[:, 0].mean():,.0f}/yr | first money day {N.med(x[:, 2]):.0f} (10/25/75/90%: {'/'.join(f'{v:.0f}' for v in d)}) | first payout {np.nanmedian(x[:, 6]):.0f} | own cash {N.med(x[:, 3]):.0f} / {N.med(x[:, 3], .95):.0f} | year 1 {np.median(x[:, 4]):,.0f} / - | red {100 * np.mean(x[:, 4] < 0):.1f}% | fees/yr {x[:, 5].mean():,.0f}")
+                continue
             o, w = (np.concatenate([r[(n, q, s, k)] for s in seeds(n)]) for k in (0, 1))
             f = lambda x: f"{x[:, 0].mean():6,.0f}/yr day {N.med(x[:, 2]):3.0f} cash {N.med(x[:, 3]):4.0f} / {N.med(x[:, 3], .95):5.0f} year 1 {np.median(x[:, 4]):6,.0f} red {np.mean(x[:, 4] < 0):5.1%}"
             print(f"{n:24s} {q} before {f(o)} | cost in the limits {f(w)} | {w[:, 0].mean() / o[:, 0].mean() - 1:+.1%}", flush=True)

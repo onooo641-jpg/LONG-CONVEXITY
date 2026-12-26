@@ -24,6 +24,10 @@ def rows():
     for l in (RUN / "cfddays_strict_20261225.txt").read_text().splitlines():
         if l.startswith("FundingPips 10K slow"):
             o[("FundingPips Flex 10K", l.split()[3])] = PAT.search(l).groups()
+    for l in (RUN / "firms10k_costlim_20261226.txt").read_text().splitlines():   # CFDHIDDEN: the trade's own cost counts toward the loss limits
+        x = [y.strip() for y in l.split("|", 4)]
+        assert (x[0], x[1]) in o, x[:2]
+        o[(x[0], x[1])] = PAT.search(x[4]).groups()
     return o
 
 
