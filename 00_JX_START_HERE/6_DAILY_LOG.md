@@ -46,7 +46,7 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 
 **Why $154 shows less profit:** it is the stop after two tries, not the 1.4% file. Table on the dashboard.
 
-**One-click setup:** START.bat installs the bot, picks the settings, wakes the PC, restarts the bot if it is gone and makes the report. Its Windows test found that a comma in some settings names broke the bot's log; fixed in all files.
+**One-click setup, no menu:** START installs MT5 and the bot, works out the settings by itself, wakes the PC, restarts the bot if it is gone and makes the report. Its Windows test found that a comma in some settings names broke the bot's log; fixed in all files.
 
 **How to tell a good start from a bad one:** measured from 3,200 simulated histories, by how many FundingPips accounts fail before the first payout. Table on the dashboard.
 
