@@ -15,3 +15,10 @@ No arm is sooner (best -0.4 days). Bought as $111 until the first payout it earn
 Why: the calculated rules were 8-15 days sooner but cost 3-5% of profit; the $111 account earns about that much more.
 Exact programming as in CFDBEST with the 3% daily limit, cap 13.3x, sizes 0, 0.5, 0.8, 1.0, 1.4, 1.7, 2.0, 2.4, 2.6%, targets 2, 3, 4, 5, 6, 8; price of a fee L = 0, 4, 8, 14 days, value of 1% payout M = 0, 2, 4 days. Bought as $111 until the first payout; after it: today's plan.
 Stage 1 seeds 1511-1512 and stage 2 seeds 1521-1524 with the bars above. **Because the $111 price alone lifts typical own cash, a second line is fixed now:** an arm that fails ONLY on own cash (typical, bad case, mean), is at least 7 days sooner on average, and has profit, year 1 and losing first years not worse, is taken through the same stage 2 and, if it holds there, shown to Jx as a paid choice ("costs $X more cash, Y days sooner"), never as a pass. No further version.
+
+## Part B, stage 1 result: PICK none, paid choice none
+Eight arms are 13-18 days sooner on average (typical day 43-45 against 53) with 1-2% more profit, but own cash is higher (typical $209 against $149) and losing first years are 3.5-5.8% against 2.8%. They also raise the size after losses, which the standing rules exclude. FAIL, closed as a search.
+
+## Information run for Jx's decision (written before running; one version, nothing chosen from it, never a pass)
+What made those arms fast, with fixed sizes and nothing bigger after a loss: the $111 account until the first payout; every challenge trade 2.4% (cap 13.3x); funded trades 0.8% every morning, each closed as soon as the balance reaches the 1% needed for a payout (at most 8 stops), then no trades until the request date. After the first request: today's plan. Seeds 1531-1534, both pools, slow and quick, edges 66 / full / bad. Known at the decision: closed balance and the request date.
+Shown to Jx with its cash cost whatever the outcome.

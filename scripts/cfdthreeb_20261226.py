@@ -1,4 +1,4 @@
-"""CFDTHREE part B: COSTLIM=1 uv run python -u -m scripts.cfdthreeb_20261226 fit FILE | s1 FILE | s2 FILE L,M ..."""
+"""CFDTHREE part B: COSTLIM=1 uv run python -u -m scripts.cfdthreeb_20261226 fit FILE | s1 FILE | s2 FILE L,M ... | info slow|quick"""
 import itertools
 import multiprocessing as mp
 import pickle
@@ -34,12 +34,28 @@ def many(jobs):
         return dict(p.imap_unordered(job, jobs, chunksize=1))
 
 
+def fixed(funded, bal, K, clean, due, t0):
+    if not funded:
+        return .024, 8
+    need = .0108 * K - bal
+    return (0., 8) if bal >= .0102 * K else (.008, min(8., need / (.008 * K)))
+
+
 day, show = B.day, B.show
 CASH = {"own cash", "bad-case cash", "mean cash"}
 
 if __name__ == "__main__":
     C.R.load()
     B.V, POL = C.arms()[C.FP][1], {}
+    if ARGS[0] == "info":                                                   # info slow|quick
+        N.__dict__["act"], POL = fixed, {"fixed": 1}
+        z, SS = ("slow", "quick").index(ARGS[1]), range(1531, 1535)
+        r = many([(k, z, e, q, y) for k in (None, "fixed") for e in ("66", "full", "bad") for q in N.POOLS for y in SS])
+        for q, e in itertools.product(N.POOLS, ("66", "full", "bad")):
+            o, w = (np.concatenate([r[(k, z, e, q, y)] for y in SS]) for k in (None, "fixed"))
+            by = lambda x: " ".join(f"{d}:{np.mean(x[:, 2] <= d):.0%}" for d in (30, 40, 50, 60, 90))
+            print(q, ARGS[1], e.ljust(4), "plan ", show(o), by(o), "\n".ljust(17), "fixed", show(w), by(w), f"| {w[:, 0].mean() / o[:, 0].mean() - 1:+.1%} {day(w) - day(o):+.1f} days", X.worse(o, w))
+        sys.exit()
     if ARGS[0] == "fit":
         B.CAPX[0] = 40 / 3
         B.TAB[0] = B.tables()
