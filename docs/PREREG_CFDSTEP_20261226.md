@@ -22,3 +22,6 @@ Stage 1 seeds 421-422 (2016-23, slow), stage 2 seeds 423-426, same bars. **Tie-b
 At FundingPips, Finotive, Blueberry Prime, WSFunded, BrightFunded, AIFO and CMC the careful version (M 8) fails on one point only: the typical first year is 2% to 10% lower, because part of the first payouts buys the bigger account before it pays back. **By the rule that is a FAIL there; no third look and no loosened bar.**
 ## Information run for Jx's decision (written before running, nothing chosen from it)
 M = 8 at all eleven, seeds 423-426, slow, both markets, 57% and bad edge. Shown: profit a year, own cash, first payout day, year 1, year 2, losing first years, bad-case fall, share of histories that end below the $10K account. It is offered as an OPTION ("year 1 a little lower, later years higher"), never as a pass.
+
+## Results (26 Dec 2026)
+Stage 2: FTMO M 8 **PASS** (typical second year unchanged, the gain is in the average); FXIFY FAIL (bad edge 2024-26), Blueberry Flex M 2 FAIL (first year). Information run M 8: `docs/jx_runs/cfdstep_info_20261226.txt`, shown to Jx as an option.

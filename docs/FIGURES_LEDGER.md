@@ -1141,3 +1141,4 @@ Raw output for every command above is in `docs/jx_runs/`.
 | Two $10K accounts, best order, all eleven (CFDORDER) | dashboard table | `COSTLIM=1 uv run python -u -m scripts.cfdorder_20261226 table` (x2 identical) | docs/jx_runs/cfdorder_table_20261226.txt |
 | CFDORDER parts A to E | pass / fail per firm | `COSTLIM=1 uv run python -u -m scripts.cfdorder_20261226 a`, `b1`, `b2`, `c`, `d`, `e` (passes x2 identical) | docs/jx_runs/cfdorder_*_20261226.txt |
 | Bot v1.37, two funded accounts both trade | 796 days, 717 trades, 0 mistakes | workflow `mt5 harness` run 18 (tags pair, pairb) | docs/jx_runs/cfdfills_harness_20261218.txt |
+| One account growing from payouts (CFDSTEP, M = 8) | dashboard table | `COSTLIM=1 uv run python -u -m scripts.cfdstep_20261226 info` (x2 identical); `s1`; `s2 "FTMO:8,FXIFY:8,Blueberry Flex:2"` | docs/jx_runs/cfdstep_info_20261226.txt, cfdstep_s1, cfdstep2_s1, cfdstep2_s2 |

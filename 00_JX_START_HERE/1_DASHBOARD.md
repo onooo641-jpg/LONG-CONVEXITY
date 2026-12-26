@@ -34,6 +34,33 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
+### One account only: let it grow from its own payouts (26 Dec, optional)
+Still one account at a time. You start with the $10K as planned. When it fails it has to be bought again anyway. If payouts have built up, buy the next size of the same firm instead of another $10K.
+
+**Rule tested:** buy the biggest size that costs at most one ninth of what payouts have earned after all fees. At FundingPips: $25K once you are $2,295 ahead, $50K at $3,177, $100K at $5,994. If the money shrinks, go back down.
+
+Figures are 2016-23 / 2024-26, slow payouts. Year 1 and 2 are typical results; the average covers about 2.8 years:
+
+| $10K start | Year 1, always $10K | Year 1, growing | Year 2, always $10K | Year 2, growing | Average a year, always $10K | Average a year, growing | Bad-case drop, always $10K | Bad-case drop, growing |
+|---|---|---|---|---|---|---|---|---|
+| FundingPips | $3,896 / $4,655 | $3,411 / $4,377 | $5,758 / $5,990 | **$8,898 / $8,953** | $5,236 / $5,658 | **$10,483 / $10,162** | $1,318 / $1,049 | $3,996 / $3,137 |
+| AIFO | $3,155 / $4,165 | $2,900 / $4,292 | $4,736 / $5,118 | **$17,298 / $23,192** | $4,497 / $5,115 | **$20,271 / $23,614** | $1,563 / $1,130 | $5,388 / $4,490 |
+| Finotive | $3,300 / $3,960 | $2,892 / $3,679 | $3,851 / $4,529 | **$15,989 / $24,352** | $3,860 / $4,445 | **$20,301 / $23,551** | $1,990 / $1,540 | $7,800 / $6,513 |
+| CMC | $2,184 / $2,344 | $1,889 / $2,036 | $2,750 / $2,808 | **$5,715 / $9,239** | $2,577 / $2,751 | **$14,295 / $15,101** | $3,278 / $2,235 | $8,784 / $7,137 |
+| Blueberry Prime | $2,614 / $2,784 | $2,450 / $2,620 | $3,916 / $3,813 | **$7,081 / $6,921** | $3,570 / $3,446 | **$13,637 / $12,439** | $1,680 / $1,120 | $7,308 / $5,684 |
+| WSFunded | $2,109 / $2,283 | $1,874 / $2,120 | $2,635 / $2,678 | **$5,547 / $6,662** | $2,609 / $2,659 | **$11,411 / $11,169** | $1,264 / $869 | $5,290 / $4,232 |
+| Audacity | $2,380 / $3,243 | $1,969 / $2,475 | $4,603 / $4,861 | **$3,268 / $5,771** | $4,031 / $4,470 | **$8,624 / $11,767** | $2,686 / $2,449 | $7,686 / $7,137 |
+| BrightFunded | $1,416 / $1,517 | $1,343 / $1,476 | $1,927 / $1,892 | **$2,339 / $2,352** | $1,886 / $1,943 | **$7,097 / $6,836** | $2,179 / $1,536 | $6,330 / $5,247 |
+| FTMO | $1,433 / $1,780 | $1,433 / $1,780 | $2,233 / $2,414 | **$2,187 / $2,520** | $2,164 / $2,483 | **$3,833 / $4,767** | $1,078 / $686 | $2,722 / $2,376 |
+| FXIFY | $999 / $1,271 | $999 / $1,271 | $1,765 / $1,941 | **$1,598 / $1,568** | $1,611 / $1,820 | **$2,442 / $2,699** | $608 / $435 | $1,742 / $1,858 |
+| Blueberry Flex | $149 / $775 | $149 / $775 | $767 / $1,293 | **$771 / $1,289** | $763 / $1,324 | **$898 / $1,776** | $1,441 / $1,085 | $1,847 / $1,907 |
+
+- **First payout day and typical own cash stay the same,** because nothing changes until payouts are there.
+- **Only FTMO passed my strict rule.** At eight firms the typical first year is a little lower (FundingPips 6% to 12%), because part of the payouts buys the bigger account before it pays back. My rule allows 2%.
+- **Works best at FundingPips, AIFO and Finotive.** At BrightFunded, FTMO, FXIFY, Audacity and Blueberry Flex the average rises because of a few very good histories; the typical second year hardly improves or is lower.
+- **The price:** bigger drops in money already earned, and at FundingPips 16% to 18% of histories end below always buying $10K. Bigger payouts may also be checked more closely by the firm. That isn't in the figures.
+- **Before the first payout I found nothing new for a single account.** Its size, payout timing and rules were already searched in full.
+
 ### Two $10K accounts, best order (26 Dec)
 The second account is bought only from payouts. Figures are 2016-23 / 2024-26, slow payouts, before card and payout fees. "One" = one trade an evening over both accounts, "both" = both may trade once both are funded, "always" = each trades by itself.
 

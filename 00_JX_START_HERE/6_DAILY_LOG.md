@@ -33,6 +33,7 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 ---
 
 ## 26 December
+- **One account that grows from its own payouts:** when the $10K fails and payouts have built up, buy the $25K, $50K or $100K instead. FundingPips: average $5,236 / $5,658 a year becomes $10,483 / $10,162, same first payout and own cash. The first year is 6% to 12% lower, so it fails my strict rule and is optional. Only FTMO passed.
 - **Buy FundingPips first, whichever other firm you want.** Seven of the ten other $10K accounts get more profit, a payout 15 to 138 days sooner and less own cash. Finotive and CMC pay out 7 to 16 days sooner on their own, FXIFY needs less cash, so those stay first.
 - **Both funded accounts may trade on the same evening:** +24% to +32% at FundingPips, +19% to +21% at Finotive, also good at Blueberry Prime, WSFunded and FTMO. It failed at AIFO, Audacity, BrightFunded and Blueberry Flex.
 - **Who goes first when both could trade** (higher or lower balance, nearest payout date, challenge first): no clear gain.
