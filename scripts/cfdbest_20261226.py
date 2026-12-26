@@ -17,6 +17,7 @@ ACT = [(0., 8)] + [(r, t) for r in RK[1:] for t in TG]
 LO, HI = -.12, .16
 GRID = np.round(np.arange(LO, HI + H / 2, H), 4)
 OPT = [None]
+LIM, CAPX = [.02], [None]                                                # daily limit, size cap (None = the plan's)
 
 
 def outcomes():
@@ -31,7 +32,7 @@ def outcomes():
         Sx, PX, PT, MF = (np.asarray(T[c])[k] for c in ("S", "px", "pts", "mfe"))
         row = []
         for rk, t in ACT:
-            u = np.minimum(rk / Sx, V.levc / PX)
+            u = np.minimum(rk / Sx, (CAPX[0] or V.levc) / PX)
             row.append(np.where(MF >= t * Sx, t * Sx, PT) * u - u * p["FRAC"] * PX)
         out.append(np.array(row))
     share = np.mean(np.asarray(p["eff"])[:len(d)][m] >= .5)
@@ -48,7 +49,7 @@ def tables():
         for c, a in itertools.product((0, 1), range(len(ACT))):
             x = O[c][a]
             nb = GRID[:, None] + x[None, :]
-            dead = (nb <= LO + 1e-9) | (x[None, :] <= -.02 * (1 + np.minimum(GRID, 0))[:, None])
+            dead = (nb <= LO + 1e-9) | (x[None, :] <= -LIM[0] * (1 + np.minimum(GRID, 0))[:, None])
             win = (nb >= .1205 - 1e-9) & ~dead if ph == "c" else np.zeros_like(dead)
             fl[c, a], tp[c, a] = dead.mean(1), win.mean(1)
             g = np.clip((nb - LO) / H, 0, ng - 1 - 1e-9)
@@ -103,9 +104,10 @@ s = sub(s, "            if bal - base >= (a.g2[2]", "            if not (OPT[0] 
 s = sub(s, '        if (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if funded else a.cc):\n',
         '        on = OPT[0] and first_chain and t0 <= paid\n        if on:\n            ork, okt = act(funded, bal, K, int(p["eff"][i] >= .5), due, t0)\n'
         '        if (not ork) if on else (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if funded else a.cc):\n')
-s = sub(s, "        u = math.floor(min(rk * K", "        if on:\n            rk, lev = ork, a.levc\n        u = math.floor(min(rk * K")
+s = sub(s, "        u = math.floor(min(rk * K", "        if on:\n            rk, lev = ork, CAPX[0] or a.levc\n        u = math.floor(min(rk * K")
 s = sub(s, "        nw = p[", "        if on and mfe >= okt * S[i] * u:\n            net, mfe = okt * S[i] * u - cost, okt * S[i] * u\n        nw = p[")
-N.__dict__.update(OPT=OPT, act=act)
+N.__dict__.update(OPT=OPT, act=act, CAPX=CAPX)
+SRC = s
 exec(s, N.__dict__)
 
 

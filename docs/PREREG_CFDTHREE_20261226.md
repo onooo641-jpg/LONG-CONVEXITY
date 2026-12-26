@@ -7,3 +7,11 @@
 **Stage 1** (2016-23, slow, seeds 1491-1492; `COSTLIM=1`, edge 66): goes on if the mean first-payout day is at least 3 days sooner, mean profit not lower, `cfdfair.worse()` empty. Pick: fewest mean days.
 **Stage 2** (seeds 1501-1504, both pools, slow and quick, edges 66 / full / bad): the same in all edge-66 cells; profit at full and bad at most 1% lower.
 An arm that is faster and earns no less but needs more own cash is not a pass; it is shown to Jx with its cash cost, as a choice, after the same stage 2 cells.
+
+## Stage 1 result: PICK none
+No arm is sooner (best -0.4 days). Bought as $111 until the first payout it earns 4% to 7% more, with typical own cash about $60 higher.
+
+## Part B (written before running): the calculated best rule (CFDBEST) on the $111 account
+Why: the calculated rules were 8-15 days sooner but cost 3-5% of profit; the $111 account earns about that much more.
+Exact programming as in CFDBEST with the 3% daily limit, cap 13.3x, sizes 0, 0.5, 0.8, 1.0, 1.4, 1.7, 2.0, 2.4, 2.6%, targets 2, 3, 4, 5, 6, 8; price of a fee L = 0, 4, 8, 14 days, value of 1% payout M = 0, 2, 4 days. Bought as $111 until the first payout; after it: today's plan.
+Stage 1 seeds 1511-1512 and stage 2 seeds 1521-1524 with the bars above. **Because the $111 price alone lifts typical own cash, a second line is fixed now:** an arm that fails ONLY on own cash (typical, bad case, mean), is at least 7 days sooner on average, and has profit, year 1 and losing first years not worse, is taken through the same stage 2 and, if it holds there, shown to Jx as a paid choice ("costs $X more cash, Y days sooner"), never as a pass. No further version.

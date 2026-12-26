@@ -1,0 +1,73 @@
+"""CFDTHREE part B: COSTLIM=1 uv run python -u -m scripts.cfdthreeb_20261226 fit FILE | s1 FILE | s2 FILE L,M ..."""
+import itertools
+import multiprocessing as mp
+import pickle
+import sys
+from dataclasses import replace
+
+ARGS = sys.argv[1:]
+
+import numpy as np
+
+import scripts.cfdbest_20261226 as B
+
+C, N, X, sub = B.C, B.N, B.X, B.sub
+B.RK = (0., .005, .008, .01, .014, .017, .02, .024, .026)
+B.ACT[:] = [(0., 8)] + [(r, t) for r in B.RK[1:] for t in B.TG]
+B.LIM[0] = .03
+s = sub(B.SRC, "def run_o(", "def run_b(")
+s = sub(s, "            elif not first_chain or three:\n", "            elif OPT[0] and first_chain and three and t1 < paid:\n                pass\n            elif not first_chain or three:\n")
+exec(s, N.__dict__)
+
+
+def job(j):
+    g, z, e, q, sd = j
+    a = C.ends(None, B.V, z)
+    B.OPT[0], B.CAPX[0] = POL.get(g), 40 / 3 if g else None
+    if g:
+        a = replace(a, first3=.024)
+    return j, np.array([N.stats(N.run_b(p, a, e)) for p in N.paths(q, sd)])
+
+
+def many(jobs):
+    with mp.get_context("fork").Pool(4) as p:
+        return dict(p.imap_unordered(job, jobs, chunksize=1))
+
+
+day, show = B.day, B.show
+CASH = {"own cash", "bad-case cash", "mean cash"}
+
+if __name__ == "__main__":
+    C.R.load()
+    B.V, POL = C.arms()[C.FP][1], {}
+    if ARGS[0] == "fit":
+        B.CAPX[0] = 40 / 3
+        B.TAB[0] = B.tables()
+        pickle.dump(B.solves(list(itertools.product((0, 4, 8, 14), (0, 2, 4)))), open(ARGS[1], "wb"))
+    else:
+        POL = pickle.load(open(ARGS[1], "rb"))
+    if ARGS[0] == "s1":
+        r = many([(g, 0, "66", "16-23", x) for g in [None, *POL] for x in (1511, 1512)])
+        al = lambda g: np.concatenate([r[(g, 0, "66", "16-23", x)] for x in (1511, 1512)])
+        o, ok, pay = al(None), [], []
+        print("plan".ljust(10), show(o))
+        for g in POL:
+            w = al(g)
+            dd = day(w) - day(o)
+            bad = X.worse(o, w) + (["profit"] if w[:, 0].mean() < o[:, 0].mean() else [])
+            print(f"L {g[0]} M {g[1]}".ljust(10), show(w), "|", f"{w[:, 0].mean() / o[:, 0].mean() - 1:+.1%} {dd:+.1f} days", bad or "not worse")
+            print("          ", "calculated value", round(POL[g]["v"], 1), B.policy(POL[g]))
+            ok += [(day(w), g)] if not bad and dd <= -3 else []
+            pay += [(day(w), g)] if bad and set(bad) <= CASH and dd <= -7 else []
+        print("PICK", min(ok)[1] if ok else "none", "| paid choice", min(pay)[1] if pay else "none")
+    if ARGS[0] == "s2":
+        for x in ARGS[2:]:
+            g, SS, fail = tuple(int(v) for v in x.split(",")), range(1521, 1525), []
+            r = many([(k, z, e, q, y) for k in (None, g) for z in (0, 1) for e in ("66", "full", "bad") for q in N.POOLS for y in SS])
+            for z, q, e in itertools.product((0, 1), N.POOLS, ("66", "full", "bad")):
+                o, w = (np.concatenate([r[(k, z, e, q, y)] for y in SS]) for k in (None, g))
+                gain, dd = w[:, 0].mean() / o[:, 0].mean() - 1, day(w) - day(o)
+                bad = (X.worse(o, w) + (["profit"] if gain < 0 else []) + (["days"] if dd > -7 else [])) if e == "66" else ["profit"] if gain < -.01 else []
+                fail += bad
+                print(q, ("slow", "quick")[z], e.ljust(4), "now", show(o), "\n".ljust(17), "new", show(w), f"| {gain:+.1%} {dd:+.1f} days", bad or "ok")
+            print(g, "holds" if set(fail) <= CASH else "FAIL", sorted(set(fail)), flush=True)
