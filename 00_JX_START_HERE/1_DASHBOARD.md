@@ -19,7 +19,26 @@
 
 If FundingPips is quick (account opens in 2 working days, payouts in 2), it is about 44 to 49 days and about $6,000 to $6,200 a year. One first payout in ten is under about $150. It covers all fees paid until then in 8 to 9 of 10 cases.
 
-### The latest improvement: three waiting days cut out, for free
+### New option (26 Dec): a spare challenge for the evenings the main account sits out
+Your funded account makes no trade on about half of all evenings: a payout is being processed, the profit is already secured, or the morning is messy. A second $10K challenge can trade on those evenings. **Still never more than one trade an evening, and the spare is paid only from payouts.**
+
+| FundingPips $10K, new random histories | Main account only | With the spare |
+|---|---|---|
+| Profit a year | $5,330 / $5,750 | **$6,860 / $7,060** (+29% / +23%) |
+| With $10 + 2% off every payout | $5,090 / $5,570 | **$6,570 / $6,910** |
+| Payouts a year | 8 / 9 | **11 / 12 to 13** |
+| Waits of over 60 days between payouts | 21% / 17% | **12% / 9%** |
+| First year, typical | $4,020 / $4,610 | **$4,590 / $5,190** |
+| First payout, own cash (typical and bad case), losing first years | | the same |
+| Fees a year, paid from payouts | $860 / $670 | $1,350 / $1,160 |
+
+- **When:** after your first payout, once payouts are $308 ahead of all fees *after* buying the spare. Until then nothing changes.
+- **Passed:** slow and quick payouts, both periods, weaker and stronger edge; repeated identically. With quick payouts the gain is +23% / +19%.
+- **Allowed:** FundingPips lets you hold several accounts ($400K in total) and trade the same strategy on them.
+- **The catch:** you hold two accounts and buy about five more a year (13 / 12 instead of 8 / 7). FundingPips bans "churning and burning accounts" without giving a number, so this comes a bit closer to that line.
+- **Not in the bot yet.** The two bots must tell each other who trades. It is your choice, and there is time until the first payout.
+
+### Before that: three waiting days cut out, for free
 On the same random histories: **+3% / +7% profit, 1 to 4 days faster, typical own cash $154 to $145.**
 - **The evening your funded account opens (and after every payout, when trading is switched on again):** let the bot run that same evening. If it opens too late for the bot, make one 0.01-lot US100 trade by hand and close it after 5 minutes, not near big news. The 14 days start at the first trade.
 - **Payout day:** ask for the payout even if the bot didn't trade that morning, as soon as at least $100 is there.

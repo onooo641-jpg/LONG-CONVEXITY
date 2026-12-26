@@ -1122,3 +1122,5 @@ Raw output for every command above is in `docs/jx_runs/`.
 | CFDUPGRADE commission: AIFO $5 a lot; Audacity $10 a lot at $20 / $10 / $1 a point | 3,312 / 3,896; 4,072 / 4,605, 3,945 / 4,450, 1,566 / 1,678 | `... cfdupgrade_20261226 cost` | docs/jx_runs/cfdupgrade_cost_20261226.txt |
 | CFDUPGRADE WSFunded 90% split, break-even price | 72% / 98% of the fee | `... cfdupgrade_20261226 wsf` | docs/jx_runs/cfdupgrade_wsf_20261226.txt |
 | CFDXFER $10K accounts with $10 + 2% off every payout | FundingPips 5,175 / 5,610; others in the file; -2% to -4% | `XFER=10,.02 uv run python -u -m scripts.cfdxfer_20261226 [fp]` | docs/jx_runs/cfdxfer_20261226.txt |
+| CFDRELAY FundingPips $10K + spare, slow | 6,863 / 7,058 vs 5,331 / 5,753; own cash 145, day 57 / 51 unchanged | `uv run python -u -m scripts.cfdrelay_20261226 s2 FundingPips` (x2 identical) | docs/jx_runs/cfdrelay_s2_20261226.txt |
+| CFDRELAY payouts a year, gaps, transfer costs | 8.1 / 9.1 to 11.3 / 12.5 | `[XFER=10,.02] ... cfdrelay_20261226 extra` | docs/jx_runs/cfdrelay_extra_20261226.txt |

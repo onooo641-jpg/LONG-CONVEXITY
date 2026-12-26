@@ -17,3 +17,6 @@ all fees, after this purchase, stays at least R plain fees. A failed account is 
 **Stage 1 (kill or pick):** seeds 931-934, slow times, 57% edge, both periods. Pick the arm with the best smaller gain among arms that are "not worse" (`cfdfair.worse`) in both periods; kill the firm if none gains 3% in both.
 **Stage 2 (fresh):** seeds 941-946 (FundingPips 941-952), slow and quick times. PASS = "not worse" and gain at least +3% in all four cells, and profit not lower with the full and the bad edge. Repeat run of a pass.
 Known limit: the first payout cannot come sooner, because the spare exists only after it. Even if it passes it means holding two accounts, so Jx decides whether to use it.
+
+## Result (26 Dec 2026)
+Stage 1 picks: FundingPips R=4, Finotive R=1, WSFunded R=4. Stage 2: **FundingPips PASS** in all cells (+28.7 / +22.7% slow, +23.1 / +19.0% quick), repeated identically; Finotive FAIL (quick: red years, own cash), WSFunded FAIL (slow 24-26: red years +0.5 points). Fees rise by 57% to 73%.

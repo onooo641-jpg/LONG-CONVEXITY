@@ -13,6 +13,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Bigger funded size after the first payout (file 3) | 24 Dec | +18% / +35% a year | Ready |
 | 1.4% risk once $308 ahead (file 4) | 25 Dec | +68% / +67% a year | Ready (strike rule is On Demand only) |
 | Payouts buy up to three more $10K, each time you are $693 ahead | 25 Dec | +211% / +217% a year | Optional: this is more accounts |
+| A spare challenge that trades when the main account sits out | 26 Dec | +29% / +23% a year, same own cash | Optional: two accounts, needs a bot change |
 | Re-buy the 3% daily-limit $10K ($111) once $616 ahead | 25 Dec | +27% / +22% a year, one account | Ready, two new files |
 | Reset button after a failure: 12% or 7% cheaper | 25 Dec | Bad-case own cash about $40 to $85 lower | Use it |
 | Missing firm rules added, bot waits out news minutes, challenge 1.7%, pause at 3% | 25 Dec | First payout 25 to 31 days sooner, +1% / +12% a year | In the bot and files |
@@ -32,6 +33,7 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 ---
 
 ## 26 December
+- **New option found:** a spare FundingPips challenge, paid from payouts, that trades only when the main account sits out. +19% to +29% profit, about 3 more payouts a year, same own cash and first payout day. Tested at 10 firms; FundingPips passed.
 - **Transfer costs priced at all 11 $10K accounts:** $10 + 2% per payout lowers the yearly profit by about 2% to 4%. The order of the firms stays the same.
 - **New weekly warning:** a check of country lists and payout methods. On the December pages it would have caught both the Topstep and the Lucid change.
 - **Weekly rule check:** Topstep closed its 50K account to new traders in Malaysia on 15 December, confirmed on its live page. Lucid no longer pays in crypto; it pays Malaysian bank accounts through WorkMarket for RM24.25 plus 2% to 3%. Nothing else found that changes a figure.

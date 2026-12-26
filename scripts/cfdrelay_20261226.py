@@ -78,6 +78,7 @@ class World:
         self.pt, self.paid, self.big, self.chain, self.ever = 0., np.inf, np.inf, True, False
         self.fee, self.me, self.t, self.owed, self.idle, self.days = {}, 0, 0, {}, 0, 0
         self.mk = lambda second: R.gen_f(self, F, a, edge, second) if F else N.gen_p(self, a, edge, second)
+        self.maxday, self.full = 0, False
         self.unit = F.fee if F else N.FEE2
         self.size = F.size if F else N.K
 
@@ -89,7 +90,6 @@ class World:
         other = [k for k in self.acc if k != self.me and k not in self.owed]
         if other:
             self.owed[self.me] = fee
-            self.pt -= 0.
         else:
             self.buy(t, fee)
 
@@ -112,7 +112,8 @@ class World:
                 got = any(v > 0 and w <= t0 for w, v in self.ev)
                 for k in list(self.owed):
                     if len(self.owed) == len(self.acc) or pot - self.owed[k] >= self.keep * self.unit:
-                        self.buy(t0, self.owed.pop(k))
+                        fee = self.owed.pop(k)
+                        self.buy(t0, fee if not self.full else N.FEE3 if fee > N.FEE2 else N.FEE2)
                         n += 1
                         self.bought[k] = n
                 if len(self.acc) == 1 and got and pot - self.unit * 1.5 >= self.keep * self.unit:
@@ -122,11 +123,13 @@ class World:
                     self.buy(t0, self.fee[1])
                     n += 1
                     self.bought[1] = n
-            go = True
+            go, cnt = True, 0
             for k in sorted((k for k in self.acc if k not in self.owed), key=lambda k: (not self.state[k], self.bought[k])):
                 self.me = k
                 did, self.state[k] = self.acc[k].send((i, sh, go))
                 go = go and not did
+                cnt += did
+            self.maxday = max(self.maxday, cnt)
             self.days += 1
             self.idle += go
         self.ev.sort(key=lambda x: x[0])
@@ -209,3 +212,22 @@ if __name__ == "__main__":
                             print(f"{n:22s} {t:5s} {q} edge {e:4s} {o[:, 0].mean():6,.0f} -> {w[:, 0].mean():6,.0f}")
                             fail += [f"{t} {q} {e} profit"] if w[:, 0].mean() < o[:, 0].mean() else []
             print(f"RESULT {n} keep {kk}:", "PASS" if not fail else "FAIL: " + "; ".join(fail), flush=True)
+    if mode == "extra":                                                     # what it looks like, and stresses that cannot change the verdict
+        F, a = V[FP]
+        for q in N.POOLS:
+            for lab, keep, full in (("now", None, 0), ("relay", 4, 0), ("relay, late replacements at full price", 4, 1)):
+                out, gap, npay, two, buys = [], [], [], [], []
+                for s in (953, 954, 955):
+                    for p in N.paths(q, s):
+                        w = World(p, F, a, "66", keep)
+                        if full:
+                            w.full = True
+                        ev, req, lo = w.run()
+                        out.append((*N.stats((ev, req, lo)), w.idle / w.days))
+                        t = sorted(x for x, v in ev if v > 0)
+                        gap += list(np.diff(t) / DAY)
+                        npay.append(len(t) / N._P["YRS"])
+                        buys.append(sum(v < 0 for _, v in ev) / N._P["YRS"])
+                        two.append(w.maxday)
+                print(f"{q} {lab:40s} {show(np.array(out))} | payouts/yr {np.mean(npay):4.1f}, days between payouts typical {np.median(gap):3.0f}, 90% {np.percentile(gap, 90):3.0f}, longest-gap average "
+                      f"{np.mean([g for g in gap if g > 30]):3.0f} ({np.mean(np.array(gap) > 60):.0%} over 60 days) | accounts bought/yr {np.mean(buys):.1f} | most trades on one day {max(two)}", flush=True)
