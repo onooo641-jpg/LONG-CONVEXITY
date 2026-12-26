@@ -1150,3 +1150,4 @@ Raw output for every command above is in `docs/jx_runs/`.
 | Audacity with its real commission ($10K, $100K) | table on page 3, dashboard | `COSTLIM=1 uv run python -m scripts.audacity_com_20261226` (x2 identical) | docs/jx_runs/audacity_com_20261226.txt |
 | Audacity contract size, real spread, bot on its ticks (CFDSPECS) | dashboard | `.github/workflows/mt5_specs.yml` run 3 (live prices, not repeatable to the digit) | docs/jx_runs/mt5_specs_20261226.txt |
 | Measured NAS100 spreads FundingPips, FTMO | dashboard | https://www.propspread.com/research/data/weekly.csv (CC BY 4.0) | docs/PREREG_CFDSPECS_20261226.md |
+| FundingPips $10K: outcome by failures before the first payout | chat answer, dashboard | `COSTLIM=1 uv run python -m scripts.fp_signs_20261226` (x2 identical) | docs/jx_runs/fp_signs_20261226.txt |

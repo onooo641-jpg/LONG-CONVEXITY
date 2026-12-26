@@ -19,6 +19,20 @@
 
 If FundingPips is quick (account opens in 2 working days, payouts in 2), it is about 44 to 49 days and about $6,000 to $6,200 a year. One first payout in ten is under about $150. It covers all fees paid until then in 8 to 9 of 10 cases.
 
+### How do I tell if it's going well or badly? (26 Dec)
+You can't know before you start. Count how many accounts fail before the first payout. 1,600 simulated histories per period; two figures mean 2016-23 / 2024-26.
+
+| Failed before the first payout | How often | First payout, typical day | First year, typical | First year ends in a loss |
+|---|---|---|---|---|
+| 0 | 33% / 38% | 35 / 35 | $4,666 / $4,885 | 0.8% / 0% |
+| 1 | 20% / 24% | 50 / 51 | $4,429 / $4,675 | 1.9% / 0% |
+| 2 or 3 | 24% / 26% | 66-81 / 63-78 | $3,316-4,037 / $4,569-4,574 | 1.3-3.5% / 0-0.6% |
+| 4 to 6 | 15% / 11% | 98 / 105 | $3,216 / $3,306 | 2.9% / 1.2% |
+| 7 or more | 8% / 2% | 165 / 180 | $1,545 / $2,668 | 8.9% / 3.1% |
+
+- **A failure doesn't make the next account worse.** After any number of failures the first payout typically came 46 to 61 days later.
+- **These odds assume the edge is still there.** Without an edge, no payout after $539 of fees is 2 to 4 times as common. That is why it is the point to stop and re-check.
+
 ### What if the edge is gone? (26 Dec)
 One FundingPips $10K, same settings. Two figures mean 2016-23 / 2024-26.
 

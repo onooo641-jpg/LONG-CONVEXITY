@@ -1,0 +1,32 @@
+== 16-23 1600 histories, slow official times
+  0 failed before the first payout     33.2% | payout day   35 | amount  444 | fees   77 | year 1  4,666 | year 1 loss  0.8%
+  1 failed before the first payout     20.0% | payout day   50 | amount  446 | fees  145 | year 1  4,429 | year 1 loss  1.9%
+  2 failed before the first payout     14.8% | payout day   66 | amount  443 | fees  222 | year 1  4,037 | year 1 loss  1.3%
+  3 failed before the first payout      9.0% | payout day   81 | amount  415 | fees  290 | year 1  3,316 | year 1 loss  3.5%
+  4-6 failed                           15.3% | payout day   98 | amount  438 | fees  434 | year 1  3,216 | year 1 loss  2.9%
+  7+ failed                             7.7% | payout day  165 | amount  406 | fees  660 | year 1  1,545 | year 1 loss  8.9%
+  just had failure 1, no payout yet: 66.8% of histories | first payout after another   59 days | year 1  3,520 | year 1 loss  3.0%
+  just had failure 2, no payout yet: 46.8% of histories | first payout after another   55 days | year 1  3,234 | year 1 loss  3.5%
+  just had failure 3, no payout yet: 32.0% of histories | first payout after another   56 days | year 1  2,808 | year 1 loss  4.5%
+  just had failure 4, no payout yet: 23.0% of histories | first payout after another   56 days | year 1  2,636 | year 1 loss  4.9%
+  just had failure 7, no payout yet:  7.7% of histories | first payout after another   54 days | year 1  1,545 | year 1 loss  8.9%
+  no payout by day  30: 88.0% | year 1  3,756 | year 1 loss  2.5% | paid by then: year 1  4,898, loss  0.5%
+  no payout by day  60: 44.4% | year 1  3,140 | year 1 loss  3.9% | paid by then: year 1  4,583, loss  0.9%
+  no payout by day  90: 24.5% | year 1  2,415 | year 1 loss  5.1% | paid by then: year 1  4,389, loss  1.3%
+  no payout by day 120: 12.6% | year 1  1,543 | year 1 loss  6.9% | paid by then: year 1  4,205, loss  1.6%
+== 24-26 1600 histories, slow official times
+  0 failed before the first payout     38.1% | payout day   35 | amount  518 | fees   77 | year 1  4,885 | year 1 loss  0.0%
+  1 failed before the first payout     23.6% | payout day   51 | amount  517 | fees  145 | year 1  4,675 | year 1 loss  0.0%
+  2 failed before the first payout     15.9% | payout day   63 | amount  537 | fees  222 | year 1  4,574 | year 1 loss  0.0%
+  3 failed before the first payout      9.8% | payout day   78 | amount  450 | fees  290 | year 1  4,569 | year 1 loss  0.6%
+  4-6 failed                           10.6% | payout day  105 | amount  553 | fees  370 | year 1  3,306 | year 1 loss  1.2%
+  7+ failed                             2.0% | payout day  180 | amount  348 | fees  656 | year 1  2,668 | year 1 loss  3.1%
+  just had failure 1, no payout yet: 61.9% of histories | first payout after another   50 days | year 1  4,370 | year 1 loss  0.4%
+  just had failure 2, no payout yet: 38.3% of histories | first payout after another   48 days | year 1  4,124 | year 1 loss  0.7%
+  just had failure 3, no payout yet: 22.4% of histories | first payout after another   46 days | year 1  3,862 | year 1 loss  1.1%
+  just had failure 4, no payout yet: 12.6% of histories | first payout after another   46 days | year 1  3,145 | year 1 loss  1.5%
+  just had failure 7, no payout yet:  2.0% of histories | first payout after another   61 days | year 1  2,668 | year 1 loss  3.1%
+  no payout by day  30: 86.6% | year 1  4,424 | year 1 loss  0.3% | paid by then: year 1  5,464, loss  0.0%
+  no payout by day  60: 34.9% | year 1  3,872 | year 1 loss  0.5% | paid by then: year 1  4,958, loss  0.1%
+  no payout by day  90: 16.2% | year 1  3,359 | year 1 loss  0.8% | paid by then: year 1  4,859, loss  0.1%
+  no payout by day 120:  7.3% | year 1  2,531 | year 1 loss  0.9% | paid by then: year 1  4,678, loss  0.2%
