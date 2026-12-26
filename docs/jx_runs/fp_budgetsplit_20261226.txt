@@ -1,0 +1,16 @@
+16-23 budget $154  1.7% | payout  52%, typical day  38 | year 1 average $ 2,354 | only those with a payout: average $ 4,649, typical $ 4,441 | without: $ -145
+16-23 budget $154  1.4% | payout  63%, typical day  46 | year 1 average $ 2,778 | only those with a payout: average $ 4,486, typical $ 4,293 | without: $ -145
+16-23 budget $222  1.7% | payout  66%, typical day  43 | year 1 average $ 2,956 | only those with a payout: average $ 4,615, typical $ 4,424 | without: $ -211
+16-23 budget $222  1.4% | payout  75%, typical day  51 | year 1 average $ 3,253 | only those with a payout: average $ 4,390, typical $ 4,138 | without: $ -206
+16-23 budget $290  1.7% | payout  75%, typical day  44 | year 1 average $ 3,320 | only those with a payout: average $ 4,540, typical $ 4,412 | without: $ -268
+16-23 budget $290  1.4% | payout  85%, typical day  57 | year 1 average $ 3,527 | only those with a payout: average $ 4,215, typical $ 3,930 | without: $ -260
+16-23 budget open  1.7% | payout 100%, typical day  53 | year 1 average $ 4,131 | only those with a payout: average $ 4,131, typical $ 3,942 | without: $    0
+16-23 budget open  1.4% | payout 100%, typical day  65 | year 1 average $ 3,892 | only those with a payout: average $ 3,892, typical $ 3,616 | without: $    0
+24-26 budget $154  1.7% | payout  62%, typical day  42 | year 1 average $ 2,965 | only those with a payout: average $ 4,832, typical $ 4,739 | without: $ -145
+24-26 budget $154  1.4% | payout  73%, typical day  50 | year 1 average $ 3,382 | only those with a payout: average $ 4,662, typical $ 4,587 | without: $ -146
+24-26 budget $222  1.7% | payout  76%, typical day  43 | year 1 average $ 3,578 | only those with a payout: average $ 4,780, typical $ 4,624 | without: $ -204
+24-26 budget $222  1.4% | payout  84%, typical day  52 | year 1 average $ 3,738 | only those with a payout: average $ 4,509, typical $ 4,401 | without: $ -198
+24-26 budget $290  1.7% | payout  86%, typical day  45 | year 1 average $ 4,056 | only those with a payout: average $ 4,782, typical $ 4,654 | without: $ -267
+24-26 budget $290  1.4% | payout  89%, typical day  56 | year 1 average $ 3,964 | only those with a payout: average $ 4,473, typical $ 4,359 | without: $ -256
+24-26 budget open  1.7% | payout 100%, typical day  50 | year 1 average $ 4,568 | only those with a payout: average $ 4,568, typical $ 4,441 | without: $    0
+24-26 budget open  1.4% | payout 100%, typical day  58 | year 1 average $ 4,232 | only those with a payout: average $ 4,232, typical $ 4,076 | without: $    0

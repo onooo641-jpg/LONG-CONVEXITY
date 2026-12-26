@@ -44,6 +44,8 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 
 **Is that the best use of $154?** 15 other size pairs at FundingPips and the 10 other CFD firms: none better on both chance and money.
 
+**Why $154 shows less profit:** it is the stop after two tries, not the 1.4% file. Table on the dashboard.
+
 **How to tell a good start from a bad one:** measured from 3,200 simulated histories, by how many FundingPips accounts fail before the first payout. Table on the dashboard.
 
 **What if the edge is gone?** FundingPips $10K still made $2,829 / $1,897 a year with no edge and $1,716 / $981 with a losing one, against $5,221 / $5,778 as planned. New suggested stop rule: no payout after $539 of fees means stop. 

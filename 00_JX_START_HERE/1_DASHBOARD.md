@@ -34,6 +34,16 @@ $154 pays for **two tries**: $77, then one reset at $68 = $145. For this budget 
 | Below zero after one year | 52% / 40% | **41% / 28%** |
 
 - **If both tries fail, stop.** The loss is about $145.
+- **Why is the profit lower than the $5,290 / $5,780 above?** That figure is a yearly average over many years with no limit on tries. In the first year, with the slow start, an open budget makes $4,131 / $4,568. Stopping at $154 lowers it further because the histories without a payout count as -$145. **The 1.4% file isn't the cause: at $154 it makes more than 1.7%.** 800 histories per market:
+
+| Money you can spend | File | Payout chance | Typical day | First year, average | First year if a payout comes |
+|---|---|---|---|---|---|
+| $154 (2 tries) | 1.7% | 52% / 62% | 38 / 42 | $2,354 / $2,965 | $4,649 / $4,832 |
+| **$154 (2 tries)** | **1.4%** | **63% / 73%** | 46 / 50 | **$2,778 / $3,382** | $4,486 / $4,662 |
+| $222 (3 tries) | 1.4% | 75% / 84% | 51 / 52 | $3,253 / $3,738 | $4,390 / $4,509 |
+| $290 (4 tries) | 1.4% | 85% / 89% | 57 / 56 | $3,527 / $3,964 | $4,215 / $4,473 |
+| No limit | 1.7% | 100% | 53 / 50 | $4,131 / $4,568 | $4,131 / $4,568 |
+
 - **Is it the best use of $154?** Best I found (26 Dec): 15 other size pairs at FundingPips and the 10 other CFD firms, none better on both the chance of a payout and the money. 400 histories per market, so gaps of a few points are noise (that is why 1.4% shows 65% / 71% here).
 
 | $10K account, $154 limit | Tries | Payout chance | Typical day | After one year, average |

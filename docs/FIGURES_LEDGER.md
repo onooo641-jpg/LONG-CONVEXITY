@@ -1161,3 +1161,4 @@ Raw output for every command above is in `docs/jx_runs/`.
 | Chance of a payout for each budget | dashboard | `COSTLIM=1 uv run python -m scripts.fp_budget_20261226` (x2 identical) | docs/jx_runs/fp_budget_20261226.txt |
 | Hard $154 budget (CFD154) | dashboard, bot setup | `COSTLIM=1 uv run python -m scripts.fp_budget154_20261226 confirm` (x2 identical) | docs/jx_runs/cfd154_20261226.txt; size scan docs/jx_runs/fp_budget154_20261226.txt |
 | Best use of $154 (CFD154B) | dashboard, what failed | `COSTLIM=1 uv run python -m scripts.fp_budget154b_20261226 a` / `b` / `near` | docs/jx_runs/cfd154b_20261226.txt |
+| Budget against file: what lowers the profit | dashboard | `COSTLIM=1 uv run python -m scripts.fp_budgetsplit_20261226` (x2 identical) | docs/jx_runs/fp_budgetsplit_20261226.txt |
