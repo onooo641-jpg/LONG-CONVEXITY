@@ -264,6 +264,9 @@ Sources (all reproducible):
 - Futures first payout: `uv run python -u -m scripts.futfirstpay_20261218` -> `docs/jx_runs/futfirstpay_20261218.txt`
 - Futures $/yr and cash: `uv run python -m scripts.propsearch10_20261215` -> `docs/jx_runs/propsearch10_20261215.txt`
 
+## With a FundingPips spare
+The tables above are for one account. What each $10K account earns with a $77 FundingPips spare beside it is on the [dashboard](1_DASHBOARD.md).
+
 ## What payout transfers cost (26 Dec)
 Test: **$10 + 2% off every payout** at every firm, close to what Rise publishes ($10 per bank withdrawal plus 1.1% to 1.9% exchange; I found no ringgit-specific price). It is taken from payouts, never paid upfront. Profit a year, 2016-23 / 2024-26:
 

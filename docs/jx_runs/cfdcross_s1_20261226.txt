@@ -1,0 +1,73 @@
+Finotive 1-Phase 10K     16-23 alone        4,069 | day  43 | cash  330 /  1223 | year 1  3,767 | red  5.2% | fees 1,714 | no trade  33% | payouts/yr 10.6 | accounts/yr 15.6 +  0.0
+Finotive 1-Phase 10K     24-26 alone        4,553 | day  42 | cash  220 /   880 | year 1  4,007 | red  2.7% | fees 1,420 | no trade  38% | payouts/yr 11.6 | accounts/yr 12.9 +  0.0
+Finotive 1-Phase 10K     16-23 + FundingPi  5,517 | day  43 | cash  330 /  1210 | year 1  4,099 | red  3.5% | fees 1,766 | no trade  21% | payouts/yr 12.0 | accounts/yr 10.6 +  6.2 | +35.6% not worse
+Finotive 1-Phase 10K     24-26 + FundingPi  6,221 | day  42 | cash  220 /   880 | year 1  4,411 | red  2.0% | fees 1,569 | no trade  25% | payouts/yr 13.2 | accounts/yr  9.5 +  5.4 | +36.6% not worse
+Finotive 1-Phase 10K     16-23 + AIFO 2-St  4,829 | day  43 | cash  330 /  1210 | year 1  3,606 | red  4.2% | fees 1,766 | no trade  26% | payouts/yr 10.5 | accounts/yr 11.4 +  5.4 | +18.7% ['year 1']
+Finotive 1-Phase 10K     24-26 + AIFO 2-St  5,462 | day  42 | cash  220 /   880 | year 1  4,072 | red  2.0% | fees 1,542 | no trade  30% | payouts/yr 11.9 | accounts/yr 10.4 +  4.2 | +20.0% not worse
+PICK|Finotive 1-Phase 10K|FundingPips 10K
+Blueberry Prime 10K      16-23 alone        3,660 | day  87 | cash  336 /  1120 | year 1  2,892 | red  9.7% | fees   897 | no trade  39% | payouts/yr  5.3 | accounts/yr  6.5 +  0.0
+Blueberry Prime 10K      24-26 alone        3,519 | day  88 | cash  336 /   987 | year 1  2,662 | red  7.2% | fees   639 | no trade  43% | payouts/yr  6.3 | accounts/yr  4.6 +  0.0
+Blueberry Prime 10K      16-23 + FundingPi  4,522 | day  87 | cash  336 /  1120 | year 1  3,213 | red  8.2% | fees 1,146 | no trade  26% | payouts/yr  7.6 | accounts/yr  5.9 +  3.7 | +23.6% not worse
+Blueberry Prime 10K      24-26 + FundingPi  4,451 | day  88 | cash  336 /   987 | year 1  3,132 | red  6.5% | fees   869 | no trade  32% | payouts/yr  8.7 | accounts/yr  4.4 +  3.0 | +26.5% not worse
+Blueberry Prime 10K      16-23 + AIFO 2-St  3,970 | day  87 | cash  336 /  1120 | year 1  2,967 | red  9.2% | fees 1,041 | no trade  33% | payouts/yr  6.2 | accounts/yr  6.0 +  2.5 | +8.5% not worse
+Blueberry Prime 10K      24-26 + AIFO 2-St  3,975 | day  88 | cash  336 /   987 | year 1  2,753 | red  6.8% | fees   757 | no trade  38% | payouts/yr  7.2 | accounts/yr  4.4 +  1.7 | +13.0% not worse
+PICK|Blueberry Prime 10K|FundingPips 10K
+Blueberry Flex 10K       16-23 alone          963 | day 197 | cash  465 /  1240 | year 1    354 | red 39.3% | fees   578 | no trade  30% | payouts/yr  4.4 | accounts/yr  2.9 +  0.0
+Blueberry Flex 10K       24-26 alone        1,478 | day 161 | cash  310 /   930 | year 1    871 | red 25.8% | fees   482 | no trade  33% | payouts/yr  6.2 | accounts/yr  2.3 +  0.0
+Blueberry Flex 10K       16-23 + FundingPi  2,413 | day 197 | cash  465 /  1240 | year 1    489 | red 38.8% | fees   791 | no trade  20% | payouts/yr  6.9 | accounts/yr  2.7 +  2.6 | +150.4% not worse
+Blueberry Flex 10K       24-26 + FundingPi  3,341 | day 161 | cash  310 /   930 | year 1  1,237 | red 25.3% | fees   728 | no trade  20% | payouts/yr  9.5 | accounts/yr  2.3 +  2.8 | +126.1% not worse
+Blueberry Flex 10K       16-23 + AIFO 2-St  2,025 | day 197 | cash  465 /  1240 | year 1    385 | red 39.5% | fees   796 | no trade  21% | payouts/yr  6.1 | accounts/yr  2.7 +  2.7 | +110.2% not worse
+Blueberry Flex 10K       24-26 + AIFO 2-St  3,046 | day 161 | cash  310 /   930 | year 1  1,041 | red 25.5% | fees   726 | no trade  22% | payouts/yr  8.6 | accounts/yr  2.3 +  2.8 | +106.1% not worse
+PICK|Blueberry Flex 10K|FundingPips 10K
+WSFunded Ultra 10K       16-23 alone        2,709 | day  94 | cash  237 /   897 | year 1  2,143 | red 10.7% | fees   567 | no trade  38% | payouts/yr  6.3 | accounts/yr  7.2 +  0.0
+WSFunded Ultra 10K       24-26 alone        2,696 | day  88 | cash  158 /   671 | year 1  2,072 | red  7.5% | fees   414 | no trade  42% | payouts/yr  7.1 | accounts/yr  5.2 +  0.0
+WSFunded Ultra 10K       16-23 + FundingPi  4,251 | day  94 | cash  237 /   882 | year 1  2,814 | red 11.0% | fees   949 | no trade  22% | payouts/yr  9.1 | accounts/yr  6.4 +  4.6 | +56.9% not worse
+WSFunded Ultra 10K       24-26 + FundingPi  4,408 | day  88 | cash  158 /   639 | year 1  2,803 | red  7.0% | fees   784 | no trade  25% | payouts/yr 10.2 | accounts/yr  5.1 +  4.0 | +63.5% not worse
+WSFunded Ultra 10K       16-23 + AIFO 2-St  3,721 | day  94 | cash  237 /   882 | year 1  2,410 | red 10.8% | fees   897 | no trade  26% | payouts/yr  7.8 | accounts/yr  6.5 +  4.1 | +37.3% not worse
+WSFunded Ultra 10K       24-26 + AIFO 2-St  3,941 | day  88 | cash  158 /   670 | year 1  2,404 | red  7.3% | fees   722 | no trade  30% | payouts/yr  8.8 | accounts/yr  5.2 +  3.3 | +46.2% not worse
+PICK|WSFunded Ultra 10K|FundingPips 10K
+BrightFunded 10K         16-23 alone        2,020 | day 100 | cash  467 /  1570 | year 1  1,555 | red 20.8% | fees   959 | no trade  29% | payouts/yr  5.3 | accounts/yr 10.0 +  0.0
+BrightFunded 10K         24-26 alone        2,032 | day  99 | cash  384 /  1344 | year 1  1,426 | red 21.8% | fees   763 | no trade  32% | payouts/yr  6.1 | accounts/yr  7.9 +  0.0
+BrightFunded 10K         16-23 + FundingPi  3,670 | day 100 | cash  384 /  1551 | year 1  2,179 | red 18.0% | fees 1,255 | no trade  17% | payouts/yr  8.1 | accounts/yr  8.6 +  4.6 | +81.7% not worse
+BrightFunded 10K         24-26 + FundingPi  3,843 | day  99 | cash  384 /  1344 | year 1  2,051 | red 19.5% | fees 1,083 | no trade  20% | payouts/yr  9.2 | accounts/yr  7.5 +  3.8 | +89.1% not worse
+BrightFunded 10K         16-23 + AIFO 2-St  3,118 | day 100 | cash  384 /  1551 | year 1  1,820 | red 18.2% | fees 1,190 | no trade  21% | payouts/yr  6.8 | accounts/yr  8.5 +  4.0 | +54.4% not worse
+BrightFunded 10K         24-26 + AIFO 2-St  3,322 | day  99 | cash  384 /  1344 | year 1  1,724 | red 19.5% | fees 1,008 | no trade  25% | payouts/yr  7.9 | accounts/yr  7.4 +  3.2 | +63.5% not worse
+PICK|BrightFunded 10K|FundingPips 10K
+FXIFY Pay Later 200K 10K 16-23 alone        1,647 | day 129 | cash   94 /   357 | year 1  1,096 | red 17.2% | fees   306 | no trade  45% | payouts/yr  2.0 | accounts/yr  9.1 +  0.0
+FXIFY Pay Later 200K 10K 24-26 alone        1,870 | day 121 | cash   84 /   262 | year 1  1,210 | red 14.3% | fees   276 | no trade  49% | payouts/yr  2.4 | accounts/yr  8.0 +  0.0
+FXIFY Pay Later 200K 10K 16-23 + FundingPi  3,099 | day 129 | cash   94 /   357 | year 1  1,380 | red 17.3% | fees   626 | no trade  33% | payouts/yr  5.2 | accounts/yr  7.5 +  4.1 | +88.1% not worse
+FXIFY Pay Later 200K 10K 24-26 + FundingPi  3,620 | day 121 | cash   84 /   262 | year 1  1,563 | red 14.3% | fees   584 | no trade  36% | payouts/yr  6.3 | accounts/yr  6.5 +  3.9 | +93.6% not worse
+FXIFY Pay Later 200K 10K 16-23 + AIFO 2-St  2,405 | day 129 | cash   94 /   361 | year 1  1,142 | red 17.2% | fees   496 | no trade  38% | payouts/yr  3.4 | accounts/yr  8.1 +  2.6 | +46.0% not worse
+FXIFY Pay Later 200K 10K 24-26 + AIFO 2-St  2,919 | day 121 | cash   87 /   262 | year 1  1,421 | red 14.3% | fees   443 | no trade  42% | payouts/yr  4.3 | accounts/yr  7.1 +  2.3 | +56.1% ['own cash']
+PICK|FXIFY Pay Later 200K 10K|FundingPips 10K
+FTMO Swing 10K           16-23 alone        2,168 | day 109 | cash  196 /   784 | year 1  1,619 | red 15.2% | fees   455 | no trade  37% | payouts/yr  7.4 | accounts/yr  4.6 +  0.0
+FTMO Swing 10K           24-26 alone        2,514 | day 119 | cash  196 /   588 | year 1  1,568 | red 11.3% | fees   315 | no trade  42% | payouts/yr  8.3 | accounts/yr  3.2 +  0.0
+FTMO Swing 10K           16-23 + FundingPi  3,527 | day 109 | cash  196 /   784 | year 1  2,016 | red 15.3% | fees   778 | no trade  25% | payouts/yr  9.6 | accounts/yr  4.1 +  4.0 | +62.7% not worse
+FTMO Swing 10K           24-26 + FundingPi  3,948 | day 119 | cash  196 /   588 | year 1  2,297 | red 11.3% | fees   643 | no trade  29% | payouts/yr 10.6 | accounts/yr  3.1 +  3.6 | +57.0% not worse
+FTMO Swing 10K           16-23 + AIFO 2-St  2,914 | day 109 | cash  196 /   784 | year 1  1,722 | red 15.2% | fees   684 | no trade  30% | payouts/yr  8.3 | accounts/yr  4.2 +  3.0 | +34.4% not worse
+FTMO Swing 10K           24-26 + AIFO 2-St  3,385 | day 119 | cash  196 /   588 | year 1  1,937 | red 11.5% | fees   534 | no trade  34% | payouts/yr  9.3 | accounts/yr  3.2 +  2.4 | +34.7% not worse
+PICK|FTMO Swing 10K|FundingPips 10K
+AIFO 2-Step 10K          16-23 alone        4,748 | day  72 | cash  158 /   737 | year 1  3,429 | red  5.3% | fees   970 | no trade  49% | payouts/yr  6.9 | accounts/yr  9.9 +  0.0
+AIFO 2-Step 10K          24-26 alone        5,157 | day  60 | cash  158 /   474 | year 1  3,890 | red  2.5% | fees   792 | no trade  53% | payouts/yr  8.0 | accounts/yr  8.0 +  0.0
+AIFO 2-Step 10K          16-23 + FundingPi  5,826 | day  72 | cash  158 /   737 | year 1  3,933 | red  5.7% | fees 1,202 | no trade  33% | payouts/yr  9.7 | accounts/yr  6.4 +  6.0 | +22.7% not worse
+AIFO 2-Step 10K          24-26 + FundingPi  6,517 | day  60 | cash  158 /   474 | year 1  4,240 | red  2.5% | fees 1,022 | no trade  37% | payouts/yr 11.2 | accounts/yr  5.2 +  5.3 | +26.4% not worse
+PICK|AIFO 2-Step 10K|FundingPips 10K
+CMC Direct 10K           16-23 alone        2,625 | day  39 | cash  596 /  2272 | year 1  2,441 | red 14.3% | fees 2,577 | no trade  50% | payouts/yr 14.9 | accounts/yr 17.3 +  0.0
+CMC Direct 10K           24-26 alone        2,936 | day  39 | cash  447 /  1570 | year 1  2,499 | red 10.3% | fees 2,030 | no trade  54% | payouts/yr 15.9 | accounts/yr 13.6 +  0.0
+CMC Direct 10K           16-23 + FundingPi  4,730 | day  39 | cash  447 /  2235 | year 1  3,406 | red  9.0% | fees 2,066 | no trade  35% | payouts/yr 13.9 | accounts/yr  9.6 +  6.4 | +80.2% not worse
+CMC Direct 10K           24-26 + FundingPi  5,213 | day  39 | cash  447 /  1518 | year 1  3,384 | red  6.2% | fees 1,714 | no trade  39% | payouts/yr 14.8 | accounts/yr  7.8 +  5.6 | +77.6% not worse
+CMC Direct 10K           16-23 + AIFO 2-St  3,887 | day  39 | cash  447 /  2235 | year 1  2,592 | red  9.2% | fees 1,923 | no trade  43% | payouts/yr 11.7 | accounts/yr  9.0 +  6.1 | +48.1% not worse
+CMC Direct 10K           24-26 + AIFO 2-St  4,433 | day  39 | cash  447 /  1518 | year 1  2,884 | red  6.5% | fees 1,564 | no trade  47% | payouts/yr 13.2 | accounts/yr  7.3 +  4.9 | +51.0% not worse
+PICK|CMC Direct 10K|FundingPips 10K
+Audacity Ability One 10K 16-23 alone        4,218 | day 134 | cash  395 /  1501 | year 1  2,979 | red 13.2% | fees 1,181 | no trade  41% | payouts/yr  1.9 | accounts/yr 15.0 +  0.0
+Audacity Ability One 10K 24-26 alone        4,906 | day 120 | cash  237 /  1027 | year 1  3,545 | red  9.2% | fees 1,035 | no trade  44% | payouts/yr  2.1 | accounts/yr 13.1 +  0.0
+Audacity Ability One 10K 16-23 + FundingPi  5,483 | day 134 | cash  395 /  1491 | year 1  3,347 | red 10.3% | fees 1,398 | no trade  26% | payouts/yr  6.2 | accounts/yr 11.2 +  5.4 | +30.0% not worse
+Audacity Ability One 10K 24-26 + FundingPi  6,297 | day 120 | cash  237 /  1027 | year 1  3,981 | red  6.7% | fees 1,263 | no trade  29% | payouts/yr  7.4 | accounts/yr 10.0 +  4.9 | +28.4% not worse
+Audacity Ability One 10K 16-23 + AIFO 2-St  4,924 | day 134 | cash  395 /  1501 | year 1  3,098 | red 11.0% | fees 1,431 | no trade  29% | payouts/yr  4.8 | accounts/yr 12.3 +  4.9 | +16.7% not worse
+Audacity Ability One 10K 24-26 + AIFO 2-St  5,948 | day 120 | cash  237 /  1027 | year 1  3,854 | red  7.0% | fees 1,238 | no trade  33% | payouts/yr  5.6 | accounts/yr 10.6 +  4.2 | +21.2% not worse
+PICK|Audacity Ability One 10K|FundingPips 10K
+FundingPips 10K          16-23 alone        5,310 | day  53 | cash  145 /   519 | year 1  4,168 | red  0.8% | fees   850 | no trade  49% | payouts/yr  8.1 | accounts/yr  8.5 +  0.0
+FundingPips 10K          24-26 alone        5,798 | day  50 | cash  145 /   434 | year 1  4,395 | red  0.3% | fees   672 | no trade  54% | payouts/yr  9.1 | accounts/yr  6.6 +  0.0
+FundingPips 10K          16-23 + AIFO 2-St  5,909 | day  53 | cash  145 /   519 | year 1  3,962 | red  0.8% | fees 1,209 | no trade  32% | payouts/yr  9.9 | accounts/yr  7.2 +  5.3 | +11.3% ['year 1']
+FundingPips 10K          24-26 + AIFO 2-St  6,619 | day  50 | cash  145 /   434 | year 1  4,649 | red  0.5% | fees 1,013 | no trade  37% | payouts/yr 11.3 | accounts/yr  6.0 +  4.3 | +14.2% not worse
+PICK|FundingPips 10K|none

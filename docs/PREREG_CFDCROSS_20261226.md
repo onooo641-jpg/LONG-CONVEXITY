@@ -13,3 +13,6 @@ Known limit: before the first payout nothing changes, so first payout day and ty
 
 **Part B. AIFO paid in crypto.** aifo.com/faq/how-do-aifo-payouts-work: requests take 1-3 business days; bank transfers need another 2-3; the payout method must match how the account was bought. So buying with crypto removes the bank step.
 Arrival, slow case: 4 working days (3 + 1 spare day) instead of 6; quick case stays 2. Everything else equal. Information, no selection: first payout day, profit, own cash; seeds 1031-1036. Costs network and exchange fees (not on AIFO's page), so profit is also shown with $10 + 2% per payout.
+
+## Result (26 Dec 2026)
+Stage 1: every main picks the FundingPips spare; FundingPips + AIFO none (first year). Stage 2: **PASS** Finotive, Blueberry Prime and Flex, WSFunded, BrightFunded, FTMO, AIFO, CMC, Audacity; **FAIL** FXIFY (slow 2016-23, typical own cash 94 to 99). Part B: AIFO first money day 72 to 70 and 63 to 59, profit +0.2 / +0.4%.

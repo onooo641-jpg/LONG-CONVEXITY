@@ -1,0 +1,170 @@
+Finotive 1-Phase 10K   slow  16-23 alone   3,948 | day  45 | cash  330 /  1210 | year 1  3,412 | red  6.0% | fees 1,733 | no trade  33% | payouts/yr 10.4 | accounts/yr 15.8 +  0.0
+Finotive 1-Phase 10K   slow  16-23 spare   5,451 | day  45 | cash  330 /  1201 | year 1  3,925 | red  4.3% | fees 1,791 | no trade  21% | payouts/yr 11.8 | accounts/yr 10.8 +  6.2 | +38.1% not worse
+Finotive 1-Phase 10K   slow  16-23 edge full  4,383 ->  6,129
+Finotive 1-Phase 10K   slow  16-23 edge bad   3,824 ->  5,253
+Finotive 1-Phase 10K   slow  24-26 alone   4,519 | day  44 | cash  247 /   911 | year 1  4,113 | red  2.3% | fees 1,428 | no trade  38% | payouts/yr 11.6 | accounts/yr 13.0 +  0.0
+Finotive 1-Phase 10K   slow  24-26 spare   6,169 | day  44 | cash  220 /   901 | year 1  4,683 | red  1.6% | fees 1,577 | no trade  25% | payouts/yr 13.2 | accounts/yr  9.6 +  5.3 | +36.5% not worse
+Finotive 1-Phase 10K   slow  24-26 edge full  5,367 ->  7,444
+Finotive 1-Phase 10K   slow  24-26 edge bad   4,183 ->  5,800
+Finotive 1-Phase 10K   quick 16-23 alone   4,050 | day  37 | cash  330 /  1210 | year 1  3,615 | red  5.8% | fees 1,781 | no trade  31% | payouts/yr 10.7 | accounts/yr 16.2 +  0.0
+Finotive 1-Phase 10K   quick 16-23 spare   5,627 | day  37 | cash  330 /  1198 | year 1  4,109 | red  4.0% | fees 1,838 | no trade  19% | payouts/yr 12.1 | accounts/yr 10.8 +  6.7 | +39.0% not worse
+Finotive 1-Phase 10K   quick 16-23 edge full  4,508 ->  6,351
+Finotive 1-Phase 10K   quick 16-23 edge bad   3,936 ->  5,439
+Finotive 1-Phase 10K   quick 24-26 alone   4,571 | day  38 | cash  330 /   950 | year 1  4,264 | red  2.7% | fees 1,454 | no trade  37% | payouts/yr 11.7 | accounts/yr 13.2 +  0.0
+Finotive 1-Phase 10K   quick 24-26 spare   6,318 | day  38 | cash  261 /   927 | year 1  4,975 | red  1.9% | fees 1,620 | no trade  23% | payouts/yr 13.4 | accounts/yr  9.5 +  5.9 | +38.2% not worse
+Finotive 1-Phase 10K   quick 24-26 edge full  5,450 ->  7,641
+Finotive 1-Phase 10K   quick 24-26 edge bad   4,224 ->  5,890
+RESULT Finotive 1-Phase 10K + FundingPips 10K: PASS
+Blueberry Prime 10K    slow  16-23 alone   3,589 | day  87 | cash  336 /  1232 | year 1  2,632 | red 10.2% | fees   903 | no trade  39% | payouts/yr  5.3 | accounts/yr  6.5 +  0.0
+Blueberry Prime 10K    slow  16-23 spare   4,404 | day  87 | cash  336 /  1180 | year 1  2,934 | red  9.2% | fees 1,149 | no trade  26% | payouts/yr  7.5 | accounts/yr  6.0 +  3.8 | +22.7% not worse
+Blueberry Prime 10K    slow  16-23 edge full  4,092 ->  5,008
+Blueberry Prime 10K    slow  16-23 edge bad   3,472 ->  4,256
+Blueberry Prime 10K    slow  24-26 alone   3,563 | day  92 | cash  336 /   926 | year 1  2,768 | red  5.8% | fees   631 | no trade  43% | payouts/yr  6.3 | accounts/yr  4.5 +  0.0
+Blueberry Prime 10K    slow  24-26 spare   4,434 | day  92 | cash  336 /   926 | year 1  3,098 | red  5.5% | fees   873 | no trade  31% | payouts/yr  8.6 | accounts/yr  4.4 +  3.0 | +24.5% not worse
+Blueberry Prime 10K    slow  24-26 edge full  4,407 ->  5,416
+Blueberry Prime 10K    slow  24-26 edge bad   3,485 ->  4,303
+Blueberry Prime 10K    quick 16-23 alone   3,713 | day  70 | cash  336 /  1161 | year 1  2,860 | red  8.5% | fees   935 | no trade  37% | payouts/yr  5.5 | accounts/yr  6.8 +  0.0
+Blueberry Prime 10K    quick 16-23 spare   4,598 | day  70 | cash  336 /  1161 | year 1  3,260 | red  7.9% | fees 1,195 | no trade  24% | payouts/yr  7.8 | accounts/yr  6.1 +  4.0 | +23.8% not worse
+Blueberry Prime 10K    quick 16-23 edge full  4,257 ->  5,230
+Blueberry Prime 10K    quick 16-23 edge bad   3,614 ->  4,439
+Blueberry Prime 10K    quick 24-26 alone   3,614 | day  72 | cash  336 /  1008 | year 1  3,049 | red  5.2% | fees   661 | no trade  41% | payouts/yr  6.4 | accounts/yr  4.8 +  0.0
+Blueberry Prime 10K    quick 24-26 spare   4,525 | day  72 | cash  336 /   994 | year 1  3,320 | red  4.5% | fees   903 | no trade  30% | payouts/yr  8.8 | accounts/yr  4.6 +  3.2 | +25.2% not worse
+Blueberry Prime 10K    quick 24-26 edge full  4,461 ->  5,518
+Blueberry Prime 10K    quick 24-26 edge bad   3,522 ->  4,357
+RESULT Blueberry Prime 10K + FundingPips 10K: PASS
+Blueberry Flex 10K     slow  16-23 alone     903 | day 191 | cash  465 /  1276 | year 1    307 | red 41.4% | fees   586 | no trade  30% | payouts/yr  4.3 | accounts/yr  2.9 +  0.0
+Blueberry Flex 10K     slow  16-23 spare   2,278 | day 191 | cash  465 /  1266 | year 1    376 | red 40.9% | fees   791 | no trade  20% | payouts/yr  6.7 | accounts/yr  2.8 +  2.6 | +152.3% not worse
+Blueberry Flex 10K     slow  16-23 edge full  1,199 ->  2,879
+Blueberry Flex 10K     slow  16-23 edge bad     872 ->  2,177
+Blueberry Flex 10K     slow  24-26 alone   1,458 | day 161 | cash  310 /   930 | year 1    888 | red 26.7% | fees   487 | no trade  33% | payouts/yr  6.1 | accounts/yr  2.4 +  0.0
+Blueberry Flex 10K     slow  24-26 spare   3,271 | day 161 | cash  310 /   930 | year 1  1,222 | red 26.2% | fees   734 | no trade  20% | payouts/yr  9.3 | accounts/yr  2.3 +  2.9 | +124.4% not worse
+Blueberry Flex 10K     slow  24-26 edge full  2,042 ->  4,380
+Blueberry Flex 10K     slow  24-26 edge bad   1,383 ->  3,060
+Blueberry Flex 10K     quick 16-23 alone     920 | day 170 | cash  465 /  1303 | year 1    384 | red 38.5% | fees   593 | no trade  30% | payouts/yr  4.4 | accounts/yr  3.0 +  0.0
+Blueberry Flex 10K     quick 16-23 spare   2,462 | day 170 | cash  465 /  1303 | year 1    492 | red 38.2% | fees   813 | no trade  19% | payouts/yr  7.0 | accounts/yr  2.8 +  2.8 | +167.8% not worse
+Blueberry Flex 10K     quick 16-23 edge full  1,223 ->  3,091
+Blueberry Flex 10K     quick 16-23 edge bad     893 ->  2,349
+Blueberry Flex 10K     quick 24-26 alone   1,487 | day 142 | cash  310 /   930 | year 1    985 | red 23.8% | fees   490 | no trade  32% | payouts/yr  6.2 | accounts/yr  2.4 +  0.0
+Blueberry Flex 10K     quick 24-26 spare   3,406 | day 142 | cash  310 /   930 | year 1  1,438 | red 23.5% | fees   758 | no trade  19% | payouts/yr  9.6 | accounts/yr  2.3 +  3.1 | +129.1% not worse
+Blueberry Flex 10K     quick 24-26 edge full  2,091 ->  4,555
+Blueberry Flex 10K     quick 24-26 edge bad   1,407 ->  3,202
+RESULT Blueberry Flex 10K + FundingPips 10K: PASS
+WSFunded Ultra 10K     slow  16-23 alone   2,614 | day  92 | cash  237 /   895 | year 1  2,014 | red 11.8% | fees   570 | no trade  38% | payouts/yr  6.2 | accounts/yr  7.2 +  0.0
+WSFunded Ultra 10K     slow  16-23 spare   4,132 | day  92 | cash  237 /   888 | year 1  2,625 | red 11.5% | fees   945 | no trade  22% | payouts/yr  9.0 | accounts/yr  6.4 +  4.6 | +58.0% not worse
+WSFunded Ultra 10K     slow  16-23 edge full  2,960 ->  4,716
+WSFunded Ultra 10K     slow  16-23 edge bad   2,573 ->  4,008
+WSFunded Ultra 10K     slow  24-26 alone   2,751 | day  93 | cash  171 /   632 | year 1  2,392 | red  7.0% | fees   417 | no trade  42% | payouts/yr  7.1 | accounts/yr  5.3 +  0.0
+WSFunded Ultra 10K     slow  24-26 spare   4,376 | day  93 | cash  158 /   632 | year 1  3,067 | red  6.7% | fees   790 | no trade  25% | payouts/yr 10.2 | accounts/yr  5.2 +  4.0 | +59.1% not worse
+WSFunded Ultra 10K     slow  24-26 edge full  3,418 ->  5,428
+WSFunded Ultra 10K     slow  24-26 edge bad   2,709 ->  4,196
+WSFunded Ultra 10K     quick 16-23 alone   2,807 | day  86 | cash  237 /   948 | year 1  2,279 | red 10.9% | fees   612 | no trade  33% | payouts/yr  6.6 | accounts/yr  7.7 +  0.0
+WSFunded Ultra 10K     quick 16-23 spare   4,351 | day  86 | cash  237 /   948 | year 1  2,974 | red 10.7% | fees   994 | no trade  18% | payouts/yr  9.4 | accounts/yr  6.7 +  4.9 | +55.0% not worse
+WSFunded Ultra 10K     quick 16-23 edge full  3,175 ->  4,959
+WSFunded Ultra 10K     quick 16-23 edge bad   2,766 ->  4,235
+WSFunded Ultra 10K     quick 24-26 alone   2,799 | day  88 | cash  237 /   711 | year 1  2,447 | red  6.7% | fees   443 | no trade  38% | payouts/yr  7.5 | accounts/yr  5.6 +  0.0
+WSFunded Ultra 10K     quick 24-26 spare   4,462 | day  88 | cash  237 /   711 | year 1  3,261 | red  6.1% | fees   819 | no trade  22% | payouts/yr 10.4 | accounts/yr  5.4 +  4.1 | +59.4% not worse
+WSFunded Ultra 10K     quick 24-26 edge full  3,489 ->  5,564
+WSFunded Ultra 10K     quick 24-26 edge bad   2,699 ->  4,227
+RESULT WSFunded Ultra 10K + FundingPips 10K: PASS
+BrightFunded 10K       slow  16-23 alone   1,979 | day  98 | cash  472 /  1739 | year 1  1,388 | red 23.1% | fees   963 | no trade  29% | payouts/yr  5.2 | accounts/yr 10.0 +  0.0
+BrightFunded 10K       slow  16-23 spare   3,554 | day  98 | cash  384 /  1717 | year 1  1,989 | red 20.0% | fees 1,246 | no trade  17% | payouts/yr  8.0 | accounts/yr  8.6 +  4.5 | +79.6% not worse
+BrightFunded 10K       slow  16-23 edge full  2,296 ->  4,112
+BrightFunded 10K       slow  16-23 edge bad   1,861 ->  3,372
+BrightFunded 10K       slow  24-26 alone   2,012 | day  98 | cash  384 /  1337 | year 1  1,585 | red 17.7% | fees   767 | no trade  32% | payouts/yr  6.1 | accounts/yr  8.0 +  0.0
+BrightFunded 10K       slow  24-26 spare   3,896 | day  98 | cash  325 /  1322 | year 1  2,309 | red 16.0% | fees 1,078 | no trade  20% | payouts/yr  9.3 | accounts/yr  7.5 +  3.8 | +93.6% not worse
+BrightFunded 10K       slow  24-26 edge full  2,631 ->  4,937
+BrightFunded 10K       slow  24-26 edge bad   1,947 ->  3,688
+BrightFunded 10K       quick 16-23 alone   2,089 | day  86 | cash  419 /  1728 | year 1  1,538 | red 21.9% | fees 1,038 | no trade  24% | payouts/yr  5.6 | accounts/yr 10.8 +  0.0
+BrightFunded 10K       quick 16-23 spare   3,790 | day  86 | cash  384 /  1706 | year 1  2,215 | red 19.0% | fees 1,314 | no trade  13% | payouts/yr  8.4 | accounts/yr  8.9 +  4.9 | +81.5% not worse
+BrightFunded 10K       quick 16-23 edge full  2,468 ->  4,394
+BrightFunded 10K       quick 16-23 edge bad   2,004 ->  3,612
+BrightFunded 10K       quick 24-26 alone   2,191 | day  91 | cash  384 /  1248 | year 1  1,807 | red 16.0% | fees   807 | no trade  28% | payouts/yr  6.5 | accounts/yr  8.4 +  0.0
+BrightFunded 10K       quick 24-26 spare   4,078 | day  91 | cash  384 /  1248 | year 1  2,534 | red 14.4% | fees 1,137 | no trade  16% | payouts/yr  9.7 | accounts/yr  7.7 +  4.2 | +86.2% not worse
+BrightFunded 10K       quick 24-26 edge full  2,839 ->  5,180
+BrightFunded 10K       quick 24-26 edge bad   1,996 ->  3,782
+RESULT BrightFunded 10K + FundingPips 10K: PASS
+FXIFY Pay Later 200K 10K slow  16-23 alone   1,601 | day 133 | cash   94 /   420 | year 1    970 | red 20.2% | fees   306 | no trade  45% | payouts/yr  2.0 | accounts/yr  9.1 +  0.0
+FXIFY Pay Later 200K 10K slow  16-23 spare   3,014 | day 133 | cash   99 /   420 | year 1  1,178 | red 20.2% | fees   621 | no trade  33% | payouts/yr  5.1 | accounts/yr  7.5 +  4.0 | +88.3% ['own cash']
+FXIFY Pay Later 200K 10K slow  16-23 edge full  1,848 ->  3,478
+FXIFY Pay Later 200K 10K slow  16-23 edge bad   1,567 ->  2,883
+FXIFY Pay Later 200K 10K slow  24-26 alone   1,857 | day 119 | cash   89 /   257 | year 1  1,337 | red 10.2% | fees   278 | no trade  49% | payouts/yr  2.4 | accounts/yr  8.0 +  0.0
+FXIFY Pay Later 200K 10K slow  24-26 spare   3,688 | day 119 | cash   89 /   257 | year 1  1,785 | red 10.2% | fees   582 | no trade  36% | payouts/yr  6.3 | accounts/yr  6.5 +  3.9 | +98.6% not worse
+FXIFY Pay Later 200K 10K slow  24-26 edge full  2,356 ->  4,530
+FXIFY Pay Later 200K 10K slow  24-26 edge bad   1,835 ->  3,533
+FXIFY Pay Later 200K 10K quick 16-23 alone   1,730 | day 122 | cash   94 /   404 | year 1  1,114 | red 18.3% | fees   317 | no trade  43% | payouts/yr  2.1 | accounts/yr  9.4 +  0.0
+FXIFY Pay Later 200K 10K quick 16-23 spare   3,220 | day 122 | cash   94 /   403 | year 1  1,425 | red 18.3% | fees   648 | no trade  30% | payouts/yr  5.3 | accounts/yr  7.7 +  4.3 | +86.1% not worse
+FXIFY Pay Later 200K 10K quick 16-23 edge full  1,978 ->  3,666
+FXIFY Pay Later 200K 10K quick 16-23 edge bad   1,693 ->  3,048
+FXIFY Pay Later 200K 10K quick 24-26 alone   1,981 | day 113 | cash   89 /   257 | year 1  1,461 | red  9.3% | fees   283 | no trade  47% | payouts/yr  2.5 | accounts/yr  8.1 +  0.0
+FXIFY Pay Later 200K 10K quick 24-26 spare   3,770 | day 113 | cash   89 /   257 | year 1  1,930 | red  9.4% | fees   607 | no trade  34% | payouts/yr  6.5 | accounts/yr  6.5 +  4.2 | +90.3% not worse
+FXIFY Pay Later 200K 10K quick 24-26 edge full  2,506 ->  4,701
+FXIFY Pay Later 200K 10K quick 24-26 edge bad   1,950 ->  3,606
+RESULT FXIFY Pay Later 200K 10K + FundingPips 10K: FAIL: slow 16-23 own cash
+FTMO Swing 10K         slow  16-23 alone   2,119 | day 113 | cash  196 /   784 | year 1  1,420 | red 16.1% | fees   457 | no trade  37% | payouts/yr  7.4 | accounts/yr  4.7 +  0.0
+FTMO Swing 10K         slow  16-23 spare   3,450 | day 113 | cash  196 /   784 | year 1  1,839 | red 15.7% | fees   782 | no trade  25% | payouts/yr  9.4 | accounts/yr  4.1 +  4.1 | +62.8% not worse
+FTMO Swing 10K         slow  16-23 edge full  2,474 ->  4,003
+FTMO Swing 10K         slow  16-23 edge bad   2,067 ->  3,333
+FTMO Swing 10K         slow  24-26 alone   2,545 | day 116 | cash  196 /   588 | year 1  1,867 | red  9.2% | fees   320 | no trade  43% | payouts/yr  8.3 | accounts/yr  3.3 +  0.0
+FTMO Swing 10K         slow  24-26 spare   3,973 | day 116 | cash  196 /   588 | year 1  2,540 | red  9.2% | fees   649 | no trade  28% | payouts/yr 10.7 | accounts/yr  3.2 +  3.6 | +56.1% not worse
+FTMO Swing 10K         slow  24-26 edge full  3,230 ->  4,971
+FTMO Swing 10K         slow  24-26 edge bad   2,485 ->  3,819
+FTMO Swing 10K         quick 16-23 alone   2,176 | day 109 | cash  196 /   820 | year 1  1,502 | red 15.8% | fees   480 | no trade  35% | payouts/yr  7.6 | accounts/yr  4.9 +  0.0
+FTMO Swing 10K         quick 16-23 spare   3,641 | day 109 | cash  196 /   816 | year 1  2,025 | red 15.5% | fees   817 | no trade  23% | payouts/yr  9.7 | accounts/yr  4.2 +  4.3 | +67.3% not worse
+FTMO Swing 10K         quick 16-23 edge full  2,557 ->  4,201
+FTMO Swing 10K         quick 16-23 edge bad   2,103 ->  3,508
+FTMO Swing 10K         quick 24-26 alone   2,609 | day 109 | cash  196 /   588 | year 1  1,976 | red  8.1% | fees   333 | no trade  40% | payouts/yr  8.7 | accounts/yr  3.4 +  0.0
+FTMO Swing 10K         quick 24-26 spare   4,126 | day 109 | cash  196 /   588 | year 1  2,756 | red  8.1% | fees   675 | no trade  26% | payouts/yr 11.0 | accounts/yr  3.2 +  3.8 | +58.2% not worse
+FTMO Swing 10K         quick 24-26 edge full  3,342 ->  5,184
+FTMO Swing 10K         quick 24-26 edge bad   2,559 ->  3,946
+RESULT FTMO Swing 10K + FundingPips 10K: PASS
+AIFO 2-Step 10K        slow  16-23 alone   4,577 | day  70 | cash  158 /   761 | year 1  3,208 | red  6.9% | fees   970 | no trade  49% | payouts/yr  6.8 | accounts/yr  9.9 +  0.0
+AIFO 2-Step 10K        slow  16-23 spare   5,650 | day  70 | cash  158 /   749 | year 1  3,768 | red  6.8% | fees 1,212 | no trade  32% | payouts/yr  9.5 | accounts/yr  6.5 +  6.1 | +23.4% not worse
+AIFO 2-Step 10K        slow  16-23 edge full  5,052 ->  6,356
+AIFO 2-Step 10K        slow  16-23 edge bad   4,493 ->  5,540
+AIFO 2-Step 10K        slow  24-26 alone   5,190 | day  65 | cash  158 /   474 | year 1  4,171 | red  2.1% | fees   795 | no trade  53% | payouts/yr  8.1 | accounts/yr  8.0 +  0.0
+AIFO 2-Step 10K        slow  24-26 spare   6,469 | day  65 | cash  158 /   474 | year 1  4,496 | red  1.9% | fees 1,020 | no trade  37% | payouts/yr 11.2 | accounts/yr  5.1 +  5.3 | +24.6% not worse
+AIFO 2-Step 10K        slow  24-26 edge full  6,102 ->  7,656
+AIFO 2-Step 10K        slow  24-26 edge bad   5,147 ->  6,329
+AIFO 2-Step 10K        quick 16-23 alone   4,904 | day  65 | cash  237 /   790 | year 1  3,669 | red  7.4% | fees 1,071 | no trade  44% | payouts/yr  7.2 | accounts/yr 10.9 +  0.0
+AIFO 2-Step 10K        quick 16-23 spare   5,873 | day  65 | cash  237 /   790 | year 1  4,067 | red  7.1% | fees 1,250 | no trade  30% | payouts/yr  9.8 | accounts/yr  6.5 +  6.5 | +19.8% not worse
+AIFO 2-Step 10K        quick 16-23 edge full  5,454 ->  6,636
+AIFO 2-Step 10K        quick 16-23 edge bad   4,816 ->  5,789
+AIFO 2-Step 10K        quick 24-26 alone   5,666 | day  59 | cash  158 /   474 | year 1  4,747 | red  1.8% | fees   895 | no trade  49% | payouts/yr  8.4 | accounts/yr  9.0 +  0.0
+AIFO 2-Step 10K        quick 24-26 spare   6,753 | day  59 | cash  158 /   474 | year 1  5,140 | red  1.8% | fees 1,073 | no trade  34% | payouts/yr 11.3 | accounts/yr  5.1 +  5.9 | +19.2% not worse
+AIFO 2-Step 10K        quick 24-26 edge full  6,723 ->  8,154
+AIFO 2-Step 10K        quick 24-26 edge bad   5,567 ->  6,593
+RESULT AIFO 2-Step 10K + FundingPips 10K: PASS
+CMC Direct 10K         slow  16-23 alone   2,522 | day  39 | cash  596 /  2372 | year 1  2,166 | red 16.5% | fees 2,594 | no trade  50% | payouts/yr 14.6 | accounts/yr 17.4 +  0.0
+CMC Direct 10K         slow  16-23 spare   4,611 | day  39 | cash  447 /  2167 | year 1  2,892 | red  9.4% | fees 2,072 | no trade  35% | payouts/yr 13.6 | accounts/yr  9.6 +  6.5 | +82.8% not worse
+CMC Direct 10K         slow  16-23 edge full  2,894 ->  5,215
+CMC Direct 10K         slow  16-23 edge bad   2,490 ->  4,447
+CMC Direct 10K         slow  24-26 alone   2,932 | day  39 | cash  447 /  1640 | year 1  2,609 | red 10.1% | fees 2,023 | no trade  54% | payouts/yr 15.8 | accounts/yr 13.6 +  0.0
+CMC Direct 10K         slow  24-26 spare   5,113 | day  39 | cash  447 /  1639 | year 1  3,523 | red  6.9% | fees 1,721 | no trade  39% | payouts/yr 14.7 | accounts/yr  7.8 +  5.6 | +74.4% not worse
+CMC Direct 10K         slow  24-26 edge full  3,591 ->  6,314
+CMC Direct 10K         slow  24-26 edge bad   2,870 ->  4,992
+CMC Direct 10K         quick 16-23 alone   2,533 | day  37 | cash  596 /  2372 | year 1  2,203 | red 16.2% | fees 2,594 | no trade  50% | payouts/yr 14.6 | accounts/yr 17.4 +  0.0
+CMC Direct 10K         quick 16-23 spare   4,883 | day  37 | cash  447 /  2167 | year 1  3,286 | red  9.3% | fees 2,042 | no trade  34% | payouts/yr 13.6 | accounts/yr  9.0 +  7.1 | +92.8% not worse
+CMC Direct 10K         quick 16-23 edge full  2,906 ->  5,525
+CMC Direct 10K         quick 16-23 edge bad   2,501 ->  4,714
+CMC Direct 10K         quick 24-26 alone   2,942 | day  37 | cash  447 /  1640 | year 1  2,655 | red 10.0% | fees 2,023 | no trade  54% | payouts/yr 15.9 | accounts/yr 13.6 +  0.0
+CMC Direct 10K         quick 24-26 spare   5,355 | day  37 | cash  447 /  1639 | year 1  3,696 | red  6.8% | fees 1,686 | no trade  37% | payouts/yr 14.7 | accounts/yr  7.2 +  6.1 | +82.0% not worse
+CMC Direct 10K         quick 24-26 edge full  3,603 ->  6,631
+CMC Direct 10K         quick 24-26 edge bad   2,881 ->  5,210
+RESULT CMC Direct 10K + FundingPips 10K: PASS
+Audacity Ability One 10K slow  16-23 alone   4,157 | day 133 | cash  395 /  1546 | year 1  2,617 | red 15.7% | fees 1,194 | no trade  41% | payouts/yr  1.9 | accounts/yr 15.1 +  0.0
+Audacity Ability One 10K slow  16-23 spare   5,328 | day 133 | cash  316 /  1422 | year 1  2,922 | red 11.6% | fees 1,401 | no trade  26% | payouts/yr  6.2 | accounts/yr 11.2 +  5.4 | +28.2% not worse
+Audacity Ability One 10K slow  16-23 edge full  4,814 ->  6,127
+Audacity Ability One 10K slow  16-23 edge bad   3,749 ->  4,933
+Audacity Ability One 10K slow  24-26 alone   4,896 | day 120 | cash  237 /   948 | year 1  3,567 | red  6.7% | fees 1,041 | no trade  44% | payouts/yr  2.1 | accounts/yr 13.2 +  0.0
+Audacity Ability One 10K slow  24-26 spare   6,282 | day 120 | cash  237 /   948 | year 1  4,177 | red  5.2% | fees 1,281 | no trade  29% | payouts/yr  7.4 | accounts/yr 10.2 +  4.9 | +28.3% not worse
+Audacity Ability One 10K slow  24-26 edge full  6,187 ->  7,746
+Audacity Ability One 10K slow  24-26 edge bad   4,198 ->  5,650
+Audacity Ability One 10K quick 16-23 alone   4,718 | day 128 | cash  395 /  1501 | year 1  3,007 | red 15.0% | fees 1,181 | no trade  40% | payouts/yr  2.1 | accounts/yr 15.0 +  0.0
+Audacity Ability One 10K quick 16-23 spare   5,649 | day 128 | cash  316 /  1422 | year 1  3,588 | red 10.8% | fees 1,428 | no trade  24% | payouts/yr  6.5 | accounts/yr 10.9 +  5.8 | +19.7% not worse
+Audacity Ability One 10K quick 16-23 edge full  5,532 ->  6,499
+Audacity Ability One 10K quick 16-23 edge bad   4,212 ->  5,223
+Audacity Ability One 10K quick 24-26 alone   5,050 | day 115 | cash  257 /  1027 | year 1  3,693 | red  7.2% | fees 1,097 | no trade  41% | payouts/yr  2.2 | accounts/yr 13.9 +  0.0
+Audacity Ability One 10K quick 24-26 spare   6,472 | day 115 | cash  237 /   948 | year 1  4,458 | red  5.1% | fees 1,309 | no trade  26% | payouts/yr  7.7 | accounts/yr  9.9 +  5.4 | +28.1% not worse
+Audacity Ability One 10K quick 24-26 edge full  6,396 ->  8,007
+Audacity Ability One 10K quick 24-26 edge bad   4,282 ->  5,849
+RESULT Audacity Ability One 10K + FundingPips 10K: PASS

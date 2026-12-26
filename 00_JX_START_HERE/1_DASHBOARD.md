@@ -38,21 +38,27 @@ Your funded account makes no trade on about half of all evenings: a payout is be
 - **The catch:** you hold two accounts and buy about five more a year (13 / 12 instead of 8 / 7). FundingPips bans "churning and burning accounts" without giving a number, so this comes a bit closer to that line.
 - **Not in the bot yet.** The two bots must tell each other who trades. It is your choice, and there is time until the first payout.
 
-**The same spare at your other $10K accounts (nine settings each, second try):**
+**Your other $10K accounts: add a $77 FundingPips spare (26 Dec).** Same idea, but the spare is at FundingPips instead of the same firm. Still one trade an evening, and the spare is paid from payouts. Figures are 2016-23 / 2024-26:
 
-| $10K account | Profit with the spare | Why not |
-|---|---|---|
-| **FundingPips** | **+19% to +29%** | **Passed, and the rules allow it** |
-| WSFunded | +11% to +16% | Passed the numbers, but WSFunded bans accounts that "coordinate their trading activity" once one is funded. Don't use it unless they say it's fine |
-| Finotive | +15% to +16% | Missed in one of four checks: typical own cash $277 to $285 |
-| Audacity | +18% / +25% | First year about 3% lower in 2016-23, slightly more losing first years |
-| FXIFY | +15% / +22% | About 1 more losing first year in 100 |
-| Blueberry Prime | +9% / +8% | First year 9% lower in 2024-26 |
-| FTMO | +8% / +8% | First year 4% lower in 2024-26, and FTMO warns against rolling accounts |
-| BrightFunded | +6% / +6% | First year 6% to 10% lower, a bit more own cash |
-| CMC | 0% / +10% | Nothing gained in 2016-23 |
-| Blueberry Flex | -5% / -3% | Earns less |
-| AIFO | not tested | One account only |
+| Main $10K account | Profit alone | Profit with the spare | First payout, day (same) | Typical own cash before | After | First year with the spare | Result |
+|---|---|---|---|---|---|---|---|
+| AIFO 2-Step | $4,577 / $5,190 | **$5,650 / $6,469** | 70 / 65 | $158 / $158 | $158 / $158 | $3,768 / $4,496 | Passed |
+| Finotive 1-Phase | $3,948 / $4,519 | **$5,451 / $6,169** | 45 / 44 | $330 / $247 | $330 / $220 | $3,925 / $4,683 | Passed |
+| Audacity Ability One | $4,157 / $4,896 | **$5,328 / $6,282** | 133 / 120 | $395 / $237 | $316 / $237 | $2,922 / $4,177 | Passed |
+| CMC Direct | $2,522 / $2,932 | **$4,611 / $5,113** | 39 / 39 | $596 / $447 | $447 / $447 | $2,892 / $3,523 | Passed |
+| Blueberry Prime | $3,589 / $3,563 | **$4,404 / $4,434** | 87 / 92 | $336 / $336 | $336 / $336 | $2,934 / $3,098 | Passed |
+| WSFunded Ultra | $2,614 / $2,751 | **$4,132 / $4,376** | 92 / 93 | $237 / $171 | $237 / $158 | $2,625 / $3,067 | Passed |
+| BrightFunded | $1,979 / $2,012 | **$3,554 / $3,896** | 98 / 98 | $472 / $384 | $384 / $325 | $1,989 / $2,309 | Passed |
+| FTMO Swing | $2,119 / $2,545 | **$3,450 / $3,973** | 113 / 116 | $196 / $196 | $196 / $196 | $1,839 / $2,540 | Passed |
+| FXIFY Pay Later | $1,601 / $1,857 | **$3,014 / $3,688** | 133 / 119 | $94 / $89 | $99 / $89 | $1,178 / $1,785 | Just missed: own cash up $5 |
+| Blueberry Flex | $903 / $1,458 | **$2,278 / $3,271** | 191 / 161 | $465 / $310 | $465 / $310 | $376 / $1,222 | Passed |
+
+- **Nothing got worse at the nine that passed** (first payout day, slow cases, own cash, first year, losing first years), with slow and quick payouts and a weaker or stronger edge.
+- **Part of the gain is simply that FundingPips is the strongest account.** FundingPips with a FundingPips spare still earns the most: $6,860 / $7,060.
+- **AIFO works too,** because it is only one account at AIFO. Its commission is still to be checked.
+- **FundingPips with an AIFO spare:** +11% / +14%, but the first year is 5% lower in 2016-23, so it failed.
+- **A spare at the same firm** works only at FundingPips. WSFunded passed the numbers (+11% to +16%), but bans accounts that "coordinate their trading activity".
+- **AIFO, buy with crypto:** bank payouts need 2 to 3 more business days, and AIFO pays back the way you bought. Crypto brings the first payout 2 to 4 days sooner with the same profit, minus network and exchange costs.
 
 ### Before that: three waiting days cut out, for free
 On the same random histories: **+3% / +7% profit, 1 to 4 days faster, typical own cash $154 to $145.**

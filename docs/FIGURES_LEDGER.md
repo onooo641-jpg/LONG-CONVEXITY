@@ -1125,3 +1125,5 @@ Raw output for every command above is in `docs/jx_runs/`.
 | CFDRELAY FundingPips $10K + spare, slow | 6,863 / 7,058 vs 5,331 / 5,753; own cash 145, day 57 / 51 unchanged | `uv run python -u -m scripts.cfdrelay_20261226 s2 FundingPips` (x2 identical) | docs/jx_runs/cfdrelay_s2_20261226.txt |
 | CFDRELAY payouts a year, gaps, transfer costs | 8.1 / 9.1 to 11.3 / 12.5 | `[XFER=10,.02] ... cfdrelay_20261226 extra` | docs/jx_runs/cfdrelay_extra_20261226.txt |
 | CFDRELAY2 WSFunded $10K + spare (R 8) | 2,998 / 3,158 vs 2,580 / 2,747 slow; quick +12.8 / +10.6% | `uv run python -u -m scripts.cfdrelay_20261226 t2 WSFunded` (x2 identical) | docs/jx_runs/cfdrelay2_s2_20261226.txt |
+| CFDCROSS any $10K main + FundingPips spare | nine PASS, table on page 1 | `uv run python -u -m scripts.cfdcross_20261226 s2 "Finotive,Blueberry,WSFunded,BrightFunded,FTMO,AIFO,CMC,Audacity"` (x2 identical) | docs/jx_runs/cfdcross_s2_20261226.txt |
+| AIFO $10K paid in crypto | day 72 to 70 / 63 to 59 | `... cfdcross_20261226 b` | docs/jx_runs/cfdcross_check_b_20261226.txt |

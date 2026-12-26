@@ -1,0 +1,15 @@
+Finotive 1-Phase 10K       different histories without a spare: 0 of 60
+Blueberry Prime 10K        different histories without a spare: 0 of 60
+Blueberry Flex 10K         different histories without a spare: 0 of 60
+WSFunded Ultra 10K         different histories without a spare: 0 of 60
+BrightFunded 10K           different histories without a spare: 0 of 60
+FXIFY Pay Later 200K 10K   different histories without a spare: 0 of 60
+FTMO Swing 10K             different histories without a spare: 0 of 60
+AIFO 2-Step 10K            different histories without a spare: 0 of 60
+CMC Direct 10K             different histories without a spare: 0 of 60
+Audacity Ability One 10K   different histories without a spare: 0 of 60
+FundingPips 10K            different histories without a spare: 0 of 60
+AIFO paid by bank   16-23  4,477 | day  72 | cash  237 /   766 | year 1  2,944 | red  6.9% | fees   975 | no trade  49% | payouts/yr  6.7 | accounts/yr  9.9 +  0.0
+AIFO paid by crypto 16-23  4,487 | day  70 | cash  237 /   766 | year 1  2,979 | red  6.8% | fees   976 | no trade  49% | payouts/yr  6.7 | accounts/yr 10.0 +  0.0
+AIFO paid by bank   24-26  5,198 | day  63 | cash  158 /   474 | year 1  4,107 | red  2.4% | fees   793 | no trade  53% | payouts/yr  8.0 | accounts/yr  8.0 +  0.0
+AIFO paid by crypto 24-26  5,220 | day  59 | cash  158 /   474 | year 1  4,270 | red  2.3% | fees   794 | no trade  53% | payouts/yr  8.1 | accounts/yr  8.0 +  0.0

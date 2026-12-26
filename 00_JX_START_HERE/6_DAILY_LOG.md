@@ -33,6 +33,7 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 ---
 
 ## 26 December
+- **A FundingPips spare beside every other $10K account:** nine of ten pass, +19% to +168% profit, nothing worse. FXIFY missed by $5 of own cash. AIFO paid in crypto: first payout 2 to 4 days sooner.
 - **The spare at the other $10K accounts, second try:** nine settings each at nine firms. WSFunded passed the numbers (+11% to +16%), but its rules on coordinated accounts stand in the way. Finotive missed by $8 of own cash. The rest failed.
 - **New option found:** a spare FundingPips challenge, paid from payouts, that trades only when the main account sits out. +19% to +29% profit, about 3 more payouts a year, same own cash and first payout day. Tested at 10 firms; FundingPips passed.
 - **Transfer costs priced at all 11 $10K accounts:** $10 + 2% per payout lowers the yearly profit by about 2% to 4%. The order of the firms stays the same.
