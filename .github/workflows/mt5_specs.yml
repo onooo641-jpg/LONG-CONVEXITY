@@ -1,0 +1,86 @@
+# CFDSPECS (docs/PREREG_CFDSPECS_20261226.md): read contract sizes and spreads through the read-only MT5 logins that three
+# firms publish for exactly that. Summaries only are committed. Started by pushing .github/mt5_specs_request.txt.
+name: mt5 specs
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/mt5_specs_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: mt5-specs
+  cancel-in-progress: false
+jobs:
+  read:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - firm: audacity
+            url: https://download.mql5.com/cdn/web/audacity.global.limited/mt5/audacityglobal5setup.exe
+          - firm: wsfunded
+            url: https://download.mql5.com/cdn/web/wsfmarkets.ltd/mt5/wsfmarkets5setup.exe
+          - firm: blueberry
+            url: https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install MetaTrader5 pandas "numpy<2.3"
+      - name: Install MT5 and read
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          $out = "mt5_specs_${{ matrix.firm }}.txt"
+          "== ${{ matrix.firm }} run ${{ github.run_id }} $(Get-Date -Format o)" | Tee-Object -FilePath $out
+          $exe = "$env:RUNNER_TEMP\setup.exe"
+          Invoke-WebRequest -Uri "${{ matrix.url }}" -OutFile $exe -UseBasicParsing
+          $p = Start-Process $exe -ArgumentList "/auto" -PassThru
+          $term = $null
+          for ($i = 0; $i -lt 60; $i++) {
+            $term = Get-ChildItem "C:\Program Files\*\terminal64.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
+            if ($term) { break }; Start-Sleep -Seconds 5 }
+          Start-Sleep -Seconds 40
+          Get-Process terminal64 -ErrorAction SilentlyContinue | Stop-Process -Force
+          Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+          Start-Sleep -Seconds 5
+          "terminal: $($term.Directory.Name)" | Tee-Object -FilePath $out -Append
+          $env:PYTHONIOENCODING = "utf-8"
+          python scripts/mt5_specs_20261226.py ${{ matrix.firm }} "$($term.FullName)" 2>&1 | Tee-Object -FilePath $out -Append
+      - uses: actions/upload-artifact@v4
+        with:
+          name: specs-${{ matrix.firm }}
+          path: mt5_specs_*.txt
+          retention-days: 3
+  commit:
+    needs: read
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: got
+          merge-multiple: true
+      - run: |
+          python3 - <<'P'
+          import glob
+          o = []
+          for f in sorted(glob.glob("got/*.txt")):
+              b = open(f, "rb").read()
+              o.append(b.decode("utf-16" if b[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf8", "replace"))
+          open("docs/jx_runs/mt5_specs_20261226.txt", "w").write("\n".join(o))
+          P
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jx_runs/mt5_specs_20261226.txt
+          git commit -m "mt5 specs (run ${{ github.run_id }})" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*5)); done

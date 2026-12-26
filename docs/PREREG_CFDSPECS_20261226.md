@@ -1,0 +1,10 @@
+# CFDSPECS (26 Dec 2026): contract size, limits and real spread from the firms' own published test logins
+
+Jx: "Go verify what you need first for all the firms."
+- **Source:** read-only MT5 logins that Audacity (knowledge-center/general), WSFunded (home page) and Blueberry (help article 17059938) publish so that anyone can look at instruments and spreads. Read from those pages at run time; login and password are not stored or printed. Nothing is traded. If a server refuses the connection, that firm stays as it is.
+- **Read:** every Nasdaq symbol's contract size, volume step/min/max, stop distance, tick value, currency, account leverage and margin for one lot; commission if the test account's own history shows an index trade.
+- **Real spread:** ticks since 3 Nov 2026 (one clock regime). The 09:30 New York minute is found from the jump in tick volume, not assumed. Median, mean, 90% and worst spread at 09:36:00 and 09:36-09:41, and 10:00-15:55.
+- **The bot's trade on those ticks:** signal 09:30-09:36, entry on the first tick from 09:36:00 at the buy/sell price, stop .125 x median range of 20 days, target 8, out 15:55, both sides of the quote. Compared day by day with the paper log (10-23 Dec). Days are too few to say anything about the edge.
+- **Consequences, fixed now:** spread at 09:36 up to 4 points = as modelled or better; 4-6 = rerun that firm at the measured spread; over 6 = that firm is paused. Audacity: contract size 10 or more keeps it, 1 = out.
+- Prices are not saved in the repository, only summaries.
+Command: `.github/workflows/mt5_specs.yml` (`scripts/mt5_specs_20261226.py`)
