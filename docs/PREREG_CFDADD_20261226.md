@@ -20,3 +20,6 @@ Stage 0 charged slips in fixed points (1 + 1.74), which is 0.34 of a stop in 201
 
 ## Stage 0 result (`cfdadd_s0b_20261226.txt`)
 F: no arm above 0 in both halves at the 57% edge: out. C: +2 and +3 stops, both sizes, stop at the first entry go to stage 1.
+
+## Stage 1 result (`cfdadd_s1_20261226.txt`): FAIL at all eleven
+PICK none. Days sooner only at Audacity (+4 to +5) and Blueberry Flex, each with more own cash. FTMO and FXIFY: no change. Closed.

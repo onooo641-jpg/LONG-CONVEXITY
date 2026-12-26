@@ -1,0 +1,66 @@
+Finotive 1-Phase 10K     now                           3,908 | day  44 | cash  330 /  1100 | year 1  3,659 | red  5.5%
+Finotive 1-Phase 10K     C add 0.5 at +2, stop 0       3,868 | day  43 | cash  330 /  1201 | year 1  3,483 | red  5.2% | -1.0%, +1 days sooner ['bad-case cash', 'mean cash', 'year 1']
+Finotive 1-Phase 10K     C add 1 at +2, stop 0         3,675 | day  44 | cash  330 /  1478 | year 1  3,313 | red  7.2% | -6.0%, +0 days sooner ['bad-case cash', 'mean cash', 'year 1', 'red']
+Finotive 1-Phase 10K     C add 0.5 at +3, stop 0       3,820 | day  43 | cash  330 /  1212 | year 1  3,477 | red  6.2% | -2.3%, +1 days sooner ['bad-case cash', 'mean cash', 'year 1', 'red']
+Finotive 1-Phase 10K     C add 1 at +3, stop 0         3,632 | day  44 | cash  330 /  1616 | year 1  3,252 | red  7.0% | -7.1%, +0 days sooner ['bad-case cash', 'mean cash', 'year 1', 'red']
+PICK Finotive 1-Phase 10K: none
+Blueberry Prime 10K      now                           3,624 | day  92 | cash  336 /  1297 | year 1  2,993 | red  9.0%
+Blueberry Prime 10K      C add 0.5 at +2, stop 0       3,582 | day  92 | cash  361 /  1247 | year 1  2,977 | red  9.5% | -1.2%, +0 days sooner ['own cash', 'mean cash']
+Blueberry Prime 10K      C add 1 at +2, stop 0         3,522 | day  92 | cash  421 /  1344 | year 1  2,913 | red 10.2% | -2.8%, +0 days sooner ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+Blueberry Prime 10K      C add 0.5 at +3, stop 0       3,551 | day  91 | cash  353 /  1344 | year 1  2,939 | red 10.0% | -2.0%, +1 days sooner ['own cash', 'bad-case cash', 'mean cash', 'red']
+Blueberry Prime 10K      C add 1 at +3, stop 0         3,551 | day  91 | cash  353 /  1344 | year 1  2,939 | red 10.0% | -2.0%, +1 days sooner ['own cash', 'bad-case cash', 'mean cash', 'red']
+PICK Blueberry Prime 10K: none
+Blueberry Flex 10K       now                             784 | day 191 | cash  465 /  1550 | year 1    298 | red 41.8%
+Blueberry Flex 10K       C add 0.5 at +2, stop 0         817 | day 171 | cash  558 /  1688 | year 1    299 | red 39.5% | +4.2%, +20 days sooner ['own cash', 'bad-case cash', 'mean cash']
+Blueberry Flex 10K       C add 1 at +2, stop 0          -578 | day 186 | cash 2848 /  7905 | year 1 -1,006 | red 72.0% | -173.7%, +5 days sooner ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+Blueberry Flex 10K       C add 0.5 at +3, stop 0         160 | day 172 | cash 1550 /  4688 | year 1   -288 | red 57.2% | -79.5%, +19 days sooner ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+Blueberry Flex 10K       C add 1 at +3, stop 0           159 | day 149 | cash 1418 /  4715 | year 1   -223 | red 56.8% | -79.7%, +42 days sooner ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+PICK Blueberry Flex 10K: none
+WSFunded Ultra 10K       now                           2,594 | day  99 | cash  237 /   948 | year 1  2,113 | red 11.2%
+WSFunded Ultra 10K       C add 0.5 at +2, stop 0       2,570 | day 101 | cash  237 /  1027 | year 1  2,196 | red 11.8% | -0.9%, -2 days sooner ['days', 'bad-case cash']
+WSFunded Ultra 10K       C add 1 at +2, stop 0         2,544 | day 102 | cash  237 /  1027 | year 1  2,144 | red 12.8% | -2.0%, -3 days sooner ['days', 'bad-case cash', 'mean cash', 'red']
+WSFunded Ultra 10K       C add 0.5 at +3, stop 0       2,591 | day  99 | cash  237 /  1027 | year 1  2,207 | red 11.5% | -0.1%, +0 days sooner ['bad-case cash']
+WSFunded Ultra 10K       C add 1 at +3, stop 0         2,551 | day 100 | cash  237 /  1027 | year 1  2,129 | red 12.8% | -1.7%, -1 days sooner ['bad-case cash', 'mean cash', 'red']
+PICK WSFunded Ultra 10K: none
+BrightFunded 10K         now                           1,983 | day 102 | cash  480 /  1824 | year 1  1,340 | red 25.5%
+BrightFunded 10K         C add 0.5 at +2, stop 0       1,960 | day 105 | cash  480 /  1763 | year 1  1,382 | red 24.0% | -1.1%, -3 days sooner ['days']
+BrightFunded 10K         C add 1 at +2, stop 0         1,910 | day 107 | cash  480 /  1777 | year 1  1,318 | red 25.5% | -3.6%, -5 days sooner ['days', 'mean cash']
+BrightFunded 10K         C add 0.5 at +3, stop 0       1,967 | day 105 | cash  480 /  1740 | year 1  1,380 | red 24.5% | -0.8%, -3 days sooner ['days']
+BrightFunded 10K         C add 1 at +3, stop 0         1,879 | day 106 | cash  492 /  1810 | year 1  1,283 | red 25.5% | -5.3%, -4 days sooner ['days', 'own cash', 'mean cash', 'year 1']
+PICK BrightFunded 10K: none
+FXIFY Pay Later 200K 10K now                           1,623 | day 127 | cash   94 /   368 | year 1  1,057 | red 19.8%
+FXIFY Pay Later 200K 10K C add 0.5 at +2, stop 0       1,613 | day 128 | cash   94 /   367 | year 1  1,053 | red 18.8% | -0.6%, -1 days sooner not worse
+FXIFY Pay Later 200K 10K C add 1 at +2, stop 0         1,610 | day 128 | cash   94 /   367 | year 1  1,053 | red 19.0% | -0.8%, -1 days sooner not worse
+FXIFY Pay Later 200K 10K C add 0.5 at +3, stop 0       1,634 | day 128 | cash   94 /   363 | year 1  1,062 | red 19.0% | +0.7%, -1 days sooner not worse
+FXIFY Pay Later 200K 10K C add 1 at +3, stop 0         1,629 | day 128 | cash   94 /   371 | year 1  1,066 | red 18.5% | +0.4%, -1 days sooner not worse
+PICK FXIFY Pay Later 200K 10K: none
+FTMO Swing 10K           now                           2,129 | day 108 | cash  196 /   784 | year 1  1,588 | red 16.0%
+FTMO Swing 10K           C add 0.5 at +2, stop 0       2,136 | day 108 | cash  196 /   784 | year 1  1,588 | red 16.0% | +0.3%, +0 days sooner not worse
+FTMO Swing 10K           C add 1 at +2, stop 0         2,134 | day 108 | cash  196 /   784 | year 1  1,570 | red 16.0% | +0.2%, +0 days sooner not worse
+FTMO Swing 10K           C add 0.5 at +3, stop 0       2,127 | day 108 | cash  196 /   784 | year 1  1,566 | red 16.0% | -0.1%, +0 days sooner not worse
+FTMO Swing 10K           C add 1 at +3, stop 0         2,121 | day 108 | cash  196 /   784 | year 1  1,531 | red 16.2% | -0.4%, +0 days sooner ['year 1']
+PICK FTMO Swing 10K: none
+AIFO 2-Step 10K          now                           4,582 | day  72 | cash  237 /   790 | year 1  3,401 | red  7.2%
+AIFO 2-Step 10K          C add 0.5 at +2, stop 0       4,415 | day  71 | cash  237 /   854 | year 1  3,317 | red  9.5% | -3.7%, +1 days sooner ['slow case', 'bad-case cash', 'mean cash', 'year 1', 'red']
+AIFO 2-Step 10K          C add 1 at +2, stop 0         4,027 | day  77 | cash  316 /  1185 | year 1  2,924 | red 10.5% | -12.1%, -5 days sooner ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+AIFO 2-Step 10K          C add 0.5 at +3, stop 0       4,383 | day  74 | cash  237 /   790 | year 1  3,181 | red  8.8% | -4.4%, -2 days sooner ['days', 'slow case', 'mean cash', 'year 1', 'red']
+AIFO 2-Step 10K          C add 1 at +3, stop 0         3,952 | day  84 | cash  316 /  1027 | year 1  2,885 | red 11.2% | -13.8%, -12 days sooner ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+PICK AIFO 2-Step 10K: none
+CMC Direct 10K           now                           2,531 | day  38 | cash  596 /  2179 | year 1  2,175 | red 15.5%
+CMC Direct 10K           C add 0.5 at +2, stop 0       2,314 | day  38 | cash  745 /  2690 | year 1  1,768 | red 20.2% | -8.6%, +0 days sooner ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+CMC Direct 10K           C add 1 at +2, stop 0         1,891 | day  39 | cash  929 /  3485 | year 1  1,372 | red 26.5% | -25.3%, -1 days sooner ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+CMC Direct 10K           C add 0.5 at +3, stop 0       2,390 | day  37 | cash  661 /  2428 | year 1  2,022 | red 19.8% | -5.6%, +1 days sooner ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+CMC Direct 10K           C add 1 at +3, stop 0         1,947 | day  38 | cash  894 /  3211 | year 1  1,661 | red 27.5% | -23.1%, +0 days sooner ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+PICK CMC Direct 10K: none
+Audacity Ability One 10K now                           4,090 | day 134 | cash  395 /  1501 | year 1  2,666 | red 14.5%
+Audacity Ability One 10K C add 0.5 at +2, stop 0       4,375 | day 129 | cash  395 /  1738 | year 1  2,634 | red 15.0% | +7.0%, +5 days sooner ['bad-case cash', 'mean cash']
+Audacity Ability One 10K C add 1 at +2, stop 0         3,990 | day 130 | cash  553 /  2033 | year 1  2,261 | red 20.0% | -2.4%, +4 days sooner ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+Audacity Ability One 10K C add 0.5 at +3, stop 0       4,373 | day 133 | cash  395 /  1571 | year 1  2,886 | red 15.8% | +6.9%, +1 days sooner ['bad-case cash', 'mean cash', 'red']
+Audacity Ability One 10K C add 1 at +3, stop 0         3,947 | day 136 | cash  553 /  2133 | year 1  2,462 | red 22.2% | -3.5%, -2 days sooner ['days', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red']
+PICK Audacity Ability One 10K: none
+FundingPips 10K          now                           5,173 | day  52 | cash  222 /   660 | year 1  3,726 | red  2.0%
+FundingPips 10K          C add 0.5 at +2, stop 0       5,280 | day  52 | cash  222 /   852 | year 1  3,861 | red  2.2% | +2.1%, +0 days sooner ['bad-case cash', 'mean cash']
+FundingPips 10K          C add 1 at +2, stop 0         5,105 | day  52 | cash  260 /  1017 | year 1  3,670 | red  3.0% | -1.3%, +0 days sooner ['own cash', 'bad-case cash', 'mean cash', 'red']
+FundingPips 10K          C add 0.5 at +3, stop 0       5,056 | day  52 | cash  222 /   946 | year 1  3,683 | red  4.0% | -2.3%, +0 days sooner ['bad-case cash', 'mean cash', 'red']
+FundingPips 10K          C add 1 at +3, stop 0         5,069 | day  52 | cash  226 /   949 | year 1  3,690 | red  3.5% | -2.0%, +0 days sooner ['bad-case cash', 'mean cash', 'red']
+PICK FundingPips 10K: none
