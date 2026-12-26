@@ -247,3 +247,8 @@ and marked; "N payouts then live" is modelled as the account ending.
 | 258 | Goat 1-Day Pass 100K | bots | $358 (directory list) | target $6,000, EOD $3,000 lock at start, 60 micros; funded as #245 with caps scaled (modelled $2,500) | caps assumed |
 Commands: `uv run python scripts/radar_price_one.py <key> [--delay]`, outputs `docs/jx_runs/radar_price_<key>.txt`.
 Note (before running): products without a stated drawdown lock (FuturesElite Instant) use Policy.IMMEDIATE, the addendum-9 rule.
+
+## Addendum 15 (2026-12-26): country and payout-method watch (scanner fix, no threshold changed)
+The weekly review compared rule and price wording and missed two changes: Topstep's Malaysia limit (15 Dec) and Lucid's crypto payouts (18 Dec).
+Every weekly review now also runs `uv run python -m scripts.country_watch` and follows up each line it prints. Replayed on the 11 to 25 Dec pages it flags both.
+Not covered: FundingPips (blocks automated reading), CMC, Venus, Elevate. The AIFO, Lucid and Topstep pages are read live.

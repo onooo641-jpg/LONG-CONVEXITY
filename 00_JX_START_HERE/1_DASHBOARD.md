@@ -173,6 +173,15 @@ Some firms sell extras at checkout for a percentage of the fee. I tested every o
 
 Tell me "paid $77" or "payout $250" each time. I keep the count and tell you which file is next.
 
+## If a firm suddenly changes its rules
+Firms tighten countries and payout methods when others commit fraud. We can't prevent that, only keep the loss small:
+- **One small account first,** so the money at risk is the fee and any profit not yet paid.
+- **Ask for every payout as soon as it is allowed** and don't leave profit in the account.
+- **Finish ID checks early,** and use only your own ID, bank account and device.
+- **Check that Malaysia is still accepted right before every purchase,** including a re-buy after a failure.
+- **Have a next firm ready:** Blueberry Prime or WSFunded if FundingPips closes to Malaysia.
+- **I check the firms' country lists and payout methods weekly.** FundingPips blocks automatic reading, so that one needs your look at checkout.
+
 ## What a backtest can't prove
 - **Your real fills.** The free trial measures them.
 - **That FundingPips pays, and doesn't object to the trade size.** The first payout shows that.
