@@ -1,0 +1,17 @@
+slow  16-23 always $10K         5,101 median  5,066 | day  56 slow 127 | cash  149 /   656 | year 1  3,772 | red  2.0% | bigger ones bought/yr 0.0, 0% of days | worst fall bad case  1,369 | year 2  5,391
+slow  16-23 then AIFO M=4   23,163 median 21,990 | day  56 slow 127 | cash  164 /   656 | year 1  3,598 | red  2.2% | bigger ones bought/yr 6.0, 71% of days | worst fall bad case  5,388 | year 2 26,404 | +354% ['own cash', 'mean cash', 'year 1'] | below always-$10K 5%
+        edge full  5,696 -> 26,828
+        edge bad   4,882 -> 22,467
+slow  24-26 always $10K         5,861 median  5,777 | day  51 slow 109 | cash  145 /   438 | year 1  4,570 | red  0.2% | bigger ones bought/yr 0.0, 0% of days | worst fall bad case  1,060 | year 2  6,387
+slow  24-26 then AIFO M=4   25,849 median 24,573 | day  51 slow 109 | cash  145 /   438 | year 1  5,354 | red  0.4% | bigger ones bought/yr 4.6, 71% of days | worst fall bad case  4,490 | year 2 29,197 | +341% not worse | below always-$10K 2%
+        edge full  6,864 -> 32,178
+        edge bad   5,680 -> 25,589
+quick 16-23 always $10K         5,784 median  5,712 | day  46 slow 116 | cash  149 /   656 | year 1  4,717 | red  1.8% | bigger ones bought/yr 0.0, 0% of days | worst fall bad case  1,374 | year 2  6,153
+quick 16-23 then AIFO M=4   26,515 median 25,853 | day  46 slow 116 | cash  149 /   656 | year 1  4,996 | red  1.8% | bigger ones bought/yr 6.7, 74% of days | worst fall bad case  5,388 | year 2 29,856 | +358% not worse | below always-$10K 3%
+        edge full  6,424 -> 31,341
+        edge bad   5,538 -> 25,851
+quick 24-26 always $10K         6,207 median  6,145 | day  46 slow 102 | cash  145 /   511 | year 1  5,132 | red  0.4% | bigger ones bought/yr 0.0, 0% of days | worst fall bad case  1,104 | year 2  6,643
+quick 24-26 then AIFO M=4   31,218 median 30,241 | day  46 slow 102 | cash  145 /   511 | year 1  6,532 | red  0.4% | bigger ones bought/yr 4.9, 74% of days | worst fall bad case  4,490 | year 2 35,546 | +403% not worse | below always-$10K 1%
+        edge full  7,454 -> 39,498
+        edge bad   6,032 -> 30,184
+RESULT then AIFO M=4: FAIL: slow 16-23 own cash; slow 16-23 mean cash; slow 16-23 year 1

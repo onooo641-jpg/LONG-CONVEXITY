@@ -59,6 +59,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 | **A second trade later in the day** when the morning was messy or the first trade was stopped (26 Dec) | Fail | +0.19 to +0.21 stops a trade in 2016-23, but only +0.05 in 2010-15 and 2024-26, and nothing one minute later. It was luck |
 | **Two accounts: challenge first, or the account with the higher or lower balance or the nearest payout date first** (26 Dec) | No gain | The present order (funded first, then the older one) is as good. The two accounts trading without looking at each other earn 50% to 70% more, but cost a bit more own cash or lose more first years nearly everywhere; only FXIFY passed |
 | **Trades 6% or 12% smaller at the $10K accounts** (26 Dec) | No gain | Less profit, a slower payout, a weaker first year or almost no gain, depending on the firm. At Audacity it adds 14% to 18% only if stops fill badly |
+| **Adding to a trade that is already winning** (26 Dec, 10 versions, challenge and funded separately, all $10K accounts) | Fail | Price comes back to the entry too often (44% to 79% of the time), so it costs more tries. Audacity and Blueberry Flex got faster but needed more own cash |
 | **Paid upgrades from the first day** (26 Dec) | Need more cash | BrightFunded +17% to +31%, AIFO +5% to +12%, but every failed try costs 30% to 55% more. CMC and Blueberry Prime gain nothing |
 
 ## Prop firms that are out

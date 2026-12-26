@@ -34,7 +34,35 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
-### One account only: let it grow from its own payouts (26 Dec, optional)
+### One account only: start with a $10K, later replace it with AIFO (26 Dec, best plan on paper, not confirmed yet)
+Never more than one account at a time. The first account and first payout stay exactly as planned.
+
+**Rule tested:** when an account fails and payouts minus all fees have reached five times the price of a bigger AIFO account, buy that one instead: $25K ($169) from **$845** ahead, $50K ($259) from **$1,295**, $100K ($449) from **$2,245**. Below $845, buy the $10K at the first firm again.
+
+Figures are 2016-23 / 2024-26, slow payouts, before card and payout fees, AIFO commission taken as $0:
+
+| First $10K at | First payout, day | Own cash, always $10K | Own cash, new plan | Year 1, always $10K | Year 1, new plan | Year 2, always $10K | Year 2, new plan | Average a year, always $10K | Average a year, new plan |
+|---|---|---|---|---|---|---|---|---|---|
+| FundingPips | 56 / 51 | $149 / $145 | $164 / $145 | $3,772 / $4,570 | $3,598 / $5,354 | $5,391 / $6,387 | **$26,404 / $29,197** | $5,101 / $5,861 | **$23,163 / $25,849** |
+| Finotive | 44 / 44 | $330 / $239 | $330 / $244 | $3,295 / $4,003 | $4,474 / $7,117 | $3,641 / $4,661 | **$25,292 / $30,867** | $3,793 / $4,498 | **$23,729 / $27,767** |
+| AIFO | 70 / 66 | $158 / $158 | $162 / $158 | $3,132 / $3,992 | $3,572 / $5,522 | $4,525 / $5,455 | **$25,075 / $31,153** | $4,492 / $5,208 | **$23,398 / $27,024** |
+| Audacity | 129 / 120 | $395 / $237 | $395 / $314 | $2,454 / $3,412 | $2,617 / $4,832 | $4,255 / $5,030 | **$22,689 / $30,055** | $3,881 / $4,651 | **$22,234 / $26,245** |
+| CMC | 37 / 39 | $596 / $464 | $596 / $456 | $2,101 / $2,475 | $2,297 / $3,071 | $2,492 / $2,889 | **$21,097 / $25,078** | $2,433 / $2,760 | **$21,220 / $23,960** |
+| Blueberry Prime | 88 / 94 | $436 / $336 | $436 / $336 | $2,493 / $2,852 | $2,226 / $3,202 | $3,770 / $3,943 | **$20,892 / $21,511** | $3,555 / $3,551 | **$20,496 / $21,916** |
+| WSFunded | 94 / 98 | $237 / $237 | $237 / $237 | $1,989 / $2,303 | $1,717 / $2,451 | $2,702 / $2,888 | **$17,590 / $22,093** | $2,577 / $2,779 | **$19,094 / $21,667** |
+| BrightFunded | 105 / 95 | $480 / $362 | $480 / $362 | $1,264 / $1,606 | $1,037 / $1,733 | $1,766 / $2,058 | **$13,709 / $18,237** | $1,891 / $2,061 | **$16,969 / $19,899** |
+| FTMO | 109 / 114 | $196 / $196 | $196 / $196 | $1,414 / $1,984 | $1,177 / $1,945 | $2,077 / $2,679 | **$10,953 / $14,740** | $2,096 / $2,565 | **$16,529 / $18,843** |
+| FXIFY | 133 / 121 | $94 / $89 | $94 / $89 | $906 / $1,292 | $699 / $1,071 | $1,686 / $2,022 | **$7,529 / $14,480** | $1,565 / $1,852 | **$14,682 / $18,482** |
+| Blueberry Flex | 189 / 172 | $485 / $310 | $480 / $310 | $189 / $731 | $186 / $666 | $669 / $1,394 | **$1,121 / $2,978** | $739 / $1,350 | **$7,645 / $10,913** |
+
+- **First payout day is unchanged at every firm.** Own cash is the same or up to $15 higher, except Audacity in 2024-26 ($77 higher).
+- **FundingPips missed my strict rule in one of four checks:** in 2016-23 with slow payouts, year 1 is 5% lower and own cash $15 higher. In the other three nothing is worse.
+- **AIFO's commission decides how good it is.** It isn't published. With a FundingPips start the average is $15,516 / $18,424 a year at $5 a lot, and $10,273 / $11,401 at $10 a lot (contract size 1). Year 1 is then lower than with the $10K alone.
+- **Bigger swings:** the bad-case drop in money already earned is $5,388 / $4,490 instead of $1,369 / $1,060.
+- **Most of the money then comes from one firm.** If AIFO stops paying or changes its rules, you're back at the $10K figures.
+- **Before buying at AIFO:** the free-trial screenshot (commission, contract size, leverage), and settings files for its $25K, $50K and $100K, which I still have to build.
+
+### One account only: growing at the same firm (26 Dec, weaker than the plan above)
 Still one account at a time. You start with the $10K as planned. When it fails it has to be bought again anyway. If payouts have built up, buy the next size of the same firm instead of another $10K.
 
 **Rule tested:** buy the biggest size that costs at most one ninth of what payouts have earned after all fees. At FundingPips: $25K once you are $2,295 ahead, $50K at $3,177, $100K at $5,994. If the money shrinks, go back down.

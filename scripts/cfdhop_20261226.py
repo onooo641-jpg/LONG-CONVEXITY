@@ -14,14 +14,14 @@ SECOND = {"AIFO": "AIFO 2-Step 10K", "Finotive": "Finotive 1-Phase 10K", "Bluebe
 
 
 def job(j):
-    key, n, M, z, e, q, s, com = j
+    key, n, M, z, e, q, s, com, *first = j
     f = lambda x: (x[0], C.ends(*x, z))
     up = T.B[FP if n is None else SECOND[n]]
     if com:                                                                 # dollars a lot of $1 a point, round trip, as index points
         up = [(F, replace(a, com=com)) for F, a in up]
     out = []
     for p in N.paths(q, s):
-        w = T.Step(p, [f(T.V[FP]), *map(f, up)], e, M)
+        w = T.Step(p, [f(T.V[first[0] if first else FP]), *map(f, up)], e, M)
         ev, req, lo = w.run()
         c = np.cumsum([v for _, v in ev])
         out.append((*N.stats((ev, req, lo)), w.nbig / N._P["YRS"], w.big_days / w.days, (np.maximum.accumulate(c) - c).max(), sum(v for t, v in ev if 365 < (t - lo) // DAY <= 730)))
@@ -82,3 +82,18 @@ if __name__ == "__main__":
                         print(f"        edge {e:4s} {x:6,.0f} -> {y:6,.0f}")
                         fail += [f"{t} {q} {e} profit"] if y < x else []
             print(f"RESULT then {g[0]} M={g[1]}:", "PASS" if not fail else "FAIL: " + "; ".join(fail), flush=True)
+    if ARGS[0] == "com":                                                    # AIFO's commission is not published: what if it is $5 or $10 a lot
+        SS = range(443, 447)
+        J = [((c, z, q, s), "AIFO", 4, z, "66", q, s, float(c)) for c in (0, 5, 10) for z in (0,) for q in N.POOLS for s in SS] + [((None, z, q, s), None, None, z, "66", q, s, 0.) for z in (0,) for q in N.POOLS for s in SS]
+        r = many(J)
+        for q in N.POOLS:
+            al = lambda c: np.concatenate([r[c, 0, q, s] for s in SS])
+            for c in (None, 0, 5, 10):
+                print(f"{q} {'always $10K' if c is None else f'AIFO at ${c} a lot':20s} {line(al(c))} | {X.worse(al(None), al(c)) or 'not worse'}", flush=True)
+    if ARGS[0] == "all":                                                    # the same plan from every starting firm
+        SS = range(443, 447)
+        r = many([((n, M, q, s), "AIFO", M, 0, "66", q, s, 0., n) for n in T.V for M in (None, 4) for q in N.POOLS for s in SS])
+        for n in T.V:
+            for q in N.POOLS:
+                o, w = (np.concatenate([r[n, M, q, s] for s in SS]) for M in (None, 4))
+                print(f"{n:24s} {q} always {line(o)}\n{n:24s} {q} AIFO   {line(w)} | {X.worse(o, w) or 'not worse'}", flush=True)

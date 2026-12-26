@@ -10,3 +10,9 @@ Second firm: AIFO, Finotive, Blueberry Prime, WSFunded (the four with the best g
 - **Stage 2 (seeds 443-446), at most the two best:** both markets, slow and quick, `worse()` empty and profit at least +25% in all four; profit not lower at the bad edge. Also shown: year 2, bad-case fall, share of histories ending below always-$10K, and commission stresses at AIFO ($5 and $10 a lot round trip; not published, being checked in the free trial).
 - A pass says the plan is better on paper; the second firm's own open points stay (AIFO: commission; Finotive: payout complaints; WSFunded: payout caps as modelled).
 Command: `COSTLIM=1 uv run python -u -m scripts.cfdhop_20261226 check | s1 | s2 "firm:M,..."`
+
+## Results
+Stage 1 (`cfdhop_s1`): only AIFO with M = 4 is not worse and kept. Stage 2 (`cfdhop_s2`, repeated identically): **FAIL by the strict rule** on one of four cells (slow 2016-23: own cash $149 to $164, year 1 $3,772 to $3,598); the other three are not worse; profit x4.4 to x5.0 in all; higher at the full and bad edge. Commission (`cfdhop_com`): $5 a lot $15,516 / $18,424, $10 a lot $10,273 / $11,401, first year then 5% to 48% lower.
+Offered to Jx as an OPTION.
+## Information run (written before running): the same plan from every starting firm
+Start with each firm's own $10K, then AIFO by the same rule (M = 4), slow, both markets, seeds 443-446. Nothing is chosen from it.
