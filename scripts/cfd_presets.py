@@ -1,4 +1,4 @@
-"""Write MT5 .set presets for OpeningDriveScaled.mq5 v1.35 from the 2_BOT_SETUP table (CFDLEVER, 2026-12-19).
+"""Write MT5 .set presets for OpeningDriveScaled.mq5 v1.36 from the 2_BOT_SETUP table (CFDLEVER, 2026-12-19).
 
 uv run python -m scripts.cfd_presets  -> 00_JX_START_HERE/presets/<firm>_<challenge|funded>.set (UTF-16LE, as MT5 saves them)
 """
@@ -15,7 +15,8 @@ COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, In
               InpServerGmtOffsetMin=-1, InpTradeEnabled="true", InpNewsFile="", InpNewsMinutes=0,
               InpEarlyCloseFile="early_close_2026_27.csv", InpNewsHold="false",
               InpJournal="opening_drive_journal.csv", InpLinkOn="false", InpLinkFolder="lc_positions",
-              InpClaimWaitSec=2, InpZWaitSec=10)
+              InpClaimWaitSec=2, InpZWaitSec=10,
+              InpPairOn="false", InpPairRank=1, InpPairFolder="lc_pair", InpPairQuietDays=14)
 
 # key: (label, entry, funded risk, challenge risk, hold s, limit s, soft H, InpF, extra on funded, magic)
 FIRMS = {
@@ -95,7 +96,7 @@ ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "Inp
          "InpLateMinutes", "InpMaxSpreadPts", "InpPriceToIndex", "InpServerUsDst", "InpServerEuDst",
          "InpServerGmtOffsetMin", "InpTradeEnabled", "InpNewsFile", "InpNewsMinutes", "InpEarlyCloseFile",
          "InpNewsHold", "InpMagic", "InpJournal", "InpLinkOn", "InpLinkFolder", "InpEngineId", "InpClaimWaitSec",
-         "InpZWaitSec"]
+         "InpZWaitSec", "InpPairOn", "InpPairRank", "InpPairFolder", "InpPairQuietDays"]
 
 
 def _small(src, key, label, magic, size=10000.0):
@@ -163,7 +164,7 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False, after=False):
     named = re.search(r"(\d+)k$", key)                       # a file named for a size must carry that size (24 Dec: ftmo10k first had $100K)
     assert p["InpAccountSize"] == (int(named[1]) * 1000 if named else 100_000), (key, p["InpAccountSize"])
     assert len({v[-1] for v in FIRMS.values()}) == len(FIRMS), "magic numbers must be unique"
-    head = [f"; OpeningDriveScaled v1.35 preset: {label}, {'funded' if funded else 'challenge'} "
+    head = [f"; OpeningDriveScaled v1.36 preset: {label}, {'funded' if funded else 'challenge'} "
             "(00_JX_START_HERE/2_BOT_SETUP.md)",
             "; Set InpLinkOn=true (same InpLinkFolder on every chart) if Z or another CFD bot runs on this PC."]
     return "\r\n".join(head + [f"{k}={fmt(p[k])}" for k in ORDER]) + "\r\n"

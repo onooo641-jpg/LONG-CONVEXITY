@@ -12,3 +12,5 @@ Old loss limits: PASS at 10 mains, FAIL at FundingPips + FundingPips (typical ow
 ## Bot build (v1.36, written before the replay run)
 Two bots on one PC exchange one small file each. Order per day as tested: quiet for 14 days first, then funded, then bought first. The first says "traded" or "out"; the other trades only after "out" (1 to 3 seconds later). Other bot not running that day: go alone. Running but silent: no trade.
 Check (MT5 replay on 2023-26 US100 bars, the harness plays the other account in nine situations, restart at 10:00 every day): who trades and at which minute must equal an independent Python account on every day, and the trades must be the plain bot's. Bar: 0 mistakes. All earlier checks (us, eu, h2, pass, pause, nwait, clean, clock, bands) must stay at 0.
+
+**Result (run 51918213062):** 796 days, 249 trades, 0 mistakes; earlier checks still at 0. Open: two real terminals side by side (needs Jx's PC).

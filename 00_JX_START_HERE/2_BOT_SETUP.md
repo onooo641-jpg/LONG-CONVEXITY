@@ -1,6 +1,6 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.35 (25 Dec): challenge size by balance (FTMO $10K)**; **v1.34 (25 Dec): starts the payout clock on a messy first morning, also after every payout**; **v1.32 (25 Dec): skips messy mornings on funded accounts**; **v1.31 (25 Dec): waits out news minutes on funded accounts**; **v1.30 (24 Dec): can pause once a payout is safe**; **v1.29 (23 Dec): closes the challenge at the target**; **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.36 (26 Dec): two accounts can share the evenings**; **v1.35 (25 Dec): challenge size by balance (FTMO $10K)**; **v1.34 (25 Dec): starts the payout clock on a messy first morning, also after every payout**; **v1.32 (25 Dec): skips messy mornings on funded accounts**; **v1.31 (25 Dec): waits out news minutes on funded accounts**; **v1.30 (24 Dec): can pause once a payout is safe**; **v1.29 (23 Dec): closes the challenge at the target**; **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
@@ -23,6 +23,19 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
 - After a Windows update restarts the PC, log in and open MT5 again.
 - Tested on a Windows server: reading the bot's log, the timetable and the script. **Not tested: whether your own PC wakes up.** That is what step 4 is for.
 - To remove it: `3_REMOVE.bat`.
+
+## New in v1.36 (26 Dec): two accounts share the evenings
+Only needed if you buy a spare. With one account nothing changes, and v1.35 settings files still work.
+
+**When to buy the spare:** after the first payout, once payouts are at least $385 ahead of all fees ($308 left after paying $77).
+1. Install MT5 a second time in another folder, on the same PC, and log in the second account there. FundingPips doesn't allow a VPS.
+2. Put the bot on US100 in both, each with its own account's normal settings file.
+3. In **both** bots set `InpPairOn` = true. Set `InpPairRank` = **1** in the account you bought first and **2** in the other. The numbers must be different.
+4. If an account fails, remove the bot from its chart until the new account is in. The surviving account becomes 1, the new one 2.
+
+**Who trades:** an account that hasn't traded for 14 days goes first (firms close accounts after 30). Otherwise funded goes before challenge, then number 1. The other account trades only if the first one says it sits out, so there is never more than one trade an evening. If the other bot isn't running at all, the account trades alone. If it is running but doesn't answer, there is no trade.
+
+**Checked:** in MT5 on 796 past days with a simulated second account, a restart every day and nine situations. 0 mistakes. Not yet tried with two real MT5 programs side by side, so watch the first evenings: the journal has a `pair` line from each account.
 
 ## New in v1.35 (25 Dec): challenge size by balance, FTMO $10K. Download the bot and all settings files again
 
@@ -133,7 +146,7 @@ Both have two challenge phases, so load a new file each time you move up:
 - FTMO wants 4 trading days per phase. If the bot reaches the target sooner, it stops; open and close one tiny trade by hand on each missing day.
 - BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk **1.95% in both challenge phases, 1.41% funded until the first payout, then 1.875%** (changed 25 Dec: download the files again), size limit 8x, 3 profitable days per phase (the bot waits for them).
 
-## Ready-made settings files (updated 25 Dec: download them again for v1.35)
+## Ready-made settings files (updated 26 Dec for v1.36)
 `00_JX_START_HERE/presets/` holds one MT5 settings file per firm and phase (e.g. `wsfunded_challenge.set`,
 `wsfunded_funded.set`), with every input from the table below already filled in. In MT5: drag the bot onto a US100
 M1 chart, Inputs tab, **Load**, pick the file. Check the symbol's contract size first (Hola: see the note in the

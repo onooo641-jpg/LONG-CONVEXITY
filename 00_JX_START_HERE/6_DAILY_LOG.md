@@ -13,7 +13,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Bigger funded size after the first payout (file 3) | 24 Dec | +18% / +35% a year | Ready |
 | 1.4% risk once $308 ahead (file 4) | 25 Dec | +68% / +67% a year | Ready (strike rule is On Demand only) |
 | Payouts buy up to three more $10K, each time you are $693 ahead | 25 Dec | +211% / +217% a year | Optional: this is more accounts |
-| A spare challenge that trades when the main account sits out | 26 Dec | Corrected: +21% / +19% a year at FundingPips, +21% to +163% beside the others, same own cash | Optional: two accounts, needs a bot change |
+| A spare challenge that trades when the main account sits out | 26 Dec | Corrected: +21% / +19% a year at FundingPips, +21% to +163% beside the others, same own cash | Optional: two accounts; in bot v1.36 |
 | Re-buy the 3% daily-limit $10K ($111) once $616 ahead | 25 Dec | +27% / +22% a year, one account | Ready, two new files |
 | Reset button after a failure: 12% or 7% cheaper | 25 Dec | Bad-case own cash about $40 to $85 lower | Use it |
 | Missing firm rules added, bot waits out news minutes, challenge 1.7%, pause at 3% | 25 Dec | First payout 25 to 31 days sooner, +1% / +12% a year | In the bot and files |
@@ -33,6 +33,9 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 ---
 
 ## 26 December
+- **Bot v1.36: two accounts can share the evenings.** Needed for the spare, the one improvement that passed at all 11 $10K accounts. 796 past days in MT5 with a simulated second account: 0 mistakes.
+- **A better trade?** 14 changes to the stop, exit and entry: none good enough. A second trade a day looked good in 2016-23 (+0.19 to +0.21 stops) but earned +0.05 in the other years, about zero after a small delay. Failed.
+- **Slightly smaller trades at all 11 $10K accounts** (6% or 12% smaller): no account gets better. At Audacity it only helps if stops fill badly, and the first payout comes later. Sizes stay.
 - **Hidden-cost check at every firm:** two gaps found and fixed. A trade's own cost now counts toward the loss limit (0% to 6% less profit). Accounts without a trade for 30 days are closed (it hit the spare: 1 to 3 accounts a year). With card, tax and transfer costs every $10K account still makes money.
 - **Total of the 10 ready $100K accounts:** $299,444 a year after all costs found (was $354,300 on 24 Dec at the full edge).
 - **Third check, all trade sizes against all written limits:** 1% limits at Blueberry Flex (5% to 15% less) and FXIFY (under 1% less at $10K) were missing and are now in. All others are inside their limits. $100K accounts corrected: 0% to 2% less.

@@ -55,6 +55,9 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 | FundingPips 1-Step Labs (CFDLABS) | Fail | A 1% daily loss limit that counts open losses doesn't fit a strategy that loses about 80% of its trades. |
 | **A spare at the same firm as the main account**, other firms, two tries (26 Dec; tested before I had the 30-day no-trade rule) | Only FundingPips usable | WSFunded passed the numbers but its coordination rule is in the way. Finotive missed by $8 of own cash. The others: weaker first year, more losing first years or no gain. Letting the spare skip messy mornings or trade them smaller did not help: it earned less |
 | **An AIFO spare instead of a FundingPips spare** (26 Dec) | Weaker | Earns less than a FundingPips spare at every firm. Beside a FundingPips main account it adds 11% to 14%, but the first year is 5% lower in 2016-23 |
+| **A better trade: faster-adapting stop, exit at the day's average price, a different entry, a model that picks days** (26 Dec, 14 versions) | Fail | None is clearly better than the bot's own trade. The two closest skipped the weakest days, but the gain could still be luck |
+| **A second trade later in the day** when the morning was messy or the first trade was stopped (26 Dec) | Fail | +0.19 to +0.21 stops a trade in 2016-23, but only +0.05 in 2010-15 and 2024-26, and nothing one minute later. It was luck |
+| **Trades 6% or 12% smaller at the $10K accounts** (26 Dec) | No gain | Less profit, a slower payout, a weaker first year or almost no gain, depending on the firm. At Audacity it adds 14% to 18% only if stops fill badly |
 | **Paid upgrades from the first day** (26 Dec) | Need more cash | BrightFunded +17% to +31%, AIFO +5% to +12%, but every failed try costs 30% to 55% more. CMC and Blueberry Prime gain nothing |
 
 ## Prop firms that are out

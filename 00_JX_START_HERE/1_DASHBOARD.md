@@ -54,7 +54,10 @@ A second challenge ($77, FundingPips) trades only when the main account doesn't.
 - **All 11 passed** with the 30-day rule and the corrected loss limit: nothing worse, slow and quick payouts, weaker and stronger edge.
 - **The bot must let an account go first when it hasn't traded for 14 days.** Without that, 1 to 3 accounts a year would be closed for inactivity. My first version missed this.
 - **FundingPips + FundingPips is the closest call.** It failed one version of the test by $4 of own cash. It also means about 13 / 11 accounts bought a year at one firm, and FundingPips bans "churning and burning accounts" without giving a number.
-- **When:** after the first payout, once payouts stay $308 ahead of all fees after buying the spare. **Not in the bot yet.**
+- **When:** after the first payout, once payouts stay $308 ahead of all fees after buying the spare. **The bot can do it now (v1.36):** in MT5 on 796 past days with a simulated second account it chose the right account every day, 0 mistakes. [How to switch it on](2_BOT_SETUP.md#new-in-v136-26-dec-two-accounts-share-the-evenings).
+- **What it does not do:** the first payout doesn't come sooner and the first own cash isn't lower. Only the profit after that rises.
+
+**Can the trade itself be made better?** I tried 14 more changes to the stop, the exit and the entry, and slightly smaller trades at all 11 accounts. None passed. A second trade a day looked good in 2016-23 but earned almost nothing in the other years ([details](4_WHAT_FAILED.md)).
 - **AIFO, buy with crypto:** AIFO pays back the way you bought, and bank payouts need 2 to 3 more business days. Crypto brings the first payout 2 to 4 days sooner, minus network and exchange costs.
 
 ### Before that: three waiting days cut out, for free
