@@ -62,7 +62,7 @@ You can't know before you start. Count how many accounts fail before the first p
 
 I don't suggest these. Replacing live accounts could also look like "churning accounts", which FundingPips bans.
 
-**Accounts with no challenge (26 Dec):** Finotive ($500) and Blueberry ($400) allow bots, but a big win alone can't be paid out (Finotive) or five winning days are needed (Blueberry). The fast versions pay around day 22-36 and lose money every year. The best version earns $983 to $1,791 a year and typically needs $2,000 to $2,836 of your own cash.
+**Accounts with no challenge (26 Dec):** Finotive ($500) and Blueberry ($400) allow bots, but a big win alone can't be paid out (Finotive) or five winning days are needed (Blueberry). The fast versions pay around day 22-36 but lose money on average. The best version earns $983 to $1,791 a year and typically needs $2,000 to $2,836 of your own cash.
 
 **Tested and not used:** letting a winning challenge trade run on to the pass level (2 days sooner, but more losing first years), and challenge trades of 1.75% or 1.8% (1 to 7 days sooner, but more cash needed and slightly less profit).
 
