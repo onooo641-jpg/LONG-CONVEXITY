@@ -1,17 +1,26 @@
-== audacity run 51943409983 2026-12-26T11:50:22.2049116+00:00
+== audacity run 51944229121 2026-12-26T11:58:55.4251418+00:00
 terminal: AudaCity Global MT5 Terminal
+D:\a\LONG-CONVEXITY\LONG-CONVEXITY\scripts\mt5_specs_20261226.py:78: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
+  w = b[(b.t >= "2026-11-03") & (b.t.dt.dayofweek < 5)]
 published login found: True | server AudaCityGlobal-Live
 connected: True (1, 'Success')
 account: currency USD, leverage 1:30, trading allowed False, company AudaCity Global Limited, server AudaCityGlobal-Live
 45 symbols; Nasdaq: ['TECH100']
   TECH100 | US Tech 100 | LFEEDS\Spot Index\TECH100 | contract size 10.0 | lots 0.01 step 0.01 max 10.0 limit 0.0 | tick 0.1 worth 1.0 | stops level 0 freeze 0 point 0.1 | bid 0.0 ask 0.0 | mode 4 exec 2 calc 4 | margin of 1 lot 0.33 => 1:0 | swap -120.01/11.83
 index trades in the test account's history: 0 []
-TECH100 bars: None (-2, 'Terminal: Invalid params')
+TECH100: bars 87913 from 2026-09-28 01:00:00 | busiest jump at server 02:00 => server is New York -7.50 h (winter)
+  jump is not on 09:30, stop for this symbol
 
-== wsfunded run 51943409983 2026-12-26T11:50:14.9873044+00:00
-terminal: WSFmarkets MT5 Terminal
-published login found: True | server WSFmarkets-Server
-connected: False (-6, 'Terminal: Authorization failed')
-start without login: False (-6, 'Terminal: Authorization failed')
-login: False (-10004, 'No IPC connection')
+== blueberry run 51944229121 2026-12-26T11:59:04.9917876+00:00
+terminal: Blueberry Markets MetaTrader 5
+published login found: True | server BlueBerryMarketsSVG-Live
+connected: False (-10005, 'IPC timeout')
+second try: False (-10005, 'IPC timeout')
+no account, stop
+
+== brightfunded run 51944229121 2026-12-26T11:58:52.6811573+00:00
+terminal: MetaTrader 5
+published login found: True | server BrightFunded-Server
+connected: False (-10005, 'IPC timeout')
+second try: False (-10005, 'IPC timeout')
 no account, stop
