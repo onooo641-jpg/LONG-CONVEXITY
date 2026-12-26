@@ -1,0 +1,17 @@
+# CFDORDER (26 Dec 2026): same two accounts, better order
+
+Jx: more profit, a sooner payout and less own cash at all $10K accounts, none of them at the cost of another. New edges failed today (CFDEDGE, CFDNOISE), sizes are tuned; what has never been tested is the ORDER in which the two accounts of CFDALIVE are bought and used. No new accounts, no new money, no change to the trade.
+Engine: CFDALIVE's (corrected limits, 30-day rule, quiet account first), 57% edge and 1 point worse, second account bought from payouts only, four of its own fees left.
+
+**Part A. Which account is bought first (fixed, nothing to choose).** For each of the ten other firms X: FundingPips first and X from the payouts, against X first and FundingPips from the payouts (today's advice). Same accounts, same rules.
+PASS for X: in all four cells (both markets, slow and quick) `cfdfair.worse()` empty and profit not lower, profit with the full and bad edge not lower (-1% allowed), and in every cell the first payout at least 3 days sooner or typical own cash at least 5% lower. Seeds 351-354.
+
+**Part B. Who trades (main X first with a FundingPips spare, all eleven).** Now: at most one account a day; quiet first, funded before challenge, older first. Arms:
+- `both`: if both accounts are funded, both may take the morning's trade (each skips messy mornings by its own setting). Otherwise as now.
+- `free`: the accounts ignore each other.
+- `chal`: a challenge goes before a funded account.
+- `high`: among funded accounts the one with the higher balance goes first. `low`: the lower one. 
+- `due`: among funded accounts the one whose payout date comes first.
+Known at 09:36: each account's phase, balance, payout date and the opening move. `both` and `free` mean two trades in the same direction on some days: FundingPips allows the same strategy on own accounts; never opposite.
+Stage 1 (2016-23, slow, seeds 361-362): `worse()` empty and at least +3% against now; the best arm per main goes on. Stage 2 (seeds 363-366): all four cells `worse()` empty and +3%, full and bad edge not lower. Also shown for the reader, not a criterion: worst fall of the money already earned (bad case 1 in 20), because two trades a day swing more.
+**Part C, only if A and B pass:** both together against X first / one trade, same bars, seeds 371-374. Passes are repeated.
