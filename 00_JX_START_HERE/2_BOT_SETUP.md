@@ -5,6 +5,37 @@ Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.37 (26 Dec): two accounts 
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
 
+## Install the bot (FundingPips $10K, start here)
+You need a **Windows PC** and MetaTrader 5 (MT5) for desktop. The phone app can't run bots.
+
+**1. Open the trial and MT5**
+1. Start the free trial on fundingpips.com. Choose **MT5** and **$10K** if it is offered.
+2. Install MT5 with FundingPips' own download link if they give one, otherwise from metatrader5.com.
+3. In MT5: **File > Login to Trade Account**. Use the login, password and server from FundingPips.
+
+**2. Put the files in place**
+1. Get the files: [bot](../mt5/OpeningDriveScaled.mq5), [half-days file](../mt5/early_close_2026_27.csv), [settings](presets/fundingpips10k_challenge.set). On each page, press the download button.
+2. In MT5: **File > Open Data Folder**, then open `MQL5`.
+3. Copy `OpeningDriveScaled.mq5` into `Experts` and `early_close_2026_27.csv` into `Files`.
+
+**3. Build the bot**
+1. In MT5 press **F4** (MetaEditor opens). Under `Experts`, double-click `OpeningDriveScaled`.
+2. Press **F7**. The bottom line must say **0 errors**. Close MetaEditor.
+
+**4. Switch it on**
+1. In MT5: **Ctrl+M**, right-click, **Show All**, find the Nasdaq 100 (US100 or NDX100), right-click it, **Chart Window**. Set the chart to **M1**.
+2. **Ctrl+N**, open **Expert Advisors**, drag `OpeningDriveScaled` onto the chart. If it isn't there, right-click the list and press **Refresh**.
+3. **Common** tab: tick **Allow Algo Trading**.
+4. **Inputs** tab: **Load**, choose `fundingpips10k_challenge.set`. If the trial isn't $10K, change `InpAccountSize` to the trial's size, otherwise the bot thinks it has already passed and never trades. Press **OK**.
+5. Turn on **Algo Trading** in the top toolbar (green).
+
+**5. Check it**
+- The bot's name is in the top right corner of the chart.
+- **File > Open Data Folder > MQL5 > Files > `opening_drive_journal.csv`** has a `start` line that says `challenge`, `risk 1.70` and `server offset 120 min` (180 in US summer time).
+- The **Experts** tab at the bottom shows no red errors.
+
+**Trading nights:** MT5 open and the PC on from before 10:30pm Malaysia time, Monday to Friday (9:30pm in US summer time), until the trade closes, at the latest about 5am. The next section lets the PC wake and sleep by itself.
+
 ## The PC wakes and sleeps by itself (24 Dec)
 
 FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be asleep: the PC wakes itself, the bot trades, and the PC goes back to sleep.
@@ -248,8 +279,7 @@ funded, own EA only, no VPS; the smallest earner in the book (steady choice: 3-w
 floating-drawdown / notional / concentration limits not stated in numbers.
 
 Other inputs: `InpAccountSize` = 100000, `InpFlatHHMM` = 1555, `InpOrbLastHHMM` = 1159, `InpMaxSpreadPts` = 6,
-`InpServerUsDst` = true for GMT+2/+3 servers (check the "server offset" in the first journal line: it should be 420 or
-480 minutes ahead of New York). Use a different `InpMagic` per chart.
+`InpServerUsDst` = true for GMT+2/+3 servers (check the "server offset" in the first journal line, counted from GMT: 120 in winter, 180 in US summer time). Use a different `InpMagic` per chart.
 
 ### Never-opposite link (Z at Lucid + the CFD accounts on one PC)
 Lucid bans opposite positions across a trader's accounts and firms, whatever the reason. All bots on the PC share one
@@ -293,9 +323,7 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
    in dry-run), mainly to check timing, restarts and the link on a live clock.
 
 ## Before any purchase (in order)
-1. Demo: any MT5 demo with US100 (or the FundingPips free trial). Run with `InpTradeEnabled=false` for 1 week (signals
-   only), then `true` for 2-4 weeks. Run the journal checker each week: every row must follow the rule, and direction
-   should match NQ on ~97%+ of days.
+1. Free trial at FundingPips with trading on. Send Claude the US100 Specification screenshot and the journal after 5 to 10 trades.
 2. Compare the demo fills with the backtest: average slippage at entry and at the stop (the model assumes 1.5 points round trip).
 3. Keep it on your own PC (no VPS at FundingPips or Goat). The PC must be on from 09:30 to 16:00 New York
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).
