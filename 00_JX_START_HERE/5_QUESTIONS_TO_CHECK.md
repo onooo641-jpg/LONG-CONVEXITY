@@ -12,8 +12,8 @@ In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100
 
 | # | Firm | How to get in | What I need | What it's worth |
 |---|---|---|---|---|
-| 1 | **AIFO** | Free trial (30 days): register, Dashboard, **+**, Free Trial | Specification screenshot | $10K account: $4,178 / $4,875 a year at $0, $2,934 / $3,655 at $5 a lot (contract size 1). Passes up to $5 |
-| 2 | **Audacity** | Free trial (no card, no ID, no time limit): audacity.capital/prop-firm-free-trial/ | Contract size of TECH100 only (Malaysia is not on its banned list) | Commission is $10/lot. $10K account: $3,201 / $3,733 a year if a lot is $10 per point, $3,335 / $3,856 at $20. At $1 it isn't worth buying ($1,055 / $1,359, and about half of first years lose) |
+| 1 | **AIFO** | Free trial (30 days): register, Dashboard, **+**, Free Trial | Specification screenshot | $10K account: $4,515 / $5,152 a year at $0, $3,312 / $3,896 at $5 a lot (contract size 1). Passes up to $5 |
+| 2 | **Audacity** | Free trial (no card, no ID, no time limit): audacity.capital/prop-firm-free-trial/ | Contract size of TECH100 only (Malaysia is not on its banned list) | Commission is $10/lot. $10K account: $3,945 / $4,450 a year if a lot is $10 per point, $4,072 / $4,605 at $20. At $1 it isn't worth buying ($1,566 / $1,678, and about 4 in 10 first years lose) |
 
 Optional: **Venus** (passes at every commission tested up to $10/lot; its real question is whether it pays, see the dashboard).
 

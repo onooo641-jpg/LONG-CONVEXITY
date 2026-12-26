@@ -35,6 +35,8 @@ FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be a
   - **FTMO:** `ftmo10k_challenge`, `ftmo10k_challenge_phase2`, `ftmo10k_funded` (0.84%), `ftmo10k_funded_after_first_payout` (0.9%, new), `ftmo10k_funded_once_392_ahead` (1.125%, new) once payouts are $392 more than all fees. Funded size limit 10 times the account; no more pause at +3%.
   - **FXIFY:** `fxify10k_challenge` (1.5%), `fxify10k_funded` (0.5%), `fxify10k_funded_after_first_payout` (0.75%). Size limit 6.67 times the account.
   - FTMO and FXIFY ban "overleveraging" without a number. At any warning, stop the bot and tell me.
+- **AIFO upgrades (26 Dec):** when an account ends and your AIFO payouts are at least **$632 more than all AIFO fees**, tick **90% split** and **Fast Payout** when you buy the next one (about $103 instead of $79). Below $632 ahead, buy the plain one. Bot files stay the same. With Fast Payout you can ask every day after the first payout.
+- **Audacity $10K:** ask for a payout when the profit is at least 10% ($1,000) if you can: you then keep 85% instead of 75%. The bot files don't change.
 - AIFO wants 3 trading days per phase: open and close one tiny trade by hand on each missing day. Buy one AIFO account only. It allows a VPS with a fixed IP, so your PC wouldn't have to be on.
 - **CMC $10K:** numbers are ready, commission included. It needs a bot for its own platform (Match-Trader), so there are no files yet.
 - All other files behave as before.

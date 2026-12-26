@@ -31,6 +31,11 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 
 ---
 
+## 26 December
+- **Paid upgrades, every firm that publishes a price:** AIFO's 90% split and daily payouts pass if bought only once $632 ahead (+4% to +9%, no extra cash, same first payout). BrightFunded earns more with extras but needs more cash; CMC and Blueberry don't gain.
+- **Two of my rules were out of date:** Audacity pays 85% from 10% profit ($4,233 / $4,892 at $10K, was $3,585 / $4,192), and Blueberry payouts now take up to 14 working days (about 2% less, 10 to 15 days later).
+- **Finotive with its real size limit:** 15% to 20% more, slightly more cash. Not used because of the payout cuts.
+
 ## 25 December
 **Mistake found, the biggest so far:** the simulator left out rules on the firms' own pages: days waiting for the funded account, no trading while a payout is processed, and most news deductions. The FundingPips $10K makes about $3,600 a year on the old settings, not $4,850, and the first money takes about 85 to 91 days, not 66 to 79. The account maths itself was right to the cent.
 

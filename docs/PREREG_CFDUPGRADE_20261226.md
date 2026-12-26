@@ -37,3 +37,6 @@ Stage 1: upgrades bought from day one need more own cash at every firm (AIFO +12
 **D. Buy the plain account first; buy the upgraded one only when, on the day of a purchase, payouts received are ahead of all fees by at least 1, 2, 4, 8 or 16 plain fees.**
 Known then: money received and paid so far. All upgrade combinations x the five levels at BrightFunded, CMC, AIFO, Blueberry Prime; no other setting changes.
 Same stage 1 (2016-23, seeds 1371-1374) and stage 2 rules (seeds 1381-1392). Only "no drawback" arms go on; there is no option class here.
+
+## Correction after the part D confirmation
+On an upgraded AIFO account the model moved the bigger-size switch to 16 upgraded fees ($1,643); the bot file says $1,264 (16 plain fees). Fixed to the plain fee, confirmation repeated on the same seeds, unchanged rules. Only AIFO is affected.

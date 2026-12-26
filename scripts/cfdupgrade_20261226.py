@@ -1,5 +1,5 @@
 """CFDUPGRADE (docs/PREREG_CFDUPGRADE_20261226.md): paid upgrades at their published price; Audacity's 85% step; Finotive's real size limit.
-uv run python -u -m scripts.cfdupgrade_20261226 a | s1 "<account>" | s2 "<account>" | wsf"""
+uv run python -u -m scripts.cfdupgrade_20261226 a | s1 "<account>" | s2 "<account>" | d1, d2 "<account>" | cost | wsf"""
 import itertools
 import json
 import sys
@@ -123,7 +123,7 @@ def s2(n, now):
 
 def main():
     R.load()
-    now = R.setup()
+    now = R.setup(upgrade=MODE[0] == "cost")
     if MODE[0] == "a":
         F, SS, cells = R.FIRMS, range(1361, 1369), []
         for n in (AU, "Audacity Ability One", "Blueberry Prime 10K", "Blueberry Flex 10K"):
@@ -133,6 +133,14 @@ def main():
         for v, a in cells:
             for q in N.POOLS:
                 show(f"{v} {q}", np.concatenate([r[(v, a, "66", q, s)] for s in SS]))
+    elif MODE[0] == "cost":                                                  # $5 a lot at contract 1 (AIFO); $10 a lot at $20 / $10 / $1 a point (Audacity)
+        cells = [("AIFO 2-Step 10K", "no commission", 0.), ("AIFO 2-Step 10K", "$5 a lot", 5.), (AU, "$20 a point", .5), (AU, "$10 a point", 1.), (AU, "$1 a point", 10.)]
+        SS = range(311, 315)
+        r = R.many([(n, replace(now[n], com=c), "66", q, s) for n, _, c in cells for q in N.POOLS for s in SS])
+        for n, t, c in cells:
+            for q in N.POOLS:
+                show(f"{n[:8]} {t} {q}", np.concatenate([r[(n, replace(now[n], com=c), "66", q, s)] for s in SS]))
+        print("smallest request, pause", now["AIFO 2-Step 10K"].m, now["AIFO 2-Step 10K"].pause)
     elif MODE[0] == "wsf":
         n = "WSFunded Ultra 10K"
         R.FIRMS[n + " 90"] = replace(R.FIRMS[n], split=.9)

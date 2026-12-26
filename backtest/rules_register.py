@@ -1462,7 +1462,7 @@ REGISTER["Audacity Ability One 100K (CFD bot)"] = {
     "daily_loss_limit": ("modelled", AUD1, "3% static daily drawdown."),
     "funded_drawdown_lock": ("modelled", AUD1, "Funded 3% daily / 6% static from initial balance."),
     "payout_rules": ("modelled", AUD, "Bi-weekly payouts; consistency score (best day / profit) <= 50% in the funded stage; "
-        "split up to 90% (75% modelled). Funded risk 0.5% keeps a day under the 5%-of-size guard."),
+        "split up to 90% (75% (85% when the profit is 10% or more, own page read 26 Dec) modelled). Funded risk 0.5% keeps a day under the 5%-of-size guard."),
     "scaling_plan_contract_caps": ("modelled", AUDKC, "Indices 1:100 on Ability One challenge and funded (read by Jx on the "
         "Knowledge Center, 22 Dec); sizing 0.4 x 100 = 40 because of the lot-size-abuse clause."),
     "move_to_live_or_callup": ("ok", "audacity.capital/knowledge-center/general/", "Scaling doubles the account; no trading "
