@@ -1,4 +1,4 @@
-"""CFDSTEP (docs/PREREG_CFDSTEP_20261226.md): COSTLIM=1 uv run python -u -m scripts.cfdstep_20261226 check | s1 | s2 "firm:M,..." """
+"""CFDSTEP (docs/PREREG_CFDSTEP_20261226.md): COSTLIM=1 uv run python -u -m scripts.cfdstep_20261226 check | s1 | s2 "firm:M,..." | info """
 import multiprocessing as mp
 import sys
 from dataclasses import replace
@@ -101,7 +101,7 @@ def job(j):
         w = Step(p, [f(V[n]), *map(f, B[n])], e, M)
         ev, req, lo = w.run()
         c = np.cumsum([v for _, v in ev])
-        out.append((*N.stats((ev, req, lo)), w.nbig / N._P["YRS"], w.big_days / w.days, (np.maximum.accumulate(c) - c).max()))
+        out.append((*N.stats((ev, req, lo)), w.nbig / N._P["YRS"], w.big_days / w.days, (np.maximum.accumulate(c) - c).max(), sum(v for t, v in ev if 365 < (t - lo) // DAY <= 730)))
     return key, np.array(out)
 
 
@@ -123,7 +123,7 @@ if __name__ == "__main__":
             for p in N.paths("16-23", 7, 60):
                 x, y = Step(p, [(F, a), *B[n]], "66", None).run(), C.World(p, F, a, "66", None).run()
                 bad += not np.allclose(N.stats(x), N.stats(y), equal_nan=True)
-            print(n, "different", bad, "of 60 | $100K:", B[n][0].fee, B[n][0].size, B[n][0].daily, flush=True)
+            print(n, "different", bad, "of 60 | $100K:", [(x.size, x.fee, x.act, x.reset, x.minpay, x.daily) for x, _ in B[n]], flush=True)
     if ARGS[0] == "s1":
         SS = (421, 422)
         r = many([((n, M, s), n, M, 0, "66", "16-23", s) for n in V for M in (None, 2, 4, 8) for s in SS])
@@ -153,3 +153,12 @@ if __name__ == "__main__":
                     fail += [f"{t} {q} {b}" for b in bad] + ([f"{t} {q} gain"] if g < .1 else [])
                     fail += [f"{t} {q} {e} profit" for e in ("full", "bad") if al("w", z, e, q)[:, 0].mean() < al("o", z, e, q)[:, 0].mean()]
             print(f"RESULT {n} M={M}:", "PASS" if not fail else "FAIL: " + "; ".join(fail), flush=True)
+    if ARGS[0] == "info":
+        SS = range(423, 427)
+        r = many([((n, M, e, q, s), n, M, 0, e, q, s) for n in V for M in (None, 8) for e in ("66", "bad") for q in N.POOLS for s in SS])
+        for n in V:
+            for q in N.POOLS:
+                al = lambda M, e="66": np.concatenate([r[n, M, e, q, s] for s in SS])
+                o, w = al(None), al(8)
+                for t, x, b in (("now", o, al(None, "bad")), ("climb", w, al(8, "bad"))):
+                    print(f"{n:24s} {q} {t:5s} {show(x)} | year 2 {np.median(x[:, 11]):6,.0f} | bad edge {b[:, 0].mean():6,.0f}" + (f" | {X.worse(o, w) or 'not worse'} | below the $10K result {np.mean(w[:, 0] < o[:, 0]):.0%}" if t == "climb" else ""), flush=True)
