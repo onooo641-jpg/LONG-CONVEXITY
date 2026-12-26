@@ -391,7 +391,7 @@ Some firms sell extras at checkout for a percentage of the fee. I tested every o
 | Lucid, Topstep, Elevate, TTP (futures) | No figure changes. Money comes about 2 working days later than shown |
 
 ## Waiting on you
-1. **FundingPips free trial on your PC** from Monday 28 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01), and the bot's journal after 5 to 10 trades. Then buy, around 5 to 12 January. Run `auto_pc/2_TEST_WAKE.bat` once.
+1. **FundingPips free trial on your PC** from Monday 28 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01), and the bot's journal after 5 to 10 trades. Then buy, around 5 to 12 January. **Discount for a first purchase (checked 26 Dec, not tried at checkout):** `XMAS22` 22% off (FundingPips' X post, end date unknown), else `BRIDGE` 22% (coupon site, last checked there 22 Dec), else a friend's Refer a Friend code, 20% off any account (official page). $77 becomes about $60-62. All figures here still use $77. Run `auto_pc/2_TEST_WAKE.bat` once.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).
 3. **CMC (optional):** nothing to do now. The commission is found. The bot would first have to be rebuilt for its platform.
 
