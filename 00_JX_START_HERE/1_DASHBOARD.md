@@ -34,30 +34,35 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
-### Option: a FundingPips spare for the evenings the main account sits out (26 Dec, corrected)
-A second challenge ($77, FundingPips) trades only when the main account doesn't. Never more than one trade an evening, and it is paid only from payouts. Figures are 2016-23 / 2024-26, slow payouts:
+### Two $10K accounts, best order (26 Dec)
+The second account is bought only from payouts. Figures are 2016-23 / 2024-26, slow payouts, before card and payout fees. "One" = one trade an evening over both accounts, "both" = both may trade once both are funded, "always" = each trades by itself.
 
-| Main $10K account | Profit alone | Profit with the spare | First payout, day (same) | Typical own cash before | After | First year with the spare |
-|---|---|---|---|---|---|---|
-| FundingPips 1-Step Flex | $5,141 / $5,859 | **$6,229 / $6,977** | 56 / 51 | $222 / $145 | $222 / $145 | $4,242 / $5,128 |
-| AIFO 2-Step | $4,390 / $5,238 | **$5,498 / $6,362** | 71 / 65 | $237 / $158 | $237 / $158 | $3,636 / $4,326 |
-| Audacity Ability One | $3,944 / $4,666 | **$5,106 / $6,224** | 140 / 122 | $395 / $237 | $395 / $237 | $2,871 / $3,787 |
-| Finotive 1-Phase | $3,807 / $4,542 | **$5,290 / $6,174** | 45 / 43 | $330 / $220 | $330 / $220 | $3,830 / $4,612 |
-| CMC Direct | $2,429 / $2,839 | **$4,384 / $5,071** | 39 / 39 | $596 / $447 | $513 / $447 | $2,732 / $3,431 |
-| Blueberry Prime 2-Step | $3,492 / $3,573 | **$4,428 / $4,622** | 91 / 91 | $421 / $336 | $382 / $336 | $2,839 / $3,150 |
-| WSFunded Ultra | $2,537 / $2,710 | **$4,137 / $4,472** | 94 / 98 | $237 / $237 | $237 / $237 | $2,589 / $2,949 |
-| FTMO 2-Step Swing | $2,077 / $2,584 | **$3,469 / $4,079** | 114 / 114 | $196 / $196 | $196 / $196 | $1,963 / $2,499 |
-| BrightFunded Bright | $1,883 / $2,026 | **$3,527 / $3,922** | 100 / 101 | $480 / $384 | $408 / $384 | $1,948 / $2,177 |
-| FXIFY Pay Later | $1,550 / $1,867 | **$2,933 / $3,635** | 133 / 119 | $99 / $89 | $99 / $89 | $1,197 / $1,603 |
-| Blueberry Flex 1-Step | $743 / $1,368 | **$2,222 / $3,192** | 197 / 168 | $465 / $310 | $465 / $310 | $224 / $1,071 |
+| $10K account | Buy first, then | Trades | Profit alone | With a spare, old order | Profit now | First payout alone, day | Now | Own cash alone | Now |
+|---|---|---|---|---|---|---|---|---|---|
+| FundingPips | FundingPips, FundingPips | both | $5,125 / $5,695 | $6,345 / $6,872 | **$7,790 / $8,898** | 53 / 49 | **53 / 49** | $213 / $145 | **$213 / $145** |
+| Finotive | Finotive, FundingPips | both | $3,797 / $4,458 | $5,319 / $6,074 | **$6,314 / $7,347** | 45 / 42 | **45 / 42** | $330 / $220 | **$330 / $220** |
+| Blueberry Prime | FundingPips, Blueberry Prime | both | $3,565 / $3,488 | $4,494 / $4,560 | **$6,261 / $6,791** | 93 / 88 | **53 / 49** | $420 / $336 | **$222 / $145** |
+| AIFO | FundingPips, AIFO | one | $4,516 / $5,043 | $5,528 / $6,277 | **$5,646 / $6,434** | 71 / 64 | **53 / 49** | $237 / $158 | **$222 / $145** |
+| Audacity | FundingPips, Audacity | one | $3,992 / $4,534 | $5,064 / $6,154 | **$5,363 / $6,316** | 142 / 115 | **53 / 49** | $474 / $237 | **$222 / $145** |
+| WSFunded | FundingPips, WSFunded | both | $2,592 / $2,642 | $4,148 / $4,444 | **$5,587 / $6,155** | 94 / 93 | **53 / 49** | $237 / $158 | **$222 / $145** |
+| FXIFY | FXIFY, FundingPips | always | $1,580 / $1,816 | $2,993 / $3,590 | **$4,933 / $5,914** | 136 / 119 | **136 / 119** | $99 / $89 | **$102 / $89** |
+| FTMO | FundingPips, FTMO | both | $2,086 / $2,497 | $3,496 / $4,001 | **$5,024 / $5,671** | 114 / 116 | **53 / 49** | $269 / $196 | **$222 / $145** |
+| CMC | CMC, FundingPips | one | $2,454 / $2,725 | $4,376 / $4,931 | **$4,376 / $4,931** | 37 / 39 | **37 / 39** | $637 / $447 | **$550 / $447** |
+| BrightFunded | FundingPips, BrightFunded | one | $1,942 / $1,939 | $3,501 / $3,845 | **$4,357 / $4,807** | 101 / 93 | **53 / 49** | $480 / $384 | **$222 / $145** |
+| Blueberry Flex | FundingPips, Blueberry Flex | one | $773 / $1,337 | $2,223 / $3,127 | **$3,970 / $4,542** | 191 / 168 | **53 / 49** | $465 / $310 | **$222 / $145** |
 
-- **All 11 passed** with the 30-day rule and the corrected loss limit: nothing worse, slow and quick payouts, weaker and stronger edge.
-- **The bot must let an account go first when it hasn't traded for 14 days.** Without that, 1 to 3 accounts a year would be closed for inactivity. My first version missed this.
-- **FundingPips + FundingPips is the closest call.** It failed one version of the test by $4 of own cash. It also means about 13 / 11 accounts bought a year at one firm, and FundingPips bans "churning and burning accounts" without giving a number.
-- **When:** after the first payout, once payouts stay $308 ahead of all fees after buying the spare. **The bot can do it now (v1.36):** in MT5 on 796 past days with a simulated second account it chose the right account every day, 0 mistakes. [How to switch it on](2_BOT_SETUP.md#new-in-v136-26-dec-two-accounts-share-the-evenings).
-- **What it does not do:** the first payout doesn't come sooner and the first own cash isn't lower. Only the profit after that rises.
+- **Buy FundingPips first, whichever other firm you want.** At Blueberry Prime, Blueberry Flex, WSFunded, BrightFunded, FTMO, AIFO and Audacity this gives more profit, a payout 15 to 138 days sooner and less own cash, all at once.
+- **Finotive and CMC stay first** because their first payout comes sooner than at FundingPips (about 7 days at Finotive, 10 to 16 at CMC). If own cash matters more to you, FundingPips first cuts it by a third or more there too, and CMC then earns about 20% more a year.
+- **FXIFY stays first** because it needs the least cash. Its result is a close call.
+- **Once both accounts are funded, both may trade on the same evening** where the table says "both". This is where the extra profit at FundingPips and Finotive comes from. FundingPips' rules allow the same direction on your own accounts. It failed at AIFO, Audacity, BrightFunded and Blueberry Flex, so there it stays at one trade.
+- **The price:** money already earned swings more. The bad-case fall at FundingPips goes from $1,506 / $1,160 to $1,792 / $1,366. Your own cash at risk stays about the same.
+- **Accounts bought a year:** about 15 / 13 at FundingPips with two accounts there. FundingPips bans "churning and burning accounts" without giving a number. A second firm spreads that.
+- **When to buy the second:** after the first payout, once payouts stay four of its fees ahead after buying it (FundingPips: $385 before, $308 after).
+- **An account without a trade for 14 days goes first,** because firms close accounts after 30.
+- **In the bot since v1.37:** 796 past days in MT5 with a simulated second account, 0 mistakes in both modes. [How to switch it on](2_BOT_SETUP.md#new-in-v137-26-dec-two-accounts-one-evening).
 
-**Can the trade itself be made better?** I tried 14 more changes to the stop, the exit and the entry, and slightly smaller trades at all 11 accounts. None passed. A second trade a day looked good in 2016-23 but earned almost nothing in the other years ([details](4_WHAT_FAILED.md)).
+**Can the trade itself be made better?** I tried 14 more changes to the stop, the exit and the entry, and slightly smaller trades at all 11 accounts. None passed ([details](4_WHAT_FAILED.md)).
+
 - **AIFO, buy with crypto:** AIFO pays back the way you bought, and bank payouts need 2 to 3 more business days. Crypto brings the first payout 2 to 4 days sooner, minus network and exchange costs.
 
 ### Before that: three waiting days cut out, for free

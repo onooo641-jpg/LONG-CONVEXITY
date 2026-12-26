@@ -25,3 +25,11 @@ Stage 1 (2016-23, slow, seeds 361-362): `worse()` empty and at least +3% against
 **Part C (Blueberry Prime, FundingPips first and `both`, against today's advice): PASS.** FXIFY `free` finished: **PASS**.
 **Bot (v1.37, `InpPairBoth`), written before the replay:** as v1.36, but if both files say funded, neither waits. MT5 replay "pairb" with the nine situations: bar 0 mistakes, and all earlier checks stay at 0.
 **Rule read again:** FundingPips article 34505029138449: "If you are copying trades between your own accounts in the same direction, this is permitted."
+
+## Results of D and E
+**D PASS:** Finotive, CMC, WSFunded, FTMO. **D FAIL:** AIFO, Audacity, BrightFunded, FXIFY, Blueberry Flex (own cash or losing first years a little higher), Blueberry Prime (average own cash just over 1% higher in one of four cells; it still passed C, against today's advice).
+**E PASS:** Finotive. **E FAIL:** FXIFY, although the stronger `free` passed there, so FXIFY is a close call (typical own cash jumps between one and two fees).
+**Adopted order per account:** FundingPips: second FundingPips, `both`. Finotive: Finotive first, FundingPips spare, `both`. Blueberry Prime, WSFunded, FTMO: FundingPips first, then X, `both` (WSFunded and FTMO by A + D; the direct comparison is repeated below as C). AIFO, Audacity, BrightFunded, Blueberry Flex: FundingPips first, then X, one trade a day. FXIFY: FXIFY first, `free` (close call). CMC: unchanged.
+Then: direct comparison C for WSFunded and FTMO, one table on seeds 401-406, and a repeat of every pass.
+
+**Finished (26 Dec 2026):** C for WSFunded and FTMO: PASS. All passes repeated with identical output. Bot v1.37 replay (run 51922262108): pairb 796 days, 717 trades, 0 mistakes; pair still 0; earlier checks still 0. Table: `docs/jx_runs/cfdorder_table_20261226.txt`.

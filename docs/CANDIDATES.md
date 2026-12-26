@@ -653,3 +653,4 @@ Not a separate idea, so not numbered.
 | CFDEDGE | 14 changes to the bot's trade: adaptive stop, VWAP / noise-band exit, noise-band entry, ridge day filter | `docs/PREREG_CFDEDGE_20261226.md` | **FAIL** stage 1: none reaches t 2.5 (best 2.18) |
 | CFDNOISE | Noise-band trade as a second trade (messy days, after a stop) on unseen years | `docs/PREREG_CFDNOISE_20261226.md` | **FAIL** stage 1: +0.049 stops, t 0.55 |
 | CFDTRIM | Challenge and funded sizes x0.94 / x0.88 at the eleven $10K accounts, corrected engine | `docs/PREREG_CFDTRIM_20261226.md` | **FAIL** stage 1 at all eleven |
+| CFDORDER | Order of the two $10K accounts: which is bought first, who trades, both on one evening | `docs/PREREG_CFDORDER_20261226.md` | **PASS** FundingPips first at 7 of 10 other firms; both funded accounts trade: FundingPips, Finotive, Blueberry Prime, WSFunded, FTMO; `free` only FXIFY (close call). FAIL the rest; order rules no gain |

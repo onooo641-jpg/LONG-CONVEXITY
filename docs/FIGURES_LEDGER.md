@@ -1138,3 +1138,6 @@ Raw output for every command above is in `docs/jx_runs/`.
 | Second trade on unseen years (CFDNOISE), fail | +0.049 stops, t 0.55 | `uv run python -u -m scripts.cfdnoise_20261226` | docs/jx_runs/cfdnoise_20261226.txt |
 | Slightly smaller trades (CFDTRIM), fail | no arm passes | `COSTLIM=1 uv run python -u -m scripts.cfdtrim_20261226 stage1` | docs/jx_runs/cfdtrim_stage1_20261226.txt |
 | Bot v1.36, two accounts share the days | 796 days, 249 trades, 0 mistakes | workflow `mt5 harness` run 17 (tag pair) | docs/jx_runs/cfdfills_harness_20261218.txt |
+| Two $10K accounts, best order, all eleven (CFDORDER) | dashboard table | `COSTLIM=1 uv run python -u -m scripts.cfdorder_20261226 table` (x2 identical) | docs/jx_runs/cfdorder_table_20261226.txt |
+| CFDORDER parts A to E | pass / fail per firm | `COSTLIM=1 uv run python -u -m scripts.cfdorder_20261226 a`, `b1`, `b2`, `c`, `d`, `e` (passes x2 identical) | docs/jx_runs/cfdorder_*_20261226.txt |
+| Bot v1.37, two funded accounts both trade | 796 days, 717 trades, 0 mistakes | workflow `mt5 harness` run 18 (tags pair, pairb) | docs/jx_runs/cfdfills_harness_20261218.txt |

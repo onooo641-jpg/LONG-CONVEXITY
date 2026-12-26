@@ -9,6 +9,8 @@ import numpy as np
 import scripts.cfdalive_20261226 as L
 
 P, R, N, X, C, FP, DAY = L.P, L.R, L.N, L.X, L.C, L.FP, L.DAY
+BEST = {FP: (FP, FP, "both"), "Finotive 1-Phase 10K": ("Finotive 1-Phase 10K", FP, "both"), "FXIFY Pay Later 200K 10K": ("FXIFY Pay Later 200K 10K", FP, "free"), "CMC Direct 10K": ("CMC Direct 10K", FP, "now"),
+        **{n: (FP, n, "both") for n in ("Blueberry Prime 10K", "WSFunded Ultra 10K", "FTMO Swing 10K")}, **{n: (FP, n, "now") for n in ("AIFO 2-Step 10K", "Audacity Ability One 10K", "BrightFunded 10K", "Blueberry Flex 10K")}}
 ARMS = ("both", "free", "chal", "high", "low", "due")
 
 
@@ -57,7 +59,7 @@ class Order(L.Alive):
                     self.n += 1
                     self.bought[k] = self.n
                     self.last[k] = t0
-            if len(self.b) == 1 and any(v > 0 and w <= t0 for w, v in self.b[0].ev):
+            if self.spec[1] and len(self.b) == 1 and any(v > 0 and w <= t0 for w, v in self.b[0].ev):
                 F = self.spec[1][0]
                 u = F.fee if F else N.FEE2
                 if pot - u >= P.KEEP * u:
@@ -82,10 +84,10 @@ class Order(L.Alive):
 def job(j):
     key, first, second, z, e, q, s, arm = j
     lim = lambda n: 21 if n.startswith("AIFO") else 30
-    F = lambda n: (V[n][0], C.ends(*V[n], z))
+    F = lambda n: (V[n][0], C.ends(*V[n], z)) if n else None
     out = []
     for p in N.paths(q, s):
-        w = Order(p, F(first), F(second), e, True, {0: lim(first), 1: lim(second)}, arm=arm)
+        w = Order(p, F(first), F(second), e, True, {0: lim(first), 1: lim(second or FP)}, arm=arm)
         ev, req, lo = w.run()
         c = np.cumsum([v for _, v in ev])
         out.append((*N.stats((ev, req, lo)), sum(v < 0 for _, v in ev) / N._P["YRS"], w.idle / w.days, w.two / w.days, (np.maximum.accumulate(c) - c).max()))
@@ -152,6 +154,14 @@ if __name__ == "__main__":
                 if not bad and g >= .03 and (best is None or g > best[0]):
                     best = (g, m)
             print(f"PICK {n}:{best[1] if best else 'none'}", flush=True)
+    if ARGS[0] == "table":                                                  # the adopted order per account next to the account alone and the old advice, one set of histories
+        SS = range(401, 407)
+        r = many([((n, v, q, s), a, b, 0, "66", q, s, m) for n in V for v, a, b, m in (("alone", n, None, "now"), ("spare", n, FP, "now"), ("new", *BEST[n])) for q in N.POOLS for s in SS])
+        for n in sorted(V, key=lambda n: -np.concatenate([r[n, "new", "24-26", s] for s in SS])[:, 0].mean()):
+            for v in ("alone", "spare", "new"):
+                for q in N.POOLS:
+                    o = np.concatenate([r[n, v, q, s] for s in SS])
+                    print(f"{n:24s} {v:5s} {q} {show(o)} | first payout {np.nanmedian(o[:, 6]):.0f}" + (f" | {BEST[n]}" if v == "new" else ""), flush=True)
     if ARGS[0] in ("b2", "c", "d", "e"):
         for x in ARGS[1].split(","):
             n, m = pick(x.split(":")[0])[0], x.split(":")[1]

@@ -1,0 +1,18 @@
+Finotive 1-Phase 10K     slow  16-23 now  5,259 | day  46 slow 121 | cash  330 /  1162 | year 1  3,722 | red  5.1% | bought/yr 17.7 | no trade 21%, two trades 0% | worst fall bad case 1,739
+Finotive 1-Phase 10K     slow  16-23 new  6,251 | day  46 slow 121 | cash  330 /  1162 | year 1  4,090 | red  5.4% | bought/yr 20.1 | no trade 19%, two trades 9% | worst fall bad case 2,044 | +18.9% not worse
+Finotive 1-Phase 10K     slow  24-26 now  6,166 | day  42 slow 105 | cash  220 /   880 | year 1  4,536 | red  1.4% | bought/yr 15.4 | no trade 26%, two trades 0% | worst fall bad case 1,413
+Finotive 1-Phase 10K     slow  24-26 new  7,450 | day  42 slow 105 | cash  220 /   880 | year 1  5,107 | red  1.4% | bought/yr 18.0 | no trade 22%, two trades 11% | worst fall bad case 1,736 | +20.8% not worse
+Finotive 1-Phase 10K     quick 16-23 now  5,461 | day  39 slow 109 | cash  330 /  1210 | year 1  3,925 | red  4.9% | bought/yr 18.2 | no trade 19%, two trades 0% | worst fall bad case 1,791
+Finotive 1-Phase 10K     quick 16-23 new  6,580 | day  39 slow 109 | cash  330 /  1210 | year 1  4,438 | red  5.0% | bought/yr 20.7 | no trade 16%, two trades 9% | worst fall bad case 1,956 | +20.5% not worse
+Finotive 1-Phase 10K     quick 24-26 now  6,259 | day  36 slow  98 | cash  220 /   935 | year 1  4,916 | red  1.8% | bought/yr 15.8 | no trade 23%, two trades 0% | worst fall bad case 1,505
+Finotive 1-Phase 10K     quick 24-26 new  7,524 | day  36 slow  98 | cash  220 /   935 | year 1  5,431 | red  1.8% | bought/yr 18.8 | no trade 19%, two trades 11% | worst fall bad case 1,711 | +20.2% not worse
+RESULT E both Finotive 1-Phase 10K: PASS
+FXIFY Pay Later 200K 10K slow  16-23 now  2,901 | day 140 slow 330 | cash  104 /   425 | year 1  1,127 | red 19.6% | bought/yr 12.2 | no trade 33%, two trades 0% | worst fall bad case 1,097
+FXIFY Pay Later 200K 10K slow  16-23 new  3,892 | day 140 slow 330 | cash  109 /   417 | year 1  1,162 | red 19.6% | bought/yr 14.3 | no trade 31%, two trades 11% | worst fall bad case 1,220 | +34.2% ['own cash']
+FXIFY Pay Later 200K 10K slow  24-26 now  3,567 | day 119 slow 260 | cash   89 /   257 | year 1  1,610 | red 13.1% | bought/yr 10.9 | no trade 36%, two trades 0% | worst fall bad case   916
+FXIFY Pay Later 200K 10K slow  24-26 new  4,758 | day 119 slow 260 | cash   89 /   257 | year 1  1,769 | red 13.1% | bought/yr 13.0 | no trade 34%, two trades 12% | worst fall bad case 1,131 | +33.4% not worse
+FXIFY Pay Later 200K 10K quick 16-23 now  3,149 | day 127 slow 304 | cash  102 /   425 | year 1  1,302 | red 18.4% | bought/yr 12.6 | no trade 31%, two trades 0% | worst fall bad case 1,124
+FXIFY Pay Later 200K 10K quick 16-23 new  4,259 | day 127 slow 304 | cash  104 /   425 | year 1  1,216 | red 18.5% | bought/yr 15.0 | no trade 28%, two trades 11% | worst fall bad case 1,242 | +35.3% ['own cash', 'year 1']
+FXIFY Pay Later 200K 10K quick 24-26 now  3,660 | day 113 slow 254 | cash   89 /   280 | year 1  1,701 | red 12.1% | bought/yr 11.3 | no trade 34%, two trades 0% | worst fall bad case   963
+FXIFY Pay Later 200K 10K quick 24-26 new  4,914 | day 113 slow 254 | cash   89 /   280 | year 1  1,866 | red 12.1% | bought/yr 13.9 | no trade 30%, two trades 13% | worst fall bad case 1,182 | +34.3% not worse
+RESULT E both FXIFY Pay Later 200K 10K: FAIL: slow 16-23 own cash; quick 16-23 own cash; quick 16-23 year 1
