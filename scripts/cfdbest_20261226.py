@@ -38,54 +38,59 @@ def outcomes():
     return out, (1 - share, share)
 
 
+def tables():
+    """transition tables, built once: (2, actions, balances, balances) plus the chance to fail and to pass"""
+    O, w = outcomes()
+    ng = len(GRID)
+    R = {}
+    for ph in ("c", "f"):
+        P, fl, tp = np.zeros((2, len(ACT), ng, ng), np.float32), np.zeros((2, len(ACT), ng)), np.zeros((2, len(ACT), ng))
+        for c, a in itertools.product((0, 1), range(len(ACT))):
+            x = O[c][a]
+            nb = GRID[:, None] + x[None, :]
+            dead = (nb <= LO + 1e-9) | (x[None, :] <= -.02 * (1 + np.minimum(GRID, 0))[:, None])
+            win = (nb >= .1205 - 1e-9) & ~dead if ph == "c" else np.zeros_like(dead)
+            fl[c, a], tp[c, a] = dead.mean(1), win.mean(1)
+            g = np.clip((nb - LO) / H, 0, ng - 1 - 1e-9)
+            k, live = g.astype(int), ~(dead | win) / x.size
+            row = np.repeat(np.arange(ng), x.size) * ng
+            P[c, a] = (np.bincount(row + k.ravel(), ((1 - g + k) * live).ravel(), ng * ng) + np.bincount(row + k.ravel() + 1, ((g - k) * live).ravel(), ng * ng)).reshape(ng, ng)
+        R[ph] = (P, fl, tp)
+    return R, w
+
+
 def solve(L, M, wait=4, cyc=10):
     """-> policy arrays; time in calendar days"""
-    O, w = outcomes()
-    day = 1.4
-    ng = len(GRID)
+    (R, w), day, ng = TAB[0], 1.4, len(GRID)
 
-    def move(V_, fail, top=None):
-        """expected value of every action at every balance: (2, actions, balances)"""
-        q = np.empty((2, len(ACT), ng))
-        for c in (0, 1):
-            for a in range(len(ACT)):
-                nb = GRID[:, None] + O[c][a][None, :]
-                dead = (nb <= LO + 1e-9) | (O[c][a][None, :] <= -.02 * (1 + np.minimum(GRID, 0))[:, None])
-                if top is not None:
-                    v = np.where(nb >= .1205 - 1e-9, top, np.interp(nb, GRID, V_))
-                else:
-                    v = np.interp(nb, GRID, V_)
-                q[c, a] = np.where(dead, fail, v).mean(1)
-        return q
+    def best(ph, V_, fail, top=0.):
+        P, fl, tp = R[ph]
+        q = P @ V_.astype(np.float32) + fl * fail + tp * top
+        return day + w[0] * q[0].min(0) + w[1] * q[1].min(0), q.argmin(1)
 
-    pay = lambda b: np.where(b >= .01 - 1e-9, -M * b * 100, 1e9)
+    pay = np.where(GRID >= .0102, -M * GRID * 100, 1e9)
     v0, Vc = 40., np.full(ng, 40.)
     F = [np.full(ng, 20.) for _ in range(cyc + 1)]
-    for it in range(400):
-        fail = v0 + L * .9
-        # after the request date: ask at once when 1% is there, else trade on
-        for _ in range(3):
-            q = move(F[cyc], fail)
-            F[cyc] = np.minimum(pay(GRID), day + w[0] * q[0].min(0) + w[1] * q[1].min(0))
-        pf = [q.argmin(1)]
-        for t in range(cyc - 1, -1, -1):
-            q = move(F[t + 1], fail)
-            F[t] = day + w[0] * q[0].min(0) + w[1] * q[1].min(0)
-            pf.append(q.argmin(1))
-        top = wait * day + np.interp(0., GRID, F[0])
-        q = move(Vc, fail, top)
-        q[:, 0, :] += 1e-6
-        Vc = day + w[0] * q[0].min(0) + w[1] * q[1].min(0)
-        n = np.interp(0., GRID, Vc)
-        if it > 30 and abs(n - v0) < 1e-3:
+    for it in range(600):
+        fail, pf = v0 + L * .9, []
+        for t in range(cyc, -1, -1):
+            v, k = best("f", F[min(t + 1, cyc)], fail)
+            F[t] = np.minimum(pay, v) if t == cyc else v
+            pf.append(k)
+        Vc, pc = best("c", Vc, fail, wait * day + np.interp(0., GRID, F[0]))
+        n = float(np.interp(0., GRID, Vc))
+        if it > 60 and abs(n - v0) < 1e-4:
             break
         v0 = n
-    return dict(c=q.argmin(1), f=np.array(pf[::-1]), v=v0)
+    return dict(c=pc, f=np.array(pf[::-1]), v=v0, it=it)
+
+
+TAB = [None]
 
 
 def act(funded, bal, K, clean, due, t0):
     o = OPT[0]
-    b = int(np.clip(round((bal / K - LO) / H), 0, len(GRID) - 1))
+    b = int(np.clip(np.floor((bal / K - LO) / H + 1e-6), 0, len(GRID) - 1))
     if not funded:
         return ACT[o["c"][clean][b]]
     left = 10 if due is None else max(0, int(np.ceil((due - t0) / DAY * 5 / 7)))
@@ -115,13 +120,17 @@ def many(jobs):
         return dict(p.imap_unordered(job, jobs, chunksize=1))
 
 
+def one(g):
+    return g, solve(*g)
+
+
 def solves(gs):
     with mp.get_context("fork").Pool(4) as p:
-        return dict(zip(gs, p.starmap(solve, gs)))
+        return dict(p.imap(one, gs, chunksize=1))
 
 
 day = lambda x: np.minimum(x[:, 2], 365).mean()
-show = lambda o: f"{o[:, 0].mean():6,.0f} | day {N.med(o[:, 2]):3.0f} mean {day(o):5.1f} | cash {N.med(o[:, 3]):4.0f} / {N.med(o[:, 3], .95):4.0f} | year 1 {np.median(o[:, 4]):6,.0f} | red {np.mean(o[:, 4] < 0):5.1%} | first {np.nanmedian(o[:, 6]):4.0f}"
+show = lambda o: f"{o[:, 0].mean():6,.0f} | day {N.med(o[:, 2]):3.0f} mean {day(o):5.1f} | cash {N.med(o[:, 3]):4.0f} / {N.med(o[:, 3], .95):4.0f} | year 1 {np.median(o[:, 4]):6,.0f} | red {np.mean(o[:, 4] < 0):5.1%} | first {np.nanmedian(o[:, 6]):4.0f} | request day mean {np.minimum(o[:, 7], 365).mean():4.0f}"
 
 
 def policy(o):
@@ -139,11 +148,13 @@ if __name__ == "__main__":
                 assert np.allclose(N.stats(C.World(p, None, V, "66", None).run()), N.stats(N.run_o(p, V, "66")), equal_nan=True)
         import time
         t = time.time()
+        TAB[0] = tables()
         o = solve(0, 0)
-        print("rule off equals the plan on 80 histories; one solution takes", round(time.time() - t), "s; expected days to the first request", round(o["v"], 1))
+        print("rule off equals the plan on 80 histories; one solution takes", round(time.time() - t), "s; expected days to the first request", round(o["v"], 1), "rounds", o["it"])
     if ARGS[0] == "fit":
         import pickle
-        G = list(itertools.product((0, 3, 6, 10, 15, 25, 40), (0, 1, 3)))
+        TAB[0] = tables()
+        G = list(itertools.product((0, 3, 6, 10, 15), (0, 3, 6)))
         pickle.dump(solves(G), open(ARGS[1], "wb"))
     if ARGS[0] in ("s1", "s2"):
         import pickle
@@ -157,7 +168,7 @@ if __name__ == "__main__":
             w = al(g)
             bad = X.worse(o, w) + (["profit"] if w[:, 0].mean() < o[:, 0].mean() else [])
             print(f"L {g[0]} M {g[1]}".ljust(12), show(w), "|", f"{w[:, 0].mean() / o[:, 0].mean() - 1:+.1%} {day(w) - day(o):+.1f} days", bad or "not worse")
-            print("            ", policy(POL[g]))
+            print("            ", "calculated value", round(POL[g]["v"], 1), policy(POL[g]))
             if not bad and day(w) - day(o) <= -3:
                 ok.append((day(w), g))
         print("PICK", min(ok)[1] if ok else "none")

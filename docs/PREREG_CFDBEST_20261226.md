@@ -7,3 +7,7 @@ The rule applies until the first request; afterwards the plan is unchanged.
 **Known at the decision:** closed balance, the 09:30-09:36 move, the request date.
 **Stage 1** (full account simulator, 2016-23, slow, seeds 1471-1472): an arm goes on if the mean first-payout day is at least 3 days sooner, mean profit not lower, `cfdfair.worse()` empty. Pick: fewest mean days.
 **Stage 2** (seeds 1481-1484, both pools, slow and quick; edges 66, full, bad): the same in every edge-66 cell; profit at full and bad no more than 1% lower. A pass is repeated, checked against the conduct rules (a size that rises after a loss is "risk") and then built into the bot. No second look.
+
+## Correction (written before the corrected run)
+The first stage 1 run is void (`cfdbest_s1_stallbug_20261226.txt`): the calculated fastest rule averaged 114 days in the simulator against 40 calculated. Cause: a balance just under 1% was rounded to 1%, where the rule expects the request and may stop trading, but the account cannot request yet, so it waited for ever. Fixed: balances are rounded down and a request counts from the first step above 1%. **Self-check:** with L = 0, M = 0 the simulator's mean request day must be within 5 days of the calculated value.
+Changed at the same time: M = 0, 3, 6 (1% of payout is worth about 5 to 6 days of the plan's profit, so 1 was too low and 6 was missing) and L = 0, 3, 6, 10, 15 (higher L only got slower). Same seeds and same bars. No further change after this.
