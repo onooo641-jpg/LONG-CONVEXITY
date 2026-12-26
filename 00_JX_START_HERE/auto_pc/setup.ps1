@@ -1,15 +1,24 @@
-# START.bat opens this. It puts the bot on the right chart with the right settings, switches settings when you pass or get
-# paid, sets up the nightly wake-up and makes the report for Claude. It never trades, never sees or asks for a password.
-param([string]$Do = '', [string]$Terminal = '', [switch]$Offline, [switch]$Yes, [switch]$NoWake)
+# START.bat opens this. No menu: it looks at MT5, works out what to do, does it, and asks a yes/no question only when it cannot know.
+# It never trades and never asks for a password.
+param([string]$Terminal = '', [switch]$Offline)
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'night.ps1')
+$Answers = $null                                             # the test fills these in instead of a person
+$Fake = $null
 
-$Stages = [ordered]@{
-    '1' = @{ Name = 'Free trial, or a new / reset $77 account'; Set = 'fundingpips10k_challenge_budget154.set' }
-    '2' = @{ Name = 'I passed: new funded account';             Set = 'fundingpips10k_funded.set' }
-    '3' = @{ Name = 'My first payout has arrived';              Set = 'fundingpips10k_funded_after_first_payout.set' }
-    '4' = @{ Name = 'Payouts are $308 or more above all fees';  Set = 'fundingpips10k_funded_once_300_ahead.set' }
+$Sets = @{
+    '1' = @{ Name = 'challenge or free trial';                    Set = 'fundingpips10k_challenge_budget154.set' }
+    '2' = @{ Name = 'funded, before the first payout';            Set = 'fundingpips10k_funded.set' }
+    '3' = @{ Name = 'funded, after the first payout';             Set = 'fundingpips10k_funded_after_first_payout.set' }
+    '4' = @{ Name = 'funded, payouts well above the fees';        Set = 'fundingpips10k_funded_once_300_ahead.set' }
 }
+$Inv = [Globalization.CultureInfo]::InvariantCulture
+
+function Read-Answer([string]$q) {
+    if ($null -ne $script:Answers) { $a, $script:Answers = $script:Answers; $script:Answers = @($script:Answers); Write-Host "$q -> $a"; return "$a" }
+    return Read-Host $q
+}
+function Ask-Yes([string]$q) { while ($true) { $a = (Read-Answer "$q (Y/N)").Trim().ToUpper(); if ($a -in 'Y', 'YES') { return $true }; if ($a -in 'N', 'NO') { return $false } } }
 
 # files: next to this script (the ZIP) or in the repo
 function Get-Src([string]$Name) {
@@ -45,7 +54,7 @@ function Invoke-Probe($T) {
         }
         Close-Terminal $T
     }
-    throw 'MT5 did not answer. Open MT5, check that you are logged in (bottom right shows numbers, not "No connection"), then try again.'
+    throw 'MT5 did not answer.'
 }
 
 function Install-Files($T) {
@@ -58,7 +67,7 @@ function Install-Files($T) {
         if (Test-Path $ex) { Remove-Item $ex }
         Start-Process (Join-Path $T.Root 'metaeditor64.exe') -ArgumentList "/compile:`"$mq`"" -Wait
         for ($i = 0; $i -lt 30 -and -not (Test-Path $ex); $i++) { Start-Sleep -Seconds 1 }
-        if (-not (Test-Path $ex)) { throw "The bot could not be built ($n). Send Claude a photo of this window." }
+        if (-not (Test-Path $ex)) { throw "The bot could not be built ($n)." }
     }
 }
 
@@ -74,114 +83,142 @@ function Get-Status([string[]]$Lines, [double]$Size) {
             $sum += $p; $bal = $b; $last = "$($f[1].Substring(0,10)) $($f[4]) $($p.ToString('+0.00;-0.00', $inv))"
             $say = 'Nothing to do. Leave MT5 open.'
         }
-        if ($f[3] -eq 'skip' -and $f[4] -like 'challenge target reached*') { $say = 'TARGET REACHED. Check the FundingPips dashboard. When you have the funded login: START.bat, choice 2.' }
-        if ($f[3] -eq 'skip' -and $f[4] -like 'payout secured*') { $say = 'PAYOUT READY. Request it on the FundingPips dashboard as soon as it lets you. When it arrives: START.bat, choice 3.' }
-        if ($f[3] -eq 'entry' -and $f[4] -eq 'FAILED') { $say = 'PROBLEM: an order was refused. Make the report (choice 5) and send it to Claude.' }
+        if ($f[3] -eq 'skip' -and $f[4] -like 'challenge target reached*') { $say = 'TARGET REACHED. Check the FundingPips dashboard. When you have the funded login: log in to it in MT5, then double-click START.' }
+        if ($f[3] -eq 'skip' -and $f[4] -like 'payout secured*') { $say = 'PAYOUT READY. Request it on the FundingPips dashboard as soon as it lets you. When it arrives: double-click START.' }
+        if ($f[3] -eq 'entry' -and $f[4] -eq 'FAILED') { $say = 'PROBLEM: an order was refused. Send Claude FOR_CLAUDE.txt from the desktop.' }
     }
     if ($bal -gt 0 -and $Size -gt 0 -and $bal -le $Size * 0.905) { $say = 'The account has probably FAILED. Check the FundingPips dashboard and tell Claude before you pay again.' }
     return [pscustomobject]@{ Trades = $n; Sum = $sum; Balance = $bal; Last = $last; Say = $say }
 }
 function Get-AllLines { @(foreach ($j in Find-Journals) { foreach ($o in @(Get-ChildItem (Join-Path $j.DirectoryName 'opening_drive_journal_*.csv') -ErrorAction SilentlyContinue)) { Get-Content $o.FullName } }) + @(Read-Journals) }
 
+function Read-Pairs([string]$Path) { $h = @{}; if (Test-Path $Path) { foreach ($l in Get-Content $Path) { $k, $v = $l -split '=', 2; if ($k) { $h[$k] = $v } } }; return $h }
+function Get-Stage($T) { Read-Pairs (Join-Path $T.Data 'MQL5\Files\opening_drive_stage.txt') }
+function Get-Payouts($T) {
+    $f = Join-Path $T.Data 'MQL5\Files\opening_drive_payouts.csv'; $sum = 0.0
+    if (Test-Path $f) { foreach ($l in Get-Content $f) { $sum += [double]::Parse(($l -split ',')[1], $Inv) } }
+    return $sum
+}
+# which funded file: 4 once payouts are $308 above the fees, 3 after any payout, otherwise 2. The first account is the free trial.
+function Get-Funded([double]$Paid, [int]$Challenges) {
+    if ($Paid -le 0) { return '2' }
+    if ($Paid - 77 * [Math]::Max(1, $Challenges - 1) -ge 308) { return '4' }
+    return '3'
+}
+
 function New-Report {
     $out = Join-Path ([Environment]::GetFolderPath('Desktop')) 'FOR_CLAUDE.txt'
     $r = @("OpeningDrive report $(Get-Date -Format 'yyyy-MM-dd HH:mm')")
     foreach ($t in @(Get-Terminals)) {
-        foreach ($f in 'pc_probe.txt', 'opening_drive_stage.txt') { $p = Join-Path $t.Data "MQL5\Files\$f"; if (Test-Path $p) { $r += "== $f"; $r += @(Get-Content $p) } }
+        foreach ($f in 'pc_probe.txt', 'opening_drive_stage.txt', 'opening_drive_payouts.csv') { $p = Join-Path $t.Data "MQL5\Files\$f"; if (Test-Path $p) { $r += "== $f"; $r += @(Get-Content $p | Where-Object { $_ -notlike 'account=*' }) } }
     }
     $r += '== journal'; $r += @(Get-AllLines)
     $r += '== night log'; if (Test-Path $Log) { $r += @(Get-Content $Log -Tail 60) }
     [IO.File]::WriteAllLines($out, [string[]]$r)
-    return $out
 }
 
+function Install-Mt5 {
+    Write-Host 'MT5 is not on this PC yet. Installing it from MetaQuotes, its maker. This takes a few minutes.'
+    $exe = Join-Path $env:TEMP 'mt5setup.exe'
+    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+    $ProgressPreference = 'SilentlyContinue'
+    Invoke-WebRequest -Uri 'https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe' -OutFile $exe -UseBasicParsing
+    $sig = Get-AuthenticodeSignature $exe
+    if ($sig.Status -ne 'Valid' -or $sig.SignerCertificate.Subject -notlike '*MetaQuotes*') { throw 'The MT5 installer is not signed by MetaQuotes. Not started. Install MT5 yourself from metatrader5.com.' }
+    Start-Process $exe -ArgumentList '/auto' | Out-Null
+    for ($i = 0; $i -lt 120 -and -not @(Get-Terminals).Count; $i++) { Start-Sleep -Seconds 5 }
+    if (-not @(Get-Terminals).Count) { throw 'MT5 was not installed. Install it from metatrader5.com, open it once, then double-click START again.' }
+    Start-Sleep -Seconds 20
+}
 function Select-Terminal {
+    if (-not @(Get-Terminals).Count) { Install-Mt5 }
     $a = @(Get-Terminals)
     if ($Terminal) { return $a | Where-Object { $_.Root -eq $Terminal } | Select-Object -First 1 }
-    if ($a.Count -eq 0) { throw 'MT5 is not installed yet, or was never opened. Install it, log in with your FundingPips login (tick "Save password"), then start START.bat again.' }
     if ($a.Count -eq 1) { return $a[0] }
-    Write-Host 'More than one MT5 is installed:'
-    for ($i = 0; $i -lt $a.Count; $i++) { Write-Host "  $($i + 1)  $($a[$i].Root)" }
-    $k = [int](Read-Host 'Which one is the FundingPips one? Type its number')
-    return $a[$k - 1]
+    $b = @($a | Where-Object { (Get-Stage $_).Count })                       # the one used before
+    if ($b.Count -eq 1) { return $b[0] }
+    foreach ($x in $a) { if (Ask-Yes "Is this the MT5 you use for FundingPips? $($x.Root)") { return $x } }
+    throw 'No MT5 chosen.'
 }
 
-function Set-Stage([string]$Key) {
-    $s = $Stages[$Key]; $t = Select-Terminal
-    if (-not $t) { throw 'That MT5 was not found.' }
-    $ny = Get-Ny; $m = $ny.Hour * 60 + $ny.Minute
-    if (-not $Offline) {
-        if ((Get-BotState @(Read-Journals) $ny) -eq 'open') { throw 'A trade is open right now. Do this after it has closed.' }
-        if ($ny.DayOfWeek -notin 'Saturday', 'Sunday' -and $m -ge 560 -and $m -le 585) { throw 'The market opens about now. Try again in half an hour.' }
-    }
-    if (-not $Yes) {
+# MT5's answers. Not logged in: opens MT5 and waits for you.
+function Get-Account($T) {
+    while ($true) {
+        $p = Invoke-Probe $T
+        if ($Offline) { foreach ($k in $script:Fake.Keys) { $p[$k] = "$($script:Fake[$k])" } }
+        if ($p['connected'] -eq '1' -and $p['robots_account'] -eq '1' -and $p['account_trading'] -eq '1' -and $p['symbol']) { return $p }
         Write-Host ''
-        Write-Host 'First: MT5 must be logged in to the right account (File > Login to Trade Account, tick "Save password").'
-        if ($Key -eq '2') { Write-Host 'Use the NEW login FundingPips sent you after you passed.' }
-        [void](Read-Host 'Logged in? Press Enter')
+        if ($p['connected'] -eq '1') { Write-Host 'This login may not trade (perhaps it is the read-only password, or the account is closed).' -ForegroundColor Yellow }
+        Write-Host 'MT5 opens now. In MT5: File > Login to Trade Account. Type the login, password and server from FundingPips.' -ForegroundColor Yellow
+        Write-Host 'Tick "Save password". Never type the password in this window.' -ForegroundColor Yellow
+        if (-not @(Get-Proc $T).Count) { Start-Process $T.Exe }
+        [void](Read-Answer 'Logged in? Press Enter')
+        Close-Terminal $T
     }
-    Write-Host 'Working. MT5 opens and closes by itself for 1 to 2 minutes. Do not touch it.'
+}
+
+# puts the bot on the chart with the settings for this stage and checks that it really started
+function Set-Bot($T, $P, [string]$Key, [double]$Size, [bool]$NewLog) {
+    $s = $Sets[$Key]; $files = Join-Path $T.Data 'MQL5\Files'; $j = Join-Path $files 'opening_drive_journal.csv'
+    $txt = Convert-Set ([IO.File]::ReadAllText((Get-Src $s.Set))) $Size
+    [IO.File]::WriteAllText((Join-Path $T.Data 'MQL5\Presets\openingdrive_now.set'), $txt, [Text.Encoding]::Unicode)
+    if ($NewLog -and (Test-Path $j)) { Move-Item $j (Join-Path $files "opening_drive_journal_$(Get-Date -Format 'yyyyMMdd_HHmmss').csv") }
+    Start-Robot $T 'OpeningDriveScaled' $P['symbol'] 'openingdrive_now.set'
+    for ($i = 0; $i -lt 60 -and -not (Test-Bot $T); $i++) { Start-Sleep -Seconds 2 }
+    if (-not (Test-Bot $T)) { throw 'The bot did not start.' }
+    $risk = [regex]::Match($txt, $(if ($Key -eq '1') { '(?m)^InpEvalRiskPct=([^\r\n]*)' } else { '(?m)^InpRiskPct=([^\r\n]*)' })).Groups[1].Value
+    $want = 'risk ' + ([double]::Parse($risk, $Inv)).ToString('0.00', $Inv) + $(if ($Key -eq '1') { ' challenge' } else { ' funded' })
+    $start = @(Read-Journals $j) | Where-Object { $_ -match ',start,' } | Select-Object -Last 1
+    if ("$start" -notlike "*$want*") { throw "The bot started with other settings than expected ($want)." }
+}
+
+function Invoke-Start {
+    $t = Select-Terminal
+    $old = Get-Stage $t; $ny = Get-Ny; $m = $ny.Hour * 60 + $ny.Minute
+    if (-not $Offline) {
+        if ((Get-BotState @(Read-Journals) $ny) -eq 'open') { Write-Host 'A trade is open. All good, nothing to do. Come back after it has closed.' -ForegroundColor Green; return }
+        if ($ny.DayOfWeek -notin 'Saturday', 'Sunday' -and $m -ge 555 -and $m -le 585) { Write-Host 'The market opens about now, so nothing was changed. Double-click START again in half an hour.' -ForegroundColor Yellow; return }
+    }
+    Write-Host 'Working for 1 to 3 minutes. MT5 opens and closes by itself. Do not touch it.'
     Close-Terminal $t
     Install-Files $t
-    $p = Invoke-Probe $t
-    if (-not $p['symbol']) { throw 'No Nasdaq 100 symbol was found. Check that MT5 is logged in, then try again.' }
-    if (-not $Offline) {
-        if ($p['connected'] -ne '1') { throw 'MT5 is not connected. Log in again and tick "Save password", then try again.' }
-        if ($p['robots_account'] -ne '1' -or $p['account_trading'] -ne '1') { throw 'This login may not trade with robots. Is it the right login (not the read-only one)? If yes, tell Claude.' }
-        if ([int]$p['open_positions'] -gt 0) { throw 'This account has an open trade. Do this after it has closed.' }
+    $p = Get-Account $t
+    if ([int]$p['open_positions'] -gt 0) { throw 'This account has an open trade. Double-click START again after it has closed.' }
+    if ($p['robots_terminal'] -ne '1' -or $p['robots_chart'] -ne '1') { throw 'MT5 does not allow robots. In MT5: Tools > Options > Expert Advisors > tick "Allow algorithmic trading". Then double-click START again.' }
+    $bal = [double]::Parse($p['balance'], $Inv)
+    $n = [int]$(if ($old['challenges']) { $old['challenges'] } else { 0 }); $key = $old['stage']; $size = 0.0
+    if ($old['size']) { $size = [double]::Parse($old['size'], $Inv) }
+    $new = $old['account'] -ne $p['account']
+    $st = Get-Status @(Read-Journals) $size
+    if ($new) {
+        $size = Get-Size $bal
+        if ($size -eq 0) { throw "The balance is $bal. That fits no usual account size." }
+        if ($old.Count -and (Ask-Yes 'New account found. Is it the FUNDED account you got after passing?')) { $key = Get-Funded (Get-Payouts $t) $n } else { $key = '1'; $n++ }
+    } elseif ($key -eq '1' -and $st.Balance -gt 0 -and $st.Balance -le $size * 0.905 -and [Math]::Abs($bal / $size - 1) -lt 0.005) {
+        $n++; $new = $true                                                    # the same login, reset after a failure
+    } elseif ($key -ne '1') {
+        if (Ask-Yes 'Has a NEW payout arrived in your bank or wallet since last time?') {
+            $x = 0.0
+            while (-not [double]::TryParse((Read-Answer 'How many dollars?').Replace('$', '').Replace(',', ''), 'Float', $Inv, [ref]$x) -or $x -le 0) { }
+            Add-Content (Join-Path $t.Data 'MQL5\Files\opening_drive_payouts.csv') "$(Get-Date -Format 'yyyy-MM-dd'),$($x.ToString($Inv))"
+        }
+        $key = Get-Funded (Get-Payouts $t) $n
     }
-    if ($p['robots_terminal'] -ne '1' -or $p['robots_chart'] -ne '1') { throw 'MT5 does not allow robots. In MT5: Tools > Options > Expert Advisors > tick "Allow algorithmic trading", then try again.' }
-    $size = 10000.0
-    if (-not $Offline) {
-        $size = Get-Size ([double]::Parse($p['balance'], [Globalization.CultureInfo]::InvariantCulture))
-        if ($size -eq 0) { throw "The balance is $($p['balance']). That fits no usual account size. Tell Claude this number." }
-    }
-    $preset = 'openingdrive_now.set'
-    $txt = Convert-Set ([IO.File]::ReadAllText((Get-Src $s.Set))) $size
-    [IO.File]::WriteAllText((Join-Path $t.Data "MQL5\Presets\$preset"), $txt, [Text.Encoding]::Unicode)
-    $files = Join-Path $t.Data 'MQL5\Files'; $j = Join-Path $files 'opening_drive_journal.csv'
-    if (Test-Path $j) { Move-Item $j (Join-Path $files "opening_drive_journal_$(Get-Date -Format 'yyyyMMdd_HHmmss').csv") }      # each account gets its own log
-    Start-Robot $t 'OpeningDriveScaled' $p['symbol'] $preset
-    for ($i = 0; $i -lt 60 -and -not (Test-Path $j); $i++) { Start-Sleep -Seconds 2 }
-    if (-not (Test-Path $j)) { throw 'The bot did not start. Make the report (choice 5) and send it to Claude.' }
-    Start-Sleep -Seconds 2
-    $risk = [regex]::Match($txt, $(if ($Key -eq '1') { '(?m)^InpEvalRiskPct=([^\r\n]*)' } else { '(?m)^InpRiskPct=([^\r\n]*)' })).Groups[1].Value
-    $want = 'risk ' + ([double]::Parse($risk, [Globalization.CultureInfo]::InvariantCulture)).ToString('0.00', [Globalization.CultureInfo]::InvariantCulture) + $(if ($Key -eq '1') { ' challenge' } else { ' funded' })
-    $start = @(Read-Journals) | Where-Object { $_ -match ',start,' } | Select-Object -Last 1
-    if ("$start" -notlike "*$want*") { throw "The bot started with other settings than expected ($want). Make the report (choice 5) and send it to Claude." }
-    Set-Content (Join-Path $files 'opening_drive_stage.txt') "stage=$Key`r`nsettings=$($s.Set)`r`nsize=$size`r`nsince=$(Get-Date -Format 'yyyy-MM-dd HH:mm')"
-    if (-not $NoWake) { & (Join-Path $PSScriptRoot 'install.ps1') }
+    $newLog = $new -or $key -ne $old['stage']
+    Set-Bot $t $p $key $size $newLog
+    [IO.File]::WriteAllLines((Join-Path $t.Data 'MQL5\Files\opening_drive_stage.txt'), [string[]]@("account=$($p['account'])", "stage=$key", "settings=$($Sets[$key].Set)", "size=$($size.ToString($Inv))", "challenges=$n", "since=$(if ($newLog) { Get-Date -Format 'yyyy-MM-dd HH:mm' } else { $old['since'] })"))
+    $first = -not (Get-ScheduledTask 'OpeningDriveNight' -ErrorAction SilentlyContinue)
+    & (Join-Path $PSScriptRoot 'install.ps1') | Out-Null
+    $st = Get-Status @(Read-Journals) $size
     Write-Host ''
-    Write-Host "DONE. The bot runs on $($p['symbol']), account size `$$size, $want." -ForegroundColor Green
-    if ($p['contract_size'] -ne '20.00' -or $p['volume_step'] -ne '0.01') { Write-Host "NOTE for Claude: contract size $($p['contract_size']), volume step $($p['volume_step']) (expected 20 and 0.01)." -ForegroundColor Yellow }
-    Write-Host 'Leave MT5 open. In the evening put the PC to SLEEP (not shut down), plugged in.'
-}
-
-function Show-Menu {
-    while ($true) {
-        $st = Get-Status @(Read-Journals) 10000
-        Write-Host ''
-        Write-Host "Trades so far: $($st.Trades)   Result: $($st.Sum.ToString('+0.00;-0.00;0.00'))   Last: $($st.Last)"
-        Write-Host $st.Say -ForegroundColor Cyan
-        Write-Host ''
-        foreach ($k in $Stages.Keys) { Write-Host "  $k  $($Stages[$k].Name)" }
-        Write-Host '  5  Make the report for Claude (a file on the desktop)'
-        Write-Host '  6  Test that the PC wakes up by itself (it sleeps for about 4 minutes)'
-        Write-Host '  7  Stop waking the PC'
-        Write-Host '  8  The bot is gone from the chart: start it again'
-        Write-Host '  0  Close this window'
-        $c = (Read-Host 'Type a number').Trim()
-        try {
-            if ($c -eq '0') { return }
-            elseif ($Stages.Contains($c)) { Set-Stage $c }
-            elseif ($c -eq '5') { Write-Host "Saved: $(New-Report). Send that file to Claude." -ForegroundColor Green }
-            elseif ($c -eq '6') { & (Join-Path $PSScriptRoot 'install.ps1') -Test }
-            elseif ($c -eq '8') { Write-Host "Bot: $(Repair-Bot (Select-Terminal) 30)" }
-            elseif ($c -eq '7') { & (Join-Path $PSScriptRoot 'install.ps1') -Remove }
-        } catch { Write-Host "STOPPED: $($_.Exception.Message)" -ForegroundColor Red }
-    }
+    Write-Host "DONE. The bot is running ($($Sets[$key].Name), $($size.ToString('N0', $Inv)) dollar account)." -ForegroundColor Green
+    if ($st.Trades) { Write-Host "Trades so far: $($st.Trades)   Result: $($st.Sum.ToString('+0.00;-0.00;0.00', $Inv))" }
+    Write-Host $st.Say -ForegroundColor Cyan
+    Write-Host 'Leave MT5 open. In the evening put the PC to SLEEP, not shut down, and keep it plugged in.'
+    if ($first -and (Ask-Yes 'Test now that the PC wakes up by itself? It sleeps for about 4 minutes')) { & (Join-Path $PSScriptRoot 'install.ps1') -Test }
 }
 
 if ($MyInvocation.InvocationName -ne '.') {
-    if ($Do -eq 'report') { New-Report } elseif ($Do) { Set-Stage $Do } else { Show-Menu }
+    try { Invoke-Start } catch { Write-Host "STOPPED: $($_.Exception.Message)" -ForegroundColor Red; Write-Host 'Send Claude a photo of this window and the file FOR_CLAUDE.txt from the desktop.' }
+    New-Report; Write-Status
 }

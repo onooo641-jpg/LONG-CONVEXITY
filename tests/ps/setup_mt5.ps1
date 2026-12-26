@@ -17,17 +17,15 @@ Check 'status passed' ((Get-Status @((L '2026.12.28' 'skip' 'challenge target re
 Check 'status payout' ((Get-Status @((L '2026.12.28' 'skip' 'payout secured: paused until it is paid')) 10000).Say -like 'PAYOUT READY*') 'True'
 Check 'status failed' ((Get-Status @((L '2026.12.28' 'exit' 'stop' '1' '-140' '9001')) 10000).Say -like '*FAILED*') 'True'
 
-# install MT5 as a normal user would
-$exe = "$env:RUNNER_TEMP\mt5setup.exe"
-Invoke-WebRequest -Uri 'https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe' -OutFile $exe -UseBasicParsing
-$p = Start-Process $exe -ArgumentList '/auto' -PassThru
-$root = 'C:\Program Files\MetaTrader 5'
-for ($i = 0; $i -lt 60 -and -not (Test-Path "$root\metaeditor64.exe"); $i++) { Start-Sleep 5 }
-Start-Sleep 40
-Get-Process terminal64 -ErrorAction SilentlyContinue | Stop-Process -Force
-Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
-if (-not @(Get-Terminals).Count) { $x = Start-Process "$root\terminal64.exe" -PassThru; Start-Sleep 60; Stop-Process -Id $x.Id -Force; Start-Sleep 3 }
-$t = @(Get-Terminals)[0]
+Check 'funded file: no payout' (Get-Funded 0 3) '2'
+Check 'funded file: first payout' (Get-Funded 420 3) '3'
+Check 'funded file: far ahead' (Get-Funded 470 3) '4'
+
+# no MT5 on the PC: START installs it
+$Offline = $true
+$t = Select-Terminal
+$root = $t.Root; $Terminal = $root
+Close-Terminal $t
 Write-Host "terminal $($t.Root) data $($t.Data)"
 
 # the stand-in symbol
@@ -44,32 +42,41 @@ if (-not $x.WaitForExit(120000)) { Stop-Process -Id $x.Id -Force }
 $files = Join-Path $t.Data 'MQL5\Files'; $jf = Join-Path $files 'opening_drive_journal.csv'
 function Starts { @(@(Read-Journals) | Where-Object { $_ -match ',start,' }) }
 function Charts { @(Get-ChildItem (Join-Path $t.Data 'MQL5\Profiles\Charts\OpeningDrive_*') | Sort-Object Name | Select-Object -Last 1 | Get-ChildItem -Filter *.chr) }
-$Offline = $true; $Yes = $true; $NoWake = $true; $Terminal = $t.Root
+function Go($n, $fake, $ans, $stage, $risk, $challenges) {
+    Write-Host "== $n"
+    $script:Fake = @{ connected = 1; robots_account = 1; account_trading = 1 } + $fake; $script:Answers = @($ans)
+    Invoke-Start
+    $g = Get-Stage $t
+    Check "$n stage" $g['stage'] $stage
+    Check "$n accounts counted" $g['challenges'] $challenges
+    Check "$n settings" ((@(Starts)[-1]) -match [regex]::Escape($risk)) 'True'
+    Check "$n running" (Test-Bot $t) 'True'
+    Check "$n one bot" (@(Starts).Count) $script:want
+    Check "$n no question left" @($script:Answers | Where-Object { $_ }).Count 0
+}
 try {
-    foreach ($k in '1', '2') {
-        Set-Stage $k
-        Get-Content (Join-Path $files 'pc_probe.txt') | ForEach-Object { Write-Host "   probe $_" }
-        Check "stage $k one start" @(Starts).Count 1
-        Write-Host "   $(@(Starts)[0])"
-        Check "stage $k bot running" (Repair-Bot $t) 'running'
-        Close-Terminal $t
-        # MT5 opened by hand after a restart, then the nightly check
-        Start-Process $t.Exe; Start-Sleep 20
-        Write-Host "   bot back by itself after a normal start: $(Test-Bot $t); charts $(@(Charts).Count)"
-        Check "stage $k bot there after the nightly check" ((Repair-Bot $t 30) -in 'running', 'restarted') 'True'
-        Close-Terminal $t
-        $b = @(Starts).Count
-        Check "stage $k started from closed" (Repair-Bot $t) 'restarted'
-        Start-Sleep 15
-        Check "stage $k exactly one bot" (@(Starts).Count - $b) 1
-        Check "stage $k same settings" (@(Starts)[-1] -match $(if ($k -eq '1') { 'risk 1\.40 challenge' } else { 'risk 1\.40 funded' })) 'True'
-        Close-Terminal $t
-        foreach ($c in Charts) { $x = Get-Content $c.FullName -Raw; Write-Host ("   chart " + (([regex]::Matches($x, '(?m)^(symbol|name|expertmode|InpAccountSize|InpIsFunded|InpEvalRiskPct|InpRiskPct)=.*$') | ForEach-Object { $_.Value.Trim() }) -join ' | ')) }
-        Select-String -Path (Join-Path $t.Data 'config\common.ini') -Pattern '^(AllowLiveTrading|Enabled|Account|Profile|ProfileLast)=' -Encoding unicode | ForEach-Object { Write-Host "   common.ini $($_.Line)" }
-    }
-    Check 'old log kept' @(Get-ChildItem (Join-Path $files 'opening_drive_journal_*.csv')).Count 1
-    $r = New-Report; Check 'report' ((Get-Content $r -Raw) -match 'contract_size=20.00' -and (Get-Content $r -Raw) -match ',start,') 'True'
-    Write-Status; Check 'status file' (Test-Path (Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOT STATUS.txt')) 'True'
+    $want = 1
+    Go 'trial' @{ account = 'A'; balance = 10000 } @('N') '1' 'risk 1.40 challenge' 1
+    $want = 2; Go 'clicked again, nothing new' @{ account = 'A'; balance = 10120 } @() '1' 'risk 1.40 challenge' 1
+    $want = 1; Go 'bought account' @{ account = 'B'; balance = 10000 } @('N') '1' 'risk 1.40 challenge' 2
+    Add-Content $jf '2026.12.20 15:00:00,2026.12.20 10:00:00,x,exit,stop,1,-140.00,9010.00,9010.00,,,,,,'
+    Check 'failed is shown' ((Get-Status @(Read-Journals) 10000).Say -like '*FAILED*') 'True'
+    Go 'reset, same login' @{ account = 'B'; balance = 10000 } @() '1' 'risk 1.40 challenge' 3
+    Go 'passed' @{ account = 'C'; balance = 10000 } @('Y') '2' 'risk 1.40 funded' 3
+    $want = 2; Go 'funded, no payout yet' @{ account = 'C'; balance = 10200 } @('N') '2' 'risk 1.40 funded' 3
+    $want = 1; Go 'first payout' @{ account = 'C'; balance = 10000 } @('Y', 'abc', '$250') '3' 'risk 1.10 funded' 3
+    Go 'second payout, ahead' @{ account = 'C'; balance = 10000 } @('Y', '300') '4' 'risk 1.40 funded' 3
+    # MT5 closed or restarted without the bot: the nightly check brings back exactly one
+    Close-Terminal $t; $b = @(Starts).Count
+    Start-Process $t.Exe; Start-Sleep 15
+    Check 'nightly check' (Repair-Bot $t 30) 'restarted'
+    Start-Sleep 10; Check 'exactly one came back' (@(Starts).Count - $b) 1
+    Check 'one chart' @(Charts).Count 1
+    Check 'wake-up set' ([bool](Get-ScheduledTask OpeningDriveNight -ErrorAction SilentlyContinue)) 'True'
+    Write-Status
+    $desk = [Environment]::GetFolderPath('Desktop'); $r = Get-Content (Join-Path $desk 'FOR_CLAUDE.txt') -Raw
+    Check 'report' ($r -match 'contract_size=20.00' -and $r -match ',start,' -and $r -notmatch '(?m)^account=') 'True'
+    Check 'status file' (Test-Path (Join-Path $desk 'BOT STATUS.txt')) 'True'
 } catch { Write-Host "FAIL $($_.Exception.Message)  $($_.InvocationInfo.PositionMessage)"; $fail++ }
 Get-ChildItem (Join-Path $t.Data 'logs\2*.log'), (Join-Path $t.Data 'MQL5\Logs\*.log') -ErrorAction SilentlyContinue | ForEach-Object { Write-Host "-- $($_.Name)"; Get-Content $_.FullName -Encoding Unicode | Select-String -Pattern 'Experts|config|set file|exit|rror' | Select-Object -Last 40 | ForEach-Object { Write-Host "   $_" } }
 if ($fail) { throw "$fail checks failed" }

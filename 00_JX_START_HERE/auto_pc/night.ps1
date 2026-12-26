@@ -142,7 +142,9 @@ function Enter-Sleep([double]$NeedIdle = 10) {
 function Write-Status {
     try {
         . (Join-Path $PSScriptRoot 'setup.ps1')
-        $s = Get-Status @(Read-Journals) 10000
+        $z = 10000.0; foreach ($t in @(Get-Terminals)) { $g = Get-Stage $t; if ($g['size']) { $z = [double]::Parse($g['size'], $Inv) } }
+        $s = Get-Status @(Read-Journals) $z
+        New-Report
         [IO.File]::WriteAllLines((Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOT STATUS.txt'), [string[]]@($s.Say, '', "Trades so far: $($s.Trades)", "Result: $($s.Sum.ToString('+0.00;-0.00;0.00'))", "Last trade: $($s.Last)", "Updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm')"))
     } catch { Say "status file not written: $($_.Exception.Message)" }
 }

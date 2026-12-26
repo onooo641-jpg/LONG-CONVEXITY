@@ -41,6 +41,10 @@ void OnTimer()
    int fh = FileOpen("pc_probe.tmp", FILE_WRITE | FILE_TXT | FILE_ANSI);
    if(fh == INVALID_HANDLE) { Print("pc_probe: cannot write ", GetLastError()); return; }
    FileWrite(fh, "connected=" + (up ? "1" : "0"));
+   string who = IntegerToString(AccountInfoInteger(ACCOUNT_LOGIN)) + "@" + AccountInfoString(ACCOUNT_SERVER);
+   uint hash = 2166136261;                                     // only to notice a change of account; START.bat leaves it out of the report
+   for(int i = 0; i < StringLen(who); i++) { hash ^= (uint)StringGetCharacter(who, i); hash *= 16777619; }
+   FileWrite(fh, "account=" + IntegerToString(hash));
    FileWrite(fh, "company=" + AccountInfoString(ACCOUNT_COMPANY));
    FileWrite(fh, "balance=" + DoubleToString(AccountInfoDouble(ACCOUNT_BALANCE), 2));
    FileWrite(fh, "currency=" + AccountInfoString(ACCOUNT_CURRENCY));

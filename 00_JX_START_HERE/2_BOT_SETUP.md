@@ -10,34 +10,27 @@ You need a **Windows PC**. The phone app can't run bots. FundingPips bans VPS an
 
 **Once:**
 1. Start the free trial on fundingpips.com: **2 Step Standard, MT5, $10K**. (The 1 Step plan you will buy isn't offered as a trial. Prices and spreads are the same.)
-2. Install MT5, open it, **File > Login to Trade Account**, type the login from FundingPips and tick **Save password**.
-3. Download [**OpeningDriveBot.zip**](OpeningDriveBot.zip) (press the download button), right-click it, **Extract All**, for example into `Documents`.
-4. Double-click **START.bat** and type **1**. If Windows warns you: **More info > Run anyway**.
+2. Download [**OpeningDriveBot.zip**](OpeningDriveBot.zip), right-click it, **Extract All**.
+3. Double-click **START**. If Windows warns you: **More info > Run anyway**.
 
-It installs the bot, finds the Nasdaq symbol, loads the right settings, switches trading on and sets the nightly wake-up. Wait for the green **DONE**. Then type **6** once to test that the PC wakes up by itself.
+START installs MT5 if it isn't there, asks you to log in once (tick **Save password**), and does the rest. Wait for the green **DONE**.
 
-**Every evening:** leave MT5 open, plug the PC in, leave a laptop's lid open, and put it to **sleep, not shut down**.
+**After that there is one rule: whenever something happens, double-click START.** New account, passed, reset, payout, or something looks wrong. It works out what to do and asks a yes/no question only when it can't know.
 
-**Only when something happens, open START.bat and type:**
+**Every evening:** leave MT5 open and put the PC to **sleep, not shut down**, plugged in, a laptop's lid open.
 
-| What happened | Type |
-|---|---|
-| New trial, new $77 account, or a reset | **1** |
-| You passed and have the new funded login (log in to MT5 first) | **2** |
-| The first payout has arrived | **3** |
-| Payouts are $308 or more above all fees | **4** |
-| Claude needs the results (after 5 to 10 trades, or a problem) | **5**, then send Claude `FOR_CLAUDE.txt` from the desktop |
+**After 5 to 10 trades:** send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
 
 **What you still do yourself:** buy, reset, verify your ID, log in to MT5, and press the payout button. Never type a password anywhere except in MT5 and on FundingPips' own site.
 
 **What happens at night:** the PC wakes at 10:12pm Malaysia time (9:12pm in US summer time), Monday to Friday, checks that the bot is running and restarts it if not. The bot trades at 10:36pm. The PC sleeps about 3 minutes after the trade closes: about 2 hours on an average night, until about 5am on about 1 night in 8. If you are using the PC, it stays on.
 - `BOT STATUS.txt` on the desktop says in one line what to do: nothing, target reached, payout ready, or a problem.
 - `night_log.txt` in the bot's folder shows each night, with PROBLEM or WARNING if something was wrong.
-- If the PC or MT5 was restarted: log in to Windows. The bot comes back at the next wake-up, or right away with START.bat, choice **8**.
-- If the trial isn't $10K, START.bat adjusts the size by itself.
-- **Tested (26 Dec)** on a Windows server with a real MT5: setup from the ZIP, switching from challenge to funded, exactly one bot on the chart, the restart after MT5 was closed, the report. **Not tested:** FundingPips' own login and symbol, and whether your PC wakes up. START.bat checks the first two itself and stops with a message if something doesn't fit; choice 6 tests the third.
+- If the PC or MT5 was restarted: log in to Windows. The bot comes back at the next wake-up, or right away if you double-click START.
+- If the trial isn't $10K, START adjusts the size by itself.
+- **The simpler START (no menu) is being tested on Windows (26 Dec).** Wait for the result here before using it.
 
-## By hand (only if START.bat doesn't work)
+## By hand (only if START doesn't work)
 **1. Open the trial and MT5**
 1. Start the free trial on fundingpips.com. Choose **2 Step Standard**, **MT5** and **$10K**. It lasts 14 days. The 1 Step plan you will buy isn't offered as a trial, but the prices and spreads are the same.
 2. Install MT5 with FundingPips' own download link if they give one, otherwise from metatrader5.com.
