@@ -1133,3 +1133,4 @@ Raw output for every command above is in `docs/jx_runs/`.
 | CFDHIDDEN addendum 2: rounding, missed evenings, bad stops | table on page 3 | `uv run python -u -m scripts.cfdhidden2_20261226` | docs/jx_runs/cfdhidden2_20261226.txt |
 | $100K accounts (cost in the limits) and the 1% limits at FXIFY / Blueberry Flex | tables on page 3 | `uv run python -u -m scripts.cfdlimits_20261226 table "range(311, 315)"` (x2 identical) | docs/jx_runs/firms_limits_20261226.txt |
 | Limit audit of all trade sizes | page 3 | `uv run python -u -m scripts.cfdlimits_20261226 audit` | docs/jx_runs/cfdlimits_audit_20261226.txt |
+| 10 ready $100K accounts at once, after card and payout fees | $299,444 (24-26) / $283,680 (16-23) | `COSTLIM=1 uv run python -u -m scripts.cfdhidden100_20261226` | docs/jx_runs/cfdhidden_cost100_20261226.txt |

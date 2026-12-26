@@ -94,27 +94,27 @@ Money in dollars. Simulated averages for one account each, 2024-26; nothing has 
 ## All passing firms at a glance: 11 CFD, 4 futures (24 Dec)
 
 One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Average of simulated 2024-26 histories, all on paper.
-**At 57% of the edge (corrected 25 Dec, was 66%; use these).** The table below is at the full edge.
+**Current figures (26 Dec): 57% of the edge, all rules and costs found so far, card and payout fees taken off. Use these.** The tables further down are the old 24 Dec ones at the full edge.
 
-| CFD account | Profit per year at 57%, 2024-26 | 2016-23 | ROI on all fees | Status |
-|---|---|---|---|---|
-| FundingPips 1-Step Flex 100K | **$21,400** | $21,000 | 770% | Ready |
-| FTMO 2-Step Swing 100K | **$14,200** | $9,600 | 710% | Ready |
-| Blueberry Flex 1-Step 100K | **$19,000** | $11,800 | 750% | Ready |
-| Blueberry Prime 2-Step 100K | **$29,900** | $27,900 | 370% | Ready |
-| FXIFY Pay Later 200K | **$18,200** | $16,800 | 450% | Ready |
-| BrightFunded Bright 100K | **$20,400** | $15,800 | 350% | Ready |
-| WSFunded Ultra 100K | **$23,900** | $22,400 | 530% | Ready, ⚠ |
-| Finotive 1-Phase 100K | **$32,600** | $30,400 | 350% | Ready, ⚠ |
-| Finotive 1-Phase Pro 100K | **$47,800** | $44,000 | 320% | Ready, ⚠ |
-| Venus 1-Step 100K | **$39,900** | $38,000 | 2,680% | Ready, ⚠ |
-| AIFO 2-Step 100K | **$23,200** | $19,900 | 780% | Waiting |
-| CMC Direct 100K | **$26,200** | $24,400 | 320% | Waiting |
-| Audacity Ability One 100K | **$16,300** | $11,800 | 300% | Waiting |
-| **6 ready without ⚠, all at once** | **$123,100** | $102,900 | | |
-| **4 ready with ⚠, all at once** | **$144,200** | $134,800 | | |
-| **All 10 ready, all at once** | **$267,300** | $237,600 | | |
-| **3 waiting, all at once** | **$65,700** | $56,100 | | |
+| $100K CFD account (FXIFY $200K) | 24 Dec, full edge | Now, before card/payout fees | **Now, after them, 2024-26** | After them, 2016-23 | Typical own cash, 2024-26 / 2016-23 | Status |
+|---|---|---|---|---|---|---|
+| Venus 1-Step 100K | $52,300 | $59,110 | **$57,790** | $54,516 | $461 / $461 | Ready, ⚠ |
+| Finotive 1-Phase 100K | $41,400 | $45,229 | **$43,872** | $40,502 | $1,999 / $1,999 | Ready, ⚠ |
+| Finotive 1-Phase Pro 100K | $58,600 | $41,662 | **$40,325** | $36,621 | $2,811 / $2,811 | Ready, ⚠ |
+| Blueberry Prime 100K | $40,400 | $36,807 | **$35,800** | $36,954 | $2,497 / $2,497 | Ready |
+| WSFunded Ultra 100K | $32,400 | $28,513 | **$27,744** | $27,659 | $1,627 / $1,627 | Ready, ⚠ |
+| BrightFunded 100K | $28,500 | $23,600 | **$22,876** | $23,919 | $1,613 / $2,151 | Ready |
+| FundingPips Flex 100K | $28,600 | $21,522 | **$20,956** | $21,978 | $1,365 / $1,365 | Ready |
+| FXIFY Pay Later 200K | $25,700 | $17,746 | **$17,195** | $16,687 | $2,120 / $2,120 | Ready |
+| FTMO Swing 100K | $21,100 | $17,137 | **$16,674** | $13,885 | $1,218 / $1,827 | Ready |
+| Blueberry Flex 100K | $25,200 | $16,738 | **$16,212** | $10,959 | $1,712 / $2,568 | Ready |
+| AIFO 2-Step 100K | $32,500 | $37,984 | **$37,026** | $34,544 | $920 / $1,381 | Waiting |
+| CMC Direct 100K | $34,400 | $35,597 | **$34,446** | $33,697 | $1,688 / $1,688 | Waiting |
+| Audacity Ability One 100K | $24,100 | $28,693 | **$27,936** | $21,217 | $2,814 / $3,939 | Waiting |
+| **6 ready without ⚠, all at once** | $169,500 | $133,550 | **$129,713** | $124,382 | $10,525 / $12,528 | |
+| **4 ready with ⚠, all at once** | $184,700 | $174,514 | **$169,731** | $159,298 | $6,898 / $6,898 | |
+| **All 10 ready, all at once** | $354,200 | $308,064 | **$299,444** | $283,680 | $17,423 / $19,426 | |
+| **3 waiting, all at once** | $91,000 | $102,274 | **$99,408** | $89,458 | $5,422 / $7,008 | |
 
 - **FundingPips $10K, one account with all files (25 Dec):** about $4,810 to $4,860 a year with file 4 and the 3% re-buy, same own cash ($154 typical).
 - **FundingPips $10K, growing to four accounts from payouts (25 Dec):** about $7,100 to $7,500 a year instead of $2,300 to $2,400, with the same own cash. The table shows one account only.
@@ -147,7 +147,7 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | 3 | TTP Prime 50K | $3,900 | $2,100 | **190%** | $2,100 | 190% | 95 | $1,200 |
 | 4 | Topstep 50K | $3,500 | $3,300 | **110%** | $3,100 | 120% | 109 | $1,700 |
 
-**Totals if every account in the group runs at once**
+**Old totals (24 Dec, full edge) if every account in the group runs at once. Current totals are in the table above.**
 
 | Group | Profit per year (fees already taken off) | All fees per year | ROI on all fees | Worst losing stretch |
 |---|---|---|---|---|

@@ -30,6 +30,8 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **Third check:** every trade size against every firm's written limits. FundingPips is inside them. Two rules were missing and are now in: Blueberry Flex's 1% live loss (5% to 15% less profit) and FXIFY's 1% a day (under 1% less at $10K). The $100K accounts are corrected too: 0% to 2% less.
 
+**The old $354,300 total** (all 10 ready $100K accounts at once, 24 Dec) is now **$299,444 a year** in 2024-26 and $283,680 in 2016-23, after card and payout fees. The main reason is the smaller edge (57%), not the hidden costs.
+
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
 ### Option: a FundingPips spare for the evenings the main account sits out (26 Dec, corrected)

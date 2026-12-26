@@ -34,6 +34,7 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 
 ## 26 December
 - **Hidden-cost check at every firm:** two gaps found and fixed. A trade's own cost now counts toward the loss limit (0% to 6% less profit). Accounts without a trade for 30 days are closed (it hit the spare: 1 to 3 accounts a year). With card, tax and transfer costs every $10K account still makes money.
+- **Total of the 10 ready $100K accounts:** $299,444 a year after all costs found (was $354,300 on 24 Dec at the full edge).
 - **Third check, all trade sizes against all written limits:** 1% limits at Blueberry Flex (5% to 15% less) and FXIFY (under 1% less at $10K) were missing and are now in. All others are inside their limits. $100K accounts corrected: 0% to 2% less.
 - **Second cost check:** lot rounding (0% to 5% less), missed evenings (about 10% less per 1 in 10 missed), bad stop fills (5% to 42% less in a very harsh test, Audacity worst). All together 19% to 32% less, still profitable everywhere. Prices used are normal prices, not sales.
 - **A FundingPips spare beside every $10K account, retested with both fixes:** all 11 pass when an account that is quiet for 14 days goes first. My earlier results for the spare don't count any more. AIFO paid in crypto: first payout 2 to 4 days sooner.

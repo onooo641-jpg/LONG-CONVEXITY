@@ -27,3 +27,7 @@ F2 limit audit of the settings in use now, $10K and $100K: per trade the planned
 
 ## Result, addendum 3 (26 Dec 2026)
 $100K -0 to -2.3% (Flex -5 / -8.5%); $10K Flex -15.2 / -7.8%, FXIFY -0.2 / -0.1%. Identical on repeat. The spare still passes at both (`cfdalive_limits`). No other size is above a written limit.
+
+**Addendum 4 (26 Dec, before running; Jx: "it was 354k before, now what?"):** card fee 2.5% and $10 + 2% per payout ("B realistic") on the $100K accounts (FXIFY $200K), corrected engine, same seeds as the $100K table; the "A today" column must match that table within 3% per account. No rule changes; only the totals of the ready group are updated.
+
+Result, addendum 4: A matches the table exactly for all 13; card and payout fees take 2.2-3.8%; ready group $299,444 / $283,680. (The addendum was written before the run but pushed together with it.)
