@@ -15,3 +15,9 @@ PASS for X: in all four cells (both markets, slow and quick) `cfdfair.worse()` e
 Known at 09:36: each account's phase, balance, payout date and the opening move. `both` and `free` mean two trades in the same direction on some days: FundingPips allows the same strategy on own accounts; never opposite.
 Stage 1 (2016-23, slow, seeds 361-362): `worse()` empty and at least +3% against now; the best arm per main goes on. Stage 2 (seeds 363-366): all four cells `worse()` empty and +3%, full and bad edge not lower. Also shown for the reader, not a criterion: worst fall of the money already earned (bad case 1 in 20), because two trades a day swing more.
 **Part C, only if A and B pass:** both together against X first / one trade, same bars, seeds 371-374. Passes are repeated.
+
+## Results of A and B, and addendum (written before D and E are run)
+**A PASS:** Blueberry Prime, Blueberry Flex, WSFunded, BrightFunded, FTMO, AIFO, Audacity. **A FAIL:** Finotive and CMC (first payout about 7 days later, though own cash halves), FXIFY (own cash higher).
+**B stage 1 picks:** `both` FundingPips, Blueberry Prime, WSFunded; `free` Finotive, FTMO, FXIFY; none at the other five. **Stage 2:** `both` PASS at FundingPips and Blueberry Prime, FAIL WSFunded (first year, one cell); `free` FAIL Finotive and FTMO (FXIFY still running when this was written).
+**Part D (new question, no choice left):** `both` is the only arm that passed. With FundingPips bought first and X second, `both` against one trade a day, all ten X. Bars as in B stage 2, seeds 381-384. Baseline = part A's order.
+**Part E (second try, labelled as such):** `both` passed stage 1 at Finotive and FXIFY as mains but was not picked because `free` earned more. X first, `both` against now, seeds 391-394, same bars. If it fails there is no third try.

@@ -1,4 +1,4 @@
-"""CFDORDER (docs/PREREG_CFDORDER_20261226.md): COSTLIM=1 uv run python -u -m scripts.cfdorder_20261226 a | b1 | b2 "main:arm,..." | c "main:arm,..." """
+"""CFDORDER (docs/PREREG_CFDORDER_20261226.md): COSTLIM=1 uv run python -u -m scripts.cfdorder_20261226 a | b1 | b2 "main:arm,..." | c | d | e "main:arm,..." """
 import multiprocessing as mp
 import sys
 
@@ -152,10 +152,14 @@ if __name__ == "__main__":
                 if not bad and g >= .03 and (best is None or g > best[0]):
                     best = (g, m)
             print(f"PICK {n}:{best[1] if best else 'none'}", flush=True)
-    if ARGS[0] in ("b2", "c"):
+    if ARGS[0] in ("b2", "c", "d", "e"):
         for x in ARGS[1].split(","):
             n, m = pick(x.split(":")[0])[0], x.split(":")[1]
             if ARGS[0] == "b2":
                 full(f"B {m}", n, (n, FP, m), (n, FP, "now"), range(363, 367), .03)
+            elif ARGS[0] == "d":
+                full(f"D {m}", n, (FP, n, m), (FP, n, "now"), range(381, 385), .03)
+            elif ARGS[0] == "e":
+                full(f"E {m}", n, (n, FP, m), (n, FP, "now"), range(391, 395), .03)
             else:
                 full(f"C {m}", n, (FP, n, m), (n, FP, "now"), range(371, 375), .03, 1)

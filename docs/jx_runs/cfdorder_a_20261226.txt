@@ -1,0 +1,90 @@
+Finotive 1-Phase 10K     slow  16-23 now  5,410 | day  45 slow 108 | cash  330 /  1212 | year 1  3,762 | red  4.0% | bought/yr 17.5 | no trade 21%, two trades 0% | worst fall bad case 1,781
+Finotive 1-Phase 10K     slow  16-23 new  5,616 | day  53 slow 127 | cash  165 /   656 | year 1  3,955 | red  2.1% | bought/yr 16.9 | no trade 23%, two trades 0% | worst fall bad case 1,758 | +3.8% ['days', 'slow case']
+Finotive 1-Phase 10K     slow  24-26 now  6,103 | day  43 slow 105 | cash  220 /   880 | year 1  4,651 | red  1.9% | bought/yr 15.4 | no trade 25%, two trades 0% | worst fall bad case 1,407
+Finotive 1-Phase 10K     slow  24-26 new  6,361 | day  50 slow 107 | cash  145 /   438 | year 1  4,931 | red  0.8% | bought/yr 14.9 | no trade 27%, two trades 0% | worst fall bad case 1,414 | +4.2% ['days']
+Finotive 1-Phase 10K     quick 16-23 now  5,609 | day  38 slow 107 | cash  330 /  1250 | year 1  4,013 | red  4.9% | bought/yr 18.1 | no trade 19%, two trades 0% | worst fall bad case 1,843
+Finotive 1-Phase 10K     quick 16-23 new  5,966 | day  46 slow 119 | cash  149 /   656 | year 1  4,631 | red  1.8% | bought/yr 17.5 | no trade 20%, two trades 0% | worst fall bad case 1,847 | +6.4% ['days', 'slow case']
+Finotive 1-Phase 10K     quick 24-26 now  6,157 | day  37 slow  98 | cash  220 /   926 | year 1  4,826 | red  1.8% | bought/yr 15.9 | no trade 23%, two trades 0% | worst fall bad case 1,473
+Finotive 1-Phase 10K     quick 24-26 new  6,437 | day  44 slow 109 | cash  145 /   442 | year 1  5,000 | red  0.6% | bought/yr 15.5 | no trade 24%, two trades 0% | worst fall bad case 1,469 | +4.6% ['days', 'slow case']
+RESULT A Finotive 1-Phase 10K: FAIL: slow 16-23 days; slow 16-23 slow case; slow 24-26 days; quick 16-23 days; quick 16-23 slow case; quick 24-26 days; quick 24-26 slow case
+Blueberry Prime 10K      slow  16-23 now  4,578 | day  94 slow 204 | cash  420 /  1244 | year 1  2,879 | red  9.8% | bought/yr 10.4 | no trade 26%, two trades 0% | worst fall bad case 1,528
+Blueberry Prime 10K      slow  16-23 new  4,975 | day  53 slow 127 | cash  216 /   656 | year 1  3,280 | red  2.5% | bought/yr 11.3 | no trade 25%, two trades 0% | worst fall bad case 1,521 | +8.7% not worse
+Blueberry Prime 10K      slow  24-26 now  4,561 | day  91 slow 189 | cash  336 /   896 | year 1  3,190 | red  7.0% | bought/yr  8.4 | no trade 31%, two trades 0% | worst fall bad case 1,113
+Blueberry Prime 10K      slow  24-26 new  5,122 | day  50 slow 107 | cash  145 /   438 | year 1  4,261 | red  0.9% | bought/yr  9.1 | no trade 29%, two trades 0% | worst fall bad case 1,182 | +12.3% not worse
+Blueberry Prime 10K      quick 16-23 now  4,774 | day  74 slow 179 | cash  370 /  1282 | year 1  3,221 | red  8.6% | bought/yr 10.8 | no trade 24%, two trades 0% | worst fall bad case 1,591
+Blueberry Prime 10K      quick 16-23 new  5,244 | day  46 slow 119 | cash  149 /   656 | year 1  3,964 | red  2.1% | bought/yr 11.6 | no trade 23%, two trades 0% | worst fall bad case 1,536 | +9.8% not worse
+Blueberry Prime 10K      quick 24-26 now  4,681 | day  71 slow 177 | cash  336 /  1008 | year 1  3,346 | red  6.1% | bought/yr  8.6 | no trade 29%, two trades 0% | worst fall bad case 1,152
+Blueberry Prime 10K      quick 24-26 new  5,189 | day  44 slow 109 | cash  145 /   442 | year 1  4,118 | red  0.5% | bought/yr  9.6 | no trade 27%, two trades 0% | worst fall bad case 1,203 | +10.9% not worse
+RESULT A Blueberry Prime 10K: PASS
+Blueberry Flex 10K       slow  16-23 now  2,236 | day 190 slow 492 | cash  465 /  1524 | year 1    178 | red 45.2% | bought/yr  6.0 | no trade 21%, two trades 0% | worst fall bad case 1,515
+Blueberry Flex 10K       slow  16-23 new  4,016 | day  53 slow 127 | cash  166 /   656 | year 1  3,013 | red  1.9% | bought/yr  8.6 | no trade 17%, two trades 0% | worst fall bad case 1,412 | +79.6% not worse
+Blueberry Flex 10K       slow  24-26 now  3,108 | day 165 slow 414 | cash  310 /  1085 | year 1  1,151 | red 29.5% | bought/yr  5.9 | no trade 21%, two trades 0% | worst fall bad case 1,200
+Blueberry Flex 10K       slow  24-26 new  4,522 | day  50 slow 107 | cash  145 /   438 | year 1  3,735 | red  0.5% | bought/yr  7.7 | no trade 18%, two trades 0% | worst fall bad case 1,252 | +45.5% not worse
+Blueberry Flex 10K       quick 16-23 now  2,465 | day 175 slow 485 | cash  465 /  1542 | year 1    357 | red 42.6% | bought/yr  6.2 | no trade 19%, two trades 0% | worst fall bad case 1,504
+Blueberry Flex 10K       quick 16-23 new  4,313 | day  46 slow 119 | cash  149 /   656 | year 1  3,527 | red  1.8% | bought/yr  8.9 | no trade 15%, two trades 0% | worst fall bad case 1,427 | +75.0% not worse
+Blueberry Flex 10K       quick 24-26 now  3,212 | day 149 slow 392 | cash  310 /  1085 | year 1  1,407 | red 26.8% | bought/yr  6.1 | no trade 19%, two trades 0% | worst fall bad case 1,245
+Blueberry Flex 10K       quick 24-26 new  4,601 | day  44 slow 109 | cash  145 /   511 | year 1  3,857 | red  0.8% | bought/yr  8.1 | no trade 16%, two trades 0% | worst fall bad case 1,277 | +43.2% not worse
+RESULT A Blueberry Flex 10K: PASS
+WSFunded Ultra 10K       slow  16-23 now  4,157 | day  94 slow 248 | cash  237 /   948 | year 1  2,429 | red 11.1% | bought/yr 11.6 | no trade 22%, two trades 0% | worst fall bad case 1,343
+WSFunded Ultra 10K       slow  16-23 new  4,791 | day  53 slow 127 | cash  216 /   656 | year 1  3,560 | red  2.1% | bought/yr 12.3 | no trade 22%, two trades 0% | worst fall bad case 1,337 | +15.3% not worse
+WSFunded Ultra 10K       slow  24-26 now  4,380 | day  91 slow 219 | cash  158 /   632 | year 1  3,024 | red  7.2% | bought/yr  9.6 | no trade 25%, two trades 0% | worst fall bad case   960
+WSFunded Ultra 10K       slow  24-26 new  5,118 | day  50 slow 107 | cash  145 /   438 | year 1  4,229 | red  0.8% | bought/yr 10.4 | no trade 24%, two trades 0% | worst fall bad case 1,008 | +16.8% not worse
+WSFunded Ultra 10K       quick 16-23 now  4,475 | day  85 slow 231 | cash  237 /   943 | year 1  2,837 | red 10.0% | bought/yr 12.1 | no trade 18%, two trades 0% | worst fall bad case 1,350
+WSFunded Ultra 10K       quick 16-23 new  5,072 | day  46 slow 119 | cash  149 /   656 | year 1  4,149 | red  2.5% | bought/yr 12.8 | no trade 18%, two trades 0% | worst fall bad case 1,457 | +13.4% not worse
+WSFunded Ultra 10K       quick 24-26 now  4,541 | day  86 slow 218 | cash  224 /   711 | year 1  3,112 | red  8.8% | bought/yr 10.1 | no trade 21%, two trades 0% | worst fall bad case 1,027
+WSFunded Ultra 10K       quick 24-26 new  5,114 | day  44 slow 109 | cash  145 /   511 | year 1  4,186 | red  1.1% | bought/yr 10.9 | no trade 21%, two trades 0% | worst fall bad case 1,053 | +12.6% not worse
+RESULT A WSFunded Ultra 10K: PASS
+BrightFunded 10K         slow  16-23 now  3,540 | day 101 slow 260 | cash  480 /  1675 | year 1  1,714 | red 23.0% | bought/yr 13.6 | no trade 17%, two trades 0% | worst fall bad case 1,911
+BrightFunded 10K         slow  16-23 new  4,457 | day  53 slow 127 | cash  222 /   656 | year 1  3,208 | red  2.8% | bought/yr 14.2 | no trade 18%, two trades 0% | worst fall bad case 1,721 | +25.9% not worse
+BrightFunded 10K         slow  24-26 now  3,865 | day  99 slow 241 | cash  384 /  1248 | year 1  2,182 | red 16.5% | bought/yr 11.7 | no trade 20%, two trades 0% | worst fall bad case 1,516
+BrightFunded 10K         slow  24-26 new  4,758 | day  50 slow 107 | cash  145 /   438 | year 1  3,938 | red  1.0% | bought/yr 12.3 | no trade 19%, two trades 0% | worst fall bad case 1,392 | +23.1% not worse
+BrightFunded 10K         quick 16-23 now  3,909 | day  87 slow 232 | cash  384 /  1619 | year 1  2,381 | red 17.5% | bought/yr 14.1 | no trade 14%, two trades 0% | worst fall bad case 1,868
+BrightFunded 10K         quick 16-23 new  4,729 | day  46 slow 119 | cash  189 /   656 | year 1  3,796 | red  2.8% | bought/yr 14.7 | no trade 14%, two trades 0% | worst fall bad case 1,806 | +21.0% not worse
+BrightFunded 10K         quick 24-26 now  4,021 | day  86 slow 218 | cash  288 /  1266 | year 1  2,511 | red 15.5% | bought/yr 12.4 | no trade 16%, two trades 0% | worst fall bad case 1,499
+BrightFunded 10K         quick 24-26 new  4,852 | day  44 slow 109 | cash  145 /   511 | year 1  4,027 | red  0.9% | bought/yr 12.9 | no trade 16%, two trades 0% | worst fall bad case 1,409 | +20.7% not worse
+RESULT A BrightFunded 10K: PASS
+FXIFY Pay Later 200K 10K slow  16-23 now  3,022 | day 137 slow 311 | cash  104 /   430 | year 1  1,136 | red 19.4% | bought/yr 12.1 | no trade 33%, two trades 0% | worst fall bad case 1,023
+FXIFY Pay Later 200K 10K slow  16-23 new  3,800 | day  53 slow 127 | cash  149 /   656 | year 1  2,808 | red  3.2% | bought/yr 12.8 | no trade 30%, two trades 0% | worst fall bad case 1,219 | +25.7% ['own cash', 'bad-case cash', 'mean cash']
+FXIFY Pay Later 200K 10K slow  24-26 now  3,548 | day 119 slow 241 | cash   89 /   252 | year 1  1,649 | red 10.5% | bought/yr 10.8 | no trade 36%, two trades 0% | worst fall bad case   910
+FXIFY Pay Later 200K 10K slow  24-26 new  4,376 | day  50 slow 107 | cash  145 /   438 | year 1  3,521 | red  0.6% | bought/yr 11.5 | no trade 33%, two trades 0% | worst fall bad case   935 | +23.4% ['own cash', 'bad-case cash', 'mean cash']
+FXIFY Pay Later 200K 10K quick 16-23 now  3,243 | day 129 slow 288 | cash   99 /   425 | year 1  1,312 | red 18.0% | bought/yr 12.6 | no trade 31%, two trades 0% | worst fall bad case 1,098
+FXIFY Pay Later 200K 10K quick 16-23 new  4,062 | day  46 slow 119 | cash  149 /   583 | year 1  2,865 | red  1.9% | bought/yr 13.1 | no trade 28%, two trades 0% | worst fall bad case 1,187 | +25.3% ['own cash', 'bad-case cash', 'mean cash']
+FXIFY Pay Later 200K 10K quick 24-26 now  3,681 | day 112 slow 238 | cash   89 /   257 | year 1  1,889 | red 10.6% | bought/yr 11.2 | no trade 34%, two trades 0% | worst fall bad case   924
+FXIFY Pay Later 200K 10K quick 24-26 new  4,409 | day  44 slow 109 | cash  145 /   438 | year 1  3,498 | red  0.2% | bought/yr 11.8 | no trade 31%, two trades 0% | worst fall bad case 1,003 | +19.8% ['own cash', 'bad-case cash', 'mean cash']
+RESULT A FXIFY Pay Later 200K 10K: FAIL: slow 16-23 own cash; slow 16-23 bad-case cash; slow 16-23 mean cash; slow 24-26 own cash; slow 24-26 bad-case cash; slow 24-26 mean cash; quick 16-23 own cash; quick 16-23 bad-case cash; quick 16-23 mean cash; quick 24-26 own cash; quick 24-26 bad-case cash; quick 24-26 mean cash
+FTMO Swing 10K           slow  16-23 now  3,523 | day 114 slow 273 | cash  196 /   784 | year 1  1,726 | red 14.6% | bought/yr  8.8 | no trade 25%, two trades 0% | worst fall bad case 1,274
+FTMO Swing 10K           slow  16-23 new  4,314 | day  53 slow 127 | cash  157 /   656 | year 1  3,239 | red  2.1% | bought/yr 10.0 | no trade 25%, two trades 0% | worst fall bad case 1,415 | +22.4% not worse
+FTMO Swing 10K           slow  24-26 now  4,028 | day 112 slow 266 | cash  196 /   588 | year 1  2,394 | red  9.4% | bought/yr  7.4 | no trade 28%, two trades 0% | worst fall bad case   952
+FTMO Swing 10K           slow  24-26 new  4,754 | day  50 slow 107 | cash  145 /   438 | year 1  4,028 | red  0.4% | bought/yr  8.4 | no trade 27%, two trades 0% | worst fall bad case 1,028 | +18.0% not worse
+FTMO Swing 10K           quick 16-23 now  3,698 | day 109 slow 268 | cash  294 /   784 | year 1  1,910 | red 14.6% | bought/yr  9.0 | no trade 23%, two trades 0% | worst fall bad case 1,232
+FTMO Swing 10K           quick 16-23 new  4,548 | day  46 slow 119 | cash  149 /   656 | year 1  3,667 | red  1.9% | bought/yr 10.3 | no trade 22%, two trades 0% | worst fall bad case 1,336 | +23.0% not worse
+FTMO Swing 10K           quick 24-26 now  4,196 | day 105 slow 253 | cash  196 /   490 | year 1  2,656 | red  9.6% | bought/yr  7.6 | no trade 26%, two trades 0% | worst fall bad case   913
+FTMO Swing 10K           quick 24-26 new  4,777 | day  44 slow 109 | cash  145 /   442 | year 1  3,904 | red  0.5% | bought/yr  8.8 | no trade 24%, two trades 0% | worst fall bad case 1,127 | +13.8% not worse
+RESULT A FTMO Swing 10K: PASS
+AIFO 2-Step 10K          slow  16-23 now  5,607 | day  71 slow 175 | cash  237 /   711 | year 1  3,604 | red  5.2% | bought/yr 13.3 | no trade 33%, two trades 0% | worst fall bad case 1,506
+AIFO 2-Step 10K          slow  16-23 new  5,782 | day  53 slow 127 | cash  169 /   656 | year 1  3,803 | red  2.0% | bought/yr 13.2 | no trade 32%, two trades 0% | worst fall bad case 1,468 | +3.1% not worse
+AIFO 2-Step 10K          slow  24-26 now  6,210 | day  65 slow 154 | cash  158 /   474 | year 1  4,312 | red  2.2% | bought/yr 11.3 | no trade 37%, two trades 0% | worst fall bad case 1,209
+AIFO 2-Step 10K          slow  24-26 new  6,406 | day  50 slow 107 | cash  145 /   438 | year 1  4,580 | red  0.6% | bought/yr 11.4 | no trade 36%, two trades 0% | worst fall bad case 1,251 | +3.2% not worse
+AIFO 2-Step 10K          quick 16-23 now  5,855 | day  67 slow 162 | cash  237 /   790 | year 1  3,765 | red  5.1% | bought/yr 13.8 | no trade 30%, two trades 0% | worst fall bad case 1,514
+AIFO 2-Step 10K          quick 16-23 new  6,028 | day  46 slow 119 | cash  149 /   656 | year 1  4,463 | red  2.0% | bought/yr 13.7 | no trade 29%, two trades 0% | worst fall bad case 1,555 | +2.9% not worse
+AIFO 2-Step 10K          quick 24-26 now  6,610 | day  58 slow 151 | cash  158 /   553 | year 1  4,764 | red  1.8% | bought/yr 11.9 | no trade 34%, two trades 0% | worst fall bad case 1,195
+AIFO 2-Step 10K          quick 24-26 new  6,713 | day  44 slow 109 | cash  145 /   442 | year 1  4,791 | red  0.6% | bought/yr 11.9 | no trade 33%, two trades 0% | worst fall bad case 1,217 | +1.6% not worse
+RESULT A AIFO 2-Step 10K: PASS
+CMC Direct 10K           slow  16-23 now  4,488 | day  39 slow 109 | cash  537 /  2086 | year 1  2,714 | red 10.0% | bought/yr 17.1 | no trade 35%, two trades 0% | worst fall bad case 2,358
+CMC Direct 10K           slow  16-23 new  4,959 | day  53 slow 127 | cash  165 /   656 | year 1  3,421 | red  2.4% | bought/yr 16.1 | no trade 34%, two trades 0% | worst fall bad case 2,032 | +10.5% ['days', 'slow case']
+CMC Direct 10K           slow  24-26 now  4,946 | day  39 slow 105 | cash  447 /  1490 | year 1  3,277 | red  6.5% | bought/yr 14.4 | no trade 39%, two trades 0% | worst fall bad case 1,701
+CMC Direct 10K           slow  24-26 new  5,431 | day  50 slow 107 | cash  145 /   438 | year 1  4,230 | red  0.8% | bought/yr 13.7 | no trade 38%, two trades 0% | worst fall bad case 1,645 | +9.8% ['days']
+CMC Direct 10K           quick 16-23 now  4,743 | day  37 slow 107 | cash  567 /  2086 | year 1  3,033 | red  9.4% | bought/yr 17.1 | no trade 34%, two trades 0% | worst fall bad case 2,292
+CMC Direct 10K           quick 16-23 new  5,350 | day  46 slow 119 | cash  149 /   656 | year 1  4,135 | red  1.8% | bought/yr 16.2 | no trade 33%, two trades 0% | worst fall bad case 2,017 | +12.8% ['days', 'slow case']
+CMC Direct 10K           quick 24-26 now  5,131 | day  37 slow 101 | cash  447 /  1490 | year 1  3,394 | red  6.2% | bought/yr 14.5 | no trade 38%, two trades 0% | worst fall bad case 1,772
+CMC Direct 10K           quick 24-26 new  5,570 | day  44 slow 109 | cash  145 /   442 | year 1  4,409 | red  0.5% | bought/yr 13.9 | no trade 36%, two trades 0% | worst fall bad case 1,682 | +8.6% ['days', 'slow case']
+RESULT A CMC Direct 10K: FAIL: slow 16-23 days; slow 16-23 slow case; slow 24-26 days; quick 16-23 days; quick 16-23 slow case; quick 24-26 days; quick 24-26 slow case
+Audacity Ability One 10K slow  16-23 now  5,239 | day 147 slow 351 | cash  395 /  1501 | year 1  2,679 | red 11.6% | bought/yr 17.4 | no trade 26%, two trades 0% | worst fall bad case 2,082
+Audacity Ability One 10K slow  16-23 new  5,488 | day  53 slow 127 | cash  222 /   660 | year 1  3,419 | red  3.6% | bought/yr 16.7 | no trade 26%, two trades 0% | worst fall bad case 1,894 | +4.7% not worse
+Audacity Ability One 10K slow  24-26 now  6,080 | day 123 slow 281 | cash  237 /   904 | year 1  3,916 | red  5.2% | bought/yr 16.1 | no trade 28%, two trades 0% | worst fall bad case 1,609
+Audacity Ability One 10K slow  24-26 new  6,302 | day  50 slow 107 | cash  145 /   438 | year 1  4,318 | red  1.1% | bought/yr 15.5 | no trade 28%, two trades 0% | worst fall bad case 1,591 | +3.7% not worse
+Audacity Ability One 10K quick 16-23 now  5,657 | day 140 slow 344 | cash  395 /  1501 | year 1  3,354 | red 10.8% | bought/yr 17.8 | no trade 24%, two trades 0% | worst fall bad case 2,001
+Audacity Ability One 10K quick 16-23 new  5,924 | day  46 slow 119 | cash  222 /   656 | year 1  4,050 | red  3.5% | bought/yr 17.0 | no trade 24%, two trades 0% | worst fall bad case 1,967 | +4.7% not worse
+Audacity Ability One 10K quick 24-26 now  6,295 | day 119 slow 281 | cash  237 /  1027 | year 1  3,893 | red  6.5% | bought/yr 16.2 | no trade 26%, two trades 0% | worst fall bad case 1,608
+Audacity Ability One 10K quick 24-26 new  6,465 | day  44 slow 109 | cash  145 /   511 | year 1  4,331 | red  1.6% | bought/yr 15.8 | no trade 25%, two trades 0% | worst fall bad case 1,625 | +2.7% not worse
+RESULT A Audacity Ability One 10K: PASS
