@@ -5,9 +5,39 @@ Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.37 (26 Dec): two accounts 
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
 
-## Install the bot (FundingPips $10K, start here)
-You need a **Windows PC** and MetaTrader 5 (MT5) for desktop. The phone app can't run bots.
+## Set up the bot (FundingPips $10K, start here)
+You need a **Windows PC**. The phone app can't run bots. FundingPips bans VPS and VPN, so it has to be your own PC.
 
+**Once:**
+1. Start the free trial on fundingpips.com: **2 Step Standard, MT5, $10K**. (The 1 Step plan you will buy isn't offered as a trial. Prices and spreads are the same.)
+2. Install MT5, open it, **File > Login to Trade Account**, type the login from FundingPips and tick **Save password**.
+3. Download [**OpeningDriveBot.zip**](OpeningDriveBot.zip) (press the download button), right-click it, **Extract All**, for example into `Documents`.
+4. Double-click **START.bat** and type **1**. If Windows warns you: **More info > Run anyway**.
+
+It installs the bot, finds the Nasdaq symbol, loads the right settings, switches trading on and sets the nightly wake-up. Wait for the green **DONE**. Then type **6** once to test that the PC wakes up by itself.
+
+**Every evening:** leave MT5 open, plug the PC in, leave a laptop's lid open, and put it to **sleep, not shut down**.
+
+**Only when something happens, open START.bat and type:**
+
+| What happened | Type |
+|---|---|
+| New trial, new $77 account, or a reset | **1** |
+| You passed and have the new funded login (log in to MT5 first) | **2** |
+| The first payout has arrived | **3** |
+| Payouts are $308 or more above all fees | **4** |
+| Claude needs the results (after 5 to 10 trades, or a problem) | **5**, then send Claude `FOR_CLAUDE.txt` from the desktop |
+
+**What you still do yourself:** buy, reset, verify your ID, log in to MT5, and press the payout button. Never type a password anywhere except in MT5 and on FundingPips' own site.
+
+**What happens at night:** the PC wakes at 10:12pm Malaysia time (9:12pm in US summer time), Monday to Friday, checks that the bot is running and restarts it if not. The bot trades at 10:36pm. The PC sleeps about 3 minutes after the trade closes: about 2 hours on an average night, until about 5am on about 1 night in 8. If you are using the PC, it stays on.
+- `BOT STATUS.txt` on the desktop says in one line what to do: nothing, target reached, payout ready, or a problem.
+- `night_log.txt` in the bot's folder shows each night, with PROBLEM or WARNING if something was wrong.
+- If the PC was restarted: log in to Windows. The bot comes back at the next wake-up.
+- If the trial isn't $10K, START.bat adjusts the size by itself.
+- **Windows test of START.bat still running (26 Dec).** Wait for the result here before using it.
+
+## By hand (only if START.bat doesn't work)
 **1. Open the trial and MT5**
 1. Start the free trial on fundingpips.com. Choose **2 Step Standard**, **MT5** and **$10K**. It lasts 14 days. The 1 Step plan you will buy isn't offered as a trial, but the prices and spreads are the same.
 2. Install MT5 with FundingPips' own download link if they give one, otherwise from metatrader5.com.
@@ -33,27 +63,6 @@ You need a **Windows PC** and MetaTrader 5 (MT5) for desktop. The phone app can'
 - The bot's name is in the top right corner of the chart.
 - **File > Open Data Folder > MQL5 > Files > `opening_drive_journal.csv`** has a `start` line that says `challenge`, `risk 1.40` and `server offset 120 min` (180 in US summer time).
 - The **Experts** tab at the bottom shows no red errors.
-
-**Trading nights:** MT5 open and the PC on from before 10:30pm Malaysia time, Monday to Friday (9:30pm in US summer time), until the trade closes, at the latest about 5am. The next section lets the PC wake and sleep by itself.
-
-## The PC wakes and sleeps by itself (24 Dec)
-
-FundingPips bans VPS and VPN, so the bot has to run on your own PC. You can be asleep: the PC wakes itself, the bot trades, and the PC goes back to sleep.
-
-**Set up once** (files in [`auto_pc`](auto_pc)):
-1. Download the repo (green **Code** button > Download ZIP) and unpack it somewhere permanent, such as `Documents`.
-2. Put the bot on its chart in MT5 first (steps below).
-3. Double-click `auto_pc/1_INSTALL.bat`.
-4. Double-click `auto_pc/2_TEST_WAKE.bat`. The PC sleeps and should wake by itself after about 4 minutes. `night_log.txt` then says "TEST OK".
-
-**Every evening:** leave MT5 open, plug the PC in, leave a laptop's lid open, and put the PC to **sleep, not shut down**.
-
-**What it does:** wakes at 10:12pm Malaysia time (9:12pm in US summer time), Monday to Friday. It stays awake while a trade is open and sleeps about 3 minutes after it closes. It never trades itself. If you are using the PC, it doesn't put it to sleep.
-- On for about 2 hours on an average night, until about 5am on about 1 night in 8.
-- `night_log.txt` shows each night, with PROBLEM or WARNING if something was wrong.
-- After a Windows update restarts the PC, log in and open MT5 again.
-- Tested on a Windows server: reading the bot's log, the timetable and the script. **Not tested: whether your own PC wakes up.** That is what step 4 is for.
-- To remove it: `3_REMOVE.bat`.
 
 ## New in v1.37 (26 Dec): two accounts, one evening
 Only needed if you buy a second account. Which firm first: see the [dashboard table](1_DASHBOARD.md#two-10k-accounts-best-order-26-dec). With one account nothing changes, and v1.35 settings files still work.
