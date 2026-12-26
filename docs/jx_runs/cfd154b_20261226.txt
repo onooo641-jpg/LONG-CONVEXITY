@@ -1,0 +1,84 @@
+FundingPips 1.4% / 1.4%          16-23 payout 65.2% | by day 60  49%, 90  60% | typical day  45, $ 446 | year 1 average $ 2,813, typical $ 2,567, below zero  37% 
+FundingPips 1.4% / 1.4%          24-26 payout 70.8% | by day 60  47%, 90  63% | typical day  51, $ 415 | year 1 average $ 3,210, typical $ 3,503, below zero  29% 
+FundingPips 1.2% / 0.8%          16-23 payout 69.0% | by day 60  40%, 90  55% | typical day  58, $ 251 | year 1 average $ 2,513, typical $ 1,965, below zero  34% 
+FundingPips 1.2% / 0.8%          24-26 payout 77.2% | by day 60  38%, 90  57% | typical day  63, $ 258 | year 1 average $ 3,038, typical $ 3,174, below zero  24% 
+FundingPips 1.2% / 1.1%          16-23 payout 66.0% | by day 60  40%, 90  55% | typical day  53, $ 347 | year 1 average $ 2,557, typical $ 1,915, below zero  36% 
+FundingPips 1.2% / 1.1%          24-26 payout 74.8% | by day 60  39%, 90  57% | typical day  60, $ 327 | year 1 average $ 3,148, typical $ 3,301, below zero  26% 
+FundingPips 1.2% / 1.4%          16-23 payout 63.7% | by day 60  41%, 90  54% | typical day  52, $ 444 | year 1 average $ 2,575, typical $ 1,833, below zero  39% 
+FundingPips 1.2% / 1.4%          24-26 payout 72.2% | by day 60  40%, 90  58% | typical day  58, $ 430 | year 1 average $ 3,180, typical $ 3,448, below zero  28% 
+FundingPips 1.2% / 1.7%          16-23 payout 53.2% | by day 60  32%, 90  45% | typical day  52, $ 587 | year 1 average $ 2,161, typical $   292, below zero  48% 
+FundingPips 1.2% / 1.7%          24-26 payout 62.5% | by day 60  36%, 90  54% | typical day  53, $ 548 | year 1 average $ 2,832, typical $ 2,649, below zero  38% 
+FundingPips 1.3% / 0.8%          16-23 payout 69.0% | by day 60  42%, 90  57% | typical day  56, $ 251 | year 1 average $ 2,585, typical $ 2,221, below zero  34% 
+FundingPips 1.3% / 0.8%          24-26 payout 75.8% | by day 60  42%, 90  58% | typical day  58, $ 274 | year 1 average $ 3,047, typical $ 3,155, below zero  25% 
+FundingPips 1.3% / 1.1%          16-23 payout 66.2% | by day 60  43%, 90  57% | typical day  52, $ 343 | year 1 average $ 2,667, typical $ 2,327, below zero  36% 
+FundingPips 1.3% / 1.1%          24-26 payout 73.0% | by day 60  42%, 90  60% | typical day  58, $ 354 | year 1 average $ 3,103, typical $ 3,244, below zero  27% 
+FundingPips 1.3% / 1.4%          16-23 payout 63.5% | by day 60  42%, 90  56% | typical day  51, $ 445 | year 1 average $ 2,603, typical $ 2,024, below zero  39% 
+FundingPips 1.3% / 1.4%          24-26 payout 70.5% | by day 60  44%, 90  60% | typical day  53, $ 445 | year 1 average $ 3,156, typical $ 3,434, below zero  30% 
+FundingPips 1.3% / 1.7%          16-23 payout 52.8% | by day 60  34%, 90  47% | typical day  51, $ 581 | year 1 average $ 2,243, typical $   253, below zero  49% 
+FundingPips 1.3% / 1.7%          24-26 payout 62.7% | by day 60  39%, 90  56% | typical day  52, $ 524 | year 1 average $ 2,862, typical $ 2,676, below zero  37% 
+FundingPips 1.4% / 0.8%          16-23 payout 71.0% | by day 60  48%, 90  62% | typical day  51, $ 254 | year 1 average $ 2,809, typical $ 2,515, below zero  33% 
+FundingPips 1.4% / 0.8%          24-26 payout 76.0% | by day 60  44%, 90  62% | typical day  58, $ 247 | year 1 average $ 3,139, typical $ 3,227, below zero  25% 
+FundingPips 1.4% / 1.1%          16-23 payout 67.8% | by day 60  49%, 90  62% | typical day  46, $ 350 | year 1 average $ 2,886, typical $ 2,655, below zero  34% 
+FundingPips 1.4% / 1.1%          24-26 payout 73.2% | by day 60  46%, 90  63% | typical day  53, $ 322 | year 1 average $ 3,175, typical $ 3,370, below zero  28% 
+FundingPips 1.4% / 1.7%          16-23 payout 55.2% | by day 60  41%, 90  53% | typical day  44, $ 581 | year 1 average $ 2,506, typical $   971, below zero  46% 
+FundingPips 1.4% / 1.7%          24-26 payout 62.5% | by day 60  42%, 90  58% | typical day  50, $ 510 | year 1 average $ 2,918, typical $ 2,876, below zero  38% 
+FundingPips 1.5% / 0.8%          16-23 payout 69.8% | by day 60  50%, 90  61% | typical day  49, $ 266 | year 1 average $ 2,793, typical $ 2,455, below zero  34% 
+FundingPips 1.5% / 0.8%          24-26 payout 74.5% | by day 60  46%, 90  61% | typical day  57, $ 264 | year 1 average $ 3,058, typical $ 3,145, below zero  27% 
+FundingPips 1.5% / 1.1%          16-23 payout 66.8% | by day 60  50%, 90  62% | typical day  45, $ 354 | year 1 average $ 2,857, typical $ 2,563, below zero  35% 
+FundingPips 1.5% / 1.1%          24-26 payout 72.0% | by day 60  48%, 90  63% | typical day  51, $ 329 | year 1 average $ 3,155, typical $ 3,308, below zero  28% 
+FundingPips 1.5% / 1.4%          16-23 payout 64.5% | by day 60  51%, 90  62% | typical day  44, $ 445 | year 1 average $ 2,811, typical $ 2,423, below zero  37% 
+FundingPips 1.5% / 1.4%          24-26 payout 69.2% | by day 60  49%, 90  64% | typical day  50, $ 417 | year 1 average $ 3,162, typical $ 3,425, below zero  31% 
+FundingPips 1.5% / 1.7%          16-23 payout 55.5% | by day 60  43%, 90  54% | typical day  43, $ 592 | year 1 average $ 2,555, typical $ 1,232, below zero  45% 
+FundingPips 1.5% / 1.7%          24-26 payout 61.5% | by day 60  45%, 90  58% | typical day  49, $ 459 | year 1 average $ 2,851, typical $ 2,659, below zero  38% 
+PICK none
+FundingPips 1.4% / 1.4%          16-23 payout 65.2% | by day 60  49%, 90  60% | typical day  45, $ 446 | year 1 average $ 2,813, typical $ 2,567, below zero  37% 
+FundingPips 1.4% / 1.4%          24-26 payout 70.8% | by day 60  47%, 90  63% | typical day  51, $ 415 | year 1 average $ 3,210, typical $ 3,503, below zero  29% 
+Finotive 1-Phase 10K x1          16-23 payout 37.2% | by day 60  36%, 90  37% | typical day  25, $ 348 | year 1 average $ 1,129, typical $  -110, below zero  70% 
+Finotive 1-Phase 10K x1          24-26 payout 32.0% | by day 60  31%, 90  32% | typical day  29, $ 348 | year 1 average $ 1,331, typical $  -110, below zero  71% 
+Finotive 1-Phase 10K x0.8        16-23 payout 37.8% | by day 60  37%, 90  38% | typical day  28, $ 348 | year 1 average $ 1,147, typical $  -110, below zero  69% 
+Finotive 1-Phase 10K x0.8        24-26 payout 31.8% | by day 60  30%, 90  32% | typical day  29, $ 348 | year 1 average $ 1,330, typical $  -110, below zero  71% 
+Blueberry Prime 10K x1           16-23 payout 24.8% | by day 60  13%, 90  22% | typical day  58, $ 396 | year 1 average $   696, typical $  -112, below zero  78% 
+Blueberry Prime 10K x1           24-26 payout 24.2% | by day 60  13%, 90  22% | typical day  60, $ 483 | year 1 average $   867, typical $  -112, below zero  77% 
+Blueberry Prime 10K x0.8         16-23 payout 26.0% | by day 60  14%, 90  24% | typical day  58, $ 399 | year 1 average $   749, typical $  -112, below zero  77% 
+Blueberry Prime 10K x0.8         24-26 payout 23.8% | by day 60  13%, 90  22% | typical day  59, $ 506 | year 1 average $   846, typical $  -112, below zero  77% 
+Blueberry Flex 10K x1            16-23 payout  0.0% | by day 60   0%, 90   0% | typical day nan, $ nan | year 1 average $     0, typical $     0, below zero   0% 
+Blueberry Flex 10K x1            24-26 payout  0.0% | by day 60   0%, 90   0% | typical day nan, $ nan | year 1 average $     0, typical $     0, below zero   0% 
+Blueberry Flex 10K x0.8          16-23 payout  0.0% | by day 60   0%, 90   0% | typical day nan, $ nan | year 1 average $     0, typical $     0, below zero   0% 
+Blueberry Flex 10K x0.8          24-26 payout  0.0% | by day 60   0%, 90   0% | typical day nan, $ nan | year 1 average $     0, typical $     0, below zero   0% 
+WSFunded Ultra 10K x1            16-23 payout 32.0% | by day 60  22%, 90  31% | typical day  53, $ 368 | year 1 average $   794, typical $   -79, below zero  71% 
+WSFunded Ultra 10K x1            24-26 payout 26.2% | by day 60  16%, 90  25% | typical day  57, $ 412 | year 1 average $   756, typical $   -79, below zero  74% 
+WSFunded Ultra 10K x0.8          16-23 payout 31.2% | by day 60  21%, 90  30% | typical day  53, $ 371 | year 1 average $   754, typical $   -79, below zero  72% 
+WSFunded Ultra 10K x0.8          24-26 payout 26.2% | by day 60  16%, 90  25% | typical day  57, $ 412 | year 1 average $   763, typical $   -79, below zero  74% 
+BrightFunded 10K x1              16-23 payout 25.0% | by day 60  20%, 90  24% | typical day  46, $ 425 | year 1 average $   437, typical $   -96, below zero  81% 
+BrightFunded 10K x1              24-26 payout 22.0% | by day 60  17%, 90  21% | typical day  50, $ 442 | year 1 average $   468, typical $   -96, below zero  81% 
+BrightFunded 10K x0.8            16-23 payout 25.0% | by day 60  20%, 90  24% | typical day  48, $ 411 | year 1 average $   432, typical $   -96, below zero  81% 
+BrightFunded 10K x0.8            24-26 payout 22.0% | by day 60  17%, 90  21% | typical day  50, $ 442 | year 1 average $   470, typical $   -96, below zero  81% 
+FXIFY Pay Later 200K 10K x1      16-23 payout 63.2% | by day 60   2%, 90  18% | typical day 102, $ 473 | year 1 average $   885, typical $   363, below zero  43% 
+FXIFY Pay Later 200K 10K x1      24-26 payout 82.5% | by day 60   1%, 90  16% | typical day 109, $ 431 | year 1 average $ 1,271, typical $ 1,159, below zero  22% 
+FXIFY Pay Later 200K 10K x0.8    16-23 payout 64.0% | by day 60   2%, 90  18% | typical day 105, $ 470 | year 1 average $   891, typical $   403, below zero  43% 
+FXIFY Pay Later 200K 10K x0.8    24-26 payout 82.5% | by day 60   1%, 90  16% | typical day 112, $ 433 | year 1 average $ 1,272, typical $ 1,151, below zero  22% 
+FTMO Swing 10K x1                16-23 payout 39.0% | by day 60  16%, 90  29% | typical day  67, $ 228 | year 1 average $   789, typical $   -98, below zero  63% 
+FTMO Swing 10K x1                24-26 payout 42.2% | by day 60  14%, 90  27% | typical day  73, $ 248 | year 1 average $ 1,133, typical $   -98, below zero  59% 
+FTMO Swing 10K x0.8              16-23 payout 39.0% | by day 60  16%, 90  28% | typical day  67, $ 229 | year 1 average $   784, typical $   -98, below zero  63% 
+FTMO Swing 10K x0.8              24-26 payout 42.2% | by day 60  14%, 90  27% | typical day  73, $ 248 | year 1 average $ 1,133, typical $   -98, below zero  59% 
+AIFO 2-Step 10K x1               16-23 payout 36.5% | by day 60  35%, 90  36% | typical day  42, $ 360 | year 1 average $ 1,524, typical $   -79, below zero  67% 
+AIFO 2-Step 10K x1               24-26 payout 36.5% | by day 60  32%, 90  36% | typical day  46, $ 364 | year 1 average $ 1,736, typical $   -79, below zero  65% 
+AIFO 2-Step 10K x0.8             16-23 payout 36.8% | by day 60  32%, 90  36% | typical day  44, $ 352 | year 1 average $ 1,524, typical $   -79, below zero  66% 
+AIFO 2-Step 10K x0.8             24-26 payout 41.0% | by day 60  31%, 90  40% | typical day  50, $ 348 | year 1 average $ 1,747, typical $   -79, below zero  60% 
+CMC Direct 10K x1                16-23 payout 32.8% | by day 60  33%, 90  33% | typical day  16, $ 225 | year 1 average $   619, typical $  -149, below zero  80% 
+CMC Direct 10K x1                24-26 payout 25.5% | by day 60  26%, 90  26% | typical day  17, $ 150 | year 1 average $   538, typical $  -149, below zero  82% 
+CMC Direct 10K x0.8              16-23 payout 34.8% | by day 60  35%, 90  35% | typical day  17, $ 219 | year 1 average $   551, typical $  -149, below zero  80% 
+CMC Direct 10K x0.8              24-26 payout 29.2% | by day 60  28%, 90  29% | typical day  21, $ 173 | year 1 average $   499, typical $  -149, below zero  81% 
+Audacity Ability One 10K x1      16-23 payout 17.2% | by day 60   8%, 90  13% | typical day  66, $1559 | year 1 average $   801, typical $   -79, below zero  84% 
+Audacity Ability One 10K x1      24-26 payout 20.2% | by day 60   8%, 90  11% | typical day  70, $1455 | year 1 average $   892, typical $   -79, below zero  80% 
+Audacity Ability One 10K x0.8    16-23 payout 16.0% | by day 60   6%, 90  12% | typical day  66, $1579 | year 1 average $   614, typical $   -79, below zero  84% 
+Audacity Ability One 10K x0.8    24-26 payout 20.2% | by day 60   8%, 90  12% | typical day  79, $1464 | year 1 average $   900, typical $   -79, below zero  80% 
+PICK none
+$160 | FundingPips 1.4% / 1.4%          16-23 payout 65.2% | by day 60  49%, 90  60% | typical day  45, $ 446 | year 1 average $ 2,813, typical $ 2,567, below zero  37%
+$160 | FundingPips 1.4% / 1.4%          24-26 payout 70.8% | by day 60  47%, 90  63% | typical day  51, $ 415 | year 1 average $ 3,210, typical $ 3,503, below zero  29%
+$160 | WSFunded Ultra 10K x1            16-23 payout 50.7% | by day 60  26%, 90  42% | typical day  60, $ 386 | year 1 average $ 1,249, typical $  -142, below zero  55%
+$160 | WSFunded Ultra 10K x1            24-26 payout 50.5% | by day 60  23%, 90  41% | typical day  65, $ 409 | year 1 average $ 1,404, typical $  -131, below zero  51%
+$160 | AIFO 2-Step 10K x1               16-23 payout 57.8% | by day 60  42%, 90  54% | typical day  50, $ 428 | year 1 average $ 2,344, typical $   925, below zero  46%
+$160 | AIFO 2-Step 10K x1               24-26 payout 63.0% | by day 60  41%, 90  58% | typical day  53, $ 370 | year 1 average $ 2,797, typical $ 1,907, below zero  40%
+$160 | Audacity Ability One 10K x1      16-23 payout 33.0% | by day 60  13%, 90  22% | typical day  68, $1554 | year 1 average $ 1,545, typical $  -158, below zero  68%
+$160 | Audacity Ability One 10K x1      24-26 payout 36.5% | by day 60  10%, 90  18% | typical day  88, $1468 | year 1 average $ 1,506, typical $  -158, below zero  64%

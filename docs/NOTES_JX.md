@@ -2897,3 +2897,6 @@ Less own cash at FundingPips $10K: docs/PREREG_CFDFEWFEES_20261226.md (FAIL stag
 
 ## 2026-12-26 CFD154
 Jx prepares $154 only: 1.4% challenge file, docs/PREREG_CFD154_20261226.md (PASS).
+
+## 2026-12-26 CFD154B
+No better use of $154 found: docs/PREREG_CFD154B_20261226.md.

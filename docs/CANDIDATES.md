@@ -666,3 +666,4 @@ Not a separate idea, so not numbered.
 | CFDTHREE | FundingPips $10K with the 3% daily limit ($111) until the first payout; calculated best rule on it | `docs/PREREG_CFDTHREE_20261226.md` | FAIL both parts (own cash, losing first years); one fixed version shown as a choice: first $68 10-13 days sooner, fees covered 15-27 days later |
 | CFDFEWFEES | Fixed challenge size with the calculated best target per balance, for fewer failed fees (FundingPips $10K) | `docs/PREREG_CFDFEWFEES_20261226.md` | FAIL stage 1: 18-26% less own cash, but 11-18 days later and 1-3% less profit |
 | CFD154 | 1.4% challenge trades for a hard $154 budget (FundingPips $10K) | `docs/PREREG_CFD154_20261226.md` | PASS: payout chance 50/61% -> 59/73%; own settings file |
+| CFD154B | Other sizes and the other firms for a $154 budget | `docs/PREREG_CFD154B_20261226.md` | FAIL stage 1: none beats FundingPips 1.4% / 1.4% on both chance and money |

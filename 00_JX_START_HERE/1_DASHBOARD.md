@@ -34,6 +34,23 @@ $154 pays for **two tries**: $77, then one reset at $68 = $145. For this budget 
 | Below zero after one year | 52% / 40% | **41% / 28%** |
 
 - **If both tries fail, stop.** The loss is about $145.
+- **Is it the best use of $154?** Best I found (26 Dec): 15 other size pairs at FundingPips and the 10 other CFD firms, none better on both the chance of a payout and the money. 400 histories per market, so gaps of a few points are noise (that is why 1.4% shows 65% / 71% here).
+
+| $10K account, $154 limit | Tries | Payout chance | Typical day | After one year, average |
+|---|---|---|---|---|
+| **FundingPips, 1.4% file** | 2 | **65% / 71%** | 45 / 51 | **$2,813 / $3,210** |
+| FXIFY Pay Later | several small fees | 63% / 83% | 102 / 109 | $885 / $1,271 |
+| AIFO | 1 (2 with $160) | 37% / 37% (58% / 63%) | 42 / 46 | $1,524 / $1,736 ($2,344 / $2,797) |
+| WSFunded | 1 (2 with $160) | 32% / 26% (51% / 51%) | 53 / 57 | $794 / $756 ($1,249 / $1,404) |
+| FTMO | 1 | 39% / 42% | 67 / 73 | $789 / $1,133 |
+| Finotive 1-Phase | 1 | 37% / 32% | 25 / 29 | $1,129 / $1,331 |
+| CMC Direct | 1 | 33% / 26% | 16 / 17 | $619 / $538 |
+| Blueberry Prime | 1 | 25% / 24% | 58 / 60 | $696 / $867 |
+| BrightFunded | 1 | 25% / 22% | 46 / 50 | $437 / $468 |
+| Audacity | 1 (2 with $160) | 17% / 20% (33% / 37%) | 66 / 70 | $801 / $892 ($1,545 / $1,506) |
+| Blueberry Flex | 0 | costs more than $154 | | |
+
+- **A choice, not a pass:** 0.8% instead of 1.4% until the first payout raises the chance to 71% / 76%, but the first payout is only about $250 instead of $415-446 and comes 6 to 7 days later.
 - The figures below are for an open budget (1.7% file, buying again after every failure).
 
 ### How do I tell if it's going well or badly? (26 Dec)

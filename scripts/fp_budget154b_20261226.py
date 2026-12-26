@@ -1,4 +1,4 @@
-"""CFD154B (docs/PREREG_CFD154B_20261226.md): COSTLIM=1 uv run python -m scripts.fp_budget154b_20261226 a | b | s2 ER,RF"""
+"""CFD154B (docs/PREREG_CFD154B_20261226.md): COSTLIM=1 uv run python -m scripts.fp_budget154b_20261226 a | b | s2 ER,RF | near"""
 import itertools
 import multiprocessing as mp
 import sys
@@ -54,6 +54,12 @@ if __name__ == "__main__":
                 print(f"{lab(*g):32s} {q} {show(x)}", "| goes on" if good and g != G[0] else "")
             ok += [(sum(x[:, 3].mean() for x, _ in c), g)] if good and g != G[0] else []
         print("PICK", max(ok)[1] if ok else "none")
+    if ARGS[0] == "near":                                                    # description only: $160 lets the $79 firms try twice
+        CAP = 160.
+        G = [(C.FP, BASE)] + [(n, 1.) for n in V if n.startswith(("AIFO", "WSF", "Audacity"))]
+        r = many([(q, s, 0, "66", *g) for g in G for q in N.POOLS for s in (1591, 1592)])
+        for g, q in itertools.product(G, N.POOLS):
+            print(f"$160 | {lab(*g):32s} {q} {show(np.concatenate([r[(q, s, 0, '66', *g)] for s in (1591, 1592)]))}")
     if ARGS[0] == "s2":
         g, SS, fail = tuple(float(x) for x in ARGS[1].split(",")), range(1601, 1605), []
         r = many([(q, s, z, e, C.FP, k) for k in (BASE, g) for q in N.POOLS for s in SS for z in (0, 1) for e in ("66", "full", "bad")])
