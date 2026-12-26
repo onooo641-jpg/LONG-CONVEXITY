@@ -126,7 +126,12 @@ function Install-Mt5 {
     $sig = Get-AuthenticodeSignature $exe
     if ($sig.Status -ne 'Valid' -or $sig.SignerCertificate.Subject -notlike '*MetaQuotes*') { throw 'The MT5 installer is not signed by MetaQuotes. Not started. Install MT5 yourself from metatrader5.com.' }
     Start-Process $exe -ArgumentList '/auto' | Out-Null
-    for ($i = 0; $i -lt 120 -and -not @(Get-Terminals).Count; $i++) { Start-Sleep -Seconds 5 }
+    $r = Join-Path $env:ProgramFiles 'MetaTrader 5'
+    for ($i = 0; $i -lt 120 -and -not ((Test-Path "$r\terminal64.exe") -and (Test-Path "$r\metaeditor64.exe")); $i++) { Start-Sleep -Seconds 5 }
+    Start-Sleep -Seconds 30
+    # it has to be opened once to create its folders
+    if (-not @(Get-Terminals).Count -and (Test-Path "$r\terminal64.exe") -and -not (Get-Process terminal64 -ErrorAction SilentlyContinue)) { Start-Process "$r\terminal64.exe" }
+    for ($i = 0; $i -lt 36 -and -not @(Get-Terminals).Count; $i++) { Start-Sleep -Seconds 5 }
     if (-not @(Get-Terminals).Count) { throw 'MT5 was not installed. Install it from metatrader5.com, open it once, then double-click START again.' }
     Start-Sleep -Seconds 20
 }
