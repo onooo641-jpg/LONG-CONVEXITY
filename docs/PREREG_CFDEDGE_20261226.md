@@ -11,3 +11,6 @@ Not repeated (all failed or used before): entry minute, stop, target, break-even
 
 **Stage 1 (2016-23 only, kill only).** A, B: average per trade minus the bot's on the same days, t >= 2.5, and above 0 in 2016-19 and 2020-23. C1: beats the bot the same way. C2, C3: average of the extra trades t >= 2.5, both halves above 0. D: taken minus skipped t >= 2.5, both halves above 0. 14 arms, so 2 is too low a bar.
 **Stage 2 (only survivors):** all eleven $10K accounts on the corrected engine (COSTLIM=1), new shuffles, both markets, slow and quick, 57% / full / bad edge, `cfdfair.worse()` empty and profit +3%. 2024-26 is looked at only here.
+
+## Result, stage 1 (26 Dec 2026): no arm reaches 2.5
+A, B, C1 as a replacement: nothing. Model D: t 2.1-2.2, out. C2 (messy days) +0.210, t 1.97 and C3 (after a stop) +0.187, t 2.14, out by the rule. **But C1's own average is +0.271 on 1,204 trades, higher than the bot's +0.156:** the rule asked whether it beats the bot, not whether it is a second source of trades. That is a different question, so it gets its own test on data not yet looked at.

@@ -1,0 +1,18 @@
+the bot 2016-23: 1987 trades, average +0.156 stops, t 2.51
+average minus the bot's on the same days
+A median 5 days                  -0.020 | t -0.66 | 2016-19 +0.019, 2020-23 -0.058 | own average +0.136 | out
+A median 10 days                 +0.007 | t +0.31 | 2016-19 +0.048, 2020-23 -0.033 | own average +0.163 | out
+A median 40 days                 -0.003 | t -0.12 | 2016-19 +0.020, 2020-23 -0.026 | own average +0.153 | out
+A exponential 5                  +0.009 | t +0.41 | 2016-19 -0.005, 2020-23 +0.022 | own average +0.165 | out
+A last night's range             -0.003 | t -0.10 | 2016-19 +0.057, 2020-23 -0.063 | own average +0.152 | out
+B average price, target          +0.001 | t +0.02 | 2016-19 +0.028, 2020-23 -0.027 | own average +0.156 | out
+B average price, no target       +0.003 | t +0.08 | 2016-19 +0.052, 2020-23 -0.045 | own average +0.159 | out
+B with noise band, target        -0.057 | t -1.43 | 2016-19 -0.030, 2020-23 -0.083 | own average +0.099 | out
+B with noise band, no target     -0.046 | t -1.03 | 2016-19 -0.009, 2020-23 -0.082 | own average +0.110 | out
+C1 noise entry, every day        +0.008 | t +0.13 | 2016-19 -0.066, 2020-23 +0.082 | own average +0.271 on 1204 trades | out
+extra trades, own average
+C2 noise entry, messy days       +0.210 | t +1.97 | 2016-19 +0.139, 2020-23 +0.273 | 554 trades | out
+C3 noise entry, after a stop     +0.187 | t +2.14 | 2016-19 +0.159, 2020-23 +0.214 | 781 trades | out
+D taken minus skipped
+D model, skip lowest 20%         +0.311 | t +2.18 | 2016-19 +0.456, 2020-23 +0.177 | taken +0.212 (1631), skipped -0.099 (355) | out
+D model, skip lowest 33%         +0.267 | t +2.10 | 2016-19 +0.308, 2020-23 +0.231 | taken +0.240 (1360), skipped -0.026 (626) | out
