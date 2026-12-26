@@ -1,0 +1,17 @@
+== audacity run 51943409983 2026-12-26T11:50:22.2049116+00:00
+terminal: AudaCity Global MT5 Terminal
+published login found: True | server AudaCityGlobal-Live
+connected: True (1, 'Success')
+account: currency USD, leverage 1:30, trading allowed False, company AudaCity Global Limited, server AudaCityGlobal-Live
+45 symbols; Nasdaq: ['TECH100']
+  TECH100 | US Tech 100 | LFEEDS\Spot Index\TECH100 | contract size 10.0 | lots 0.01 step 0.01 max 10.0 limit 0.0 | tick 0.1 worth 1.0 | stops level 0 freeze 0 point 0.1 | bid 0.0 ask 0.0 | mode 4 exec 2 calc 4 | margin of 1 lot 0.33 => 1:0 | swap -120.01/11.83
+index trades in the test account's history: 0 []
+TECH100 bars: None (-2, 'Terminal: Invalid params')
+
+== wsfunded run 51943409983 2026-12-26T11:50:14.9873044+00:00
+terminal: WSFmarkets MT5 Terminal
+published login found: True | server WSFmarkets-Server
+connected: False (-6, 'Terminal: Authorization failed')
+start without login: False (-6, 'Terminal: Authorization failed')
+login: False (-10004, 'No IPC connection')
+no account, stop
