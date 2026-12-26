@@ -33,6 +33,17 @@ You can't know before you start. Count how many accounts fail before the first p
 - **A failure doesn't make the next account worse.** After any number of failures the first payout typically came 46 to 61 days later.
 - **These odds assume the edge is still there.** Without an edge, no payout after $539 of fees is 2 to 4 times as common. That is why it is the point to stop and re-check.
 
+### Getting the first payout sooner (26 Dec)
+| What you do | Effect |
+|---|---|
+| **Buy after 3 clean trial evenings (28, 29, 30 Dec), not 5 to 10** | Start about 31 Dec instead of 5-12 Jan: **5 to 12 days sooner**. No change to profit or cash |
+| **Have ID and proof of address ready, sign the agreement the day it arrives, request the payout the first day it's allowed** | Avoids adding your own delay to theirs. If FundingPips is also quick (2 working days to open, 2 to pay), the typical first payout is day **41-47** instead of **48-55** |
+| Which weekday you start on | Makes no clear difference (1 to 5 days, no pattern) |
+
+**A clean evening:** the bot opened one trade with the right size and a stop, the spread was 4 points or less, and the journal shows no error. If one of the three isn't clean, wait until I've checked it.
+
+**Tested and not used:** letting a winning challenge trade run on to the pass level (2 days sooner, but more losing first years), and challenge trades of 1.75% or 1.8% (1 to 7 days sooner, but more cash needed and slightly less profit).
+
 ### What if the edge is gone? (26 Dec)
 One FundingPips $10K, same settings. Two figures mean 2016-23 / 2024-26.
 
@@ -335,7 +346,7 @@ Some firms sell extras at checkout for a percentage of the fee. I tested every o
 | Lucid, Topstep, Elevate, TTP (futures) | No figure changes. Money comes about 2 working days later than shown |
 
 ## Waiting on you
-1. **FundingPips free trial on your PC** from Monday 28 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01), and the bot's journal after 5 to 10 trades. Run `auto_pc/2_TEST_WAKE.bat` once.
+1. **FundingPips free trial on your PC** from Monday 28 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01), and the bot's journal after **3 evenings** (28, 29, 30 Dec). If all three are clean, buy on 31 Dec. Run `auto_pc/2_TEST_WAKE.bat` once.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).
 3. **CMC (optional):** nothing to do now. The commission is found. The bot would first have to be rebuilt for its platform.
 

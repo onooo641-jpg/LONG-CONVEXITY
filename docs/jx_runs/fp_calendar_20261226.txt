@@ -1,0 +1,22 @@
+16-23 slowest official  first evening Mon: typical day  53, mean  68.3, by day 30 13%, 45 41%, 60 57% | 5,212/yr
+16-23 slowest official  first evening Tue: typical day  55, mean  68.7, by day 30 10%, 45 40%, 60 56% | 5,199/yr
+16-23 slowest official  first evening Wed: typical day  55, mean  70.4, by day 30 11%, 45 37%, 60 53% | 5,174/yr
+16-23 slowest official  first evening Thu: typical day  54, mean  69.7, by day 30 8%, 45 37%, 60 54% | 5,156/yr
+16-23 slowest official  first evening Fri: typical day  54, mean  70.1, by day 30 6%, 45 38%, 60 55% | 5,139/yr
+16-23 quick             first evening Mon: typical day  44, mean  58.8, by day 30 30%, 45 51%, 60 65% | 5,895/yr
+16-23 quick             first evening Tue: typical day  45, mean  59.7, by day 30 30%, 45 50%, 60 64% | 5,890/yr
+16-23 quick             first evening Wed: typical day  47, mean  60.3, by day 30 27%, 45 50%, 60 62% | 5,878/yr
+16-23 quick             first evening Thu: typical day  46, mean  60.6, by day 30 26%, 45 48%, 60 61% | 5,862/yr
+16-23 quick             first evening Fri: typical day  46, mean  61.8, by day 30 22%, 45 48%, 60 60% | 5,826/yr
+16-23 1 day each step   first evening Mon: typical day  43, mean  57.3, by day 30 31%, 45 53%, 60 66% | 5,908/yr
+24-26 slowest official  first evening Mon: typical day  49, mean  60.5, by day 30 12%, 45 45%, 60 67% | 5,827/yr
+24-26 slowest official  first evening Tue: typical day  50, mean  60.9, by day 30 11%, 45 42%, 60 68% | 5,820/yr
+24-26 slowest official  first evening Wed: typical day  49, mean  59.7, by day 30 11%, 45 42%, 60 68% | 5,805/yr
+24-26 slowest official  first evening Thu: typical day  48, mean  61.0, by day 30 7%, 45 41%, 60 66% | 5,825/yr
+24-26 slowest official  first evening Fri: typical day  49, mean  61.6, by day 30 5%, 45 40%, 60 66% | 5,797/yr
+24-26 quick             first evening Mon: typical day  46, mean  56.5, by day 30 24%, 45 50%, 60 67% | 6,152/yr
+24-26 quick             first evening Tue: typical day  45, mean  56.7, by day 30 23%, 45 53%, 60 69% | 6,126/yr
+24-26 quick             first evening Wed: typical day  43, mean  55.0, by day 30 26%, 45 55%, 60 68% | 6,134/yr
+24-26 quick             first evening Thu: typical day  41, mean  54.1, by day 30 26%, 45 56%, 60 71% | 6,179/yr
+24-26 quick             first evening Fri: typical day  45, mean  55.6, by day 30 19%, 45 52%, 60 69% | 6,121/yr
+24-26 1 day each step   first evening Mon: typical day  45, mean  55.0, by day 30 26%, 45 52%, 60 68% | 6,167/yr

@@ -1151,3 +1151,5 @@ Raw output for every command above is in `docs/jx_runs/`.
 | Audacity contract size, real spread, bot on its ticks (CFDSPECS) | dashboard | `.github/workflows/mt5_specs.yml` run 3 (live prices, not repeatable to the digit) | docs/jx_runs/mt5_specs_20261226.txt |
 | Measured NAS100 spreads FundingPips, FTMO | dashboard | https://www.propspread.com/research/data/weekly.csv (CC BY 4.0) | docs/PREREG_CFDSPECS_20261226.md |
 | FundingPips $10K: outcome by failures before the first payout | chat answer, dashboard | `COSTLIM=1 uv run python -m scripts.fp_signs_20261226` (x2 identical) | docs/jx_runs/fp_signs_20261226.txt |
+| Challenge winner runs to the pass level (CFDRUN) | dashboard | `COSTLIM=1 uv run python -u -m scripts.cfdrun_20261226 s1` | docs/jx_runs/cfdrun_s1_20261226.txt |
+| First payout by start weekday and firm speed | dashboard | `COSTLIM=1 uv run python -m scripts.fp_calendar_20261226` (x2 identical) | docs/jx_runs/fp_calendar_20261226.txt |

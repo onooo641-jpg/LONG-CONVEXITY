@@ -11,3 +11,7 @@ Jx: "Find a way to speed up payout time" (one $10K account, no more cash, no les
 - **Stage 2 (seeds 1421-1424, both markets, slow and quick):** `worse()` empty, profit not lower, mean day at least 2 lower in all four; profit not lower by more than 1% at the full and the bad edge. Repeat identically, then bot code and MT5 replay before use.
 - One look at FundingPips. Other $10K firms only if it passes here.
 Command: `COSTLIM=1 uv run python -u -m scripts.cfdrun_20261226 s0 | s1 | s2`
+
+**Stage 0:** 173 / 59 trades reached 8 stops; with y = 2, 76% / 73% add half a stop (fair odds 80%): goes on. With the rule off the program equals the plan to the cent on 80 histories.
+**Stage 1: FAIL, PICK none.** Closest: 1.7%, run to any level, y = 3: profit +0.3%, 2.0 days sooner, but losing first years 2.2% against 1.5% (400 histories). Risk 1.75% / 1.8%: 1 to 7 days sooner, but bad-case and mean cash higher and profit 0.2% to 2.6% lower. Closed; no second look.
+**Description only (`fp_calendar_20261226`):** first evening Monday to Friday: typical day 53-55 / 48-50 at the slowest official times, 44-47 / 41-46 at quick times; no pattern. One working day each for processing and arrival changes little against quick (43 / 45).
