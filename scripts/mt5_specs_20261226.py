@@ -3,6 +3,7 @@ import datetime as dt
 import html
 import re
 import sys
+import time
 import urllib.request
 
 import MetaTrader5 as mt5
@@ -11,6 +12,7 @@ import pandas as pd
 
 PAGE = {"audacity": ("https://audacity.capital/knowledge-center/general/", r"Account Number:\s*(\d+).{0,20}?Password:\s*(\S+).{0,20}?Server:\s*([\w-]+)"),
         "wsfunded": ("https://wsfunded.com/", r"Login:\s*(\d+)\s*Password:\s*(\S+)\s*Server:\s*([\w-]+)"),
+        "brightfunded": ("https://help.brightfunded.com/en/articles/10855521-what-trading-platform-does-brightfunded-offer", r"demo/spread credentials:\s*Login:\s*(\d+)\s*Password:\s*(\S+)\s*Server:\s*([\w-]+)"),
         "blueberry": ("https://help.blueberryfunded.com/en/articles/17059938-do-you-offer-trial-accounts", r"Account:\s*(\d+)\s*Password:\s*(\S+)\s*Server:\s*([\w-]+)")}
 UTC = dt.timezone.utc
 
@@ -35,8 +37,9 @@ def main(firm, exe):
     ok = mt5.initialize(exe, login=lo, password=pw, server=srv, timeout=180000)
     print("connected:", ok, mt5.last_error())
     if not ok:
-        print("start without login:", mt5.initialize(exe, timeout=120000), mt5.last_error())
-        print("login:", mt5.login(lo, password=pw, server=srv, timeout=120000), mt5.last_error())
+        mt5.shutdown()
+        time.sleep(5)
+        print("second try:", mt5.initialize(exe, login=lo, password=pw, server=srv, timeout=90000), mt5.last_error())
     a = mt5.account_info()
     if a is None or a.login != lo:
         print("no account, stop")
@@ -57,11 +60,20 @@ def main(firm, exe):
     h = [d for d in h if d.symbol in {s.name for s in rows}]
     print("index trades in the test account's history:", len(h), [(d.symbol, d.volume, d.commission) for d in h[:6]])
     for s in rows:
-        b = mt5.copy_rates_range(s.name, mt5.TIMEFRAME_M1, dt.datetime(2026, 9, 28, tzinfo=UTC), dt.datetime(2026, 12, 27, tzinfo=UTC))
-        if b is None or len(b) < 5000:
-            print(s.name, "bars:", None if b is None else len(b), mt5.last_error())
+        parts, err = [], None
+        for w in range(13):                                             # week by week: one big request is refused
+            z = dt.datetime(2026, 9, 28, tzinfo=UTC) + dt.timedelta(days=7 * w)
+            for _ in range(8):
+                x = mt5.copy_rates_range(s.name, mt5.TIMEFRAME_M1, z, z + dt.timedelta(days=7) - dt.timedelta(minutes=1))
+                err = mt5.last_error()
+                if x is not None and len(x) > 500:
+                    parts.append(pd.DataFrame(x))
+                    break
+                time.sleep(4)
+        if sum(map(len, parts)) < 5000:
+            print(s.name, "bars:", [len(x) for x in parts], err, "ticks:", mt5.copy_ticks_from(s.name, dt.datetime(2026, 12, 23, tzinfo=UTC), 5, mt5.COPY_TICKS_ALL), mt5.last_error())
             continue
-        b = pd.DataFrame(b)
+        b = pd.concat(parts, ignore_index=True)
         b["t"] = pd.to_datetime(b.time, unit="s")
         w = b[(b.t >= "2026-11-03") & (b.t.dt.dayofweek < 5)]
         v = w.groupby(w.t.dt.hour * 60 + w.t.dt.minute).tick_volume.median().reindex(range(1440)).fillna(0)

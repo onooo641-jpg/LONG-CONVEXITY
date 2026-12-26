@@ -8,3 +8,5 @@ Jx: "Go verify what you need first for all the firms."
 - **Consequences, fixed now:** spread at 09:36 up to 4 points = as modelled or better; 4-6 = rerun that firm at the measured spread; over 6 = that firm is paused. Audacity: contract size 10 or more keeps it, 1 = out.
 - Prices are not saved in the repository, only summaries.
 Command: `.github/workflows/mt5_specs.yml` (`scripts/mt5_specs_20261226.py`)
+
+**After run 1 (before any spread was seen):** Audacity connected: TECH100 contract size **10**, lots 0.01 to 10 per order, so it stays in. Its price history was refused as one big request; now asked week by week. WSFunded's published login is refused by its server: left as it is. BrightFunded also publishes a "demo/spread" login (help article 10855521): added. FundingPips bans VPS, so its spread test account is not used from here.

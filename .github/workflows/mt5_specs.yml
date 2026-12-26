@@ -19,12 +19,12 @@ jobs:
         include:
           - firm: audacity
             url: https://download.mql5.com/cdn/web/audacity.global.limited/mt5/audacityglobal5setup.exe
-          - firm: wsfunded
-            url: https://download.mql5.com/cdn/web/wsfmarkets.ltd/mt5/wsfmarkets5setup.exe
           - firm: blueberry
+            url: https://download.mql5.com/cdn/web/blueberry.markets.pty/mt5/blueberrymarkets5setup.exe
+          - firm: brightfunded
             url: https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe
     runs-on: windows-latest
-    timeout-minutes: 40
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
