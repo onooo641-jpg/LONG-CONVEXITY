@@ -36,11 +36,33 @@ You can't know before you start. Count how many accounts fail before the first p
 ### Getting the first payout sooner (26 Dec)
 | What you do | Effect |
 |---|---|
-| **Buy after 3 clean trial evenings (28, 29, 30 Dec), not 5 to 10** | Start about 31 Dec instead of 5-12 Jan: **5 to 12 days sooner**. No change to profit or cash |
-| **Have ID and proof of address ready, sign the agreement the day it arrives, request the payout the first day it's allowed** | Avoids adding your own delay to theirs. If FundingPips is also quick (2 working days to open, 2 to pay), the typical first payout is day **41-47** instead of **48-55** |
+| **Set up on 27 Dec, one clean trial evening on 28 Dec, buy on 29 Dec** | **7 to 14 days sooner** than the old plan (buying 5-12 Jan). No change to profit or cash. More evenings would mostly repeat the same check, and the money at risk is one $77 account |
+| **Have ID and proof of address ready, sign the agreement the day it arrives, request the payout the first day it's allowed** | Avoids adding your own delay to theirs. If FundingPips is also quick (2 working days to open, 2 to pay), the typical first payout is day **44-49** instead of **49-56** |
 | Which weekday you start on | Makes no clear difference (1 to 5 days, no pattern) |
 
-**A clean evening:** the bot opened one trade with the right size and a stop, the spread was 4 points or less, and the journal shows no error. If one of the three isn't clean, wait until I've checked it.
+**A clean evening:** the bot opened one trade with the right size and a stop, the spread was 4 points or less, and the journal shows no error. If it isn't clean, don't buy until I've checked it.
+
+**Chance of having the first payout (days after buying, 2016-23 / 2024-26):**
+
+| By day | FundingPips quick | FundingPips at its slowest |
+|---|---|---|
+| 30 | 26% / 29% | 13% / 14% |
+| 40 | 40% / 45% | 30% / 34% |
+| 50 | 53% / 58% | 44% / 52% |
+| 60 | 62% / 70% | 56% / 65% |
+| 90 | 77% / 85% | 74% / 83% |
+
+**Faster than this costs money (26 Dec):**
+
+| Option | Days saved, typical | Own cash, typical (plan $222 / $145) | 1 in 20 case (plan $656 / $438) | Profit |
+|---|---|---|---|---|
+| Replace a challenge once it is down 3%, until the first payout | 4 to 6 | $308 / $231 | $1,281 / $827 | -1% to -2% |
+| Challenge trades of 1.8% | 3 to 5 | $290 / $222 | $1,139 / $869 | 0% to -2% |
+| Both | 4 to 7 | $367 / $290 | $1,350 / $983 | -1% to -3% |
+
+I don't suggest these. Replacing live accounts could also look like "churning accounts", which FundingPips bans.
+
+**Accounts with no challenge (26 Dec):** Finotive ($500) and Blueberry ($400) allow bots, but a big win alone can't be paid out (Finotive) or five winning days are needed (Blueberry). The fast versions pay around day 22-36 and lose money every year. The best version earns $983 to $1,791 a year and typically needs $2,000 to $2,836 of your own cash.
 
 **Tested and not used:** letting a winning challenge trade run on to the pass level (2 days sooner, but more losing first years), and challenge trades of 1.75% or 1.8% (1 to 7 days sooner, but more cash needed and slightly less profit).
 
@@ -346,7 +368,7 @@ Some firms sell extras at checkout for a percentage of the fee. I tested every o
 | Lucid, Topstep, Elevate, TTP (futures) | No figure changes. Money comes about 2 working days later than shown |
 
 ## Waiting on you
-1. **FundingPips free trial on your PC** from Monday 28 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01), and the bot's journal after **3 evenings** (28, 29, 30 Dec). If all three are clean, buy on 31 Dec. Run `auto_pc/2_TEST_WAKE.bat` once.
+1. **FundingPips free trial on your PC** set up on Sunday 27 December. Send a screenshot of US100 > Specification (contract size 20, volume step 0.01) that day, and the bot's journal after the first trade on **Monday 28 Dec**. If it's clean, buy on **Tuesday 29 Dec** before 10:35pm. Run `auto_pc/2_TEST_WAKE.bat` once on 27 Dec.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).
 3. **CMC (optional):** nothing to do now. The commission is found. The bot would first have to be rebuilt for its platform.
 

@@ -1,0 +1,14 @@
+now                     5,212 | day  53 mean  68.3 | cash  149 /  583 | year 1  3,700 | red  3.8%
+drop at -1.5% first     5,007 | day  45 mean  58.2 | cash  534 / 1910 | year 1  3,180 | red  8.0% | -3.9% -10.1 days ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red', 'profit']
+drop at -3.0% first     5,123 | day  46 mean  60.3 | cash  308 / 1140 | year 1  3,651 | red  3.2% | -1.7% -8.0 days ['own cash', 'bad-case cash', 'mean cash', 'profit']
+drop at -4.5% first     5,183 | day  49 mean  63.9 | cash  231 /  909 | year 1  3,707 | red  2.2% | -0.5% -4.4 days ['own cash', 'bad-case cash', 'mean cash', 'profit']
+drop at -6.0% first     5,191 | day  51 mean  67.4 | cash  222 /  742 | year 1  3,749 | red  3.2% | -0.4% -1.0 days ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'profit']
+drop at -8.0% first     5,217 | day  51 mean  66.3 | cash  174 /  656 | year 1  3,860 | red  3.5% | +0.1% -2.1 days ['own cash', 'bad-case cash', 'mean cash']
+drop at -10.0% first    5,217 | day  51 mean  68.5 | cash  154 /  592 | year 1  3,774 | red  3.8% | +0.1% +0.1 days ['own cash', 'mean cash']
+drop at -1.5% always    3,325 | day  45 mean  58.2 | cash  688 / 2763 | year 1  2,124 | red 18.5% | -36.2% -10.1 days ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red', 'profit']
+drop at -3.0% always    4,640 | day  46 mean  60.3 | cash  308 / 1221 | year 1  3,218 | red  6.5% | -11.0% -8.0 days ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red', 'profit']
+drop at -4.5% always    4,928 | day  49 mean  63.9 | cash  231 /  968 | year 1  3,611 | red  3.5% | -5.4% -4.4 days ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'profit']
+drop at -6.0% always    5,131 | day  51 mean  67.4 | cash  226 /  796 | year 1  3,870 | red  3.5% | -1.5% -1.0 days ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'profit']
+drop at -8.0% always    5,263 | day  51 mean  66.3 | cash  190 /  658 | year 1  3,876 | red  2.5% | +1.0% -2.1 days ['own cash', 'bad-case cash', 'mean cash']
+drop at -10.0% always   5,264 | day  51 mean  68.5 | cash  154 /  588 | year 1  3,853 | red  3.5% | +1.0% +0.1 days ['own cash', 'mean cash']
+PICK none

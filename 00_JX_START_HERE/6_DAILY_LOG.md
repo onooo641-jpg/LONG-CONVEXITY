@@ -36,7 +36,7 @@ Two figures mean 2016-23 / 2024-26. All gains except the eight rows above the la
 
 **Verified at the firms:** Audacity's lot size is $10 a point and its real spread is 2.2 points at the bot's entry (38 days), so the backtest's costs hold there. With its commission it makes $3,656 / $4,157 a year at $10K; bot files are ready. FundingPips' measured spread was 1.6 to 3.05 points, FTMO's 1.55. FundingPips' free trial lasts 14 days and offers 2 Step Standard, not the 1 Step plan.
 
-**Faster first payout:** three clean trial evenings are enough, so buying moves from 5-12 January to about 31 December. New idea tested and dropped: letting the winning challenge trade run on to the pass level.
+**Faster first payout:** one clean trial evening is enough, so buying moves from 5-12 January to 29 December. Tested and dropped: letting the winning challenge trade run on to the pass level, replacing a losing challenge early, and accounts with no challenge at Finotive and Blueberry.
 
 **How to tell a good start from a bad one:** measured from 3,200 simulated histories, by how many FundingPips accounts fail before the first payout. Table on the dashboard.
 

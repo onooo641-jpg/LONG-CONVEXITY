@@ -5,6 +5,10 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 **FundingPips $10K, letting a challenge winner run on (26 Dec):** after a losing trade, one full win stops just short of the 12% target, so the trade was left open until the pass level. Best version: 2 days sooner and 0.3% more profit, but more losing first years. Challenge risk of 1.75% or 1.8%: 1 to 7 days sooner, but more cash needed and less profit.
 
+**FundingPips $10K, replacing a losing challenge early (26 Dec):** 12 versions. Up to 10 days sooner, but it needs $85 or more extra own cash whenever it saves more than a few days, and profit falls 1% to 4%.
+
+**Accounts with no challenge (26 Dec):** Finotive Instant and Blueberry Instant Elite, 180 settings. The fast ones pay around day 22 to 36 but lose money; the best earns $983 / $1,791 a year and typically needs $2,000 to $2,836 of own cash. The other firms' instant accounts ban bots or limit one day to 15-20% of the profit.
+
 **Picking the mornings (25 Dec):** 14 rules were tried. Trading only when the S&P, Dow or Russell agree, when the overnight or pre-market move agrees, or when volume is high makes the account slower and mostly poorer. Waiting until a messy morning turns clean earns about nothing. Only "skip messy mornings on the funded account" worked, and that is now in the bot. At firms where it made the first payout slower, the bot starts it only after the first payout.
 
 **After the clean-morning rule (25 Dec, second round):** a different trade on messy mornings (break of the first 6 or 36 minutes, noon, 15:00, or the S&P instead) earns about nothing. Entering again after a stop-out: nothing. Another stop or target: no better. Bigger trades on very clean mornings: +2%, not worth it. Smaller trades on messy mornings in the challenge: 7 to 13 days slower. 192 combinations of pause, payout size and risk for the FundingPips $10K: at most +2.5%, so the plan is close to its best. Even bigger funded trades at Venus, FTMO and AIFO: more cash needed or no real gain. The rule isn't used at Blueberry Flex (poorer in 2024-26) and FXIFY $200K (more losing first years).

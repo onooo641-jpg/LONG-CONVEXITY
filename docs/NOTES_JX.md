@@ -2880,3 +2880,6 @@ Audacity verified on its own feed (contract 10, spread 2.2 at 09:36) and ready w
 
 ## 2026-12-26 CFDRUN
 Faster first payout: docs/PREREG_CFDRUN_20261226.md (FAIL). Trial shortened to three clean evenings; buying about 31 Dec.
+
+## 2026-12-26 CFDDROP
+Still faster first payout: docs/PREREG_CFDDROP_20261226.md (FAIL both parts). Trial cut to one clean evening (28 Dec), buying 29 Dec.
