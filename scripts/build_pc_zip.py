@@ -1,4 +1,4 @@
-"""One download for the PC: 00_JX_START_HERE/OpeningDriveBot.zip (START.bat and everything it needs). uv run python -m scripts.build_pc_zip"""
+"""Downloads for the PC: OpeningDriveBot.zip (START.bat and all it needs) and CheckPastPrices.zip (CHECK.bat). uv run python -m scripts.build_pc_zip"""
 import zipfile
 from pathlib import Path
 
@@ -7,6 +7,8 @@ JX, OUT = ROOT / "00_JX_START_HERE", ROOT / "00_JX_START_HERE" / "OpeningDriveBo
 FILES = [JX / "auto_pc" / n for n in ("START.bat", "setup.ps1", "night.ps1", "install.ps1")] \
     + [ROOT / "mt5" / n for n in ("OpeningDriveScaled.mq5", "PcProbe.mq5", "early_close_2026_27.csv")] \
     + [JX / "presets" / f"fundingpips10k_{n}.set" for n in ("challenge_budget154", "funded", "funded_after_first_payout", "funded_once_300_ahead")]
+PAST_OUT = JX / "CheckPastPrices.zip"
+PAST = [JX / "auto_pc" / n for n in ("CHECK.bat", "check.ps1", "setup.ps1", "night.ps1")] + [ROOT / "mt5" / "PastCheck.mq5"]
 
 
 def content(p):
@@ -15,7 +17,8 @@ def content(p):
 
 
 if __name__ == "__main__":
-    with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
-        for p in FILES:
-            z.writestr(zipfile.ZipInfo(f"OpeningDriveBot/{p.name}", (2026, 12, 26, 0, 0, 0)), content(p), zipfile.ZIP_DEFLATED)
-    print(OUT.name, OUT.stat().st_size)
+    for out, files in ((OUT, FILES), (PAST_OUT, PAST)):
+        with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+            for p in files:
+                z.writestr(zipfile.ZipInfo(f"{out.stem}/{p.name}", (2026, 12, 26, 0, 0, 0)), content(p), zipfile.ZIP_DEFLATED)
+        print(out.name, out.stat().st_size)

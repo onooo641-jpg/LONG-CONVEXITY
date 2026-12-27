@@ -1,0 +1,23 @@
+name: past_check
+on:
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: ['mt5/PastCheck.mq5', '00_JX_START_HERE/CheckPastPrices.zip', 'tests/ps/past_check.ps1', '.github/workflows/past_check.yml']
+permissions:
+  contents: read
+jobs:
+  past:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            00_JX_START_HERE
+            tests/ps
+      - shell: powershell
+        run: |
+          foreach ($z in 'OpeningDriveBot', 'CheckPastPrices') { Expand-Archive "00_JX_START_HERE\$z.zip" "$env:RUNNER_TEMP\$z" }
+          New-Item -ItemType Directory "$env:RUNNER_TEMP\my folder" | Out-Null
+          Copy-Item "$env:RUNNER_TEMP\OpeningDriveBot\OpeningDriveBot\*", "$env:RUNNER_TEMP\CheckPastPrices\CheckPastPrices\*" "$env:RUNNER_TEMP\my folder" -Force
+          ./tests/ps/past_check.ps1 "$env:RUNNER_TEMP\my folder"
