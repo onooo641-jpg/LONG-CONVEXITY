@@ -2931,3 +2931,6 @@ LABS 003 had been dismissed by analogy with LABS 001; tested after Jx objected. 
 
 ## 2026-12-27 TRIES
 Money needed for the same plan: $128 = $60.06 (XMAS22) + $67.76 (12% off reset within 7 days, taken off the $77 list price; official wording 'off the purchase price' could mean less). Refer a Friend: 20% off the friend's first purchase (official).
+
+## 2026-12-27 First real run of the PC pack
+Jx's PC, FundingPips trial (2 Step Standard, 100K, created 27 Dec, server FundingPips-Trial): START ended with DONE, symbol NDX100, EA v1.38 loaded, Algo Trading on. Quote at the last close 27,968.82 / 27,971.42 = 2.60 points. Wake-up test log: TEST OK 20:00:00 (whether the PC really slept: asked). First trade expected 28 Dec 22:36 Malaysia.

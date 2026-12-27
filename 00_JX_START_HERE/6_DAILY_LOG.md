@@ -7,6 +7,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 **Found: grow after one year.** One account, same own cash, same first payout, same year 1. From year 2 a failed account is replaced by a bigger one, paid only from payouts. FundingPips goes from about $5,200 / $5,700 to $10,500 / $10,800 a year on average. Passed at seven of eleven firms, also with a weaker edge and with bigger payouts cut by 30%. It was my third try at this idea; the first two grew too early and made year 1 lower.
 
+**The bot runs on your PC.** START installed MT5, logged in to the real FundingPips trial and started the bot. The last spread before the weekend was 2.6 points (4 or less is needed; the open on Monday is the real check).
+
 **FundingPips' Christmas gifts:** all six checked. 22% off and 90% on the first payout help your own plan ($17 cheaper, about $40-50 more). LABS 003 pays sooner but only 42% of the time instead of 68%, so it failed.
 
 **Less money needed: $128 instead of $145** for the same two tries (discount on the first, reset within 7 days for the second). WSFunded at half price was cheaper but gave a lower chance and about 45% less profit.
