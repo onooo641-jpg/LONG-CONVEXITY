@@ -1,0 +1,20 @@
+Finotive 1-Phase 10K         fee x1: random draws  14.24, calculated   9.56, payouts 7086 ok
+Finotive 1-Phase 10K         fee x2: random draws   7.95, calculated   3.49, payouts 4551 ok
+Blueberry Prime 10K          fee x1: random draws  11.63, calculated   9.97, payouts 3814 ok
+Blueberry Prime 10K          fee x2: random draws   8.82, calculated   6.52, payouts 3197 ok
+Blueberry Flex 10K           fee x1: random draws   3.88, calculated   3.33, payouts 4169 ok
+Blueberry Flex 10K           fee x2: random draws   2.95, calculated   2.31, payouts 4176 ok
+WSFunded Ultra 10K           fee x1: random draws   8.79, calculated   7.03, payouts 4281 ok
+WSFunded Ultra 10K           fee x2: random draws   6.51, calculated   4.55, payouts 3647 ok
+BrightFunded 10K             fee x1: random draws   7.80, calculated   5.30, payouts 3835 ok
+BrightFunded 10K             fee x2: random draws   4.80, calculated   2.54, payouts 3407 ok
+FXIFY Pay Later 200K 10K     fee x1: random draws   6.15, calculated   5.90, payouts 1927 ok
+FXIFY Pay Later 200K 10K     fee x2: random draws   5.19, calculated   4.89, payouts 1651 ok
+FTMO Swing 10K               fee x1: random draws   6.87, calculated   5.63, payouts 3908 ok
+FTMO Swing 10K               fee x2: random draws   5.48, calculated   3.71, payouts 3454 ok
+AIFO 2-Step 10K              fee x1: random draws  13.85, calculated  10.79, payouts 4599 ok
+AIFO 2-Step 10K              fee x2: random draws  10.49, calculated   6.66, payouts 4601 ok
+CMC Direct 10K               fee x1: random draws   8.22, calculated   3.71, payouts 8061 ok
+CMC Direct 10K               fee x2: random draws   1.71, calculated   0.57, payouts 3355 ok
+Audacity Ability One 10K     fee x1: random draws  12.15, calculated   8.11, payouts 3484 ok
+Audacity Ability One 10K     fee x2: random draws   6.66, calculated   3.29, payouts 2437 ok

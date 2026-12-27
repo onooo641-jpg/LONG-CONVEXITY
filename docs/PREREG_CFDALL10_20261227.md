@@ -15,3 +15,6 @@ A challenge trade closes at the pass level. Minimum challenge days, strikes and 
 2024-26, which the calculation has not used. A pass is repeated identically, checked against the firm's rules, then goes into bot and files. One look per account.
 **Known at the decision:** closed balance, 09:30-09:36 move, the account's own calendar and counters.
 Command: `COSTLIM=1 uv run python -u -m scripts.cfdall10_20261227 fit FIRM.. | iid | s1 FIRM.. | s2 FIRM ARM` -> `docs/jx_runs/cfdall10_*_20261227.txt`
+
+## Correction 1 (written before any stage 1 run)
+The first solutions gave replays 4% to 200% ABOVE the calculation. Cause: every lost fee was counted twice in the dollars-a-day figure (at the failure and again at the start). Fixed, solved again. The self-check now also has an upper limit: between 85% and 125% of the calculated figure.

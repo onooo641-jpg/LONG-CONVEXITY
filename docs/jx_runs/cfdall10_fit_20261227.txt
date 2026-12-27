@@ -1,0 +1,18 @@
+Blueberry Flex 10K           fee x1 ($155)   3.33 dollars a day, rounds 257
+Blueberry Prime 10K          fee x1 ($112)   9.97 dollars a day, rounds 96
+BrightFunded 10K             fee x1 ($96)   5.30 dollars a day, rounds 70
+Blueberry Flex 10K           fee x2 ($155)   2.31 dollars a day, rounds 334
+Blueberry Prime 10K          fee x2 ($112)   6.52 dollars a day, rounds 134
+FXIFY Pay Later 200K 10K     fee x1 ($5)   5.90 dollars a day, rounds 119
+BrightFunded 10K             fee x2 ($96)   2.54 dollars a day, rounds 143
+FXIFY Pay Later 200K 10K     fee x2 ($5)   4.89 dollars a day, rounds 148
+AIFO 2-Step 10K              fee x1 ($79)  10.79 dollars a day, rounds 51
+AIFO 2-Step 10K              fee x1 ($102.7)  11.45 dollars a day, rounds 85
+FTMO Swing 10K               fee x1 ($98)   5.63 dollars a day, rounds 119
+FTMO Swing 10K               fee x2 ($98)   3.71 dollars a day, rounds 134
+AIFO 2-Step 10K              fee x2 ($79)   6.66 dollars a day, rounds 69
+CMC Direct 10K               fee x1 ($149)   3.71 dollars a day, rounds 89
+Audacity Ability One 10K     fee x1 ($79)   8.11 dollars a day, rounds 39
+CMC Direct 10K               fee x2 ($149)   0.57 dollars a day, rounds 223
+AIFO 2-Step 10K              fee x2 ($102.7)   6.29 dollars a day, rounds 128
+Audacity Ability One 10K     fee x2 ($79)   3.29 dollars a day, rounds 86
