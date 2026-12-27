@@ -312,10 +312,11 @@ class Bot:
                 bars = [b for b in self.api.candles(sym["name"], at(k, OPEN), at(k, LAST) + 59) if ny(b[0]).strftime("%Y-%m-%d") == k and OPEN <= minute(b[0]) <= LAST]
                 if not bars:                                         # no 1-minute history that far back: 5-minute candles
                     bars = [b for b in self.api.candles(sym["name"], at(k, OPEN), at(k, LAST) - 1, "M5") if ny(b[0]).strftime("%Y-%m-%d") == k and OPEN <= minute(b[0]) < LAST]
-                days[k] = round(max(b[2] for b in bars) - min(b[3] for b in bars), 5) if bars else 0
+                if not bars:                                         # holiday, or prices missing right now: not remembered, asked again next time
+                    continue
+                days[k] = round(max(b[2] for b in bars) - min(b[3] for b in bars), 5)
                 self.save("cmc_days.json", have)
-            if days[k] > 0:
-                got.append(days[k])
+            got.append(days[k])
             if len(got) == DAYS:
                 return median(got)
         raise Stop(f"Only {len(got)} of {DAYS} past days have prices.")
@@ -364,8 +365,9 @@ class Bot:
             try:
                 return self.run()
             except ApiError as e:
-                m = minute(self.clock.now())
-                if e.status not in (0, 429, 500, 502, 503, 504) or not (540 <= m <= SIGNAL + 1 + LATE or (self.state.get("ids") and m <= 1000)):
+                x = ny(self.clock.now())
+                m, sent = x.hour * 60 + x.minute, self.state.get("day") == x.strftime("%Y-%m-%d") != self.state.get("done")
+                if e.status not in (0, 429, 500, 502, 503, 504) or not (540 <= m <= SIGNAL + 1 + LATE or (sent and m <= 1000)):
                     raise
                 self.log("warning", f"no contact, trying again: {e}")
                 self.clock.sleep(10)
