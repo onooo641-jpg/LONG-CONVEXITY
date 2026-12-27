@@ -241,6 +241,17 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **The old $354,300 total** (all 10 ready $100K accounts at once, 24 Dec) is now **$299,444 a year** in 2024-26 and $283,680 in 2016-23, after card and payout fees. The main reason is the smaller edge (57%), not the hidden costs. Audacity $100K became ready on 26 Dec and is not in that total: $25,677 / $19,712 more, before payout fees.
 
+### The four accounts with a warning, checked again (27 Dec)
+**None can be cleared, so $129,713 a year (six accounts) stays the number to go by.** Without Venus the total is $241,654 instead of $299,444.
+
+| Firm | Profit a year, $100K | What I found | Verdict |
+|---|---|---|---|
+| **Venus** | $57,790 | No company number anywhere. 26 reviews on Trustpilot, one in the last 12 months, although it claims 5,000+ traders. Its own pages disagree on the daily loss (6% or 7%). Website since March 2024 | **Not counted any more** |
+| **Finotive** (two accounts) | $84,197 | Named company in Dubai, website since 2021, payouts listed on its site. But its terms let it judge a trader's style and cut a payout to 10%; a December reviewer says $7,571 became $757 | Real firm, unsafe amounts. Warning stays |
+| **WSFunded** | $27,744 | Named company (Saint Lucia, office in Dubai), about 2,500 reviews, many say they were paid. Refusals mostly cite its 2.5% limit per trade. One such trade on a funded account cancels payout and account | Warning stays |
+
+**Found and fixed for WSFunded:** in the first minute our bot had an emergency stop five times wider than the real one, which WSFunded could read as 9% risk. It is off now in the six WSFunded files; the real stop still comes after 60 seconds. Profit is unchanged. Left over: about 1 funded trade in 60 to 80 still loses more than 2.5% in a wild first minute. FundingPips' files were never affected.
+
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
 ### FundingPips $10K: when and how much is the first payout (26 Dec)
@@ -425,13 +436,13 @@ One backtest history, not a promise.
 | FundingPips 1-Step Flex $10K | Ready | $77 | **$5,294 / $5,783** | 56 / 50 | 136 / 106 | $443 / $518 | $203 / $145 | $663 / $438 | $4,037 / $4,556 | 2.2 / 0.6 | $898 / $704 | 590 / 821 |
 | Audacity Ability One $10K | Ready | $79 | **$3,656 / $4,157** | 137 / 127 | 352 / 305 | $1,539 / $1,476 | $395 / $316 | $1,817 / $1,122 | $2,396 / $2,677 | 17.4 / 11.8 | $1,282 / $1,149 | 285 / 362 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$3,644 / $3,491** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,862 / $2,685 | 9.5 / 5.9 | $919 / $647 | 397 / 540 |
-| WSFunded Ultra $10K | Ready | $79 | **$2,610 / $2,674** | 92 / 94 | 242 / 221 | $444 / $382 | $237 / $237 | $909 / $632 | $2,145 / $2,148 | 9.5 / 8.6 | $577 / $422 | 452 / 634 |
 | FTMO 2-Step Swing $10K | Ready | $98 | **$2,137 / $2,485** | 113 / 116 | 290 / 266 | $229 / $244 | $196 / $196 | $882 / $588 | $1,531 / $1,835 | 13.8 / 9.6 | $464 / $327 | 461 / 760 |
 | BrightFunded Bright $10K | Ready | $96 | **$1,980 / $1,962** | 95 / 94 | 254 / 239 | $353 / $355 | $384 / $384 | $1,728 / $1,345 | $1,463 / $1,440 | 23.9 / 18.6 | $973 / $782 | 203 / 251 |
 | FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,615 / $1,827** | 130 / 121 | 312 / 246 | $516 / $421 | $94 / $89 | $380 / $262 | $1,075 / $1,304 | 18.5 / 10.9 | $318 / $281 | 508 / 650 |
 | Blueberry Flex 1-Step $10K | Ready | $155 | **$783 / $1,350** | 186 / 168 | 491 / 429 | $290 / $247 | $471 / $333 | $1,454 / $1,085 | $227 / $734 | 43.6 / 31.9 | $677 / $559 | 116 / 242 |
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,470 / $5,117** | 67 / 65 | 175 / 141 | $368 / $339 | $219 / $158 | $727 / $474 | $3,446 / $3,886 | 6.6 / 2.6 | $996 / $806 | 449 / 635 |
 | Finotive 1-Phase $10K | ⚠ payout cuts reported, buy later | $110 | **$3,852 / $4,500** | 43 / 43 | 115 / 98 | $359 / $333 | $330 / $220 | $1,336 / $880 | $3,523 / $3,881 | 6.6 / 1.9 | $1,760 / $1,442 | 219 / 312 |
+| WSFunded Ultra $10K | ⚠ payout refusals reported | $79 | **$2,610 / $2,674** | 92 / 94 | 242 / 221 | $444 / $382 | $237 / $237 | $909 / $632 | $2,145 / $2,148 | 9.5 / 8.6 | $577 / $422 | 452 / 634 |
 | CMC Direct $10K | Waiting: bot rebuild, Malaysia not confirmed | $149 | **$2,486 / $2,784** | 37 / 42 | 107 / 105 | $247 / $172 | $596 / $447 | $2,585 / $1,674 | $2,302 / $2,474 | 15.6 / 12.0 | $2,650 / $2,128 | 94 / 131 |
 <!-- end table 10K -->
 

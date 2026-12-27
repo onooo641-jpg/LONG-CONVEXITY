@@ -1,0 +1,3 @@
+all 2804 days; loss beyond 2.5% of the account inside the first minute at 1.875% risk (1.33 stops): touched 2.75%, still there at the end 1.46%; worst 4.6 stops
+clean 0.5+ 1396 days; loss beyond 2.5% of the account inside the first minute at 1.875% risk (1.33 stops): touched 2.29%, still there at the end 1.22%; worst 4.6 stops
+clean, 2024-26 359 days; loss beyond 2.5% of the account inside the first minute at 1.875% risk (1.33 stops): touched 2.51%, still there at the end 1.67%; worst 2.2 stops

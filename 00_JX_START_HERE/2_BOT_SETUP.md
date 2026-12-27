@@ -185,7 +185,8 @@ Only needed if you buy a second account. Which firm first: see the [dashboard ta
 - Values: FundingPips 12, FXIFY 5, Venus 8, Finotive 10, Blueberry Classic 10, Blueberry Flex 12, Blueberry Prime 8 (phase 2: 6), WSFunded 10 (phase 2: 5). All are already in the preset files. Challenge risk is now 1.5% at FXIFY and 2% at Finotive 1-Phase.
 - These rows replace the `InpEvalRiskPct` shown for those two firms in the table below.
 
-## WSFunded: two things (24 Dec)
+## WSFunded: three things
+- **27 Dec:** the wide emergency stop of the first minute is off (`InpCatStopMult` 0), because WSFunded reads the stop as your risk (2.5% at most). There is no stop for 60 seconds, so if the PC or MT5 dies in that minute, set one by hand within 2 minutes.
 - It wants 4 trading days per phase. If the bot reaches the target sooner, it stops: open one tiny trade by hand on each missing day, **with a stop loss, and hold it for more than 60 seconds** (shorter trades are banned).
 - Its Ultra rules page says 4 trading days, not profitable days (checked 25 Dec). Keep `InpMaxLev` at 8 unless you choose the bigger size: it earns more, but about 1 more first year in 100 loses.
 

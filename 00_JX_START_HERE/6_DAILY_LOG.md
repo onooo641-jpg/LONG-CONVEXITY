@@ -9,6 +9,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 **The bot runs on your PC.** START installed MT5, logged in to the real FundingPips trial and started the bot. The last spread before the weekend was 2.6 points (4 or less is needed; the open on Monday is the real check).
 
+**The four accounts with a warning, checked again.** Venus is no longer counted (no company number, almost no reviews). Finotive and WSFunded are real firms that pay many people, but payout cuts and refusals are real too, so their warnings stay. Safe total: $129,713 a year. One risk in our own WSFunded files found and fixed.
+
 **A shorter free trial.** New check: CHECK reads FundingPips' own past prices (about 45 mornings) and replays the bot on them. If spread, price jumps and direction pass, 3 clean live trades are enough instead of 5 to 10. Tested on a real MT5 with invented prices; the real result needs your PC.
 
 **FundingPips' Christmas gifts:** all six checked. 22% off and 90% on the first payout help your own plan ($17 cheaper, about $40-50 more). LABS 003 pays sooner but only 42% of the time instead of 68%, so it failed.

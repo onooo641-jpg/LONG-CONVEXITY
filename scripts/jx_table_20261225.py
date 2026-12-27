@@ -5,8 +5,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 J, RUN = ROOT / "00_JX_START_HERE", ROOT / "docs/jx_runs"
-INFO = {"FundingPips Flex": ("FundingPips 1-Step Flex", "Ready", "$666", "$77"), "Venus 1-Step": ("Venus 1-Step", "⚠ no proof it pays", "$450", ""), "Finotive 1-Phase Pro": ("Finotive 1-Phase Pro", "⚠ payout cuts reported, buy later", "$914", ""),
-        "Finotive 1-Phase": ("Finotive 1-Phase", "⚠ payout cuts reported, buy later", "$650", "$110"), "Blueberry Prime": ("Blueberry Prime 2-Step", "Ready", "$812", "$112"), "WSFunded Ultra": ("WSFunded Ultra", "Ready", "$529", "$79"),
+INFO = {"FundingPips Flex": ("FundingPips 1-Step Flex", "Ready", "$666", "$77"), "Venus 1-Step": ("Venus 1-Step", "⚠ not counted: no proof it pays", "$450", ""), "Finotive 1-Phase Pro": ("Finotive 1-Phase Pro", "⚠ payout cuts reported, buy later", "$914", ""),
+        "Finotive 1-Phase": ("Finotive 1-Phase", "⚠ payout cuts reported, buy later", "$650", "$110"), "Blueberry Prime": ("Blueberry Prime 2-Step", "Ready", "$812", "$112"), "WSFunded Ultra": ("WSFunded Ultra", "⚠ payout refusals reported", "$529", "$79"),
         "FXIFY Pay Later 200K": ("FXIFY Pay Later", "Ready", "$5 + $1,029 at the pass", "$5 + $79 at the pass"), "BrightFunded": ("BrightFunded Bright", "Ready", "$525", "$96"), "Blueberry Flex": ("Blueberry Flex 1-Step", "Ready", "$835", "$155"),
         "FTMO Swing": ("FTMO 2-Step Swing", "Ready", "$594", "$98"), "CMC Direct": ("CMC Direct", "Waiting: bot rebuild, Malaysia not confirmed", "$549", "$149"), "AIFO 2-Step": ("AIFO 2-Step", "Waiting: commission", "$449", "$79"),
         "Audacity Ability One": ("Audacity Ability One", "Ready", "$549", "$79")}

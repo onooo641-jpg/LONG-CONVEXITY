@@ -22,7 +22,7 @@ COMMON = dict(InpMode=0, InpOrbLastHHMM=1159, InpK=8.0, InpF=0.125, InpM=1.0, In
 FIRMS = {
     "finotive_pro": ("Finotive 1-Phase Pro", 935, 1.25, 2.0, 0, 0, 0.0, 0.125,
                      {"both": {"InpMaxLev": 10.0}}, 6020001),   # limit off (CFDOOS); cap 10x as tested (firm's notional limit 12.5x at 100K)
-    "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.875, 2.4, 60, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020002),   # CFDRULES3: challenge 2.4% (firm: at most 2.5% a trade idea); limit off (CFDOOS); cap 8x as tested (indices 1:20)
+    "wsfunded": ("WSFunded Ultra 2-Phase", 935, 1.875, 2.4, 60, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0, "InpCatStopMult": 0.0}}, 6020002),   # 27 Dec: no 5x crash stop, WSFunded reads the stop as the risk (max 2.5%); the real stop comes at 60 s, its rule allows 120 s; CFDRULES3: challenge 2.4% (firm: at most 2.5% a trade idea); limit off (CFDOOS); cap 8x as tested (indices 1:20)
     "finotive_1phase": ("Finotive 1-Phase", 935, 1.0, 2.0, 0, 0, 0.0, 0.125,
                         {"both": {"InpMaxLev": 10.0}}, 6020003),   # soft stop off (TICKHARNESS B3)
     "funderpro": ("FunderPro Classic", 935, 1.0, 1.5, 0, 0, 1.5, 0.125,   # limit off (TICKHARNESS B2)
