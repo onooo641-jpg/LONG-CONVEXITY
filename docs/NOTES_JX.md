@@ -2914,3 +2914,8 @@ Blueberry Flex and BrightFunded failed stage 2. Four faults of my own were found
 ## 2026-12-27 CFDFLEX2 and CFDSTEP3
 Jx asked for improvements "like before". FundingPips' two-phase $10K accounts as the replacement: killed. Growing one account from its payouts, reopened as a declared third look with later timing and stricter checks: PASS at seven firms (year 1, own cash and first payout unchanged; average about double at FundingPips).
 FundingPips' Profit Concentration Policy (legacy page) covers $25K and above bought before 28 Sep 2026: not our $10K; recheck before growing.
+
+## 2026-12-27 PLAN1015, private repo, FundingPips credibility
+- Jx was right that 2010-15 made money: NQ 2013-15 $2,946 a year with the present plan; the dashboard's "almost nothing" was out of date.
+- Private repo: Actions are free only while public. `liq_shadow.yml` used about 73,000 minutes in 12 days (15-27 Dec), roughly $1,000+ a month at $0.006 a minute if private with a payment method, or all jobs blocked without one. Turn off liquidation shadow / alert and radar (parked non-prop) BEFORE going private. Waiting for Jx.
+- FundingPips: Trustpilot 4.5 on about 60,000 reviews; one tracker counts $137.7M in 60,779 payouts, others differ; scattered denial complaints around device/KYC; review sites disagree on the legal entity; no named broker or big-company backing found. Rules reported in Dec 2026 match the model (12% / 12% / 2% or 3%, Bi-Weekly 80%).

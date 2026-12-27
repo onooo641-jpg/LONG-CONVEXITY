@@ -675,3 +675,4 @@ Not a separate idea, so not numbered.
 | CFDALL10 | Calculated best size, target and skipping at the ten other $10K accounts | `docs/PREREG_CFDALL10_20261227.md` | FAIL at all ten: Blueberry Flex and BrightFunded at stage 2, the rest at stage 1 |
 | CFDFLEX2 | FundingPips' 2-step $10K accounts (95% split, Standard, Pro) as the replacement once ahead | `docs/PREREG_CFDFLEX2_20261227.md` | KILLED stage 1a: -10% to -38% |
 | CFDSTEP3 | One account: after a year, replace a failed $10K by the largest size costing at most 1/9 of the money ahead | `docs/PREREG_CFDSTEP3_20261227.md` | **PASS** at FundingPips (+90% to +115%), Finotive, AIFO, Blueberry Prime, WSFunded, CMC, BrightFunded; FAIL at FXIFY, FTMO, Audacity, Blueberry Flex. Third look, declared |
+| PLAN1015 | Check: present plan on 2010-15 prices | `docs/PREREG_PLAN1015_20261227.md` | Made money on NQ 2013-15 ($2,946 a year, about half of later years); ES / YM trade edge near zero |

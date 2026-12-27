@@ -1,0 +1,38 @@
+today's price 29,919; share of winners closed 09:55-10:05 that news days cancel 56% (10 of 2990 trades)
+table 16-23  57% edge | $154: payout 64.3% | by day 60  47%, 90  58% | typical day  46, $ 446 | year 1 average $ 2,892, typical $ 2,499, below zero  37%
+                      | no limit: $5,053 a year, first payout day 65, own cash 145 / 511, first year below zero 3%
+table 16-23  full     | $154: payout 66.0% | by day 60  49%, 90  61% | typical day  45, $ 478 | year 1 average $ 3,236, typical $ 3,017, below zero  36%
+                      | no limit: $5,583 a year, first payout day 63, own cash 145 / 438, first year below zero 2%
+table 24-26  57% edge | $154: payout 71.3% | by day 60  51%, 90  64% | typical day  49, $ 518 | year 1 average $ 3,480, typical $ 3,568, below zero  29%
+                      | no limit: $5,743 a year, first payout day 59, own cash 145 / 367, first year below zero 1%
+table 24-26  full     | $154: payout 75.5% | by day 60  57%, 90  70% | typical day  46, $ 522 | year 1 average $ 4,430, typical $ 4,815, below zero  25%
+                      | no limit: $6,799 a year, first payout day 56, own cash 145 / 367, first year below zero 0%
+
+NQ 16-23: 2052 trades, stop 0.143% of price | after costs, in stops: full clean +0.274 (t 3.0), messy -0.127; 57% clean +0.224 (t 2.5), messy -0.162
+  clean by year, full edge: 2016 +0.43, 2017 -0.18, 2018 +0.28, 2019 +0.62, 2020 +0.21, 2021 +0.53, 2022 +0.23, 2023 +0.05
+NQ 16-23     57% edge | $154: payout 64.2% | by day 60  45%, 90  57% | typical day  46, $ 445 | year 1 average $ 2,872, typical $ 2,357, below zero  38%
+                      | no limit: $5,105 a year, first payout day 66, own cash 145 / 447, first year below zero 4%
+NQ 16-23     full     | $154: payout 67.5% | by day 60  49%, 90  62% | typical day  46, $ 480 | year 1 average $ 3,409, typical $ 3,158, below zero  34%
+                      | no limit: $5,725 a year, first payout day 60, own cash 145 / 438, first year below zero 2%
+  BUILDER CHECK +1.0% ok; same result within 5% of a stop on 91% of 2052 days
+
+NQ 13-15: 638 trades, stop 0.118% of price | after costs, in stops: full clean +0.173 (t 1.1), messy -0.225; 57% clean +0.169 (t 1.1), messy -0.228
+  clean by year, full edge: 2013 -0.15, 2014 +0.80, 2015 -0.07
+NQ 13-15     57% edge | $154: payout 56.2% | by day 60  39%, 90  50% | typical day  50, $ 460 | year 1 average $ 1,543, typical $   416, below zero  47%
+                      | no limit: $2,946 a year, first payout day 77, own cash 149 / 583, first year below zero 6%
+NQ 13-15     full     | $154: payout 56.0% | by day 60  39%, 90  50% | typical day  50, $ 462 | year 1 average $ 1,575, typical $   440, below zero  46%
+                      | no limit: $2,983 a year, first payout day 77, own cash 149 / 583, first year below zero 6%
+
+ES 10-15: 1321 trades, stop 0.105% of price | after costs, in stops: full clean +0.020 (t 0.2), messy -0.346; 57% clean +0.084 (t 0.7), messy -0.303
+  clean by year, full edge: 2010 +0.30, 2011 -0.25, 2012 +0.64, 2013 -0.09, 2014 -0.16, 2015 -0.09
+ES 10-15     57% edge | $154: payout 47.3% | by day 60  33%, 90  44% | typical day  49, $ 466 | year 1 average $ 1,222, typical $  -145, below zero  56%
+                      | no limit: $2,582 a year, first payout day 84, own cash 222 / 840, first year below zero 12%
+ES 10-15     full     | $154: payout 43.3% | by day 60  30%, 90  40% | typical day  50, $ 474 | year 1 average $   893, typical $  -145, below zero  61%
+                      | no limit: $2,011 a year, first payout day 92, own cash 229 / 880, first year below zero 16%
+
+YM 10-15: 1362 trades, stop 0.099% of price | after costs, in stops: full clean -0.043 (t -0.4), messy -0.167; 57% clean -0.010 (t -0.1), messy -0.138
+  clean by year, full edge: 2010 -0.17, 2011 +0.18, 2012 +0.18, 2013 -0.30, 2014 -0.11, 2015 -0.05
+YM 10-15     57% edge | $154: payout 50.7% | by day 60  34%, 90  45% | typical day  50, $ 470 | year 1 average $ 1,089, typical $  -124, below zero  52%
+                      | no limit: $2,103 a year, first payout day 86, own cash 222 / 664, first year below zero 11%
+YM 10-15     full     | $154: payout 49.0% | by day 60  32%, 90  43% | typical day  51, $ 428 | year 1 average $   888, typical $  -145, below zero  55%
+                      | no limit: $1,788 a year, first payout day 91, own cash 222 / 791, first year below zero 14%

@@ -497,8 +497,21 @@ Firms tighten countries and payout methods when others commit fraud. We can't pr
 ## What a backtest can't prove
 - **Your real fills.** The free trial measures them.
 - **That FundingPips pays, and doesn't object to the trade size.** The first payout shows that.
-- **That the edge continues.** Real 2024-26 prices give +0.16 of the risk per trade, which is good but not statistically certain. In 2010-15 it made almost nothing.
+- **That the edge continues.** Real 2024-26 prices give +0.16 of the risk per trade, which is good but not statistically certain. In 2013-15 the present plan still made money, but less: see [older years](#would-the-plan-have-worked-in-2013-15-27-dec).
 - The profit isn't a calculation bug: two separate programs agree on the trades (100% of 2,804 days) and on the account money (to the cent).
+
+### Would the plan have worked in 2013-15? (27 Dec)
+Yes. You were right: the old line here ("almost nothing") was from before the clean-morning rule. Present plan, slowest payouts, today's costs:
+
+| | 2013-15 (Nasdaq) | 2016-23 | 2024-26 |
+|---|---|---|---|
+| Profit a year, no limit on tries | **$2,946** | $5,053 | $5,743 |
+| First payout, typical day | 77 | 65 | 59 |
+| $154 limit: chance of a payout | **56%** | 64% | 71% |
+| $154 limit: first year, average | **$1,543** | $2,892 | $3,480 |
+
+- About half the profit of the later years. 2014 did it; 2013 and 2015 lost a little on the trades. The Nasdaq file for 2010-12 is broken, so those years can't be tested on it.
+- On the S&P 500 and Dow in 2010-15 the trade itself earned almost nothing or lost a little, yet the plan made $2,582 and $2,103 a year because of the account's rules. The bot trades only the Nasdaq.
 
 ## Later, once payouts come in
 - **After one year:** if the account fails and you are $2,295 or more ahead, buy a bigger one ([grow after one year](#one-account-only-grow-after-one-year-27-dec-passed-at-seven-firms)).
