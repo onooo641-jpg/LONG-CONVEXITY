@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 26 December 2026)
+# DASHBOARD: start here (updated 27 December 2026)
 
 **Status:** nothing trades real money yet. Every number is from a backtest on real prices with 57% of the measured edge, fills 1 point worse, and the slowest payout times the firm states. Two figures mean 2016-23 / 2024-26.
 
@@ -95,6 +95,23 @@ Typical own cash used: $77 on day 0, $145 by day 30, still $145-149 by day 90. 1
 **Tested for less cash (26 Dec):** smaller challenge trades with the best target for every balance. Average own cash falls 17% to 24%, but the first payout comes 11 to 18 days later and profit falls 1% to 3%. Not used (recalculated 27 Dec).
 
 **Best possible rules after the first payout (27 Dec):** trade size, target and skipping worked out for every balance. The usable version earns 3% more a year at best, under the 5% I require; even with no limits on size it is 5%. So the present files are close to the best for this trade on this account.
+
+### Best possible rules, all eleven $10K accounts (27 Dec)
+The same calculation as at FundingPips, now done for every account: trade size, target and skipping for each balance, then tested in each firm's own simulator. **None beats today's settings on every check, so no bot file changes.**
+
+| $10K account | Best calculated rule against today's settings | Used? |
+|---|---|---|
+| FundingPips | +3% profit | No, under 5% |
+| Finotive | +3% profit | No, under 5% |
+| Blueberry Prime | +4.5% profit, slightly more bad-case cash | No |
+| Blueberry Flex | +29% profit, 28% less cash on average, but in 2024-26 only +3% and the first payout 12 days later | No |
+| WSFunded | +0.5% profit | No |
+| BrightFunded | 10% less cash, but 1% to 6% less profit when the firm pays quickly | No |
+| FXIFY | +7% to +8% profit, 13 days sooner at most, but 35% to 44% more cash | No |
+| FTMO | -1% to -4% profit | No |
+| AIFO | -3% profit, 49% more cash | No |
+| CMC | -6% profit | No |
+| Audacity | -3% profit, much more cash | No |
 
 ### Getting the first payout sooner (26 Dec)
 | What you do | Effect |

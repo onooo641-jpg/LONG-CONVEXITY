@@ -30,3 +30,8 @@ Rerun for the nine accounts (not Blueberry Flex): same arms, same bars, fresh se
 
 ## Correction 4 (Audacity only, before its rerun)
 Audacity idled again (-94%): a traced account had a best day of 11.97%, above the 9% cap of the best-day steps and with a balance above the 18% top of the grid, so the calculation saw a payable account while the 50% rule blocked it. A void run, not a verdict. Steps now go to 18% and the grid to 38% (the largest possible day and twice that). Same seeds and bars. BrightFunded x1 b passed stage 1 and goes to stage 2.
+
+## Result (final): FAIL at all ten
+- Blueberry Flex x1 c: stage 2 FAIL (version 1 of the calculation). BrightFunded x1 b: stage 2 FAIL (slow +1.6% / +2.8%, quick -5.5% / -1.0% profit; mean own cash -10%). The other eight: no arm passes stage 1.
+- Self-check after the corrections: replays 1% to 11% above the calculation at all accounts. Audacity needed correction 4 (its valid run: x2 c -3.1%, +24 to +32 days for arms c).
+- Not covered: Blueberry Flex was not solved again with the $15 cost (one look per account); the calculation uses the slow calendar only, which is why BrightFunded's rule loses at the quick end.

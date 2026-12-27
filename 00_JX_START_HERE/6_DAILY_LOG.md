@@ -7,6 +7,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 **Best possible rules after the first payout:** 3% more profit at best, too little to change the bot.
 
+**The same calculation at the ten other $10K accounts:** none beats today's settings on every check. Closest: Blueberry Flex and BrightFunded (much less cash, but later or less profit in some cases). My first run left out the $15 transfer cost, part of Audacity's 50% rule and the three profitable days at two firms; I fixed that and ran nine accounts again.
+
 **Mistake found and fixed:** three of my "best possible" calculations (faster payout, fewer fees, the $111 account) let some simulated accounts stop trading by a rounding fault, and forgot that the bot closes a challenge at the pass level. All were run again. Every one still fails; some figures on the failed page changed. The bot, its files and the plan's figures were not affected.
 
 ## What is in your $10K plan now
