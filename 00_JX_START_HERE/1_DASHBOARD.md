@@ -139,7 +139,7 @@ The same calculation as at FundingPips, now done for every account: trade size, 
 | **Have ID and proof of address ready, sign the agreement the day it arrives, request the payout the first day it's allowed** | Avoids adding your own delay to theirs. If FundingPips is also quick (2 working days to open, 2 to pay), the typical first payout is day **44-49** instead of **49-56** |
 | Which weekday you start on | Makes no clear difference (1 to 5 days, no pattern) |
 
-**A clean evening:** the bot opened one trade with the right size and a stop, the spread was 4 points or less, and the journal shows no error. Buy only after the full trial (5 to 10 trades).
+**A clean evening:** the bot opened one trade with the right size and a stop, the spread was 4 points or less, and the journal shows no error. Buy only after the full trial (5 to 10 trades, or 3 if the past-prices check passes).
 
 **Chance of having the first payout (days after buying, 2016-23 / 2024-26):**
 
@@ -524,7 +524,7 @@ Before you pay: the page must still say **1-Step Flex, $10K, 2% daily limit, Bi-
 2016-23 / 2024-26, slowest payouts. If `XMAS22` has ended when you buy: a real friend's FundingPips referral code gives 20% off a first purchase (official, no end date shown), so about $62 and $130 in total. FundingPips' free competition doesn't allow bots. Not tried at checkout yet.
 
 ## Waiting on you
-1. **FundingPips free trial: running since 27 December.** START finished, the bot is on NDX100, first trade Monday 28 December around 10:36pm. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in. After 5 to 10 trades send Claude `FOR_CLAUDE.txt` from the desktop (it includes the US100 specification, so no screenshot is needed). Then buy, around 5 to 12 January. **Discount for a first purchase (checked 27 Dec, not tried at checkout):** `XMAS22` 22% off **and 90% instead of 80% on the first payout**; review sites say the $10K 1-Step Flex qualifies ([tested](#christmas-gifts-27-dec)). End date unknown, else `BRIDGE` 22% (coupon site, last checked there 22 Dec), else a friend's Refer a Friend code, 20% off any account (official page). $77 becomes about $60-62. All figures here still use $77.
+1. **FundingPips free trial: running since 27 December.** START finished, the bot is on NDX100, first trade Monday 28 December around 10:36pm. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in. **Shorter trial:** download [CheckPastPrices.zip](CheckPastPrices.zip), unpack it, double-click CHECK before 9pm, send Claude `PAST_PRICES.txt`. If it passes, 3 clean trades are enough. After the last trial trade send Claude `FOR_CLAUDE.txt` from the desktop (it includes the US100 specification, so no screenshot is needed). Then buy, around 5 to 12 January. **Discount for a first purchase (checked 27 Dec, not tried at checkout):** `XMAS22` 22% off **and 90% instead of 80% on the first payout**; review sites say the $10K 1-Step Flex qualifies ([tested](#christmas-gifts-27-dec)). End date unknown, else `BRIDGE` 22% (coupon site, last checked there 22 Dec), else a friend's Refer a Friend code, 20% off any account (official page). $77 becomes about $60-62. All figures here still use $77.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).
 3. **CMC (optional):** nothing to do now. The commission is found. The bot would first have to be rebuilt for its platform.
 

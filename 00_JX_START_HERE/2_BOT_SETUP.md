@@ -34,7 +34,9 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 
 **Every evening:** leave MT5 open and put the PC to **sleep, not shut down**, plugged in, a laptop's lid open.
 
-**After 5 to 10 trades:** send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
+**Shorter trial (optional):** [CheckPastPrices.zip](CheckPastPrices.zip): unpack, double-click CHECK between 6am and 9pm, wait for DONE (5 to 30 minutes), send Claude `PAST_PRICES.txt` from the desktop. It reads FundingPips' past prices, never trades, and starts the bot again. If it passes, 3 clean trades replace 5 to 10.
+
+**After 5 to 10 trades (3 after a passed check):** send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
 
 **What you still do yourself:** buy, reset, verify your ID, log in to MT5, and press the payout button. Never type a password anywhere except in MT5 and on FundingPips' own site.
 

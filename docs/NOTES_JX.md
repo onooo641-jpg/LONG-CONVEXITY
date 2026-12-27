@@ -2934,3 +2934,6 @@ Money needed for the same plan: $128 = $60.06 (XMAS22) + $67.76 (12% off reset w
 
 ## 2026-12-27 First real run of the PC pack
 Jx's PC, FundingPips trial (2 Step Standard, 100K, created 27 Dec, server FundingPips-Trial): START ended with DONE, symbol NDX100, EA v1.38 loaded, Algo Trading on. Quote at the last close 27,968.82 / 27,971.42 = 2.60 points. Wake-up test log: TEST OK 20:00:00 (whether the PC really slept: asked). First trade expected 28 Dec 22:36 Malaysia.
+
+## 2026-12-27 PASTPRICES tool ready
+CHECK.bat / check.ps1 / mt5/PastCheck.mq5, judged by scripts/past_prices.py (docs/PREREG_PASTPRICES_20261227.md). Windows run of commit 3d42e09ce: all checks ok (3 stop, 3 target, 4 close mornings as constructed; bot back afterwards; refuses 08:20-16:20 New York on weekdays). Not yet run on the FundingPips server.
