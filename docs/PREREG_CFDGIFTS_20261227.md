@@ -11,3 +11,8 @@ XMAS22: 22% off all ($77 -> $60.06). 90% on the first reward of the first eligib
 **Stage 2** (seeds 1811-1816, both periods, slow and quick): the same three checks in all four 57% cells; full and bad edge year-1 average not lower. Then information at $99.
 **Gift arm G** (arithmetic on the plan's own histories): first fee $60.06 and the first payout x 90/80 if it comes from the first account. Reported, no pass needed: same account, same trading, only cheaper.
 Command: `COSTLIM=1 uv run python -u -m scripts.cfdgifts_20261227 s1 | s1b | s2 | gift | zero`
+
+## Result: LABS 003 KILLED at stage 1; the first-purchase gifts help
+Best of 60 settings (2016-23): payout chance 42.0% against 67.5%, year-1 average $1,565 against $2,753; day 25 against 46. Nobody reached the plan on chance or year 1.
+Gift arm (800 histories, repeated identically): typical first payout $444 -> $483 (2016-23), $451 -> $503 (2024-26); year-1 average +$41 / +$43; chance and day unchanged.
+Zero: 0 rolling 30-day windows meet 7 days of +0.25% together with the 15% rule (at 0.7% and 0.9% risk).

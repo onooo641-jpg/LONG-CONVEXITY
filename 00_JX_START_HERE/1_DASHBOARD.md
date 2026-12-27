@@ -496,8 +496,22 @@ Some firms sell extras at checkout for a percentage of the fee. I tested every o
 | Finotive, Venus, Blueberry Prime, CMC, Audacity, AIFO | I had charged them a news rule they don't have. That gives back 5% to 20% |
 | Lucid, Topstep, Elevate, TTP (futures) | No figure changes. Money comes about 2 working days later than shown |
 
+## Christmas gifts (27 Dec)
+FundingPips' six gifts, tested against your plan with your budget of two tries.
+
+| Gift | Result |
+|---|---|
+| **22% off + 90% first payout** on the $10K 1-Step Flex | **Use it if it is still there when you buy.** Pay about $60 instead of $77. Typical first payout about $480-500 instead of $445-450. Same day, same chance |
+| LABS 003 ($25K, $78) | First payout sooner (day 25 instead of 46), but the chance of one falls from 68% to 42%, and year 1 averages about $1,570 instead of $2,750. Its rulebook also says nothing about bots |
+| LABS 005 ($319-409) | More than your $154 budget |
+| Free Pro account | Needs a $50K or $100K purchase. Pro was 38% worse in my test |
+| Zero, 35% off | Its rules need 7 good days a month and no day above 15% of the profit. Our bot never met both in any 30 days |
+| Raffle | One entry comes with any purchase. Luck, not counted |
+
+Before you pay: the page must still say **1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%**, and the lower price must show.
+
 ## Waiting on you
-1. **FundingPips free trial on your PC** from Monday 28 December: download [OpeningDriveBot.zip](OpeningDriveBot.zip), unpack it, double-click START ([steps](2_BOT_SETUP.md)). After 5 to 10 trades send Claude `FOR_CLAUDE.txt` from the desktop (it includes the US100 specification, so no screenshot is needed). Then buy, around 5 to 12 January. **Discount for a first purchase (checked 26 Dec, not tried at checkout):** `XMAS22` 22% off (FundingPips' X post, end date unknown), else `BRIDGE` 22% (coupon site, last checked there 22 Dec), else a friend's Refer a Friend code, 20% off any account (official page). $77 becomes about $60-62. All figures here still use $77.
+1. **FundingPips free trial on your PC** from Monday 28 December: download [OpeningDriveBot.zip](OpeningDriveBot.zip), unpack it, double-click START ([steps](2_BOT_SETUP.md)). After 5 to 10 trades send Claude `FOR_CLAUDE.txt` from the desktop (it includes the US100 specification, so no screenshot is needed). Then buy, around 5 to 12 January. **Discount for a first purchase (checked 27 Dec, not tried at checkout):** `XMAS22` 22% off **and 90% instead of 80% on the first payout**; review sites say the $10K 1-Step Flex qualifies ([tested](#christmas-gifts-27-dec)). End date unknown, else `BRIDGE` 22% (coupon site, last checked there 22 Dec), else a friend's Refer a Friend code, 20% off any account (official page). $77 becomes about $60-62. All figures here still use $77.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).
 3. **CMC (optional):** nothing to do now. The commission is found. The bot would first have to be rebuilt for its platform.
 

@@ -1,0 +1,24 @@
+plan payout 67.5% | day  46, $ 458, by day 30   8%, 60  48% | year 1 average $ 2,753, typical $ 2,188 | below zero  34% | a year $ 3,513
+  (0.008, 0.005, 0.01, 0.5) payout 42.0% | day  25, $ 442, by day 30  32%, 60  42% | year 1 average $ 1,565, typical $  -156 | below zero  58% | a year $ 2,073 | ['payout chance', 'year 1']
+  (0.008, 0.008, 0.01, 0.5) payout 35.5% | day  24, $ 842, by day 30  29%, 60  36% | year 1 average $ 1,533, typical $  -156 | below zero  65% | a year $ 1,878 | ['payout chance', 'year 1']
+  (0.008, 0.006, 0.02, 0.5) payout 37.0% | day  25, $ 749, by day 30  28%, 60  36% | year 1 average $ 1,486, typical $  -156 | below zero  63% | a year $ 1,878 | ['payout chance', 'year 1']
+  (0.007, 0.007, 0.01, 0.5) payout 35.0% | day  29, $ 622, by day 30  22%, 60  34% | year 1 average $ 1,441, typical $  -156 | below zero  65% | a year $ 1,813 | ['payout chance', 'year 1']
+  (0.007, 0.006, 0.02, 0.5) payout 35.5% | day  30, $ 738, by day 30  20%, 60  34% | year 1 average $ 1,411, typical $  -156 | below zero  64% | a year $ 1,805 | ['payout chance', 'year 1']
+  (0.008, 0.004, 0.01, 0.0) payout 40.5% | day  24, $ 399, by day 30  29%, 60  40% | year 1 average $ 1,343, typical $  -156 | below zero  61% | a year $ 1,976 | ['payout chance', 'year 1']
+  (0.007, 0.005, 0.02, 0.5) payout 34.5% | day  32, $ 638, by day 30  15%, 60  32% | year 1 average $ 1,311, typical $  -156 | below zero  66% | a year $ 1,744 | ['payout chance', 'year 1']
+  (0.006, 0.005, 0.01, 0.5) payout 34.5% | day  31, $ 432, by day 30  16%, 60  32% | year 1 average $ 1,303, typical $  -156 | below zero  66% | a year $ 1,724 | ['payout chance', 'year 1']
+  (0.006, 0.004, 0.01, 0.5) payout 39.0% | day  32, $ 363, by day 30  16%, 60  32% | year 1 average $ 1,263, typical $  -156 | below zero  62% | a year $ 1,890 | ['payout chance', 'year 1']
+  (0.005, 0.005, 0.01, 0.5) payout 37.0% | day  42, $ 484, by day 30  10%, 60  29% | year 1 average $ 1,253, typical $  -156 | below zero  64% | a year $ 1,817 | ['payout chance', 'year 1']
+  (0.008, 0.006, 0.02, 0.0) payout 32.5% | day  23, $ 636, by day 30  27%, 60  32% | year 1 average $ 1,249, typical $  -156 | below zero  68% | a year $ 1,650 | ['payout chance', 'year 1']
+  (0.006, 0.007, 0.01, 0.5) payout 30.5% | day  30, $ 689, by day 30  16%, 60  28% | year 1 average $ 1,242, typical $  -156 | below zero  70% | a year $ 1,572 | ['payout chance', 'year 1']
+KILLED
+
+real	0m32.151s
+user	0m42.488s
+sys	0m2.933s
+16-23 plan           payout 60.5% | day  49, $ 444, by day 30   7%, 60  44% | year 1 average $ 2,591, typical $ 1,989 | below zero  41% | a year $ 3,160
+16-23 with the gifts payout 60.5% | day  49, $ 483, by day 30   7%, 60  44% | year 1 average $ 2,632, typical $ 2,035 | below zero  41% | a year $ 3,182
+24-26 plan           payout 71.1% | day  50, $ 451, by day 30   8%, 60  48% | year 1 average $ 3,412, typical $ 3,599 | below zero  29% | a year $ 4,106
+24-26 with the gifts payout 71.1% | day  50, $ 503, by day 30   8%, 60  48% | year 1 average $ 3,455, typical $ 3,661 | below zero  29% | a year $ 4,121
+Zero, risk 0.7%: 30 days with 7 good days and the best day at most 15% of the profit: 0 of 2968; days of +0.25%: 18%
+Zero, risk 0.9%: 30 days with 7 good days and the best day at most 15% of the profit: 0 of 2968; days of +0.25%: 19%

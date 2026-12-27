@@ -2925,3 +2925,6 @@ FundingPips' Profit Concentration Policy (legacy page) covers $25K and above bou
 ## 2026-12-27 Bot v1.38 and the unattended PC
 Jx: "Can it do it automatically, what if I forgot". EA v1.38 writes `opening_drive_account.txt` (hash of the login, balance, bookings) and forwards `opening_drive_say.txt` as a phone message; no effect on trading (MT5 replay run 19: 0 mistakes, 730 days). `night.ps1` checks it at 09:12-09:24 New York and after the trade, and changes the settings itself. Windows test runs 1764d9d79 and a13754299: ALL OK, logins simulated.
 **Check in the first trial report (`FOR_CLAUDE.txt`):** section `opening_drive_account.txt` must show `complete=1` and one deposit `op=`. If not, the nightly step stays passive and START is needed. A payout counts when at least 0.9% leaves and the starting balance remains; 80% of it is booked. Verify with the first real payout.
+
+## 2026-12-27 CFDGIFTS
+LABS 003 had been dismissed by analogy with LABS 001; tested after Jx objected. Killed: target twice the loss room and a 1% daily limit halve the payout chance. XMAS22 (22%) and 90% on the first reward (excludes only $100K accounts, third party) apply to the $10K 1-Step Flex.
