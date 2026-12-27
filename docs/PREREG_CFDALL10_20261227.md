@@ -1,0 +1,17 @@
+# PREREG CFDALL10 (2026-12-27): the calculated best rule at the ten other $10K accounts
+
+**Question (Jx: "you tried this with all 10K accounts right?").** No: CFDBEST / CFDFEWFEES / CFDAFTER were FundingPips only. FundingPips gained at most 3-5% because its files had been searched deepest. The other ten had about 200 joint settings each (CFDFAIR), so more
+may be left. CFDAFTER said other firms only after a pass at FundingPips; this is a new question with its own registration, asked by Jx.
+
+**Accounts:** Finotive 1-Phase, Blueberry Prime, Blueberry Flex, WSFunded Ultra, BrightFunded, FXIFY Pay Later, FTMO Swing, AIFO 2-Step, CMC Direct, Audacity Ability One, all $10K, each with its present settings and simulator (COSTLIM=1).
+**Calculation:** average-reward dynamic programming (dollars per calendar day over the whole loop) on the 2016-23 trades (57% edge + 1 point). State: phase, closed balance (0.2% steps, rounded down, never onto the failed step), clean / messy, working days to the request
+date, profitable (Blueberry Prime 3, FXIFY 7, Audacity 2 as a stand-in for its 50% rule) or traded days (WSFunded 4) still needed, and whether the first payout (refund firms, FXIFY floor) or the paid reset (Blueberry) has been used. Action: size and target (2, 3, 4, 5, 6, 8 stops) or no trade.
+A challenge trade closes at the pass level. Minimum challenge days, strikes and FXIFY's trailing floor before the first payout are not in the calculation; the simulator applies them all and is the judge.
+**Size limits:** never above the largest risk the account's present settings already use in that phase, same leverage caps; funded trades below the start balance never above today's normal funded risk. So no new conduct question and nothing bigger after a loss than now.
+**Arms, 6 per account:** a lost fee counted x1 or x2 in the calculation; used (a) only after the first payout, (b) in every challenge and after the first payout, (c) everywhere.
+**Self-check before any verdict:** no idling: a replay of the calculation's own assumptions on random draws must give at least 85% of the calculated dollars a day; rule off = the plan to the cent.
+**Stage 1** (2016-23, slow, seeds 1601-1602): `worse()` empty, profit not lower, and one of: profit >= +5%; mean first-payout day at least 3 sooner; mean own cash at least 5% lower. Pick per account: most profit.
+**Stage 2** (seeds 1611-1614, both periods, slow and quick, edges 66 / full / bad): `worse()` empty and profit not lower in all four edge-66 cells, the stage 1 gain at least 3% profit (or 2 days, or 3% cash) on average over them; profit at full and bad not below -1%. With 60 arms some false picks are expected at stage 1; stage 2 has fresh seeds and
+2024-26, which the calculation has not used. A pass is repeated identically, checked against the firm's rules, then goes into bot and files. One look per account.
+**Known at the decision:** closed balance, 09:30-09:36 move, the account's own calendar and counters.
+Command: `COSTLIM=1 uv run python -u -m scripts.cfdall10_20261227 fit FIRM.. | iid | s1 FIRM.. | s2 FIRM ARM` -> `docs/jx_runs/cfdall10_*_20261227.txt`
