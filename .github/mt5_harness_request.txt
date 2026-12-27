@@ -1,1 +1,1 @@
-run 18: two funded accounts both trade (v1.37)
+run 19: v1.38, account file for the PC scripts; trades must not change

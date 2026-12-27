@@ -21,6 +21,36 @@ Check 'funded file: no payout' (Get-Funded 0 3) '2'
 Check 'funded file: first payout' (Get-Funded 420 3) '3'
 Check 'funded file: far ahead' (Get-Funded 470 3) '4'
 
+# without anybody at the PC: what was booked, which settings, what to tell the owner
+function Op($when, $usd, $after) { [pscustomobject]@{ When = $when; Usd = $usd; After = $after } }
+$ops = @((Op '2027.02.01 08:00:00' 10000 10000), (Op '2027.02.20 08:00:00' -120 10380), (Op '2027.03.01 08:00:00' -520 10000))
+Check 'payout found, news deduction not' (@(Get-NewPayouts $ops 10000 @()) -join ';') '2027-03-01,416.00,auto 2027.03.01 08:00:00'
+Check 'payout counted once' @(Get-NewPayouts $ops 10000 @('2027-03-01,416.00,auto 2027.03.01 08:00:00')).Count 0
+Check 'payout typed by hand' @(Get-NewPayouts $ops 10000 @('2027-03-05,416')).Count 0
+Check 'older payout by hand' @(Get-NewPayouts $ops 10000 @('2027-02-15,300')).Count 1
+function Au($stage, $n, $acct, $bal, $lines, $paid) { $r = Get-Auto @{ account = 'X'; stage = $stage; challenges = $n; size = '10000' } @{ account = $acct; balance = "$bal" } (Get-Status $lines 10000) $paid; "$($r.key) $($r.n) $($r.new) $([bool]$r.note)" }
+$hit = L '2026.12.28' 'skip' 'challenge target reached: wait'; $dead = L '2026.12.28' 'exit' 'stop' '1' '-140' '9001'; $calm = L '2026.12.28' 'exit' 'stop' '1' '-140' '9860'
+Check 'auto: nothing new' (Au '1' 2 'X' 9860 @($calm) 0) '1 2 False False'
+Check 'auto: after the trial' (Au '1' 1 'Y' 10000 @($hit) 0) '1 2 True False'
+Check 'auto: passed' (Au '1' 2 'Y' 10000 @($hit) 0) '2 2 True False'
+Check 'auto: passed the same evening' (Au '1' 2 'Y' 10000 @((L '2026.12.28' 'exit' 'target' '1' '900' '11205')) 0) '2 2 True False'
+Check 'auto: failed, new login' (Au '1' 2 'Y' 10000 @($dead) 0) '1 3 True False'
+Check 'auto: reset, same login' (Au '1' 2 'X' 10000 @($dead) 0) '1 3 True False'
+Check 'auto: funded failed, reset' (Au '3' 2 'X' 10000 @($dead) 300) '1 3 True False'
+Check 'auto: unclear new login' (Au '1' 2 'Y' 10000 @($calm) 0) '1 2 False True'
+Check 'auto: first payout' (Au '2' 2 'X' 10000 @($calm) 300) '3 2 False False'
+Check 'auto: far ahead' (Au '3' 2 'X' 10000 @($calm) 385) '4 2 False False'
+$now = [DateTime]'2027-06-01'; $far = [DateTime]'2027-12-24'
+function Td($line, $n, $paid, $bought, $day = $now) { Get-Todo (Get-Status @($line) 10000) @{ challenges = $n; bought = $bought } $paid $day $far }
+Check 'todo: trial failed' ((Td $dead 1 0 '') -like '*costs nothing*') 'True'
+Check 'todo: first try failed' ((Td $dead 2 0 '2027-01-08') -like '*press Reset*') 'True'
+Check 'todo: second try failed' ((Td $dead 3 0 '2027-01-08') -like '*STOP*') 'True'
+Check 'todo: far ahead' ((Td $dead 2 700 '2027-01-08') -like '*$623 ahead*$111*') 'True'
+Check 'todo: rich, but year 1' ((Td $dead 2 4000 '2027-01-08') -like '*$111*') 'True'
+Check 'todo: year 2' ((Td $dead 2 4000 '2026-05-01') -like '*$3,923 ahead*$50K*') 'True'
+Check 'todo: calendar' ((Td $calm 2 0 '2027-01-08' ([DateTime]'2027-12-05')) -like '*calendar*') 'True'
+Check 'todo: nothing' (Td $calm 2 0 '2027-01-08') 'Nothing to do. Leave MT5 open.'
+
 # no MT5 on the PC: START installs it
 $Offline = $true
 $t = Select-Terminal
@@ -66,6 +96,32 @@ try {
     $want = 2; Go 'funded, no payout yet' @{ account = 'C'; balance = 10200 } @('N') '2' 'risk 1.40 funded' 3
     $want = 1; Go 'first payout' @{ account = 'C'; balance = 10000 } @('Y', 'abc', '$250') '3' 'risk 1.10 funded' 3
     Go 'second payout, ahead' @{ account = 'C'; balance = 10000 } @('Y', '300') '4' 'risk 1.40 funded' 3
+    # the same without anybody at the PC: the bot's account file is written by hand here, because there is no login
+    $pay = Join-Path $files 'opening_drive_payouts.csv'
+    function Auto($n, $acct, $bal, $ops, $stage, $risk, $challenges, $says) {
+        Write-Host "== auto: $n"
+        $u = [DateTime]::UtcNow
+        [IO.File]::WriteAllLines((Join-Path $files 'opening_drive_account.txt'), [string[]](@("written=$($u.ToString('yyyy.MM.dd HH:mm:ss'))", "account=$acct", "balance=$bal", 'open_positions=0', 'phone=0', 'complete=1') + $ops + @('end=1')))
+        $x = Invoke-Auto $t $u.AddMinutes(-1) $true; $g = Get-Stage $t
+        Check "auto $n stage" "$($g['stage']) $($g['challenges']) $($g['account'])" "$stage $challenges $acct"
+        Check "auto $n settings" ((@(Starts)[-1]) -match [regex]::Escape($risk)) 'True'
+        Check "auto $n running" (Test-Bot $t) 'True'
+        Check "auto $n says ($x)" ($x -like $says) 'True'
+    }
+    Add-Content $jf '2026.12.20 15:00:00,2026.12.20 10:00:00,x,exit,stop,1,-140.00,8790.00,8790.00,,,,,,'
+    Auto 'funded failed and reset' 'C' '10000.00' @() '1' 'risk 1.40 challenge' 4 'Settings changed*'
+    Remove-Item $pay
+    Add-Content $jf '2026.12.20 15:00:00,2026.12.20 10:00:00,x,skip,challenge target reached: wait for the funded account,,,,,,,,,,'
+    Auto 'passed' 'D' '10000.00' @('op=2027.02.01 08:00:00,10000.00,10000.00') '2' 'risk 1.40 funded' 4 '*If that is wrong*'
+    Auto 'news deduction' 'D' '10200.00' @('op=2027.02.01 08:00:00,10000.00,10000.00', 'op=2027.02.09 08:00:00,-120.00,10200.00') '2' 'risk 1.40 funded' 4 ''
+    Auto 'payout' 'D' '10000.00' @('op=2027.02.01 08:00:00,10000.00,10000.00', 'op=2027.03.01 08:00:00,-520.00,10000.00') '3' 'risk 1.10 funded' 4 'PAYOUT of about $416.00*'
+    Auto 'same payout again' 'D' '10000.00' @('op=2027.02.01 08:00:00,10000.00,10000.00', 'op=2027.03.01 08:00:00,-520.00,10000.00') '3' 'risk 1.10 funded' 4 ''
+    Check 'stale account file ignored' (Invoke-Auto $t ([DateTime]::UtcNow.AddMinutes(5)) $true) ''
+    Write-Status 'PAYOUT of about $416.00 seen.'
+    Check 'phone message' (Get-Content (Join-Path $files 'opening_drive_say.txt')) 'PAYOUT of about $416.00 seen.'
+    Remove-Item (Join-Path $files 'opening_drive_say.txt'); Write-Status 'PAYOUT of about $416.00 seen.'
+    Check 'phone message not repeated' (Test-Path (Join-Path $files 'opening_drive_say.txt')) 'False'
+    $want = 2; Go 'START after the bot did it alone' @{ account = 'D'; balance = 10000 } @('Y', 'N') '3' 'risk 1.10 funded' 4
     # MT5 closed or restarted without the bot: the nightly check brings back exactly one
     Close-Terminal $t; $b = @(Starts).Count
     Start-Process $t.Exe; Start-Sleep 15

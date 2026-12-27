@@ -83,8 +83,8 @@ function Get-Status([string[]]$Lines, [double]$Size) {
             $sum += $p; $bal = $b; $last = "$($f[1].Substring(0,10)) $($f[4]) $($p.ToString('+0.00;-0.00', $inv))"
             $say = 'Nothing to do. Leave MT5 open.'
         }
-        if ($f[3] -eq 'skip' -and $f[4] -like 'challenge target reached*') { $say = 'TARGET REACHED. Check the FundingPips dashboard. When you have the funded login: log in to it in MT5, then double-click START.' }
-        if ($f[3] -eq 'skip' -and $f[4] -like 'payout secured*') { $say = 'PAYOUT READY. Request it on the FundingPips dashboard as soon as it lets you. When it arrives: double-click START.' }
+        if ($f[3] -eq 'skip' -and $f[4] -like 'challenge target reached*') { $say = 'TARGET REACHED. Check the FundingPips dashboard. When you have the funded login: log in to it in MT5. The bot changes its settings by itself that evening.' }
+        if ($f[3] -eq 'skip' -and $f[4] -like 'payout secured*') { $say = 'PAYOUT READY. Request it on the FundingPips dashboard as soon as it lets you. The bot notices by itself when it is paid.' }
         if ($f[3] -eq 'entry' -and $f[4] -eq 'FAILED') { $say = 'PROBLEM: an order was refused. Send Claude FOR_CLAUDE.txt from the desktop.' }
     }
     if ($bal -gt 0 -and $Size -gt 0 -and $bal -le $Size * 0.905) { $say = 'The account has probably FAILED. Check the FundingPips dashboard and tell Claude before you pay again.' }
@@ -106,6 +106,95 @@ function Get-Funded([double]$Paid, [int]$Challenges) {
     return '3'
 }
 
+# what the bot wrote about the account in the last minutes: balance and bookings (deposit, payout, reset). Nothing = not known.
+function Read-Account($T) {
+    $f = Join-Path $T.Data 'MQL5\Files\opening_drive_account.txt'
+    if (-not (Test-Path $f)) { return $null }
+    $h = @{ ops = @() }
+    foreach ($l in Get-Content $f) {
+        $k, $v = $l -split '=', 2
+        if ($k -eq 'op') { $x = $v -split ','; $h.ops += [pscustomobject]@{ When = $x[0]; Usd = [double]::Parse($x[1], $Inv); After = [double]::Parse($x[2], $Inv) } } elseif ($k) { $h[$k] = $v }
+    }
+    if ($h['end'] -ne '1' -or $h['complete'] -ne '1') { return $null }
+    return $h
+}
+# payouts booked on the funded account: at least 0.9% goes out and the starting balance is left (a news deduction leaves something else).
+# FundingPips takes the whole profit and pays 80%. Returns the lines to add to the payouts file.
+function Get-NewPayouts($Ops, [double]$Size, [string[]]$Have) {
+    foreach ($o in $Ops) {
+        if ($o.Usd -gt -0.009 * $Size -or [Math]::Abs($o.After / $Size - 1) -gt 0.01) { continue }
+        $day = [DateTime]::ParseExact($o.When.Substring(0, 10), 'yyyy.MM.dd', $Inv); $known = $false
+        foreach ($l in $Have) {
+            $c = $l -split ','
+            if ($c.Count -gt 2 -and $c[2] -eq "auto $($o.When)") { $known = $true }
+            if ($c.Count -eq 2) { $d = ([DateTime]::ParseExact($c[0], 'yyyy-MM-dd', $Inv) - $day).TotalDays; if ($d -ge 0 -and $d -le 21) { $known = $true } }      # typed in by hand
+        }
+        if (-not $known) { "$($day.ToString('yyyy-MM-dd')),$((-0.8 * $o.Usd).ToString('0.00', $Inv)),auto $($o.When)" }
+    }
+}
+# which settings the account needs now, without asking. note = it cannot know.
+function Get-Auto($Old, $A, $St, [double]$Paid) {
+    $size = [double]::Parse($Old['size'], $Inv); $bal = [double]::Parse($A['balance'], $Inv); $n = [int]$Old['challenges']; $key = $Old['stage']
+    $r = @{ key = $key; n = $n; size = $size; new = $false; guess = $Old['guess']; note = '' }
+    $failed = $St.Balance -gt 0 -and $St.Balance -le $size * 0.905
+    if ($A['account'] -ne $Old['account']) {
+        $z = Get-Size $bal
+        $passed = $key -eq '1' -and ($St.Say -like 'TARGET REACHED*' -or $St.Balance -ge $size * 1.119)
+        if ($z -eq 0) { $r.note = 'NEW ACCOUNT with an unusual balance. Double-click START.'; return $r }
+        if ($n -le 1) { $r.key = '1'; $r.n = $n + 1 }                                          # after the free trial comes the bought challenge
+        elseif ($passed) { $r.key = Get-Funded $Paid $n }
+        elseif ($failed) { $r.key = '1'; $r.n = $n + 1 }
+        else { $r.note = 'NEW ACCOUNT. Double-click START once, so that the bot gets the right settings.'; return $r }
+        $r.size = $z; $r.new = $true; $r.guess = '1'
+    } elseif ($failed -and [Math]::Abs($bal / $size - 1) -lt 0.005) { $r.key = '1'; $r.n = $n + 1; $r.new = $true }      # reset, same login
+    elseif ($key -ne '1') { $r.key = Get-Funded $Paid $n }
+    return $r
+}
+function Write-Stage($T, $P, [string]$Key, [double]$Size, [int]$N, $Old, [bool]$NewLog, [string]$Guess) {
+    $b = $Old['bought']; if (-not $b -and $N -ge 2) { $b = Get-Date -Format 'yyyy-MM-dd' }
+    [IO.File]::WriteAllLines((Join-Path $T.Data 'MQL5\Files\opening_drive_stage.txt'), [string[]]@("account=$($P['account'])", "stage=$Key", "settings=$($Sets[$Key].Set)", "size=$($Size.ToString($Inv))", "challenges=$N", "since=$(if ($NewLog) { Get-Date -Format 'yyyy-MM-dd HH:mm' } else { $Old['since'] })", "bought=$b", "guess=$Guess"))
+}
+# every night, before the open and after the trade: counts payouts and changes the settings without anybody at the PC
+function Invoke-Auto($T, [DateTime]$SinceUtc, [bool]$MayRestart) {
+    $old = Get-Stage $T; $a = Read-Account $T
+    if (-not $old.Count -or -not $old['size'] -or $null -eq $a) { return '' }
+    if ([DateTime]::ParseExact($a['written'], 'yyyy.MM.dd HH:mm:ss', $Inv) -lt $SinceUtc) { return '' }
+    $size = [double]::Parse($old['size'], $Inv); $did = ''
+    if ($a['account'] -eq $old['account'] -and $old['stage'] -ne '1') {
+        $f = Join-Path $T.Data 'MQL5\Files\opening_drive_payouts.csv'
+        foreach ($l in @(Get-NewPayouts $a.ops $size @(if (Test-Path $f) { Get-Content $f }))) { Add-Content $f $l; $did += "PAYOUT of about `$$(($l -split ',')[1]) seen. " }
+    }
+    $r = Get-Auto $old $a (Get-Status @(Read-Journals (Join-Path $T.Data 'MQL5\Files\opening_drive_journal.csv')) $size) (Get-Payouts $T)
+    if ($r.note) { return $r.note }
+    if (-not $r.new -and $r.key -eq $old['stage']) { return $did }
+    if (-not $MayRestart -or [int]$a['open_positions'] -gt 0) { return $did }
+    $sym = @(Get-Content (Join-Path $T.Data 'openingdrive_start.ini') -Encoding Unicode | Where-Object { $_ -like 'Symbol=*' })[0].Substring(7)
+    Close-Terminal $T
+    Set-Bot $T @{ symbol = $sym } $r.key $r.size $true
+    Write-Stage $T $a $r.key $r.size $r.n $old $true $r.guess
+    return $did + "Settings changed by itself: $($Sets[$r.key].Name)." + $(if ($r.guess -eq '1' -and $r.new) { ' If that is wrong, double-click START.' })
+}
+# the one line for the owner: what to do now
+function Get-Todo($St, $Old, [double]$Paid, [DateTime]$Today, [DateTime]$CalendarEnd) {
+    $n = [int]$(if ($Old['challenges']) { $Old['challenges'] } else { 1 }); $net = $Paid - 77 * [Math]::Max(0, $n - 1); $usd = "`$$($net.ToString('N0', $Inv))"
+    $year = $Old['bought'] -and ($Today - [DateTime]::ParseExact($Old['bought'], 'yyyy-MM-dd', $Inv)).TotalDays -ge 365
+    if ($St.Say -like '*FAILED. Check*') {
+        if ($n -le 1) { return 'The free trial account has probably failed. That costs nothing. Send Claude FOR_CLAUDE.txt.' }
+        if ($Paid -le 0 -and $n -ge 3) { return 'The second try has probably FAILED. STOP: do not pay again. Send Claude FOR_CLAUDE.txt.' }
+        if ($year -and $net -ge 2295) { return "The account has probably FAILED. Year 1 is over and you are $usd ahead: the next one can be a $(if ($net -ge 5994) { '$100K' } elseif ($net -ge 3177) { '$50K' } else { '$25K' }). Ask Claude before you buy." }
+        if ($net -ge 616) { return "The account has probably FAILED. You are $usd ahead: next comes the `$111 version with the 3% daily limit. Ask Claude before you buy." }
+        return 'The account has probably FAILED. Check the FundingPips dashboard. If so: press Reset there within 7 days and log in to MT5 again if it asks. The bot does the rest.'
+    }
+    if ($n -le 1 -and $St.Say -like 'TARGET REACHED*') { return 'The free trial reached its target. Send Claude FOR_CLAUDE.txt.' }
+    if ($St.Say -like 'Nothing*' -and ($CalendarEnd - $Today).TotalDays -lt 24) { return 'The holiday calendar of the bot is running out. Ask Claude for the new ZIP, then double-click START in it.' }
+    return $St.Say
+}
+
+function Get-CalendarEnd($T) {
+    $l = @(Get-Content (Join-Path $T.Data 'MQL5\Files\early_close_2026_27.csv') -ErrorAction SilentlyContinue | Where-Object { $_ -match '^\d{4}\.' })
+    if (-not $l.Count) { return (Get-Date).AddYears(1) }
+    return [DateTime]::ParseExact($l[-1].Substring(0, 10), 'yyyy.MM.dd', $Inv)
+}
 function New-Report {
     $out = Join-Path ([Environment]::GetFolderPath('Desktop')) 'FOR_CLAUDE.txt'
     $r = @("OpeningDrive report $(Get-Date -Format 'yyyy-MM-dd HH:mm')")
@@ -195,30 +284,37 @@ function Invoke-Start {
     if ($old['size']) { $size = [double]::Parse($old['size'], $Inv) }
     $new = $old['account'] -ne $p['account']
     $st = Get-Status @(Read-Journals) $size
+    $a = Read-Account $t; $f = Join-Path $t.Data 'MQL5\Files\opening_drive_payouts.csv'
+    if (-not $new -and $key -ne '1' -and $null -ne $a -and $a['account'] -eq $p['account']) { foreach ($l in @(Get-NewPayouts $a.ops $size @(if (Test-Path $f) { Get-Content $f }))) { Add-Content $f $l } }
+    $guess = ''
     if ($new) {
         $size = Get-Size $bal
         if ($size -eq 0) { throw "The balance is $bal. That fits no usual account size." }
         if ($old.Count -and (Ask-Yes 'New account found. Is it the FUNDED account you got after passing?')) { $key = Get-Funded (Get-Payouts $t) $n } else { $key = '1'; $n++ }
-    } elseif ($key -eq '1' -and $st.Balance -gt 0 -and $st.Balance -le $size * 0.905 -and [Math]::Abs($bal / $size - 1) -lt 0.005) {
-        $n++; $new = $true                                                    # the same login, reset after a failure
+    } elseif ($st.Balance -gt 0 -and $st.Balance -le $size * 0.905 -and [Math]::Abs($bal / $size - 1) -lt 0.005) {
+        $n++; $new = $true; $key = '1'                                        # the same login, reset after a failure
+    } elseif ($old['guess'] -eq '1' -and -not (Ask-Yes "The bot set this account as $(if ($key -eq '1') { 'a CHALLENGE' } else { 'FUNDED' }) by itself. Is that right?")) {
+        if ($key -eq '1') { $n = [Math]::Max(1, $n - 1); $key = Get-Funded (Get-Payouts $t) $n } else { $key = '1'; $n++ }
     } elseif ($key -ne '1') {
-        if (Ask-Yes 'Has a NEW payout arrived in your bank or wallet since last time?') {
+        $c = @(if (Test-Path $f) { Get-Content $f })
+        if ($c.Count) { Write-Host "Payouts already counted: $(($c | ForEach-Object { $x = $_ -split ','; "$($x[0]) `$$($x[1])" }) -join ', ')" }
+        if (Ask-Yes 'Has a NEW payout arrived in your bank or wallet that is not counted yet?') {
             $x = 0.0
             while (-not [double]::TryParse((Read-Answer 'How many dollars?').Replace('$', '').Replace(',', ''), 'Float', $Inv, [ref]$x) -or $x -le 0) { }
-            Add-Content (Join-Path $t.Data 'MQL5\Files\opening_drive_payouts.csv') "$(Get-Date -Format 'yyyy-MM-dd'),$($x.ToString($Inv))"
+            Add-Content $f "$(Get-Date -Format 'yyyy-MM-dd'),$($x.ToString($Inv))"
         }
         $key = Get-Funded (Get-Payouts $t) $n
     }
     $newLog = $new -or $key -ne $old['stage']
     Set-Bot $t $p $key $size $newLog
-    [IO.File]::WriteAllLines((Join-Path $t.Data 'MQL5\Files\opening_drive_stage.txt'), [string[]]@("account=$($p['account'])", "stage=$key", "settings=$($Sets[$key].Set)", "size=$($size.ToString($Inv))", "challenges=$n", "since=$(if ($newLog) { Get-Date -Format 'yyyy-MM-dd HH:mm' } else { $old['since'] })"))
+    Write-Stage $t $p $key $size $n $old $newLog $guess
     $first = -not (Get-ScheduledTask 'OpeningDriveNight' -ErrorAction SilentlyContinue)
     & (Join-Path $PSScriptRoot 'install.ps1') | Out-Null
     $st = Get-Status @(Read-Journals) $size
     Write-Host ''
     Write-Host "DONE. The bot is running ($($Sets[$key].Name), $($size.ToString('N0', $Inv)) dollar account)." -ForegroundColor Green
     if ($st.Trades) { Write-Host "Trades so far: $($st.Trades)   Result: $($st.Sum.ToString('+0.00;-0.00;0.00', $Inv))" }
-    Write-Host $st.Say -ForegroundColor Cyan
+    Write-Host (Get-Todo $st (Get-Stage $t) (Get-Payouts $t) (Get-Date) (Get-CalendarEnd $t)) -ForegroundColor Cyan
     Write-Host 'Leave MT5 open. In the evening put the PC to SLEEP, not shut down, and keep it plugged in.'
     if ($first -and (Ask-Yes 'Test now that the PC wakes up by itself? It sleeps for about 4 minutes')) { & (Join-Path $PSScriptRoot 'install.ps1') -Test }
 }

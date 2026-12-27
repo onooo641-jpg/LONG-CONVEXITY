@@ -53,10 +53,14 @@
 //|   below -1/3 of InpChalLossPct, below the start, to half of      |
 //|   InpPassPct, above. Clean (0.5 or more) and messy mornings; 0 = |
 //|   no trade. Never larger in a lower band. Empty = InpEvalRiskPct.|
+//| v1.38: writes balance bookings (deposit, payout, reset) to        |
+//|   opening_drive_account.txt once a minute, so that the scripts on |
+//|   this PC notice them, and sends opening_drive_say.txt to the     |
+//|   owner's phone (MT5 notifications). No effect on trading.        |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.37"
+#property version   "1.38"
 
 
 #include <Trade/Trade.mqh>
@@ -1122,12 +1126,51 @@ int OnInit()
 
 void OnDeinit(const int reason) { EventKillTimer(); }
 
+// v1.38: what was booked on this account, for the scripts on this PC. Only a hash of the login is written. Not in the tester, never around the entry.
+datetime acctNext = 0;
+void AccountFile(int nyMin)
+  {
+   if(MQLInfoInteger(MQL_TESTER) || TimeLocal() < acctNext || (nyMin >= 574 && nyMin <= 578)) return;
+   acctNext = TimeLocal() + 60;
+   if(!TerminalInfoInteger(TERMINAL_CONNECTED) || AccountInfoInteger(ACCOUNT_LOGIN) <= 0 || !HistorySelect(0, TimeCurrent() + 86400)) return;
+   string who = IntegerToString(AccountInfoInteger(ACCOUNT_LOGIN)) + "@" + AccountInfoString(ACCOUNT_SERVER);
+   uint hash = 2166136261;                                    // the same number as in PcProbe.mq5
+   for(int i = 0; i < StringLen(who); i++) { hash ^= (uint)StringGetCharacter(who, i); hash *= 16777619; }
+   double bal = AccountInfoDouble(ACCOUNT_BALANCE), sum = 0;
+   string ops = "";
+   for(int i = 0; i < HistoryDealsTotal(); i++)
+     {
+      ulong tk = HistoryDealGetTicket(i);
+      if(tk == 0) continue;
+      double x = HistoryDealGetDouble(tk, DEAL_PROFIT) + HistoryDealGetDouble(tk, DEAL_COMMISSION) + HistoryDealGetDouble(tk, DEAL_SWAP) + HistoryDealGetDouble(tk, DEAL_FEE);
+      long ty = HistoryDealGetInteger(tk, DEAL_TYPE);
+      if(ty == DEAL_TYPE_CREDIT) continue;                    // credit is not part of the balance
+      sum += x;
+      if(ty != DEAL_TYPE_BUY && ty != DEAL_TYPE_SELL)
+         ops += "op=" + TimeToString((datetime)HistoryDealGetInteger(tk, DEAL_TIME), TIME_DATE | TIME_SECONDS) + "," + DoubleToString(x, 2) + "," + DoubleToString(sum, 2) + "\r\n";
+     }
+   int fh = FileOpen("opening_drive_account.tmp", FILE_WRITE | FILE_TXT | FILE_ANSI);
+   if(fh == INVALID_HANDLE) return;
+   FileWriteString(fh, "written=" + TimeToString(TimeGMT(), TIME_DATE | TIME_SECONDS) + "\r\naccount=" + IntegerToString(hash) + "\r\nbalance=" + DoubleToString(bal, 2)
+                   + "\r\nopen_positions=" + IntegerToString(PositionsTotal()) + "\r\nphone=" + (TerminalInfoInteger(TERMINAL_NOTIFICATIONS_ENABLED) ? "1" : "0")
+                   + "\r\ncomplete=" + (MathAbs(sum - bal) < 0.05 ? "1" : "0") + "\r\n" + ops + "end=1\r\n");
+   FileClose(fh);
+   FileMove("opening_drive_account.tmp", 0, "opening_drive_account.txt", FILE_REWRITE);
+   if(!FileIsExist("opening_drive_say.txt")) return;          // a message for the owner's phone
+   fh = FileOpen("opening_drive_say.txt", FILE_READ | FILE_TXT | FILE_ANSI);
+   if(fh == INVALID_HANDLE) return;
+   string say = FileReadString(fh);
+   FileClose(fh); FileDelete("opening_drive_say.txt");
+   if(say != "" && TerminalInfoInteger(TERMINAL_NOTIFICATIONS_ENABLED) && !SendNotification(StringSubstr("Bot: " + say, 0, 250))) Print("phone message not sent: ", GetLastError());
+  }
+
 void OnTimer()
   {
    datetime ny = UtcToNy(NowUtc());
    MqlDateTime t; TimeToStruct(ny, t);
-   if(t.day_of_week == 0 || t.day_of_week == 6) return;
    int m = NyMinutes(ny);
+   AccountFile(m);
+   if(t.day_of_week == 0 || t.day_of_week == 6) return;
    PairDaily(ny);
    LimitCheck();
    HoldCheck();

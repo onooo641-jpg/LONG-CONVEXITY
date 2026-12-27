@@ -138,15 +138,48 @@ function Enter-Sleep([double]$NeedIdle = 10) {
     [void][Windows.Forms.Application]::SetSuspendState('Suspend', $false, $false)
 }
 
-# one file on the desktop that says in plain words what to do
-function Write-Status {
+# one file on the desktop that says in plain words what to do; the same line goes to the phone when it is new, and again every 3 days
+function Write-Status([string]$News = '') {
     try {
         . (Join-Path $PSScriptRoot 'setup.ps1')
-        $z = 10000.0; foreach ($t in @(Get-Terminals)) { $g = Get-Stage $t; if ($g['size']) { $z = [double]::Parse($g['size'], $Inv) } }
+        $z = 10000.0; $g = @{}; $paid = 0.0; $end = (Get-Date).AddYears(1); $mine = $null
+        foreach ($t in @(Get-Terminals)) { $x = Get-Stage $t; if ($x['size']) { $g = $x; $mine = $t; $z = [double]::Parse($g['size'], $Inv); $paid = Get-Payouts $t; $end = Get-CalendarEnd $t } }
         $s = Get-Status @(Read-Journals) $z
+        $todo = if ($News -like 'NEW ACCOUNT*' -or $News -like 'MT5 IS NOT*') { $News } else { Get-Todo $s $g $paid (Get-Date) $end }
         New-Report
-        [IO.File]::WriteAllLines((Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOT STATUS.txt'), [string[]]@($s.Say, '', "Trades so far: $($s.Trades)", "Result: $($s.Sum.ToString('+0.00;-0.00;0.00'))", "Last trade: $($s.Last)", "Updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm')"))
+        $l = @($todo, '')
+        if ($News -and $News -ne $todo) { $l += $News, '' }
+        if ($g['stage']) { $l += "Settings now: $($Sets[$g['stage']].Name)" }
+        if ($g['bought'] -and ((Get-Date) - [DateTime]::ParseExact($g['bought'], 'yyyy-MM-dd', $Inv)).TotalDays -ge 365) { $l += 'Year 1 is over: if this account fails, ask Claude which size comes next.' }
+        [IO.File]::WriteAllLines((Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOT STATUS.txt'), [string[]]($l + @("Trades so far: $($s.Trades)", "Result: $($s.Sum.ToString('+0.00;-0.00;0.00', $Inv))", "Last trade: $($s.Last)", "Updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm')")))
+        if ($mine) {
+            $f = Join-Path $mine.Data 'MQL5\Files\opening_drive_said.txt'; $m = "$News$(if ($todo -notlike 'Nothing*' -and $todo -ne $News) { " $todo" })".Trim()
+            $was = @(if (Test-Path $f) { Get-Content $f })
+            if ($m -and -not ($was.Count -gt 1 -and $was[0] -eq $m -and ((Get-Date) - [DateTime]::ParseExact($was[1], 'yyyy-MM-dd HH:mm', $Inv)).TotalDays -lt 3)) {
+                [IO.File]::WriteAllText((Join-Path $mine.Data 'MQL5\Files\opening_drive_say.txt'), $m)
+                [IO.File]::WriteAllLines($f, [string[]]@($m, (Get-Date -Format 'yyyy-MM-dd HH:mm')))
+            }
+        }
     } catch { Say "status file not written: $($_.Exception.Message)" }
+}
+
+# payouts, resets and new logins: noticed without anybody at the PC. Waits for the bot's fresh account file until minute $Until (New York).
+function Update-Bot([DateTime]$SinceUtc, [int]$Until, [bool]$Late) {
+    $news = ''
+    try {
+        . (Join-Path $PSScriptRoot 'setup.ps1')
+        foreach ($t in @(Get-Terminals | Where-Object { (Get-Stage $_).Count })) {
+            while ($true) {
+                $a = Read-Account $t; $ny = Get-Ny; $m = $ny.Hour * 60 + $ny.Minute
+                if ($null -ne $a -and [DateTime]::ParseExact($a['written'], 'yyyy.MM.dd HH:mm:ss', $Inv) -ge $SinceUtc) { break }
+                if ($Late -or $m -ge $Until) { break }
+                Start-Sleep -Seconds 10
+            }
+            $x = Invoke-Auto $t $SinceUtc ($Late -or $m -lt $Until)
+            if ($x) { Say $x; $news = $x }
+        }
+    } catch { Say "PROBLEM: settings not changed: $($_.Exception.Message)"; Start-Mt5 }
+    return $news
 }
 
 function Start-Night {
@@ -155,7 +188,10 @@ function Start-Night {
     Say "awake for tonight's trade (New York $($ny.ToString('HH:mm')))"
     Set-Awake $true
     if ((Find-Journals).Count -eq 0) { Say 'PROBLEM: the bot journal was not found. Is the bot on a chart in MT5?' }
+    $woke = [DateTime]::UtcNow
     Start-Mt5
+    $news = Update-Bot $woke 564 $false                                                        # until 09:24, twelve minutes before the entry
+    if ($news) { Write-Status $news }
     $sure = 0; $min = 0
     while ($true) {
         Start-Sleep -Seconds 60
@@ -165,8 +201,13 @@ function Start-Night {
         $sure++
         if ($sure -lt 3) { continue }                                                         # three minutes in a row
         if ($a -eq 'warn-open') { Say 'PROBLEM: the bot still shows an open trade after 16:15 New York. The PC stays on. Check MT5.'; return }
-        if ($a -eq 'warn-nothing') { Say 'WARNING: the bot wrote nothing by 10:00 New York. US holiday, or MT5 is not connected.' } else { Say 'the bot is done for tonight' }
-        Write-Status
+        if ($a -eq 'warn-nothing') {
+            $on = @(Get-ChildItem "$env:APPDATA\MetaQuotes\Terminal\*\MQL5\Files\opening_drive_account.txt" -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTimeUtc -gt [DateTime]::UtcNow.AddMinutes(-15) }).Count
+            if ($on) { Say 'WARNING: the bot wrote nothing by 10:00 New York, but MT5 is connected. Probably a US holiday.' } else { $news = 'MT5 IS NOT LOGGED IN, no trade tonight. Log in to MT5 and tick Save password.'; Say "PROBLEM: $news" }
+        } else { Say 'the bot is done for tonight' }
+        if ($a -eq 'sleep') { $x = Update-Bot ([DateTime]::UtcNow.AddMinutes(-3)) 0 $true; if ($x) { $news = $x } }
+        Write-Status $news
+        Start-Sleep -Seconds 75                                                                # the bot sends the phone message within a minute
         Enter-Sleep
         return
     }
