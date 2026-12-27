@@ -13,3 +13,6 @@ Same firm, same one account at a time, so no new firm, copying or hedging questi
 **Stage 1b** (seeds 1702-1704): the best 8 settings at M = 4, 8 and 16: `worse()` empty and profit at least +5%; the most profit goes on. Arm A (2-step from the first purchase): the best 4 settings, same checks.
 **Stage 2** (seeds 1711-1716; both periods, slow and quick): `worse()` empty and profit not lower in all four 57% cells, +5% on average; full and bad edge not below -1%. Then a price stress (+30% on the new fee, information). A pass is repeated identically, checked with the rules gate, and gets files.
 Command: `COSTLIM=1 uv run python -u -m scripts.cfdflex2_20261227 cal | s1a PRODUCT | s1b | s2`
+
+## Result: KILLED at stage 1a (all four products)
+Best of 40 settings against the plan (2016-23): Standard -10%, Flex 80% -13%, Flex 95% -14%, Pro -38%. The second challenge phase costs more days than the bigger split or limit gives back; the $111 1-Step version is the better replacement. Calibration: the generic simulator is 5% to 8% too kind (no lot rounding), just outside the 5% I registered, which only strengthens the kill.

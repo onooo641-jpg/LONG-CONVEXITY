@@ -673,3 +673,4 @@ Not a separate idea, so not numbered.
 | CFDPOOL | Morning score learned from NQ, ES, YM and RTY together | `docs/PREREG_CFDPOOL_20261226.md` | FAIL stage 1: rank correlation -0.01, nothing beyond the clean rule |
 | FundingPips 1 Step Lite / 2 Step Lite | Desk check | `docs/PREREG_CFDNIGHT_20261226.md` | OUT: 1 Step Lite no longer offered (official, 17 Dec); no-edge value $100 per $116 and $40 per $76, against $480 per $77 for 1-Step Flex $10K |
 | CFDALL10 | Calculated best size, target and skipping at the ten other $10K accounts | `docs/PREREG_CFDALL10_20261227.md` | FAIL at all ten: Blueberry Flex and BrightFunded at stage 2, the rest at stage 1 |
+| CFDFLEX2 | FundingPips' 2-step $10K accounts (95% split, Standard, Pro) as the replacement once ahead | `docs/PREREG_CFDFLEX2_20261227.md` | KILLED stage 1a: -10% to -38% |
