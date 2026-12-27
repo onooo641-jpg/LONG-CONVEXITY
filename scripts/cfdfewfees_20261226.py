@@ -36,7 +36,7 @@ def solve(g):
 
 def act(funded, bal, K, clean, due, t0):
     acts, k = B.OPT[0][:2]
-    b = int(np.clip(np.floor((bal / K - B.LO) / B.H + 1e-6), 0, len(B.GRID) - 1))
+    b = int(np.clip(np.floor((bal / K - B.LO) / B.H + 1e-6), 1, len(B.GRID) - 1))
     return acts[k[clean][b]]
 
 

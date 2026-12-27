@@ -91,7 +91,7 @@ TAB = [None]
 
 def act(funded, bal, K, clean, due, t0):
     o = OPT[0]
-    b = int(np.clip(np.floor((bal / K - LO) / H + 1e-6), 0, len(GRID) - 1))
+    b = int(np.clip(np.floor((bal / K - LO) / H + 1e-6), 1, len(GRID) - 1))
     if not funded:
         return ACT[o["c"][clean][b]]
     left = 10 if due is None else max(0, int(np.ceil((due - t0) / DAY * 5 / 7)))

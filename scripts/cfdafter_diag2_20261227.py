@@ -8,7 +8,7 @@ import scripts.cfdafter_20261227 as A
 C, N = A.C, A.N
 C.R.load(); A.V = C.arms()[C.FP][1]
 A.POL = pickle.load(open(A.PK, "rb"))
-P = N.paths("16-23", 1501, 4)
+P = N.paths("16-23", 1501, 40)
 p = N.load(); T = p["t"]["66"]; d = p["real"].day.astype(str).to_numpy(); m = np.flatnonzero((d >= "2016-01-01") & (d < "2024-01-01"))
 ef = np.asarray(p["eff"])[:len(d)] >= .5
 
@@ -30,7 +30,7 @@ def iid(j):
     for i in m[rng.integers(0, len(m), 3000)]:
         days += 1.4
         left = min(t, 10)
-        b = int(np.clip(np.floor((bal / K - A.LO) / A.H + 1e-6), 0, A.NG - 1))
+        b = int(np.clip(np.floor((bal / K - A.LO) / A.H + 1e-6), 1, A.NG - 1))
         rk, tg = A.ACT[ver][(o["f"][left] if fund else o["c"])[int(ef[i])][b]]
         t += 1
         if rk:
@@ -53,20 +53,8 @@ def iid(j):
 
 
 if __name__ == "__main__":
-    J, I = [], []
-    for v in (3, 2):
-        n, u = A.POL[("now", v)], A.POL[("U", v)]
-        mix = {"now": n, "U": u, "U challenge": dict(c=u["c"], f=n["f"]), "U funded": dict(c=n["c"], f=u["f"]),
-               "U funded, clean only": dict(c=n["c"], f=np.stack([np.stack([n["f"][t][0], u["f"][t][1]]) for t in range(11)]))}
-        J += [((v, k), {v: x}) for k, x in mix.items()]
-        I += [((v, k), v, x) for k, x in mix.items()]
+    J = [((v, k), v, A.POL[(k, v)]) for v in (2, 3) for k in ("now", "U", "R110", "R140")]
     with mp.get_context("fork").Pool(4) as q:
-        a, b = q.map(go, J), q.map(iid, I)
-    for (l, pr, fe), (_, r, f, ps, pd_) in zip(a, b):
-        print(f"{str(l):32s} engine {pr:6,.0f}/yr fees {fe:5,.0f} | random draws {r:5.2f} dollars a day, fails {f}, passes {ps}, payouts {pd_} | calculated {A.POL[(('U' if l[1] == 'U' else 'now'), l[0])]['rho']:.2f}")
-    print()
-    for v in (2, 3):
-        o = A.POL[("U", v)]
-        for ph, tab in (("challenge", o["c"][None]), ("funded, request day reached", o["f"][10:11]), ("funded, 1 left", o["f"][9:10])):
-            sk = [f"{A.GRID[b]:+.3f}" for b in range(A.NG) if tab[0][0][b] == 0 and tab[0][1][b] == 0]
-            print(v, ph, "skips both mornings at", sk[:6], "...", sk[-3:], len(sk))
+        for l, r, f, ps, pd_ in q.imap(iid, J):
+            c = A.POL[(l[1], l[0])]["rho"]
+            print(f"version {l[0]} {l[1]:5s} random draws {r:6.2f} dollars a day, calculated {c:6.2f}, gap {r / c - 1:+.1%} {'ok' if abs(r / c - 1) < .1 else 'NO VERDICT'}")

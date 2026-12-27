@@ -130,7 +130,7 @@ TAB = {}
 
 def act(ver, funded, bal, clean, due, t0):
     o = OPT[0][0][ver]
-    b = int(np.clip(np.floor((bal / K - LO) / H + 1e-6), 0, NG - 1))
+    b = int(np.clip(np.floor((bal / K - LO) / H + 1e-6), 1, NG - 1))
     if not funded:
         return ACT[ver][o["c"][clean][b]]
     left = CYC if due is None else max(0, int(np.ceil((due - t0) / DAY * 5 / 7)))
@@ -149,6 +149,7 @@ s = sub(s, '        if (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if fun
         '        on = isnew(three, pot, t0, paid)\n        if on:\n            ork, okt = act(3 if three else 2, funded, bal, int(p["eff"][i] >= .5), due, t0)\n'
         '        if (not ork) if on else (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if funded else a.cc):\n')
 s = sub(s, "        u = math.floor(min(rk * K", "        if on:\n            rk, lev = ork, cap if funded else (40 / 3 if three else a.levc)\n        u = math.floor(min(rk * K")
+s = sub(s, "net = u * PTS[i] * (1 + nw) - cost", "net = (net + cost) * (1 + nw) - cost")
 s = sub(s, "        nw = p[", "        if on and MFE[i] >= okt * S[i]:\n            net, mfe, mae = okt * S[i] * u - cost, okt * S[i] * u, min(mae, S[i] * u + cost)\n        nw = p[")
 N.__dict__.update(isnew=isnew, act=act)
 exec(s, N.__dict__)

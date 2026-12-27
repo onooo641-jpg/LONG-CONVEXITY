@@ -23,3 +23,8 @@ is still open, so it waited for ever. Seen because calculation (+22%) and simula
 Fixes: (1) the lowest step used is -11.9%; (2) a trade closed at a nearer target on one of the 23 news-wait mornings kept the full trade's result, now it keeps the target's; (3) new self-check: the replay on random draws must be within 10% of the calculated
 dollars a day for every arm, otherwise no verdict. Same seeds, arms and bars.
 **The same rounding fault is in CFDBEST and in everything built on it (CFDFEWFEES, CFDTHREE, CFDDROP where it uses it).** Their verdicts are suspended and they are run again with fix (1), same registered seeds and bars, nothing else changed.
+
+## Correction 2 (written before its run)
+After correction 1 the $77 arms agree with the replay (4-8%) but the $111 ones do not (13-18%: no verdict by the self-check). Cause: the calculation passes a challenge only when the chosen target or the close reaches the pass level;
+the bot (and the simulator) closes as soon as the pass level is touched. Fix (4): in the calculation, and in the replay, a challenge trade that touches the pass level before its stop passes. The same omission is in CFDBEST, CFDFEWFEES and CFDTHREE
+part B and is fixed there as well. Seeds, arms and bars stay as registered in each. This is the last correction; whatever these runs say is the verdict.
