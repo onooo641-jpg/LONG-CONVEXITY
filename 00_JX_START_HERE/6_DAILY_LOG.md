@@ -11,7 +11,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 **The four accounts with a warning, checked again.** Venus is no longer counted (no company number, almost no reviews). Finotive and WSFunded are real firms that pay many people, but payout cuts and refusals are real too, so the risk stays written next to them. Jx decided to count both as passed: nine accounts, $241,654 a year if every payout is paid in full ($129,713 without them). One risk in our own WSFunded files found and fixed.
 
-**AIFO and CMC checked.** CMC: Malaysia is only a small risk now (refund rules cover it); the bot rebuild is what is left. AIFO: its commission is on none of its pages; a two-minute trade on its free trial from the phone would show it.
+**AIFO and CMC checked.** CMC: Malaysia is only a small risk now (refund rules cover it). Jx decided to count CMC as passed: ten accounts, $276,100 a year once its bot is rebuilt ($241,654 usable today). AIFO: its commission is on none of its pages; a two-minute trade on its free trial from the phone would show it.
 
 **A shorter free trial.** New check: CHECK reads FundingPips' own past prices (about 45 mornings) and replays the bot on them. If spread, price jumps and direction pass, 3 clean live trades are enough instead of 5 to 10. Tested on a real MT5 with invented prices; the real result needs your PC.
 

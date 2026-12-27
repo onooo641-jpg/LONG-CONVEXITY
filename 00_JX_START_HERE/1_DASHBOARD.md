@@ -252,11 +252,13 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **Found and fixed for WSFunded:** in the first minute our bot had an emergency stop five times wider than the real one, which WSFunded could read as 9% risk. It is off now in the six WSFunded files; the real stop still comes after 60 seconds. Profit is unchanged. Left over: about 1 funded trade in 60 to 80 still loses more than 2.5% in a wild first minute. FundingPips' files were never affected.
 
-### The two firms still waiting, checked (27 Dec)
+### CMC and AIFO, checked (27 Dec)
+**Your decision, 27 Dec: CMC counts as passed.** It can trade once the bot is rebuilt for its platform. With it: ten accounts, **$276,100 a year** (backtest, all at once, every payout paid in full). Usable today: nine accounts, $241,654. Only AIFO is still waiting.
+
 | Firm | Cleared | Still open |
 |---|---|---|
-| **CMC** | **Malaysia: small risk.** Two comparison sites don't ban it, and the fee is refunded before your first trade or if its identity check fails through no fault of yours. Bots allowed in writing, also on a rented server. Its payout policy is published now: first request after 48 hours, no maximum, fee back when you pass | The bot must be rebuilt for its platform. Firm open since October 2026, so little payout history |
-| **AIFO** | Malaysia and bots are allowed | **Commission not published anywhere.** $10K account: $4,515 / $5,152 a year at $0, $3,312 / $3,896 at $5 a lot; above $5 it no longer meets my bar. New warnings: based in the Comoros, and one review page says Trustpilot removed fake AIFO reviews and hid its score |
+| **CMC: passed (your decision)** | **Malaysia: small risk.** Two comparison sites don't ban it, and the fee is refunded before your first trade or if its identity check fails through no fault of yours. Bots allowed in writing, also on a rented server. Its payout policy is published now: first request after 48 hours, no maximum, fee back when you pass | The bot must be rebuilt for its platform. Firm open since October 2026, so little payout history |
+| **AIFO: waiting** | Malaysia and bots are allowed | **Commission not published anywhere.** $10K account: $4,515 / $5,152 a year at $0, $3,312 / $3,896 at $5 a lot; above $5 it no longer meets my bar. New warnings: based in the Comoros, and one review page says Trustpilot removed fake AIFO reviews and hid its score |
 
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
@@ -449,7 +451,7 @@ One backtest history, not a promise.
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,470 / $5,117** | 67 / 65 | 175 / 141 | $368 / $339 | $219 / $158 | $727 / $474 | $3,446 / $3,886 | 6.6 / 2.6 | $996 / $806 | 449 / 635 |
 | Finotive 1-Phase $10K | Ready (some payouts cut to 10%) | $110 | **$3,852 / $4,500** | 43 / 43 | 115 / 98 | $359 / $333 | $330 / $220 | $1,336 / $880 | $3,523 / $3,881 | 6.6 / 1.9 | $1,760 / $1,442 | 219 / 312 |
 | WSFunded Ultra $10K | Ready (some payouts refused) | $79 | **$2,610 / $2,674** | 92 / 94 | 242 / 221 | $444 / $382 | $237 / $237 | $909 / $632 | $2,145 / $2,148 | 9.5 / 8.6 | $577 / $422 | 452 / 634 |
-| CMC Direct $10K | Waiting: bot rebuild, Malaysia not confirmed | $149 | **$2,486 / $2,784** | 37 / 42 | 107 / 105 | $247 / $172 | $596 / $447 | $2,585 / $1,674 | $2,302 / $2,474 | 15.6 / 12.0 | $2,650 / $2,128 | 94 / 131 |
+| CMC Direct $10K | Passed (bot still to be rebuilt) | $149 | **$2,486 / $2,784** | 37 / 42 | 107 / 105 | $247 / $172 | $596 / $447 | $2,585 / $1,674 | $2,302 / $2,474 | 15.6 / 12.0 | $2,650 / $2,128 | 94 / 131 |
 <!-- end table 10K -->
 
 - **FundingPips is still the best first account:** most profit for very little own cash. Only Finotive and CMC pay faster, and both need more cash. Only FXIFY needs less cash, and it earns about a third as much.

@@ -16,7 +16,7 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,470 / $5,117** | 67 / 65 | 175 / 141 | $368 / $339 | $219 / $158 | $727 / $474 | $3,446 / $3,886 | 6.6 / 2.6 | $996 / $806 | 449 / 635 |
 | Finotive 1-Phase $10K | Ready (some payouts cut to 10%) | $110 | **$3,852 / $4,500** | 43 / 43 | 115 / 98 | $359 / $333 | $330 / $220 | $1,336 / $880 | $3,523 / $3,881 | 6.6 / 1.9 | $1,760 / $1,442 | 219 / 312 |
 | WSFunded Ultra $10K | Ready (some payouts refused) | $79 | **$2,610 / $2,674** | 92 / 94 | 242 / 221 | $444 / $382 | $237 / $237 | $909 / $632 | $2,145 / $2,148 | 9.5 / 8.6 | $577 / $422 | 452 / 634 |
-| CMC Direct $10K | Waiting: bot rebuild, Malaysia not confirmed | $149 | **$2,486 / $2,784** | 37 / 42 | 107 / 105 | $247 / $172 | $596 / $447 | $2,585 / $1,674 | $2,302 / $2,474 | 15.6 / 12.0 | $2,650 / $2,128 | 94 / 131 |
+| CMC Direct $10K | Passed (bot still to be rebuilt) | $149 | **$2,486 / $2,784** | 37 / 42 | 107 / 105 | $247 / $172 | $596 / $447 | $2,585 / $1,674 | $2,302 / $2,474 | 15.6 / 12.0 | $2,650 / $2,128 | 94 / 131 |
 <!-- end table 10K -->
 
 ## $100K accounts (FXIFY $200K)
@@ -33,9 +33,9 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 | Venus 1-Step $100K | ⚠ not counted: no proof it pays | $450 | **$55,782 / $59,110** | 67 / 66 | 176 / 164 | $4,422 / $5,121 | $450 / $450 | $2,250 / $1,350 | $52,062 / $51,483 | 1.6 / 0.4 | $1,668 / $1,140 | 3,344 / 5,185 |
 | Finotive 1-Phase $100K | Ready (some payouts cut to 10%) | $650 | **$41,844 / $45,229** | 44 / 42 | 112 / 115 | $3,114 / $2,792 | $1,950 / $1,950 | $6,890 / $5,200 | $39,193 / $39,834 | 2.0 / 0.9 | $8,998 / $7,547 | 465 / 599 |
 | Finotive 1-Phase Pro $100K | Ready (some payouts cut to 10%) | $914 | **$37,947 / $41,662** | 43 / 44 | 122 / 119 | $3,664 / $3,346 | $2,742 / $2,742 | $9,140 / $7,329 | $34,995 / $37,123 | 3.8 / 1.2 | $10,262 / $8,617 | 370 / 483 |
+| CMC Direct $100K | Passed (bot still to be rebuilt) | $549 | **$34,933 / $35,597** | 39 / 39 | 109 / 115 | $1,963 / $2,045 | $1,647 / $1,647 | $7,322 / $6,039 | $32,191 / $32,302 | 2.9 / 1.8 | $10,789 / $8,393 | 324 / 424 |
 | WSFunded Ultra $100K | Ready (some payouts refused) | $529 | **$28,464 / $28,513** | 91 / 93 | 235 / 214 | $4,234 / $3,819 | $1,587 / $1,587 | $5,819 / $4,232 | $24,169 / $23,003 | 5.9 / 6.4 | $3,843 / $2,808 | 741 / 1,015 |
 | AIFO 2-Step $100K | Waiting: commission | $449 | **$35,483 / $37,984** | 78 / 78 | 196 / 165 | $3,677 / $3,656 | $1,347 / $898 | $4,939 / $3,143 | $29,632 / $32,758 | 4.6 / 2.0 | $3,744 / $2,843 | 948 / 1,336 |
-| CMC Direct $100K | Waiting: bot rebuild, Malaysia not confirmed | $549 | **$34,933 / $35,597** | 39 / 39 | 109 / 115 | $1,963 / $2,045 | $1,647 / $1,647 | $7,322 / $6,039 | $32,191 / $32,302 | 2.9 / 1.8 | $10,789 / $8,393 | 324 / 424 |
 <!-- end table 100K -->
 
 - **FundingPips $100K uses two funded files.** The $10K does better for its price, because FundingPips gives small positions more leverage.
@@ -109,13 +109,14 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | FTMO Swing 100K | $21,100 | $17,137 | **$16,674** | $13,885 | $1,218 / $1,827 | Ready |
 | Blueberry Flex 100K | $25,200 | $16,738 | **$16,212** | $10,959 | $1,712 / $2,568 | Ready |
 | AIFO 2-Step 100K | $32,500 | $37,984 | **$37,026** | $34,544 | $920 / $1,381 | Waiting |
-| CMC Direct 100K | $34,400 | $35,597 | **$34,446** | $33,697 | $1,688 / $1,688 | Waiting |
+| CMC Direct 100K | $34,400 | $35,597 | **$34,446** | $33,697 | $1,688 / $1,688 | Passed, bot to rebuild |
 | Audacity Ability One 100K | $24,100 | $28,693 | **$27,936** | $21,217 | $2,814 / $3,939 | Waiting |
 | **6 ready without ⚠, all at once** | $169,500 | $133,550 | **$129,713** | $124,382 | $10,525 / $12,528 | |
 | **4 ready with ⚠, all at once** | $184,700 | $174,514 | **$169,731** | $159,298 | $6,898 / $6,898 | |
 | **All 10 ready, all at once** | $354,200 | $308,064 | **$299,444** | $283,680 | $17,423 / $19,426 | |
 | **9 that count (Finotive and WSFunded in, Venus out)** | | | **$241,654** | $229,164 | $16,962 / $18,965 | |
-| **3 waiting, all at once** | $91,000 | $102,274 | **$99,408** | $89,458 | $5,422 / $7,008 | |
+| **10 that count, once the CMC bot is built** | | | **$276,100** | $262,861 | $18,650 / $20,653 | |
+| **AIFO, CMC and Audacity, all at once** | $91,000 | $102,274 | **$99,408** | $89,458 | $5,422 / $7,008 | |
 
 - **FundingPips $10K, one account with all files (25 Dec):** about $4,810 to $4,860 a year with file 4 and the 3% re-buy, same own cash ($154 typical).
 - **FundingPips $10K, growing to four accounts from payouts (25 Dec):** about $7,100 to $7,500 a year instead of $2,300 to $2,400, with the same own cash. The table shows one account only.
