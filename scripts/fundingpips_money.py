@@ -29,7 +29,7 @@ def status(rows, today=None):
         return "NOT STARTED: no FundingPips fee logged"
     net, need = sum(pay) - sum(fee), 4 * max(fee)
     if not pay:
-        return f"BEFORE FIRST PAYOUT: {len(fee)} fee(s), ${sum(fee):,.0f} paid. Files: challenge, then funded"
+        return f"BEFORE FIRST PAYOUT: {len(fee)} fee(s), ${sum(fee):,.0f} paid. Files: challenge, then funded"+ (". If this try fails, STOP: that was the $154 budget" if sum(fee) + .88 * min(fee) > 154.5 else "")
     if net >= 9 * max(fee):
         return (f"REMIND JX NOW: ${net:,.0f} ahead. Buy one more $10K if fewer than four are open (rule: at least ${9 * max(fee):,.0f} before buying). "
                 "Optional: Jx wants one account for now. Running account: funded_once_300_ahead. "

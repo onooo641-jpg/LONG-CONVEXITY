@@ -21,6 +21,22 @@ If FundingPips is quick (account opens in 2 working days, payouts in 2), it is a
 
 **New (27 Dec): grow after one year.** Same one account, same own cash, same first payout and year 1. From year 2, payouts pay for a bigger account. The average rises from about $5,200 / $5,700 to **$10,500 / $10,800 a year** over 2.8 years. [Details](#one-account-only-grow-after-one-year-27-dec-passed-at-seven-firms)
 
+### What changes later, and when (27 Dec)
+Claude reminds you of each one. It only knows what you report, so message "paid $77" or "payout $320" each time.
+
+| When | What changes | What you do |
+|---|---|---|
+| You buy the account | Challenge settings, 1.4% risk | Double-click START |
+| You pass | Funded settings, 1.4% risk, clean mornings only | Double-click START |
+| First payout arrives | 1.1% risk | Double-click START, type the amount |
+| Payouts are $308 more than all fees | Back to 1.4% risk | Double-click START after the payout |
+| Account fails while $616 or more ahead | Buy the 3% daily-limit $10K ($111), with its own two files | Tell Claude before you buy |
+| Two tries fail without a payout | Stop, your $154 is used | Send Claude `FOR_CLAUDE.txt` |
+| One year after the first purchase, and the account fails | $25K at $2,295 ahead, $50K at $3,177, $100K at $5,994 | Tell Claude before you buy |
+| December 2027 | New half-day calendar for 2028 | Download the ZIP again, double-click START |
+
+US clock changes (March and November) need nothing: the bot and the wake-up follow New York time.
+
 ### Your budget: $154 (26 Dec)
 $154 pays for **two tries**: $77, then one reset at $68 = $145. For this budget use **`fundingpips10k_challenge_budget154`** (1.4% per challenge trade instead of 1.7%). Checked on fresh histories, FundingPips at its slowest, stopping for good when the next fee doesn't fit:
 

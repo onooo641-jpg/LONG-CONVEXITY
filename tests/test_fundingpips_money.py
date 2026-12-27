@@ -24,3 +24,8 @@ def test_grow_only_after_a_year():
     assert "$50K" in status(r, dt.date(2028, 1, 8))
     r[1]["usd"] = "2371"
     assert "GROW" not in status(r, dt.date(2028, 2, 1))
+
+
+def test_stop_at_the_154_budget():
+    assert "STOP" not in status(R(("fee", 77)))
+    assert "STOP" in status(R(("fee", 77), ("fee", 68)))
