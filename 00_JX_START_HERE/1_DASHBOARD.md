@@ -450,8 +450,8 @@ One backtest history, not a promise.
 | Blueberry Flex 1-Step $10K | Ready | $155 | **$783 / $1,350** | 186 / 168 | 491 / 429 | $290 / $247 | $471 / $333 | $1,454 / $1,085 | $227 / $734 | 43.6 / 31.9 | $677 / $559 | 116 / 242 |
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,470 / $5,117** | 67 / 65 | 175 / 141 | $368 / $339 | $219 / $158 | $727 / $474 | $3,446 / $3,886 | 6.6 / 2.6 | $996 / $806 | 449 / 635 |
 | Finotive 1-Phase $10K | Ready (some payouts cut to 10%) | $110 | **$3,852 / $4,500** | 43 / 43 | 115 / 98 | $359 / $333 | $330 / $220 | $1,336 / $880 | $3,523 / $3,881 | 6.6 / 1.9 | $1,760 / $1,442 | 219 / 312 |
+| CMC Direct $10K | Passed (bot built, check it on a CMC login first) | $149 | **$2,924 / $3,132** | 37 / 42 | 108 / 105 | $260 / $196 | $447 / $341 | $1,843 / $1,192 | $2,719 / $2,772 | 9.9 / 5.4 | $2,650 / $2,128 | 110 / 147 |
 | WSFunded Ultra $10K | Ready (some payouts refused) | $79 | **$2,610 / $2,674** | 92 / 94 | 242 / 221 | $444 / $382 | $237 / $237 | $909 / $632 | $2,145 / $2,148 | 9.5 / 8.6 | $577 / $422 | 452 / 634 |
-| CMC Direct $10K | Passed (bot still to be rebuilt) | $149 | **$2,486 / $2,784** | 37 / 42 | 107 / 105 | $247 / $172 | $596 / $447 | $2,585 / $1,674 | $2,302 / $2,474 | 15.6 / 12.0 | $2,650 / $2,128 | 94 / 131 |
 <!-- end table 10K -->
 
 - **FundingPips is still the best first account:** most profit for very little own cash. Only Finotive and CMC pay faster, and both need more cash. Only FXIFY needs less cash, and it earns about a third as much.

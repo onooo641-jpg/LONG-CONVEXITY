@@ -373,7 +373,7 @@ class Bot:
     def needed(self):
         """guard: is there still something to do tonight?"""
         x = ny(self.clock.now())
-        return x.weekday() < 5 and 540 <= x.hour * 60 + x.minute <= 1000 and self.state.get("done") != x.strftime("%Y-%m-%d")
+        return x.weekday() < 5 and 555 <= x.hour * 60 + x.minute <= 1000 and self.state.get("done") != x.strftime("%Y-%m-%d")
 
     def run(self, any_hour=False):
         t = self.clock.now()

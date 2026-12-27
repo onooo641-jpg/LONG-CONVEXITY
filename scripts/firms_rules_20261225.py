@@ -304,7 +304,7 @@ def run(path, F, a, edge="66"):
                 fresh()
                 n = wait if ph == last else pwait
                 start = N.wd_add(day, n) + 1 if n else -1
-                if F.pback and ph == last:
+                if F.pback and ph == last and N.wd_add(day, F.pback[e]) * DAY + 720 < hi:
                     ev.append((N.wd_add(day, F.pback[e]) * DAY + 720, Back(F.fee)))
                 if F.act and ph == last:
                     ev.append((t1, -F.act))
@@ -325,7 +325,7 @@ def run(path, F, a, edge="66"):
             if F.pdays:
                 pd = 0
             due += F.every * DAY
-    ev = sorted((x for x in ev if x[0] < hi or not isinstance(x[1], Back)), key=lambda x: x[0])
+    ev.sort(key=lambda x: x[0])
     return ev, reqs, lo
 
 

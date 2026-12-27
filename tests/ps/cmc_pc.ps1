@@ -27,9 +27,11 @@ $t = Get-ScheduledTask CmcBotNight; Check 'wake-up task' ($t.Triggers.Count -eq 
 Check 'guard task' ((Get-ScheduledTask CmcBotGuard).Triggers[0].Repetition.Interval -eq 'PT10M' -and -not (Get-ScheduledTask CmcBotGuard).Settings.WakeToRun)
 
 Add-Content "$Dir\night.ps1" "`nfunction Enter-Sleep { Say 'would sleep now' }"        # this machine must not sleep
-$run = Start-Process powershell -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$Dir\run_cmc.ps1`"" -PassThru
+$run = Start-Process powershell -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$Dir\run_cmc.ps1`"" -PassThru -NoNewWindow -RedirectStandardOutput "$env:RUNNER_TEMP\run.txt" -RedirectStandardError "$env:RUNNER_TEMP\run.err"
 Start-Sleep -Seconds 45
 . (Join-Path $Kit 'night.ps1')
+Get-Content "$env:RUNNER_TEMP\run.txt", "$env:RUNNER_TEMP\run.err"
+Get-CimInstance Win32_Process | Where-Object { "$($_.CommandLine)" -match 'cmc|bot' } | ForEach-Object { "$($_.ProcessId) $($_.CommandLine)" }
 Check 'the other bot sees it running' (Test-OtherBot)
 & "$Dir\python\python.exe" "$Dir\bot.py" guard
 Check 'a second bot steps back' ($LASTEXITCODE -eq 0)
