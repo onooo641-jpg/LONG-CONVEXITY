@@ -1,0 +1,34 @@
+
+rule off equals the plan on 80 histories
+$77 version now   10.27 dollars a day (+0.0%)
+$77 version U     13.40 dollars a day (+30.5%)
+     challenge clean/messy -9% 1.70%x8/1.70%x8, -6% 1.70%x8/1.70%x8, -3% 1.65%x8/1.65%x8, +0% 1.65%x8/1.65%x8, +3% 1.55%x6/1.55%x6, +6% 1.55%x4/1.55%x4, +9% 1.65%x2/1.65%x2
+     funded, 10 days left -9% 1.40%x8/1.10%x5, -6% 1.55%x8/1.40%x5, -3% 1.55%x8/1.40%x5, +0% 1.55%x8/skip, +1% 1.55%x8/skip, +2% 1.55%x8/skip, +3% 1.55%x8/skip, +5% 1.40%x8/skip, +8% 1.10%x8/skip, +12% 0.80%x5/skip
+     funded, 5 days left -9% 1.40%x8/1.10%x5, -6% 1.55%x8/1.40%x5, -3% 1.55%x8/1.40%x5, +0% 1.55%x8/skip, +1% 1.55%x8/skip, +2% 1.55%x8/skip, +3% 1.55%x8/skip, +5% 1.40%x8/skip, +8% 1.55%x5/skip, +12% 0.50%x8/skip
+     funded, 1 days left -9% 1.40%x8/1.10%x5, -6% 1.55%x8/1.40%x5, -3% 1.55%x8/skip, +0% 1.55%x8/skip, +1% 1.55%x8/skip, +2% 1.55%x8/1.40%x5, +3% 1.65%x8/skip, +5% 1.40%x8/skip, +8% 1.10%x8/skip, +12% 0.50%x8/skip
+$77 version R110  9.98 dollars a day (-2.9%)
+     challenge clean/messy -9% 1.10%x8/1.10%x8, -6% 1.10%x8/1.10%x8, -3% 1.10%x8/1.10%x8, +0% 1.65%x8/1.65%x8, +3% 1.55%x6/1.55%x6, +6% 1.55%x4/1.55%x4, +9% 1.65%x2/1.10%x3
+     funded, 10 days left -9% 1.10%x8/1.10%x5, -6% 1.10%x8/1.10%x5, -3% 1.10%x8/1.10%x5, +0% 1.55%x8/skip, +1% 1.55%x8/skip, +2% 1.55%x8/skip, +3% 1.55%x8/skip, +5% 1.40%x8/skip, +8% 1.10%x8/skip, +12% 0.50%x8/skip
+     funded, 5 days left -9% 1.10%x8/1.10%x5, -6% 1.10%x8/1.10%x6, -3% 1.10%x8/1.10%x5, +0% 1.55%x8/skip, +1% 1.55%x8/skip, +2% 1.55%x8/skip, +3% 1.55%x8/skip, +5% 1.40%x8/skip, +8% 1.10%x8/skip, +12% 0.50%x8/skip
+     funded, 1 days left -9% 1.10%x8/1.10%x5, -6% 1.10%x8/1.10%x6, -3% 1.10%x8/1.10%x3, +0% 1.55%x8/skip, +1% 1.55%x8/skip, +2% 1.55%x8/1.40%x5, +3% 1.65%x8/skip, +5% 1.40%x8/skip, +8% 1.10%x8/skip, +12% 0.50%x8/skip
+$77 version R140  12.14 dollars a day (+18.3%)
+     challenge clean/messy -9% 1.40%x8/1.40%x8, -6% 1.40%x8/1.40%x8, -3% 1.40%x8/1.40%x8, +0% 1.65%x8/1.65%x8, +3% 1.55%x6/1.55%x6, +6% 1.55%x4/1.55%x4, +9% 1.65%x2/1.65%x2
+     funded, 10 days left -9% 1.40%x8/1.10%x5, -6% 1.40%x8/1.40%x5, -3% 1.40%x8/1.40%x5, +0% 1.55%x8/skip, +1% 1.55%x8/skip, +2% 1.55%x8/skip, +3% 1.55%x8/skip, +5% 1.40%x8/skip, +8% 1.10%x8/skip, +12% 0.80%x5/skip
+     funded, 5 days left -9% 1.40%x8/1.10%x5, -6% 1.40%x8/1.40%x5, -3% 1.40%x8/1.40%x5, +0% 1.55%x8/skip, +1% 1.55%x8/skip, +2% 1.55%x8/skip, +3% 1.55%x8/skip, +5% 1.40%x8/skip, +8% 1.55%x5/skip, +12% 0.50%x8/skip
+     funded, 1 days left -9% 1.40%x8/1.10%x5, -6% 1.40%x8/1.40%x5, -3% 1.40%x8/0.80%x5, +0% 1.55%x8/skip, +1% 1.55%x8/skip, +2% 1.55%x8/1.40%x5, +3% 1.65%x8/skip, +5% 1.40%x8/skip, +8% 1.10%x8/skip, +12% 0.50%x8/skip
+$111 version now   12.96 dollars a day (+0.0%)
+$111 version U     15.83 dollars a day (+22.1%)
+     challenge clean/messy -9% 2.40%x8/2.40%x8, -6% 2.40%x8/2.40%x8, -3% 2.40%x8/2.40%x8, +0% 2.40%x8/2.40%x6, +3% 2.00%x5/2.00%x5, +6% 1.60%x4/1.60%x4, +9% 1.60%x2/1.20%x3
+     funded, 10 days left -9% 2.40%x8/2.40%x5, -6% 2.40%x8/skip, -3% 2.40%x8/skip, +0% 2.00%x8/skip, +1% 2.00%x8/skip, +2% 2.00%x8/skip, +3% 1.60%x8/skip, +5% 1.60%x8/skip, +8% 1.60%x5/skip, +12% 2.00%x2/skip
+     funded, 5 days left -9% 2.40%x8/2.40%x5, -6% 2.40%x8/skip, -3% 2.40%x8/skip, +0% 2.00%x8/skip, +1% 2.00%x8/skip, +2% 2.00%x8/skip, +3% 1.60%x8/skip, +5% 2.00%x5/skip, +8% 2.00%x4/skip, +12% 0.80%x5/skip
+     funded, 1 days left -9% 2.40%x8/2.00%x5, -6% 2.40%x8/skip, -3% 2.40%x8/skip, +0% 2.00%x8/skip, +1% 2.00%x8/skip, +2% 2.00%x8/2.00%x5, +3% 2.00%x6/2.00%x5, +5% 1.20%x8/skip, +8% 1.60%x5/skip, +12% 0.80%x5/skip
+$111 version R110  15.01 dollars a day (+15.8%)
+     challenge clean/messy -9% 2.00%x8/2.00%x8, -6% 2.00%x8/2.00%x8, -3% 2.00%x8/2.00%x8, +0% 2.40%x8/2.40%x6, +3% 2.00%x5/2.00%x5, +6% 1.60%x4/1.60%x4, +9% 1.60%x2/1.20%x3
+     funded, 10 days left -9% 2.00%x8/0.80%x5, -6% 2.00%x8/skip, -3% 2.00%x8/skip, +0% 2.00%x8/skip, +1% 2.00%x8/skip, +2% 2.00%x8/skip, +3% 1.60%x8/skip, +5% 1.60%x8/skip, +8% 1.60%x5/skip, +12% 2.00%x2/skip
+     funded, 5 days left -9% 2.00%x8/0.80%x5, -6% 2.00%x8/1.20%x5, -3% 2.00%x8/skip, +0% 2.00%x8/skip, +1% 2.00%x8/skip, +2% 2.00%x8/skip, +3% 1.60%x8/skip, +5% 1.60%x8/skip, +8% 2.00%x4/skip, +12% 0.80%x5/skip
+     funded, 1 days left -9% 2.00%x8/2.00%x5, -6% 2.00%x8/1.20%x5, -3% 2.00%x8/skip, +0% 2.00%x8/skip, +1% 2.00%x8/skip, +2% 2.00%x8/2.00%x5, +3% 2.00%x6/2.00%x5, +5% 1.20%x8/skip, +8% 1.60%x5/skip, +12% 0.80%x5/skip
+$111 version R140  15.83 dollars a day (+22.1%)
+     challenge clean/messy -9% 2.40%x8/2.40%x8, -6% 2.40%x8/2.40%x8, -3% 2.40%x8/2.40%x8, +0% 2.40%x8/2.40%x6, +3% 2.00%x5/2.00%x5, +6% 1.60%x4/1.60%x4, +9% 1.60%x2/1.20%x3
+     funded, 10 days left -9% 2.40%x8/2.40%x5, -6% 2.40%x8/skip, -3% 2.40%x8/skip, +0% 2.00%x8/skip, +1% 2.00%x8/skip, +2% 2.00%x8/skip, +3% 1.60%x8/skip, +5% 1.60%x8/skip, +8% 1.60%x5/skip, +12% 2.00%x2/skip
+     funded, 5 days left -9% 2.40%x8/2.40%x5, -6% 2.40%x8/skip, -3% 2.40%x8/skip, +0% 2.00%x8/skip, +1% 2.00%x8/skip, +2% 2.00%x8/skip, +3% 1.60%x8/skip, +5% 2.00%x5/skip, +8% 2.00%x4/skip, +12% 0.80%x5/skip
+     funded, 1 days left -9% 2.40%x8/2.00%x5, -6% 2.40%x8/skip, -3% 2.40%x8/skip, +0% 2.00%x8/skip, +1% 2.00%x8/skip, +2% 2.00%x8/2.00%x5, +3% 2.00%x6/2.00%x5, +5% 1.20%x8/skip, +8% 1.60%x5/skip, +12% 0.80%x5/skip

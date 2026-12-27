@@ -1,0 +1,14 @@
+plan                5,265 | day  52 mean  71.1 | cash  222 /  728 mean  255 | year 1  4,000 | red  3.2% | fees/yr   903
+U first payout both       3,590 | day  52 mean  71.1 | cash  222 /  728 mean  265 | year 1  4,015 | red  2.5% | fees/yr   660 | -31.8% ['mean cash', 'profit'] (bound only)
+U first payout 77         5,374 | day  52 mean  71.1 | cash  222 /  728 mean  267 | year 1  4,647 | red  3.0% | fees/yr   943 | +2.1% ['mean cash', 'profit'] (bound only)
+U 4 fees both             3,608 | day  52 mean  71.1 | cash  222 /  728 mean  256 | year 1  3,794 | red  3.5% | fees/yr   659 | -31.5% ['year 1', 'profit'] (bound only)
+U 4 fees 77               5,304 | day  52 mean  71.1 | cash  222 /  728 mean  257 | year 1  4,415 | red  3.2% | fees/yr   926 | +0.7% ['profit'] (bound only)
+R110 first payout both    3,073 | day  52 mean  71.1 | cash  222 /  724 mean  258 | year 1  3,257 | red  4.2% | fees/yr   551 | -41.6% ['mean cash', 'year 1', 'red', 'profit'] 
+R110 first payout 77      4,828 | day  52 mean  71.1 | cash  222 /  724 mean  258 | year 1  3,757 | red  4.2% | fees/yr   833 | -8.3% ['mean cash', 'year 1', 'red', 'profit'] 
+R110 4 fees both          3,163 | day  52 mean  71.1 | cash  222 /  728 mean  256 | year 1  3,352 | red  3.0% | fees/yr   575 | -39.9% ['year 1', 'profit'] 
+R110 4 fees 77            4,966 | day  52 mean  71.1 | cash  222 /  728 mean  256 | year 1  3,808 | red  3.0% | fees/yr   865 | -5.7% ['year 1', 'profit'] 
+R140 first payout both    3,540 | day  52 mean  71.1 | cash  222 /  724 mean  255 | year 1  3,803 | red  3.5% | fees/yr   640 | -32.8% ['year 1', 'profit'] 
+R140 first payout 77      5,204 | day  52 mean  71.1 | cash  222 /  724 mean  255 | year 1  4,186 | red  3.2% | fees/yr   904 | -1.2% ['profit'] 
+R140 4 fees both          3,615 | day  52 mean  71.1 | cash  222 /  728 mean  256 | year 1  3,715 | red  3.0% | fees/yr   653 | -31.3% ['year 1', 'profit'] 
+R140 4 fees 77            5,325 | day  52 mean  71.1 | cash  222 /  728 mean  256 | year 1  4,207 | red  3.0% | fees/yr   917 | +1.1% ['profit'] 
+PICK none
