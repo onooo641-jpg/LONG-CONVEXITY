@@ -260,8 +260,8 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 | Check | Result |
 |---|---|
 | Replayed on every weekday 2024-26, against a stand-in for CMC's platform | 762 days, 382 trades, **0 differences** from the backtest |
-| Things going wrong: internet lost, order answered twice or not at all, PC restarted, stop missing, wrong lot size, half-days, holidays | 26 tests, all pass. Never two trades, never left without a stop |
-| Install and one trade on a real Windows PC, against the stand-in | WINDOWS_RESULT |
+| Things going wrong: internet lost, order not answered, PC restarted, stop missing, wrong lot size, wrong PC clock, holidays | 27 tests, all pass. Never two trades, never left without a stop |
+| Install and one trade on a real Windows PC, against the stand-in | Passed: right entry time, stop attached, one trade, PC then allowed to sleep. The key is stored in one file only |
 | **Still open: the real CMC platform** | Needs a CMC login. START then checks symbol, lot size, spread and prices without trading |
 
 **CMC's figures corrected up (its own payout policy):** the fee comes back when you pass, even without a payout. $10K: $2,486 / $2,784 to **$2,924 / $3,132 a year**, typical own cash $596 / $447 to **$447 / $341**, losing first years 15.6% / 12% to 9.9% / 5.4%. First money still about day 40. FundingPips earns about twice as much and stays first.

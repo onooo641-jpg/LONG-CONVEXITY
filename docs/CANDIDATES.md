@@ -678,4 +678,4 @@ Not a separate idea, so not numbered.
 | PLAN1015 | Check: present plan on 2010-15 prices | `docs/PREREG_PLAN1015_20261227.md` | Made money on NQ 2013-15 ($2,946 a year, about half of later years); ES / YM trade edge near zero |
 | CFDGIFTS | FundingPips Christmas gifts: LABS 003, LABS 005, Zero, free Pro, 22% + 90% first reward | `docs/PREREG_CFDGIFTS_20261227.md` | LABS 003 KILLED stage 1 (chance 42% vs 68%); Zero, LABS 005, Pro out at the desk; 22% + 90% on the plan's own account: use if live |
 | TRIES | Money needed per number of tries, FundingPips and half-price WSFunded | `docs/PREREG_TRIES_20261227.md` | $128 (discount + reset within 7 days) for the same plan; cheaper plans all worse |
-| CMCBOT | The opening-drive bot for CMC's Match-Trader platform (Trader API) | `docs/PREREG_CMCBOT_20261227.md` | BUILT: replay 0 differences, 26 fault tests pass; open: a real CMC login |
+| CMCBOT | The opening-drive bot for CMC's Match-Trader platform (Trader API) | `docs/PREREG_CMCBOT_20261227.md` | BUILT: replay 0 differences, 27 fault tests and Windows pass; open: a real CMC login |

@@ -3,8 +3,8 @@ param([string]$Kit, [string]$Tests)
 $ErrorActionPreference = 'Stop'
 function Check([string]$w, [bool]$ok) { if (-not $ok) { throw "FAILED: $w" }; Write-Host "ok  $w" }
 $token = 'test-' + [guid]::NewGuid().ToString('N')
-$log = Join-Path $env:RUNNER_TEMP 'fake.txt'
-$fake = Start-Process python -ArgumentList "`"$Tests\cmc_http.py`" 8765 $token" -PassThru -NoNewWindow -RedirectStandardOutput $log -RedirectStandardError "$log.err"
+$fakeLog = Join-Path $env:RUNNER_TEMP 'fake.txt'
+$fake = Start-Process python -ArgumentList "`"$Tests\cmc_http.py`" 8765 $token" -PassThru -NoNewWindow -RedirectStandardOutput $fakeLog -RedirectStandardError "$fakeLog.err"
 $env:CMC_TEST_BASE = 'http://127.0.0.1:8765'
 Start-Sleep -Seconds 5
 # an old FundingPips bot that does not know the CMC bot
@@ -45,7 +45,7 @@ $bad = @(Get-ChildItem $Dir -File | Where-Object { $_.Name -ne 'cmc_key.txt' } |
 Write-Host "files with the key: $($bad -join ', ')"
 Check 'key in no other file' ($bad.Count -eq 0)
 Check 'the search does find it' ([IO.File]::ReadAllText("$Dir\cmc_key.txt").Contains($token))
-Get-Content $log, "$log.err" | Select-Object -Last 20
+Get-Content $fakeLog, "$fakeLog.err" | Select-Object -Last 20
 Stop-Process -Id $fake.Id
 Unregister-ScheduledTask CmcBot* -Confirm:$false
 Write-Host 'ALL OK'

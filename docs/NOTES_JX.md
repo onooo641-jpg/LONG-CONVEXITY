@@ -2961,3 +2961,4 @@ CHECK.bat / check.ps1 / mt5/PastCheck.mq5, judged by scripts/past_prices.py (doc
 - Difference from the simulator: when the target is reached before 3 trading days, the bot fills the missing days with the smallest trade (the simulator keeps trading at full size); on a messy first funded morning it doesn't trade (the simulator's 0.1% trade has no use at CMC).
 - Unknown until a real login: contract size, whether 1-minute candles go back 20 days (falls back to 5-minute ones), how CMC books a payout (assumed `WITHDRAWAL`), whether a trial has API access.
 - `night.ps1` changed: the FundingPips and CMC bots can share a PC; the last one to finish lets it sleep. Jx's installed copy is replaced when the CMC START runs.
+- Windows test (`cmc_pc`) found one real bug: the hour was checked before the PC clock was corrected (fixed, own test). Other failed runs were the test script's own mistakes.

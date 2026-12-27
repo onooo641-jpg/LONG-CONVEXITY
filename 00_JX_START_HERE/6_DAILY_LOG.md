@@ -13,7 +13,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 **AIFO and CMC checked.** CMC: Malaysia is only a small risk now (refund rules cover it). Jx decided to count CMC as passed: ten accounts instead of nine. AIFO: its commission is on none of its pages; a two-minute trade on its free trial from the phone would show it.
 
-**The CMC bot is built.** Same trade on CMC's own platform. Replayed on all 762 weekdays of 2024-26 with 0 differences from the backtest, plus 26 tests of things going wrong. One check on a real CMC login is left. CMC's figures also went up, because its fee comes back when you pass: $10K $2,924 / $3,132 a year instead of $2,486 / $2,784, and less own cash. Ten accounts: $277,213 a year.
+**The CMC bot is built.** Same trade on CMC's own platform. Replayed on all 762 weekdays of 2024-26 with 0 differences from the backtest, plus 27 tests of things going wrong and a trade on a real Windows PC. One check on a real CMC login is left. CMC's figures also went up, because its fee comes back when you pass: $10K $2,924 / $3,132 a year instead of $2,486 / $2,784, and less own cash. Ten accounts: $277,213 a year.
 
 **A shorter free trial.** New check: CHECK reads FundingPips' own past prices (about 45 mornings) and replays the bot on them. If spread, price jumps and direction pass, 3 clean live trades are enough instead of 5 to 10. Tested on a real MT5 with invented prices; the real result needs your PC.
 
