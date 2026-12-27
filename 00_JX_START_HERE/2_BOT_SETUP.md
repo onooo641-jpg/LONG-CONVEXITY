@@ -43,7 +43,7 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 - `night_log.txt` in the bot's folder shows each night, with PROBLEM or WARNING if something was wrong.
 - If the PC or MT5 was restarted: log in to Windows. The bot comes back at the next wake-up, or right away if you double-click START.
 - If the trial isn't $10K, START adjusts the size by itself.
-- **Tested (26 Dec)** on a Windows server with a real MT5: installing MT5, trial, bought account, reset, passed, two payouts, a restart. Always the right settings and exactly one bot. The logins were simulated. **Not tested:** a real FundingPips login, and whether your PC wakes up (START offers that test the first time).
+- **Tested (26 Dec)** on a Windows server with a real MT5: installing MT5, trial, bought account, reset, passed, two payouts, a restart. Always the right settings and exactly one bot. The logins were simulated. The same steps without anybody at the PC: tested 27 Dec. **Not tested:** a real FundingPips login, how FundingPips books a payout, a real phone message, and whether your PC wakes up (START offers that test the first time).
 
 ## By hand (only if START doesn't work)
 **1. Open the trial and MT5**
