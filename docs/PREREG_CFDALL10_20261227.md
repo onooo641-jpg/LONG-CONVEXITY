@@ -18,3 +18,6 @@ Command: `COSTLIM=1 uv run python -u -m scripts.cfdall10_20261227 fit FIRM.. | i
 
 ## Correction 1 (written before any stage 1 run)
 The first solutions gave replays 4% to 200% ABOVE the calculation. Cause: every lost fee was counted twice in the dollars-a-day figure (at the failure and again at the start). Fixed, solved again. The self-check now also has an upper limit: between 85% and 125% of the calculated figure.
+
+## Correction 2 (after stage 1, Audacity only)
+Audacity lost 94%: after two profitable days the calculation took the payout as ready, but the firm's 50% rule still blocked it, and in that state the rule had no trade: idle for good (a fault, not a verdict). Now the simulator's real 50% rule tells the calculation whether days are still needed. Same seeds, same bars, Audacity only; the code path is used by no other account.

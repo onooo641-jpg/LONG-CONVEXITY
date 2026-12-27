@@ -1,0 +1,50 @@
+
+FXIFY Pay Later 200K 10K
+  plan       1,665 | day 141 mean 170.1 | cash  101 /  377 mean  166 | year 1  1,032 | red 18.8%
+  x1 a       1,713 | day 141 mean 170.1 | cash  114 /  411 mean  175 | year 1  1,177 | red 17.0% | +2.9% +0.0 days cash +5.3% ['own cash', 'bad-case cash', 'mean cash', 'no gain']
+  x1 b       1,714 | day 141 mean 170.2 | cash  116 /  411 mean  175 | year 1  1,177 | red 16.8% | +2.9% +0.0 days cash +5.3% ['own cash', 'bad-case cash', 'mean cash', 'no gain']
+  x1 c       1,829 | day 129 mean 155.5 | cash  173 /  574 mean  230 | year 1  1,481 | red  8.0% | +9.9% -14.6 days cash +38.8% ['own cash', 'bad-case cash', 'mean cash']
+  x2 a       1,706 | day 141 mean 170.1 | cash  104 /  388 mean  169 | year 1  1,204 | red 16.5% | +2.5% +0.0 days cash +1.7% ['own cash', 'bad-case cash', 'mean cash', 'no gain']
+  x2 b       1,705 | day 141 mean 170.2 | cash  104 /  387 mean  169 | year 1  1,200 | red 16.5% | +2.4% +0.0 days cash +1.7% ['own cash', 'mean cash', 'no gain']
+  x2 c       1,839 | day 143 mean 164.9 | cash  173 /  460 mean  206 | year 1  1,558 | red 10.2% | +10.5% -5.2 days cash +24.2% ['days', 'own cash', 'bad-case cash', 'mean cash']
+  PICK none
+
+FTMO Swing 10K
+  plan       2,165 | day 120 mean 148.1 | cash  196 /  784 mean  319 | year 1  1,344 | red 15.8%
+  x1 a       2,124 | day 120 mean 148.1 | cash  256 /  882 mean  335 | year 1  1,493 | red 16.5% | -1.9% +0.0 days cash +4.8% ['own cash', 'bad-case cash', 'mean cash', 'red', 'profit', 'no gain']
+  x1 b       2,121 | day 120 mean 147.5 | cash  256 /  882 mean  346 | year 1  1,575 | red 17.2% | -2.0% -0.6 days cash +8.5% ['own cash', 'bad-case cash', 'mean cash', 'red', 'profit', 'no gain']
+  x1 c       2,149 | day 129 mean 152.1 | cash  294 /  980 mean  358 | year 1  1,754 | red 15.2% | -0.8% +3.9 days cash +12.3% ['days', 'own cash', 'bad-case cash', 'mean cash', 'profit', 'no gain']
+  x2 a       2,167 | day 120 mean 148.1 | cash  196 /  784 mean  322 | year 1  1,490 | red 14.8% | +0.1% +0.0 days cash +0.9% ['no gain']
+  x2 b       2,187 | day 129 mean 152.1 | cash  196 /  720 mean  306 | year 1  1,526 | red 13.2% | +1.0% +3.9 days cash -4.2% ['days', 'no gain']
+  x2 c       2,202 | day 136 mean 155.8 | cash  294 /  784 mean  313 | year 1  1,611 | red 13.5% | +1.7% +7.7 days cash -1.9% ['days', 'own cash', 'no gain']
+  PICK none
+
+AIFO 2-Step 10K
+  plan       4,707 | day  72 mean  99.2 | cash  237 /  790 mean  289 | year 1  3,316 | red  6.8%
+  x1 a       4,327 | day  72 mean  99.2 | cash  237 / 1027 mean  363 | year 1  3,299 | red  6.8% | -8.1% +0.0 days cash +25.3% ['bad-case cash', 'mean cash', 'profit', 'no gain']
+  x1 b       4,362 | day  66 mean  82.6 | cash  316 / 1172 mean  418 | year 1  3,496 | red  7.2% | -7.3% -16.7 days cash +44.5% ['own cash', 'bad-case cash', 'mean cash', 'profit']
+  x1 c       4,407 | day  80 mean 101.9 | cash  395 / 1264 mean  495 | year 1  3,777 | red  6.2% | -6.4% +2.7 days cash +71.2% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'profit', 'no gain']
+  x2 a       4,250 | day  72 mean  99.2 | cash  237 /  948 mean  349 | year 1  3,111 | red  7.2% | -9.7% +0.0 days cash +20.7% ['bad-case cash', 'mean cash', 'year 1', 'profit', 'no gain']
+  x2 b       4,287 | day  66 mean  85.0 | cash  316 / 1106 mean  427 | year 1  3,238 | red  7.8% | -8.9% -14.2 days cash +47.6% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red', 'profit']
+  x2 c       4,341 | day  78 mean 100.8 | cash  379 / 1264 mean  487 | year 1  3,471 | red  6.0% | -7.8% +1.6 days cash +68.1% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'profit', 'no gain']
+  PICK none
+
+CMC Direct 10K
+  plan       2,560 | day  39 mean  50.8 | cash  596 / 2269 mean  864 | year 1  1,950 | red 14.5%
+  x1 a       2,371 | day  39 mean  50.8 | cash  759 / 2780 mean 1043 | year 1  2,022 | red 18.8% | -7.4% +0.0 days cash +20.7% ['own cash', 'bad-case cash', 'mean cash', 'red', 'profit', 'no gain']
+  x1 b       2,347 | day  31 mean  40.0 | cash  894 / 2831 mean 1153 | year 1  1,930 | red 20.8% | -8.3% -10.8 days cash +33.4% ['own cash', 'bad-case cash', 'mean cash', 'red', 'profit']
+  x1 c       2,379 | day  29 mean  38.0 | cash  865 / 2831 mean 1117 | year 1  2,055 | red 19.2% | -7.1% -12.7 days cash +29.2% ['own cash', 'bad-case cash', 'mean cash', 'red', 'profit']
+  x2 a       2,005 | day  39 mean  50.8 | cash  596 / 2156 mean  779 | year 1  1,513 | red 19.2% | -21.7% +0.0 days cash -9.9% ['year 1', 'red', 'profit']
+  x2 b       1,964 | day  46 mean  62.1 | cash  596 / 2097 mean  783 | year 1  1,385 | red 20.2% | -23.3% +11.3 days cash -9.4% ['days', 'slow case', 'year 1', 'red', 'profit']
+  x2 c       1,962 | day  37 mean  47.8 | cash  591 / 2022 mean  753 | year 1  1,456 | red 20.2% | -23.4% -3.0 days cash -12.8% ['year 1', 'red', 'profit']
+  PICK none
+
+Audacity Ability One 10K
+  plan       4,174 | day 143 mean 166.9 | cash  395 / 1659 mean  583 | year 1  3,136 | red 14.2%
+  x1 a         243 | day 143 mean 166.9 | cash  395 / 1580 mean  539 | year 1    844 | red 15.0% | -94.2% +0.0 days cash -7.6% ['year 1', 'red', 'profit']
+  x1 b         244 | day 144 mean 165.0 | cash  395 / 1501 mean  533 | year 1    839 | red 15.2% | -94.2% -1.9 days cash -8.6% ['year 1', 'red', 'profit']
+  x1 c        -212 | day inf mean 362.2 | cash  474 / 1659 mean  623 | year 1   -474 | red 99.0% | -105.1% +195.3 days cash +6.9% ['days', 'slow case', 'own cash', 'mean cash', 'year 1', 'red', 'profit', 'no gain']
+  x2 a         248 | day 143 mean 166.9 | cash  395 / 1580 mean  536 | year 1    889 | red 16.0% | -94.1% +0.0 days cash -8.1% ['year 1', 'red', 'profit']
+  x2 b         242 | day 150 mean 171.9 | cash  395 / 1580 mean  552 | year 1    839 | red 16.5% | -94.2% +5.0 days cash -5.2% ['days', 'slow case', 'year 1', 'red', 'profit']
+  x2 c        -198 | day inf mean 361.4 | cash  474 / 1580 mean  589 | year 1   -454 | red 98.8% | -104.8% +194.5 days cash +0.9% ['days', 'slow case', 'own cash', 'year 1', 'red', 'profit', 'no gain']
+  PICK none

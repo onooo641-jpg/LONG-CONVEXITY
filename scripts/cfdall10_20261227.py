@@ -164,7 +164,7 @@ def look(lo, A, k, b):
     return A[k[int(np.clip(np.floor((b - lo) / H + 1e-6), 1, len(k) - 1))]]
 
 
-def rule(F, funded, ph, bal, clean, due, t0, npay, used, days, pd):
+def rule(F, funded, ph, bal, clean, due, t0, npay, used, days, pd, best=0.):
     """(risk, target) for today, or None = today's plan decides"""
     o = OPT[0][0].get(F.fee)
     if o is None:
@@ -177,6 +177,8 @@ def rule(F, funded, ph, bal, clean, due, t0, npay, used, days, pd):
     lo, A, q = o["fu"][v]
     left = 0 if F.qdays else o["L"][npay > 0] if due is None else max(0, int(np.ceil((due - t0) / DAY * 5 / 7)))
     c = max(0, o["need"] - (days if o["kind"] == "trade" else pd)) if o["need"] else 0
+    if F.cons:                                                              # correction 2: the real 50% rule decides whether days are still needed
+        c = 0 if bal > 0 and best <= F.cons * bal else 1 if bal > 0 and pd else 2
     return look(lo, A, q[min(left, q.shape[0] - 1), c, clean], b)
 
 
@@ -188,7 +190,7 @@ def isnew(funded, ever):
 s = sub(inspect.getsource(R.run), 'def run(path, F, a, edge="66"):', 'def run_z(path, F, a, edge="66"):')
 if C.COSTLIM:
     s = sub(s, "q * MAE[i], q * MFE[i]", "q * MAE[i] + cost, q * MFE[i]")
-s = sub(s, "        if funded and bal - F.buffer * K - kept >= (a.g2[2]", "        ork = rule(F, funded, ph, bal, int(p[\"eff\"][i] >= .5), due, t0, npay, used, days, pd) if isnew(funded, ever) else None\n        if ork is None and funded and bal - F.buffer * K - kept >= (a.g2[2]")
+s = sub(s, "        if funded and bal - F.buffer * K - kept >= (a.g2[2]", "        ork = rule(F, funded, ph, bal, int(p[\"eff\"][i] >= .5), due, t0, npay, used, days, pd, best) if isnew(funded, ever) else None\n        if ork is None and funded and bal - F.buffer * K - kept >= (a.g2[2]")
 s = sub(s, "        if funded and (a.cf and p[\"eff\"][i] < a.cf or ever and a.cf2 and p[\"eff\"][i] < a.cf2):\n", "        if funded and (not ork[0] if ork else a.cf and p[\"eff\"][i] < a.cf or ever and a.cf2 and p[\"eff\"][i] < a.cf2):\n")
 s = sub(s, "            if a.ask and opn and not F.qdays", "            if (a.ask or ork) and opn and not F.qdays")
 s = sub(s, "        if not funded and a.tab:\n", "        if ork:\n            rk = ork[0]\n            if not rk and not tiny:\n                continue\n        elif not funded and a.tab:\n")
