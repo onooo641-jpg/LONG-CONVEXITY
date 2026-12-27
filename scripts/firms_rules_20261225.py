@@ -54,6 +54,7 @@ class Firm:
     com: float = 0.                                                         # commission, round trip, in index points at an index of 29,919
     hi: tuple = ()                                                          # Audacity: (profit in the request, split from there on)
     up: tuple = ()                                                          # CFDUPGRADE: (plain fees ahead, the upgraded Firm bought from then on)
+    pback: tuple = ()                                                       # CMCBOT: the fee comes back this many working days after the pass (slow, quick), payout or not
     back: float = 0.                                                        # refund at the first payout if not the whole fee (upgrades are not refunded)
 
 
@@ -70,7 +71,7 @@ FIRMS = {
                                 minpay=.00025, daybal=True),
     "FTMO Swing": Firm(594, (E1(.10, .05, .10, 4), E1(.05, .05, .10, 4)), .05, .10, .8, (.0075, .0075), (6, 6), 14, refund=True, pwait=(2, 1), proc=(2, 1), arrive=(4, 2), minpay=.0005),
     "AIFO 2-Step": Firm(449, (E1(.08, .05, .10, 3), E1(.05, .05, .10, 3)), .05, .10, .8, (.01, .01), (20, 20), 14, wait=(1, 1), proc=(3, 1), arrive=(6, 2), news="fomc", daybal=True),
-    "CMC Direct": Firm(549, (E1(.10, .04, .06, 3),), .04, .06, .8, (.01, .01), (20, 20), 1, first=0, refund=True, wait=(2, 2), proc=(1, 1), arrive=(3, 1), minpay=.0005, daybal=True, com=1.496),
+    "CMC Direct": Firm(549, (E1(.10, .04, .06, 3),), .04, .06, .8, (.01, .01), (20, 20), 1, first=0, refund=True, wait=(2, 2), proc=(1, 1), arrive=(3, 1), minpay=.000625, daybal=True, com=1.496, pback=(7, 3)),
     "Audacity Ability One": Firm(549, (E1(.10, .03, .06),), .03, .06, .75, (.01, .01), (8, 8), 14, cons=.5, proc=(3, 1), hi=(.10, .85)),
 }
 REG = {"Finotive 1-Phase Pro": "Finotive 1-Phase Pro 100K", "Venus 1-Step": "Venus 1-Step 100K", "Finotive 1-Phase": "Finotive 1-Phase 100K", "Blueberry Prime": "Blueberry Prime 2-Step 100K",
@@ -125,6 +126,9 @@ def load():
     p["skip"] = np.array([d in off for d in r.day])
     p["NEW"] = {"": np.zeros(len(r), bool), "5": p["cal"], "2": p["cal2"], "fomc": p["fomc"]}
     return p
+
+
+Back = N.Back
 
 
 def run(path, F, a, edge="66"):
@@ -182,7 +186,7 @@ def run(path, F, a, edge="66"):
         npay += 1
         if w < hi or not arrive:
             ev.append((w, v))
-            if F.refund and npay == 1:
+            if F.refund and npay == 1 and not F.pback:
                 ev.append((w, F.back or F.fee))
         kept = bal - F.buffer * K - x if a.kp else 0.
         bal = F.buffer * K + kept
@@ -300,6 +304,8 @@ def run(path, F, a, edge="66"):
                 fresh()
                 n = wait if ph == last else pwait
                 start = N.wd_add(day, n) + 1 if n else -1
+                if F.pback and ph == last:
+                    ev.append((N.wd_add(day, F.pback[e]) * DAY + 720, Back(F.fee)))
                 if F.act and ph == last:
                     ev.append((t1, -F.act))
             continue
@@ -319,7 +325,7 @@ def run(path, F, a, edge="66"):
             if F.pdays:
                 pd = 0
             due += F.every * DAY
-    ev.sort(key=lambda x: x[0])
+    ev = sorted((x for x in ev if x[0] < hi or not isinstance(x[1], Back)), key=lambda x: x[0])
     return ev, reqs, lo
 
 
@@ -435,7 +441,7 @@ def setup(clean=True, late=True, days=True, state=True, ahead=True, fair=True, e
     now = {n: replace(a, cf=.5, rf=CLEAN[n]) if clean and n in CLEAN else a for n, a in now.items()}
     for n, f in P10.items():
         F = FIRMS[n]
-        FIRMS[n + " 10K"] = replace(F, size=1e4, fee=float(f), act=79. if F.act else 0., reset=2. * f if F.reset else 0., minpay=max(F.minpay, 50. / 1e4 if "FXIFY" in n or "FTMO" in n or "CMC" in n else .01))
+        FIRMS[n + " 10K"] = replace(F, size=1e4, fee=float(f), act=79. if F.act else 0., reset=2. * f if F.reset else 0., minpay=max(F.minpay, 62.5 / 1e4 if "CMC" in n else 50. / 1e4 if "FXIFY" in n or "FTMO" in n else .01))
         now[n + " 10K"] = now[n]
     if clean:
         from scripts.cfdagree_20261225 import rules

@@ -403,12 +403,16 @@ def band(b, target, loss):
     return 0 if b <= -loss / 3 else 1 if b < -1e-9 else 2 if b < target / 2 - 1e-9 else 3
 
 
+class Back(float):
+    """CMCBOT: a fee paid back at the pass; not a payout, so not "the first money" """
+
+
 def stats(r):
     """profit/yr, fees before the first payout, day the first payout arrives, own cash, first 365 days, fees/yr, first payout, day of the first request"""
     ev, req, lo = r
     x = np.array([v for _, v in ev])
     d = np.array([(m - lo) // DAY for m, _ in ev])
-    k = np.flatnonzero(x > 0)
+    k = np.flatnonzero([v > 0 and not isinstance(v, Back) for _, v in ev])
     y = _P["YRS"]
     return (x.sum() / y * .985, -x[:k[0]].sum() if len(k) else np.inf, d[k[0]] if len(k) else np.inf, max(0., -np.cumsum(x).min()), x[d <= 365].sum(),
             -x[x < 0].sum() / y, x[k[0]] if len(k) else np.nan, (req[0] - lo) // DAY if req else np.inf)

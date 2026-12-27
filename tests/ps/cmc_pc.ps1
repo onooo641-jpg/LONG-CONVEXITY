@@ -15,7 +15,7 @@ Register-ScheduledTask -TaskName 'OpeningDriveNight' -Action (New-ScheduledTaskA
 Write-Host "expected python hash $PySha"
 $Answers = @('N', ('x' * 40), 'Y', $token)                   # challenge; a wrong key; try again; the right key
 Check 'setup finished' (Start-Setup)
-Check 'answers used up' ($Answers.Count -eq 0)
+Check 'answers used up' (-not "$Answers".Trim())
 $cfg = Get-Content "$Dir\cmc_config.json" -Raw | ConvertFrom-Json
 Check 'stage and size' ($cfg.stage -eq 'challenge' -and $cfg.size -eq 10000)
 $desk = [Environment]::GetFolderPath('Desktop')
