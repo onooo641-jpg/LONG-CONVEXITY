@@ -21,13 +21,13 @@ Open one at a time: most expire. Only FundingPips is needed for the plan.
 
 The 1% strike rule does not apply to Bi-Weekly rewards. FundingPips' own 1 Step Flex page: "Consistency Score and Striking System apply to On Demand only." Choose **Bi-Weekly 80%** when the funded account opens, never On Demand.
 
-## A. One check left
+## A. One check left (AIFO)
 
 In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100cash), choose **Specification**, take a screenshot.
 
 | # | Firm | How to get in | What I need | What it's worth |
 |---|---|---|---|---|
-| 1 | **AIFO** | Free trial (30 days): register, Dashboard, **+**, Free Trial | Specification screenshot | $10K account: $4,515 / $5,152 a year at $0, $3,312 / $3,896 at $5 a lot (contract size 1). Passes up to $5 |
+| 1 | **AIFO** | Free trial (30 days): register, Dashboard, **+**, Free Trial | Phone is enough, no PC: log in to the trial in the MT5 app, buy the smallest US100 trade, close it. Screenshot 1: that trade in History (shows the commission). Screenshot 2: the symbol's details (contract size) | $10K account: $4,515 / $5,152 a year at $0, $3,312 / $3,896 at $5 a lot (contract size 1). Passes up to $5 |
 
 **Audacity: answered (26 Dec).** Read from its own public test login: one TECH100 lot is $10 per point, so its $10 commission is 1 point. Its real spread at the bot's entry was 2.2 points on all 38 days since 3 November.
 
@@ -37,7 +37,9 @@ Optional: **Venus** (passes at every commission tested up to $10/lot; its real q
 
 **WSFunded: answered (25 Dec).** The Ultra plan's own rules page says 4 trading days. $0 on indices, 1:20, Malaysia not banned. Nothing to check.
 
-**CMC: commission answered (25 Dec).** $25 per $1 million traded, each way, on every symbol, from its own lesson on trading costs. Malaysia is not on the banned list shown by a review site (Iran, North Korea, Syria, Cuba, three Ukrainian regions, US), but CMC's own list isn't published. That only matters once the bot is rebuilt for its platform.
+**CMC: commission answered (25 Dec).** $25 per $1 million traded, each way, on every symbol, from its own lesson on trading costs. Malaysia is not on the banned list shown by a review site (Iran, North Korea, Syria, Cuba, three Ukrainian regions, US), but CMC's own list isn't published.
+
+**CMC and Malaysia, checked again (27 Dec): small risk, nothing to ask.** A second comparison site also lists it for Malaysia. And its refund policy covers you: the fee comes back in full before your first trade, and also if its identity check fails through no fault of yours. Left: the bot rebuild. Its terms allow your own bot through its API, also on a rented server, so this one could run without your PC.
 
 **Finotive: checked (25 Dec).** No open rule question. The risk is its own reviews, which can cut a payout to 10%; only a real payout would show how it treats this bot.
 

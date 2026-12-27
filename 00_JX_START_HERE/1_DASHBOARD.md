@@ -252,6 +252,12 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 
 **Found and fixed for WSFunded:** in the first minute our bot had an emergency stop five times wider than the real one, which WSFunded could read as 9% risk. It is off now in the six WSFunded files; the real stop still comes after 60 seconds. Profit is unchanged. Left over: about 1 funded trade in 60 to 80 still loses more than 2.5% in a wild first minute. FundingPips' files were never affected.
 
+### The two firms still waiting, checked (27 Dec)
+| Firm | Cleared | Still open |
+|---|---|---|
+| **CMC** | **Malaysia: small risk.** Two comparison sites don't ban it, and the fee is refunded before your first trade or if its identity check fails through no fault of yours. Bots allowed in writing, also on a rented server. Its payout policy is published now: first request after 48 hours, no maximum, fee back when you pass | The bot must be rebuilt for its platform. Firm open since October 2026, so little payout history |
+| **AIFO** | Malaysia and bots are allowed | **Commission not published anywhere.** $10K account: $4,515 / $5,152 a year at $0, $3,312 / $3,896 at $5 a lot; above $5 it no longer meets my bar. New warnings: based in the Comoros, and one review page says Trustpilot removed fake AIFO reviews and hid its score |
+
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
 
 ### FundingPips $10K: when and how much is the first payout (26 Dec)
