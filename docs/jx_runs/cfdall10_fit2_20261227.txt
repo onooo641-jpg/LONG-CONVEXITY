@@ -1,0 +1,20 @@
+Finotive 1-Phase 10K         fee x2 ($110)   8.79 dollars a day, rounds 42
+Finotive 1-Phase 10K         fee x1 ($110)  12.79 dollars a day, rounds 55
+Blueberry Prime 10K          fee x1 ($112)  11.62 dollars a day, rounds 72
+WSFunded Ultra 10K           fee x1 ($79)   8.42 dollars a day, rounds 85
+WSFunded Ultra 10K           fee x2 ($79)   6.89 dollars a day, rounds 88
+BrightFunded 10K             fee x1 ($96)   6.93 dollars a day, rounds 60
+Blueberry Prime 10K          fee x2 ($112)   8.79 dollars a day, rounds 107
+BrightFunded 10K             fee x2 ($96)   4.81 dollars a day, rounds 56
+FXIFY Pay Later 200K 10K     fee x1 ($5)   5.96 dollars a day, rounds 146
+AIFO 2-Step 10K              fee x1 ($79)  13.60 dollars a day, rounds 47
+FXIFY Pay Later 200K 10K     fee x2 ($5)   5.02 dollars a day, rounds 174
+FTMO Swing 10K               fee x2 ($98)   5.46 dollars a day, rounds 97
+FTMO Swing 10K               fee x1 ($98)   6.65 dollars a day, rounds 104
+AIFO 2-Step 10K              fee x1 ($102.7)  15.15 dollars a day, rounds 71
+CMC Direct 10K               fee x1 ($149)   9.60 dollars a day, rounds 49
+AIFO 2-Step 10K              fee x2 ($79)  10.71 dollars a day, rounds 46
+CMC Direct 10K               fee x2 ($149)   3.40 dollars a day, rounds 120
+AIFO 2-Step 10K              fee x2 ($102.7)  11.32 dollars a day, rounds 73
+Audacity Ability One 10K     fee x1 ($79)  12.01 dollars a day, rounds 61
+Audacity Ability One 10K     fee x2 ($79)   8.38 dollars a day, rounds 80

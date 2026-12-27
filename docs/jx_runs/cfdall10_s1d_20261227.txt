@@ -1,0 +1,50 @@
+
+Finotive 1-Phase 10K
+  plan       3,890 | day  46 mean  59.8 | cash  330 / 1237 mean  450 | year 1  3,347 | red  6.8%
+  x1 a       3,993 | day  46 mean  59.8 | cash  330 / 1239 mean  455 | year 1  3,340 | red  5.8% | +2.7% +0.0 days cash +1.3% ['mean cash', 'no gain']
+  x1 b       3,994 | day  46 mean  61.1 | cash  330 / 1210 mean  447 | year 1  3,287 | red  5.0% | +2.7% +1.3 days cash -0.6% ['no gain']
+  x1 c       4,028 | day  46 mean  60.4 | cash  330 / 1320 mean  480 | year 1  3,406 | red  5.2% | +3.5% +0.7 days cash +6.8% ['bad-case cash', 'mean cash', 'no gain']
+  x2 a       3,641 | day  46 mean  59.8 | cash  330 / 1210 mean  462 | year 1  3,060 | red  7.0% | -6.4% +0.0 days cash +2.7% ['mean cash', 'year 1', 'profit', 'no gain']
+  x2 b       3,618 | day  49 mean  60.7 | cash  330 / 1298 mean  474 | year 1  2,905 | red  8.0% | -7.0% +0.9 days cash +5.6% ['days', 'bad-case cash', 'mean cash', 'year 1', 'red', 'profit', 'no gain']
+  x2 c       3,646 | day  50 mean  65.4 | cash  330 / 1429 mean  501 | year 1  3,034 | red  6.5% | -6.3% +5.7 days cash +11.4% ['days', 'slow case', 'bad-case cash', 'mean cash', 'year 1', 'profit', 'no gain']
+  PICK none
+
+Blueberry Prime 10K
+  plan       3,655 | day  92 mean 108.0 | cash  448 / 1174 mean  487 | year 1  2,704 | red 11.0%
+  x1 a       3,726 | day  92 mean 108.0 | cash  448 / 1187 mean  510 | year 1  2,849 | red  7.5% | +1.9% +0.0 days cash +4.6% ['mean cash', 'no gain']
+  x1 b       3,729 | day  92 mean 109.4 | cash  448 / 1187 mean  506 | year 1  2,857 | red  8.5% | +2.0% +1.4 days cash +3.9% ['mean cash', 'no gain']
+  x1 c       3,819 | day  88 mean 106.5 | cash  448 / 1232 mean  484 | year 1  3,068 | red  6.5% | +4.5% -1.5 days cash -0.7% ['bad-case cash', 'no gain']
+  x2 a       3,542 | day  92 mean 108.0 | cash  384 / 1120 mean  477 | year 1  2,920 | red  9.8% | -3.1% +0.0 days cash -2.1% ['profit', 'no gain']
+  x2 b       3,521 | day  98 mean 117.8 | cash  336 / 1136 mean  470 | year 1  2,700 | red  9.5% | -3.7% +9.8 days cash -3.6% ['days', 'slow case', 'profit', 'no gain']
+  x2 c       3,620 | day 108 mean 126.4 | cash  336 / 1008 mean  441 | year 1  2,848 | red  8.0% | -1.0% +18.4 days cash -9.6% ['days', 'slow case', 'profit']
+  PICK none
+
+WSFunded Ultra 10K
+  plan       2,528 | day 101 mean 125.9 | cash  237 /  946 mean  351 | year 1  2,039 | red 15.2%
+  x1 a       2,523 | day 101 mean 125.9 | cash  237 /  869 mean  345 | year 1  2,033 | red 12.5% | -0.2% +0.0 days cash -1.7% ['profit', 'no gain']
+  x1 b       2,528 | day 101 mean 125.1 | cash  263 /  869 mean  345 | year 1  2,027 | red 12.2% | -0.0% -0.7 days cash -1.6% ['own cash', 'profit', 'no gain']
+  x1 c       2,541 | day 102 mean 125.5 | cash  316 /  846 mean  348 | year 1  1,984 | red 11.2% | +0.5% -0.4 days cash -0.8% ['own cash', 'year 1', 'no gain']
+  x2 a       2,535 | day 101 mean 125.9 | cash  237 /  948 mean  346 | year 1  1,929 | red 13.2% | +0.3% +0.0 days cash -1.4% ['year 1', 'no gain']
+  x2 b       2,529 | day 109 mean 133.5 | cash  237 /  869 mean  324 | year 1  2,013 | red 13.2% | +0.0% +7.6 days cash -7.5% ['days', 'slow case']
+  x2 c       2,517 | day 112 mean 134.9 | cash  237 /  869 mean  330 | year 1  1,924 | red 13.8% | -0.5% +9.0 days cash -6.0% ['days', 'slow case', 'year 1', 'profit']
+  PICK none
+
+BrightFunded 10K
+  plan       1,922 | day 106 mean 131.0 | cash  480 / 1824 mean  644 | year 1  1,171 | red 26.2%
+  x1 a       1,955 | day 106 mean 131.0 | cash  480 / 1903 mean  628 | year 1  1,276 | red 25.0% | +1.7% +0.0 days cash -2.5% ['bad-case cash', 'no gain']
+  x1 b       2,010 | day  99 mean 127.2 | cash  384 / 1361 mean  545 | year 1  1,414 | red 20.2% | +4.6% -3.8 days cash -15.4% ok
+  x1 c       2,017 | day  99 mean 131.1 | cash  384 / 1632 mean  566 | year 1  1,501 | red 20.5% | +5.0% +0.1 days cash -12.1% ['slow case']
+  x2 a       1,729 | day 106 mean 131.0 | cash  480 / 1736 mean  617 | year 1  1,035 | red 25.0% | -10.1% +0.0 days cash -4.3% ['year 1', 'profit', 'no gain']
+  x2 b       1,750 | day 116 mean 139.4 | cash  384 / 1672 mean  552 | year 1  1,140 | red 26.5% | -8.9% +8.4 days cash -14.4% ['days', 'slow case', 'year 1', 'profit']
+  x2 c       1,726 | day 121 mean 145.4 | cash  384 / 1710 mean  565 | year 1  1,027 | red 26.5% | -10.2% +14.4 days cash -12.3% ['days', 'slow case', 'year 1', 'profit']
+  PICK 1b
+
+FXIFY Pay Later 200K 10K
+  plan       1,621 | day 141 mean 171.6 | cash  106 /  377 mean  165 | year 1    943 | red 19.2%
+  x1 a       1,621 | day 141 mean 171.6 | cash  140 /  435 mean  180 | year 1  1,111 | red 18.0% | -0.0% +0.0 days cash +9.1% ['own cash', 'bad-case cash', 'mean cash', 'profit', 'no gain']
+  x1 b       1,623 | day 140 mean 170.8 | cash  138 /  435 mean  179 | year 1  1,113 | red 17.5% | +0.1% -0.8 days cash +8.4% ['own cash', 'bad-case cash', 'mean cash', 'no gain']
+  x1 c       1,741 | day 129 mean 158.3 | cash  173 /  608 mean  238 | year 1  1,433 | red 10.0% | +7.4% -13.3 days cash +44.2% ['own cash', 'bad-case cash', 'mean cash']
+  x2 a       1,637 | day 141 mean 171.6 | cash  113 /  420 mean  173 | year 1  1,060 | red 19.5% | +1.0% +0.0 days cash +4.7% ['own cash', 'bad-case cash', 'mean cash', 'no gain']
+  x2 b       1,639 | day 140 mean 170.8 | cash  113 /  420 mean  172 | year 1  1,063 | red 19.0% | +1.1% -0.8 days cash +4.3% ['own cash', 'bad-case cash', 'mean cash', 'no gain']
+  x2 c       1,750 | day 148 mean 170.0 | cash  173 /  608 mean  223 | year 1  1,295 | red 11.8% | +8.0% -1.6 days cash +34.9% ['days', 'own cash', 'bad-case cash', 'mean cash']
+  PICK none

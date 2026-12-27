@@ -27,3 +27,6 @@ Blueberry Flex, stage 2: **FAIL, final** (2024-26 payout 12 days later, year 1 -
 At Finotive, CMC and Audacity the simulator gave 35% to 80% less than the calculation; at the others 10% to 20%. Three real rules were missing from the calculation (the simulator always had them): (i) the $15 transfer cost on a payout under $500, which punishes the many small payouts it chose;
 (ii) Audacity's 50% rule: the state now carries the best day of the cycle in 1% steps instead of a count of profitable days; (iii) three profitable days in the challenge at Finotive and BrightFunded.
 Rerun for the nine accounts (not Blueberry Flex): same arms, same bars, fresh seeds (stage 1: 1603-1604, stage 2: 1615-1618). The self-check replay has the same three rules. This is the last run whatever comes out.
+
+## Correction 4 (Audacity only, before its rerun)
+Audacity idled again (-94%): a traced account had a best day of 11.97%, above the 9% cap of the best-day steps and with a balance above the 18% top of the grid, so the calculation saw a payable account while the 50% rule blocked it. A void run, not a verdict. Steps now go to 18% and the grid to 38% (the largest possible day and twice that). Same seeds and bars. BrightFunded x1 b passed stage 1 and goes to stage 2.

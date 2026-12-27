@@ -19,7 +19,7 @@ DAY, H, WD = N.DAY, .002, 1.4
 TG = (2, 3, 4, 5, 6, 8)
 OPT = [None]                                                                # (rules, mode)
 PKD = "/tmp/claude-0/s/310140017339/scratchpad/all10b_{}.pkl"
-COUNT = {"Blueberry Prime 10K": ("profit", 3), "FXIFY Pay Later 200K 10K": ("profit", 7), "Audacity Ability One 10K": ("best", 9), "WSFunded Ultra 10K": ("trade", 4)}
+COUNT = {"Blueberry Prime 10K": ("profit", 3), "FXIFY Pay Later 200K 10K": ("profit", 7), "Audacity Ability One 10K": ("best", 18), "WSFunded Ultra 10K": ("trade", 4)}
 
 
 def limits(F, a):
@@ -35,8 +35,8 @@ def acts(top):
     return [(0., 8)] + [(top * z, t) for z in (.25, .4, .55, .7, .85, 1.) for t in TG]
 
 
-def grid(lo):
-    return np.round(np.arange(lo, .18 + H / 2, H), 4)
+def grid(lo, top=.18):
+    return np.round(np.arange(lo, top + H / 2, H), 4)
 
 
 def nextc(kind, c, w):
@@ -46,7 +46,7 @@ def nextc(kind, c, w):
 
 def partof(kind, x, traded):
     if kind == "best":
-        return np.clip(np.ceil(x / .01 - 1e-9), 0, 9).astype(int)
+        return np.clip(np.ceil(x / .01 - 1e-9), 0, 18).astype(int)
     return np.where(traded, 1, 0) * np.ones(np.shape(x), int) if kind == "trade" else (x >= .005).astype(int) if kind == "profit" else np.zeros(np.shape(x), int)
 
 
@@ -59,9 +59,9 @@ def table(F, a, A, lo, daily, target, lev, kind=""):
     if F.skip:
         m &= ~p["skip"][:len(d)]
     ef = np.asarray(p["eff"])[:len(d)] >= .5
-    fr, G = p["FRAC"] + (a.com + F.com) / 29919.25, grid(lo)
+    fr, G = p["FRAC"] + (a.com + F.com) / 29919.25, grid(lo, .38 if kind == "best" else .18)
     n = len(G)
-    P, fl, tp = np.zeros(({"best": 10, "": 1}.get(kind, 2), 2, len(A), n, n), np.float32), np.zeros((2, len(A), n)), np.zeros((2, len(A), n))
+    P, fl, tp = np.zeros(({"best": 19, "": 1}.get(kind, 2), 2, len(A), n, n), np.float32), np.zeros((2, len(A), n)), np.zeros((2, len(A), n))
     for c in (0, 1):
         k = np.flatnonzero(m & (ef == bool(c)))
         Sx, PX, PT, MF, MA = (np.asarray(T[x])[k] for x in ("S", "px", "pts", "mfe", "mae"))
@@ -183,7 +183,7 @@ def rule(F, funded, ph, bal, clean, due, t0, npay, used, days, pd, best=0.):
     if F.cons:                                                              # the best day of the cycle, 1% steps rounded up
         c = int(partof("best", np.float64(best / F.size), True))
         if left == 0 and best > F.cons * bal and c * .01 <= F.cons * b:
-            c = min(c + 1, 9)
+            c = min(c + 1, 18)
     return look(lo, A, q[min(left, q.shape[0] - 1), c, clean], b)
 
 
