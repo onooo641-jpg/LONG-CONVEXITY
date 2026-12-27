@@ -278,7 +278,7 @@ Still one account at a time. **Year 1 is exactly your $10K plan.** From the seco
 | $3,177 | $50K ($353) |
 | $5,994 | $100K ($666) |
 
-If the money shrinks, go back down. Claude's money log tells you when it applies; nothing to do now.
+If the money shrinks, go back down. **Reminder set (27 Dec):** Claude tells you when one year is over and which size applies. It counts from the first fee you report, so tell Claude "paid $77" on the day you buy. Nothing to do now.
 
 Slow payouts, 2016-23 / 2024-26, averages over about 2.8 years:
 
