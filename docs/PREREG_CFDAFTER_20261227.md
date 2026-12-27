@@ -1,0 +1,18 @@
+# PREREG CFDAFTER (2026-12-27): the calculated best rule for everything AFTER the first payout, one FundingPips $10K
+
+**Why it is new.** CFDBEST (and CFDFUND, CFDFEWFEES, CFDTHREE) calculated the best size and target per balance only until the first request. After it the plan uses three fixed sizes, one pause and a clean filter,
+tuned by hand grids. Most of the profit is made there. The first payout day cannot change (rule active only after it), and own cash can change only through later failures.
+
+**How.** Average-reward dynamic programming on the 2016-23 trades (edge 57% + 1 point): dollars per calendar day, over the whole loop challenge -> opening wait -> funded, 14 days, request, 3 working days -> funded again, or
+failure -> reset fee -> challenge. State: closed balance (0.1% steps), clean or messy morning, working days to the request date. Action: size and target (2, 3, 4, 5, 6, 8 stops) or no trade. Solved apart for the $77 (2% daily)
+and the $111 (3% daily) version. The request stays automatic (from 1%).
+**Limits.** $77: up to 1.65% funded, 1.7% challenge, same leverage cap as today. $111: up to 2.4%, same caps. "Never add size after losses" is a standing rule: arms R110 and R140 allow at most 1.1% / 1.4% ($111 version 2.0% / 2.4%)
+below the start balance; arm U has no such limit and is **only the upper bound, never adopted**.
+**Arms:** {U, R110, R140} x active from {first payout, 4 fees ahead} x {both versions, only the $77 one} = 12.
+**Known at the decision:** closed balance, 09:30-09:36 move, request date, money received so far.
+
+**Stage 0 (kill):** calculated dollars a day of U against today's rule in the same calculation. If U gains < 5% the subject is closed: no rule of this kind can matter.
+**Stage 1** (engine, COSTLIM=1, 2016-23, slow, seeds 1501-1502): mean profit >= +5%, `worse()` empty. Pick the most profit among R arms.
+**Stage 2** (seeds 1511-1514, both periods, slow and quick, edges 66 / full / bad): `worse()` empty and profit >= +3% in all four edge-66 cells; not lower than -1% at full and bad. Repeat identically, conduct rules, then bot code and MT5 replay.
+**Self-check:** rule off = the plan to the cent. One look; no new grids after it. If it passes, the same calculation goes to the other $10K firms under its own pre-registration.
+Command: `COSTLIM=1 uv run python -u -m scripts.cfdafter_20261227 fit | s1 | s2 ARM` -> `docs/jx_runs/cfdafter_20261227.txt`
