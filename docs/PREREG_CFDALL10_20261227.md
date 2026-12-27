@@ -21,3 +21,9 @@ The first solutions gave replays 4% to 200% ABOVE the calculation. Cause: every 
 
 ## Correction 2 (after stage 1, Audacity only)
 Audacity lost 94%: after two profitable days the calculation took the payout as ready, but the firm's 50% rule still blocked it, and in that state the rule had no trade: idle for good (a fault, not a verdict). Now the simulator's real 50% rule tells the calculation whether days are still needed. Same seeds, same bars, Audacity only; the code path is used by no other account.
+
+## Results so far, and correction 3 (written before the rerun)
+Blueberry Flex, stage 2: **FAIL, final** (2024-26 payout 12 days later, year 1 -3%, full edge -10%; the average +29% profit, -28% cash came from 2016-23). The other nine had no pick at stage 1, so their 2024-26 data is untouched.
+At Finotive, CMC and Audacity the simulator gave 35% to 80% less than the calculation; at the others 10% to 20%. Three real rules were missing from the calculation (the simulator always had them): (i) the $15 transfer cost on a payout under $500, which punishes the many small payouts it chose;
+(ii) Audacity's 50% rule: the state now carries the best day of the cycle in 1% steps instead of a count of profitable days; (iii) three profitable days in the challenge at Finotive and BrightFunded.
+Rerun for the nine accounts (not Blueberry Flex): same arms, same bars, fresh seeds (stage 1: 1603-1604, stage 2: 1615-1618). The self-check replay has the same three rules. This is the last run whatever comes out.
