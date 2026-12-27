@@ -1,4 +1,4 @@
-"""Downloads for the PC: OpeningDriveBot.zip (START.bat and all it needs) and CheckPastPrices.zip (CHECK.bat). uv run python -m scripts.build_pc_zip"""
+"""Downloads for the PC: OpeningDriveBot.zip (START.bat and all it needs) CheckPastPrices.zip (CHECK.bat) and CmcBot.zip (CMC Funded). uv run python -m scripts.build_pc_zip"""
 import zipfile
 from pathlib import Path
 
@@ -9,6 +9,8 @@ FILES = [JX / "auto_pc" / n for n in ("START.bat", "setup.ps1", "night.ps1", "in
     + [JX / "presets" / f"fundingpips10k_{n}.set" for n in ("challenge_budget154", "funded", "funded_after_first_payout", "funded_once_300_ahead")]
 PAST_OUT = JX / "CheckPastPrices.zip"
 PAST = [JX / "auto_pc" / n for n in ("CHECK.bat", "check.ps1", "setup.ps1", "night.ps1")] + [ROOT / "mt5" / "PastCheck.mq5"]
+CMC_OUT = JX / "CmcBot.zip"
+CMC = [JX / "cmc_pc" / n for n in ("START.bat", "start_cmc.ps1", "run_cmc.ps1", "bot.py")] + [JX / "auto_pc" / "night.ps1", ROOT / "mt5" / "early_close_2026_27.csv"]
 
 
 def content(p):
@@ -17,7 +19,7 @@ def content(p):
 
 
 if __name__ == "__main__":
-    for out, files in ((OUT, FILES), (PAST_OUT, PAST)):
+    for out, files in ((OUT, FILES), (PAST_OUT, PAST), (CMC_OUT, CMC)):
         with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
             for p in files:
                 z.writestr(zipfile.ZipInfo(f"{out.stem}/{p.name}", (2026, 12, 26, 0, 0, 0)), content(p), zipfile.ZIP_DEFLATED)

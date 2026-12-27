@@ -1,0 +1,21 @@
+name: cmc_pc
+on:
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: ['00_JX_START_HERE/CmcBot.zip', 'tests/cmc_*.py', 'tests/ps/cmc_pc.ps1', '.github/workflows/cmc_pc.yml']
+permissions:
+  contents: read
+jobs:
+  cmc:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            00_JX_START_HERE
+            tests
+      - shell: powershell
+        run: |
+          Expand-Archive "00_JX_START_HERE\CmcBot.zip" "$env:RUNNER_TEMP\my kit"
+          ./tests/ps/cmc_pc.ps1 "$env:RUNNER_TEMP\my kit\CmcBot" "$pwd\tests"

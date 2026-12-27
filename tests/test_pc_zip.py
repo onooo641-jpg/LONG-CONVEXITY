@@ -3,10 +3,10 @@ import zipfile
 
 import pytest
 
-from scripts.build_pc_zip import FILES, OUT, PAST, PAST_OUT, content
+from scripts.build_pc_zip import CMC, CMC_OUT, FILES, OUT, PAST, PAST_OUT, content
 
 
-@pytest.mark.parametrize("out,files", [(OUT, FILES), (PAST_OUT, PAST)])
+@pytest.mark.parametrize("out,files", [(OUT, FILES), (PAST_OUT, PAST), (CMC_OUT, CMC)])
 def test_zip_is_current(out, files):
     with zipfile.ZipFile(out) as z:
         assert {n.split("/")[1] for n in z.namelist()} == {p.name for p in files}

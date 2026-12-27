@@ -130,8 +130,13 @@ public static double IdleMinutes() { LII l = new LII(); l.cbSize = (uint)Marshal
 }
 function Set-Awake([bool]$On) { if ($On) { [void][W.N]::SetThreadExecutionState([uint32]2147483649) } else { [void][W.N]::SetThreadExecutionState([uint32]2147483648) } }
 
+# the FundingPips bot (night.ps1) and the CMC bot (run_cmc.ps1) can share a PC: the last one to finish lets it sleep
+function Test-OtherBot {
+    try { @(Get-CimInstance Win32_Process | Where-Object { $_.ProcessId -ne $PID -and "$($_.CommandLine)" -match '-File "?[^"]*(run_cmc|night)\.ps1|bot\.py"? (run|guard)' }).Count -gt 0 } catch { $false }
+}
 function Enter-Sleep([double]$NeedIdle = 10) {
     Set-Awake $false
+    if (Test-OtherBot) { Say 'the other bot is still working: not going to sleep'; return }
     if ([W.N]::IdleMinutes() -lt $NeedIdle) { Say 'someone is using the PC: not putting it to sleep'; return }
     Say 'going to sleep'
     Add-Type -AssemblyName System.Windows.Forms

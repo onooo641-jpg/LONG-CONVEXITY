@@ -1,0 +1,367 @@
+"""CMCBOT test B: the CMC bot when things go wrong (docs/PREREG_CMCBOT_20261227.md)."""
+import json
+import random
+import sys
+from pathlib import Path
+
+try:
+    import pytest
+except ImportError:                                    # cmc_http.py uses the prices only
+    class pytest:  # noqa: N801
+        class mark:
+            parametrize = staticmethod(lambda *a, **k: lambda f: f)
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT / "00_JX_START_HERE" / "cmc_pc"), str(ROOT / "tests")]
+sys.dont_write_bytecode = True
+import bot as B  # noqa: E402
+import cmc_fake as FK  # noqa: E402
+
+DAY = "2026-12-14"                                     # a Monday
+P = 25_000.0
+
+
+def days_before(n=30):
+    from datetime import datetime, timedelta
+    d, out = datetime.strptime(DAY, "%Y-%m-%d"), []
+    while len(out) < n:
+        d -= timedelta(days=1)
+        if d.weekday() < 5:
+            out.append(d.strftime("%Y-%m-%d"))
+    return out[::-1]
+
+
+def make(path="up", clean=True):
+    """20 quiet days with a 400-point range (stop = 50), then DAY: +60 points in the first six minutes, then path"""
+    bars = []
+    for k in days_before():
+        for m in range(560, 960):
+            hi, lo = (P + 200, P - 200) if m == 700 else (P + 5, P - 5)
+            bars.append((B.at(k, m), P, hi, lo, P))
+    for m in range(560, 1000):
+        if m < 570:
+            o = c = P
+        elif m <= 575:
+            o, c = P + 10 * (m - 570), P + 10 * (m - 569)
+        else:
+            o = bars[-1][4]
+            c = {"up": o + 4, "down": o - 3, "flat": P + 60 + (m % 2)}[path]
+        w = 120 if m == 572 and not clean else 1
+        bars.append((B.at(DAY, m), o, max(o, c) + 1, min(o, c) - w, c))
+    return bars
+
+
+UP, DOWN, FLAT_, MESSY = make(), make("down"), make("flat"), make("up", False)
+
+
+def start(tmp, bars=FLAT_, m=552, stage="challenge", size=10_000, fake=None, **kw):
+    clock = FK.SimClock(B.at(DAY, m))
+    f = fake or FK.Fake(clock, bars, balance=kw.pop("balance", float(size)), **kw)
+    f.clock = clock
+    f.seen = clock.t
+    (tmp / "cmc_config.json").write_text(json.dumps(dict(stage=stage, size=size, quiet=True)))
+    return f, B.Bot(str(tmp), send=f, clock=clock, early={}, journals=[])
+
+
+def closed_by(f):
+    return B.minute(f.done[-1]["closeTime"] / 1000)
+
+
+def test_normal_day(tmp_path):
+    f, b = start(tmp_path)
+    assert "trade closed" in b.tonight()
+    (t, o, x), = f.log
+    assert B.minute(t) == 576 and t % 60 < 10 and o["side"] == "BUY" and o["volume"] == 4.0        # 2% of 10,000 / 50 points
+    assert o["slPrice"] == P + 60 - 50 and o["tpPrice"] < P + 60 + 400                               # the target is cut to the pass
+    assert not f.open and closed_by(f) == 956 and f.over == 0
+    assert b.run(any_hour=True) == "tonight is already decided" and len(f.log) == 1
+
+
+def test_stop_target_and_messy(tmp_path):
+    f, b = start(tmp_path, DOWN)
+    b.tonight()
+    assert f.done[-1]["closeReason"] == "STOP_LOSS" and -215 < f.balance - 10_000 < -200
+    for stage, bars, risk in (("funded", MESSY, .75), ("paid", MESSY, 0), ("paid", UP, 1.25), ("challenge", MESSY, 0)):
+        d = tmp_path / (stage + str(risk))
+        d.mkdir()
+        f, b = start(d, bars, stage=stage)
+        b.tonight()
+        assert [round(o["volume"] * 50 / 100, 2) for _, o, _ in f.log] == ([risk] if risk else [])
+        if risk == 1.25:
+            assert f.done[-1]["closeReason"] == "TAKE_PROFIT"
+
+
+def test_risk_table():
+    r = lambda p, c, s=10_000, st="challenge": B.risk_pct(s, st, p, c)  # noqa: E731
+    assert [r(p, .5) for p in (-.03, -.01, 0, .06)] == [2] * 4
+    assert [r(p, .49) for p in (-.03, -.01, 0, .049, .05)] == [0, 0, 0, 0, 1.5]
+    assert r(-.03, .1, 100_000) == r(.06, .9, 100_000) == 1.3
+    from scripts import firms_rules_20261225 as R
+    src = Path(R.__file__).read_text()
+    assert "CMC" in src
+
+
+@pytest.mark.parametrize("fault", ["lost", 500, 503, 429, "down"])
+def test_order_answer_fails_once_or_often(tmp_path, fault):
+    for times in (1, 3, 99):
+        d = tmp_path / f"n{times}"
+        d.mkdir()
+        f, b = start(d)
+        n = [0]
+
+        def hit(method, path, fk):
+            if method == "POST" and path.endswith("/positions") and n[0] < times:
+                n[0] += 1
+                return fault
+        f.fault = hit
+        b.tonight()
+        assert len(f.log) <= 1 and not f.open
+        if times <= 3 or fault == "lost":
+            assert len(f.log) == 1 and f.done[-1]["slPrice"] is not None
+
+
+def test_restart_at_any_minute(tmp_path):
+    class Off(Exception):
+        pass
+    for cut in (553, 575, 576.02, 576.05, 576.1, 577, 600, 700, 955, 957):
+        for back in (.2, 5, 400):
+            d = tmp_path / f"{cut}_{back}"
+            d.mkdir()
+            f, b = start(d)
+
+            def off(method, path, fk, end=B.at(DAY, 0) + cut * 60):
+                if fk.clock.now() >= end:
+                    raise Off
+            f.fault = off
+            try:
+                b.tonight()
+            except Off:
+                pass
+            f.fault = None
+            again = B.Bot(str(d), send=f, clock=FK.SimClock(f.clock.t + back * 60), early={}, journals=[])
+            f.clock = again.clock
+            again.run(any_hour=True)
+            assert len(f.log) <= 1 and not f.open, (cut, back)
+            if cut < 957 and back < 5 and cut != 576.02 and cut != 576.05:
+                assert len(f.log) == 1, (cut, back)
+
+
+def test_stop_missing_is_repaired(tmp_path):
+    f, b = start(tmp_path)
+    f.drop_stop = True
+    seen = []
+
+    def look(method, path, fk):
+        if method == "PATCH":
+            seen.append(fk.clock.now() - fk.log[0][0])
+    f.fault = look
+    b.tonight()
+    assert len(seen) == 1 and seen[0] < 5 and f.done[-1]["slPrice"] == P + 10
+
+
+def test_stop_refused_closes(tmp_path):
+    f, b = start(tmp_path)
+    f.drop_stop = True
+    f.fault = lambda m, p, fk: 400 if m == "PATCH" else None
+    b.tonight()
+    assert len(f.done) == 1 and f.done[0]["closeTime"] / 1000 - f.log[0][0] < 10
+
+
+def test_wrong_contract_size_closes_and_halts(tmp_path):
+    f, b = start(tmp_path, UP, true_point=3.0)
+    b.tonight()
+    assert f.done[0]["closeTime"] / 1000 - f.log[0][0] < 125 and "3.00 times" in b.state["halt"]
+
+
+def test_prices_and_market(tmp_path):
+    for name, kw, m, words in (("spread", dict(spread=7.0), 552, "spread"), ("late", {}, 581, "not the right hour"), ("late2", {}, 578.2, "trade closed"),
+                               ("lot", dict(vmin=50.0, step=1.0), 552, "smallest lot")):
+        d = tmp_path / name
+        d.mkdir()
+        f, b = start(d, **kw)
+        f.clock.t = B.at(DAY, 0) + m * 60
+        assert words in b.tonight(), name
+        assert len(f.log) == (name == "late2")
+    holiday = [x for x in FLAT_ if B.ny(x[0]).strftime("%Y-%m-%d") != DAY]
+    d = tmp_path / "holiday"
+    d.mkdir()
+    f, b = start(d, holiday)
+    assert "no 09:30 candle" in b.tonight() and not f.log
+
+
+def test_close_refused_and_offline(tmp_path):
+    n = [0]
+    f, b = start(tmp_path)
+
+    def no(method, path, fk):
+        if path.endswith("/close") and n[0] < 5:
+            n[0] += 1
+            return 409
+    f.fault = no
+    b.tonight()
+    assert not f.open and closed_by(f) == 956
+    d = tmp_path / "off"
+    d.mkdir()
+    f, b = start(d)
+    f.fault = lambda m, p, fk: "down" if 560 <= B.minute(fk.clock.now()) < 570 or 600 <= B.minute(fk.clock.now()) < 800 else None
+    b.tonight()
+    assert len(f.log) == 1 and not f.open and closed_by(f) == 956
+
+
+def test_offline_at_start_and_bad_key(tmp_path):
+    f, b = start(tmp_path)
+    f.fault = lambda m, p, fk: "down" if B.minute(fk.clock.now()) < 577 else None
+    b.tonight()
+    assert len(f.log) == 1 and B.minute(f.log[0][0]) <= 579
+    d = tmp_path / "key"
+    d.mkdir()
+    f, b = start(d)
+    f.fault = lambda m, p, fk: 401
+    with pytest.raises(B.ApiError):
+        b.tonight()
+
+
+def test_forming_and_late_candles(tmp_path):
+    for delay in (0, 2.0, 10.0):
+        d = tmp_path / str(delay)
+        d.mkdir()
+        f, b = start(d)
+        f.candle_delay = delay
+        b.tonight()
+        assert f.log[0][1]["slPrice"] == P + 10 and f.log[0][1]["volume"] == 4.0
+
+
+def test_comment_removed_by_platform(tmp_path):
+    f, b = start(tmp_path)
+    f.strip_comment = True
+    assert "trade closed" in b.tonight() and not f.open and closed_by(f) == 956
+
+
+def test_left_open_overnight_is_closed_first(tmp_path):
+    f, b = start(tmp_path)
+    b.run()
+    p = dict(f.done[0], id="old", openTime=int(B.at(days_before()[-1], 576) * 1000))
+    d = tmp_path / "x"
+    d.mkdir()
+    f, b = start(d)
+    f.open.append({k: p[k] for k in ("id", "symbol", "side", "volume", "openTime", "openPrice", "slPrice", "tpPrice", "comment")} | dict(slPrice=1.0, tpPrice=99_999.0))
+    b.tonight()
+    assert not f.open and len(f.log) == 1 and len(f.done) == 2
+
+
+def test_pass_days_and_payout_stage(tmp_path):
+    f, b = start(tmp_path, balance=11_030.0)
+    b.tonight()
+    assert f.log[0][1]["volume"] == .01                                                              # target reached, days missing: smallest size
+    f.done += [dict(f.done[0], id=str(i), openTime=f.done[0]["openTime"] - i * 86_400_000, closeTime=f.done[0]["closeTime"] - i * 86_400_000) for i in (1, 2, 3)][:3]
+    f.created -= 10 * 86400
+    b.state = {}
+    f.clock.t = B.at(DAY, 552)
+    assert "PASSED" in b.run() and len(f.log) == 1
+    d = tmp_path / "paid"
+    d.mkdir()
+    f, b = start(d, UP, stage="funded")
+    f.book.append(dict(id="w", type="WITHDRAWAL", amount=-400, timestamp=int(f.clock.t * 1000) - 5, comment=""))
+    b.tonight()
+    assert f.log[0][1]["volume"] == 2.5 and json.loads((d / "cmc_config.json").read_text())["stage"] == "paid"
+
+
+def test_paused_other_bot_and_symbols(tmp_path):
+    f, b = start(tmp_path)
+    f.right = "CLOSE_ONLY"
+    with pytest.raises(B.Stop):
+        b.tonight()
+    d = tmp_path / "j"
+    d.mkdir()
+    f, b = start(d)
+    j = d / "opening_drive_journal.csv"
+    k = DAY.replace("-", ".")
+    j.write_text(f"x,{k} 09:36:00,FundingPips,signal,a,b,c,-1,z\nx,{k} 09:36:01,FundingPips,entry,ok,1,2,3,4\n")
+    b.journals = [str(j)]
+    assert "opposite" in b.tonight() and not f.log
+    d = tmp_path / "s"
+    d.mkdir()
+    f, b = start(d)
+    f.extra = [dict(symbol="NDAQ100.fut", alias="US NDAQ 100 Mar", terminationType="EXPIRATION")]
+    assert b.symbol()["name"] == "NDAQ100.cmc"
+    f.extra = [dict(symbol="NDAQ100.x")]
+    with pytest.raises(B.Stop):
+        b.symbol()
+
+
+def test_big_account_splits_orders_and_leverage(tmp_path):
+    f, b = start(tmp_path, size=100_000, vmax=10.0)
+    b.tonight()
+    assert [o["volume"] for _, o, _ in f.log] == [10.0, 10.0, 6.0] and not f.open and len(f.done) == 3   # 1.3% of 100,000 / 50
+    d = tmp_path / "lev"
+    d.mkdir()
+    f, b = start(d, lev=10)
+    b.tonight()
+    assert 1.8 < f.log[0][1]["volume"] <= .48 * 10 * 10_000 / 25_061
+
+
+def test_five_minute_history_and_too_little(tmp_path):
+    f, b = start(tmp_path)
+    f.m1_from = B.at(days_before()[-5], 0)
+    b.tonight()
+    assert f.log[0][1]["volume"] == 4.0
+    d = tmp_path / "few"
+    d.mkdir()
+    f, b = start(d, [x for x in FLAT_ if x[0] > B.at(days_before()[-15], 0)])
+    with pytest.raises(B.Stop):
+        b.tonight()
+
+
+def test_random_faults(tmp_path):
+    rnd = random.Random(7)
+    for i in range(60):
+        d = tmp_path / str(i)
+        d.mkdir()
+        f, b = start(d, rnd.choice((UP, DOWN, FLAT_)))
+        rate = rnd.choice((.05, .2, .4))
+        f.fault = lambda m, p, fk: rnd.choice(("lost", "down", 500, 503, 429)) if rnd.random() < rate and B.minute(fk.clock.now()) < 1000 else None  # noqa: B023
+        try:
+            b.tonight()
+        except B.ApiError:
+            f.fault = None
+            f.clock.t += 60
+            B.Bot(str(d), send=f, clock=f.clock, early={}, journals=[]).run(any_hour=True)
+        assert len(f.log) <= 1 and not f.open and f.over == 0, i
+        assert all(p["slPrice"] is not None for p in f.done)
+        assert not f.done or closed_by(f) <= 960
+
+
+def test_guard_takes_over(tmp_path):
+    f, b = start(tmp_path, m=700)
+    assert b.needed()                                                                                # nothing decided today: looks once
+    assert b.run() == "not the right hour"
+    f, b = start(tmp_path)
+
+    def off(m, p, fk):
+        if fk.clock.now() > B.at(DAY, 600):
+            raise KeyError("PC switched off")
+    f.fault = off
+    with pytest.raises(KeyError):
+        b.tonight()
+    f.fault = None
+    g = B.Bot(str(tmp_path), send=f, clock=f.clock, early={}, journals=[])
+    assert g.needed() and "trade closed" in g.tonight() and len(f.log) == 1 and closed_by(f) == 956 and not g.needed()
+
+
+def test_new_york_time():
+    from zoneinfo import ZoneInfo
+    from datetime import datetime
+    for t in range(1_704_067_200, 1_893_456_000, 7 * 3600 + 1800):
+        x = datetime.fromtimestamp(t, ZoneInfo("America/New_York"))
+        assert B.ny(t) == x.replace(tzinfo=None)
+        if x.hour > 3:
+            assert B.at(x.strftime("%Y-%m-%d"), x.hour * 60 + x.minute) == t // 60 * 60
+
+
+def test_key_never_written(tmp_path, monkeypatch, capsys):
+    (tmp_path / "cmc_key.txt").write_text("SECRET-TOKEN")
+    b = B.Bot(str(tmp_path), clock=FK.SimClock(B.at(DAY, 552)), early={}, journals=[])
+    assert b.api.send.base == "https://trader-api.match-trader.com"
+    b.log("x")
+    b.keep(a=1)
+    assert "SECRET" not in capsys.readouterr().out + "".join(p.read_text() for p in tmp_path.iterdir() if p.name != "cmc_key.txt" and p.is_file())
