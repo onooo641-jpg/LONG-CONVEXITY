@@ -24,7 +24,7 @@ void OnStart()
          int n = ArraySize(r); ArrayResize(r, n + 1, 20000); ZeroMemory(r[n]);
          r[n].time = s + m * 60; r[n].open = 25000; r[n].close = m == 575 ? 25010 : 25000; r[n].high = 25012; r[n].low = m < 570 || m > 574 ? 24999 : 24985; r[n].tick_volume = 5;
          if(m < 570) r[n].high = 25001;
-         if(m == 720) { r[n].high = 25200; r[n].low = 24800; }
+         if(m == 570) { r[n].high = 25200; r[n].low = 24800; }        // before the first tick: MT5 rebuilds later bars from the ticks
         }
       Add(k, s + 576 * 60, 25009, 25019); Add(k, s + 576 * 60 + 1, 25010, 25012); Add(k, s + 576 * 60 + 30, 25010, 25015);
       if(kind == 0) Add(k, s + 600 * 60, 24957, 24959);
@@ -49,7 +49,7 @@ try {
     Check 'refuses during the trade' ($msg -like 'The bot needs MT5*') 'True'
     Check 'bot untouched' (Test-Bot $t) 'True'
     function Get-Ny { [DateTime]'2026-12-27 08:00' }
-    Invoke-Check 8
+    $sw = [Diagnostics.Stopwatch]::StartNew(); Invoke-Check 8; Write-Host "took $([int]$sw.Elapsed.TotalSeconds) seconds"
     $f = Join-Path ([Environment]::GetFolderPath('Desktop')) 'PAST_PRICES.txt'
     Get-Content $f | ForEach-Object { Write-Host "   $_" }
     $rows = @(Get-Content $f | Where-Object { $_ -match '^\d{4}\.' -and $_.Split(',').Count -ge 15 } | ForEach-Object { , $_.Split(',') })

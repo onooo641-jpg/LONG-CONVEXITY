@@ -17,7 +17,7 @@ def read(path):
         if c not in ("day", "exit", "exit_ny"):
             f[c] = pd.to_numeric(f[c])
     f["day"] = f.day.str.replace(".", "-")
-    return text[0], f, text[-1] == "end=1"
+    return text[0], f.sort_values("day").reset_index(drop=True), text[-1] == "end=1"
 
 
 def ours(days):
@@ -51,6 +51,7 @@ if __name__ == "__main__":
     c, same, jump, m = judge(f, o)
     print(head, "| complete" if whole else "| NOT complete")
     print(f"days {len(f)} ({f.day.min()} to {f.day.max()}) spread at entry median {f.spread.median():.2f} 90% {f.spread.quantile(.9):.2f} worst {f.spread.max():.2f}")
+    print(f"days with a stretch of 20 minutes without ticks before the exit: {(f["empty"] > 0).sum()}")
     print(f"jump beyond the stop: mean {jump:.2f} worst {f.jump.max():.2f} points ({(f.exit == 'stop').sum()} stops)")
     mine = np.array([o[d][1] for d in m.day])
     print(f"shared days {len(m)}, same direction {same:.0%}; R sum there: FundingPips prices after spread {m.R.sum():+.1f}, ours before costs {mine.sum():+.1f}; same exit within 0.5R on {np.mean(abs(m.R - mine) < .5):.0%}")

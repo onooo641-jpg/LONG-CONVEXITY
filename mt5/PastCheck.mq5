@@ -56,15 +56,15 @@ int FindShift(const MqlRates &b[])
    return best;
   }
 
-int Ticks(MqlTick &t[], datetime a, datetime b)
+int Ticks(MqlTick &t[], datetime a, datetime b, int tries)
   {
    int n = 0;
-   for(int k = 0; k < 6; k++)
+   for(int k = 0; k < tries; k++)
      {
       ResetLastError();
       n = CopyTicksRange(_Symbol, t, COPY_TICKS_ALL, (ulong)a * 1000, (ulong)b * 1000 - 1);
       if(n > 0 && GetLastError() == 0) return n;
-      Sleep(1000);
+      Sleep(k == 0 ? 200 : 1000);
      }
    return MathMax(n, 0);
   }
@@ -76,11 +76,12 @@ string One(int d, double med)                                  // the replay of 
    double S = InpF * med, px = 0, sl = 0, tp = 0, spr = 0, out = 0, lastB = 0, lastA = 0; string kind = "none";
    datetime tIn = 0, tOut = 0;
    int flat = (dayName[d] == "2026.11.27" || dayName[d] == "2026.12.24") ? 775 : 955;
-   double sprMax = 0;
+   double sprMax = 0; int empty = 0;
    for(int m = 576; m < flat && kind == "none"; m += 20)
      {
       MqlTick t[];
-      int n = Ticks(t, day + m * 60, day + MathMin(m + 20, flat) * 60);
+      int n = Ticks(t, day + m * 60, day + MathMin(m + 20, flat) * 60, m == 576 ? 6 : 2);   // the first piece makes MT5 download the day
+      if(n == 0) empty++;
       for(int i = 0; i < n; i++)
         {
          if(t[i].bid <= 0 || t[i].ask <= 0) continue;
@@ -106,7 +107,7 @@ string One(int d, double med)                                  // the replay of 
    if(kind == "none") { kind = "close"; out = dir > 0 ? lastB : lastA; }
    double jump = kind == "stop" ? (sl - out) * dir : 0;
    return "," + DoubleToString(spr, 2) + "," + DoubleToString(sprMax, 2) + "," + IntegerToString(dir) + "," + DoubleToString(S, 2) + "," + DoubleToString(px, 2)
-          + "," + kind + "," + (tOut > 0 ? TimeToString(tOut - shiftH * 3600, TIME_SECONDS) : "") + "," + DoubleToString(jump, 2) + "," + DoubleToString((out - px) * dir / S, 3);
+          + "," + kind + "," + (tOut > 0 ? TimeToString(tOut - shiftH * 3600, TIME_SECONDS) : "") + "," + DoubleToString(jump, 2) + "," + DoubleToString((out - px) * dir / S, 3) + "," + IntegerToString(empty);
   }
 
 void OnTimer()
@@ -136,8 +137,8 @@ void OnTimer()
       dHi[k - 1] = MathMax(dHi[k - 1], b[i].high); dLo[k - 1] = MathMin(dLo[k - 1], b[i].low); dBars[k - 1]++;
       if(m == 575) dSig[k - 1] = b[i].close;
      }
-   FileWrite(fh, "day,open0930,close0935,high,low,bars,spread,spread_first_minute,dir,stop_pts,entry,exit,exit_ny,jump,R");
-   for(int d = 0; d < k; d++)
+   FileWrite(fh, "day,open0930,close0935,high,low,bars,spread,spread_first_minute,dir,stop_pts,entry,exit,exit_ny,jump,R,empty");
+   for(int d = k - 1; d >= 0; d--)                                // newest first
      {
       string s = "";
       if(dOpen[d] == 0 || dSig[d] == 0) s = ",no 09:30 bars";

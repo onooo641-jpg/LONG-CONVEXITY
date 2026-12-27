@@ -9,7 +9,7 @@ function Get-Result([string]$Path) {
     return @{ Days = $s.Count; Mid = $s[[int][Math]::Floor(($s.Count - 1) / 2)]; Wide = @($s | Where-Object { $_ -gt 6 }).Count }
 }
 
-function Invoke-Check([int]$Minutes = 25) {
+function Invoke-Check([int]$Minutes = 40) {
     $ny = Get-Ny; $m = $ny.Hour * 60 + $ny.Minute
     if ($ny.DayOfWeek -notin 'Saturday', 'Sunday' -and $m -ge 500 -and $m -le 980) { throw 'The bot needs MT5 right now. Double-click CHECK again tomorrow morning.' }
     $t = @(Get-Terminals | Where-Object { Test-Path (Join-Path $_.Data 'openingdrive_start.ini') }) | Select-Object -First 1
@@ -19,7 +19,7 @@ function Invoke-Check([int]$Minutes = 25) {
     if ($h['Expert'] -ne 'OpeningDriveScaled') { throw 'The bot is not set up yet. Double-click START first.' }
     $out = Join-Path $t.Data 'MQL5\Files\past_prices.txt'
     if (Test-Path $out) { Remove-Item $out }
-    Write-Host 'Reading past prices. This can take 5 to 20 minutes. MT5 closes and opens by itself. Do not touch it.'
+    Write-Host 'Reading past prices. This can take 5 to 30 minutes. MT5 closes and opens by itself. Do not touch it.'
     Close-Terminal $t
     $mq = Join-Path $t.Data 'MQL5\Experts\PastCheck.mq5'; $ex = Join-Path $t.Data 'MQL5\Experts\PastCheck.ex5'
     try {
