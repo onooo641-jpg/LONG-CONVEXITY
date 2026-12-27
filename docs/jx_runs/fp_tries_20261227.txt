@@ -1,0 +1,14 @@
+FundingPips, 1 try                 $  60 16-23 | payout 39.6% day  39, $ 440 | year 1 average $ 1,863, typical $   -60, below zero  61%
+FundingPips, 1 try                 $  60 24-26 | payout 46.2% day  42, $ 415 | year 1 average $ 2,222, typical $   -60, below zero  54%
+FundingPips, 2 tries, reset        $ 128 16-23 | payout 63.2% day  45, $ 444 | year 1 average $ 2,808, typical $ 2,400, below zero  38%
+FundingPips, 2 tries, reset        $ 128 24-26 | payout 74.1% day  50, $ 417 | year 1 average $ 3,500, typical $ 3,826, below zero  26%
+FundingPips, 2 tries, new account  $ 137 16-23 | payout 63.2% day  45, $ 444 | year 1 average $ 2,803, typical $ 2,398, below zero  38%
+FundingPips, 2 tries, new account  $ 137 24-26 | payout 74.1% day  50, $ 417 | year 1 average $ 3,495, typical $ 3,822, below zero  26%
+FundingPips, 2 tries, no discount  $ 145 16-23 | payout 63.2% day  45, $ 444 | year 1 average $ 2,791, typical $ 2,383, below zero  38%
+FundingPips, 2 tries, no discount  $ 145 24-26 | payout 74.1% day  50, $ 417 | year 1 average $ 3,484, typical $ 3,810, below zero  26%
+WSFunded, 1 tries                  $  40 16-23 | payout 27.5% day  50, $ 466 | year 1 average $   806, typical $   -40, below zero  73%
+WSFunded, 1 tries                  $  40 24-26 | payout 31.4% day  57, $ 400 | year 1 average $   951, typical $   -40, below zero  69%
+WSFunded, 2 tries                  $  79 16-23 | payout 46.1% day  57, $ 438 | year 1 average $ 1,327, typical $   -79, below zero  56%
+WSFunded, 2 tries                  $  79 24-26 | payout 54.0% day  63, $ 418 | year 1 average $ 1,598, typical $   793, below zero  47%
+WSFunded, 3 tries                  $ 118 16-23 | payout 58.5% day  64, $ 438 | year 1 average $ 1,646, typical $   783, below zero  44%
+WSFunded, 3 tries                  $ 118 24-26 | payout 68.0% day  71, $ 406 | year 1 average $ 1,947, typical $ 1,631, below zero  33%

@@ -3,3 +3,6 @@
 Shown: money needed, payout chance, typical day and amount, year-1 average and typical, chance of ending year 1 below zero. The first payout at FundingPips stays at 80% here.
 **Better only if** less money needed AND payout chance and year-1 average not lower than FundingPips with two tries.
 Command: `COSTLIM=1 uv run python -u -m scripts.fp_tries_20261227`
+
+## Result (repeated identically)
+FundingPips two tries $128 (discount + reset): 63.2% / 74.1%, year-1 average $2,808 / $3,500. Every cheaper plan gives a lower chance and a lower average: one try $60 39.6% / 46.2%; WSFunded at half price 2 tries $79 46.1% / 54.0%, 3 tries $118 58.5% / 68.0%. None is 'better only if'.

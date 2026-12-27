@@ -9,6 +9,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 **FundingPips' Christmas gifts:** all six checked. 22% off and 90% on the first payout help your own plan ($17 cheaper, about $40-50 more). LABS 003 pays sooner but only 42% of the time instead of 68%, so it failed.
 
+**Less money needed: $128 instead of $145** for the same two tries (discount on the first, reset within 7 days for the second). WSFunded at half price was cheaper but gave a lower chance and about 45% less profit.
+
 **The bot looks after itself (v1.38).** Payouts, resets and new accounts are noticed every evening and the settings change without you. It also tells you what to do next, on the desktop and on your phone if you switch that on.
 
 **Checked: 2013-15.** The present plan made about $2,950 a year on Nasdaq prices of 2013-15, against $5,050 / $5,740 later. My old note "almost nothing" was out of date and is corrected.

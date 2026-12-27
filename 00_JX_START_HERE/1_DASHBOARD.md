@@ -510,6 +510,19 @@ FundingPips' six gifts, tested against your plan with your budget of two tries.
 
 Before you pay: the page must still say **1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%**, and the lower price must show.
 
+## Lowest money needed (27 Dec)
+**$128, down from $145:** $60 for the first try with `XMAS22` or the 90% gift, and $68 only if it fails and you **reset within 7 days**. Same profit, same days.
+
+| Plan | Money needed | Chance of a payout | Typical day | Average after year 1 |
+|---|---|---|---|---|
+| **FundingPips, 2 tries, reset** | **$128** | **63% / 74%** | 45 / 50 | **$2,808 / $3,500** |
+| FundingPips, 2 tries, no discount | $145 | 63% / 74% | 45 / 50 | $2,791 / $3,484 |
+| FundingPips, 1 try only | $60 | 40% / 46% | 39 / 42 | $1,863 / $2,222 |
+| WSFunded, 3 tries at half price | $118 | 58% / 68% | 64 / 71 | $1,646 / $1,947 |
+| WSFunded, 2 tries at half price | $79 | 46% / 54% | 57 / 63 | $1,327 / $1,598 |
+
+2016-23 / 2024-26, slowest payouts. If `XMAS22` has ended when you buy: a real friend's FundingPips referral code gives 20% off a first purchase (official, no end date shown), so about $62 and $130 in total. FundingPips' free competition doesn't allow bots. Not tried at checkout yet.
+
 ## Waiting on you
 1. **FundingPips free trial on your PC** from Monday 28 December: download [OpeningDriveBot.zip](OpeningDriveBot.zip), unpack it, double-click START ([steps](2_BOT_SETUP.md)). After 5 to 10 trades send Claude `FOR_CLAUDE.txt` from the desktop (it includes the US100 specification, so no screenshot is needed). Then buy, around 5 to 12 January. **Discount for a first purchase (checked 27 Dec, not tried at checkout):** `XMAS22` 22% off **and 90% instead of 80% on the first payout**; review sites say the $10K 1-Step Flex qualifies ([tested](#christmas-gifts-27-dec)). End date unknown, else `BRIDGE` 22% (coupon site, last checked there 22 Dec), else a friend's Refer a Friend code, 20% off any account (official page). $77 becomes about $60-62. All figures here still use $77.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).

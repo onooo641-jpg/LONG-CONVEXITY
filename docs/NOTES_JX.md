@@ -2928,3 +2928,6 @@ Jx: "Can it do it automatically, what if I forgot". EA v1.38 writes `opening_dri
 
 ## 2026-12-27 CFDGIFTS
 LABS 003 had been dismissed by analogy with LABS 001; tested after Jx objected. Killed: target twice the loss room and a 1% daily limit halve the payout chance. XMAS22 (22%) and 90% on the first reward (excludes only $100K accounts, third party) apply to the $10K 1-Step Flex.
+
+## 2026-12-27 TRIES
+Money needed for the same plan: $128 = $60.06 (XMAS22) + $67.76 (12% off reset within 7 days, taken off the $77 list price; official wording 'off the purchase price' could mean less). Refer a Friend: 20% off the friend's first purchase (official).
