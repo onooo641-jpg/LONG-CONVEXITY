@@ -145,6 +145,7 @@ Only needed if you buy a second account. Which firm first: see the [dashboard ta
 - **Tell me the same day if FundingPips ever shows a warning or strike for a loss above 1%.** All funded files now risk 1.1% to 1.4% a trade ($110 to $140 on a $10K), above that line. Until I give you a smaller file, set `InpRiskPct` to 0.8. FundingPips' page lists the strike rule only under the "On Demand" payout option.
 - **Choose Bi-Weekly 80%, never On Demand,** when the funded account opens.
 - **When to buy the next $10K (optional):** when FundingPips has paid you **$693 more than all fees you paid it**, and fewer than four accounts are open. Claude tells you when you report your payouts.
+- **One account only, after one year (27 Dec):** if it fails and you are $2,295 ahead buy a $25K, at $3,177 a $50K, at $5,994 a $100K. Claude tells you and makes the files for that size first. Nothing to do in year 1.
 - **Growing later: buy more $10K accounts, not a $100K** (this is the "more accounts" way; for one account only, use steps 1 to 6). Each account gets its own MetaTrader 5 window and its own file, and each one counts its own $308. Same direction on all of them, always.
 - For a $25K, use the files with `25k`; it has no file 4. The $5K, $50K and $100K keep their one funded file.
 - Between files 2 and 3 the $10K differs only in `InpRiskPct` (1.4, then 1.1). The $25K goes from 0.9 to 0.8, with `InpMaxLev` 10 (was 5).

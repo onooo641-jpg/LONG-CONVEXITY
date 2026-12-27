@@ -1,0 +1,28 @@
+Blueberry Prime 10K
+  $10K plan  3,585 median  3,492 | day  94 | cash  336 / 1120 | year 1  2,525, year 2  3,918 | red 11.5% | bigger  0% of days | worst fall   784
+  M16        8,521 median  6,265 | day  94 | cash  336 / 1120 | year 1  2,525, year 2  4,906 | red 11.5% | bigger 41% of days | worst fall 2,030 | +138%, below the $10K plan 16% not worse
+  M32        5,009 median  3,889 | day  94 | cash  336 / 1120 | year 1  2,525, year 2  4,105 | red 11.5% | bigger 21% of days | worst fall 1,057 | +40%, below the $10K plan 20% not worse
+  Y8        11,769 median  9,768 | day  94 | cash  336 / 1120 | year 1  2,525, year 2  5,553 | red 11.5% | bigger 46% of days | worst fall 3,248 | +228%, below the $10K plan 14% not worse
+  Y16        8,058 median  6,021 | day  94 | cash  336 / 1120 | year 1  2,525, year 2  4,792 | red 11.5% | bigger 39% of days | worst fall 1,910 | +125%, below the $10K plan 16% not worse
+  PICK Blueberry Prime 10K:Y8
+BrightFunded 10K
+  $10K plan  1,915 median  1,745 | day 101 | cash  480 / 1711 | year 1  1,211, year 2  1,946 | red 27.5% | bigger  0% of days | worst fall 1,028
+  M16        4,265 median  1,675 | day 101 | cash  480 / 1711 | year 1  1,211, year 2  1,973 | red 27.5% | bigger 24% of days | worst fall 1,626 | +123%, below the $10K plan 28% ['median']
+  M32        2,493 median  1,745 | day 101 | cash  480 / 1711 | year 1  1,211, year 2  1,934 | red 27.5% | bigger  8% of days | worst fall 1,152 | +30%, below the $10K plan 14% ['year 2']
+  Y8         6,492 median  2,567 | day 101 | cash  480 / 1711 | year 1  1,211, year 2  2,110 | red 27.5% | bigger 34% of days | worst fall 2,317 | +239%, below the $10K plan 26% not worse
+  Y16        4,072 median  1,669 | day 101 | cash  480 / 1711 | year 1  1,211, year 2  1,920 | red 27.5% | bigger 22% of days | worst fall 1,626 | +113%, below the $10K plan 29% ['median', 'year 2']
+  PICK BrightFunded 10K:Y8
+AIFO 2-Step 10K
+  $10K plan  4,409 median  4,269 | day  73 | cash  174 /  770 | year 1  2,741, year 2  4,605 | red 7.8% | bigger  0% of days | worst fall   822
+  M16       15,573 median 13,246 | day  73 | cash  174 /  770 | year 1  2,678, year 2 10,408 | red 7.8% | bigger 56% of days | worst fall 2,245 | +253%, below the $10K plan 12% ['year 1']
+  M32        9,952 median  6,192 | day  73 | cash  174 /  770 | year 1  2,741, year 2  5,484 | red 7.8% | bigger 41% of days | worst fall 1,391 | +126%, below the $10K plan 18% not worse
+  Y8        17,563 median 15,843 | day  73 | cash  174 /  770 | year 1  2,741, year 2 15,355 | red 7.8% | bigger 53% of days | worst fall 2,336 | +298%, below the $10K plan 11% not worse
+  Y16       14,488 median 12,534 | day  73 | cash  174 /  770 | year 1  2,741, year 2  9,476 | red 7.8% | bigger 49% of days | worst fall 1,967 | +229%, below the $10K plan 11% not worse
+  PICK AIFO 2-Step 10K:Y8
+FundingPips 10K
+  $10K plan  5,173 median  5,043 | day  56 | cash  222 /  611 | year 1  3,800, year 2  5,600 | red 2.0% | bigger  0% of days | worst fall   729
+  M16        7,091 median  6,078 | day  56 | cash  222 /  611 | year 1  3,750, year 2  5,841 | red 2.0% | bigger 52% of days | worst fall 1,332 | +37%, below the $10K plan 31% not worse
+  M32        5,368 median  4,694 | day  56 | cash  222 /  611 | year 1  3,800, year 2  5,404 | red 2.0% | bigger 30% of days | worst fall   946 | +4%, below the $10K plan 54% ['gain', 'median', 'year 2']
+  Y8        10,610 median  9,885 | day  56 | cash  222 /  611 | year 1  3,770, year 2  8,738 | red 2.0% | bigger 55% of days | worst fall 1,640 | +105%, below the $10K plan 13% not worse
+  Y16        7,292 median  6,272 | day  56 | cash  222 /  611 | year 1  3,800, year 2  5,909 | red 2.0% | bigger 48% of days | worst fall 1,332 | +41%, below the $10K plan 30% not worse
+  PICK FundingPips 10K:Y8

@@ -19,6 +19,8 @@
 
 If FundingPips is quick (account opens in 2 working days, payouts in 2), it is about 44 to 49 days and about $6,000 to $6,200 a year. One first payout in ten is under about $150. It covers all fees paid until then in 8 to 9 of 10 cases.
 
+**New (27 Dec): grow after one year.** Same one account, same own cash, same first payout and year 1. From year 2, payouts pay for a bigger account. The average rises from about $5,200 / $5,700 to **$10,500 / $10,800 a year** over 2.8 years. [Details](#one-account-only-grow-after-one-year-27-dec-passed-at-seven-firms)
+
 ### Your budget: $154 (26 Dec)
 $154 pays for **two tries**: $77, then one reset at $68 = $145. For this budget use **`fundingpips10k_challenge_budget154`** (1.4% per challenge trade instead of 1.7%). Checked on fresh histories, FundingPips at its slowest, stopping for good when the next fee doesn't fit:
 
@@ -264,32 +266,38 @@ Figures are 2016-23 / 2024-26, slow payouts, before card and payout fees, AIFO c
 - **Most of the money then comes from one firm.** If AIFO stops paying or changes its rules, you're back at the $10K figures.
 - **Before buying at AIFO:** the free-trial screenshot (commission, contract size, leverage), and settings files for its $25K, $50K and $100K, which I still have to build.
 
-### One account only: growing at the same firm (26 Dec, weaker than the plan above)
-Still one account at a time. You start with the $10K as planned. When it fails it has to be bought again anyway. If payouts have built up, buy the next size of the same firm instead of another $10K.
+### One account only: grow after one year (27 Dec, passed at seven firms)
+Still one account at a time. **Year 1 is exactly your $10K plan.** From the second year on, when the account fails (it has to be bought again anyway), buy the next size of the same firm if payouts have built up. The money comes only from payouts.
 
-**Rule tested:** buy the biggest size that costs at most one ninth of what payouts have earned after all fees. At FundingPips: $25K once you are $2,295 ahead, $50K at $3,177, $100K at $5,994. If the money shrinks, go back down.
+**The rule at FundingPips, from one year after your first purchase:** look at payouts minus all fees.
 
-Figures are 2016-23 / 2024-26, slow payouts. Year 1 and 2 are typical results; the average covers about 2.8 years:
+| You are ahead by | If the account fails, buy |
+|---|---|
+| under $2,295 | $10K, as now |
+| $2,295 | $25K ($255) |
+| $3,177 | $50K ($353) |
+| $5,994 | $100K ($666) |
 
-| $10K start | Year 1, always $10K | Year 1, growing | Year 2, always $10K | Year 2, growing | Average a year, always $10K | Average a year, growing | Bad-case drop, always $10K | Bad-case drop, growing |
-|---|---|---|---|---|---|---|---|---|
-| FundingPips | $3,896 / $4,655 | $3,411 / $4,377 | $5,758 / $5,990 | **$8,898 / $8,953** | $5,236 / $5,658 | **$10,483 / $10,162** | $1,318 / $1,049 | $3,996 / $3,137 |
-| AIFO | $3,155 / $4,165 | $2,900 / $4,292 | $4,736 / $5,118 | **$17,298 / $23,192** | $4,497 / $5,115 | **$20,271 / $23,614** | $1,563 / $1,130 | $5,388 / $4,490 |
-| Finotive | $3,300 / $3,960 | $2,892 / $3,679 | $3,851 / $4,529 | **$15,989 / $24,352** | $3,860 / $4,445 | **$20,301 / $23,551** | $1,990 / $1,540 | $7,800 / $6,513 |
-| CMC | $2,184 / $2,344 | $1,889 / $2,036 | $2,750 / $2,808 | **$5,715 / $9,239** | $2,577 / $2,751 | **$14,295 / $15,101** | $3,278 / $2,235 | $8,784 / $7,137 |
-| Blueberry Prime | $2,614 / $2,784 | $2,450 / $2,620 | $3,916 / $3,813 | **$7,081 / $6,921** | $3,570 / $3,446 | **$13,637 / $12,439** | $1,680 / $1,120 | $7,308 / $5,684 |
-| WSFunded | $2,109 / $2,283 | $1,874 / $2,120 | $2,635 / $2,678 | **$5,547 / $6,662** | $2,609 / $2,659 | **$11,411 / $11,169** | $1,264 / $869 | $5,290 / $4,232 |
-| Audacity | $2,380 / $3,243 | $1,969 / $2,475 | $4,603 / $4,861 | **$3,268 / $5,771** | $4,031 / $4,470 | **$8,624 / $11,767** | $2,686 / $2,449 | $7,686 / $7,137 |
-| BrightFunded | $1,416 / $1,517 | $1,343 / $1,476 | $1,927 / $1,892 | **$2,339 / $2,352** | $1,886 / $1,943 | **$7,097 / $6,836** | $2,179 / $1,536 | $6,330 / $5,247 |
-| FTMO | $1,433 / $1,780 | $1,433 / $1,780 | $2,233 / $2,414 | **$2,187 / $2,520** | $2,164 / $2,483 | **$3,833 / $4,767** | $1,078 / $686 | $2,722 / $2,376 |
-| FXIFY | $999 / $1,271 | $999 / $1,271 | $1,765 / $1,941 | **$1,598 / $1,568** | $1,611 / $1,820 | **$2,442 / $2,699** | $608 / $435 | $1,742 / $1,858 |
-| Blueberry Flex | $149 / $775 | $149 / $775 | $767 / $1,293 | **$771 / $1,289** | $763 / $1,324 | **$898 / $1,776** | $1,441 / $1,085 | $1,847 / $1,907 |
+If the money shrinks, go back down. Claude's money log tells you when it applies; nothing to do now.
 
-- **First payout day and typical own cash stay the same,** because nothing changes until payouts are there.
-- **Only FTMO passed my strict rule.** At eight firms the typical first year is a little lower (FundingPips 6% to 12%), because part of the payouts buys the bigger account before it pays back. My rule allows 2%.
-- **Works best at FundingPips, AIFO and Finotive.** At BrightFunded, FTMO, FXIFY, Audacity and Blueberry Flex the average rises because of a few very good histories; the typical second year hardly improves or is lower.
-- **The price:** bigger drops in money already earned, and at FundingPips 16% to 18% of histories end below always buying $10K. Bigger payouts may also be checked more closely by the firm. That isn't in the figures.
-- **Before the first payout I found nothing new for a single account.** Its size, payout timing and rules were already searched in full.
+Slow payouts, 2016-23 / 2024-26, averages over about 2.8 years:
+
+| Start with | Average a year, always $10K | **Average a year, growing** | Typical year 2, always $10K | **Typical year 2, growing** | Average if bigger payouts are cut 30% | Histories that end lower |
+|---|---|---|---|---|---|---|
+| **FundingPips** | $5,177 / $5,692 | **$10,531 / $10,796** | $5,520 / $6,040 | **$8,323 / $10,000** | $7,449 / $7,903 | 14% / 12% |
+| Finotive | $3,805 / $4,425 | **$18,487 / $21,784** | $3,756 / $4,529 | **$12,573 / $20,034** | $11,004 / $13,778 | 10% / 5% |
+| AIFO (commission not confirmed) | $4,441 / $5,193 | **$17,836 / $21,144** | $4,602 / $5,320 | **$14,211 / $20,703** | $11,649 / $14,806 | 7% / 3% |
+| CMC (bot not ready) | $2,460 / $2,769 | **$12,506 / $14,204** | $2,406 / $2,777 | **$5,269 / $7,736** | $7,427 / $8,793 | 18% / 13% |
+| Blueberry Prime | $3,561 / $3,515 | **$12,072 / $10,954** | $3,767 / $3,815 | **$5,995 / $5,834** | $7,578 / $7,485 | 12% / 11% |
+| WSFunded | $2,596 / $2,705 | **$10,383 / $10,675** | $2,539 / $2,795 | **$4,487 / $5,620** | $6,773 / $7,147 | 16% / 9% |
+| BrightFunded | $1,914 / $2,007 | **$6,598 / $6,893** | $1,738 / $1,978 | **$2,006 / $2,405** | $4,168 / $4,457 | 28% / 22% |
+
+- **Own cash, first payout day and year 1 stay the same** (year 1 within 1%).
+- **With your 1.4% file:** $5,041 / $5,555 becomes $10,396 / $10,119 a year.
+- **Why it passes now:** the 26 Dec version bought bigger accounts in year 1, which made year 1 up to 12% lower. Waiting a year keeps almost the same average.
+- **No gain that holds up:** FTMO, Audacity, FXIFY and Blueberry Flex. Keep $10K there.
+- **The price:** the typical worst drop in money already earned rises from $735 / $534 to $1,826 / $1,332 at FundingPips.
+- **Not in the figures:** a firm may check bigger payouts more closely, and rules or prices can change within a year. I check both before you'd buy a bigger one.
 
 ### Two $10K accounts, best order (26 Dec)
 The second account is bought only from payouts. Figures are 2016-23 / 2024-26, slow payouts, before card and payout fees. "One" = one trade an evening over both accounts, "both" = both may trade once both are funded, "always" = each trades by itself.
@@ -493,6 +501,7 @@ Firms tighten countries and payout methods when others commit fraud. We can't pr
 - The profit isn't a calculation bug: two separate programs agree on the trades (100% of 2,804 days) and on the account money (to the cent).
 
 ## Later, once payouts come in
+- **After one year:** if the account fails and you are $2,295 or more ahead, buy a bigger one ([grow after one year](#one-account-only-grow-after-one-year-27-dec-passed-at-seven-firms)).
 - **$308 ahead:** file 4 (1.4% risk). **$616 ahead:** re-buy the 3% daily-limit version ($111) if an account fails. Both are in the figures above.
 - **More accounts:** each time you are $693 ahead you can buy one more $10K, up to four. It gave about three times the profit under the old rules; not re-run yet, so expect somewhat less.
 

@@ -3,6 +3,10 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**FundingPips' two-phase $10K accounts as the replacement once you are ahead (27 Dec):** 2 Step Flex with the 95% or 80% split, 2 Step Standard and 2 Step Pro, 40 settings each. 10% to 38% less profit than the $111 account: the second challenge phase costs too many days.
+
+**Growing after one year (27 Dec):** passed at seven firms (see the dashboard), but not at FTMO, Audacity, FXIFY and Blueberry Flex: there only a few lucky histories earn more, the typical one doesn't.
+
 **The best possible rules at the ten other $10K accounts (27 Dec):** size, target and skipping calculated for every balance, six versions per account. Eight never beat today's settings without more own cash, more days or less profit. Blueberry Flex and BrightFunded reached the final test and failed it: Blueberry Flex pays 12 days later in 2024-26; BrightFunded loses up to 6% profit when the firm pays quickly. Table on the [dashboard](1_DASHBOARD.md).
 
 **FundingPips $10K, the best possible rules after the first payout (27 Dec):** size, target and skipping calculated for every balance, clean and messy mornings, and days to the next payout. Profit +3% at best with the rule "never bigger after a loss than 1.4%", +5% with no limits. Under the 5% I require, so not used.

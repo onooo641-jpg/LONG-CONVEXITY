@@ -15,3 +15,12 @@ def test_buy_next_account_at_nine_fees():
     r = lambda t, v: {"type": t, "usd": str(v)}
     assert "Buy one more" not in status([r("fee", 77), r("payout", 769)])
     assert "Buy one more" in status([r("fee", 77), r("payout", 770)])
+
+
+def test_grow_only_after_a_year():
+    import datetime as dt
+    r = [{"type": "fee", "usd": "77", "date": "2027-01-08"}, {"type": "payout", "usd": "3300", "date": "2027-06-01"}]
+    assert "GROW" not in status(r, dt.date(2028, 1, 7))
+    assert "$50K" in status(r, dt.date(2028, 1, 8))
+    r[1]["usd"] = "2371"
+    assert "GROW" not in status(r, dt.date(2028, 2, 1))

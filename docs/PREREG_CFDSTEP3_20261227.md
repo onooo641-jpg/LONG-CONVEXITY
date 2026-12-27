@@ -12,3 +12,10 @@ To pay for the extra look: new random histories, two more checks than before, an
 **Stress for passes (must stay above the $10K plan on average in both periods):** payouts from the bigger accounts cut by 30% (a firm that looks harder at big payouts); at FundingPips also four profitable days before each payout of an account of $25K and more (the old Profit Concentration Policy, in case it comes back).
 **Not priced:** firms pay big requests less willingly than small ones; that is a judgement, shown to Jx as such. Jx's plan is $10K: a pass is a later option that needs no decision now and changes nothing before the first growth.
 Command: `COSTLIM=1 uv run python -u -m scripts.cfdstep3_20261227 s1 A|B|C | s2 "firm:arm" | stress "firm:arm"`
+
+## Results (27 Dec 2026)
+- **Stage 1:** Y8 (M 8, not before day 365) is the best arm at eight firms with every check empty: FundingPips +105%, Finotive +373%, AIFO +298%, Blueberry Prime +228%, WSFunded +295%, CMC +404%, BrightFunded +239%, FXIFY +52%. None at FTMO, Audacity, Blueberry Flex (median or second year lower).
+- **Stage 2 (Y8): PASS at seven** (FundingPips +90% to +115%, others +212% to +413%); FXIFY FAIL (median and second year lower).
+- **Stress:** payouts of the bigger accounts x0.7: FundingPips +45% / +40%, the others +115% to +221%. Four profitable days per payout at FundingPips' bigger sizes: +86% / +80%.
+- **Jx's 1.4% file (information, seeds 1821-1824):** +106% / +82%, not worse.
+- The gain is a bigger account paid by payouts, not a better trade. Most of it needs 1 year of payouts first; the engine covers 2.8 years a history. Files for $25K and $50K after the first payout with the tested settings (1.35%, clean 0.5, 5x, no pause) don't exist yet: to be made when the rule first applies.

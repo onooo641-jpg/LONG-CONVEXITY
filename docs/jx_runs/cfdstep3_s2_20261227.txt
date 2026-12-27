@@ -1,0 +1,72 @@
+slow  16-23 now  5,177 median  5,102 | day  53 | cash  196 /  656 | year 1  3,863, year 2  5,520 | red 2.4% | bigger  0% of days | worst fall   735
+slow  16-23 new 10,531 median  9,428 | day  53 | cash  196 /  656 | year 1  3,863, year 2  8,323 | red 2.4% | bigger 56% of days | worst fall 1,826 | +103%, below the $10K plan 14% | full 5,754 -> 12,867, bad 4,895 -> 9,971 ok
+slow  24-26 now  5,692 median  5,578 | day  50 | cash  145 /  442 | year 1  4,541, year 2  6,040 | red 0.6% | bigger  0% of days | worst fall   534
+slow  24-26 new 10,796 median 10,162 | day  50 | cash  145 /  442 | year 1  4,536, year 2 10,000 | red 0.6% | bigger 56% of days | worst fall 1,332 | +90%, below the $10K plan 12% | full 6,690 -> 14,193, bad 5,505 -> 10,082 ok
+quick 16-23 now  5,793 median  5,665 | day  46 | cash  222 /  656 | year 1  4,517, year 2  6,134 | red 1.8% | bigger  0% of days | worst fall   743
+quick 16-23 new 12,478 median 11,611 | day  46 | cash  222 /  656 | year 1  4,510, year 2 10,360 | red 1.8% | bigger 57% of days | worst fall 1,998 | +115%, below the $10K plan 11% | full 6,418 -> 14,903, bad 5,532 -> 12,017 ok
+quick 24-26 now  6,136 median  6,070 | day  44 | cash  145 /  511 | year 1  5,027, year 2  6,532 | red 0.4% | bigger  0% of days | worst fall   551
+quick 24-26 new 11,732 median 11,029 | day  44 | cash  145 /  511 | year 1  5,024, year 2 10,735 | red 0.4% | bigger 57% of days | worst fall 1,332 | +91%, below the $10K plan 11% | full 7,366 -> 15,699, bad 5,975 -> 10,893 ok
+RESULT FundingPips 10K Y8 PASS
+slow  16-23 now  3,805 median  3,658 | day  44 | cash  330 / 1278 | year 1  3,326, year 2  3,756 | red 6.1% | bigger  0% of days | worst fall 1,100
+slow  16-23 new 18,487 median 17,975 | day  44 | cash  330 / 1278 | year 1  3,308, year 2 12,573 | red 6.1% | bigger 53% of days | worst fall 3,900 | +386%, below the $10K plan 10% | full 4,237 -> 22,042, bad 3,773 -> 17,888 ok
+slow  24-26 now  4,425 median  4,317 | day  44 | cash  240 /  880 | year 1  4,013, year 2  4,529 | red 2.0% | bigger  0% of days | worst fall   880
+slow  24-26 new 21,784 median 21,350 | day  44 | cash  240 /  880 | year 1  4,010, year 2 20,034 | red 2.0% | bigger 57% of days | worst fall 3,250 | +392%, below the $10K plan 5% | full 5,304 -> 28,582, bad 4,022 -> 19,418 ok
+quick 16-23 now  3,864 median  3,796 | day  37 | cash  330 / 1320 | year 1  3,410, year 2  3,712 | red 5.6% | bigger  0% of days | worst fall 1,100
+quick 16-23 new 19,222 median 18,225 | day  37 | cash  330 / 1320 | year 1  3,397, year 2 14,122 | red 5.6% | bigger 54% of days | worst fall 3,900 | +397%, below the $10K plan 10% | full 4,323 -> 23,066, bad 3,845 -> 18,566 ok
+quick 24-26 now  4,481 median  4,379 | day  38 | cash  292 /  903 | year 1  4,193, year 2  4,532 | red 2.1% | bigger  0% of days | worst fall   880
+quick 24-26 new 21,553 median 20,972 | day  38 | cash  292 /  903 | year 1  4,186, year 2 19,806 | red 2.1% | bigger 57% of days | worst fall 3,250 | +381%, below the $10K plan 6% | full 5,397 -> 28,437, bad 4,085 -> 18,970 ok
+RESULT Finotive 1-Phase 10K Y8 PASS
+slow  16-23 now  4,441 median  4,306 | day  73 | cash  237 /  752 | year 1  3,029, year 2  4,602 | red 6.2% | bigger  0% of days | worst fall   822
+slow  16-23 new 17,836 median 16,244 | day  73 | cash  237 /  752 | year 1  3,017, year 2 14,211 | red 6.2% | bigger 55% of days | worst fall 2,245 | +302%, below the $10K plan 7% | full 4,918 -> 21,394, bad 4,349 -> 17,390 ok
+slow  24-26 now  5,193 median  5,019 | day  66 | cash  158 /  474 | year 1  4,044, year 2  5,320 | red 1.8% | bigger  0% of days | worst fall   616
+slow  24-26 new 21,144 median 20,424 | day  66 | cash  158 /  474 | year 1  4,040, year 2 20,703 | red 1.8% | bigger 59% of days | worst fall 1,796 | +307%, below the $10K plan 3% | full 6,081 -> 27,457, bad 5,161 -> 20,924 ok
+quick 16-23 now  4,772 median  4,571 | day  67 | cash  237 /  790 | year 1  3,319, year 2  4,756 | red 6.4% | bigger  0% of days | worst fall   924
+quick 16-23 new 20,263 median 18,899 | day  67 | cash  237 /  790 | year 1  3,306, year 2 18,845 | red 6.4% | bigger 56% of days | worst fall 2,642 | +325%, below the $10K plan 6% | full 5,319 -> 23,858, bad 4,690 -> 19,815 ok
+quick 24-26 now  5,660 median  5,526 | day  60 | cash  158 /  474 | year 1  4,606, year 2  5,695 | red 2.2% | bigger  0% of days | worst fall   616
+quick 24-26 new 25,386 median 24,482 | day  60 | cash  158 /  474 | year 1  4,598, year 2 26,078 | red 2.2% | bigger 60% of days | worst fall 1,796 | +349%, below the $10K plan 1% | full 6,696 -> 32,092, bad 5,605 -> 24,935 ok
+RESULT AIFO 2-Step 10K Y8 PASS
+slow  16-23 now  3,561 median  3,480 | day  93 | cash  377 / 1146 | year 1  2,615, year 2  3,767 | red 9.5% | bigger  0% of days | worst fall   784
+slow  16-23 new 12,072 median 10,418 | day  93 | cash  377 / 1146 | year 1  2,605, year 2  5,995 | red 9.5% | bigger 46% of days | worst fall 3,248 | +239%, below the $10K plan 12% | full 4,043 -> 15,033, bad 3,457 -> 11,539 ok
+slow  24-26 now  3,515 median  3,476 | day  91 | cash  336 /  905 | year 1  2,928, year 2  3,815 | red 5.8% | bigger  0% of days | worst fall   560
+slow  24-26 new 10,954 median  9,541 | day  91 | cash  336 /  905 | year 1  2,928, year 2  5,834 | red 5.8% | bigger 44% of days | worst fall 2,436 | +212%, below the $10K plan 11% | full 4,358 -> 15,426, bad 3,428 -> 10,632 ok
+quick 16-23 now  3,652 median  3,515 | day  73 | cash  336 / 1254 | year 1  2,804, year 2  3,802 | red 9.2% | bigger  0% of days | worst fall   784
+quick 16-23 new 13,261 median 11,379 | day  73 | cash  336 / 1254 | year 1  2,804, year 2  7,010 | red 9.2% | bigger 47% of days | worst fall 3,248 | +263%, below the $10K plan 11% | full 4,195 -> 16,676, bad 3,570 -> 12,893 ok
+quick 24-26 now  3,593 median  3,513 | day  71 | cash  336 / 1008 | year 1  3,088, year 2  3,857 | red 5.4% | bigger  0% of days | worst fall   560
+quick 24-26 new 11,734 median 10,625 | day  71 | cash  336 / 1008 | year 1  3,088, year 2  6,264 | red 5.4% | bigger 44% of days | worst fall 2,436 | +227%, below the $10K plan 9% | full 4,426 -> 16,503, bad 3,504 -> 11,307 ok
+RESULT Blueberry Prime 10K Y8 PASS
+slow  16-23 now  2,596 median  2,518 | day  99 | cash  237 /  925 | year 1  2,103, year 2  2,539 | red 11.0% | bigger  0% of days | worst fall   605
+slow  16-23 new 10,383 median  8,080 | day  99 | cash  237 /  925 | year 1  2,093, year 2  4,487 | red 11.0% | bigger 45% of days | worst fall 2,116 | +300%, below the $10K plan 16% | full 2,954 -> 12,746, bad 2,548 -> 10,017 ok
+slow  24-26 now  2,705 median  2,621 | day  88 | cash  158 /  632 | year 1  2,278, year 2  2,795 | red 6.3% | bigger  0% of days | worst fall   395
+slow  24-26 new 10,675 median  9,499 | day  88 | cash  158 /  632 | year 1  2,274, year 2  5,620 | red 6.3% | bigger 46% of days | worst fall 1,587 | +295%, below the $10K plan 9% | full 3,341 -> 14,881, bad 2,658 -> 10,433 ok
+quick 16-23 now  2,826 median  2,715 | day  87 | cash  237 /  948 | year 1  2,407, year 2  2,669 | red 10.2% | bigger  0% of days | worst fall   632
+quick 16-23 new 12,264 median 10,689 | day  87 | cash  237 /  948 | year 1  2,407, year 2  5,784 | red 10.2% | bigger 47% of days | worst fall 2,116 | +334%, below the $10K plan 14% | full 3,188 -> 14,675, bad 2,778 -> 11,856 ok
+quick 24-26 now  2,767 median  2,700 | day  86 | cash  158 /  632 | year 1  2,466, year 2  2,801 | red 6.7% | bigger  0% of days | worst fall   474
+quick 24-26 new 11,400 median 10,113 | day  86 | cash  158 /  632 | year 1  2,462, year 2  6,259 | red 6.7% | bigger 47% of days | worst fall 1,725 | +312%, below the $10K plan 9% | full 3,463 -> 16,222, bad 2,673 -> 10,479 ok
+RESULT WSFunded Ultra 10K Y8 PASS
+slow  16-23 now  2,460 median  2,435 | day  38 | cash  596 / 2511 | year 1  2,032, year 2  2,406 | red 18.1% | bigger  0% of days | worst fall 1,751
+slow  16-23 new 12,506 median 10,517 | day  38 | cash  596 / 2511 | year 1  2,027, year 2  5,269 | red 18.1% | bigger 41% of days | worst fall 4,054 | +408%, below the $10K plan 18% | full 2,825 -> 15,725, bad 2,472 -> 12,599 ok
+slow  24-26 now  2,769 median  2,704 | day  43 | cash  448 / 1677 | year 1  2,394, year 2  2,777 | red 9.2% | bigger  0% of days | worst fall 1,195
+slow  24-26 new 14,204 median 14,082 | day  43 | cash  448 / 1677 | year 1  2,394, year 2  7,736 | red 9.2% | bigger 47% of days | worst fall 3,294 | +413%, below the $10K plan 13% | full 3,396 -> 20,627, bad 2,704 -> 13,841 ok
+quick 16-23 now  2,469 median  2,440 | day  36 | cash  596 / 2511 | year 1  2,076, year 2  2,447 | red 17.8% | bigger  0% of days | worst fall 1,751
+quick 16-23 new 12,582 median 10,569 | day  36 | cash  596 / 2511 | year 1  2,063, year 2  5,515 | red 17.8% | bigger 41% of days | worst fall 4,054 | +410%, below the $10K plan 18% | full 2,836 -> 15,814, bad 2,482 -> 12,672 ok
+quick 24-26 now  2,780 median  2,718 | day  39 | cash  448 / 1677 | year 1  2,419, year 2  2,783 | red 8.9% | bigger  0% of days | worst fall 1,195
+quick 24-26 new 14,271 median 14,172 | day  39 | cash  448 / 1677 | year 1  2,419, year 2  7,884 | red 8.9% | bigger 47% of days | worst fall 3,294 | +413%, below the $10K plan 13% | full 3,408 -> 20,727, bad 2,715 -> 13,911 ok
+RESULT CMC Direct 10K Y8 PASS
+slow  16-23 now  1,914 median  1,789 | day 105 | cash  480 / 1723 | year 1  1,317, year 2  1,738 | red 22.8% | bigger  0% of days | worst fall 1,056
+slow  16-23 new  6,598 median  2,887 | day 105 | cash  480 / 1723 | year 1  1,317, year 2  2,006 | red 22.8% | bigger 35% of days | worst fall 2,251 | +245%, below the $10K plan 28% | full 2,223 -> 8,334, bad 1,789 -> 5,930 ok
+slow  24-26 now  2,007 median  1,940 | day  93 | cash  305 / 1313 | year 1  1,608, year 2  1,978 | red 16.5% | bigger  0% of days | worst fall   782
+slow  24-26 new  6,893 median  4,375 | day  93 | cash  305 / 1313 | year 1  1,608, year 2  2,405 | red 16.5% | bigger 38% of days | worst fall 2,099 | +243%, below the $10K plan 22% | full 2,614 -> 10,688, bad 1,927 -> 6,355 ok
+quick 16-23 now  2,073 median  1,936 | day  88 | cash  480 / 1700 | year 1  1,467, year 2  1,867 | red 19.7% | bigger  0% of days | worst fall 1,056
+quick 16-23 new  7,854 median  3,886 | day  88 | cash  480 / 1700 | year 1  1,467, year 2  2,195 | red 19.7% | bigger 36% of days | worst fall 2,623 | +279%, below the $10K plan 26% | full 2,421 -> 10,109, bad 1,979 -> 7,399 ok
+quick 24-26 now  2,190 median  2,109 | day  85 | cash  288 / 1248 | year 1  1,740, year 2  2,132 | red 14.2% | bigger  0% of days | worst fall   768
+quick 24-26 new  8,401 median  6,308 | day  85 | cash  288 / 1248 | year 1  1,740, year 2  3,044 | red 14.2% | bigger 40% of days | worst fall 2,099 | +284%, below the $10K plan 19% | full 2,837 -> 12,755, bad 1,989 -> 7,044 ok
+RESULT BrightFunded 10K Y8 PASS
+slow  16-23 now  1,574 median  1,502 | day 134 | cash   99 /  412 | year 1    896, year 2  1,598 | red 18.1% | bigger  0% of days | worst fall   341
+slow  16-23 new  2,381 median  1,443 | day 134 | cash   99 /  412 | year 1    896, year 2  1,534 | red 18.1% | bigger 38% of days | worst fall   715 | +51%, below the $10K plan 42% | full 1,831 -> 3,244, bad 1,366 -> 1,898 ['median', 'year 2']
+slow  24-26 now  1,832 median  1,819 | day 119 | cash   89 /  252 | year 1  1,284, year 2  1,988 | red 10.3% | bigger  0% of days | worst fall   257
+slow  24-26 new  2,917 median  1,767 | day 119 | cash   89 /  252 | year 1  1,284, year 2  1,771 | red 10.3% | bigger 44% of days | worst fall   740 | +59%, below the $10K plan 42% | full 2,315 -> 4,781, bad 1,573 -> 1,716 ['median', 'year 2']
+quick 16-23 now  1,684 median  1,624 | day 126 | cash   99 /  363 | year 1  1,063, year 2  1,713 | red 16.2% | bigger  0% of days | worst fall   341
+quick 16-23 new  2,583 median  1,507 | day 126 | cash   99 /  363 | year 1  1,063, year 2  1,588 | red 16.2% | bigger 40% of days | worst fall   761 | +53%, below the $10K plan 42% | full 1,938 -> 3,514, bad 1,452 -> 2,042 ['median', 'year 2']
+quick 24-26 now  1,913 median  1,879 | day 113 | cash   89 /  257 | year 1  1,374, year 2  2,022 | red 9.2% | bigger  0% of days | worst fall   257
+quick 24-26 new  2,949 median  1,814 | day 113 | cash   89 /  257 | year 1  1,374, year 2  1,822 | red 9.2% | bigger 45% of days | worst fall   919 | +54%, below the $10K plan 41% | full 2,427 -> 4,923, bad 1,647 -> 1,746 ['median', 'year 2']
+RESULT FXIFY Pay Later 200K 10K Y8 FAIL median, year 2

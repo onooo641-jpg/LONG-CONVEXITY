@@ -5,6 +5,10 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 27 Dec
 
+**Found: grow after one year.** One account, same own cash, same first payout, same year 1. From year 2 a failed account is replaced by a bigger one, paid only from payouts. FundingPips goes from about $5,200 / $5,700 to $10,500 / $10,800 a year on average. Passed at seven of eleven firms, also with a weaker edge and with bigger payouts cut by 30%. It was my third try at this idea; the first two grew too early and made year 1 lower.
+
+**FundingPips' two-phase accounts:** tested as a cheaper replacement with a 95% split. 10% to 38% less profit, dropped.
+
 **Best possible rules after the first payout:** 3% more profit at best, too little to change the bot.
 
 **The same calculation at the ten other $10K accounts:** none beats today's settings on every check. Closest: Blueberry Flex and BrightFunded (much less cash, but later or less profit in some cases). My first run left out the $15 transfer cost, part of Audacity's 50% rule and the three profitable days at two firms; I fixed that and ran nine accounts again.

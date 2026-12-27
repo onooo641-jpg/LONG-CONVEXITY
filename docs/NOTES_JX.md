@@ -2910,3 +2910,7 @@ Balances rounded down to -12.0% were answered with "no trade" while the account 
 ## 2026-12-27 CFDALL10: the calculated rules at the ten other $10K accounts
 Jx asked whether every $10K account had the same treatment as FundingPips. It had not, so the average-reward calculation was built for all ten (scripts/cfdall10_20261227.py). All fail: 7 of 9 accounts in the valid rerun have a best arm within -4% to +5% of today's profit, FXIFY +8% costs 35% more own cash,
 Blueberry Flex and BrightFunded failed stage 2. Four faults of my own were found by the self-check, the simulator-against-calculation gap and a traced account, all recorded in the pre-registration. Lesson: a calculated rule can only be judged once its dollars a day are close to the simulator's; a loss of 50% or more is a fault, not a verdict.
+
+## 2026-12-27 CFDFLEX2 and CFDSTEP3
+Jx asked for improvements "like before". FundingPips' two-phase $10K accounts as the replacement: killed. Growing one account from its payouts, reopened as a declared third look with later timing and stricter checks: PASS at seven firms (year 1, own cash and first payout unchanged; average about double at FundingPips).
+FundingPips' Profit Concentration Policy (legacy page) covers $25K and above bought before 28 Sep 2026: not our $10K; recheck before growing.

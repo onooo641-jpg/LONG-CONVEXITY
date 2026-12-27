@@ -1,0 +1,21 @@
+Blueberry Flex 10K
+  $10K plan    774 median    655 | day 184 | cash  465 / 1547 | year 1    357, year 2    647 | red 41.5% | bigger  0% of days | worst fall   775
+  M16          788 median    655 | day 184 | cash  465 / 1547 | year 1    357, year 2    647 | red 41.5% | bigger  1% of days | worst fall   775 | +2%, below the $10K plan 6% ['gain']
+  M32          774 median    655 | day 184 | cash  465 / 1547 | year 1    357, year 2    647 | red 41.5% | bigger  0% of days | worst fall   775 | +0%, below the $10K plan 0% ['gain']
+  Y8           967 median    648 | day 184 | cash  465 / 1547 | year 1    357, year 2    650 | red 41.5% | bigger  7% of days | worst fall   930 | +25%, below the $10K plan 18% ['median']
+  Y16          788 median    655 | day 184 | cash  465 / 1547 | year 1    357, year 2    647 | red 41.5% | bigger  1% of days | worst fall   775 | +2%, below the $10K plan 6% ['gain']
+  PICK none
+FXIFY Pay Later 200K 10K
+  $10K plan  1,591 median  1,528 | day 136 | cash   99 /  398 | year 1    893, year 2  1,638 | red 19.5% | bigger  0% of days | worst fall   341
+  M16        1,808 median  1,431 | day 136 | cash   99 /  398 | year 1    893, year 2  1,674 | red 19.5% | bigger 23% of days | worst fall   435 | +14%, below the $10K plan 38% ['median']
+  M32        1,601 median  1,528 | day 136 | cash   99 /  398 | year 1    893, year 2  1,659 | red 19.5% | bigger  4% of days | worst fall   351 | +1%, below the $10K plan 14% ['gain']
+  Y8         2,416 median  1,550 | day 136 | cash   99 /  398 | year 1    893, year 2  1,692 | red 19.5% | bigger 39% of days | worst fall   714 | +52%, below the $10K plan 40% not worse
+  Y16        1,757 median  1,431 | day 136 | cash   99 /  398 | year 1    893, year 2  1,674 | red 19.5% | bigger 22% of days | worst fall   435 | +10%, below the $10K plan 38% ['median']
+  PICK FXIFY Pay Later 200K 10K:Y8
+CMC Direct 10K
+  $10K plan  2,558 median  2,616 | day  39 | cash  596 / 2262 | year 1  2,157, year 2  2,539 | red 19.0% | bigger  0% of days | worst fall 1,788
+  M16        8,480 median  3,635 | day  39 | cash  596 / 2262 | year 1  2,135, year 2  2,744 | red 19.0% | bigger 31% of days | worst fall 2,913 | +232%, below the $10K plan 22% not worse
+  M32        3,822 median  2,540 | day  39 | cash  596 / 2262 | year 1  2,157, year 2  2,532 | red 19.0% | bigger 10% of days | worst fall 1,999 | +49%, below the $10K plan 19% ['median', 'year 2']
+  Y8        12,903 median 10,942 | day  39 | cash  596 / 2262 | year 1  2,144, year 2  4,377 | red 19.0% | bigger 41% of days | worst fall 3,847 | +404%, below the $10K plan 19% not worse
+  Y16        8,199 median  3,595 | day  39 | cash  596 / 2262 | year 1  2,157, year 2  2,790 | red 19.0% | bigger 29% of days | worst fall 2,898 | +221%, below the $10K plan 22% not worse
+  PICK CMC Direct 10K:Y8

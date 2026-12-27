@@ -1,0 +1,4 @@
+16-23 1.4% plan   5,041 median  5,020 | day  65 | cash  145 /  511 | year 1  3,612, year 2  5,635 | red 2.2% | bigger  0% of days | worst fall   735
+16-23 then grow 10,396 median  9,499 | day  65 | cash  145 /  511 | year 1  3,608, year 2  8,211 | red 2.2% | bigger 54% of days | worst fall 1,765 | +106%, below the $10K plan 17% not worse
+24-26 1.4% plan   5,555 median  5,585 | day  60 | cash  145 /  370 | year 1  4,268, year 2  6,233 | red 0.9% | bigger  0% of days | worst fall   534
+24-26 then grow 10,119 median  9,502 | day  60 | cash  145 /  370 | year 1  4,236, year 2  9,025 | red 0.9% | bigger 55% of days | worst fall 1,332 | +82%, below the $10K plan 14% not worse
