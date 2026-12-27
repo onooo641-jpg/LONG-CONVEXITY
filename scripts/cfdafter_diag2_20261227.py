@@ -38,7 +38,9 @@ def iid(j):
             cost = u * p["FRAC"] * T["px"][i]
             hit = T["mfe"][i] >= tg * T["S"][i]
             x = (tg * T["S"][i] if hit else T["pts"][i]) * u - cost
-            mae = max(-x, 0 if hit else T["mae"][i] * u + cost)
+            if not fund and bal + min(T["mfe"][i], tg * T["S"][i]) * u - cost >= .1205 * K - 1e-6:
+                x = max(x, .1205 * K - bal)
+            mae = max(-x, 0 if hit or x > 0 and not fund else T["mae"][i] * u + cost)
             if bal - mae <= -.12 * K or mae >= lim * (K + bal):
                 cash -= A.FEE[ver] * (.93 if fund else .9); fails += 1
                 bal, fund, t = 0., False, 0

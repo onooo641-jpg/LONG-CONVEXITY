@@ -24,3 +24,6 @@ What made those arms fast, with fixed sizes and nothing bigger after a loss: the
 Shown to Jx with its cash cost whatever the outcome.
 
 **Result of the information run (`cfdthreeb_info`, `cfdthreeb_even`):** typical day 35-43 against 46-56, 12-17 days sooner on average, profit +1.2% to +3.5% in all 12 cells; typical own cash $209 against $145-149, first payout $68, losing first years up to 4.1% against 1.8%. Payouts cover all fees later: typical day 65-85 against 50-58; average money after fees is behind until about day 90, then ahead. Not adopted; shown to Jx as a choice.
+
+## Part B rerun with the CFDAFTER corrections (27 Dec 2026): PICK none, paid choice none
+Fast arms: typical day 39-42 against 53, profit +0.6% to +1.7%, own cash $209 against $149, losing first years 3.8-5.2% against 2.8%. Closest: L 8 M 4, +5.0% profit, 3.5 days sooner on average, first payout $595, but own cash $209 / $737 against $149 / $583. `docs/jx_runs/cfdthreeb_s1_20261227.txt`. The information run used fixed sizes and is not affected.

@@ -8,3 +8,6 @@
 **Stage 2** (seeds 1551-1554, both pools, slow and quick, edges 66 / full / bad): the same in every edge-66 cell except that lower mean cash is enough (no 5%); profit at full and bad at most 1% lower. A pass is repeated and built into the bot. No second look.
 
 **Result: FAIL at stage 1, PICK none.** 1.4-1.55%: mean own cash -18% to -26%, but 11-18 days later and profit -1.2% to -3.0%. 1.2%: worse still. 1.7% with calculated targets: no change. Closed.
+
+## Rerun with the CFDAFTER corrections (27 Dec 2026): still FAIL, PICK none
+1.4-1.55%: own cash -17% to -24%, 11-18 days later, profit -0.8% to -2.5%. 1.7% (L 6): +0.2%, own cash -0.6%: no real change. `docs/jx_runs/cfdfewfees_s1_20261227.txt`.

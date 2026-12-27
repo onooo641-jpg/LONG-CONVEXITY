@@ -92,7 +92,9 @@ You start with $77 (about $60 with a working first-purchase code) and pay again 
 
 Typical own cash used: $77 on day 0, $145 by day 30, still $145-149 by day 90. 1 in 20: $290-367 by day 30, $434-511 by day 90.
 
-**Tested for less cash (26 Dec):** smaller challenge trades with the best target for every balance. Average own cash falls 18% to 26%, but the first payout comes 11 to 18 days later and profit falls 1% to 3%. Not used.
+**Tested for less cash (26 Dec):** smaller challenge trades with the best target for every balance. Average own cash falls 17% to 24%, but the first payout comes 11 to 18 days later and profit falls 1% to 3%. Not used (recalculated 27 Dec).
+
+**Best possible rules after the first payout (27 Dec):** trade size, target and skipping worked out for every balance. The usable version earns 3% more a year at best, under the 5% I require; even with no limits on size it is 5%. So the present files are close to the best for this trade on this account.
 
 ### Getting the first payout sooner (26 Dec)
 | What you do | Effect |

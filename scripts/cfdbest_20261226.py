@@ -26,22 +26,24 @@ def outcomes():
     T, r = p["t"]["66"], p["real"]
     d = r.day.astype(str).to_numpy()
     m = (d >= "2016-01-01") & (d < "2024-01-01")
-    out = []
+    out, tops = [], []                                                       # tops: best open result, for the close at the pass level
     for clean in (0, 1):
         k = np.flatnonzero(m & ((np.asarray(p["eff"])[:len(d)] >= .5) == bool(clean)))
         Sx, PX, PT, MF = (np.asarray(T[c])[k] for c in ("S", "px", "pts", "mfe"))
-        row = []
+        row, top = [], []
         for rk, t in ACT:
             u = np.minimum(rk / Sx, (CAPX[0] or V.levc) / PX)
             row.append(np.where(MF >= t * Sx, t * Sx, PT) * u - u * p["FRAC"] * PX)
+            top.append(np.minimum(MF, t * Sx) * u - u * p["FRAC"] * PX)
         out.append(np.array(row))
+        tops.append(np.array(top))
     share = np.mean(np.asarray(p["eff"])[:len(d)][m] >= .5)
-    return out, (1 - share, share)
+    return out, (1 - share, share), tops
 
 
 def tables():
     """transition tables, built once: (2, actions, balances, balances) plus the chance to fail and to pass"""
-    O, w = outcomes()
+    O, w, top = outcomes()
     ng = len(GRID)
     R = {}
     for ph in ("c", "f"):
@@ -50,7 +52,7 @@ def tables():
             x = O[c][a]
             nb = GRID[:, None] + x[None, :]
             dead = (nb <= LO + 1e-9) | (x[None, :] <= -LIM[0] * (1 + np.minimum(GRID, 0))[:, None])
-            win = (nb >= .1205 - 1e-9) & ~dead if ph == "c" else np.zeros_like(dead)
+            win = ((nb >= .1205 - 1e-9) | (GRID[:, None] + top[c][a][None, :] >= .1205 - 1e-9)) & ~dead if ph == "c" else np.zeros_like(dead)
             fl[c, a], tp[c, a] = dead.mean(1), win.mean(1)
             g = np.clip((nb - LO) / H, 0, ng - 1 - 1e-9)
             k, live = g.astype(int), ~(dead | win) / x.size

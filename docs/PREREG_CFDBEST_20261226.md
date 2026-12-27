@@ -14,3 +14,6 @@ Changed at the same time: M = 0, 3, 6 (1% of payout is worth about 5 to 6 days o
 
 ## Result: FAIL at stage 1, PICK none (self-check holds: 40.9 calculated, 45 in the simulator)
 The fastest rule: typical day 42, mean 52 (plan 51 / 66), first payout $93, profit -4.7%, more own cash. Best at unchanged typical and bad-case cash (L 6, M 0): day 43, mean 54, first payout $94, profit -3.3%, losing first years 3.2% against 1.8%. No rule keeps the profit and is sooner. This bounds every size, target and skip rule that uses this trade with sizes up to 1.8% and targets up to 8 stops. Closed.
+
+## Second correction and rerun (27 Dec 2026, see PREREG_CFDAFTER corrections 1 and 2): still FAIL, PICK none
+Fastest rule: typical day 39 (plan 51), mean 49 (66), first payout $94, profit -3.8%, own cash 222 / 946 against 149 / 656. Unchanged own cash (L 10, M 0): day 45, mean 57, $93, profit -3.1%, losing first years 2.5% against 1.8%. `docs/jx_runs/cfdbest_s1_20261227.txt`.

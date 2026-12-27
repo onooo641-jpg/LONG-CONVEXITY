@@ -1,14 +1,14 @@
 plan                5,265 | day  52 mean  71.1 | cash  222 /  728 mean  255 | year 1  4,000 | red  3.2% | fees/yr   903
-U first payout both       5,054 | day  52 mean  71.1 | cash  222 /  728 mean  266 | year 1  4,342 | red  2.2% | fees/yr   976 | -4.0% ['mean cash', 'profit'] (bound only)
-U first payout 77         5,519 | day  52 mean  71.1 | cash  222 /  728 mean  267 | year 1  4,707 | red  2.8% | fees/yr   966 | +4.8% ['mean cash', 'profit'] (bound only)
-U 4 fees both             4,990 | day  52 mean  71.1 | cash  222 /  728 mean  256 | year 1  4,267 | red  3.5% | fees/yr   957 | -5.2% ['profit'] (bound only)
-U 4 fees 77               5,424 | day  52 mean  71.1 | cash  222 /  728 mean  258 | year 1  4,468 | red  3.5% | fees/yr   947 | +3.0% ['profit'] (bound only)
-R110 first payout both    4,487 | day  52 mean  71.1 | cash  222 /  724 mean  265 | year 1  3,697 | red  4.5% | fees/yr   862 | -14.8% ['mean cash', 'year 1', 'red', 'profit'] 
-R110 first payout 77      5,231 | day  52 mean  71.1 | cash  222 /  724 mean  266 | year 1  3,935 | red  4.5% | fees/yr   914 | -0.6% ['mean cash', 'red', 'profit'] 
-R110 4 fees both          4,502 | day  52 mean  71.1 | cash  222 /  728 mean  255 | year 1  3,737 | red  3.2% | fees/yr   867 | -14.5% ['year 1', 'profit'] 
-R110 4 fees 77            5,246 | day  52 mean  71.1 | cash  222 /  728 mean  255 | year 1  3,903 | red  3.2% | fees/yr   919 | -0.4% ['year 1', 'profit'] 
-R140 first payout both    4,953 | day  52 mean  71.1 | cash  222 /  724 mean  259 | year 1  4,252 | red  3.2% | fees/yr   950 | -5.9% ['mean cash', 'profit'] 
-R140 first payout 77      5,411 | day  52 mean  71.1 | cash  222 /  724 mean  259 | year 1  4,289 | red  3.0% | fees/yr   939 | +2.8% ['mean cash', 'profit'] 
-R140 4 fees both          4,961 | day  52 mean  71.1 | cash  222 /  728 mean  256 | year 1  4,133 | red  3.0% | fees/yr   944 | -5.8% ['profit'] 
-R140 4 fees 77            5,396 | day  52 mean  71.1 | cash  222 /  728 mean  256 | year 1  4,219 | red  3.0% | fees/yr   936 | +2.5% ['profit'] 
+U first payout both       5,093 | day  52 mean  71.1 | cash  222 /  760 mean  267 | year 1  4,416 | red  2.2% | fees/yr 1,024 | -3.3% ['bad-case cash', 'mean cash', 'profit'] (bound only)
+U first payout 77         5,508 | day  52 mean  71.1 | cash  222 /  760 mean  267 | year 1  4,664 | red  2.5% | fees/yr   968 | +4.6% ['bad-case cash', 'mean cash', 'profit'] (bound only)
+U 4 fees both             5,028 | day  52 mean  71.1 | cash  222 /  728 mean  257 | year 1  4,278 | red  3.0% | fees/yr 1,001 | -4.5% ['profit'] (bound only)
+U 4 fees 77               5,412 | day  52 mean  71.1 | cash  222 /  728 mean  258 | year 1  4,275 | red  3.2% | fees/yr   947 | +2.8% ['profit'] (bound only)
+R110 first payout both    4,503 | day  52 mean  71.1 | cash  222 /  724 mean  265 | year 1  3,586 | red  5.0% | fees/yr   899 | -14.5% ['mean cash', 'year 1', 'red', 'profit'] 
+R110 first payout 77      5,253 | day  52 mean  71.1 | cash  222 /  724 mean  264 | year 1  3,959 | red  5.0% | fees/yr   920 | -0.2% ['mean cash', 'red', 'profit'] 
+R110 4 fees both          4,508 | day  52 mean  71.1 | cash  222 /  728 mean  256 | year 1  3,713 | red  3.0% | fees/yr   904 | -14.4% ['year 1', 'profit'] 
+R110 4 fees 77            5,230 | day  52 mean  71.1 | cash  222 /  728 mean  255 | year 1  3,804 | red  3.0% | fees/yr   924 | -0.7% ['year 1', 'profit'] 
+R140 first payout both    5,016 | day  52 mean  71.1 | cash  222 /  724 mean  258 | year 1  4,419 | red  2.8% | fees/yr   999 | -4.7% ['profit'] 
+R140 first payout 77      5,436 | day  52 mean  71.1 | cash  222 /  724 mean  258 | year 1  4,513 | red  2.8% | fees/yr   941 | +3.2% ['profit'] 
+R140 4 fees both          5,004 | day  52 mean  71.1 | cash  222 /  728 mean  255 | year 1  4,290 | red  3.0% | fees/yr   989 | -5.0% ['profit'] 
+R140 4 fees 77            5,382 | day  52 mean  71.1 | cash  222 /  728 mean  257 | year 1  4,302 | red  3.0% | fees/yr   937 | +2.2% ['profit'] 
 PICK none

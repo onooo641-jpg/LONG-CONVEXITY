@@ -28,3 +28,7 @@ dollars a day for every arm, otherwise no verdict. Same seeds, arms and bars.
 After correction 1 the $77 arms agree with the replay (4-8%) but the $111 ones do not (13-18%: no verdict by the self-check). Cause: the calculation passes a challenge only when the chosen target or the close reaches the pass level;
 the bot (and the simulator) closes as soon as the pass level is touched. Fix (4): in the calculation, and in the replay, a challenge trade that touches the pass level before its stop passes. The same omission is in CFDBEST, CFDFEWFEES and CFDTHREE
 part B and is fixed there as well. Seeds, arms and bars stay as registered in each. This is the last correction; whatever these runs say is the verdict.
+
+## Result (27 Dec 2026): FAIL at stage 1, PICK none
+Rule off = plan on 80 histories. Best adoptable arm: R140 from the first payout, $77 version only: +3.2% (bar +5%), own cash and days unchanged, year 1 4,513 against 4,000 (400 histories). Bound U: +4.6%. On the $111 version the calculated rules earn less in the simulator than today's.
+Self-check after correction 2: two of eight replays are 12-13% above the calculation (R140 $77, today's rule $111), so the calculation is not exact there; the verdict rests on the simulator, where even U is under the bar. Closed.

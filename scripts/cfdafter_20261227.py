@@ -50,7 +50,7 @@ def tables(ver):
                 worst = np.maximum(-x, np.where(hit, 0., MA * u + cost))
                 nb = GRID[:, None] + x[None, :]
                 dead = (GRID[:, None] - worst[None, :] <= LO + 1e-9) | (worst[None, :] >= lim * (1 + GRID)[:, None])
-                win = (nb >= .1205 - 1e-9) & ~dead if ph == "c" else np.zeros_like(dead)
+                win = ((nb >= .1205 - 1e-9) | (GRID[:, None] + (np.minimum(MF, t * Sx) * u - cost)[None, :] >= .1205 - 1e-9)) & ~dead if ph == "c" else np.zeros_like(dead)
                 fl[c, a], tp[c, a] = dead.mean(1), win.mean(1)
                 g = np.clip((nb - LO) / H, 0, NG - 1 - 1e-9)
                 j, live = g.astype(int), ~(dead | win) / x.size

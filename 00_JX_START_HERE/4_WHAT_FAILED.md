@@ -3,6 +3,8 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**FundingPips $10K, the best possible rules after the first payout (27 Dec):** size, target and skipping calculated for every balance, clean and messy mornings, and days to the next payout. Profit +3% at best with the rule "never bigger after a loss than 1.4%", +5% with no limits. Under the 5% I require, so not used.
+
 **A deeper search for a better trade (26 Dec, evening):**
 - A second trade a day, at any hour, day or night: 9,192 versions over 16 years. None was good enough.
 - Keeping a winning challenge trade open overnight: it gives back 0.1 to 0.3 of a stop on average, before overnight fees.
@@ -13,15 +15,15 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 **FundingPips $10K, replacing a losing challenge early (26 Dec):** 12 versions. Up to 10 days sooner, but it needs $80 or more extra own cash whenever it saves more than a few days, and profit falls 1% to 4%.
 
-**FundingPips $10K, the best possible size and target for every balance and day (26 Dec):** 15 calculated rules. At best the first payout comes 8 to 9 days sooner (typical), but it is about $94 instead of $434, and profit falls 3% to 5%. This is the limit for the bot's trade on this account.
+**FundingPips $10K, the best possible size and target for every balance and day (26 Dec):** 15 calculated rules. At best the first payout comes 12 days sooner (typical), but it is about $94 instead of $434, profit falls 3% to 4%, and more own cash is needed. This is the limit for the bot's trade on this account. (Corrected 27 Dec: a rounding fault made some simulated accounts stop trading; it said 8 to 9 days before. Still a fail.)
 
-**The $111 FundingPips $10K (3% daily limit) for a faster first payout (26 Dec):** 32 fixed versions: none sooner, but 4% to 7% more profit with about $60 more own cash. 12 calculated versions and one simple one: 10 to 18 days sooner, but a first payout of $68 to $99, more own cash, and fees covered later.
+**The $111 FundingPips $10K (3% daily limit) for a faster first payout (26 Dec):** 32 fixed versions: none sooner, but 4% to 7% more profit with about $60 more own cash. 12 calculated versions (corrected 27 Dec) and one simple one: the fast ones pay 11 to 18 days sooner, but a first payout of $68 to $99, more own cash, and fees covered later.
 
 **Accounts with no challenge (26 Dec):** Finotive Instant and Blueberry Instant Elite, 180 settings. The fast ones pay around day 22 to 36 but lose money; the best earns $983 / $1,791 a year and typically needs $2,000 to $2,836 of own cash. The other firms' instant accounts ban bots or limit one day to 15-20% of the profit.
 
 **Better uses of a $154 budget (26 Dec):** 15 other FundingPips size pairs and the 10 other CFD firms' $10K accounts. None beats the 1.4% file on both the chance of a payout and the money after a year.
 
-**FundingPips $10K, fewer failed challenges for less own cash (26 Dec):** 12 calculated versions with a fixed trade size and the best target for every balance. The versions with 1.4% or 1.55% trades use 18% to 26% less own cash on average, but the first payout comes 11 to 18 days later and profit falls 1% to 3%. At today's 1.7% nothing improves.
+**FundingPips $10K, fewer failed challenges for less own cash (26 Dec):** 12 calculated versions with a fixed trade size and the best target for every balance. The versions with 1.4% or 1.55% trades use 17% to 24% less own cash on average, but the first payout comes 11 to 18 days later and profit falls 1% to 3%. At today's 1.7% nothing improves.
 
 **Picking the mornings (25 Dec):** 14 rules were tried. Trading only when the S&P, Dow or Russell agree, when the overnight or pre-market move agrees, or when volume is high makes the account slower and mostly poorer. Waiting until a messy morning turns clean earns about nothing. Only "skip messy mornings on the funded account" worked, and that is now in the bot. At firms where it made the first payout slower, the bot starts it only after the first payout.
 

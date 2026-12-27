@@ -2903,3 +2903,6 @@ No better use of $154 found: docs/PREREG_CFD154B_20261226.md.
 
 ## 2026-12-26 (late): three deeper looks for more edge at one $10K account, none passes
 CFDNIGHT (second trade at any hour), CFDEVE (overnight hold in the challenge), CFDPOOL (morning score from four markets). Also checked: Lite accounts out; reset prices in the engine (12% / 7% off, never two in a row) agree with the official page. No setting changed.
+
+## 2026-12-27 CFDAFTER, and a fault in three earlier calculations
+Balances rounded down to -12.0% were answered with "no trade" while the account was still open, so it idled for ever; and the pass-level close was missing from the calculation. CFDBEST, CFDFEWFEES and CFDTHREE part B rerun: verdicts unchanged. Lesson: every calculated rule gets a replay on random draws of its own assumptions before its verdict.

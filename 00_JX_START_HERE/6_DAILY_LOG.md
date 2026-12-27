@@ -3,6 +3,12 @@
 Newest day first. Days are UTC, so late work can be the next morning in Malaysia.
 Every figure is from a backtest. **Don't add the days together:** each day used the settings and checks of that day, and some older figures were corrected later. The current numbers are on the [dashboard](1_DASHBOARD.md).
 
+## 27 Dec
+
+**Best possible rules after the first payout:** 3% more profit at best, too little to change the bot.
+
+**Mistake found and fixed:** three of my "best possible" calculations (faster payout, fewer fees, the $111 account) let some simulated accounts stop trading by a rounding fault, and forgot that the bot closes a challenge at the pass level. All were run again. Every one still fails; some figures on the failed page changed. The bot, its files and the plan's figures were not affected.
+
 ## What is in your $10K plan now
 
 | Improvement | Found | Effect in the backtest | Status |

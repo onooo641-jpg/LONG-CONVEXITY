@@ -1,8 +1,8 @@
-version 2 now   random draws  11.05 dollars a day, calculated  10.27, gap +7.6% ok
-version 2 U     random draws  14.17 dollars a day, calculated  13.40, gap +5.7% ok
-version 2 R110  random draws  10.45 dollars a day, calculated   9.98, gap +4.8% ok
-version 2 R140  random draws  12.59 dollars a day, calculated  12.14, gap +3.7% ok
-version 3 now   random draws  15.24 dollars a day, calculated  12.96, gap +17.6% NO VERDICT
-version 3 U     random draws  17.92 dollars a day, calculated  15.83, gap +13.2% NO VERDICT
-version 3 R110  random draws  15.15 dollars a day, calculated  15.01, gap +0.9% ok
-version 3 R140  random draws  17.92 dollars a day, calculated  15.83, gap +13.2% NO VERDICT
+version 2 now   random draws  11.17 dollars a day, calculated  11.32, gap -1.3% ok
+version 2 U     random draws  14.17 dollars a day, calculated  13.70, gap +3.4% ok
+version 2 R110  random draws   9.59 dollars a day, calculated  10.18, gap -5.8% ok
+version 2 R140  random draws  13.88 dollars a day, calculated  12.38, gap +12.1% NO VERDICT
+version 3 now   random draws  17.06 dollars a day, calculated  15.16, gap +12.6% NO VERDICT
+version 3 U     random draws  17.70 dollars a day, calculated  16.77, gap +5.5% ok
+version 3 R110  random draws  16.79 dollars a day, calculated  15.81, gap +6.2% ok
+version 3 R140  random draws  17.70 dollars a day, calculated  16.77, gap +5.5% ok
