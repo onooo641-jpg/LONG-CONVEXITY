@@ -41,7 +41,10 @@ $j = Get-Content "$Dir\cmc_journal.csv" -Raw
 Check 'one trade with its stop' (([regex]::Matches($j, 'entry,ok')).Count -eq 1 -and $j -match 'stop 25010' -and $j -match 'STOP_LOSS')
 Check 'status file' ((Get-Content "$desk\CMC BOT STATUS.txt" -Raw) -match 'Trades so far: 1')
 Check 'went on to sleep' ((Get-Content "$Dir\night_log.txt" -Raw) -match 'would sleep now')
-Check 'key in no other file' (-not (Get-ChildItem $Dir -File | Where-Object { $_.Name -ne 'cmc_key.txt' -and $_.Extension -ne '.zip' } | Select-String $token -Quiet))
+$bad = @(Get-ChildItem $Dir -File | Where-Object { $_.Name -ne 'cmc_key.txt' } | Where-Object { [IO.File]::ReadAllText($_.FullName).Contains($token) } | ForEach-Object { $_.Name })
+Write-Host "files with the key: $($bad -join ', ')"
+Check 'key in no other file' ($bad.Count -eq 0)
+Check 'the search does find it' ([IO.File]::ReadAllText("$Dir\cmc_key.txt").Contains($token))
 Get-Content $log, "$log.err" | Select-Object -Last 20
 Stop-Process -Id $fake.Id
 Unregister-ScheduledTask CmcBot* -Confirm:$false
