@@ -331,6 +331,33 @@ def test_random_faults(tmp_path):
         assert not f.done or closed_by(f) <= 960
 
 
+def test_wrong_pc_clock(tmp_path):
+    for wrong in (-86_400 * 13, -3 * 3600, -40, 45, 7200):
+        d = tmp_path / str(wrong)
+        d.mkdir()
+        f, b = start(d)
+
+        class Pc(FK.SimClock):                                                                       # the PC's clock is wrong until the first answer
+            shift = wrong
+
+            def now(self):
+                return f.clock.t + self.shift
+
+            def sleep(self, s):
+                f.clock.sleep(s)
+
+            def learn(self, _):
+                self.shift = 0
+        b.clock = b.api.clock = Pc(0)
+
+        def send(*a):
+            s, h, raw = f(*a)
+            return s, {**h, "Date": "x"}, raw
+        b.api.send = send
+        b.tonight()
+        assert len(f.log) == 1 and B.minute(f.log[0][0]) == 576 and closed_by(f) == 956, wrong
+
+
 def test_guard_takes_over(tmp_path):
     f, b = start(tmp_path, m=700)
     assert b.needed()                                                                                # nothing decided today: looks once

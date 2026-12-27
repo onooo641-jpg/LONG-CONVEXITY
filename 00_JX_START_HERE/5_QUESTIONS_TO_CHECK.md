@@ -15,7 +15,7 @@ Open one at a time: most expire. Only FundingPips is needed for the plan.
 | **Blueberry** | No trial for our account; [public account to see spreads](https://help.blueberryfunded.com/en/articles/17059938-do-you-offer-trial-accounts) | - | Only before buying there |
 | **BrightFunded** | No trial found; [one free $1K challenge](https://help.brightfunded.com/en/articles/15946298-brightfunded-free-1k-challenge-f1kc) with real payouts, bot not tested on it | - | Optional, one per person |
 | **WSFunded, FXIFY, Venus** | None found | - | - |
-| **CMC** | Terms mention one | - | Not useful yet: the bot can't run there |
+| **CMC** | Its terms mention one, its site shows none (27 Dec) | - | Only before buying there. The bot is ready |
 
 ## FundingPips: answered, nothing to ask (25 Dec)
 
@@ -39,7 +39,7 @@ Optional: **Venus** (passes at every commission tested up to $10/lot; its real q
 
 **CMC: commission answered (25 Dec).** $25 per $1 million traded, each way, on every symbol, from its own lesson on trading costs. Malaysia is not on the banned list shown by a review site (Iran, North Korea, Syria, Cuba, three Ukrainian regions, US), but CMC's own list isn't published.
 
-**CMC and Malaysia, checked again (27 Dec): small risk, nothing to ask.** A second comparison site also lists it for Malaysia. And its refund policy covers you: the fee comes back in full before your first trade, and also if its identity check fails through no fault of yours. Left: the bot rebuild. Its terms allow your own bot through its API, also on a rented server, so this one could run without your PC.
+**CMC and Malaysia, checked again (27 Dec): small risk, nothing to ask.** A second comparison site also lists it for Malaysia. And its refund policy covers you: the fee comes back in full before your first trade, and also if its identity check fails through no fault of yours. The bot is built (27 Dec); left is one check on a real CMC login. Its terms allow your own bot through its API, also on a rented server, so this one could run without your PC.
 
 **Finotive: checked (25 Dec).** No open rule question. The risk is its own reviews, which can cut a payout to 10%; only a real payout would show how it treats this bot.
 

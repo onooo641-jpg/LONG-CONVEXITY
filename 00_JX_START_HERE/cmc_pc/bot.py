@@ -376,8 +376,8 @@ class Bot:
         return x.weekday() < 5 and 555 <= x.hour * 60 + x.minute <= 1000 and self.state.get("done") != x.strftime("%Y-%m-%d")
 
     def run(self, any_hour=False):
+        open_now = self.mine()                                       # also corrects a wrong PC clock, so the time is read after it
         t = self.clock.now()
-        open_now = self.mine()
         if open_now:
             r = self.manage(open_now)
             if ny(self.clock.now()).strftime("%Y-%m-%d") == self.state.get("day") or minute(self.clock.now()) > SIGNAL:

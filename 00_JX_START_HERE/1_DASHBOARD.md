@@ -253,11 +253,22 @@ With **real costs** (card fee 2.5% on each purchase, $10 + 2% off each payout) F
 **Found and fixed for WSFunded:** in the first minute our bot had an emergency stop five times wider than the real one, which WSFunded could read as 9% risk. It is off now in the six WSFunded files; the real stop still comes after 60 seconds. Profit is unchanged. Left over: about 1 funded trade in 60 to 80 still loses more than 2.5% in a wild first minute. FundingPips' files were never affected.
 
 ### CMC and AIFO, checked (27 Dec)
-**Your decision, 27 Dec: CMC counts as passed.** It can trade once the bot is rebuilt for its platform. With it: ten accounts, **$276,100 a year** (backtest, all at once, every payout paid in full). Usable today: nine accounts, $241,654. Only AIFO is still waiting.
+**Your decision, 27 Dec: CMC counts as passed, and its bot is now built.** With it: ten accounts, **$277,213 a year** (backtest, all at once, every payout paid in full). Without it: nine accounts, $241,654. Only AIFO is still waiting.
+
+**The CMC bot (27 Dec).** Same trade, same rules as the FundingPips bot, on CMC's own platform.
+
+| Check | Result |
+|---|---|
+| Replayed on every weekday 2024-26, against a stand-in for CMC's platform | 762 days, 382 trades, **0 differences** from the backtest |
+| Things going wrong: internet lost, order answered twice or not at all, PC restarted, stop missing, wrong lot size, half-days, holidays | 26 tests, all pass. Never two trades, never left without a stop |
+| Install and one trade on a real Windows PC, against the stand-in | WINDOWS_RESULT |
+| **Still open: the real CMC platform** | Needs a CMC login. START then checks symbol, lot size, spread and prices without trading |
+
+**CMC's figures corrected up (its own payout policy):** the fee comes back when you pass, even without a payout. $10K: $2,486 / $2,784 to **$2,924 / $3,132 a year**, typical own cash $596 / $447 to **$447 / $341**, losing first years 15.6% / 12% to 9.9% / 5.4%. First money still about day 40. FundingPips earns about twice as much and stays first.
 
 | Firm | Cleared | Still open |
 |---|---|---|
-| **CMC: passed (your decision)** | **Malaysia: small risk.** Two comparison sites don't ban it, and the fee is refunded before your first trade or if its identity check fails through no fault of yours. Bots allowed in writing, also on a rented server. Its payout policy is published now: first request after 48 hours, no maximum, fee back when you pass | The bot must be rebuilt for its platform. Firm open since October 2026, so little payout history |
+| **CMC: passed (your decision)** | **Malaysia: small risk.** Two comparison sites don't ban it, and the fee is refunded before your first trade or if its identity check fails through no fault of yours. Bots allowed in writing, also on a rented server. Its payout policy is published now: first request after 48 hours, no maximum, fee back when you pass | One check on a real CMC login. Firm open since October 2026, so little payout history |
 | **AIFO: waiting** | Malaysia and bots are allowed | **Commission not published anywhere.** $10K account: $4,515 / $5,152 a year at $0, $3,312 / $3,896 at $5 a lot; above $5 it no longer meets my bar. New warnings: based in the Comoros, and one review page says Trustpilot removed fake AIFO reviews and hid its score |
 
 **Not included: income tax.** Payouts may well be taxable in Malaysia. Ask a tax agent or LHDN once real money comes in.
@@ -545,7 +556,7 @@ Before you pay: the page must still say **1-Step Flex, $10K, 2% daily limit, Bi-
 ## Waiting on you
 1. **FundingPips free trial: running since 27 December.** START finished, the bot is on NDX100, first trade Monday 28 December around 10:36pm. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in. **Shorter trial:** download [CheckPastPrices.zip](CheckPastPrices.zip), unpack it, double-click CHECK before 9pm, send Claude `PAST_PRICES.txt`. If it passes, 3 clean trades are enough. After the last trial trade send Claude `FOR_CLAUDE.txt` from the desktop (it includes the US100 specification, so no screenshot is needed). Then buy, around 5 to 12 January. **Discount for a first purchase (checked 27 Dec, not tried at checkout):** `XMAS22` 22% off **and 90% instead of 80% on the first payout**; review sites say the $10K 1-Step Flex qualifies ([tested](#christmas-gifts-27-dec)). End date unknown, else `BRIDGE` 22% (coupon site, last checked there 22 Dec), else a friend's Refer a Friend code, 20% off any account (official page). $77 becomes about $60-62. All figures here still use $77.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).
-3. **CMC (optional):** nothing to do now. The commission is found. The bot would first have to be rebuilt for its platform.
+3. **CMC (optional, after FundingPips):** the bot is ready. Nothing to do now. When you want it: [five steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec).
 
 Tell me "paid $77" or "payout $250" each time. I keep the count and tell you which file is next.
 

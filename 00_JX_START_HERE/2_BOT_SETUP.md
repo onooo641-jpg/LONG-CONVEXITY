@@ -105,8 +105,21 @@ Only needed if you buy a second account. Which firm first: see the [dashboard ta
 - **Audacity $10K (files added 26 Dec), in this order:** `audacity10k_challenge`, `audacity10k_funded`, `audacity10k_funded_after_first_payout`, and `audacity10k_funded_once_632_ahead` once payouts are $632 more than all fees. Put the bot on **TECH100**. $100K: `audacity_challenge`, `audacity_funded`, `audacity_funded_after_first_payout`.
 - **Audacity $10K:** ask for a payout when the profit is at least 10% ($1,000) if you can: you then keep 85% instead of 75%. The bot files don't change.
 - AIFO wants 3 trading days per phase: open and close one tiny trade by hand on each missing day. Buy one AIFO account only. It allows a VPS with a fixed IP, so your PC wouldn't have to be on.
-- **CMC $10K:** numbers are ready, commission included. It needs a bot for its own platform (Match-Trader), so there are no files yet.
+- **CMC:** has its own bot, see [below](#cmc-its-own-bot-27-dec).
 - All other files behave as before.
+
+## CMC: its own bot (27 Dec)
+Not MT5: CMC runs on Match-Trader. FundingPips goes first, so this can wait.
+
+1. Buy (or start a trial of) the **Direct $10K, one step**. Choose leverage **1:100**. CMC's site shows no free trial at the moment, only its terms mention one.
+2. In CMC's platform: menu, **API Access**, make a key with **full access**, 1 year. Copy it.
+3. Download [CmcBot.zip](CmcBot.zip), right-click, Extract All, double-click **START**.
+4. Answer the questions and paste the key into that window. **It stays on your PC. Never send it to anyone, also not to me.**
+5. Send me the file `CMC FOR CLAUDE` from your desktop (no key in it) **before the first evening**. I check lot size, spread and symbol.
+
+After that it runs by itself like the other bot: PC asleep and plugged in before 9:12pm. `CMC BOT STATUS` on the desktop says when to ask for a payout. Passed the challenge? CMC gives a new account: make a new key there and double-click START again. The change after your first payout happens by itself.
+
+Settings: challenge 2% on clean mornings, 1.5% on messy ones only above +5%, closes by itself at the target. Funded 0.75%, after the first payout 1.25% on clean mornings only. It can share the PC with the FundingPips bot.
 
 ## New in v1.34 (25 Dec): less waiting. Download the bot and all settings files again
 

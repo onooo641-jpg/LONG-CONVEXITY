@@ -2952,3 +2952,12 @@ CHECK.bat / check.ps1 / mt5/PastCheck.mq5, judged by scripts/past_prices.py (doc
 - Neither changes status: both stay waiting.
 
 - 2026-12-27 Jx decided: CMC counts as passed (Malaysia stays 'risk' in the rules gate, covered by Refund Policy 3.2/7.2; bot port still to do). Ten $100K accounts: 241,654 + 34,446 = $276,100; 229,164 + 33,697 = $262,861; own cash 18,650 / 20,653. AIFO is the only one waiting.
+
+## CMCBOT (27 Dec, Jx: "Buidl it now")
+- `00_JX_START_HERE/cmc_pc/bot.py` (Python, standard library only), `start_cmc.ps1` / `run_cmc.ps1` (Windows), `CmcBot.zip`. Stand-in platform `tests/cmc_fake.py`, over HTTP `tests/cmc_http.py`; fault tests `tests/test_cmc_bot.py`; Windows `.github/workflows/cmc_pc.yml`.
+- Test A: 0 differences on 762 weekdays 2024-26. The test does notice broken bots: stop factor 0.126 (129 differences), early close (19), wrong clean limit (19), no commission in the target (77), no summer time (127).
+- API facts: paths are `/v1/account-summary`, `/v1/closed-positions`, `/v1/ledgers`; CMC forbids going over the request limits (Payout Policy 11.6), so the bot counts its own requests; symbol `NDAQ100.cmc` (CMC's instruments page).
+- Figures: the fee comes back at the pass (Payout Policy 2.1-2.5) and the smallest request is $62.50 of profit (4.2): `pback` and `minpay` in `firms_rules_20261225`; `Back` in `fp10k_20261225.stats` keeps the returned fee out of "first money".
+- Difference from the simulator: when the target is reached before 3 trading days, the bot fills the missing days with the smallest trade (the simulator keeps trading at full size); on a messy first funded morning it doesn't trade (the simulator's 0.1% trade has no use at CMC).
+- Unknown until a real login: contract size, whether 1-minute candles go back 20 days (falls back to 5-minute ones), how CMC books a payout (assumed `WITHDRAWAL`), whether a trial has API access.
+- `night.ps1` changed: the FundingPips and CMC bots can share a PC; the last one to finish lets it sleep. Jx's installed copy is replaced when the CMC START runs.

@@ -109,14 +109,14 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | FTMO Swing 100K | $21,100 | $17,137 | **$16,674** | $13,885 | $1,218 / $1,827 | Ready |
 | Blueberry Flex 100K | $25,200 | $16,738 | **$16,212** | $10,959 | $1,712 / $2,568 | Ready |
 | AIFO 2-Step 100K | $32,500 | $37,984 | **$37,026** | $34,544 | $920 / $1,381 | Waiting |
-| CMC Direct 100K | $34,400 | $35,597 | **$34,446** | $33,697 | $1,688 / $1,688 | Passed, bot to rebuild |
+| CMC Direct 100K | $34,400 | $36,709 | **$35,559** | $35,240 | $1,688 / $1,688 | Passed, bot built |
 | Audacity Ability One 100K | $24,100 | $28,693 | **$27,936** | $21,217 | $2,814 / $3,939 | Waiting |
 | **6 ready without ⚠, all at once** | $169,500 | $133,550 | **$129,713** | $124,382 | $10,525 / $12,528 | |
 | **4 ready with ⚠, all at once** | $184,700 | $174,514 | **$169,731** | $159,298 | $6,898 / $6,898 | |
 | **All 10 ready, all at once** | $354,200 | $308,064 | **$299,444** | $283,680 | $17,423 / $19,426 | |
 | **9 that count (Finotive and WSFunded in, Venus out)** | | | **$241,654** | $229,164 | $16,962 / $18,965 | |
-| **10 that count, once the CMC bot is built** | | | **$276,100** | $262,861 | $18,650 / $20,653 | |
-| **AIFO, CMC and Audacity, all at once** | $91,000 | $102,274 | **$99,408** | $89,458 | $5,422 / $7,008 | |
+| **10 that count, with CMC** | | | **$277,213** | $264,404 | $18,650 / $20,653 | |
+| **AIFO, CMC and Audacity, all at once** | $91,000 | $103,386 | **$100,521** | $91,001 | $5,422 / $7,008 | |
 
 - **FundingPips $10K, one account with all files (25 Dec):** about $4,810 to $4,860 a year with file 4 and the 3% re-buy, same own cash ($154 typical).
 - **FundingPips $10K, growing to four accounts from payouts (25 Dec):** about $7,100 to $7,500 a year instead of $2,300 to $2,400, with the same own cash. The table shows one account only.
@@ -280,7 +280,7 @@ Profit a year, 2016-23 / 2024-26:
 | Audacity Ability One | $4,058 / $4,613 | **$3,898 / $4,446** | $3,376 / $3,874 | 11 |
 | Finotive 1-Phase | $3,852 / $4,500 | **$3,667 / $4,319** | $3,169 / $3,747 | 11 |
 | Blueberry Prime 2-Step | $3,644 / $3,491 | **$3,501 / $3,365** | $3,180 / $3,060 | 18 |
-| CMC Direct | $2,486 / $2,784 | **$2,314 / $2,645** | $1,927 / $2,290 | 11 |
+| CMC Direct | $2,924 / $3,132 | **$2,752 / $2,993** | $2,392 / $2,664 | 15 |
 | WSFunded Ultra | $2,610 / $2,674 | **$2,525 / $2,600** | $2,306 / $2,377 | 18 |
 | FTMO 2-Step Swing | $2,137 / $2,485 | **$2,078 / $2,427** | $1,880 / $2,193 | 16 |
 | BrightFunded Bright | $1,980 / $1,962 | **$1,889 / $1,884** | $1,560 / $1,625 | 10 |
