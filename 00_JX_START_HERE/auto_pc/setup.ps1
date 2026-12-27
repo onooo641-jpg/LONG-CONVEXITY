@@ -199,7 +199,7 @@ function New-Report {
     $out = Join-Path ([Environment]::GetFolderPath('Desktop')) 'FOR_CLAUDE.txt'
     $r = @("OpeningDrive report $(Get-Date -Format 'yyyy-MM-dd HH:mm')")
     foreach ($t in @(Get-Terminals)) {
-        foreach ($f in 'pc_probe.txt', 'opening_drive_stage.txt', 'opening_drive_payouts.csv') { $p = Join-Path $t.Data "MQL5\Files\$f"; if (Test-Path $p) { $r += "== $f"; $r += @(Get-Content $p | Where-Object { $_ -notlike 'account=*' }) } }
+        foreach ($f in 'pc_probe.txt', 'opening_drive_stage.txt', 'opening_drive_payouts.csv', 'opening_drive_account.txt') { $p = Join-Path $t.Data "MQL5\Files\$f"; if (Test-Path $p) { $r += "== $f"; $r += @(Get-Content $p | Where-Object { $_ -notlike 'account=*' }) } }
     }
     $r += '== journal'; $r += @(Get-AllLines)
     $r += '== night log'; if (Test-Path $Log) { $r += @(Get-Content $Log -Tail 60) }

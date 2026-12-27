@@ -1,6 +1,6 @@
 # CFD bot: what it does, settings per account, and the steps before money
 
-Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.37 (26 Dec): two accounts can share the evenings**; **v1.35 (25 Dec): challenge size by balance (FTMO $10K)**; **v1.34 (25 Dec): starts the payout clock on a messy first morning, also after every payout**; **v1.32 (25 Dec): skips messy mornings on funded accounts**; **v1.31 (25 Dec): waits out news minutes on funded accounts**; **v1.30 (24 Dec): can pause once a payout is safe**; **v1.29 (23 Dec): closes the challenge at the target**; **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
+Bot: `mt5/OpeningDriveScaled.mq5` (MetaTrader 5, **v1.38 (27 Dec): the PC notices payouts, resets and new accounts by itself**; **v1.37 (26 Dec): two accounts can share the evenings**; **v1.35 (25 Dec): challenge size by balance (FTMO $10K)**; **v1.34 (25 Dec): starts the payout clock on a messy first morning, also after every payout**; **v1.32 (25 Dec): skips messy mornings on funded accounts**; **v1.31 (25 Dec): waits out news minutes on funded accounts**; **v1.30 (24 Dec): can pause once a payout is safe**; **v1.29 (23 Dec): closes the challenge at the target**; **v1.28 (22 Dec, second outside audit): an order above the per-order lot cap is split into several orders with the same stop/target (v1.27 silently cut it to the cap); new input `InpMaxLotsPerOrder` (0 = broker maximum; set it to a firm's own per-order cap where one exists)**; **v1.27: the 60 s hold now lasts a full 60 s (v1.26 could end it up to 1 s early, found by the tick harness)**; **v1.26: safer order handling after an outside review (every trade call checked against the server's answer and retried; correct magic number and link state after a restart; margin check fails closed; spread re-checked after the link wait)**; v1.25: optional limit-order entry (CFDLEVER); v1.24: stop/target measured from the triggering side and optional close-based stop (CFDTICK2), early-close file for US holiday/half-day sessions, OD + ORB modes, never-opposite link, first-minute hold, challenge/funded risk, leverage cap, news-window day skip, US- or EU-DST server clock). Compiles with MetaTrader's own compiler: 0 errors, 0 warnings
 (`docs/jx_runs/mt5_compile.txt`). Rule tested in `docs/PREREG_CFDSCALE_20261217.md` (PASS) and re-priced on official firm
 rules in `docs/PREREG_CFDVERIFY_20261217.md` Addendum B.
 
@@ -15,7 +15,22 @@ You need a **Windows PC**. The phone app can't run bots. FundingPips bans VPS an
 
 START installs MT5 if it isn't there, asks you to log in once (tick **Save password**), and does the rest. Wait for the green **DONE**.
 
-**After that there is one rule: whenever something happens, double-click START.** New account, passed, reset, payout, or something looks wrong. It works out what to do and asks a yes/no question only when it can't know.
+**After that it runs by itself (new, 27 Dec).** Every evening before the trade the PC checks the account and changes the settings on its own:
+
+| What happened | What the PC does alone | What only you can do |
+|---|---|---|
+| New account bought, or passed | Loads the right settings | Log in to it once in MT5, tick **Save password** |
+| Account reset | Back to challenge settings | Press Reset and pay |
+| Payout | Counts it, changes the risk | Press the payout button |
+| Failed, second try failed, one year over, new holiday calendar | Tells you what to do next | Decide and pay |
+
+If you forget something, nothing breaks: it keeps trading with the old settings, or waits, and keeps telling you. **If something looks wrong, double-click START.**
+
+**Get the messages on your phone (once, 2 minutes, recommended):**
+1. MetaTrader 5 app on your phone: open **Messages** (in Settings or the side menu). Your **MetaQuotes ID** (MQID) is at the bottom on iPhone, or behind **MQID** at the top on Android. Allow notifications for the app.
+2. MT5 on the PC: **Tools > Options > Notifications**. Tick **Enable Push Notifications**, type the ID, press **Test**, then OK.
+
+The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and again every 3 days while there is something to do.
 
 **Every evening:** leave MT5 open and put the PC to **sleep, not shut down**, plugged in, a laptop's lid open.
 

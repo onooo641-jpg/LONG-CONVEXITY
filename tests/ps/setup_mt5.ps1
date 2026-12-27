@@ -117,11 +117,16 @@ try {
     Auto 'payout' 'D' '10000.00' @('op=2027.02.01 08:00:00,10000.00,10000.00', 'op=2027.03.01 08:00:00,-520.00,10000.00') '3' 'risk 1.10 funded' 4 'PAYOUT of about $416.00*'
     Auto 'same payout again' 'D' '10000.00' @('op=2027.02.01 08:00:00,10000.00,10000.00', 'op=2027.03.01 08:00:00,-520.00,10000.00') '3' 'risk 1.10 funded' 4 ''
     Check 'stale account file ignored' (Invoke-Auto $t ([DateTime]::UtcNow.AddMinutes(5)) $true) ''
+    # the whole nightly step, as the wake-up task calls it: second payout, $308 ahead (416 + 200 - 3 x 77 = 385)
+    $u = [DateTime]::UtcNow
+    [IO.File]::WriteAllLines((Join-Path $files 'opening_drive_account.txt'), [string[]]@("written=$($u.ToString('yyyy.MM.dd HH:mm:ss'))", 'account=D', 'balance=10000.00', 'open_positions=0', 'phone=0', 'complete=1', 'op=2027.02.01 08:00:00,10000.00,10000.00', 'op=2027.03.01 08:00:00,-520.00,10000.00', 'op=2027.03.15 08:00:00,-250.00,10000.00', 'end=1'))
+    $x = @(Update-Bot $u.AddMinutes(-1) 0 $true)[-1]; $g = Get-Stage $t
+    Check "nightly step ($x)" ($x -like 'PAYOUT of about $200.00*' -and $g['stage'] -eq '4' -and (Test-Bot $t)) 'True'
     Write-Status 'PAYOUT of about $416.00 seen.'
     Check 'phone message' (Get-Content (Join-Path $files 'opening_drive_say.txt')) 'PAYOUT of about $416.00 seen.'
     Remove-Item (Join-Path $files 'opening_drive_say.txt'); Write-Status 'PAYOUT of about $416.00 seen.'
     Check 'phone message not repeated' (Test-Path (Join-Path $files 'opening_drive_say.txt')) 'False'
-    $want = 2; Go 'START after the bot did it alone' @{ account = 'D'; balance = 10000 } @('Y', 'N') '3' 'risk 1.10 funded' 4
+    $want = 2; Go 'START after the bot did it alone' @{ account = 'D'; balance = 10000 } @('Y', 'N') '4' 'risk 1.40 funded' 4
     # MT5 closed or restarted without the bot: the nightly check brings back exactly one
     Close-Terminal $t; $b = @(Starts).Count
     Start-Process $t.Exe; Start-Sleep 15
