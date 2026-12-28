@@ -34,9 +34,9 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 
 **Every evening:** leave MT5 open and put the PC to **sleep, not shut down**, plugged in, a laptop's lid open.
 
-**Shorter trial (optional):** [CheckPastPrices.zip](CheckPastPrices.zip): unpack, double-click CHECK between 6am and 9pm, wait for DONE (5 to 30 minutes), send Claude `PAST_PRICES.txt` from the desktop. It reads FundingPips' past prices, never trades, and starts the bot again. If it passes, 3 clean trades replace 5 to 10.
+**Shorter trial: done, passed on 28 Dec (3 clean trades are enough).** How it worked: [CheckPastPrices.zip](CheckPastPrices.zip): unpack, double-click CHECK between 6am and 9pm, wait for DONE (5 to 30 minutes), send Claude `PAST_PRICES.txt` from the desktop. It reads FundingPips' past prices, never trades, and starts the bot again. If it passes, 3 clean trades replace 5 to 10.
 
-**After 5 to 10 trades (3 after a passed check):** send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
+**After 3 clean trades:** send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
 
 **What you still do yourself:** buy, reset, verify your ID, log in to MT5, and press the payout button. Never type a password anywhere except in MT5 and on FundingPips' own site.
 
@@ -358,7 +358,7 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
    in dry-run), mainly to check timing, restarts and the link on a live clock.
 
 ## Before any purchase (in order)
-1. Free trial at FundingPips with trading on. Send Claude the US100 Specification screenshot and the journal after 5 to 10 trades.
+1. Free trial at FundingPips with trading on. Send Claude the US100 Specification screenshot and the journal after 3 clean trades (the past-prices check passed on 28 Dec).
 2. Compare the demo fills with the backtest: average slippage at entry and at the stop (the model assumes 1.5 points round trip).
 3. Keep it on your own PC (no VPS at FundingPips or Goat). The PC must be on from 09:30 to 16:00 New York
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).

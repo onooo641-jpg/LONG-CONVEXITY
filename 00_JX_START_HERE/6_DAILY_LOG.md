@@ -5,6 +5,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 28 Dec
 
+**The past-prices check passed: 3 clean trial trades instead of 5 to 10.** The bot was replayed on FundingPips' own prices for 45 mornings (23 Oct to 24 Dec). Usual spread 1.0 points (4 or less needed), average jump past the stop 1.3 points (2 or less needed), same direction as our data on 39 of 39 shared days. On those 39 days FundingPips' prices gave +34 times the risk, our data +28 before costs. That period was good; it doesn't show what comes next.
+
 **Regular check.** No rule change found on the pages we scan (FundingPips' and CMC's pages can't be scanned automatically). The daily paper log missed US half-days, although the bot trades them; fixed. 24 Dec added: a buy, +0.21 times the risk. Total since 10 Dec: 11 trades, 5 wins, +16.9 times the risk before costs. Too few to prove anything.
 
 ## 27 Dec

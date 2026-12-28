@@ -1,0 +1,11 @@
+symbol=NDX100 connected=1 company=FundingPips Corp bars=88790 clock=7 | NOT complete
+days 45 (2026-10-23 to 2026-12-24) spread at entry median 1.00 90% 1.00 worst 4.65
+days with a stretch of 20 minutes without ticks before the exit: 0
+jump beyond the stop: mean 1.30 worst 5.33 points (32 stops)
+shared days 39, same direction 100%; R sum there: FundingPips prices after spread +34.0, ours before costs +27.9; same exit within 0.5R on 90%
+ok   days >= 25
+ok   median spread <= 4
+ok   spread <= 6 on 90%
+ok   jump at stop <= 2
+ok   same direction >= 85%
+PASS: 3 clean live trades are enough
