@@ -1,0 +1,11 @@
+# FPCHANCE (28 Dec 2026): a trade that wins more often, only in the challenge, to raise the chance of a payout
+**Jx:** "Find a way to increase the chance by a large margin by any means" (the bot wins about 1 trade in 5).
+**Why it is not covered yet:** CFDPHASE changed the challenge stop but kept the far target and judged profit a year; CFD154 changed only the size. No test chose stop AND target by the chance of a payout with two tries.
+- **Account:** FundingPips $10K 1-Step Flex, 2% daily limit, hard $154 of own money (two tries), funded settings as in Jx's plan (1.4% before the first payout, unchanged trade). Engine: `World` with `COSTLIM=1`, as CFD154 and TRIES.
+- **Changed, challenge trades only:** stop f x median range, f in .125, .20, .30, .40, .50; target k stops, k in 1, 1.5, 2, 3, 8 (8 stops of the wide ones are rarely reached: they close at 15:55); risk 1.4% or 1.7%; every morning or clean mornings only (cleanness .5). 100 arms. Entry and direction unchanged.
+- **Trades:** NQ 1-minute bars, signal close of 09:35, entry open of 09:36, stop first when one bar holds both, cost 0.0075% plus 1 point, stop slip in points as measured on ticks (same points for every width). Winners x one factor per period that gives today's trade the 57% edge of the current table; the same factor in every arm.
+- **Known at the decision:** the phase, the 20 earlier ranges, the opening move, the money spent. Nothing later.
+- **Control:** today's trade built this way must give a payout chance within 3 points of the engine's own trade table.
+- **Stage 1 (2016-23 only, seeds 2001-2002, slow payouts):** pick the arm with the highest chance of a payout among those whose typical first-payout day is not later and whose average money after a year is not lower than today's trade. **KILL if no such arm is at least 5 points better.**
+- **Stage 2 (fresh seeds 2011-2014, both periods, slow and quick, edge 57%; plus full edge):** PASS if in all four 57% cells the chance is at least 5 points higher, the typical day is not later, and the average after a year is not lower; at full edge the average after a year not lower. 2024-26 is not looked at before this.
+- **If it passes:** tick check and an EA change before any use. Shown whatever happens: the share of winning trades per arm.
