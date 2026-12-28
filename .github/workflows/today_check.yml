@@ -1,0 +1,17 @@
+# Where did today's trade go? Reads free minute bars, prints a summary, stores and sends nothing.
+name: today-check
+on:
+  push:
+    branches: [claude/ict-trading-resources-ugh07b]
+    paths: [.github/today_check_request.txt]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: cd scripts && uv run python today_check.py $(head -1 ../.github/today_check_request.txt)
