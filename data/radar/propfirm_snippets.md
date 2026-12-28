@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-27)
+# Prop-firm automation / country sentences (2026-12-28)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -140,46 +140,6 @@
 - AUTO: Engage in any automated use of the system, such as using AI and/or scripts to send comments or messages, or using any data mining, web scraping robots, or similar data gathering and extraction tools.
 - AUTO: Except as may be the result of standard search engine or Internet browser usage, use, launch, develop, or distribute any automated system, including without limitation, any AI, spider, robot, cheat utility, scraper, or offline reader that accesses the Site, or using or launching any unauthorized script or other software.
 - AUTO: Make any unauthorized use of the Site, including collecting usernames and/or email addresses of users by electronic or other means for the purpose of sending unsolicited email, or creating user accounts by automated means or under false pretenses.
-
-## Alpha Futures — https://help.alpha-futures.com/en/articles/10573989-copy-trading
-- AUTO: Copy Trading | Alpha Futures Limited Help Center Skip to main content
-- AUTO: Copy trading in general is permitted as long as it is a single user executing the trades, and it is the single individual listed on the Alpha Futures Accounts.
-- AUTO: ​ Automated, Group, and Reverse Trading are strictly prohibited.
-- AUTO: To avoid complications with copy trading, use your smallest account/one with the least amount of profit or leverage as your leader account.
-- AUTO: Please be aware copy traders are not perfect and impose risk, even if they are available directly on your trading platform.
-
-## Alpha Futures — https://help.alpha-futures.com/en/articles/10743344-path-to-live
-- AUTO: Developing automated strategies with our in house Quantitative Team
-
-## Alpha Futures — https://help.alpha-futures.com/en/articles/10743344-path-to-live-structure
-- AUTO: Developing automated strategies with our in house Quantitative Team
-
-## Alpha Futures — https://help.alpha-futures.com/en/articles/13709629-crypto-payments
-- AUTO: Automatic billing is not possible via crypto and will need to manually make this payment via the dashboard on your rebill date.
-
-## Alpha Futures — https://help.alpha-futures.com/en/articles/18783028-alpha-daily-account-overview
-- AUTO: The additional condition Daily Accounts have is a Maximum Daily Sim Profit of $8,000, this will result in an automatic move to live.
-
-## Alpha Futures — https://help.alpha-futures.com/en/articles/9492068-monthly-subscription
-- AUTO: The Evaluation subscription automatically ends once you pass.
-
-## Alpha Futures — https://help.alpha-futures.com/en/articles/9508585-prohibited-trading-practices
-- AUTO: Can I automate my trading?
-- AUTO: Alpha Futures enforces the following guidelines on automation to maintain a fair and transparent trading environment:
-- AUTO: Alpha Futures restricts the use of automated systems designed for high-frequency trading (HFT), particularly those resulting in over 100 trades per day.
-- AUTO: Alpha Futures & Alpha Prime team are not interested in working with strategies taking 100+ trades per day, automated or not.
-- AUTO: The use of AI, bots, and other automated trading mechanisms is strictly prohibited across all account types.
-- AUTO: Semi-Automated Trading, such as a custom indicator that gives buy or sell signals, is permissible under the condition that the user manually places, monitors, and manages the trade while understanding the system and semi-automation's purpose.
-- AUTO: Any form of hands-off, continuous day and night trading, or any other type of full automation is strictly forbidden.
-- AUTO: "Tick or Micro Scalping" (trades less than 10 ticks AND less than 2 minutes)
-- AUTO: Consistently just opening and closing positions less than 2 minutes to make profits is tick scalping.
-
-## Alpha Futures — https://help.alpha-futures.com/en/articles/9523389-countries-with-limitations
-- COUNTRY: To be able to trade with us, you need to be either a resident or a citizen of a non-restricted country.
-- COUNTRY: List of restricted countries below:
-
-## Alpha Futures — https://help.alpha-futures.com/en/articles/9820801-activating-your-qualified-account
-- AUTO: We recommend this be done DURING or BEFORE your Evaluation since our Compliance Team needs to manually approve.
 
 ## AquaFunded Futures — https://aquafunded.com/forex-funded-account
 - AUTO: If you breach the rules or parameters of our forex prop firm challenge, you will automatically be disqualified and will have to start again.
@@ -1622,6 +1582,9 @@
 ## City Traders Imperium — https://citytradersimperium.com/what-is-drawdown-in-prop-trading/
 - AUTO: Use platform alerts or automation to lock you out.
 
+## Crypto Fund Trader — https://cryptofundtrader.com/
+- AUTO: ea�c��/ ��S��p^�#%g�d�8�r�����r��ȿџ��@]T.��CxQ���h�Q2�M~p~~Ng�qz��...�Xu>y�]N���V��Q=�5���٭J�� +ֳSG�f�e����?��G�8�JY���i��)�Wbk8����
+
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
 - AUTO: Fast, automated systems
@@ -2563,6 +2526,22 @@
 - AUTO: Việc sử dụng EA của bên thứ ba có thể khiến bạn đối mặt với nguy cơ bị từ chối cấp Tài khoản FTMO nếu vi phạm quy định về hạn mức phân bổ vốn tối đa .
 - AUTO: Nếu EA của bạn gây ra tình trạng quá tải cho máy chủ nền tảng, chúng tôi có thể sẽ thông báo và yêu cầu bạn điều chỉnh logic hoặc thông số của EA trong chiến lược của bạn.
 
+## FXIFY — https://fxify.com/blog/a-week-in-the-life-of-a-funded-trader/
+- AUTO: A London session scalper operates nothing like an Asia session swing trader.
+- AUTO: Funded trader routines adapt to three variables: trading style (scalper, day trader, swing trader), market session (Asia, London, New York), and time zone, but most funded traders try to follow the same discipline structure of prep, execution, and review.
+- AUTO: For active traders (scalpers, day traders):
+- AUTO: Exit price and reason (target hit, stop hit, manual close?)
+- AUTO: Copy Trading Nancy Pelosi: Smart Money Or Meme Play?
+
+## FXIFY — https://fxify.com/blog/conviction-without-overtrading-funded-trading/
+- AUTO: A price level, a structure, a signal.
+- AUTO: Not “I will trade if it looks bullish.” The specific price at which the structure, level, or signal that defines the entry will be present.
+- AUTO: The specific signal is required alongside the price level.
+- AUTO: Before each trading day, the trader identifies which price levels are relevant today, what signal is required at those levels, and how many trades will be placed at most.
+
+## FXIFY — https://fxify.com/blog/funded-trader-day-trading-memes/
+- AUTO: Set an alert at your level and step away from the screen.
+
 ## FXIFY — https://fxify.com/faqs/all-faqs
 - AUTO: If you have trades open, they will automatically closed.
 
@@ -2683,6 +2662,11 @@
 - AUTO: The rules and conditions that applied when the Account was originally purchased do not automatically become permanently fixed merely because the same Account identifier and login credentials are retained.
 - AUTO: Section 7.10 is modified in respect of a 2-Step Solo Account so that all Expert Advisors and automated execution tools are prohibited, whether or not genuinely developed, owned, and controlled by the Trader.
 - AUTO: If the Account is closed, suspended, or terminated due to fraud, prohibited conduct, account misuse, false information, manual review outcome, compliance issue, chargeback, sanctions issue, or other serious breach, Finotive may withhold unpaid salary and any related Reward Payment.
+
+## Finotive Funding (CFD plan) — https://finotivefunding.com/next/checkout
+- AUTO: High Frequency Trading
+- AUTO: Below are the rules which are not applicable to the Solo plan: High Frequency Trading, Liquidity Abuse, Trading Limit"
+- AUTO: High Frequency Trading
 
 ## Finotive Funding (CFD plan) — https://finotivefunding.com/rules
 - AUTO: Every rule is in your dashboard, updated in real time and checked automatically, so challenge and payout reviews are fast.
@@ -3294,6 +3278,11 @@
 - AUTO: Is tick scalping legal?
 - COUNTRY: Are any countries restricted on FundedNext CFDs?
 
+## FundedNext Futures — https://fundednext.com/aml-policy
+- AUTO: In adherence to the legal obligations, a meticulous manual approval process is diligently undertaken for each transaction, employing the principles of due diligence.
+- AUTO: Within GrowthNext F.Z.E., a distinct and dedicated risk management unit exists, tasked with the meticulous manual examination of individual client profiles.
+- AUTO: conducts a meticulous manual review and approval of each transaction, applying the principles of due diligence.
+
 ## FundedNext Futures — https://fundednext.com/cfd-challenge-terms
 - AUTO: Risk Controls; Automatic Restrictions; Platform Integrity
 - AUTO: The Customer acknowledges that risk controls and enforcement measures may be applied automatically, including restricting trading and/or disabling functions when loss limits are reached.
@@ -3311,6 +3300,13 @@
 - AUTO: Without limitation, prohibited patterns may include excessive one-sided exposure, repeated "all-in" bets, grid trading, tick scalping, unrealistic order patterns, artificial trade fragmentation, account rolling, abusive patterns, or any comparable pattern which the Provider reasonably determines to be inconsistent with the evaluation purpose and indicative of abuse, manipulation, or circumvention.
 - AUTO: The Customer must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
 - AUTO: The Provider may apply measures, including through automated or manual systems, it deems appropriate to protect programme integrity, including warnings, restrictions, suspensions, profit adjustments, disqualification, termination, denial of progression, and permanent bans, and/or the withholding, suspension, adjustment, reversal, denial, or set-off of any Performance Reward.
+
+## FundedNext Futures — https://fundednext.com/cookie-policy
+- AUTO: Most browsers automatically accept cookies by default.
+- AUTO: Enabling these cookies is automatic and cannot be turned off, as they are necessary for the operation of the Website.
+- AUTO: In the case of automated processing based on your consent or performance of the contract, you have the right to receive the data in a structured, commonly used and machine-readable format and to have them transmitted by us to another personal data controller.
+- AUTO: Right not to be the subject of automated decision-making
+- AUTO: Except where processing is necessary for entering into, or performance of, a contract, where this is permitted by applicable law, or based on your express consent, you have the right not to be the subject of any decision which is based solely on automated processing, including profiling, which produces legal effects concerning you or similarly affects you to a significant extent.
 
 ## FundedNext Futures — https://fundednext.com/futures-challenge-terms
 - AUTO: Upon reaching or exceeding the applicable Maximum Loss Limit (MLL) or Daily Loss Limit (DLL), FundedNext reserves the right to automatically restrict trading activity on the affected account for a certain period of time or indefinitely.
@@ -3350,16 +3346,18 @@
 - AUTO: Should any ambiguity or question regarding intent or interpretation arise, it shall be resolved in a neutral manner and not automatically against the drafting party.
 
 ## FundedNext Futures — https://fundednext.com/privacy-policy
-- AUTO: Automated Processing, Profiling and Significant Decisions
-- AUTO: 5.2 Automatically Through Your Use of the Services
+- AUTO: Do We Use Automated Processing, Profiling or Make Significant Decisions?
+- AUTO: Automatically Through Your Use of the Services.
+- AUTO: Depending on your jurisdiction, you may have rights of access, rectification, erasure, restriction, portability, objection, withdrawal of consent, review of certain automated decisions and to lodge a complaint, as described in Section 15.
+- AUTO: 6.2 Automatically Through Your Use of the Services
 - AUTO: We collect certain technical, device, usage, behavioural, monitoring and activity data automatically when you access or use our website, systems, platform environment, dashboards, portals, communications interfaces or other parts of the Services.
 - AUTO: We process Personal Data to send service-related communications, account notices, legal notices, operational alerts, security messages, compliance-related requests and other communications necessary for the administration or protection of the Services and our relationship with you.
-- AUTO: 6.12 Phone-Based, SMS and Automated Outreach
+- AUTO: 7.12 Phone-Based, SMS and Automated Outreach
 - AUTO: Where permitted by applicable law, we may use the telephone number or other communication details that you provide to us to contact you regarding service matters, account administration, security, support, operational matters, programme updates, marketing communications or related outreach, including through manual, automated or AI-assisted means.
 - AUTO: timing patterns, behavioural indicators and usage signals;
 - AUTO: suspicious, irregular, prohibited or escalated activity signals; and
 - AUTO: For the avoidance of doubt, FundedNext may analyse account activity, behavioural patterns, technical signals, device associations and related data to detect direct or indirect attempts to misuse the Services, circumvent our rules, exploit the platform environment unfairly, obtain benefits improperly or interfere with the lawful and intended operation of the Services.
-- AUTO: Automated Processing, Profiling and Significant Decisions
+- AUTO: Do We Use Automated Processing, Profiling or Make Significant Decisions?
 - AUTO: Such processing may include profiling based on technical, behavioural, transactional, usage, verification, payout, account-linkage or payment-related signals.
 - AUTO: Where applicable data protection law grants you rights in relation to decisions based solely on automated processing that produce legal or similarly significant effects, FundedNext will implement such safeguards as are required by law, which may include review procedures and, where applicable, the opportunity to request human intervention.
 - AUTO: Nothing in this Notice shall be interpreted as limiting FundedNext's right to implement reasonable and proportionate automated or semi-automated controls designed to protect the Services, prevent fraud, preserve evidence, safeguard operational integrity, manage payment or security risks, or enforce contractual restrictions and platform rules.

@@ -1,4 +1,6 @@
 Can I use FTMO Points to subscribe to the FTMO Futures Evaluation? | FTMO.com
+New Year Sale: Up to 20% Off on Pro
+Claim Now
 {
 document.body.classList.toggle('no-scroll', value);
 });

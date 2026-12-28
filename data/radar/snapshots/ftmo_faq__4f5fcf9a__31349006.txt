@@ -1,4 +1,6 @@
 How does a Sim-Funded Account work from the technical side? | FTMO.com
+New Year Sale: Up to 20% Off on Pro
+Claim Now
 {
 document.body.classList.toggle('no-scroll', value);
 });

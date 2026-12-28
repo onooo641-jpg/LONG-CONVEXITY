@@ -1,4 +1,6 @@
 I paid for my Evaluation, when will I get the account? | FTMO.com
+New Year Sale: Up to 20% Off on Pro
+Claim Now
 {
 document.body.classList.toggle('no-scroll', value);
 });

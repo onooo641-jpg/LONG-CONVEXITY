@@ -372,7 +372,7 @@ What is the Swing account type, and how does it work?
 What is the Swing account type, and how does it work?
 What is an account type, and who is the Swing account type suitable for?
 Account type changes the account’s leverage, the rule for holding trades during market close, and the rule for news trading.
-Compared to the Standard account type, the FTMO Swing account type have:
+Compared to the Standard account type, the FTMO Swing account type has:
 No restrictions on trading during restricted news releases or holding positions past market close for more than 2 hours (e.g., over the weekend or overnight for equities), provided you avoid Forbidden Trading Practices .
 However, the account’s base leverage is reduced from 1:100 to 1:30 .
 For this reason, it is suitable for swing traders who need to hold positions for longer periods of time and allow trades sufficient time to develop. This account type is typically used by fundamental traders who expect market sentiment to persist for several days or weeks, or by technical traders who analyse higher timeframes.

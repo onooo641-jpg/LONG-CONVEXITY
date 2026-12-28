@@ -117,7 +117,7 @@ At Finotive Funding, we prioritise providing our traders
 with a reliable and efficient payout experience.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,678,334.79'
+$refs.odometer.textContent = '24,681,418.10'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24678334.79)
+odometer.update(24681418.1)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >
@@ -141,6 +141,18 @@ $
 total payouts
 updated daily
 Verified by
+$3,872.25
+chukwudi antonio O.
+🇨🇦
+100k Instant Funding
+$1,525.36
+CHO USEONG Z.
+🇰🇷
+100k Instant Funding
+$7,263.10
+MOHAMMAD A H A A.
+🇰🇼
+200k Finotive Pro
 $1,617.50
 LLEONARD B.
 🇪🇸
@@ -239,18 +251,6 @@ YEE MENG L.
 100k Instant Funding
 $2,470.34
 Daniel K.
-🇮🇹
-100k Instant Funding
-$1,009.08
-ولاء محمد ج.
-🇮🇶
-100k Instant Funding
-$1,022.15
-Vladimir K.
-🇷🇸
-100k Instant Funding
-$1,025.54
-Issam K.
 🇮🇹
 100k Instant Funding
 Grow With Us

@@ -1,0 +1,758 @@
+New Challenge · Finotive Funding
+Trader
+/
+New Challenge
+New Challenge
+{
+this.accountVariant = this.typeDefaultVariant[type];
+if (type !== 'instant_funding') {
+this.weekendHolding = false;
+}
+});
+this.$watch('accountVariant', () => {
+const sizes = this.variantSizes[this.challengeType + '|' + this.accountVariant] || [];
+if (! sizes.includes(this.balance)) {
+this.balance = sizes[0] ?? this.balance;
+}
+});
+},
+rememberSuccess() {
+try {
+sessionStorage.setItem('checkout_last_success', '1');
+} catch (e) {}
+},
+forgetSuccess() {
+try {
+sessionStorage.removeItem('checkout_last_success');
+} catch (e) {}
+},
+completeCheckout() {
+if (this.useCredits) {
+this.$dispatch('open-modal', 'confirmCreditSpend');
+return;
+}
+this.submitCheckout();
+},
+submitCheckout() {
+const wire = this.$wire;
+this.startProcessing();
+wire.complete().catch(() => {}).finally(() => {
+if (! wire.__instance.effects.redirect) {
+this.stopProcessing();
+}
+});
+},
+startProcessing() {
+this.isProcessing = true;
+this.dotsCount = 1;
+this.dotsInterval = setInterval(() => {
+this.dotsCount = this.dotsCount >= 3 ? 1 : this.dotsCount + 1;
+}, 700);
+},
+stopProcessing() {
+this.isProcessing = false;
+if (this.dotsInterval) {
+clearInterval(this.dotsInterval);
+this.dotsInterval = null;
+}
+},
+get currentView() {
+return this.activeStep;
+},
+goBack() {
+Livewire.navigate('https://finotivefunding.com/next/homepage')
+},
+}"
+x-on:open-discount-input.window="showDiscount = true"
+x-on:checkout-succeeded.window="rememberSuccess(); activeStep = 'success'; stopProcessing()"
+x-on:payment-initiated.window="stopProcessing()"
+x-on:stop-payyd-processing.window="stopProcessing()"
+x-on:confirm-credit-spend-continue.window="submitCheckout()">
+Start a new challenge
+Up to $200K in capital
+Keep up to 90% of profits
+Challenge and Pro fee refunded if in profit on the 30th funded day
+{
+accountVariant = 'two_step_solo_fx';
+$nextTick(() => $root.querySelector('[data-checkout-variant=challenge-two_step_solo_fx]')?.scrollIntoView({
+behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+block: 'center',
+}));
+});
+"
+class="v4-focus flex w-max max-w-full cursor-pointer items-center gap-2.5 self-start rounded-full border border-white/8 bg-linear-to-b from-v4-card-top to-v4-card-bottom py-[5px] pe-3.5 ps-1.5 text-start"
+>
+New
+Two-Step Solo FX from $12.50
+See it
+1
+Challenge Type
+A streamlined evaluation with clear profit targets and defined risk rules. Fee refunded if your account is in profit on the 30th funded day.
+Most Popular
+Challenge
+Evaluation
+Instant
+No evaluation
+Pro
++ Monthly salary
+2
+Pick Your Account
+Objectives Show Objectives
+Two-Step Solo FX
+Phase 1
+›
+Phase 2
+›
+Funded
+Profit Target
+10% / 5%
+Maximum drawdown
+10%
+Daily drawdown
+5%
+Min profitable days
+4 days
+Trading Period
+Unlimited
+Payout split
+80%
+One-Step Solo FX
+Challenge
+›
+Funded
+Profit Target
+10%
+Maximum drawdown
+7.5%
+Daily drawdown
+4%
+Min profitable days
+3 days
+Withdrawal frequency
+7 days
+Payout split
+up to 80%
+Most Popular
+Two-Step
+Challenge
+›
+Verification
+›
+Funded
+Profit Target
+7.5% / 5%
+Maximum drawdown
+9%
+Daily drawdown
+4.5%
+Min profitable days
+2 days
+Withdrawal frequency
+7 days
+Payout split
+up to 80%
+One-Step
+Challenge
+›
+Funded
+Profit Target
+10%
+Maximum drawdown
+7.5%
+Daily drawdown
+4%
+Min profitable days
+3 days
+Withdrawal frequency
+7 days
+Payout split
+up to 80%
+Standard Solo FX
+Instant
+›
+Funded
+Profit Target
+—
+Maximum drawdown
+7%
+Daily drawdown
+3.5%
+Min profitable days
+0 days
+Withdrawal frequency
+7 days
+Payout split
+up to 75%
+Standard
+Instant
+›
+Funded
+Profit Target
+—
+Maximum drawdown
+7%
+Daily drawdown
+3.5%
+Min profitable days
+0 days
+Withdrawal frequency
+7 days
+Payout split
+up to 75%
+Lite
+Instant
+›
+Funded
+Profit Target
+—
+Maximum drawdown
+6%
+Daily drawdown
+3%
+Min profitable days
+5 days
+Withdrawal frequency
+14 days
+Payout split
+up to 70%
+Two-Step
+Challenge
+›
+Verification
+›
+Funded
+Profit Target
+7.5% / 5%
+Maximum drawdown
+10%
+Daily drawdown
+5%
+Min profitable days
+2 days
+Withdrawal frequency
+7 days
+Payout split
+up to 80%
+One-Step
+Challenge
+›
+Funded
+Profit Target
+10%
+Maximum drawdown
+8%
+Daily drawdown
+4%
+Min profitable days
+3 days
+Withdrawal frequency
+7 days
+Payout split
+up to 80%
+Why Solo FX
+Next to the standard Two-Step
+Reduced Commissions
+$2.50
+$5
+Increased Drawdown Limits
+10% / 5%
+9% / 4.5%
+Rules
+The Solo plan strips back some of the rules applied to other accounts to give a simpler trading experience. Below are the rules which are not applicable to the Solo plan:
+High Frequency Trading
+Liquidity Abuse
+Trading Limit
+this.place(panel, pointer.left + 12, pointer.top + 16, pointer.top - 12))
+},
+anchor() {
+let panel = this.$refs.panel
+this.$nextTick(() => {
+let box = this.$el.getBoundingClientRect()
+this.place(panel, box.left, box.bottom + 8, box.top - 8)
+})
+},
+place(panel, left, top, above) {
+if (! this.open || panel.hidden) return
+panel.style.left = '0px'
+panel.style.top = '0px'
+let origin = panel.getBoundingClientRect()
+let edge = 16
+let width = document.documentElement.clientWidth
+let height = document.documentElement.clientHeight
+if (top + origin.height > height - edge) top = above - origin.height
+left = Math.max(edge, Math.min(left, width - origin.width - edge))
+top = Math.max(edge, Math.min(top, height - origin.height - edge))
+panel.style.left = (left - origin.left) + 'px'
+panel.style.top = (top - origin.top) + 'px'
+},
+close() {
+this.pinned = false
+this.open = false
+},
+}"
+x-on:mouseenter="open = true; follow($event)"
+x-on:mousemove="pinned || follow($event)"
+x-on:mouseleave="pinned || (open = false)"
+x-on:focusin="open = true; anchor()"
+x-on:focusout="pinned || (open = false)"
+x-on:click="if (pinnable) { pinned = ! pinned; open = pinned; pinned && follow($event) }"
+x-on:resize.window.debounce.250ms="open && anchor()"
+x-on:scroll.window.capture.passive="open && anchor()"
+x-on:click.outside="close()"
+x-on:keydown.escape.window="close()"
+x-id="['v4-tooltip']"
+x-bind:aria-describedby="$id('v4-tooltip')"
+tabindex="0"
+class="v4-focus relative inline-flex cursor-default rounded-v4-sm rounded-full text-v4-fg not-pointer-coarse:hidden" aria-label="Rules: The Solo plan strips back some of the rules applied to other accounts to give a simpler trading experience. Below are the rules which are not applicable to the Solo plan: High Frequency Trading, Liquidity Abuse, Trading Limit"
+>
+The Solo plan strips back some of the rules applied to other accounts to give a simpler trading experience. Below are the rules which are not applicable to the Solo plan:
+High Frequency Trading
+Liquidity Abuse
+Trading Limit
+Simpler
+3 rules off
+Forex only on MT5
+Targets 10% then 5%
+4 days of 0.5%
+80% profit split
+14 days to your first payout
+Weekly after that
+3
+Account Balance
+Trading Account Currency:
+USD
+GBP
+EUR
+$ 2,500
+$ 12.50
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 12.50
+$ 5,000
+$ 22.50
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 22.50
+Best value
+$ 10,000
+$ 40
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 40
+$ 25,000
+$ 100
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 100
+$ 50,000
+$ 175
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 175
+$ 100,000
+$ 325
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 325
+$ 200,000
+$ 600
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 600
+$ 2,500
+$ 20
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 20
+$ 5,000
+$ 35
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 35
+$ 10,000
+$ 55
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 55
+$ 25,000
+$ 125
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 125
+$ 50,000
+$ 225
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 225
+$ 100,000
+$ 325
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 325
+$ 200,000
+$ 580
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 580
+$ 2,500
+$ 30
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 30
+$ 5,000
+$ 55
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 55
+$ 10,000
+$ 100
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 100
+$ 25,000
+$ 225
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 225
+$ 50,000
+$ 440
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 440
+Most Popular
+$ 100,000
+$ 595
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 595
+$ 200,000
+$ 995
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 995
+$ 2,500
+$ 40
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 40
+$ 5,000
+$ 70
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 70
+$ 10,000
+$ 110
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 110
+$ 25,000
+$ 250
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 250
+$ 50,000
+$ 450
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 450
+$ 100,000
+$ 650
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 650
+$ 200,000
+$ 1,160
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 1,160
+$ 2,500
+$ 75
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 75
+$ 5,000
+$ 137.50
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 137.50
+$ 10,000
+$ 250
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 250
+$ 25,000
+$ 550
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 550
+$ 50,000
+$ 950
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 950
+$ 100,000
+$ 1,637.50
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 1,637.50
+$ 2,500
+$ 150
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 150
+$ 5,000
+$ 275
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 275
+$ 10,000
+$ 500
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 500
+$ 25,000
+$ 1,100
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 1,100
+$ 50,000
+$ 1,900
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 1,900
+$ 100,000
+$ 3,275
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 3,275
+$ 2,500
+$ 75
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 75
+$ 5,000
+$ 139
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 139
+$ 10,000
+$ 250
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 250
+$ 25,000
+$ 550
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 550
+$ 50,000
+$ 950
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 950
+$ 100,000
+$ 1,639
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 1,639
+$ 50,000
+$ 469
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 469
+$ 100,000
+$ 744
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 744
+$ 200,000
+$ 1,484
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 1,484
+$ 50,000
+$ 514
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 514
+$ 100,000
+$ 914
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 914
+$ 200,000
+$ 1,799
+0 || 0 > 0" x-cloak class="text-xs font-medium text-v4-faint line-through" dir="ltr">
+$ 1,799
+Solo FX is traded on MetaTrader 5.
+Used Allocation
+Total allocation you've already used from your allowed limit.
+this.place(panel, pointer.left + 12, pointer.top + 16, pointer.top - 12))
+},
+anchor() {
+let panel = this.$refs.panel
+this.$nextTick(() => {
+let box = this.$el.getBoundingClientRect()
+this.place(panel, box.left, box.bottom + 8, box.top - 8)
+})
+},
+place(panel, left, top, above) {
+if (! this.open || panel.hidden) return
+panel.style.left = '0px'
+panel.style.top = '0px'
+let origin = panel.getBoundingClientRect()
+let edge = 16
+let width = document.documentElement.clientWidth
+let height = document.documentElement.clientHeight
+if (top + origin.height > height - edge) top = above - origin.height
+left = Math.max(edge, Math.min(left, width - origin.width - edge))
+top = Math.max(edge, Math.min(top, height - origin.height - edge))
+panel.style.left = (left - origin.left) + 'px'
+panel.style.top = (top - origin.top) + 'px'
+},
+close() {
+this.pinned = false
+this.open = false
+},
+}"
+x-on:mouseenter="open = true; follow($event)"
+x-on:mousemove="pinned || follow($event)"
+x-on:mouseleave="pinned || (open = false)"
+x-on:focusin="open = true; anchor()"
+x-on:focusout="pinned || (open = false)"
+x-on:click="if (pinnable) { pinned = ! pinned; open = pinned; pinned && follow($event) }"
+x-on:resize.window.debounce.250ms="open && anchor()"
+x-on:scroll.window.capture.passive="open && anchor()"
+x-on:click.outside="close()"
+x-on:keydown.escape.window="close()"
+x-id="['v4-tooltip']"
+x-bind:aria-describedby="$id('v4-tooltip')"
+tabindex="0"
+class="v4-focus relative inline-flex cursor-default rounded-v4-sm rounded-full align-middle text-v4-muted not-pointer-coarse:hidden"
+>
+Total allocation you've already used from your allowed limit.
+0
+Remaining
+Remaining allocation you can still use within your limit.
+this.place(panel, pointer.left + 12, pointer.top + 16, pointer.top - 12))
+},
+anchor() {
+let panel = this.$refs.panel
+this.$nextTick(() => {
+let box = this.$el.getBoundingClientRect()
+this.place(panel, box.left, box.bottom + 8, box.top - 8)
+})
+},
+place(panel, left, top, above) {
+if (! this.open || panel.hidden) return
+panel.style.left = '0px'
+panel.style.top = '0px'
+let origin = panel.getBoundingClientRect()
+let edge = 16
+let width = document.documentElement.clientWidth
+let height = document.documentElement.clientHeight
+if (top + origin.height > height - edge) top = above - origin.height
+left = Math.max(edge, Math.min(left, width - origin.width - edge))
+top = Math.max(edge, Math.min(top, height - origin.height - edge))
+panel.style.left = (left - origin.left) + 'px'
+panel.style.top = (top - origin.top) + 'px'
+},
+close() {
+this.pinned = false
+this.open = false
+},
+}"
+x-on:mouseenter="open = true; follow($event)"
+x-on:mousemove="pinned || follow($event)"
+x-on:mouseleave="pinned || (open = false)"
+x-on:focusin="open = true; anchor()"
+x-on:focusout="pinned || (open = false)"
+x-on:click="if (pinnable) { pinned = ! pinned; open = pinned; pinned && follow($event) }"
+x-on:resize.window.debounce.250ms="open && anchor()"
+x-on:scroll.window.capture.passive="open && anchor()"
+x-on:click.outside="close()"
+x-on:keydown.escape.window="close()"
+x-id="['v4-tooltip']"
+x-bind:aria-describedby="$id('v4-tooltip')"
+tabindex="0"
+class="v4-focus relative inline-flex cursor-default rounded-v4-sm rounded-full align-middle text-v4-muted not-pointer-coarse:hidden"
+>
+Remaining allocation you can still use within your limit.
+600,000
+4
+Platform
+MetaTrader 5
+5
+Add-ons
+optional
+Swap-Free account
+Zero swap & interest fees
+0" dir="ltr" class="shrink-0 text-[13px] leading-[19.5px] font-semibold text-v4-fg-2 tabular-nums">+ $
+Weekend Holding
+Hold over the weekend
+0" dir="ltr" class="shrink-0 text-[13px] leading-[19.5px] font-semibold text-v4-fg-2 tabular-nums">+ $
+Need some help?
+We're here for you, write us a message.
+Chat with us
+Summary
+Challenge
+$50,000 account · USD · MetaTrader 5
+$50K Challenge Two Step
+$440
+Total
+$440
+Refundable
+$refs.discountInput.focus())"
+class="v4-focus self-start cursor-pointer rounded-v4-sm text-[13px] leading-[19.5px] font-medium text-v4-muted underline decoration-1 underline-offset-2 transition-colors duration-150 v4-hover:text-v4-fg"
+>
+Have a discount code?
+Discount code
+Apply
+Payment method
+Credit or debit card
+PayPal
+Pay with PayPal balance or card
+Cryptocurrency
+Provided by Confirmo
+Use FINCRYPTO for 15% off
+Finotive Pay
+Pay from your balance
+Use FINOTIVEPAY for 25% off + 5% extra capital
+Sign up to continue
+Already have an account?
+Log in
+Secure checkout
+Fee refunded if in profit on the 30th funded day
+Total
+$440
+Refundable
+Sign up to continue
+Already have an account?
+Log in
+Purchase Successful
+Head to your dashboard for challenge details and rules. You'll receive a receipt, and you can download it anytime from Billing in Settings.
+Challenge
+✦
+Two stages
+$50,000 Account
+Purchase Receipt
+{
+this.dotsCount = this.dotsCount >= 3 ? 1 : this.dotsCount + 1;
+}, 700);
+},
+stop() {
+this.isDownloading = false;
+if (this.dotsInterval) {
+clearInterval(this.dotsInterval);
+this.dotsInterval = null;
+}
+},
+}"
+class="flex flex-col items-end gap-1"
+>
+stop())"
+x-bind:disabled="isDownloading"
+class="text-primary-600 flex cursor-pointer items-center gap-2 text-sm font-medium"
+>
+Download
+Generating
+Go to Dashboard
+Before you proceed
+Please be aware that this action is irreversible, and credits cannot be refunded.
+Unfinished payments will result in a loss of credits.
+Cancel
+Continue
+120) {
+clearInterval(this.pollInterval);
+this.$dispatch('stop-payyd-processing');
+return;
+}
+try {
+const url = await $wire.checkPaymentUrl(this.paymentId);
+if (url) {
+clearInterval(this.pollInterval);
+window.location.href = url;
+}
+} catch (error) {
+console.error('Error checking payment URL:', error);
+}
+},
+startPolling(paymentId) {
+this.paymentId = paymentId;
+this.attempts = 0;
+this.pollInterval = setInterval(() => this.pollPaymentUrl(), 500);
+}
+}"
+x-on:wait-for-payment-url.window="startPolling($event.detail.paymentId)"
+>
+{
+if (typeof window.Pay === 'undefined') {
+showError('Card payment could not be loaded. Please disable any ad or script blocker, refresh the page, or choose another payment method.')
+return
+}
+shown = true
+client ??= window.Pay.com({
+identifier: '674647700221722624',
+})
+const checkout = client.checkout({ token: event.detail.client_secret });
+checkout.on(checkout.EVENT_TYPES.CONTENT_READY, () => setTimeout(() => loading = false, 500))
+checkout.on(checkout.EVENT_TYPES.PAYMENT_SUCCESS, () => window.location.href = 'https://finotivefunding.com/next/homepage')
+checkout.on(checkout.EVENT_TYPES.PAYMENT_FAILURE, event => showError(event.message))
+$nextTick(() => checkout.universal({
+container: '#paycom-container',
+locale: 'en-US',
+}))
+}"
+class="relative z-10"
+role="dialog"
+aria-modal="true"
+>

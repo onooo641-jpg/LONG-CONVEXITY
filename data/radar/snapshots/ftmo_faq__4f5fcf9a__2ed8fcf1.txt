@@ -1,4 +1,6 @@
 What is the legal relationship between an FTMO Trader and FTMO after signing the FTMO Futures Sim-Funded Account Terms & Conditions? | FTMO.com
+New Year Sale: Up to 20% Off on Pro
+Claim Now
 {
 document.body.classList.toggle('no-scroll', value);
 });
