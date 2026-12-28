@@ -2981,3 +2981,5 @@ Jx pasted `PAST_PRICES.txt` (raw file not committed; the paste lacks only the cl
 - 2026-12-29 FP93 (docs/PREREG_FP93_20261229.md): payout chance to 93%? FAIL at $154 without a cost: funded 0.6% until the first payout 81.9 / 92.8% but a $200 payout instead of $440 and year 1 -4 / -9%; plan C with a third try 82.1 / 93.5% ($222 at most). Plan C stays; a third try is Jx's money decision, only if both fail.
 
 - 2026-12-29 auto_pc run 52329613168 (clean-only challenge file and the switch back after a payout): ALL OK; past_check and cmc_pc also passed.
+
+- 2026-12-28 first trial trade, checked against Yahoo minute bars (`today_check.yml`, run 52338775772; `scripts/today_check.py`): ^NDX 09:30-09:36 -66.2 (sell, clean 0.99), NQ -73.8 (0.84); 09:36 ^NDX open 27,748.10 against the fill 27,745.32; 59.7-point stop touched 10:11 NY (^NDX) / 10:10 (NQ); best +95.5 points at 09:43. Still to read from FOR_CLAUDE.txt: exit price, slippage, stop/target attached, spread.
