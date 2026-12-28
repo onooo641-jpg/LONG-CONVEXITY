@@ -1,0 +1,6 @@
+16-23 table (challenge 1.7%)    5,294/yr | first money day  56 | own cash  203 / bad  663 | fees   898/yr | first 365 days average  4,215
+16-23 A every morning 1.4%      5,213/yr | first money day  67 | own cash  145 / bad  515 | fees   858/yr | first 365 days average  4,011
+16-23 B clean only 1.4%         4,283/yr | first money day  87 | own cash  145 / bad  374 | fees   642/yr | first 365 days average  3,283
+24-26 table (challenge 1.7%)    5,783/yr | first money day  50 | own cash  145 / bad  438 | fees   704/yr | first 365 days average  4,740
+24-26 A every morning 1.4%      5,633/yr | first money day  60 | own cash  145 / bad  370 | fees   673/yr | first 365 days average  4,404
+24-26 B clean only 1.4%         5,232/yr | first money day  71 | own cash   77 / bad  226 | fees   489/yr | first 365 days average  4,171

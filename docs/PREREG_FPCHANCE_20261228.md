@@ -24,3 +24,10 @@ Seen on 2016-23, seeds 2001-2002: today's trade and size, but in the challenge o
 
 ## Result addendum (28 Dec 2026): FAIL under its rule (money in 2016-23), shown to Jx as a trade-off
 Chance with $154: 63.4 -> 70.9% (2016-23), 74.2 -> 86.9% (2024-26); quick payouts 64.0 -> 70.6%, 71.5 -> 87.1%. Typical day 49 -> 65 and 50 -> 64. Average after a year -5.1% / -3.9% in 2016-23 (limit -2%), +7.9% / +12.4% in 2024-26. Chance also higher at full and bad edge (+5.5 to +16.1 points). Stop 0.20 adds nothing on top. Not adopted; Jx may choose it. No bot change needed in the code, only a settings file.
+
+## Addendum 2 (28 Dec 2026): clean mornings only until the first payout
+Found by the long-run check (`docs/jx_runs/fpchance_year_20261228.txt`): with every failed account bought again, clean-only challenges earn 4,283 / 5,232 a year against 5,213 / 5,633 for every morning at 1.4%. The better chance only matters while the money is Jx's own.
+- **C:** challenges on clean mornings only until the first payout has been requested; every morning in later challenges. Known at the decision: whether a payout was requested.
+- **Shown, fresh seeds 2021-2026, both periods, slow, edge 57%:** A, B and C with the $154 limit (chance, day, average after a year) and without it (profit a year).
+- **Recommended to Jx only if** C's chance equals B's (same rule before the first payout) and its long-run profit is at most 3% below A in both periods; otherwise the loss is stated next to it.
+- Command: `COSTLIM=1 uv run python -u -m scripts.fpchance_year_20261228 c`
