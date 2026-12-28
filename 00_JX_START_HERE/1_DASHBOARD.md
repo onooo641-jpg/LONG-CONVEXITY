@@ -554,6 +554,16 @@ Before you pay: the page must still say **1-Step Flex, $10K, 2% daily limit, Bi-
 2016-23 / 2024-26, slowest payouts. If `XMAS22` has ended when you buy: a real friend's FundingPips referral code gives 20% off a first purchase (official, no end date shown), so about $62 and $130 in total. FundingPips' free competition doesn't allow bots. Not tried at checkout yet.
 
 ## Waiting on you
+
+**Your choice before buying (28 Dec), FundingPips $10K, two tries for $154 at most** (backtest, 2016-23 / 2024-26):
+
+| | Every morning (now) | Clean mornings only until the first payout |
+|---|---|---|
+| Chance of a payout | 61% / 73% | **71% / 86%** |
+| Typical day of the first payout | 49 / 50 | 64 / 65 |
+| Average money after a year | $2,574 / $3,458 | **$2,878 / $3,838** |
+| Long run, failed accounts bought again | $5,088 / $5,661 a year | $5,002 / $5,587 a year |
+
 1. **FundingPips free trial: running since 27 December.** START finished, the bot is on NDX100, first trade Monday 28 December around 10:36pm. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in. **Past-prices check: PASSED (28 Dec), so 3 clean trades are enough.** 45 mornings on FundingPips' own prices: usual spread 1.0 points (worst 4.65), average jump past the stop 1.3 points (worst 5.3), same direction as our data on 39 of 39 shared days. After the third clean trade send Claude `FOR_CLAUDE.txt` from the desktop (it includes the US100 specification, so no screenshot is needed). Then buy, Thursday 31 December at the earliest. **Discount for a first purchase (checked 27 Dec, not tried at checkout):** `XMAS22` 22% off **and 90% instead of 80% on the first payout**; review sites say the $10K 1-Step Flex qualifies ([tested](#christmas-gifts-27-dec)). End date unknown, else `BRIDGE` 22% (coupon site, last checked there 22 Dec), else a friend's Refer a Friend code, 20% off any account (official page). $77 becomes about $60-62. All figures here still use $77.
 2. **Then one $10K 1-Step Flex, 2% daily limit, $77, Bi-Weekly 80%.** Payout by card or crypto (from $100; bank and Rise need $500). Keep about **$660** ready in total (bad case, 1 in 20).
 3. **CMC (optional, after FundingPips):** the bot is ready. Nothing to do now. When you want it: [five steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec).

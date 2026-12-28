@@ -31,3 +31,6 @@ Found by the long-run check (`docs/jx_runs/fpchance_year_20261228.txt`): with ev
 - **Shown, fresh seeds 2021-2026, both periods, slow, edge 57%:** A, B and C with the $154 limit (chance, day, average after a year) and without it (profit a year).
 - **Recommended to Jx only if** C's chance equals B's (same rule before the first payout) and its long-run profit is at most 3% below A in both periods; otherwise the loss is stated next to it.
 - Command: `COSTLIM=1 uv run python -u -m scripts.fpchance_year_20261228 c`
+
+## Result addendum 2: C meets its rule, recommended to Jx
+With $154: chance 61.4 -> 71.3% and 73.1 -> 86.3% (same as B), typical day 49 -> 64 and 50 -> 65, average after a year 2,574 -> 2,878 (+12%) and 3,458 -> 3,838 (+11%). Long run, every failed account bought again: 5,088 -> 5,002 (-1.7%) and 5,661 -> 5,587 (-1.3%). Slower, so Jx decides. If yes: one more settings file; START must switch back to every morning after the first payout.

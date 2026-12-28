@@ -1,0 +1,8 @@
+16-23 table (challenge 1.7%)    5,234/yr | first money day  53 | own cash  149 / bad  656 | fees   900/yr | first 365 days average  4,125 | with $154: payout 54.9% day 37, after a year  2,436
+16-23 A every morning 1.4%      5,088/yr | first money day  67 | own cash  145 / bad  511 | fees   856/yr | first 365 days average  3,809 | with $154: payout 61.4% day 49, after a year  2,574
+16-23 B clean only 1.4%         4,283/yr | first money day  86 | own cash  145 / bad  387 | fees   646/yr | first 365 days average  3,224 | with $154: payout 71.3% day 64, after a year  2,610
+16-23 C clean to 1st payout     5,002/yr | first money day  86 | own cash  145 / bad  434 | fees   826/yr | first 365 days average  3,548 | with $154: payout 71.3% day 64, after a year  2,878
+24-26 table (challenge 1.7%)    5,779/yr | first money day  50 | own cash  145 / bad  511 | fees   691/yr | first 365 days average  4,641 | with $154: payout 59.8% day 42, after a year  2,918
+24-26 A every morning 1.4%      5,661/yr | first money day  59 | own cash  145 / bad  370 | fees   661/yr | first 365 days average  4,378 | with $154: payout 73.1% day 50, after a year  3,458
+24-26 B clean only 1.4%         5,253/yr | first money day  74 | own cash   77 / bad  290 | fees   478/yr | first 365 days average  4,061 | with $154: payout 86.3% day 65, after a year  3,745
+24-26 C clean to 1st payout     5,587/yr | first money day  74 | own cash   77 / bad  290 | fees   639/yr | first 365 days average  4,178 | with $154: payout 86.3% day 65, after a year  3,838
