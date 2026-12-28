@@ -155,6 +155,11 @@ try {
     Check 'nightly check' (Repair-Bot $t 30) 'restarted'
     Start-Sleep 10; Check 'exactly one came back' (@(Starts).Count - $b) 1
     Check 'one chart' @(Charts).Count 1
+    # START while a trade is open: nothing changes, and after a shutdown the bot comes back with the same settings
+    $was = (Get-Stage $t)['settings']; $b = @(Starts).Count
+    Resume-Open $t; Check 'open trade, bot running: left alone' (@(Starts).Count - $b) 0
+    Close-Terminal $t; Resume-Open $t
+    Check 'open trade after a shutdown: bot is back' "$(Test-Bot $t) $(@(Starts).Count - $b) $((Get-Stage $t)['settings'] -eq $was)" 'True 1 True'
     Check 'wake-up set' ([bool](Get-ScheduledTask OpeningDriveNight -ErrorAction SilentlyContinue)) 'True'
     Write-Status
     $desk = [Environment]::GetFolderPath('Desktop'); $r = Get-Content (Join-Path $desk 'FOR_CLAUDE.txt') -Raw

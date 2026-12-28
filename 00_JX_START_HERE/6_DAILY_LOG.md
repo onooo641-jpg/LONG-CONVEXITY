@@ -5,6 +5,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 29 Dec
 
+**START after a shutdown during an open trade:** it said "nothing to do" without starting the bot again, so the 4:56am close would have been missed (the stop and target still work without the PC). Fixed in the new ZIP.
+
 **What if fewer than 2 in 10 trades win?** Your plan, $154 at most (2016-23 / 2024-26):
 
 | Trades that win | Payout chance | Average after a year |

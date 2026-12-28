@@ -2985,3 +2985,5 @@ Jx pasted `PAST_PRICES.txt` (raw file not committed; the paste lacks only the cl
 - 2026-12-28 first trial trade, checked against Yahoo minute bars (`today_check.yml`, run 52338775772; `scripts/today_check.py`): ^NDX 09:30-09:36 -66.2 (sell, clean 0.99), NQ -73.8 (0.84); 09:36 ^NDX open 27,748.10 against the fill 27,745.32; 59.7-point stop touched 10:11 NY (^NDX) / 10:10 (NQ); best +95.5 points at 09:43. Still to read from FOR_CLAUDE.txt: exit price, slippage, stop/target attached, spread.
 
 - 2026-12-29 WINRATE (docs/PREREG_WINRATE_20261229.md, information only): plan C breaks even at about 10-12% winning trades; yearly win rate since 2016 was 16-22%, worst 60 / 125 / 250 trades in a row 8.3 / 13.6 / 15.6%.
+
+- 2026-12-29 setup.ps1: START with an open trade returned without checking that the bot runs; now `Resume-Open` brings it back (test in setup_mt5.ps1).

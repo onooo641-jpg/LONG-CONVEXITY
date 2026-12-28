@@ -45,7 +45,7 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 **What happens at night:** the PC wakes at 10:12pm Malaysia time (9:12pm in US summer time), Monday to Friday, checks that the bot is running and restarts it if not. The bot trades at 10:36pm. The PC sleeps about 3 minutes after the trade closes: about 2 hours on an average night, until about 5am on about 1 night in 8. If you are using the PC, it stays on.
 - `BOT STATUS.txt` on the desktop says in one line what to do: nothing, target reached, payout ready, or a problem.
 - `night_log.txt` in the bot's folder shows each night, with PROBLEM or WARNING if something was wrong.
-- If the PC or MT5 was restarted: log in to Windows. The bot comes back at the next wake-up, or right away if you double-click START.
+- If the PC or MT5 was restarted: log in to Windows. The bot comes back at the next wake-up, or right away if you double-click START (new, 29 Dec: also while a trade is open).
 - If the trial isn't $10K, START adjusts the size by itself.
 - **Tested (26 Dec)** on a Windows server with a real MT5: installing MT5, trial, bought account, reset, passed, two payouts, a restart. Always the right settings and exactly one bot. The logins were simulated. The same steps without anybody at the PC: tested 27 Dec. Clean mornings only until the first payout, and the switch back: tested 29 Dec, all checks passed. A real FundingPips trial login: worked on 27 Dec (in MT5 search for **FundingPips**, take **FundingPips Corp**, existing account, server **FundingPips-Trial**). **Not tested:** a real trade there, how FundingPips books a payout, a real phone message, and whether your PC wakes up (START offers that test the first time).
 

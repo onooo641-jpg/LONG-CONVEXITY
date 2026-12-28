@@ -274,11 +274,20 @@ function Set-Bot($T, $P, [string]$Key, [double]$Size, [bool]$NewLog, [int]$N) {
     if ("$start" -notlike "*$want*") { throw "The bot started with other settings than expected ($want)." }
 }
 
+# START while a trade is open: changes nothing, but brings the bot back if the PC was shut down, because it has to close the trade at 4:56am
+function Resume-Open($T) {
+    if (Test-Bot $T) { Write-Host 'A trade is open. All good, nothing to do. Come back after it has closed.' -ForegroundColor Green; return }
+    Write-Host 'A trade is open and the bot was not running. Starting it again...'
+    $r = Repair-Bot $T
+    if ($r -notin 'running', 'restarted') { throw "The bot did not come back ($r). The stop and the target still work. Double-click START again." }
+    Write-Host 'DONE. The bot is running again and looks after the open trade. Leave the PC on until the trade has closed.' -ForegroundColor Green
+}
+
 function Invoke-Start {
     $t = Select-Terminal
     $old = Get-Stage $t; $ny = Get-Ny; $m = $ny.Hour * 60 + $ny.Minute
     if (-not $Offline) {
-        if ((Get-BotState @(Read-Journals) $ny) -eq 'open') { Write-Host 'A trade is open. All good, nothing to do. Come back after it has closed.' -ForegroundColor Green; return }
+        if ((Get-BotState @(Read-Journals) $ny) -eq 'open') { Resume-Open $t; return }
         if ($ny.DayOfWeek -notin 'Saturday', 'Sunday' -and $m -ge 555 -and $m -le 585) { Write-Host 'The market opens about now, so nothing was changed. Double-click START again in half an hour.' -ForegroundColor Yellow; return }
     }
     Write-Host 'Working for 1 to 3 minutes. MT5 opens and closes by itself. Do not touch it.'
