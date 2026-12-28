@@ -5,6 +5,17 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 29 Dec
 
+**Can the payout chance reach 93%?** 60 versions tested on your plan (chance in 2016-23 / 2024-26):
+
+| | Chance | First payout | Typical day |
+|---|---|---|---|
+| Your plan, two tries ($154) | 73% / 87% | about $440 | 65 / 63 |
+| Your plan, a third try allowed ($222) | 82% / **93.5%** | about $440 | 72 / 65 |
+| Smaller funded trades (0.6%) until the first payout, two tries | 82% / **93%** | about $200 | 73 / 68 |
+| Very small trades everywhere, two tries | 95% / **99%** | about $200 | 242 / 259 |
+
+Nothing changes: the smaller trades raise the chance mostly by making the payout smaller.
+
 **The same idea at the other $10K firms** (clean mornings only in the challenge until the first payout). It passes at two: **Finotive** 53% / 57% -> 60% / 68% chance with two tries, 9-12 days slower; **Audacity** 28% / 35% -> 35% / 45%, 8-12 days slower. First-year money goes up 11-25%, long-run profit down 1-2%. At WSFunded, FTMO and BrightFunded the chance also rises, but the first payout comes 16-31 days later. No real gain at AIFO and CMC; FXIFY could not be measured this way. Nothing to do: these files get made if you buy there.
 
 ## 28 Dec

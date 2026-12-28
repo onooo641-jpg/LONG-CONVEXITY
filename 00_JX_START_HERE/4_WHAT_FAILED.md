@@ -237,3 +237,5 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | Bigger challenge size from day one at CMC and Audacity | 25 Dec 2026 | +45% to +135%, but bad-case cash goes up |
 
 **28 Dec, a trade that wins more often (FundingPips $10K challenge):** 98 versions with wider stops and nearer targets. Up to 51% winning trades and up to 79% payout chance, but 150-250 days to the first payout and about half the money. Not used.
+
+**29 Dec, a 93% payout chance for $154 (FundingPips $10K):** reachable only with smaller trades: half the first payout, or about 8 months of waiting. Not used.
