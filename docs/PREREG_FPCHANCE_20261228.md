@@ -34,3 +34,5 @@ Found by the long-run check (`docs/jx_runs/fpchance_year_20261228.txt`): with ev
 
 ## Result addendum 2: C meets its rule, recommended to Jx
 With $154: chance 61.4 -> 71.3% and 73.1 -> 86.3% (same as B), typical day 49 -> 64 and 50 -> 65, average after a year 2,574 -> 2,878 (+12%) and 3,458 -> 3,838 (+11%). Long run, every failed account bought again: 5,088 -> 5,002 (-1.7%) and 5,661 -> 5,587 (-1.3%). Slower, so Jx decides. If yes: one more settings file; START must switch back to every morning after the first payout.
+
+**Adopted by Jx on 29 Dec 2026 (Malaysia):** C, switching to every morning once a payout has arrived.

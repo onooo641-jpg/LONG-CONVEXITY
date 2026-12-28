@@ -19,7 +19,7 @@ START installs MT5 if it isn't there (press **Finish**; press **Cancel** when MT
 
 | What happened | What the PC does alone | What only you can do |
 |---|---|---|
-| New account bought, or passed | Loads the right settings | Log in to it once in MT5, tick **Save password** |
+| New account bought, or passed | Loads the right settings (bought account: clean mornings only until your first payout, then every morning) | Log in to it once in MT5, tick **Save password** |
 | Account reset | Back to challenge settings | Press Reset and pay |
 | Payout | Counts it, changes the risk | Press the payout button |
 | Failed, second try failed, one year over, new holiday calendar | Tells you what to do next | Decide and pay |
@@ -35,6 +35,8 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 **Every evening:** leave MT5 open and put the PC to **sleep, not shut down**, plugged in, a laptop's lid open.
 
 **Shorter trial: done, passed on 28 Dec (3 clean trades are enough).** How it worked: [CheckPastPrices.zip](CheckPastPrices.zip): unpack, double-click CHECK between 6am and 9pm, wait for DONE (5 to 30 minutes), send Claude `PAST_PRICES.txt` from the desktop. It reads FundingPips' past prices, never trades, and starts the bot again. If it passes, 3 clean trades replace 5 to 10.
+
+**When you buy (new, 29 Dec): download [OpeningDriveBot.zip](OpeningDriveBot.zip) again**, extract it, and double-click START in the new folder. It holds the new challenge settings. Leave the trial as it is.
 
 **After 3 clean trades:** send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
 
@@ -161,7 +163,7 @@ Settings: challenge 2% on clean mornings, 1.5% on messy ones only above +5%, clo
 
 ## FundingPips $10K and $25K: which file, when (25 Dec)
 
-1. Challenge: **`fundingpips10k_challenge_budget154`** (1.4%, for your $154 budget; also after a reset). `fundingpips10k_challenge` (1.7%) is only for an open budget.
+1. Challenge, until your first payout: **`fundingpips10k_challenge_until_first_payout`** (1.4%, clean mornings only, about half of them; also after a reset). Once a payout has arrived, later challenges use `fundingpips10k_challenge_budget154` (1.4%, every morning). START and the nightly check choose this by themselves. The free trial also trades every morning. `fundingpips10k_challenge` (1.7%) is only for an open budget.
 2. Funded, until the first payout is in your hands: `fundingpips10k_funded`.
 3. **After the first payout: `fundingpips10k_funded_after_first_payout`.** Load it on a day with no open trade.
 

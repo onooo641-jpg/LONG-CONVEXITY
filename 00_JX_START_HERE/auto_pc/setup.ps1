@@ -8,11 +8,14 @@ $Fake = $null
 
 $Sets = @{
     '1' = @{ Name = 'challenge or free trial';                    Set = 'fundingpips10k_challenge_budget154.set' }
+    '1c' = @{ Name = 'challenge, clean mornings only until the first payout'; Set = 'fundingpips10k_challenge_until_first_payout.set' }
     '2' = @{ Name = 'funded, before the first payout';            Set = 'fundingpips10k_funded.set' }
     '3' = @{ Name = 'funded, after the first payout';             Set = 'fundingpips10k_funded_after_first_payout.set' }
     '4' = @{ Name = 'funded, payouts well above the fees';        Set = 'fundingpips10k_funded_once_300_ahead.set' }
 }
 $Inv = [Globalization.CultureInfo]::InvariantCulture
+# the settings of a stage. A bought challenge trades clean mornings only until the first payout has come (the owner's choice, 29 Dec 2026).
+function Get-Set([string]$Key, [int]$Challenges, [double]$Paid) { if ($Key -eq '1' -and $Challenges -ge 2 -and $Paid -le 0) { return $Sets['1c'] }; return $Sets[$Key] }
 
 function Read-Answer([string]$q) {
     if ($null -ne $script:Answers) { $a, $script:Answers = $script:Answers; $script:Answers = @($script:Answers); Write-Host "$q -> $a"; return "$a" }
@@ -84,6 +87,11 @@ function Get-Status([string[]]$Lines, [double]$Size) {
             $say = 'Nothing to do. Leave MT5 open.'
         }
         if ($f[3] -eq 'skip' -and $f[4] -like 'challenge target reached*') { $say = 'TARGET REACHED. Check the FundingPips dashboard. When you have the funded login: log in to it in MT5. The bot changes its settings by itself that evening.' }
+        if ($f[3] -eq 'skip' -and $f[4] -like 'messy opening move*') {
+            # on such a morning the bot stops before it looks at the target
+            if ($f[4] -like '*(challenge)*' -and $Size -gt 0 -and $bal -ge $Size * 1.12 - 0.005) { $say = 'TARGET REACHED. Check the FundingPips dashboard. When you have the funded login: log in to it in MT5. The bot changes its settings by itself that evening.' }
+            elseif ($say -like 'Nothing*') { $say = 'Nothing to do. The last morning was messy, so the bot did not trade. That is normal. Leave MT5 open.' }
+        }
         if ($f[3] -eq 'skip' -and $f[4] -like 'payout secured*') { $say = 'PAYOUT READY. Request it on the FundingPips dashboard as soon as it lets you. The bot notices by itself when it is paid.' }
         if ($f[3] -eq 'entry' -and $f[4] -eq 'FAILED') { $say = 'PROBLEM: an order was refused. Send Claude FOR_CLAUDE.txt from the desktop.' }
     }
@@ -152,7 +160,7 @@ function Get-Auto($Old, $A, $St, [double]$Paid) {
 }
 function Write-Stage($T, $P, [string]$Key, [double]$Size, [int]$N, $Old, [bool]$NewLog, [string]$Guess) {
     $b = $Old['bought']; if (-not $b -and $N -ge 2) { $b = Get-Date -Format 'yyyy-MM-dd' }
-    [IO.File]::WriteAllLines((Join-Path $T.Data 'MQL5\Files\opening_drive_stage.txt'), [string[]]@("account=$($P['account'])", "stage=$Key", "settings=$($Sets[$Key].Set)", "size=$($Size.ToString($Inv))", "challenges=$N", "since=$(if ($NewLog) { Get-Date -Format 'yyyy-MM-dd HH:mm' } else { $Old['since'] })", "bought=$b", "guess=$Guess"))
+    [IO.File]::WriteAllLines((Join-Path $T.Data 'MQL5\Files\opening_drive_stage.txt'), [string[]]@("account=$($P['account'])", "stage=$Key", "settings=$((Get-Set $Key $N (Get-Payouts $T)).Set)", "size=$($Size.ToString($Inv))", "challenges=$N", "since=$(if ($NewLog) { Get-Date -Format 'yyyy-MM-dd HH:mm' } else { $Old['since'] })", "bought=$b", "guess=$Guess"))
 }
 # every night, before the open and after the trade: counts payouts and changes the settings without anybody at the PC
 function Invoke-Auto($T, [DateTime]$SinceUtc, [bool]$MayRestart) {
@@ -170,9 +178,9 @@ function Invoke-Auto($T, [DateTime]$SinceUtc, [bool]$MayRestart) {
     if (-not $MayRestart -or [int]$a['open_positions'] -gt 0) { return $did }
     $sym = @(Get-Content (Join-Path $T.Data 'openingdrive_start.ini') -Encoding Unicode | Where-Object { $_ -like 'Symbol=*' })[0].Substring(7)
     Close-Terminal $T
-    Set-Bot $T @{ symbol = $sym } $r.key $r.size $true
+    Set-Bot $T @{ symbol = $sym } $r.key $r.size $true $r.n
     Write-Stage $T $a $r.key $r.size $r.n $old $true $r.guess
-    return $did + "Settings changed by itself: $($Sets[$r.key].Name)." + $(if ($r.guess -eq '1' -and $r.new) { ' If that is wrong, double-click START.' })
+    return $did + "Settings changed by itself: $((Get-Set $r.key $r.n (Get-Payouts $T)).Name)." + $(if ($r.guess -eq '1' -and $r.new) { ' If that is wrong, double-click START.' })
 }
 # the one line for the owner: what to do now
 function Get-Todo($St, $Old, [double]$Paid, [DateTime]$Today, [DateTime]$CalendarEnd) {
@@ -252,8 +260,8 @@ function Get-Account($T) {
 }
 
 # puts the bot on the chart with the settings for this stage and checks that it really started
-function Set-Bot($T, $P, [string]$Key, [double]$Size, [bool]$NewLog) {
-    $s = $Sets[$Key]; $files = Join-Path $T.Data 'MQL5\Files'; $j = Join-Path $files 'opening_drive_journal.csv'
+function Set-Bot($T, $P, [string]$Key, [double]$Size, [bool]$NewLog, [int]$N) {
+    $s = Get-Set $Key $N (Get-Payouts $T); $files = Join-Path $T.Data 'MQL5\Files'; $j = Join-Path $files 'opening_drive_journal.csv'
     $txt = Convert-Set ([IO.File]::ReadAllText((Get-Src $s.Set))) $Size
     [IO.File]::WriteAllText((Join-Path $T.Data 'MQL5\Presets\openingdrive_now.set'), $txt, [Text.Encoding]::Unicode)
     if ($NewLog -and (Test-Path $j)) { Move-Item $j (Join-Path $files "opening_drive_journal_$(Get-Date -Format 'yyyyMMdd_HHmmss').csv") }
@@ -306,13 +314,13 @@ function Invoke-Start {
         $key = Get-Funded (Get-Payouts $t) $n
     }
     $newLog = $new -or $key -ne $old['stage']
-    Set-Bot $t $p $key $size $newLog
+    Set-Bot $t $p $key $size $newLog $n
     Write-Stage $t $p $key $size $n $old $newLog $guess
     $first = -not (Get-ScheduledTask 'OpeningDriveNight' -ErrorAction SilentlyContinue)
     & (Join-Path $PSScriptRoot 'install.ps1') | Out-Null
     $st = Get-Status @(Read-Journals) $size
     Write-Host ''
-    Write-Host "DONE. The bot is running ($($Sets[$key].Name), $($size.ToString('N0', $Inv)) dollar account)." -ForegroundColor Green
+    Write-Host "DONE. The bot is running ($((Get-Set $key $n (Get-Payouts $t)).Name), $($size.ToString('N0', $Inv)) dollar account)." -ForegroundColor Green
     if ($st.Trades) { Write-Host "Trades so far: $($st.Trades)   Result: $($st.Sum.ToString('+0.00;-0.00;0.00', $Inv))" }
     Write-Host (Get-Todo $st (Get-Stage $t) (Get-Payouts $t) (Get-Date) (Get-CalendarEnd $t)) -ForegroundColor Cyan
     Write-Host 'Leave MT5 open. In the evening put the PC to SLEEP, not shut down, and keep it plugged in.'

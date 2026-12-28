@@ -9,7 +9,7 @@ def test_size_and_magic():
     for key in FIRMS:
         for f in OUT.glob(f"{key}_*.set"):
             rest = f.stem[len(key) + 1:]
-            if rest not in ("challenge", "challenge_budget154", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead", "funded_once_632_ahead"):
+            if rest not in ("challenge", "challenge_budget154", "challenge_until_first_payout", "challenge_phase2", "funded", "funded_after_first_payout", "funded_once_300_ahead", "funded_once_1264_ahead", "funded_once_392_ahead", "funded_once_632_ahead"):
                 continue
             t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
             m = re.search(r"(\d+)k$", key)
@@ -45,6 +45,9 @@ def test_budget_file():
     a, b = read(OUT / "fundingpips10k_challenge.set"), read(OUT / "fundingpips10k_challenge_budget154.set")
     assert {k for k in a if a[k] != b[k]} == {"InpProgram", "InpEvalRiskPct"} and a.keys() == b.keys()
     assert (b["InpEvalRiskPct"], b["InpIsFunded"]) == ("1.4", "false")
+    c = read(OUT / "fundingpips10k_challenge_until_first_payout.set")      # FPCHANCE: the same, on clean mornings only
+    assert {k for k in b if b[k] != c[k]} == {"InpProgram", "InpChalClean", "InpChalMessy"} and b.keys() == c.keys()
+    assert (c["InpChalClean"], c["InpChalMessy"]) == ("1.4/1.4/1.4/1.4", "0/0/0/0") and "," not in c["InpProgram"]
 
 
 def test_ahead_file():
@@ -99,12 +102,12 @@ def test_ftmo10k_phase_sizes():
 
 
 def test_challenge_risk_by_band():
-    """CFDSTATE: on in the FTMO and AIFO $10K challenge files only, as tested; never more risk in a lower band; a 20% worse stop stays inside the 5% daily limit."""
+    """CFDSTATE: on in the FTMO and AIFO $10K challenge files, as tested, and in FundingPips' file until the first payout (FPCHANCE); never more risk in a lower band; a 20% worse stop stays inside the 5% daily limit."""
     import json
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     for f in OUT.glob("*.set"):
         t = read(f)
-        assert (t["InpChalClean"] != "") == (t["InpChalMessy"] != "") == f.name.startswith(("ftmo10k_challenge", "aifo10k_challenge")), f.name
+        assert (t["InpChalClean"] != "") == (t["InpChalMessy"] != "") == f.name.startswith(("ftmo10k_challenge", "aifo10k_challenge", "fundingpips10k_challenge_until")), f.name
     lines = (OUT.parents[1] / "docs/jx_runs/cfdstate_s1_20261225.txt").read_text().splitlines()
     todo = [(tab, k + e, lev) for firm, k, lev in (("FTMO", "ftmo10k_challenge", "6.0"), ("AIFO", "aifo10k_challenge", "20.0"))
             for tab, e in zip(json.loads(next(x for x in lines if "PICK|" + firm in x).split("|")[2]), (".set", "_phase2.set"))]

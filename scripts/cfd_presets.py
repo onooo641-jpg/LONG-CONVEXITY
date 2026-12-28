@@ -193,6 +193,10 @@ def main():
             t = re.sub(r"InpEvalRiskPct=.*?\r", f"InpEvalRiskPct={fmt(risk)}\r", preset(key, False))
             path.write_bytes(b"\xff\xfe" + re.sub(r"(InpProgram=.*?)\r", rf"\1 ${usd} budget\r", t).encode("utf-16-le"))
             print(path.name)
+            path = OUT / f"{key}_challenge_until_first_payout.set"      # FPCHANCE (28 Dec): bought challenges, clean mornings only, until the first payout
+            t = t.replace("InpChalClean=\r", "InpChalClean=" + "/".join([fmt(risk)] * 4) + "\r").replace("InpChalMessy=\r", "InpChalMessy=0/0/0/0\r")
+            path.write_bytes(b"\xff\xfe" + re.sub(r"(InpProgram=.*?)\r", r"\1 clean until first payout\r", t).encode("utf-16-le"))
+            print(path.name)
         if key in STAGE2:
             path = OUT / f"{key}_funded_after_first_payout.set"
             path.write_bytes(b"\xff\xfe" + preset(key, True, stage2=True).encode("utf-16-le"))

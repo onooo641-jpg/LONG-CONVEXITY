@@ -154,7 +154,7 @@ function Write-Status([string]$News = '') {
         New-Report
         $l = @($todo, '')
         if ($News -and $News -ne $todo) { $l += $News, '' }
-        if ($g['stage']) { $l += "Settings now: $($Sets[$g['stage']].Name)" }
+        if ($g['stage']) { $l += "Settings now: $((Get-Set $g['stage'] ([int]$g['challenges']) $paid).Name)" }
         if ($g['bought'] -and ((Get-Date) - [DateTime]::ParseExact($g['bought'], 'yyyy-MM-dd', $Inv)).TotalDays -ge 365) { $l += 'Year 1 is over: if this account fails, ask Claude which size comes next.' }
         [IO.File]::WriteAllLines((Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOT STATUS.txt'), [string[]]($l + @("Trades so far: $($s.Trades)", "Result: $($s.Sum.ToString('+0.00;-0.00;0.00', $Inv))", "Last trade: $($s.Last)", "Updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm')")))
         if ($mine) {

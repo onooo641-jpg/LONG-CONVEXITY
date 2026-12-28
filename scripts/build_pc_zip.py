@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 JX, OUT = ROOT / "00_JX_START_HERE", ROOT / "00_JX_START_HERE" / "OpeningDriveBot.zip"
 FILES = [JX / "auto_pc" / n for n in ("START.bat", "setup.ps1", "night.ps1", "install.ps1")] \
     + [ROOT / "mt5" / n for n in ("OpeningDriveScaled.mq5", "PcProbe.mq5", "early_close_2026_27.csv")] \
-    + [JX / "presets" / f"fundingpips10k_{n}.set" for n in ("challenge_budget154", "funded", "funded_after_first_payout", "funded_once_300_ahead")]
+    + [JX / "presets" / f"fundingpips10k_{n}.set" for n in ("challenge_budget154", "challenge_until_first_payout", "funded", "funded_after_first_payout", "funded_once_300_ahead")]
 PAST_OUT = JX / "CheckPastPrices.zip"
 PAST = [JX / "auto_pc" / n for n in ("CHECK.bat", "check.ps1", "setup.ps1", "night.ps1")] + [ROOT / "mt5" / "PastCheck.mq5"]
 CMC_OUT = JX / "CmcBot.zip"

@@ -17,6 +17,21 @@ Check 'status passed' ((Get-Status @((L '2026.12.28' 'skip' 'challenge target re
 Check 'status payout' ((Get-Status @((L '2026.12.28' 'skip' 'payout secured: paused until it is paid')) 10000).Say -like 'PAYOUT READY*') 'True'
 Check 'status failed' ((Get-Status @((L '2026.12.28' 'exit' 'stop' '1' '-140' '9001')) 10000).Say -like '*FAILED*') 'True'
 
+# clean mornings only: bought challenges until the first payout
+$all = 'fundingpips10k_challenge_budget154.set'; $few = 'fundingpips10k_challenge_until_first_payout.set'
+Check 'set: trial' (Get-Set '1' 1 0).Set $all
+Check 'set: bought' (Get-Set '1' 2 0).Set $few
+Check 'set: reset' (Get-Set '1' 3 0).Set $few
+Check 'set: after a payout' (Get-Set '1' 3 420).Set $all
+Check 'set: funded' (Get-Set '2' 2 0).Set 'fundingpips10k_funded.set'
+$messy = L '2026.12.30' 'skip' 'messy opening move (challenge)' '0.31'
+Check 'messy morning' ((Get-Status @((L '2026.12.28' 'exit' 'stop' '1' '-140' '9860'), $messy) 10000).Say -like 'Nothing to do. The last morning was messy*') 'True'
+Check 'messy morning after the target' ((Get-Status @((L '2026.12.28' 'exit' 'target' '1' '900' '11205'), $messy) 10000).Say -like 'TARGET REACHED*') 'True'
+Check 'messy morning, not yet at the target' ((Get-Status @((L '2026.12.28' 'exit' 'target' '1' '900' '11190'), $messy) 10000).Say -like 'TARGET*') 'False'
+Check 'messy morning, funded, high balance' ((Get-Status @((L '2026.12.28' 'exit' 'target' '1' '900' '11205'), (L '2026.12.30' 'skip' 'messy opening move' '0.31')) 10000).Say -like 'TARGET*') 'False'
+Check 'messy morning keeps the payout message' ((Get-Status @((L '2026.12.28' 'skip' 'payout secured: paused'), (L '2026.12.30' 'skip' 'messy opening move' '0.31')) 10000).Say -like 'PAYOUT READY*') 'True'
+Check 'night: messy means done' (Get-BotState @($messy) ([DateTime]'2026-12-30 09:40')) 'done'
+
 Check 'funded file: no payout' (Get-Funded 0 3) '2'
 Check 'funded file: first payout' (Get-Funded 420 3) '3'
 Check 'funded file: far ahead' (Get-Funded 470 3) '4'
@@ -70,6 +85,8 @@ $x = Start-Process $t.Exe -ArgumentList "/config:`"$env:RUNNER_TEMP\sym.ini`"" -
 if (-not $x.WaitForExit(120000)) { Stop-Process -Id $x.Id -Force }
 
 $files = Join-Path $t.Data 'MQL5\Files'; $jf = Join-Path $files 'opening_drive_journal.csv'
+# is the clean-mornings rule in the settings the bot was really started with?
+function Few { [bool]((Get-Content (Join-Path $t.Data 'MQL5\Presets\openingdrive_now.set') -Raw -Encoding Unicode) -match '(?m)^InpChalMessy=0/0/0/0') }
 function Starts { @(@(Read-Journals) | Where-Object { $_ -match ',start,' }) }
 function Charts { @(Get-ChildItem (Join-Path $t.Data 'MQL5\Profiles\Charts\OpeningDrive_*') | Sort-Object Name | Select-Object -Last 1 | Get-ChildItem -Filter *.chr) }
 function Go($n, $fake, $ans, $stage, $risk, $challenges) {
@@ -87,14 +104,18 @@ function Go($n, $fake, $ans, $stage, $risk, $challenges) {
 try {
     $want = 1
     Go 'trial' @{ account = 'A'; balance = 10000 } @('N') '1' 'risk 1.40 challenge' 1
+    Check 'trial takes every morning' (Few) 'False'
     $want = 2; Go 'clicked again, nothing new' @{ account = 'A'; balance = 10120 } @() '1' 'risk 1.40 challenge' 1
     $want = 1; Go 'bought account' @{ account = 'B'; balance = 10000 } @('N') '1' 'risk 1.40 challenge' 2
+    Check 'bought account: clean mornings only' "$(Few) $((Get-Stage $t)['settings'])" "True $few"
     Add-Content $jf '2026.12.20 15:00:00,2026.12.20 10:00:00,x,exit,stop,1,-140.00,9010.00,9010.00,,,,,,'
     Check 'failed is shown' ((Get-Status @(Read-Journals) 10000).Say -like '*FAILED*') 'True'
     Go 'reset, same login' @{ account = 'B'; balance = 10000 } @() '1' 'risk 1.40 challenge' 3
+    Check 'reset: clean mornings only' (Few) 'True'
     Go 'passed' @{ account = 'C'; balance = 10000 } @('Y') '2' 'risk 1.40 funded' 3
     $want = 2; Go 'funded, no payout yet' @{ account = 'C'; balance = 10200 } @('N') '2' 'risk 1.40 funded' 3
     $want = 1; Go 'first payout' @{ account = 'C'; balance = 10000 } @('Y', 'abc', '$250') '3' 'risk 1.10 funded' 3
+    Check 'funded: not the challenge rule' (Few) 'False'
     Go 'second payout, ahead' @{ account = 'C'; balance = 10000 } @('Y', '300') '4' 'risk 1.40 funded' 3
     # the same without anybody at the PC: the bot's account file is written by hand here, because there is no login
     $pay = Join-Path $files 'opening_drive_payouts.csv'
@@ -110,6 +131,7 @@ try {
     }
     Add-Content $jf '2026.12.20 15:00:00,2026.12.20 10:00:00,x,exit,stop,1,-140.00,8790.00,8790.00,,,,,,'
     Auto 'funded failed and reset' 'C' '10000.00' @() '1' 'risk 1.40 challenge' 4 'Settings changed*'
+    Check 'reset after a payout: every morning again' "$(Few) $((Get-Stage $t)['settings'])" "False $all"
     Remove-Item $pay
     Add-Content $jf '2026.12.20 15:00:00,2026.12.20 10:00:00,x,skip,challenge target reached: wait for the funded account,,,,,,,,,,'
     Auto 'passed' 'D' '10000.00' @('op=2027.02.01 08:00:00,10000.00,10000.00') '2' 'risk 1.40 funded' 4 '*If that is wrong*'
