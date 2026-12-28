@@ -2979,3 +2979,5 @@ Jx pasted `PAST_PRICES.txt` (raw file not committed; the paste lacks only the cl
 - 2026-12-29 FIRSTCLEAN (docs/PREREG_FIRSTCLEAN_20261229.md): clean challenge mornings until the first payout at the 10 other $10K accounts: PASS as a choice at Finotive 1-Phase and Audacity Ability One; WSFunded, FTMO, BrightFunded, Blueberry Flex too slow; Blueberry Prime, AIFO, CMC too small; FXIFY not measured (pay-later fee). Make the preset files if Jx buys there.
 
 - 2026-12-29 FP93 (docs/PREREG_FP93_20261229.md): payout chance to 93%? FAIL at $154 without a cost: funded 0.6% until the first payout 81.9 / 92.8% but a $200 payout instead of $440 and year 1 -4 / -9%; plan C with a third try 82.1 / 93.5% ($222 at most). Plan C stays; a third try is Jx's money decision, only if both fail.
+
+- 2026-12-29 auto_pc run 52329613168 (clean-only challenge file and the switch back after a payout): ALL OK; past_check and cmc_pc also passed.
