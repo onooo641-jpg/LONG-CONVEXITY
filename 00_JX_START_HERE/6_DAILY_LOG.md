@@ -3,6 +3,10 @@
 Newest day first. Days are UTC, so late work can be the next morning in Malaysia.
 Every figure is from a backtest. **Don't add the days together:** each day used the settings and checks of that day, and some older figures were corrected later. The current numbers are on the [dashboard](1_DASHBOARD.md).
 
+## 28 Dec
+
+**Regular check.** No rule change found on the pages we scan (FundingPips' and CMC's pages can't be scanned automatically). The daily paper log missed US half-days, although the bot trades them; fixed. 24 Dec added: a buy, +0.21 times the risk. Total since 10 Dec: 11 trades, 5 wins, +16.9 times the risk before costs. Too few to prove anything.
+
 ## 27 Dec
 
 **Found: grow after one year.** One account, same own cash, same first payout, same year 1. From year 2 a failed account is replaced by a bigger one, paid only from payouts. FundingPips goes from about $5,200 / $5,700 to $10,500 / $10,800 a year on average. Passed at seven of eleven firms, also with a weaker edge and with bigger payouts cut by 30%. It was my third try at this idea; the first two grew too early and made year 1 lower.
