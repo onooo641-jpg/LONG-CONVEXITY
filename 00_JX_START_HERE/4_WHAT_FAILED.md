@@ -235,3 +235,5 @@ Not failed on rules: unknown. If Jx pastes a rules page or screenshot, any of th
 | A different size for phase 2 of the challenge | 25 Dec 2026 | BrightFunded +14 to 16% but up to $494 more bad-case cash; no use at the others |
 | Bigger challenges and funded trades after payouts at FTMO, BrightFunded, AIFO, Audacity | 25 Dec 2026 | FTMO and AIFO are near misses (see dashboard); BrightFunded and Audacity need more cash. CMC $100K passed |
 | Bigger challenge size from day one at CMC and Audacity | 25 Dec 2026 | +45% to +135%, but bad-case cash goes up |
+
+**28 Dec, a trade that wins more often (FundingPips $10K challenge):** 98 versions with wider stops and nearer targets. Up to 51% winning trades and up to 79% payout chance, but 150-250 days to the first payout and about half the money. Not used.

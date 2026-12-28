@@ -21,3 +21,6 @@ Seen on 2016-23, seeds 2001-2002: today's trade and size, but in the challenge o
 - **PASS as a choice** if in all four 57% cells the chance is at least 5 points higher, the average after a year is at most 2% lower and the typical day at most 20 later; at full and bad edge the chance not lower.
 - **Information only:** the same with a stop of 0.20 x range (chance 73%, day 85 in stage 1).
 - Command: `COSTLIM=1 uv run python -u -m scripts.fpchance_20261228 s3`
+
+## Result addendum (28 Dec 2026): FAIL under its rule (money in 2016-23), shown to Jx as a trade-off
+Chance with $154: 63.4 -> 70.9% (2016-23), 74.2 -> 86.9% (2024-26); quick payouts 64.0 -> 70.6%, 71.5 -> 87.1%. Typical day 49 -> 65 and 50 -> 64. Average after a year -5.1% / -3.9% in 2016-23 (limit -2%), +7.9% / +12.4% in 2024-26. Chance also higher at full and bad edge (+5.5 to +16.1 points). Stop 0.20 adds nothing on top. Not adopted; Jx may choose it. No bot change needed in the code, only a settings file.

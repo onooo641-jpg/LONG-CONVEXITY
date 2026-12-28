@@ -1,0 +1,23 @@
+slow  16-23 66   every morning     | payout 63.4% day  49 $ 434 | after a year average $ 2,732, typical $ 2,253, below zero 39% | slow case (75%) day 66 | +0.0% 
+slow  16-23 66   clean only        | payout 70.9% day  65 $ 448 | after a year average $ 2,592, typical $ 2,369, below zero 31% | slow case (75%) day 93 | +7.5% ['money']
+slow  16-23 66   clean, stop 0.20  | payout 72.8% day  81 $ 442 | after a year average $ 2,424, typical $ 1,930, below zero 28% | slow case (75%) day 123 | +9.4% 
+slow  24-26 66   every morning     | payout 74.2% day  50 $ 429 | after a year average $ 3,536, typical $ 3,738, below zero 27% | slow case (75%) day 70 | +0.0% 
+slow  24-26 66   clean only        | payout 86.9% day  64 $ 421 | after a year average $ 3,816, typical $ 3,858, below zero 14% | slow case (75%) day 99 | +12.6% ok
+slow  24-26 66   clean, stop 0.20  | payout 83.9% day  87 $ 398 | after a year average $ 2,989, typical $ 2,757, below zero 18% | slow case (75%) day 152 | +9.6% 
+quick 16-23 66   every morning     | payout 64.0% day  39 $ 430 | after a year average $ 3,166, typical $ 2,797, below zero 38% | slow case (75%) day 59 | +0.0% 
+quick 16-23 66   clean only        | payout 70.6% day  59 $ 443 | after a year average $ 3,041, typical $ 2,623, below zero 31% | slow case (75%) day 85 | +6.6% ['money']
+quick 16-23 66   clean, stop 0.20  | payout 72.0% day  74 $ 431 | after a year average $ 2,825, typical $ 2,160, below zero 28% | slow case (75%) day 117 | +8.0% 
+quick 24-26 66   every morning     | payout 71.5% day  44 $ 407 | after a year average $ 3,642, typical $ 3,666, below zero 29% | slow case (75%) day 65 | +0.0% 
+quick 24-26 66   clean only        | payout 87.1% day  58 $ 407 | after a year average $ 4,093, typical $ 4,030, below zero 13% | slow case (75%) day 92 | +15.6% ok
+quick 24-26 66   clean, stop 0.20  | payout 81.2% day  85 $ 389 | after a year average $ 3,204, typical $ 3,100, below zero 20% | slow case (75%) day 141 | +9.8% 
+slow  16-23 full every morning     | payout 66.5% day  46 $ 462 | after a year average $ 3,223, typical $ 2,977, below zero 35% | slow case (75%) day 64 | +0.0% 
+slow  16-23 full clean only        | payout 73.0% day  60 $ 452 | after a year average $ 2,978, typical $ 2,820, below zero 28% | slow case (75%) day 91 | +6.5% ok
+slow  16-23 full clean, stop 0.20  | payout 75.5% day  78 $ 471 | after a year average $ 2,888, typical $ 2,508, below zero 25% | slow case (75%) day 119 | +9.0% 
+slow  16-23 bad  every morning     | payout 59.4% day  45 $ 442 | after a year average $ 2,435, typical $ 1,575, below zero 43% | slow case (75%) day 65 | +0.0% 
+slow  16-23 bad  clean only        | payout 64.9% day  64 $ 449 | after a year average $ 2,247, typical $ 1,603, below zero 37% | slow case (75%) day 91 | +5.5% ok
+slow  24-26 full every morning     | payout 77.1% day  49 $ 476 | after a year average $ 4,368, typical $ 4,661, below zero 23% | slow case (75%) day 65 | +0.0% 
+slow  24-26 full clean only        | payout 90.0% day  63 $ 466 | after a year average $ 4,577, typical $ 4,699, below zero 10% | slow case (75%) day 95 | +12.9% ok
+slow  24-26 full clean, stop 0.20  | payout 89.1% day  81 $ 448 | after a year average $ 3,784, typical $ 3,671, below zero 12% | slow case (75%) day 129 | +12.0% 
+slow  24-26 bad  every morning     | payout 66.8% day  49 $ 418 | after a year average $ 3,108, typical $ 3,070, below zero 35% | slow case (75%) day 64 | +0.0% 
+slow  24-26 bad  clean only        | payout 82.9% day  63 $ 430 | after a year average $ 3,539, typical $ 3,510, below zero 18% | slow case (75%) day 94 | +16.1% ok
+RESULT FAIL

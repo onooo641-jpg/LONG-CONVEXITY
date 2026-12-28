@@ -5,6 +5,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 28 Dec
 
+**Raising the chance of a payout.** 98 other stops, targets and sizes for the challenge: trades can win up to 51% of the time instead of 19%, but the first payout then takes 5 to 8 months instead of 50 days and earns about half. One trade-off is worth a choice: in the challenge, trade only on clean mornings. Payout chance with two tries 63% / 74% -> 71% / 87% (2016-23 / 2024-26), about 15 days slower, money after a year 5% less / 8% more. It missed my own bar in the older years, so nothing changes unless you pick it.
+
 **The past-prices check passed: 3 clean trial trades instead of 5 to 10.** The bot was replayed on FundingPips' own prices for 45 mornings (23 Oct to 24 Dec). Usual spread 1.0 points (4 or less needed), average jump past the stop 1.3 points (2 or less needed), same direction as our data on 39 of 39 shared days. On those 39 days FundingPips' prices gave +34 times the risk, our data +28 before costs. That period was good; it doesn't show what comes next.
 
 **What the lower cost is worth:** about 1 point a trade, or $130 to $175 a year on the $10K account (2-3%). Not added to the figures until real orders confirm it.
