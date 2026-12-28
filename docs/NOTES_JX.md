@@ -2967,3 +2967,5 @@ CHECK.bat / check.ps1 / mt5/PastCheck.mq5, judged by scripts/past_prices.py (doc
 
 ## 2026-12-28 PASTPRICES result: PASS
 Jx pasted `PAST_PRICES.txt` (raw file not committed; the paste lacks only the closing `end=1` line, hence "NOT complete"; all 45 replayed days are there and the CHECK window said DONE, 45 mornings). NDX100 at FundingPips Corp, 23 Oct to 24 Dec: spread at entry median 1.00, 90% 1.00, worst 4.65; jump beyond the stop mean 1.30, worst 5.33 (32 stops); same direction 39/39 shared days; R there +34.0 (FundingPips, after spread) vs +27.9 (ours, before costs), reported only. All five pre-registered checks ok, so 3 clean live trades are enough. Output identical on the repeat: `docs/jx_runs/past_prices_20261228.txt`.
+
+- 2026-12-28 FPCOSTGAIN (information only, docs/PREREG_FPCOSTGAIN_20261228.md): measured cost at FundingPips 2.04 points a trade on average against 2.97 charged at the same price; FundingPips $10K 5,294 -> 5,470 (16-23, +3.3%) and 5,783 -> 5,913 (24-26, +2.3%). Table figures unchanged until real fills confirm it.

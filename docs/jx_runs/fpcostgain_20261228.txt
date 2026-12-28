@@ -1,0 +1,6 @@
+FundingPips $10K 16-23 as charged     +0.00 points: 5,294/yr, first money day 56, own cash 203
+FundingPips $10K 16-23 measured cost  -1.02 points: 5,470/yr, first money day 53, own cash 145
+   gain +175/yr (+3.3%)
+FundingPips $10K 24-26 as charged     +0.00 points: 5,783/yr, first money day 50, own cash 145
+FundingPips $10K 24-26 measured cost  -1.02 points: 5,913/yr, first money day 50, own cash 145
+   gain +131/yr (+2.3%)
