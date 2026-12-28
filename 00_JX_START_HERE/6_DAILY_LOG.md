@@ -3,6 +3,10 @@
 Newest day first. Days are UTC, so late work can be the next morning in Malaysia.
 Every figure is from a backtest. **Don't add the days together:** each day used the settings and checks of that day, and some older figures were corrected later. The current numbers are on the [dashboard](1_DASHBOARD.md).
 
+## 29 Dec
+
+**The same idea at the other $10K firms** (clean mornings only in the challenge until the first payout). It passes at two: **Finotive** 53% / 57% -> 60% / 68% chance with two tries, 9-12 days slower; **Audacity** 28% / 35% -> 35% / 45%, 8-12 days slower. First-year money goes up 11-25%, long-run profit down 1-2%. At WSFunded, FTMO and BrightFunded the chance also rises, but the first payout comes 16-31 days later. No real gain at AIFO and CMC; FXIFY could not be measured this way. Nothing to do: these files get made if you buy there.
+
 ## 28 Dec
 
 **Raising the chance of a payout.** 98 other stops, targets and sizes for the challenge: trades can win up to 51% of the time instead of 19%, but the first payout then takes 5 to 8 months instead of 50 days and earns about half. One trade-off is worth a choice: in the challenge, trade only on clean mornings. Payout chance with two tries 63% / 74% -> 71% / 87% (2016-23 / 2024-26), about 15 days slower, money after a year 5% less / 8% more. Kept forever, it earns less in the long run (-18% / -7%). **Better: clean mornings only until the first payout, then every morning again.** Same better chance (61% / 73% -> 71% / 86%), about 15 days slower, 11-12% more money after the first year on the $154 plan, and only 1-2% less a year in the long run. **You chose this one (29 Dec).** The bot's ZIP now does it: the trial trades every morning, a bought challenge only clean mornings, and after your first payout it goes back to every morning by itself. Also fixed: on a messy morning the bot would not have reported a reached target.
