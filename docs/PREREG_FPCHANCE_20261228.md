@@ -6,6 +6,18 @@
 - **Trades:** NQ 1-minute bars, signal close of 09:35, entry open of 09:36, stop first when one bar holds both, cost 0.0075% plus 1 point, stop slip in points as measured on ticks (same points for every width). Winners x one factor per period that gives today's trade the 57% edge of the current table; the same factor in every arm.
 - **Known at the decision:** the phase, the 20 earlier ranges, the opening move, the money spent. Nothing later.
 - **Control:** today's trade built this way must give a payout chance within 3 points of the engine's own trade table.
+- **Correction before stage 1:** on 9 and 16 March 2020 trading halted at the open and the bars are missing; every arm takes the engine table's own points there (never better than its stop or target).
 - **Stage 1 (2016-23 only, seeds 2001-2002, slow payouts):** pick the arm with the highest chance of a payout among those whose typical first-payout day is not later and whose average money after a year is not lower than today's trade. **KILL if no such arm is at least 5 points better.**
 - **Stage 2 (fresh seeds 2011-2014, both periods, slow and quick, edge 57%; plus full edge):** PASS if in all four 57% cells the chance is at least 5 points higher, the typical day is not later, and the average after a year is not lower; at full edge the average after a year not lower. 2024-26 is not looked at before this.
 - **If it passes:** tick check and an EA change before any use. Shown whatever happens: the share of winning trades per arm.
+
+## Result stage 1 (28 Dec 2026): KILLED under its rule
+98 other arms: none has both the same typical day and the same money. Wider stops win up to 51% of trades and lift the payout chance from 57% to as much as 79%, but the first payout comes after 150-250 days instead of 50 and the first year earns about half. `docs/jx_runs/fpchance_s1_20261228.txt`.
+
+## Addendum: clean mornings only in the challenge (seen in stage 1, so it needs its own confirmation)
+Seen on 2016-23, seeds 2001-2002: today's trade and size, but in the challenge only on mornings with cleanness at least 0.5: chance 56.5% -> 68.0%, typical day 50 -> 65, average after a year $2,346 -> $2,373.
+- **Never judged before on the two-tries budget** (CFDAGREE and CFDCLEAN2 rejected it for days with an open budget). It is slower by design, so it can only become a CHOICE for Jx, not an automatic change.
+- **Confirmation, fixed now:** the engine's own trade table, fresh seeds 2011-2014, both periods, slow and quick payouts, edge 57%, plus full and bad edge.
+- **PASS as a choice** if in all four 57% cells the chance is at least 5 points higher, the average after a year is at most 2% lower and the typical day at most 20 later; at full and bad edge the chance not lower.
+- **Information only:** the same with a stop of 0.20 x range (chance 73%, day 85 in stage 1).
+- Command: `COSTLIM=1 uv run python -u -m scripts.fpchance_20261228 s3`

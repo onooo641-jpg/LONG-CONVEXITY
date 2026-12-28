@@ -24,6 +24,10 @@ def build(f, k):
         o, h, l, c = BARS[:, i, 6:]
         d, px, S = np.sign(BARS[3, i, 5] - BARS[0, i, 0]), o[0], f * rng
         adv, fav = ((px - l), (h - px)) if d > 0 else ((h - px), (px - l))
+        if not np.isfinite(d * px):                                         # trading halt at the open (9 and 16 March 2020): the table's own result, not better than the stop
+            v = max(REAL[n, 2], -S)
+            out[n] = S, REAL[n, 1], min(v, k * S), max(-v, 0.), max(min(v, k * S), 0.)
+            continue
         a, t = np.flatnonzero(np.nan_to_num(adv, nan=-1.) >= S), np.flatnonzero(np.nan_to_num(fav, nan=-1.) >= k * S)
         a, t = (a[0] if len(a) else 999), (t[0] if len(t) else 999)
         if a <= t and a < 999:
@@ -33,7 +37,7 @@ def build(f, k):
         else:
             e = np.flatnonzero(np.isfinite(c))[-1]
             pts = (c[e] - px) * d
-        out[n] = S, px, pts, max(np.nanmax(adv[:e + 1]) if pts > 0 or a == 999 else S, -pts, 0.), max(np.nanmax(fav[:e]) if e else 0., pts, 0.)
+        out[n] = S, px, pts, max(np.nanmax(adv[:e + 1]) if t < a or a == 999 else S, -pts, 0.), max(np.nanmax(fav[:e]) if e else 0., pts, 0.)
     return out
 
 
@@ -54,9 +58,10 @@ net = lambda t: (np.array(t[2]) - N._P["FRAC"] * np.array(t[1])) / np.array(t[0]
 
 
 def prepare():
-    global BARS, IX, RNG, SLIP, OLD, PX0, W
+    global BARS, IX, RNG, SLIP, OLD, PX0, W, REAL
     days, BARS = L.tables("NQ")
     r = N._P["real"]
+    REAL = r[["S", "px", "pts"]].to_numpy(float)
     at = {d: i for i, d in enumerate(days)}
     IX, RNG = [at[np.datetime64(d, "D")] for d in r.day], r.S.to_numpy() / .125
     OLD, PX0 = np.array([str(d)[:4] < "2024" for d in r.day]), float(r.px.iloc[-1])
@@ -76,7 +81,7 @@ def job(j):
     arm, q, s, z, e = j
     a, out = replace(C.ends(None, V, z), er=arm[2] if arm else .014, rf00=.014, cc=arm[3] if arm else 0.), []
     N._P["fu"] = [N._P["t"][e][c] for c in COLS]
-    N._P["ch"] = table(RAW[arm[:2]], e) if arm else N._P["fu"]
+    N._P["ch"] = table(RAW[arm[:2]], e) if arm and arm[0] != "own" else N._P["fu"]
     for p in N.paths(q, s):
         ev, _, lo = C.World(p, None, a, e, None).run()
         x, d = np.array([v for _, v in ev]), np.array([(m - lo) // N.DAY for m, _ in ev])
@@ -116,6 +121,20 @@ if __name__ == "__main__":
             wr = f"wins {(net(table(RAW[a[:2]], '66'))[m] > 0).mean():.0%}, {net(table(RAW[a[:2]], '66'))[m].mean():+.3f} stops" if a else ""
             k = key(o[a])
             print(f"{name(a)} | {show(o[a])} | {k[0] - n[0]:+.1%} {'NOW' if a == NOW else 'OK' if k[1] <= n[1] and k[2] >= n[2] else '-'} | {wr}", flush=True)
+    elif ARGS[0] == "s3":
+        A = {"every morning": ("own", 8., .014, 0.), "clean only": ("own", 8., .014, .5), "clean, stop 0.20": (.2, 8., .014, .5)}
+        RAW, SS, bad = {(.2, 8.): build(.2, 8.)}, range(2011, 2015), []
+        E3 = [(z, q, "66") for z in (0, 1) for q in N.POOLS] + [(0, q, e) for q in N.POOLS for e in ("full", "bad")]
+        r = many([(a, q, s, z, e) for n, a in A.items() for z, q, e in E3 for s in SS if e != "bad" or a[0] == "own"])
+        for z, q, e in E3:
+            o = {n: np.concatenate([r[a, q, s, z, e] for s in SS]) for n, a in A.items() if e != "bad" or a[0] == "own"}
+            n, k = key(o["every morning"]), key(o["clean only"])
+            f = [c for c, x in (("chance", k[0] - n[0] < (.05 if e == "66" else 0.)), ("day", e == "66" and k[1] - n[1] > 20), ("money", e == "66" and k[2] < .98 * n[2])) if x]
+            bad += f
+            for m, x in o.items():
+                y = x[~np.isnan(x[:, 1]), 1]
+                print(f"{('slow', 'quick')[z]:5s} {q} {e:4s} {m:17s} | {show(x)}, typical ${np.median(x[:, 3]):6,.0f}, below zero {np.mean(x[:, 3] < 0):.0%} | slow case (75%) day {np.quantile(y, .75):.0f} | {key(x)[0] - n[0]:+.1%} {(f or 'ok') if m == 'clean only' else ''}", flush=True)
+        print("RESULT", "FAIL" if bad else "PASS as a choice")
     else:
         arm = eval(ARGS[1])
         RAW, bad = {x: build(*x) for x in {arm[:2], NOW[:2]}}, []
