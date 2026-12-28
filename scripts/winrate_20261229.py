@@ -17,14 +17,16 @@ def job(j):
     T = N._P["t"]["66"]
     keep = {k: T[k] for k in ("pts", "mae", "mfe")}
     if rate:
+        S = np.array(T["S"], float)
         pts, mae, mfe = (np.array(keep[k], float) for k in ("pts", "mae", "mfe"))
         idx = np.array(sorted({i for p in N.paths(q, s) for i, _ in p}))
         w = idx[pts[idx] > 0]
         cut = np.random.default_rng(s).choice(w, max(0, len(w) - round(rate * len(idx))), replace=False)
-        pts[cut], mae[cut], mfe[cut] = -T["S"][cut], T["S"][cut], 0.
-        T.update(pts=pts, mae=mae, mfe=mfe)
+        pts[cut], mae[cut], mfe[cut] = -S[cut], S[cut], 0.
+        T.update(pts=pts.tolist(), mae=mae.tolist(), mfe=mfe.tolist())
     idx = np.array([i for p in N.paths(q, s) for i, _ in p])
-    share, mean = np.mean(T["pts"][idx] > 0), np.mean(T["pts"][idx] / T["S"][idx])
+    a, b = (np.array(T[k], float)[idx] for k in ("pts", "S"))
+    share, mean = np.mean(a > 0), np.mean(a / b)
     r = F.job(((1.4, 1.4, .5), q, s, True))[1]
     T.update(keep)
     return j, r, share, mean
@@ -34,8 +36,7 @@ if __name__ == "__main__":
     assert C.COSTLIM
     C.R.load()
     F.V = C.arms()[C.FP][1]
-    P, T = N._P, N._P["t"]["full"]
-    t = P["ent"].astype("int64")
+    P, T = N._P, {k: np.array(N._P["t"]["full"][k], float) for k in ("pts", "S")}
     yr = np.asarray(P["ent"]).astype("int64").astype("datetime64[m]").astype("datetime64[Y]").astype(int) + 1970
     ok = (yr >= 2016) & (yr <= 2026) & np.isfinite(T["pts"])
     R, Y = (T["pts"] / T["S"])[ok], yr[ok]

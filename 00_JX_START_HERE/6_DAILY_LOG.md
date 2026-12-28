@@ -5,6 +5,18 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 29 Dec
 
+**What if fewer than 2 in 10 trades win?** Your plan, $154 at most (2016-23 / 2024-26):
+
+| Trades that win | Payout chance | Average after a year |
+|---|---|---|
+| About 2 in 10 (backtest) | 74% / 88% | $3,041 / $3,835 |
+| 15% | 45% / 44% | $917 / $590 |
+| 12.5% (1 in 8) | 34% / 26% | $273 / $83 |
+| 1 in 10 | 21% / 18% | -$38 / -$61 |
+| 1 in 15 | 4% / 5% | -$141 / -$139 |
+
+In 2,780 trades since 2016, every year had 16% to 22% winners. The worst 60 trades in a row had 8%, the worst 125 had 14%.
+
 **Can the payout chance reach 93%?** 60 versions tested on your plan (chance in 2016-23 / 2024-26):
 
 | | Chance | First payout | Typical day |
