@@ -216,7 +216,7 @@ The backtest charges a **2.1-point** spread plus **1 point** for bad fills on ev
 
 - **Audacity now has its real commission: $3,656 / $4,157 a year** at $10K (was $4,058 / $4,613 at $0). One lot is $10 a point. Its bot files are ready.
 - **On Audacity's own prices** the bot would have made +27 times its risk on those 38 days (26% winners). Far too few days to prove an edge.
-- **Still open at FundingPips:** the spread exactly at 22:36 Malaysia time. Your free trial shows that.
+- **FundingPips at 22:36 Malaysia time, measured on your PC (28 Dec):** 1.0 points usual, 4.65 worst, over 45 mornings. Losing trades slip 1.3 points past the stop on average. Together about 2.3 points on a loss, against 3.1 charged in the backtest. How fast real orders fill is what the trial shows.
 
 ## Do outside tests agree with ours? (26 Dec)
 Someone else tested a published strategy close to ours on the Nasdaq, 2015 to June 2026. I ran the same rule on our data. Average result per trade, in stops:
