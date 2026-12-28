@@ -132,12 +132,24 @@ def trades(b1: pd.DataFrame, M: dict, days: set) -> list[dict]:
     return rows
 
 
+def early_days() -> dict:
+    """half-day -> minute at which the bot is flat (mt5/early_close_2026_27.csv, the bot's own file)"""
+    f = Path(__file__).resolve().parent.parent / "mt5" / "early_close_2026_27.csv"
+    return {x[:10].replace(".", "-"): int(x[11:13]) * 60 + int(x[14:16]) for x in f.read_text().split("\n") if len(x) >= 16}
+
+
 def main() -> None:
     b1 = D.add_time_columns(yahoo("1m", "7d"))
     b5 = yahoo("5m", "60d")
     now = pd.Timestamp.now(tz=NY)
     done = set()
+    early = early_days()
     for d in sorted(b1["trading_date"].unique()):
+        if str(d) in early:                  # half-day: the bot trades it and closes at 12:55 (28 Dec 2026: these days were skipped before)
+            n = ((b1.trading_date == d) & (b1.minutes_from_midnight >= 570) & (b1.minutes_from_midnight < early[str(d)])).sum()
+            if now >= pd.Timestamp(f"{d} 13:30", tz=NY) and n >= 190:
+                done.add(str(d))
+            continue
         n = ((b1.trading_date == d) & (b1.minutes_from_midnight >= 570) & (b1.minutes_from_midnight <= 955)).sum()
         if now >= pd.Timestamp(f"{d} 16:05", tz=NY) and n >= 300:
             done.add(str(d))
@@ -149,7 +161,8 @@ def main() -> None:
     rng = rng.sort_index()
     M = prior_median(rng)
     old = pd.read_csv(LOG) if LOG.exists() else pd.DataFrame(columns=COLS)
-    new = [r for r in trades(b1, M, done - set(old["date"].astype(str)))]
+    cut = b1.trading_date.astype(str).map(early).fillna(1440)
+    new = [r for r in trades(b1[(b1.minutes_from_midnight < cut) | (b1.minutes_from_midnight >= 1080)], M, done - set(old["date"].astype(str)))]
     if not new:
         print(f"forward_cfd: nothing new (sessions seen {sorted(done)})")
         return
