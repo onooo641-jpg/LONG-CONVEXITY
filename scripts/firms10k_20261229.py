@@ -1,5 +1,5 @@
 """The $10K table after the checks of 29 December (docs/PREREG_SAMEFIRM_20261229.md, part "Table"): pause and later-account risk as in the settings files, FundingPips' news and
-pay-day fixes, the firms' free growth, the two new programmes. COSTLIM=1 uv run python -u -m scripts.firms10k_20261229 table [names] | costs | budget | audit | extras | aifo5"""
+pay-day fixes, the firms' free growth, the two new programmes. COSTLIM=1 uv run python -u -m scripts.firms10k_20261229 table [names] | costs | budget | same | audit | extras | aifo5"""
 import multiprocessing as mp
 import sys
 from dataclasses import replace
@@ -117,6 +117,13 @@ if __name__ == "__main__":
                     x = np.concatenate([v for _, v in sorted(pool(pay, [(n, usd, q, z, s) for s in range(2231, 2235)]).items())])
                     print(f"{n:22s} ${usd} {q} {('slow', 'quick')[z]:5s} | payout {x[:, 0].mean():5.1%} | day {np.nanmedian(x[:, 1]):3.0f} | first payout {np.nanmedian(x[:, 2]):5.0f} | first year {x[:, 3].mean():6,.0f} | below zero {np.mean(x[:, 3] < 0):5.1%} | "
                           f"paid by day 30/45/60/90/120: {' / '.join(f'{np.mean(x[:, 1] <= v):.0%}' for v in (30, 45, 60, 90, 120))}", flush=True)
+    if ARGS[0] == "same":                                                   # every account with the same $158 (Jx prepares $154; $158 gives the $79 accounts two tries)
+        r = pool(pay, [(n, 158, q, False, s) for n in V for q in N.POOLS for s in range(2231, 2235)])
+        for n in V:
+            for q in N.POOLS:
+                x = np.concatenate([r[n, 158, q, False, s] for s in range(2231, 2235)])
+                print(f"{n:26s} {q} | payout {x[:, 0].mean():5.1%} | day {np.nanmedian(x[:, 1]):3.0f} | first payout {np.nanmedian(x[:, 2]):5.0f} | first year {x[:, 3].mean():6,.0f} | below zero {np.mean(x[:, 3] < 0):5.1%} | "
+                      f"paid by day 60/90/120: {' / '.join(f'{np.mean(x[:, 1] <= v):.0%}' for v in (60, 90, 120))}", flush=True)
     if ARGS[0] == "audit":
         for n in (AUD, CMC):
             r = pool(audit, [(n, q, s) for q in N.POOLS for s in range(331, 335)])

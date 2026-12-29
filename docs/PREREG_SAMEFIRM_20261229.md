@@ -98,6 +98,8 @@ Closed. No second grid.
 `audit`: planned loss, open loss and position size per trade at the two new plans.
 `extras`: Finotive's day-30 refund, BrightFunded's reward, FTMO Swing with 6% / 3% (counted separately).
 
+**Added 29 Dec, before the run (Jx: "Funding pips still the best?"):** `same`: all eleven $10K accounts with the same $158 at most (Jx prepares $154; four dollars more give the $79 accounts their second try), present settings, slow calendars, the histories of `budget` (seeds 2231-2234). Chance, day and size of the first payout, first-year money. Information, no search, no setting changes.
+
 ## Put into use (29 Dec)
 - `00_JX_START_HERE/presets/audacity2step10k_*.set` (Audacity 2-Step). `scripts/files_replay_20261229.py`: every $10K settings file against the simulator behind the table, 100 histories an account: **0 differences at all ten accounts that use files** (`docs/jx_runs/files_replay_20261229.txt`, now also a test: `tests/test_files_replay.py`; it fails when a file's risk is changed by 0.1).
 - CMC bot (`00_JX_START_HERE/cmc_pc/bot.py`): 2.4% on clean mornings after the first payout; Classic: 2.4% on every morning in both phases (8%, then 5% from the balance that phase 2 starts with, three trading days in each), 1.0% funded until the first payout, then 2.4% on clean mornings. The Trader API shows no phase, so the bot keeps it itself: after 8% it waits two evenings (CMC confirms a pass within two business days), then measures phase 2 from that evening's balance. Replay through the real bot, all weekdays 2016-26: Direct 1,526 trades and Classic 1,987 trades, one difference in each (16 March 2020, market halt, no 09:35 candle: no trade is right). `docs/jx_runs/cmcbot_replay_20261229.txt`.
