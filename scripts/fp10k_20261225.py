@@ -19,6 +19,8 @@ XFER = tuple(map(float, os.environ["XFER"].split(","))) if os.environ.get("XFER"
 FEE2, FEE3 = 77., 111.
 DAY = 1440
 NW_FIX = os.environ.get("NW_FIX", "1") == "1"                               # 0 = the runs before the news-wait fix
+PAY_DAY = os.environ.get("PAY_DAY", "1") == "1"                             # 29 Dec: a paused bot makes no trade on the pay day either (the payout is asked for first); 0 = the runs before
+NEWS_EVAL = os.environ.get("NEWS_EVAL", "1") == "1"                         # 29 Dec: news trading is allowed in the challenge (official page); 0 = the runs before, which cancelled 10 winners there too
 POOLS = {"16-23": ("2016-01-01", "2024-01-01"), "24-26": ("2024-01-01", None)}
 _P = {}
 
@@ -292,14 +294,15 @@ def run(path, a, edge="66"):
             tiny = due is None
             if due is None:
                 due = t0 + 14 * DAY
-            if a.rq and a.open and t0 >= due and part():
+            hold = bal - base >= (a.g2[2] if a.g2 and not three and t0 > paid and pot >= a.g2[0] * FEE2 else (a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K
+            if (a.rq or PAY_DAY and hold) and a.open and t0 >= due and part():
                 pay(t0, t0)                                                 # ask first, no trade that day
                 req_n += 1
                 done = wd_add(day, a.proc)
                 start_day = done + 1
                 due = None if a.cyc else (done + 14) * DAY + t0 % DAY
                 continue
-            if bal - base >= (a.g2[2] if a.g2 and not three and t0 > paid and pot >= a.g2[0] * FEE2 else (a.p3 or a.pause) if three else (a.p2 or a.pause) if t0 > paid else a.pause) * K and not (a.open and t0 >= due):
+            if hold and not (a.open and t0 >= due):
                 continue
         if (a.cf if funded else a.cc) and p["eff"][i] < (a.cf if funded else a.cc):
             if funded and a.ask and a.open and t0 >= due and part():
@@ -340,7 +343,7 @@ def run(path, a, edge="66"):
         net0 = net
         if nw is not None and net > 0:
             net = u * PTS[i] * (1 + nw) - cost
-        elif net > 0 and (old_news[i] or (funded and (a.news == 2 and p["cal"][i] or a.news == 1 and (p["zone"][i] or p["speech"][i])))):
+        elif net > 0 and (old_news[i] and (funded or not NEWS_EVAL) or (funded and (a.news == 2 and p["cal"][i] or a.news == 1 and (p["zone"][i] or p["speech"][i])))):
             net = 0.
         if not funded:                                                      # the bot closes at the target (+0.05%)
             need = .1205 * K - bal

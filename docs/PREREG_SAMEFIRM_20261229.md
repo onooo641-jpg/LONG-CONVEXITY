@@ -42,3 +42,11 @@ Killed if the best setting earns less than 0.9x today's account a year. FundingP
 A pass is repeated identically, gets the per-trade limit audit and the rules gate, a second reading of the firm's rules page, and settings files. One search per candidate, no second grid.
 
 Refunds: counted if the checks pass; they need no settings.
+
+## Amendment 1 (29 Dec, before any candidate was simulated): three mistakes found by the check against FundingPips' own simulator
+1. **The pause was written the wrong way round in the simulator for the ten other accounts.** It paused while a payout was *not yet possible* (too few trading days, best day too big) and traded on while one was waiting. The bot (`InpPausePct`) does it differently: at or above the level it never trades until the money is taken out. With the settings files of today that would freeze the bot at **WSFunded** (4 trading days needed) and **Audacity** (best day at most half), for good; at Finotive it costs 0 to 5%. Nobody has bought these accounts yet.
+   Measured on 400 histories a cell (2016-23 slow, quick, 2024-26 slow, quick), against the table's figure: no pause: Finotive 0.0 / 0.0 / 0.0 / 0.0%, WSFunded -0.1 / +2.7 / -3.8 / -4.3%, Audacity +6.0 / +1.2 / +1.1 / +0.8%. A pause that waits only once everything but the date is met adds about 1% to that and would need a change in the bot: not worth it.
+   **Fix: the three settings files lose their pause (`InpPausePct` 0) and these three accounts are priced without one, here and in the tables.** Candidates: the pause works as in the bot; a pause is only tried where the firm has no day or best-day condition.
+2. FundingPips' simulator cancelled 10 winning trades near news in the challenge as well; the firm allows news trading there. Fixed (`NEWS_EVAL`).
+3. FundingPips' simulator let a paused bot trade once more on the pay day. Fixed (`PAY_DAY`): the payout is asked for first.
+After the fixes the general simulator and FundingPips' own, written separately, give identical results for the same account.
