@@ -43,3 +43,24 @@ Buying: money received and paid by that minute. Trades: as today. Nothing uses a
 ## FTMO Prime status (a benefit never counted, official page)
 "4 reward cycles" on accounts of the same order, each with at least 4% profit before the split, no failed FTMO account in the last 4 months: 90% share and one free FTMO Challenge of the same size.
 Counted on 1,200 histories: share of funded accounts that reach it, value a year. It is granted by the firm on request; it goes into the table only if worth 3% or more, else it is a note.
+
+## Results of stages 1 and 2 (29 Dec)
+Check: 0 of 160 histories differ at each of six accounts; with 20% smaller trades afterwards 157-160 of 160 differ; purchases added up by hand agree.
+
+| Account | Stage 1 | Stage 2: gain a year (16-23 slow, 24-26 slow, 16-23 quick, 24-26 quick) | Verdict |
+|---|---|---|---|
+| FTMO: Standard type at 2.4%, from $882 ahead | +73% | **+65%, +40%, +70%, +52%**, nothing worse | **PASS** |
+| CMC: both extras, from $668 ahead | +11% | +11%, +13%, +17%, +16% | FAIL: typical own cash $389 -> $407 and $365 -> $374 in 2024-26 |
+| Finotive: 20x, from $990 ahead | +13% | +12%, +17%, +14%, +20% | FAIL: losing first years, 1 cell of 4 |
+| Blueberry Flex: then Prime, from $1,008 ahead | +100% | +103%, +62%, +107%, +61% | FAIL: typical first year, 2 cells of 4 (its average is higher) |
+| WSFunded, FXIFY | nothing without a disadvantage | - | KILLED |
+
+## Amendment 1 (29 Dec, written after stage 2 and before anything below was run)
+**a. One last look at the three near-misses, declared as such.** The second version and its settings stay fixed. The three failures are all about the money kept back, and more of it can only make them smaller. So c is doubled: CMC 8, Finotive 16, Blueberry Flex 16.
+Fresh seeds 2361-2366, same cells and same PASS rule. No third look: what fails here is written down as a choice at most.
+
+**b. NEXTFIRM again with the corrected cost.** It was killed for plan C at +1.4% with CMC Classic *without* extras as the next account, because the extras were believed lost. New fact, new test:
+after the first payout, when an account fails and money ahead >= (1 + c) x $133.65, buy CMC Classic with both extras (settings of today), otherwise the same firm again. One account at a time.
+- Stage 1: plan C, 2016-23 slow, seeds 2371-2373, c = 2, 4, 8. Pick the most profit with nothing worse; under +5%: killed.
+- Stage 2: that c at all ten accounts other than CMC, fresh seeds 2381-2384 (800 histories a cell), against today's plan (FTMO: with the pass above). PASS per account as in NEXTFIRM: nothing worse and at least +5% in all four 57% cells, profit not lower at the full and bad edge.
+CMC keeps its open points (first login of the bot, does it take Malaysians), so a pass is shown as an extra step after the first payout and does not replace the table row of the firm.

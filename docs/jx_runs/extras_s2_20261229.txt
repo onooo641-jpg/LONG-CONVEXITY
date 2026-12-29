@@ -1,0 +1,72 @@
+## CMC Direct 10K: second version both, c 4 (from $668 ahead)
+  66   16-23 slow  today  5,550 a year | first year  5,148 | first money day  42 | own cash  447 /  1490 | first payout  241 | fees 1,963
+                    new  6,167 a year | first year  5,578 | first money day  42 | own cash  447 /  1526 | first payout  241 | fees 2,694 | +11.1% not worse
+  66   24-26 slow  today  6,075 a year | first year  5,557 | first money day  38 | own cash  389 /  1142 | first payout  180 | fees 1,775
+                    new  6,834 a year | first year  6,118 | first money day  38 | own cash  407 /  1142 | first payout  180 | fees 2,451 | +12.5% ['own cash']
+  66   16-23 quick today  5,659 a year | first year  5,287 | first money day  38 | own cash  447 /  1518 | first payout  241 | fees 2,047
+                    new  6,601 a year | first year  5,856 | first money day  38 | own cash  447 /  1525 | first payout  241 | fees 2,809 | +16.6% not worse
+  66   24-26 quick today  6,592 a year | first year  6,083 | first money day  36 | own cash  365 /  1096 | first payout  180 | fees 1,784
+                    new  7,656 a year | first year  6,829 | first money day  36 | own cash  374 /  1102 | first payout  180 | fees 2,407 | +16.1% ['own cash']
+  full 16-23 slow  today  5,959 a year | first year  5,566 | first money day  39 | own cash  447 /  1490 | first payout  254 | fees 1,950
+                    new  6,682 a year | first year  6,078 | first money day  39 | own cash  447 /  1490 | first payout  254 | fees 2,683 | +12.1% not worse
+  full 24-26 slow  today  7,143 a year | first year  6,652 | first money day  36 | own cash  304 /  1021 | first payout  174 | fees 1,737
+                    new  8,322 a year | first year  7,566 | first money day  36 | own cash  304 /  1035 | first payout  174 | fees 2,382 | +16.5% not worse
+  bad  16-23 slow  today  5,509 a year | first year  5,101 | first money day  42 | own cash  447 /  1598 | first payout  243 | fees 2,020
+                    new  6,108 a year | first year  5,496 | first money day  42 | own cash  447 /  1619 | first payout  243 | fees 2,777 | +10.9% not worse
+  bad  24-26 slow  today  6,088 a year | first year  5,533 | first money day  39 | own cash  447 /  1188 | first payout  180 | fees 1,812
+                    new  6,706 a year | first year  6,001 | first money day  39 | own cash  447 /  1188 | first payout  180 | fees 2,519 | +10.1% not worse
+STAGE2|CMC Direct 10K|FAIL|both, c 4|+11.1%, +12.5%, +16.6%, +16.1%|24-26 slow: ['own cash']; 24-26 quick: ['own cash']
+## Blueberry Flex 10K: second version Prime, c 8 (from $1,008 ahead)
+  66   16-23 slow  today    824 a year | first year    535 | first money day 185 | own cash  465 /  1465 | first payout  283 | fees   652
+                    new  1,669 a year | first year    597 | first money day 185 | own cash  465 /  1465 | first payout  283 | fees   726 | +102.5% ['year 1']
+  66   24-26 slow  today  1,373 a year | first year  1,026 | first money day 169 | own cash  310 /  1085 | first payout  254 | fees   515
+                    new  2,226 a year | first year  1,099 | first money day 169 | own cash  310 /  1085 | first payout  254 | fees   555 | +62.1% not worse
+  66   16-23 quick today    853 a year | first year    615 | first money day 169 | own cash  465 /  1494 | first payout  272 | fees   661
+                    new  1,762 a year | first year    696 | first money day 169 | own cash  465 /  1494 | first payout  272 | fees   747 | +106.5% not worse
+  66   24-26 quick today  1,418 a year | first year  1,136 | first money day 149 | own cash  310 /  1085 | first payout  243 | fees   521
+                    new  2,284 a year | first year  1,227 | first money day 149 | own cash  310 /  1085 | first payout  243 | fees   575 | +61.1% ['year 1']
+  full 16-23 slow  today  1,111 a year | first year    775 | first money day 171 | own cash  465 /  1395 | first payout  281 | fees   639
+                    new  2,192 a year | first year    879 | first money day 171 | own cash  465 /  1395 | first payout  281 | fees   718 | +97.2% not worse
+  full 24-26 slow  today  2,019 a year | first year  1,600 | first money day 141 | own cash  310 /   881 | first payout  262 | fees   502
+                    new  3,157 a year | first year  1,720 | first money day 141 | own cash  310 /   881 | first payout  262 | fees   540 | +56.4% not worse
+  bad  16-23 slow  today    662 a year | first year    393 | first money day 191 | own cash  620 /  1705 | first payout  291 | fees   746
+                    new  1,450 a year | first year    462 | first money day 191 | own cash  620 /  1705 | first payout  291 | fees   798 | +118.9% not worse
+  bad  24-26 slow  today    781 a year | first year    526 | first money day 179 | own cash  620 /  1763 | first payout  254 | fees   752
+                    new  1,681 a year | first year    640 | first money day 179 | own cash  620 /  1763 | first payout  254 | fees   712 | +115.1% not worse
+STAGE2|Blueberry Flex 10K|FAIL|Prime, c 8|+102.5%, +62.1%, +106.5%, +61.1%|16-23 slow: ['year 1']; 24-26 quick: ['year 1']
+## FTMO Swing 10K: second version 2.4% x1 / 2.40%, c 8 (from $882 ahead)
+  66   16-23 slow  today  2,313 a year | first year  1,824 | first money day 122 | own cash  196 /   882 | first payout  229 | fees   454
+                    new  3,826 a year | first year  2,269 | first money day 122 | own cash  196 /   882 | first payout  229 | fees   930 | +65.4% not worse
+  66   24-26 slow  today  2,957 a year | first year  2,392 | first money day 113 | own cash  196 /   490 | first payout  248 | fees   312
+                    new  4,128 a year | first year  2,657 | first money day 113 | own cash  196 /   490 | first payout  248 | fees   834 | +39.6% not worse
+  66   16-23 quick today  2,421 a year | first year  2,025 | first money day 112 | own cash  196 /   814 | first payout  233 | fees   480
+                    new  4,124 a year | first year  2,482 | first money day 112 | own cash  196 /   820 | first payout  233 | fees 1,058 | +70.3% not worse
+  66   24-26 quick today  2,954 a year | first year  2,455 | first money day 107 | own cash  196 /   541 | first payout  242 | fees   334
+                    new  4,494 a year | first year  2,841 | first money day 107 | own cash  196 /   541 | first payout  242 | fees   940 | +52.1% not worse
+  full 16-23 slow  today  2,729 a year | first year  2,148 | first money day 113 | own cash  196 /   784 | first payout  231 | fees   437
+                    new  4,428 a year | first year  2,642 | first money day 113 | own cash  196 /   784 | first payout  231 | fees   944 | +62.3% not worse
+  full 24-26 slow  today  3,787 a year | first year  3,094 | first money day 101 | own cash  114 /   490 | first payout  279 | fees   291
+                    new  5,214 a year | first year  3,493 | first money day 101 | own cash  114 /   490 | first payout  279 | fees   848 | +37.7% not worse
+  bad  16-23 slow  today  2,253 a year | first year  1,779 | first money day 122 | own cash  245 /   882 | first payout  221 | fees   465
+                    new  3,711 a year | first year  2,184 | first money day 122 | own cash  242 /   882 | first payout  221 | fees   951 | +64.7% not worse
+  bad  24-26 slow  today  2,880 a year | first year  2,316 | first money day 115 | own cash  196 /   516 | first payout  244 | fees   320
+                    new  3,865 a year | first year  2,532 | first money day 115 | own cash  196 /   516 | first payout  244 | fees   857 | +34.2% not worse
+STAGE2|FTMO Swing 10K|PASS|2.4% x1 / 2.40%, c 8|+65.4%, +39.6%, +70.3%, +52.1%|
+## Finotive 1-Phase 10K: second version 2.4% x1 / 1.65%, c 8 (from $990 ahead)
+  66   16-23 slow  today  3,831 a year | first year  3,647 | first money day  45 | own cash  330 /  1225 | first payout  356 | fees 1,764
+                    new  4,290 a year | first year  3,889 | first money day  45 | own cash  330 /  1218 | first payout  356 | fees 2,183 | +12.0% not worse
+  66   24-26 slow  today  4,489 a year | first year  4,292 | first money day  43 | own cash  220 /   880 | first payout  336 | fees 1,441
+                    new  5,238 a year | first year  4,770 | first money day  43 | own cash  220 /   880 | first payout  336 | fees 1,795 | +16.7% not worse
+  66   16-23 quick today  3,933 a year | first year  3,751 | first money day  39 | own cash  330 /  1349 | first payout  358 | fees 1,815
+                    new  4,467 a year | first year  4,083 | first money day  39 | own cash  330 /  1349 | first payout  358 | fees 2,257 | +13.6% ['red']
+  66   24-26 quick today  4,543 a year | first year  4,467 | first money day  36 | own cash  220 /   906 | first payout  322 | fees 1,467
+                    new  5,441 a year | first year  5,053 | first money day  36 | own cash  220 /   906 | first payout  322 | fees 1,853 | +19.8% not worse
+  full 16-23 slow  today  4,243 a year | first year  4,044 | first money day  44 | own cash  330 /  1184 | first payout  364 | fees 1,749
+                    new  4,694 a year | first year  4,291 | first money day  44 | own cash  330 /  1184 | first payout  364 | fees 2,191 | +10.6% not worse
+  full 24-26 slow  today  5,367 a year | first year  5,168 | first money day  42 | own cash  220 /   880 | first payout  352 | fees 1,420
+                    new  6,134 a year | first year  5,675 | first money day  42 | own cash  220 /   880 | first payout  352 | fees 1,789 | +14.3% not worse
+  bad  16-23 slow  today  3,785 a year | first year  3,579 | first money day  45 | own cash  330 /  1210 | first payout  358 | fees 1,812
+                    new  4,071 a year | first year  3,728 | first money day  45 | own cash  330 /  1210 | first payout  358 | fees 2,238 | +7.6% not worse
+  bad  24-26 slow  today  4,059 a year | first year  3,879 | first money day  44 | own cash  296 /  1001 | first payout  323 | fees 1,539
+                    new  4,778 a year | first year  4,321 | first money day  44 | own cash  325 /  1001 | first payout  323 | fees 1,891 | +17.7% ['own cash']
+STAGE2|Finotive 1-Phase 10K|FAIL|2.4% x1 / 1.65%, c 8|+12.0%, +16.7%, +13.6%, +19.8%|16-23 quick: ['red']

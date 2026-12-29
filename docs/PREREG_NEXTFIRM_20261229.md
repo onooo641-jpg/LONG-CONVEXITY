@@ -14,3 +14,8 @@ Jx: "Find ways to improve profit shorten payout time and reduce capital needed f
 **Also shown:** the limit of $154 (chance, day, first year), card and payout fees, 2013-15, and a stress in which firm L cuts every fourth payout to 10%.
 Rules: never two accounts at once, so nothing can be opposite or copied; both products are in `backtest/rules_register.py` with 0 unknown; CMC keeps its open point (does it take Malaysians), Audacity its three written risks.
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -u -W ignore -m scripts.nextfirm_20261229 check | s1 | s2 NAME..` -> `docs/jx_runs/nextfirm_*_20261229.txt`
+
+## Result (29 Dec): KILLED at stage 1
+Checks: 0 of 160 histories differ at each of ten accounts when the next firm is the same firm. Plan C without the $111 version: the two simulators agree within -2.4% to +1.3%.
+Plan C today 5,044 a year. Next account at CMC Classic +1.4 / +0.7 / +0.4% (c 0 / 2 / 4) with almost twice the fees and a slightly worse first year; Audacity 2-Step -7%, AIFO at $5 a lot -26%, Finotive -27%.
+FundingPips' own $111 version is already as good as the best other firm. Stage 2 was not run. Outputs: `nextfirm_check_20261229.txt`, `nextfirm_s1_20261229.txt`.

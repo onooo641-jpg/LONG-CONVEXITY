@@ -1,5 +1,5 @@
 """EXTRAS (docs/PREREG_EXTRAS_20261229.md): the dearer or stronger version of an account, bought only from payouts already received.
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -u -W ignore -m scripts.extras_20261229 check | s1 [NAME..] | s2 [NAME..] | prime | audit NAME"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -u -W ignore -m scripts.extras_20261229 check | s1 [NAME..] | s2 [NAME..] | s3 [NAME..] | n1 | n2 [NAME..] | prime | audit"""
 import pickle
 import sys
 from dataclasses import replace
@@ -12,6 +12,7 @@ import scripts.nextfirm_20261229 as Q
 
 K10, M, G, R, N, T, X, sub = Q.K10, Q.M, Q.G, Q.R, Q.N, Q.T, Q.X, Q.sub
 S_ = T.S_
+FP, NX = Q.FP, "next at CMC Classic with both extras"
 CMC, FT, FI, WS, FX, BF, BP = Q.CMC, "FTMO Swing 10K", "Finotive 1-Phase 10K", "WSFunded Ultra 10K", "FXIFY Pay Later 200K 10K", "Blueberry Flex 10K", "Blueberry Prime 10K"
 
 s = sub(Q.s, "def run_n(", "def run_x(")
@@ -41,6 +42,7 @@ def setup():
     W[CMC] = (*W[CMC][:4], c)
     E = lambda up, **k: (replace(c[0], fee=c[0].fee * (1 + up), **k), c[1], None)
     nod = tuple((t, d, m, 0, 0) for t, d, m, *_ in c[0].evals)
+    W[FP] = (*V[FP][:4], None)
     L = {CMC: {"90% share": E(.20, split=.9), "no minimum days": E(.15, evals=nod), "both": E(.35, split=.9, evals=nod)}, BF: {"Prime": (V[BP][0], V[BP][1], V[BP][3])}}
     for n, sets in SET.items():
         F, b, _, g = V[n]
@@ -50,10 +52,15 @@ def setup():
         for c1, m1, f1, g2 in sets:
             arm = M.two_part(P, dict(c0=0., m0=0., q0=1., f0=0., k0=1, c1=c1, m1=m1, f1=f1, g=g2), lv, top)[0]
             L[n][f"{c1:.1%} x{m1:g} / {f1:.2%} {g2 or ''}".strip()] = (P, replace(arm, m=b.m), g)
+    for n in W:                                                             # amendment 1b: the next account at CMC Classic with both extras
+        if n != CMC:
+            L.setdefault(n, {})[NX] = L[CMC]["both"]
     return W, L
 
 
 def run(n, p, z=False, e="66", l=None, c=0., log=None):
+    if n == FP and l is None:
+        return T.one(T.C.FP, None, None, 0, p, e, z)
     F, a, kw, plan, mid = W[n]
     q = (lambda x: replace(x, end=1)) if z else (lambda x: x)
     t = lambda v: v and (v[0], q(v[1]), v[2])
@@ -79,6 +86,30 @@ def chk(j):
             o = o if r == 1. else replace(o, rf=o.rf * r, tab=tuple(tuple(v * r for v in t) for t in o.tab), er=o.er * r)
             d[i] += not G.same(old, R.run_x(p, F, b(a), "66", G=plan, cushion=-1e9, later=(me[0], o, me[2]), mid=mid and (mid[0], b(mid[1]), None), **kw))
     return j, d
+
+
+BASE = {FT: ("2.4% x1 / 2.40%", 8.)}                                        # adopted in stage 2
+
+
+def two(n, base, k, sd, need, pool):
+    """one pick against today's plan in every cell; True = pass"""
+    r = pool(job, cells(n, *base, sd) + cells(n, *k, sd))
+    print(f"## {n}: {k[0]}, c {k[1]:.0f} (from ${(1 + k[1]) * L[n][k[0]][0].fee:,.0f} ahead)")
+    bad, gain, md = [], [], N.med
+    for e, z, q in [("66", z, q) for z in (False, True) for q in N.POOLS] + [(e, False, q) for e in ("full", "bad") for q in N.POOLS]:
+        o, x = (np.concatenate([r[n, *m, q, z, v, e] for v in sd]) for m in (base, k))
+        g, w = x[:, 0].mean() / o[:, 0].mean() - 1, X.worse(o, x)
+        d = lambda v: f"typical first year {np.median(v[:, 4]):,.0f}, losing first years {np.mean(v[:, 4] < 0):.1%}, average own cash {v[:, 3].mean():.0f}"
+        print(f"  {e:4s} {q} {('slow', 'quick')[z]:5s} today {M.show(o)} | {d(o)}\n{'':20s}new {M.show(x)} | {d(x)} | {g:+.1%} {w or 'not worse'}", flush=True)
+        if e == "66":
+            gain.append(g)
+            bad += [f"{q} {('slow', 'quick')[z]}: {w}"] if w else []
+            bad += [f"{q} {('slow', 'quick')[z]}: only {g:+.1%}"] if g < need else []
+        elif g < 0:
+            bad.append(f"{e} {q}: {g:+.1%}")
+    if np.mean(gain) < .03:
+        bad.append(f"average gain {np.mean(gain):+.1%}")
+    print(f"RESULT|{n}|{'PASS' if not bad else 'FAIL'}|{k[0]}, c {k[1]:.0f}|{', '.join(f'{g:+.1%}' for g in gain)}|{'; '.join(bad)}", flush=True)
 
 
 def cells(n, l, c, sd, E=("66", "full", "bad")):
@@ -142,6 +173,31 @@ if __name__ == "__main__":
             if np.mean(gain) < .03:
                 bad.append(f"average gain {np.mean(gain):+.1%}")
             print(f"STAGE2|{n}|{'PASS' if not bad else 'FAIL'}|{k[0]}, c {k[1]:.0f}|{', '.join(f'{g:+.1%}' for g in gain)}|{'; '.join(bad)}", flush=True)
+    if ARGS[0] == "s3":                                                     # amendment 1a
+        for n, k in ((CMC, ("both", 8.)), (FI, ("2.4% x1 / 1.65%", 16.)), (BF, ("Prime", 16.))):
+            if n in names:
+                two(n, (None, 0.), k, range(2361, 2367), 0., pool)
+    if ARGS[0] == "n1":                                                     # amendment 1b
+        sd = range(2371, 2374)
+        r = pool(job, [(FP, l, c, "16-23", False, x, "66") for l, c in ((None, 0.), (NX, 2.), (NX, 4.), (NX, 8.)) for x in sd])
+        al = lambda l, c: np.concatenate([r[FP, l, c, "16-23", False, x, "66"] for x in sd])
+        o = al(None, 0.)
+        print(f"plan C today {show(o)}")
+        best = {}
+        for c in (2., 4., 8.):
+            x = al(NX, c)
+            g, w = x[:, 0].mean() / o[:, 0].mean() - 1, X.worse(o, x)
+            print(f"   c {c:.0f}       {show(x)} | {g:+.1%} {w or 'not worse'}")
+            if not w:
+                best[c] = g
+        c = max(best, key=best.get) if best else None
+        go = c is not None and best[c] >= .05
+        pickle.dump(c if go else None, open(f"{S_}/extras_next.pkl", "wb"))
+        print(f"STAGE1|next firm|{'goes on, c %.0f' % c if go else 'KILLED'}")
+    if ARGS[0] == "n2":
+        c = pickle.load(open(f"{S_}/extras_next.pkl", "rb"))
+        for n in [n for n in W if n != CMC and (len(ARGS) < 2 or any(k in n for k in ARGS[1:]))]:
+            two(n, BASE.get(n, (None, 0.)), (NX, c), range(2381, 2385), .05, pool)
     if ARGS[0] == "prime":                                                  # FTMO Prime: how often, and what it is worth
         def pj(j):
             q, sd = j

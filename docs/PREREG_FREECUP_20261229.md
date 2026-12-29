@@ -25,3 +25,8 @@ Grid: k 4, 6, 8, 12; R 2.4, 3.5, 4.5%; every morning or clean mornings only (24 
 **Stage 2 (2024-26 and 2010-15, that one rule):** offered to Jx as a free extra only if value is at least $100 a month and the top-10 chance at least 10% in 2024-26, and value above $50 in 2010-15; also shown: December's scores, two minutes late, prizes above $50K counted as $50K.
 Not a change of the $10K plan: it is a second, free account, and it costs a few minutes by hand every trading evening.
 Command: `uv run python -u -W ignore -m scripts.freecup_20261229 value | s1 | s2` -> `docs/jx_runs/freecup_*_20261229.txt`
+
+## Result (29 Dec): KILLED at stage 1
+One won $10K account pays 613 (2016-23) / 632 (2024-26) on average until it is lost.
+Best rule by value (target 12 stops, 3.5% risk, every morning): worth $145 a month on paper, but a top-10 place only 4.8% of months (limit 5%): on average one prize in about 21 months, with a trade by hand every evening. Only 5% of months keep all rules with a profit.
+The highest chance of a place among the 24 rules is 9.8% (8 stops, 2.4%, clean mornings), worth $82 a month. Stage 2 was not run. The row table was checked by hand against raw prices on one day. Output: `freecup_20261229.txt`.

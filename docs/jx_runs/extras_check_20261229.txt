@@ -1,0 +1,17 @@
+CMC Direct 10K             second version = today's: 0 of 160 histories differ | with 20% smaller trades afterwards: 160 of 160 differ
+Blueberry Flex 10K         second version = today's: 0 of 160 histories differ | with 20% smaller trades afterwards: 157 of 160 differ
+FTMO Swing 10K             second version = today's: 0 of 160 histories differ | with 20% smaller trades afterwards: 160 of 160 differ
+Finotive 1-Phase 10K       second version = today's: 0 of 160 histories differ | with 20% smaller trades afterwards: 160 of 160 differ
+WSFunded Ultra 10K         second version = today's: 0 of 160 histories differ | with 20% smaller trades afterwards: 160 of 160 differ
+FXIFY Pay Later 200K 10K   second version = today's: 0 of 160 histories differ | with 20% smaller trades afterwards: 160 of 160 differ
+FTMO Swing 10K, second version '2.4% x1 / 2.40%' at $98.00, needs $294.00 ahead:
+   2025-03-25 buys at $98.00 with $498 ahead (added up by hand $498) ok
+CMC Direct 10K, second version 'both' at $133.65, needs $400.95 ahead:
+   2024-03-06 buys at $99.00 with $-197 ahead (added up by hand $-197) ok
+   2024-09-30 buys at $133.65 with $796 ahead (added up by hand $796) ok
+   2024-10-16 buys at $99.00 with $395 ahead (added up by hand $395) ok
+   2025-05-28 buys at $133.65 with $2,598 ahead (added up by hand $2,598) ok
+
+real	1m17.113s
+user	1m11.408s
+sys	0m9.212s
