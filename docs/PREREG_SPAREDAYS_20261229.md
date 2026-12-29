@@ -23,3 +23,8 @@ Finotive asks the same number in each currency (GBP 110 for GBP 10,000), Audacit
 Known at the decision: the price list. The rate at each payout is not known: shown as a risk.
 
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -u -W ignore -m scripts.sparedays_20261229 check | a NAME | b` -> `docs/jx_runs/sparedays_*_20261229.txt`
+
+## Amendment 1 (written after FTMO's part A, before looking at the other four accounts and before part B)
+FTMO's first run (kept: `sparedays_a_1200_20261229.txt`): average -0.7 days, profit +3.4%, but the cells swing between -3 and +1 days. Reason: moving a phase by a day changes which trades follow, so the two sides are no longer the same histories. The average first-money day then has an error of about 3 days with 1,200 histories, larger than the gain itself (about 1 to 3 days), and `worse()` with limits of 1 day, 0.5 point and 1 to 3% flags noise.
+**Changed, for all five accounts:** the days, own cash and first year are measured on 24,000 separate two-year histories per cell and side (`paths_y`-style draws, seeds 2431-2436, error about 0.7 day); profit on the registered full histories of both seeds sets 2401-2406 and 2441-2446, averaged over the four 57% cells.
+**PASS (each account):** in all four cells the average and the middle first-money day not later, on average over the cells at least 1 day sooner; average own cash not higher by more than 1% in any cell and not higher on average; losing first years not up by more than 0.5 point; profit on average not lower. The rule itself is unchanged. Part B keeps its rule (the account is the same history with bigger dollars, so it stays paired).
