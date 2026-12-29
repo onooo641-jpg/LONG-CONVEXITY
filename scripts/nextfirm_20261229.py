@@ -3,7 +3,7 @@ COSTLIM=1 OMP_NUM_THREADS=1 uv run python -u -W ignore -m scripts.nextfirm_20261
 import multiprocessing as mp
 import pickle
 import sys
-from dataclasses import replace
+from dataclasses import dataclass, fields, replace
 
 ARGS = sys.argv[1:]
 
@@ -34,16 +34,33 @@ s = s[:i0] + """                if later is not None and ever:
                 if plain.up:
                     F = plain.up[1] if sum(v for w, v in ev if w <= t1) >= plain.up[0] * plain.fee else plain
 """ + s[i1:]
+s = sub(s, "                cum, chain, gave = 0., 0., False\n", """                cum, chain, gave = 0., 0., False
+                if F.day1 and ph == last and n and not F.qdays:                 # a smallest trade by hand on the day the funded account opens starts the payout clock ($1)
+                    due = (start - 1 + first) * DAY
+                    bal -= 1.
+""")
 s = sub(s, "def run_s(", "def run_n(")
 s = sub(s, "later=None, lv0=()):\n", "later=None, lv0=(), cushion=0.):\n")
 s = sub(s, "    plain = F\n", "    plain = F\n    home = cur = (F, a, G)\n")
 exec(s, R.__dict__)
 
 
+@dataclass(frozen=True)
+class Firm(M.Firm):
+    day1: bool = False                                                      # the payout clock starts by hand on the day the funded account opens
+
+
+def firm(F, **k):
+    f = {x.name: getattr(F, x.name) for x in fields(F)}
+    if f["up"]:
+        f["up"] = (f["up"][0], firm(f["up"][1], **k))
+    return Firm(**{**f, **k})
+
+
 def setup():
-    V = K10.setup()
+    V = {n: v and (firm(v[0]), v[1], {k: firm(x) if k == "later" else x for k, x in v[2].items()}, v[3]) for n, v in K10.setup().items()}
     K10.V = V
-    F, x = M.FPP["1-Step Flex"], T.V[T.C.FP][1]
+    F, x = firm(M.FPP["1-Step Flex"], day1=True), T.V[T.C.FP][1]
     risk = .014
     a = R.Arm(tab=((risk,) * 8,), rf=x.rf0 / F.risk[1], rf0=risk / x.rf0, cf=.5, cf2=.5, ask=True, st=1, nwait=True, pause=x.pause, g2=(x.n1, x.rf1 / x.rf0, x.pause))
     V[FP] = (F, a, dict(rule=lambda ph, b, clean, ev: risk if clean else 0.), None)                                            # plan C, without the $111 version
