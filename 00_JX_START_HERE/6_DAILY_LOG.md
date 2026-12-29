@@ -35,6 +35,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 **Can you see a bad year coming?** No. After a weak stretch (under 18% winners in the last 60 trades), the next 60 won 20.5%; after a normal stretch, 19.3%. The yearly swings from 16% to 22% are no bigger than plain luck around 19.6%. So a bad stretch is no reason to stop, and a good one no reason to risk more.
 
+**Projection from 1 January 2027** ($154 at most, after fees): on average $6,619 / $9,072 by 1 January 2029 with the $10K only, $10,098 / $13,279 with the bigger account after one year. 31% / 12% of the runs lose both tries (about $148). Table on the [dashboard](1_DASHBOARD.md).
+
 **Your plan year by year ($154 at most, started in every week of that year, real weeks in their real order):**
 
 | Year | Clean mornings won | Win rate | Result, in stops | Chance of a payout | Typical day | First payout | Money after 12 months, average |

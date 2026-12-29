@@ -19,6 +19,15 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 
 **You need $128 to $145:** $60 for the first try with `XMAS22` (or $77), and $68 only if it fails and you reset within 7 days. If both tries fail, stop.
 
+### Projection from 1 January 2027 ($154 at most, after card and payout fees)
+| Total by | Average, $10K only | Average, bigger account after one year | Chance of ending below zero |
+|---|---|---|---|
+| 1 January 2028 | $2,804 / $3,742 | $2,804 / $3,742 | 31% / 12% |
+| 1 January 2029 | $6,619 / $9,072 | $10,098 / $13,279 | 31% / 12% |
+| 1 January 2030 | $10,660 / $14,534 | $22,356 / $28,849 | 31% / 12% |
+
+First figure: a market like 2016-23, second: like 2024-26. "Below zero" means both tries failed: you lose about $148 and stop. Backtest, 57% of the edge.
+
 ### What changes later, and when
 **The PC does this by itself.** It shows what to do in `BOT STATUS.txt` and, if you switch it on, on your phone ([how](2_BOT_SETUP.md)).
 

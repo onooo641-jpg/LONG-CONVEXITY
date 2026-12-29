@@ -1,0 +1,24 @@
+same simulator: True
+16-23 growth off against the plan: different 0 of 30
+24-26 growth off against the plan: different 0 of 30
+same simulator: True
+
+10K 16-23: payout 70%, typical day 65
+  to 1 Jan 2028: average   +2,804 | bad    -148 | weak    -148 | middle  +2,592 | good  +4,960 | very good  +6,555 | below zero 31% | with a payout: average +4,048
+  to 1 Jan 2029: average   +6,619 | bad    -148 | weak    -148 | middle  +7,224 | good +11,007 | very good +13,847 | below zero 31% | with a payout: average +9,468
+  to 1 Jan 2030: average  +10,660 | bad    -148 | weak    -148 | middle +12,604 | good +17,077 | very good +20,694 | below zero 31% | with a payout: average +15,210
+
+10K 24-26: payout 88%, typical day 64
+  to 1 Jan 2028: average   +3,742 | bad    -148 | weak  +2,119 | middle  +3,920 | good  +5,487 | very good  +6,676 | below zero 12% | with a payout: average +4,267
+  to 1 Jan 2029: average   +9,072 | bad    -148 | weak  +6,495 | middle  +9,706 | good +12,269 | very good +14,229 | below zero 12% | with a payout: average +10,315
+  to 1 Jan 2030: average  +14,534 | bad    -148 | weak +11,738 | middle +15,614 | good +19,203 | very good +22,102 | below zero 12% | with a payout: average +16,513
+
+grow 16-23: payout 70%, typical day 65
+  to 1 Jan 2028: average   +2,804 | bad    -148 | weak    -148 | middle  +2,592 | good  +4,960 | very good  +6,555 | below zero 31% | with a payout: average +4,048
+  to 1 Jan 2029: average  +10,098 | bad    -148 | weak    -148 | middle  +6,766 | good +15,521 | very good +26,126 | below zero 31% | with a payout: average +14,412
+  to 1 Jan 2030: average  +22,356 | bad    -148 | weak    -148 | middle +19,050 | good +37,036 | very good +53,364 | below zero 31% | with a payout: average +31,830
+
+grow 24-26: payout 88%, typical day 64
+  to 1 Jan 2028: average   +3,742 | bad    -148 | weak  +2,119 | middle  +3,920 | good  +5,487 | very good  +6,676 | below zero 12% | with a payout: average +4,267
+  to 1 Jan 2029: average  +13,279 | bad    -148 | weak  +5,943 | middle +12,241 | good +18,714 | very good +25,992 | below zero 12% | with a payout: average +15,089
+  to 1 Jan 2030: average  +28,849 | bad    -148 | weak +16,345 | middle +27,444 | good +40,825 | very good +54,552 | below zero 12% | with a payout: average +32,756
