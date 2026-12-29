@@ -61,6 +61,7 @@ if __name__ == "__main__":
                 parts.append(yahoo(now - k * 86400, min(now, now - (k - 7) * 86400)))
             except Exception as e:  # noqa: BLE001
                 print("# no data", k, repr(e))
+    parts = [x.assign(ts=pd.to_datetime(x.ts, utc=True).astype("datetime64[ns, UTC]")) for x in parts]
     b = pd.concat(parts).drop_duplicates("ts").sort_values("ts").reset_index(drop=True)
     _, r = table(b, sys.argv[1], "2027-01-01", float(sys.argv[2]) or float(b.close.iloc[-1]))
     print("ROWS", len(r), "bars to", b.ts.iloc[-1])
