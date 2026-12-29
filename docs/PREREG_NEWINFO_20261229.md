@@ -31,3 +31,9 @@ TWOTRIES showed that any size rule can add only +1.5% to +8% at plan C, so more 
 
 Search gate: G1 grep above; G2-G5, G8 unchanged accounts; G6 data in the repo to 20 Nov 2026 (`data/public/batch9_cboe.json`, `vxn_vxncls.csv`); G7 all facts known at 09:36.
 Command: `uv run python -u -m scripts.newinfo_20261229 s1 | s2` -> `docs/jx_runs/newinfo_20261229.txt`
+
+## Result, first round (29 Dec 2026): FAIL, all 24
+- **Stage 1:** one pass, C2 (clean mornings on Fed decision days -0.47 stops on 49 trades, other clean days +0.40; t 3.0, both halves). Everything else out.
+- **Stage 2:** C2 fails: in 2024-26 Fed days were better, not worse (+1.20 on 20 trades). (The Fed dates in the repo start in 2016, so 2010-15 could not be checked; the 2024-26 sign alone fails it.)
+- O2 (implied against real range) is good in the untouched years (+0.42, t 1.9) but was -0.10 in stage 1: out, no second look. A stop scaled by implied volatility is worse (t -2.1).
+- The volatility gauges stand in for the dealers' gamma, so the second round (the gamma itself) now has a low chance; it stays registered, not run.

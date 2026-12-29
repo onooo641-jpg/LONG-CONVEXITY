@@ -1,0 +1,53 @@
+# NEWINFO stage 1 (2016-23), 29 Dec 2026: uv run python -u -m scripts.newinfo_20261229 s1
+clean mornings +0.361 (1008), messy -0.056 (979)
+(a) clean, O1 VIX / VIX3M high            good +0.296 ( 472) bad +0.419 ( 536) | gap -0.123 t -0.66 | 2016-19 -0.103, 2020-23 -0.147 | out
+(a) clean, O2 implied / real range high   good +0.313 ( 531) bad +0.415 ( 477) | gap -0.103 t -0.55 | 2016-19 +0.035, 2020-23 -0.251 | out
+(a) clean, O3 VIX9D / VIX high            good +0.349 ( 494) bad +0.373 ( 514) | gap -0.024 t -0.13 | 2016-19 -0.163, 2020-23 +0.118 | out
+(a) clean, O4 VIX high                    good +0.397 ( 451) bad +0.332 ( 557) | gap +0.065 t +0.35 | 2016-19 +0.039, 2020-23 +0.090 | out
+(a) clean, O5 VIX change agrees           good +0.458 ( 497) bad +0.267 ( 511) | gap +0.191 t +1.02 | 2016-19 +0.416, 2020-23 -0.044 | out
+(a) clean, L1 beyond last night's range   good +0.361 ( 379) bad +0.361 ( 629) | gap +0.000 t +0.00 | 2016-19 -0.296, 2020-23 +0.304 | out
+(a) clean, L2 beyond yesterday's range    good +0.506 ( 309) bad +0.297 ( 699) | gap +0.209 t +1.03 | 2016-19 +0.121, 2020-23 +0.307 | out
+(a) clean, L3 smallest range of 7 days    good +0.369 ( 152) bad +0.360 ( 856) | gap +0.010 t +0.04 | 2016-19 -0.027, 2020-23 +0.046 | out
+(a) clean, C1 not expiry week             good +0.416 ( 777) bad +0.177 ( 231) | gap +0.239 t +1.13 | 2016-19 +0.238, 2020-23 +0.250 | out
+(a) clean, C2 not a Fed day               good +0.404 ( 959) bad -0.471 (  49) | gap +0.875 t +3.04 | 2016-19 +1.177, 2020-23 +0.656 | PASS
+(a) clean, C3 jobs report                 good +0.534 (  51) bad +0.352 ( 957) | gap +0.182 t +0.40 | 2016-19 +0.068, 2020-23 +0.293 | out
+(b) messy, O1 VIX / VIX3M high            good +0.096 ( 454) bad -0.187 ( 525) | own average t +0.74 | 2016-19 +0.127, 2020-23 +0.064 | out
+(b) messy, O2 implied / real range high   good +0.041 ( 501) bad -0.158 ( 478) | own average t +0.34 | 2016-19 -0.011, 2020-23 +0.103 | out
+(b) messy, O3 VIX9D / VIX high            good -0.088 ( 495) bad -0.023 ( 484) | own average t -0.75 | 2016-19 -0.264, 2020-23 +0.070 | out
+(b) messy, O4 VIX high                    good -0.040 ( 419) bad -0.068 ( 560) | own average t -0.32 | 2016-19 -0.153, 2020-23 +0.061 | out
+(b) messy, O5 VIX change agrees           good -0.030 ( 488) bad -0.081 ( 491) | own average t -0.26 | 2016-19 -0.140, 2020-23 +0.071 | out
+(b) messy, L1 beyond last night's range   good +0.134 ( 106) bad -0.079 ( 873) | own average t +0.50 | 2016-19 -0.179, 2020-23 +0.402 | out
+(b) messy, L2 beyond yesterday's range    good +0.254 ( 209) bad -0.140 ( 770) | own average t +1.31 | 2016-19 +0.389, 2020-23 +0.129 | out
+(b) messy, L3 smallest range of 7 days    good +0.248 ( 145) bad -0.109 ( 834) | own average t +1.09 | 2016-19 +0.193, 2020-23 +0.299 | out
+(b) messy, C1 not expiry week             good -0.069 ( 742) bad -0.014 ( 237) | own average t -0.75 | 2016-19 -0.163, 2020-23 +0.026 | out
+(b) messy, C2 not a Fed day               good -0.041 ( 945) bad -0.457 (  34) | own average t -0.50 | 2016-19 -0.103, 2020-23 +0.020 | out
+(b) messy, C3 jobs report                 good +0.341 (  40) bad -0.073 ( 939) | own average t +0.75 | 2016-19 -0.167, 2020-23 +0.962 | out
+stop by implied move, power 0.5: own average +0.161 against +0.156 | difference t +0.31 | 2016-19 +0.012, 2020-23 -0.001 | clean mornings only +0.001 t +0.03 | out
+stop by implied move, power 1.0: own average +0.159 against +0.156 | difference t +0.12 | 2016-19 +0.030, 2020-23 -0.024 | clean mornings only +0.014 t +0.33 | out
+
+# NEWINFO stage 2 (2010-15 and 2024-26): uv run python -u -m scripts.newinfo_20261229 s2
+clean mornings +0.399 (762), messy -0.131 (764)
+(a) clean, O1 VIX / VIX3M high            good +0.479 ( 363) bad +0.366 ( 353) | gap +0.113 t +0.51 | 2010-15 +0.464, 2024-26 -0.291 | out
+(a) clean, O2 implied / real range high   good +0.624 ( 369) bad +0.201 ( 334) | gap +0.423 t +1.90 | 2010-15 +0.338, 2024-26 +0.453 | PASS
+(a) clean, O3 VIX9D / VIX high            good +0.474 ( 337) bad +0.396 ( 361) | gap +0.078 t +0.34 | 2010-15 +0.281, 2024-26 -0.082 | out
+(a) clean, O4 VIX high                    good +0.521 ( 357) bad +0.326 ( 359) | gap +0.196 t +0.88 | 2010-15 +0.600, 2024-26 -0.354 | out
+(a) clean, O5 VIX change agrees           good +0.485 ( 412) bad +0.301 ( 349) | gap +0.184 t +0.86 | 2010-15 +0.367, 2024-26 -0.109 | out
+(a) clean, L1 beyond last night's range   good +0.646 ( 215) bad +0.302 ( 547) | gap +0.344 t +1.39 | 2010-15 -0.238, 2024-26 +1.038 | out
+(a) clean, L2 beyond yesterday's range    good +0.375 ( 254) bad +0.411 ( 508) | gap -0.036 t -0.16 | 2010-15 -0.213, 2024-26 +0.116 | out
+(a) clean, L3 smallest range of 7 days    good -0.062 ( 111) bad +0.477 ( 651) | gap -0.539 t -2.16 | 2010-15 -0.160, 2024-26 -1.019 | out
+(a) clean, C1 not expiry week             good +0.403 ( 568) bad +0.387 ( 194) | gap +0.016 t +0.06 | 2010-15 -0.175, 2024-26 +0.246 | out
+(a) clean, C2 not a Fed day               good +0.377 ( 742) bad +1.198 (  20) | gap -0.820 t -0.91 | 2010-15 +nan, 2024-26 -0.619 | out
+(a) clean, C3 jobs report                 good +0.411 (  33) bad +0.398 ( 729) | gap +0.013 t +0.02 | 2010-15 +0.314, 2024-26 -0.369 | out
+(b) messy, O1 VIX / VIX3M high            good -0.048 ( 367) bad -0.151 ( 353) | own average t -0.35 | 2010-15 -0.009, 2024-26 -0.081 | out
+(b) messy, O2 implied / real range high   good -0.148 ( 338) bad -0.063 ( 376) | own average t -1.09 | 2010-15 -0.202, 2024-26 -0.110 | out
+(b) messy, O3 VIX9D / VIX high            good -0.142 ( 366) bad -0.042 ( 341) | own average t -1.10 | 2010-15 +0.020, 2024-26 -0.288 | out
+(b) messy, O4 VIX high                    good +0.082 ( 347) bad -0.266 ( 373) | own average t +0.55 | 2010-15 +0.184, 2024-26 +0.006 | out
+(b) messy, O5 VIX change agrees           good -0.150 ( 403) bad -0.108 ( 360) | own average t -1.23 | 2010-15 -0.209, 2024-26 -0.087 | out
+(b) messy, L1 beyond last night's range   good +0.090 (  53) bad -0.148 ( 711) | own average t +0.25 | 2010-15 +0.017, 2024-26 +0.161 | out
+(b) messy, L2 beyond yesterday's range    good -0.240 ( 174) bad -0.100 ( 590) | own average t -1.41 | 2010-15 -0.361, 2024-26 -0.110 | out
+(b) messy, L3 smallest range of 7 days    good -0.438 ( 127) bad -0.070 ( 637) | own average t -2.74 | 2010-15 -0.389, 2024-26 -0.492 | out
+(b) messy, C1 not expiry week             good -0.106 ( 595) bad -0.221 ( 169) | own average t -1.05 | 2010-15 -0.083, 2024-26 -0.129 | out
+(b) messy, C2 not a Fed day               good -0.124 ( 738) bad -0.345 (  26) | own average t -1.38 | 2010-15 -0.174, 2024-26 -0.070 | out
+(b) messy, C3 jobs report                 good +0.594 (  29) bad -0.160 ( 735) | own average t +0.96 | 2010-15 +0.434, 2024-26 +0.692 | out
+stop by implied move, power 0.5: own average +0.150 against +0.158 | difference t -0.28 | 2010-15 +0.055, 2024-26 -0.068 | clean mornings only -0.032 t -0.67 | out
+stop by implied move, power 1.0: own average +0.091 against +0.158 | difference t -2.15 | 2010-15 -0.013, 2024-26 -0.118 | clean mornings only -0.134 t -2.49 | out

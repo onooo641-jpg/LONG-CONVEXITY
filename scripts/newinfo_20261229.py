@@ -1,7 +1,10 @@
 """NEWINFO (docs/PREREG_NEWINFO_20261229.md): does information the trade never used tell good mornings from bad ones? uv run python -u -m scripts.newinfo_20261229 s1 | s2"""
 import io
 import json
+import os
+import pickle
 import sys
+from pathlib import Path
 
 ARGS = sys.argv[1:]
 
@@ -10,6 +13,7 @@ import pandas as pd
 
 from ict import data as D
 from scripts.cfdedge_20261226 import F, FRAC, go, tables
+from scripts.fp10k_20261225 import _fomc
 
 f = np.isfinite
 ts = lambda x: x.mean() / x.std(ddof=1) * len(x) ** .5
@@ -20,8 +24,7 @@ def evening(days):
     """high and low from 18:00 last evening to 09:29 of each day, and the cash session's high and low (09:30-15:59)"""
     b = D.load("1m").drop_duplicates("ts").sort_values("ts")
     m, day = b.minutes_from_midnight.to_numpy(), pd.to_datetime(b.ny_date).to_numpy().astype("datetime64[D]")
-    k = np.searchsorted(days, day, side="left") + (m >= 1080)                    # evening bars belong to the next trading day in the list
-    on = (m >= 1080) | (m < 570)
+    on = (m >= 1080) | (m < 570)                                                # evening bars belong to the next trading day in the list
     k = np.where(m >= 1080, np.searchsorted(days, day, side="right"), np.searchsorted(days, day, side="left"))
     g = b[on & (k < len(days))].groupby(k[on & (k < len(days))])
     cs = (m >= 570) & (m < 960)
@@ -40,14 +43,22 @@ def cboe(days):
     x = pd.read_csv("data/public/vxn_vxncls.csv")
     out["VXN"] = pd.Series(pd.to_numeric(x.VXNCLS, errors="coerce").to_numpy(float), pd.to_datetime(x.observation_date).to_numpy().astype("datetime64[D]")).dropna()
     def before(s):
-        k = np.searchsorted(s.index.to_numpy(), days) - 1                        # last close strictly before the day
-        v = np.where(k >= 0, s.to_numpy()[k], np.nan)
-        return np.where((days - s.index.to_numpy()[k]).astype(int) <= 5, v, np.nan)
+        at = s.index.to_numpy().astype("datetime64[D]")
+        k = np.searchsorted(at, days) - 1                                       # last close strictly before the day, at most 5 days old
+        return np.where((k >= 0) & ((days - at[k]).astype(int) <= 5), s.to_numpy()[k], np.nan)
     return {n: before(s) for n, s in out.items()} | {"VIX2": before(pd.Series(out["VIX"].to_numpy()[:-1], out["VIX"].index[1:]))}      # VIX2: the close one day earlier
 
 
+def cached(name, fn):
+    """price tables kept outside the repo (licensed data)"""
+    p = Path(os.environ.get("NICACHE", "/tmp")) / f"newinfo_{name}.pkl"
+    if not p.exists():
+        pickle.dump(fn(), open(p, "wb"))
+    return pickle.load(open(p, "rb"))
+
+
 def facts():
-    days, a, _, _ = tables()
+    days, a, _, _ = cached("tables", tables)
     o, h, l, c, _ = a
     n = len(days)
     sr = pd.Series
@@ -61,14 +72,15 @@ def facts():
     med = lambda x: sr(x).shift(1).rolling(250, min_periods=120).median().to_numpy()
     up = lambda x: np.where(f(x + med(x)), x > med(x), np.nan)                   # nan = unknown
     o2 = V["VXN"] / 100 / 252 ** .5 * last / base
-    nh, nl, ch, cl = evening(days)
+    nh, nl, ch, cl = cached("evening", lambda: evening(days))
     rng = sr(ch - cl)
     small = np.where(f(rng.shift(1).rolling(7).min()), past(rng) <= rng.shift(1).rolling(7).min().to_numpy() + 1e-9, np.nan)
     D_ = pd.DatetimeIndex(days)
-    third = pd.DatetimeIndex([pd.date_range(x.replace(day=1), periods=31)[lambda q: (q.weekday == 4) & (q.month == x.month)][2] for x in D_])
+    first = D_ - pd.to_timedelta(D_.day - 1, "D")
+    third = first + pd.to_timedelta((4 - first.weekday) % 7 + 14, "D")           # third Friday of the month
     exp = (D_ <= third) & (D_ >= third - pd.Timedelta(4, "D"))
-    from scripts.fp10k_20261225 import _fomc
-    fed = np.array([x.date() in _FED for x in D_]) if (globals().setdefault("_FED", _fomc())) is not None else None
+    fd = _fomc()
+    fed = np.array([x.date() in fd for x in D_])
     jobs = (D_.weekday == 4) & (D_.day <= 7)
     beyond = lambda H, L: np.where(f(H + L), np.where(d > 0, c[:, 5] > H, c[:, 5] < L), np.nan)
     X = {"O1 VIX / VIX3M high": up(V["VIX"] / V["VIX3M"]), "O2 implied / real range high": up(o2), "O3 VIX9D / VIX high": up(V["VIX9D"] / V["VIX"]), "O4 VIX high": up(V["VIX"]),
