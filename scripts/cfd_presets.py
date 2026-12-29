@@ -96,6 +96,7 @@ PAUSE = {"fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips25k": 3.
 # The pause stays on (Addendum C). 50K: +8% / +21%, under the 10% bar, so it keeps its one funded file.
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
 RISK2 = {"fundingpips10k": 1.1, "fundingpips25k": 0.8}      # funded risk after the first payout (10K: CFDAGREE, was 0.8)
+LOCK1 = {"ftmo10k": 2.95}                                   # SPAREDAYS (29 Dec): closes at 0.05% above it = +3.0%, only until the first payout
 AHEAD = {"audacity10k": 2.25, "fundingpips10k": 1.4, "aifo10k": 2.25, "ftmo10k": 1.125}
 AT = {"audacity10k": 632, "fundingpips10k": 300, "aifo10k": 1264, "ftmo10k": 392}               # dollars ahead for that file (FundingPips: $308; AIFO: 16 fees of $79)
 # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
@@ -211,6 +212,15 @@ def main():
         if key in STAGE2:
             path = OUT / f"{key}_funded_after_first_payout.set"
             path.write_bytes(b"\xff\xfe" + preset(key, True, stage2=True).encode("utf-16-le"))
+            print(path.name)
+        if key in LOCK1:                                                   # SPAREDAYS (29 Dec): the funded account until the first payout, run in challenge mode so that the trade closes at +3%
+            t = preset(key, True)
+            for k, v in {"InpIsFunded": "false", "InpEvalRiskPct": fmt(FIRMS[key][2]), "InpChalClean": "/".join([fmt(FIRMS[key][2])] * 4), "InpChalMessy": "0/0/0/0",
+                         "InpPassPct": fmt(LOCK1[key]), "InpMinClean": "0.0", "InpClockLots": "0.0"}.items():
+                t, n = re.subn(rf"(?m)^{k}=.*?\r$", f"{k}={v}\r", t)
+                assert n == 1, k
+            path = OUT / f"{key}_funded_until_first_payout.set"
+            path.write_bytes(b"\xff\xfe" + re.sub(r"(InpProgram=.*?)\r", r"\1 until first payout\r", t).encode("utf-16-le"))
             print(path.name)
         if key in AFTER:
             path = OUT / f"{key}_funded_after_first_payout.set"

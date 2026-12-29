@@ -25,11 +25,11 @@ s = sub(s, "            if bal >= tg * K and days >= md and pd >= mpd:\n", """  
             if bal >= tg * K and days >= md and pd >= mpd:
 """)
 s = sub(s, "                start = N.wd_add(day, n) + 1 if n else -1\n                cum", "                start = N.wd_add(day, n) + 1 if n else day + 1 if F.wk else -1\n                cum")
-s = sub(s, "days >= F.days and pd >= F.pdays", "(F.wk or days >= F.days) and pd >= F.pdays")
+s = sub(s, "days >= F.days and pd >= F.pdays", "(F.wk or F.lk and F.days or days >= F.days) and pd >= F.pdays")
 assert s.count("lk, rx, pz, rs1 = 0., 1., None, False") == 1
 s = s.replace("lk, rx, pz, rs1 = 0., 1., None, False", "lk, rx, pz, rs1 = F.lk, 1., None, False")
 assert s.count("(a.g2[2] if ahead else a.pause)") == 2
-s = s.replace("(a.g2[2] if ahead else a.pause)", "(a.g2[2] if ahead else min(a.pause, lk - F.lo) if lk and not ever else a.pause)")
+s = s.replace("(a.g2[2] if ahead else a.pause)", "(a.g2[2] if ahead else (min(a.pause, lk - F.lo) if ready() or not F.pdays and not F.days else a.pause) if lk and not ever else a.pause)")
 s = sub(s, "    for i, sh in path:\n", "    for i, sh in path:\n        if F.brk and ever:\n            break\n")
 exec(s, R.__dict__)
 

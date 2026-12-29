@@ -107,7 +107,7 @@ def test_challenge_risk_by_band():
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     for f in OUT.glob("*.set"):
         t = read(f)
-        assert (t["InpChalClean"] != "") == (t["InpChalMessy"] != "") == f.name.startswith(("ftmo10k_challenge", "aifo10k_challenge", "fundingpips10k_challenge_until")), f.name
+        assert (t["InpChalClean"] != "") == (t["InpChalMessy"] != "") == f.name.startswith(("ftmo10k_challenge", "aifo10k_challenge", "fundingpips10k_challenge_until", "ftmo10k_funded_until")), f.name
     lines = (OUT.parents[1] / "docs/jx_runs/cfdstate_s1_20261225.txt").read_text().splitlines()
     todo = [(tab, k + e, lev) for firm, k, lev in (("FTMO", "ftmo10k_challenge", "6.0"), ("AIFO", "aifo10k_challenge", "20.0"))
             for tab, e in zip(json.loads(next(x for x in lines if "PICK|" + firm in x).split("|")[2]), (".set", "_phase2.set"))]
@@ -189,3 +189,13 @@ def test_pause_only_where_a_payout_needs_no_days():
     for f in OUT.glob("*.set"):
         t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
         assert t["InpPausePct"] == "0.0" or f.name.startswith("fundingpips"), f.name
+
+
+def test_ftmo_close_until_first_payout():
+    """SPAREDAYS: FTMO's funded file until the first payout = the funded file, but in challenge mode with a close at +3.0% and no trade on messy mornings."""
+    read = lambda f: dict(x.split("=", 1) for x in (OUT / f).read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    a, b = read("ftmo10k_funded.set"), read("ftmo10k_funded_until_first_payout.set")
+    diff = {k: b[k] for k in a if a[k] != b[k]}
+    assert diff == {"InpProgram": "FTMO 2-Step Swing 10K funded until first payout", "InpIsFunded": "false", "InpEvalRiskPct": "0.84375", "InpChalClean": "/".join(["0.84375"] * 4),
+                    "InpChalMessy": "0/0/0/0", "InpPassPct": "2.95", "InpMinClean": "0.0", "InpClockLots": "0.0"}
+    assert b["InpMaxLev"] == "10.0" and b["InpMagic"] == a["InpMagic"] and b["InpPassMinDays"] == "0" and b["InpAccountSize"] == "10000.0"

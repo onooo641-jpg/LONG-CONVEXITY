@@ -44,6 +44,8 @@ def file(key, ph, funded, ever, money):
         return read(f"{key}_challenge_budget154" if ever else f"{key}_challenge_until_first_payout")
     if not funded:
         return read(f"{key}_challenge_phase2" if ph and has("challenge_phase2") else f"{key}_challenge")
+    if not ever and has("funded_until_first_payout"):                       # SPAREDAYS (29 Dec): FTMO, closes at +3% until the first payout
+        return read(f"{key}_funded_until_first_payout")
     x = ahead(key)
     if ever and x and money >= x[1]:
         return read(x[0])
@@ -53,6 +55,12 @@ def file(key, ph, funded, ever, money):
 def decide(f, funded, b, clean, first):
     """OpeningDriveScaled.mq5, SendSignal: b = closed profit in % of the account; first = no trade yet since the last payout -> (what, risk, size limit)"""
     g = lambda k: float(f[k])
+    if funded and f["InpIsFunded"] == "false":                              # the funded account run in challenge mode until the first payout
+        assert g("InpPassPct") > 0 and g("InpAccountSize") == 1e4 and g("InpK") == 8
+        if b >= g("InpPassPct") - 5e-5:
+            return "pause", 0., 0.
+        what, risk, lev = decide(f, False, b, clean, False)
+        return ("tiny", .001, lev) if what == "none" and first else (what, risk, lev)      # the page: the first messy morning's smallest trade is placed by hand
     assert (f["InpIsFunded"] == "true") == funded and g("InpK") == 8 and g("InpAccountSize") == 1e4, f["InpProgram"]
     risk = g("InpRiskPct") if funded or g("InpEvalRiskPct") <= 0 else g("InpEvalRiskPct")
     if not funded and f["InpChalClean"]:
@@ -90,6 +98,17 @@ exec(M.sub(M.sub(s, "def run_f(", "def run_f2("), *LATER), R.__dict__)
 exec(M.sub(M.sub(M.s, "def run_s(", "def run_s2("), *LATER), R.__dict__)
 
 
+LK, PZ = "lk, rx, pz, rs1 = 0., 1., None, False", "(a.g2[2] if ahead else a.pause)"
+UNTIL = {"ftmo10k": .03}                                                    # closes here until the first payout; the files side takes it from the .set file
+_lk = (float(read("ftmo10k_funded_until_first_payout")["InpPassPct"]) + .05) / 100
+_f = M.sub(M.sub(s, "def run_f(", "def run_f3("), LK, LK.replace("0.,", f"{_lk!r},", 1))
+_f = M.sub(_f, 'funded and what != "trade" and', 'funded and (what != "trade" or not ever) and')      # by hand: the first payout is asked for before the day's trade
+exec(M.sub(_f, '(a.ask or what == "pause")', '(a.ask or what == "pause" or not ever)'), R.__dict__)
+_t = M.sub(M.sub(M.s, "def run_s(", "def run_s3("), LK, LK.replace("0.,", ".03,", 1))
+assert _t.count(PZ) == 2
+exec(_t.replace(PZ, "(a.g2[2] if ahead else min(a.pause, lk - .0005) if not ever else a.pause)"), R.__dict__)
+
+
 def same(x, y):
     """same money: dates equal, amounts within a dollar (the files carry rounded risks and limits)"""
     return len(x[0]) == len(y[0]) and x[1] == y[1] and all(p[0] == q[0] and abs(float(p[1]) - float(q[1])) < 1.0 for p, q in zip(x[0], y[0]))
@@ -113,7 +132,7 @@ def job(j):
     a = replace(a, end=1) if z else a
     bad = [0, 0., 0.]
     for p in N.paths(q, 2261, h):
-        one, two = (R.run_s2, R.run_f2) if n in SECOND else (R.run_s, R.run_f)
+        one, two = (R.run_s2, R.run_f2) if n in SECOND else (R.run_s3, R.run_f3) if KEY[n] in UNTIL else (R.run_s, R.run_f)
         x, y = one(p, F, a, rule=rule), two(p, F, a, lambda *k: file(KEY[n], *k), decide)
         bad[0] += not same(x, y)
         bad[1] += N.stats(x)[0]
