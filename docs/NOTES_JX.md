@@ -3009,3 +3009,5 @@ Jx pasted `PAST_PRICES.txt` (raw file not committed; the paste lacks only the cl
 - 2026-12-29 corrections: CMC refunds paid extras at the pass (CFDUPGRADE of 26 Dec assumed not); FTMO opens an account in 1-4 business days (simulator had 2 in the slow case), fixed at $10K and $100K (14,189 / 16,909); ten $100K accounts after fees 264,442 / 275,781.
 
 - 2026-12-29 dead ends of the second search: NEWINFO (24 information rules), OTHERIX (S&P, Dow, Russell on messy mornings), DAY1, FREECUP, NEXTFIRM without extras, SWITCH (running account), WSFunded 8+5, FXIFY 1-Phase Static, FTMO Prime ($29-50 a year). No further look.
+
+- 2026-12-29 CMC bot with the "No Minimum Trading Days" option: Windows run 52509806616 ALL OK (START asks for it, setup, phase 2, back to Direct). Full test suite, rules gate (0 unknown for the three new entries) and 12 settings-file sets (0 of 1,200 histories differ) passed the same day.
