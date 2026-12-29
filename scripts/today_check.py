@@ -6,6 +6,12 @@ import pandas as pd
 
 import forward_cfd as F
 
+if sys.argv[1] == "rows":                                                    # rows <first day> <price>: see newdays_20261229.py
+    import runpy
+    sys.argv = ["newdays_20261229.py", *sys.argv[2:]]
+    runpy.run_path(__file__.replace("today_check", "newdays_20261229"), run_name="__main__")
+    sys.exit()
+
 E, S, D = float(sys.argv[1]), float(sys.argv[2]), int(sys.argv[3])
 for sym in ("^NDX", "NQ=F"):
     try:
