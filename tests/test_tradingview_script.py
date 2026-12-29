@@ -1,70 +1,102 @@
-"""The TradingView drawing script (00_JX_START_HERE/TRADINGVIEW_SCRIPT.txt), run here through a small translator, must show the same trade as the backtest's day builder."""
-import re
+"""Runs the TradingView script (00_JX_START_HERE/TRADINGVIEW_SCRIPT.txt) line by line on 1-minute bars and compares its trades with the backtest's day table.
+Needs the script reader: uv run --with pynescript pytest -q -s tests/test_tradingview_script.py"""
+import math
+import os
+import sys
 from pathlib import Path
+from types import SimpleNamespace as NS
 
 import numpy as np
 import pandas as pd
 import pytest
 
-ROOT = Path(__file__).resolve().parents[1]
-SRC = (ROOT / "00_JX_START_HERE/TRADINGVIEW_SCRIPT.txt").read_text()
+ROOT = Path("/home/user/LONG-CONVEXITY") if os.environ.get("TV_SCRIPT") else Path(__file__).resolve().parents[1]
+SRC = Path(os.environ.get("TV_SCRIPT", ROOT / "00_JX_START_HERE/TRADINGVIEW_SCRIPT.txt")).read_text()
 
 
-def num(pattern):
-    m = re.search(pattern, SRC)
-    assert m, pattern
-    return [float(x) for x in m.groups()]
+def test_no_line_starts_with_a_space():
+    """a phone's paste pushes lines right; that breaks any script that needs indents"""
+    assert not [x for x in SRC.splitlines() if x[:1].isspace()] and "=>" not in SRC and SRC.isascii()
+
+
+def py(n):
+    k = type(n).__name__
+    if k == "Name":
+        return {"na": "NA"}.get(n.id, "v_" + n.id)
+    if k == "Constant":
+        return repr(n.value)
+    if k == "Attribute":
+        return f"{py(n.value)}.{n.attr}"
+    if k == "BinOp":
+        return f"({py(n.left)} {dict(Add='+', Sub='-', Mult='*', Div='/')[type(n.op).__name__]} {py(n.right)})"
+    if k == "UnaryOp":
+        return f"({dict(Not='not ', USub='-')[type(n.op).__name__]}{py(n.operand)})"
+    if k == "BoolOp":
+        return "(" + f" {type(n.op).__name__.lower()} ".join(map(py, n.values)) + ")"
+    if k == "Compare":
+        o = dict(LtE="<=", GtE=">=", Lt="<", Gt=">", Eq="==", NotEq="!=")
+        return "(" + py(n.left) + "".join(f" {o[type(a).__name__]} {py(b)}" for a, b in zip(n.ops, n.comparators)) + ")"
+    if k == "Conditional":
+        return f"({py(n.body)} if {py(n.test)} else {py(n.orelse)})"
+    if k == "Call":
+        f = "isna" if type(n.func).__name__ == "Name" and n.func.id == "na" else py(n.func)
+        return f + "(" + ", ".join((f"{a.name}=" if a.name else "") + py(a.value) for a in n.args) + ")"
+    raise AssertionError(k)
+
+
+def program():
+    ast = pytest.importorskip("pynescript.ast")
+    once, each = [], []
+    for s in ast.parse(SRC).body:
+        k = type(s).__name__
+        if k == "Expr":
+            each.append(py(s.value))
+        elif s.target.id == "med":                                     # the daily request is done from the day table below
+            assert SRC.count('med = request.security(syminfo.tickerid, "D", ta.median(high - low, 20)[1], lookahead = barmerge.lookahead_on)') == 1
+        else:
+            (once if getattr(s, "mode", None) is not None else each).append(f"v_{s.target.id} = {py(s.value)}")
+    return "\n".join(once), "\n".join(each)
 
 
 def test_same_trade_as_backtest():
-    f = ROOT / "data/raw/NQ_v_0_1m_2026-10-29_2026-11-29.parquet"
-    old = ROOT / "data/raw/NQ_v_0_1m_2023_2026.parquet"
+    f, old = ROOT / "data/raw/NQ_v_0_1m_2026-10-29_2026-11-29.parquet", ROOT / "data/raw/NQ_v_0_1m_2023_2026.parquet"
     if not (f.exists() and old.exists()):
         pytest.skip("no price files here")
-    import sys
+    once, each = (compile(x, "script", "exec") for x in program())
     sys.path.insert(0, str(ROOT / "scripts"))
     from newdays_20261229 import table
     b = pd.concat([pd.read_parquet(x)[["ts", "open", "high", "low", "close"]] for x in (old, f)]).drop_duplicates("ts").sort_values("ts")
     b = b[b.ts >= "2025-09-01"].reset_index(drop=True)
     _, want = table(b, "2025-11-15", "2027-01-01", float(b.close.iloc[-1]))
-    want = want.set_index("day")
-    # every number below is read out of the script itself
-    lo, hi = num(r"m5 >= (\d+) and m5 < (\d+)")
-    days, = num(r"array\.size\(ranges\) == (\d+)")
-    start, = num(r"oneMinute and m == (\d+)\n")
-    sig, = num(r"if m == (\d+)\n\s+signalClose := close")
-    ent, late = num(r"m >= (\d+) and m <= (\d+) and state == 0")
-    frac, = num(r"stopSize := ([\d.]+) \* med")
-    k, = num(r"inFavour >= (\d+) \* stopSize")
-    end, = num(r": m >= (\d+) and barstate.isconfirmed \?")
-    assert end == 15 * 60 + 55                                                # the bot closes when the 15:55 bar ends
-    end -= 1                                                                 # this comparison table ends one bar earlier, so compare there
     t = b.ts.dt.tz_convert("America/New_York")
     b["m"], b["day"] = t.dt.hour * 60 + t.dt.minute, t.dt.date
     b = b[(b.m >= 570) & (b.m < 960)]
-    r = b[(b.m >= lo) & (b.m < hi)].groupby("day").agg(h=("high", "max"), l=("low", "min"))
-    rng, got = [], {}
-    for day, z in b.groupby("day"):
-        med = np.median(rng[-int(days):]) if len(rng) >= days else np.nan
-        rng.append(r.h[day] - r.l[day])
-        z = z.set_index("m")
-        if np.isnan(med) or start not in z.index or sig not in z.index:
-            continue
-        o, c = z.open[start], z.close[sig]
-        w = z[(z.index >= start) & (z.index <= sig)]
-        a = z[z.index >= ent]
-        if c == o or a.index[0] > late:
-            continue
-        d, e, s, res = np.sign(c - o), a.open.iloc[0], frac * med, None
-        for m, x in a.iterrows():
-            against, fav = (e - x.low, x.high - e) if d > 0 else (x.high - e, e - x.low)
-            res = -1. if against >= s else k if fav >= k * s else d * (x.close - e) / s if m >= end else None
-            if res is not None:
-                break
-        got[day] = (e, s, d * (a.close.iloc[-1] - e) / s if res is None else res, abs(c - o) / (w.high.max() - w.low.min()))
-    j = want.join(pd.DataFrame(got, index=["e", "s", "res", "cl"]).T, how="left")
-    assert len(j) > 200 and j.e.notna().all()
-    assert np.allclose(j.px, j.e) and np.allclose(j.eff, j.cl)
-    assert np.allclose(j.S, j.s) and np.allclose(j.pts / j.S, j.res)
-    assert {-1., 8.} <= set(j.res.round(6)) and ((j.res > -1) & (j.res < 8)).sum() > 20      # stops, targets and end-of-day closes all occur
-    print(len(j), "days, all the same trade and result")
+    r = b.groupby("day").agg(h=("high", "max"), l=("low", "min"))
+    med = (r.h - r.l).rolling(20).median().shift(1)
+    labels, alerts, box = [], [], {}
+    keep = lambda *a, **k: "x"
+    any_ = type("A", (), {"__getattr__": lambda s, n: "x"})()
+    g = dict(NA=np.nan, isna=lambda x: x != x, v_time=None, v_hour=lambda *a: g["v_minutes"] // 60, v_minute=lambda *a: g["v_minutes"] % 60, v_indicator=keep, v_fill=keep, v_plot=keep,
+             v_input=NS(bool=lambda d, *a: d), v_timeframe=NS(period="1"), v_math=NS(abs=abs, max=max, min=min), v_barstate=NS(isconfirmed=True), v_position=any_,
+             v_str=NS(tostring=lambda x, f: format(x, ".1f" if "." in f else ".0f")), v_alertcondition=lambda c, n, m: alerts.append(n) if c else None,
+             v_label=NS(new=lambda i, y, text, **k: labels.append((g["day"], text)) or 1), v_table=NS(new=keep, cell=lambda i, a, c, text, **k: box.__setitem__(g["day"], text)))
+    g["v_color"] = type("C", (), {"__getattr__": lambda s, n: "c", "new": lambda s, *a: "c"})()
+    g["v_plot"] = type("P", (), {"__call__": lambda s, *a: "p", "style_linebr": "l"})()
+    exec(once, g)
+    got = {}
+    for day, mi, o, h, lo, c in zip(b.day, b.m, b.open, b.high, b.low, b.close):
+        g.update(day=day, v_minutes=mi, v_open=o, v_high=h, v_low=lo, v_close=c, v_med=med[day], v_bar_index=0)
+        exec(each, g)
+        if g["v_take"]:
+            got[day] = [g["v_entry"], g["v_stopSize"], g["v_dir"], g["v_clean"], np.nan]
+        if g["v_ended"]:
+            got[day][4] = -1. if g["v_lost"] else 8. if g["v_won"] else g["v_points"] / g["v_stopSize"]
+    j = want.set_index("day").join(pd.DataFrame(got, index=["e", "s", "d", "cl", "res"]).T, how="left")
+    x, y, k = j.pts / j.S, j.res, j.res.notna()
+    print(f"\n{len(j)} days: entry same {np.isclose(j.px, j.e).sum()}, clean number same {np.isclose(j.eff, j.cl).sum()}, stop size within 2% {(abs(j.s / j.S - 1) < .02).sum()} (largest gap {abs(j.s / j.S - 1).max():.1%}); "
+          f"result within half a stop {(abs(x - y) < .5).sum()}; another kind of ending {((x == -1) != (y == -1)).sum()}; half days without a closing label {(~k).sum()}; sums {x[k].sum():.1f} / {y.sum():.1f}")
+    print(labels[-2:], box[max(box)], len(alerts))
+    assert len(j) > 200 and np.allclose(j.px, j.e) and np.allclose(j.eff, j.cl)
+    assert abs(j.s / j.S - 1).max() < .06                                 # the script's daily range includes the last five minutes, the bot's doesn't
+    assert not ((x == -1) != (y == -1)).any() and not ((x == 8) != (y == 8)).any()      # stopped or target: the same days
+    assert (~k).sum() <= 5 and (abs(x - y)[k] < .5).mean() > .95 and len(alerts) == 2 * len(got) - (~k).sum()

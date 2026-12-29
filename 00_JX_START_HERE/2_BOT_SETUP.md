@@ -56,13 +56,13 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 
 ## See the trade on TradingView (optional, 29 Dec)
 
-The script draws the trade every evening at 10:36pm: green box = win side, red box = loss side, plus how far the stop is. It never places a trade.
+The script draws the trade every evening at 10:36pm: a grey line at the entry, a red line at the stop, a label with the prices, and how far the stop is. The green target line appears once the trade is halfway there. It never places a trade.
 
-1. On a computer, open tradingview.com, log in and open the US 100 Index chart (NDQ), 1 minute.
-2. Open **Pine Editor**, delete what is there and paste all of [`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt).
-3. Press **Save**, then **Add to chart**.
+1. Open tradingview.com in a browser (on a phone: Chrome with **Desktop site** ticked), log in and open the US 100 Index chart (NDQ), 1 minute.
+2. Tap the circle with 9 dots at the bottom right, then **Pine Editor**. Delete what is there and paste all of [`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt).
+3. Tap **Save**, then **Add to chart**. Never tap **Publish script**.
 
-Leave "Clean mornings only" off during the free trial. Turn it on for the paid account until the first payout. Its prices can differ from FundingPips by a few points, and its stop and target come from TradingView's prices, so MT5 has the final say. Checked: same trade and result as the backtest on 224 of 224 days. Not checked: running it inside TradingView itself.
+Leave "Clean mornings only" off during the free trial. Turn it on for the paid account until the first payout. Its stop can be a few points off the bot's, so MT5 has the final say. Checked: same entry, direction and kind of ending as the backtest on 224 of 224 days.
 
 ## By hand (only if START doesn't work)
 **1. Open the trial and MT5**
