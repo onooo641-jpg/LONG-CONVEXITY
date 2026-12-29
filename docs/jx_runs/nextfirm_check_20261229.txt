@@ -1,0 +1,22 @@
+Finotive 1-Phase 10K       histories that differ from today's table when the later firm is the same: 0 of 160
+Blueberry Prime 10K        histories that differ from today's table when the later firm is the same: 0 of 160
+Blueberry Flex 10K         histories that differ from today's table when the later firm is the same: 0 of 160
+WSFunded Ultra 10K         histories that differ from today's table when the later firm is the same: 0 of 160
+BrightFunded 10K           histories that differ from today's table when the later firm is the same: 0 of 160
+FXIFY Pay Later 200K 10K   histories that differ from today's table when the later firm is the same: 0 of 160
+FTMO Swing 10K             histories that differ from today's table when the later firm is the same: 0 of 160
+AIFO 2-Step 10K            histories that differ from today's table when the later firm is the same: 0 of 160
+CMC Direct 10K             histories that differ from today's table when the later firm is the same: 0 of 160
+Audacity 2-Step 10K        histories that differ from today's table when the later firm is the same: 0 of 160
+plan C without the $111 version 16-23 slow: general  3,327 a year | first year  2,707 | first money day 112 | own cash  145 /   370 | first payout  439 | fees   372
+                                               own      3,409 a year | first year  2,984 | first money day 109 | own cash  145 /   370 | first payout  438 | fees   368 | profit -2.40%
+plan C without the $111 version 16-23 quick: general  3,631 a year | first year  3,218 | first money day  95 | own cash  145 /   370 | first payout  532 | fees   396
+                                               own      3,640 a year | first year  3,228 | first money day  94 | own cash  145 /   370 | first payout  531 | fees   402 | profit -0.24%
+plan C without the $111 version 24-26 slow: general  4,114 a year | first year  3,616 | first money day  64 | own cash   77 /   226 | first payout  402 | fees   251
+                                               own      4,060 a year | first year  3,715 | first money day  60 | own cash   77 /   226 | first payout  407 | fees   257 | profit +1.32%
+plan C without the $111 version 24-26 quick: general  4,316 a year | first year  4,040 | first money day  57 | own cash   77 /   222 | first payout  391 | fees   292
+                                               own      4,307 a year | first year  4,079 | first money day  57 | own cash   77 /   222 | first payout  395 | fees   298 | profit +0.23%
+
+real	1m19.748s
+user	1m13.406s
+sys	0m9.748s

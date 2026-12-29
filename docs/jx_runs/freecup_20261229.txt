@@ -1,0 +1,36 @@
+VALUE|16-23|one $10K account pays 613 on average, any payout 22.8%
+VALUE|24-26|one $10K account pays 632 on average, any payout 27.0%
+
+real	0m47.696s
+user	0m42.782s
+sys	0m4.733s
+2016-23: 2051 mornings | average result in stops before costs: target 4: +0.138 (nights 0.04), target 6: +0.177 (nights 0.10), target 8: +0.224 (nights 0.16), target 12: +0.277 (nights 0.23)
+target 12 stops, risk 3.5%, every morning | worth $  145 a month | place 1-10  4.8%, 1-5  3.5%, 1-3  2.4%, first  0.4% | keeps all rules with a profit 5%, +25% or more 4.5%, +50% 2.9%
+target 12 stops, risk 4.5%, every morning | worth $  145 a month | place 1-10  4.8%, 1-5  3.5%, 1-3  2.4%, first  0.4% | keeps all rules with a profit 5%, +25% or more 4.5%, +50% 2.9%
+target 12 stops, risk 2.4%, every morning | worth $  121 a month | place 1-10  4.9%, 1-5  3.4%, 1-3  2.2%, first  0.2% | keeps all rules with a profit 6%, +25% or more 4.6%, +50% 2.6%
+target  8 stops, risk 4.5%, clean morning | worth $  121 a month | place 1-10  8.8%, 1-5  3.5%, 1-3  2.0%, first  0.1% | keeps all rules with a profit 10%, +25% or more 8.4%, +50% 2.1%
+target  8 stops, risk 3.5%, clean morning | worth $  116 a month | place 1-10  9.0%, 1-5  3.7%, 1-3  2.0%, first  0.1% | keeps all rules with a profit 10%, +25% or more 8.7%, +50% 2.2%
+target 12 stops, risk 4.5%, clean morning | worth $  114 a month | place 1-10  5.3%, 1-5  3.4%, 1-3  2.2%, first  0.1% | keeps all rules with a profit 5%, +25% or more 5.3%, +50% 2.5%
+target 12 stops, risk 3.5%, clean morning | worth $  112 a month | place 1-10  5.3%, 1-5  3.4%, 1-3  2.2%, first  0.1% | keeps all rules with a profit 5%, +25% or more 5.3%, +50% 2.5%
+target  6 stops, risk 4.5%, clean morning | worth $  108 a month | place 1-10  8.0%, 1-5  2.8%, 1-3  1.6%, first  0.2% | keeps all rules with a profit 10%, +25% or more 7.2%, +50% 1.9%
+target  8 stops, risk 4.5%, every morning | worth $  101 a month | place 1-10  6.3%, 1-5  3.7%, 1-3  1.9%, first  0.1% | keeps all rules with a profit 8%, +25% or more 5.9%, +50% 2.8%
+target  8 stops, risk 3.5%, every morning | worth $  100 a month | place 1-10  6.6%, 1-5  4.0%, 1-3  2.0%, first  0.1% | keeps all rules with a profit 8%, +25% or more 6.2%, +50% 2.9%
+target  6 stops, risk 3.5%, clean morning | worth $   98 a month | place 1-10  8.1%, 1-5  2.8%, 1-3  1.4%, first  0.2% | keeps all rules with a profit 10%, +25% or more 7.4%, +50% 1.9%
+target  6 stops, risk 4.5%, every morning | worth $   85 a month | place 1-10  6.2%, 1-5  3.0%, 1-3  1.7%, first  0.1% | keeps all rules with a profit 7%, +25% or more 5.9%, +50% 1.9%
+target  8 stops, risk 2.4%, every morning | worth $   84 a month | place 1-10  7.5%, 1-5  3.4%, 1-3  1.6%, first  0.0% | keeps all rules with a profit 9%, +25% or more 7.1%, +50% 1.8%
+target  8 stops, risk 2.4%, clean morning | worth $   82 a month | place 1-10  9.8%, 1-5  3.2%, 1-3  1.4%, first  0.0% | keeps all rules with a profit 11%, +25% or more 9.4%, +50% 1.3%
+target 12 stops, risk 2.4%, clean morning | worth $   82 a month | place 1-10  5.5%, 1-5  3.2%, 1-3  1.8%, first  0.0% | keeps all rules with a profit 6%, +25% or more 5.4%, +50% 2.1%
+target  6 stops, risk 3.5%, every morning | worth $   80 a month | place 1-10  6.4%, 1-5  3.0%, 1-3  1.6%, first  0.0% | keeps all rules with a profit 7%, +25% or more 6.1%, +50% 1.6%
+target  6 stops, risk 2.4%, clean morning | worth $   64 a month | place 1-10  8.7%, 1-5  2.2%, 1-3  1.1%, first  0.0% | keeps all rules with a profit 11%, +25% or more 8.0%, +50% 0.8%
+target  6 stops, risk 2.4%, every morning | worth $   58 a month | place 1-10  7.0%, 1-5  2.4%, 1-3  1.0%, first  0.0% | keeps all rules with a profit 8%, +25% or more 6.6%, +50% 1.0%
+target  4 stops, risk 4.5%, every morning | worth $   53 a month | place 1-10  7.7%, 1-5  1.7%, 1-3  0.8%, first  0.0% | keeps all rules with a profit 11%, +25% or more 6.4%, +50% 0.5%
+target  4 stops, risk 3.5%, every morning | worth $   43 a month | place 1-10  7.9%, 1-5  1.6%, 1-3  0.4%, first  0.0% | keeps all rules with a profit 12%, +25% or more 6.6%, +50% 0.4%
+target  4 stops, risk 4.5%, clean morning | worth $   40 a month | place 1-10  7.1%, 1-5  1.3%, 1-3  0.5%, first  0.0% | keeps all rules with a profit 12%, +25% or more 5.1%, +50% 0.3%
+target  4 stops, risk 3.5%, clean morning | worth $   37 a month | place 1-10  7.1%, 1-5  1.1%, 1-3  0.4%, first  0.0% | keeps all rules with a profit 12%, +25% or more 5.0%, +50% 0.2%
+target  4 stops, risk 2.4%, every morning | worth $   31 a month | place 1-10  6.9%, 1-5  1.0%, 1-3  0.2%, first  0.0% | keeps all rules with a profit 13%, +25% or more 4.6%, +50% 0.2%
+target  4 stops, risk 2.4%, clean morning | worth $   26 a month | place 1-10  6.8%, 1-5  0.5%, 1-3  0.1%, first  0.0% | keeps all rules with a profit 13%, +25% or more 4.4%, +50% 0.0%
+STAGE1|KILLED|(12, 0.035, 0)
+
+real	0m6.194s
+user	0m5.738s
+sys	0m0.591s

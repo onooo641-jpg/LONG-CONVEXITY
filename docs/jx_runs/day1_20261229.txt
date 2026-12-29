@@ -1,0 +1,160 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+FTMO Swing 10K         histories that differ from today's table: 0 of 160
+Audacity 2-Step 10K    histories that differ from today's table: 0 of 160
+BrightFunded 10K       histories that differ from today's table: 0 of 160
+Blueberry Prime 10K    histories that differ from today's table: 0 of 160
+Blueberry Flex 10K     histories that differ from today's table: 0 of 160
+WSFunded Ultra 10K     histories that differ from today's table: 0 of 160
+AIFO 2-Step 10K        histories that differ from today's table: 0 of 160
+done
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+## AIFO 2-Step 10K, A
+  66   16-23 slow  now  4,869 a year | first year  4,140 | first money day  73 (average  91.4) | own cash  237 /   746 | first payout  354 | red  6.8%
+                  new  4,856 a year | first year  4,109 | first money day  71 (average  88.7) | own cash  237 /   778 | first payout  348 | red  6.8% | -0.3%, -2.6 days ['bad-case cash']
+  66   24-26 slow  now  5,962 a year | first year  5,249 | first money day  63 (average  79.7) | own cash  158 /   500 | first payout  355 | red  2.7%
+                  new  5,986 a year | first year  5,292 | first money day  60 (average  78.3) | own cash  158 /   474 | first payout  353 | red  2.3% | +0.4%, -1.4 days not worse
+  66   16-23 quick now  5,088 a year | first year  4,367 | first money day  67 (average  87.0) | own cash  237 /   790 | first payout  350 | red  6.8%
+                  new  5,098 a year | first year  4,396 | first money day  65 (average  85.3) | own cash  237 /   790 | first payout  355 | red  6.5% | +0.2%, -1.7 days not worse
+  66   24-26 quick now  6,087 a year | first year  5,416 | first money day  57 (average  72.1) | own cash  158 /   474 | first payout  359 | red  2.6%
+                  new  6,113 a year | first year  5,475 | first money day  56 (average  71.0) | own cash  158 /   474 | first payout  346 | red  2.3% | +0.4%, -1.1 days not worse
+  full 16-23 slow  now  5,358 a year | first year  4,543 | first money day  70 (average  87.9) | own cash  237 /   711 | first payout  366 | red  5.8%
+                  new  5,336 a year | first year  4,544 | first money day  66 (average  85.5) | own cash  237 /   711 | first payout  359 | red  5.1% | -0.4%, -2.5 days not worse
+  full 24-26 slow  now  6,986 a year | first year  6,165 | first money day  60 (average  77.2) | own cash  158 /   474 | first payout  391 | red  2.2%
+                  new  6,981 a year | first year  6,132 | first money day  59 (average  75.5) | own cash  158 /   474 | first payout  382 | red  1.9% | -0.1%, -1.6 days not worse
+  bad  16-23 slow  now  4,779 a year | first year  4,029 | first money day  74 (average  92.1) | own cash  237 /   790 | first payout  354 | red  7.4%
+                  new  4,760 a year | first year  4,032 | first money day  72 (average  89.1) | own cash  237 /   790 | first payout  355 | red  7.1% | -0.4%, -3.0 days not worse
+  bad  24-26 slow  now  5,875 a year | first year  5,179 | first money day  63 (average  80.4) | own cash  158 /   553 | first payout  355 | red  2.5%
+                  new  5,889 a year | first year  5,211 | first money day  60 (average  78.5) | own cash  158 /   509 | first payout  351 | red  2.3% | +0.2%, -1.9 days not worse
+RESULT|AIFO 2-Step 10K|A|FAIL|66 16-23 slow: ['bad-case cash']; 66 16-23 slow: profit -0.3%; full 16-23 slow: profit -0.4%; full 24-26 slow: profit -0.1%; bad 16-23 slow: profit -0.4%
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+## Audacity 2-Step 10K, A
+  66   16-23 slow  now  5,093 a year | first year  4,635 | first money day  77 (average 100.9) | own cash  237 /  1106 | first payout  552 | red  7.9%
+                  new  5,062 a year | first year  4,654 | first money day  73 (average  96.9) | own cash  237 /  1070 | first payout  542 | red  7.8% | -0.6%, -4.0 days not worse
+  66   24-26 slow  now  6,160 a year | first year  5,657 | first money day  67 (average  87.6) | own cash  237 /   869 | first payout  589 | red  4.9%
+                  new  6,120 a year | first year  5,634 | first money day  65 (average  85.0) | own cash  237 /   869 | first payout  574 | red  4.8% | -0.7%, -2.5 days not worse
+  66   16-23 quick now  5,522 a year | first year  4,979 | first money day  66 (average  89.4) | own cash  237 /  1027 | first payout  557 | red  7.1%
+                  new  5,506 a year | first year  5,004 | first money day  64 (average  85.9) | own cash  237 /  1027 | first payout  540 | red  6.8% | -0.3%, -3.5 days not worse
+  66   24-26 quick now  6,471 a year | first year  6,075 | first money day  59 (average  77.5) | own cash  237 /   869 | first payout  573 | red  3.8%
+                  new  6,523 a year | first year  6,118 | first money day  58 (average  75.0) | own cash  237 /   860 | first payout  547 | red  3.6% | +0.8%, -2.5 days not worse
+  full 16-23 slow  now  5,605 a year | first year  5,175 | first money day  74 (average  97.8) | own cash  237 /  1027 | first payout  586 | red  6.6%
+                  new  5,610 a year | first year  5,169 | first money day  72 (average  95.0) | own cash  237 /   980 | first payout  581 | red  6.0% | +0.1%, -2.9 days not worse
+  full 24-26 slow  now  7,591 a year | first year  6,976 | first money day  63 (average  79.6) | own cash  158 /   711 | first payout  660 | red  2.6%
+                  new  7,559 a year | first year  6,962 | first money day  59 (average  77.9) | own cash  158 /   711 | first payout  637 | red  2.7% | -0.4%, -1.7 days not worse
+  bad  16-23 slow  now  5,054 a year | first year  4,617 | first money day  77 (average 102.2) | own cash  237 /  1129 | first payout  552 | red  8.2%
+                  new  5,020 a year | first year  4,652 | first money day  73 (average  97.5) | own cash  237 /  1096 | first payout  541 | red  7.9% | -0.7%, -4.7 days not worse
+  bad  24-26 slow  now  5,689 a year | first year  5,145 | first money day  70 (average  89.1) | own cash  237 /   948 | first payout  614 | red  5.6%
+                  new  5,686 a year | first year  5,190 | first money day  66 (average  86.2) | own cash  237 /   933 | first payout  596 | red  5.1% | -0.1%, -2.9 days not worse
+RESULT|Audacity 2-Step 10K|A|FAIL|66 16-23 slow: profit -0.6%; 66 24-26 slow: profit -0.7%; 66 16-23 quick: profit -0.3%; full 24-26 slow: profit -0.4%; bad 16-23 slow: profit -0.7%; bad 24-26 slow: profit -0.1%
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+## Blueberry Flex 10K, A
+  66   16-23 slow  now    812 a year | first year    532 | first money day 184 (average   inf) | own cash  465 /  1465 | first payout  261 | red 42.6%
+                  new    816 a year | first year    528 | first money day 182 (average   inf) | own cash  465 /  1461 | first payout  252 | red 42.6% | +0.5%, +nan days not worse
+  66   24-26 slow  now  1,433 a year | first year    963 | first money day 169 (average 210.4) | own cash  310 /  1085 | first payout  252 | red 31.4%
+                  new  1,432 a year | first year    960 | first money day 165 (average 208.6) | own cash  310 /  1085 | first payout  236 | red 31.3% | -0.1%, -1.8 days ['year 1']
+  66   16-23 quick now    841 a year | first year    605 | first money day 169 (average   inf) | own cash  465 /  1521 | first payout  277 | red 39.8%
+                  new    844 a year | first year    609 | first money day 168 (average   inf) | own cash  465 /  1526 | first payout  266 | red 39.3% | +0.3%, +nan days not worse
+  66   24-26 quick now  1,461 a year | first year  1,058 | first money day 149 (average 192.9) | own cash  310 /  1085 | first payout  237 | red 29.0%
+                  new  1,459 a year | first year  1,060 | first money day 147 (average 189.8) | own cash  310 /  1085 | first payout  232 | red 29.2% | -0.2%, -3.1 days not worse
+  full 16-23 slow  now  1,112 a year | first year    777 | first money day 170 (average   inf) | own cash  465 /  1333 | first payout  267 | red 34.5%
+                  new  1,105 a year | first year    769 | first money day 169 (average   inf) | own cash  465 /  1334 | first payout  264 | red 34.5% | -0.6%, +nan days not worse
+  full 24-26 slow  now  2,055 a year | first year  1,482 | first money day 142 (average 178.8) | own cash  310 /   930 | first payout  254 | red 22.8%
+                  new  2,056 a year | first year  1,481 | first money day 141 (average 176.7) | own cash  310 /   930 | first payout  255 | red 22.9% | +0.0%, -2.1 days not worse
+  bad  16-23 slow  now    659 a year | first year    396 | first money day 186 (average   inf) | own cash  620 /  1736 | first payout  269 | red 46.6%
+                  new    659 a year | first year    394 | first money day 185 (average   inf) | own cash  620 /  1742 | first payout  259 | red 46.2% | -0.0%, +nan days not worse
+  bad  24-26 slow  now    803 a year | first year    454 | first money day 179 (average   inf) | own cash  608 /  1705 | first payout  253 | red 44.3%
+                  new    802 a year | first year    453 | first money day 177 (average   inf) | own cash  595 /  1705 | first payout  239 | red 44.2% | -0.1%, +nan days not worse
+RESULT|Blueberry Flex 10K|A|FAIL|66 24-26 slow: ['year 1']; 66 24-26 slow: profit -0.1%; 66 24-26 quick: profit -0.2%; full 16-23 slow: profit -0.6%; bad 16-23 slow: profit -0.0%; bad 24-26 slow: profit -0.1%
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+## Blueberry Prime 10K, A
+  66   16-23 slow  now  3,614 a year | first year  2,918 | first money day  92 (average 110.6) | own cash  434 /  1190 | first payout  411 | red  9.7%
+                  new  3,616 a year | first year  2,918 | first money day  92 (average 109.9) | own cash  387 /  1180 | first payout  405 | red  9.4% | +0.0%, -0.7 days not worse
+  66   24-26 slow  now  3,632 a year | first year  2,926 | first money day  92 (average 112.7) | own cash  336 /  1008 | first payout  385 | red  8.0%
+                  new  3,631 a year | first year  2,918 | first money day  92 (average 111.5) | own cash  336 /  1008 | first payout  383 | red  7.9% | -0.0%, -1.1 days not worse
+  66   16-23 quick now  3,742 a year | first year  3,246 | first money day  72 (average  93.1) | own cash  336 /  1268 | first payout  403 | red  9.5%
+                  new  3,748 a year | first year  3,250 | first money day  72 (average  92.5) | own cash  337 /  1262 | first payout  405 | red  9.4% | +0.2%, -0.6 days not worse
+  66   24-26 quick now  3,697 a year | first year  3,120 | first money day  72 (average  92.5) | own cash  336 /  1033 | first payout  387 | red  7.0%
+                  new  3,697 a year | first year  3,100 | first money day  71 (average  91.0) | own cash  336 /  1013 | first payout  392 | red  6.9% | -0.0%, -1.5 days not worse
+  full 16-23 slow  now  4,107 a year | first year  3,363 | first money day  87 (average 105.1) | own cash  336 /  1120 | first payout  432 | red  7.8%
+                  new  4,108 a year | first year  3,359 | first money day  87 (average 104.7) | own cash  336 /  1120 | first payout  430 | red  7.8% | +0.0%, -0.4 days not worse
+  full 24-26 slow  now  4,532 a year | first year  3,785 | first money day  84 (average 101.1) | own cash  313 /   896 | first payout  445 | red  4.0%
+                  new  4,535 a year | first year  3,780 | first money day  81 (average 100.0) | own cash  308 /   896 | first payout  443 | red  3.9% | +0.1%, -1.1 days not worse
+  bad  16-23 slow  now  3,499 a year | first year  2,804 | first money day  93 (average 112.1) | own cash  448 /  1261 | first payout  419 | red 11.2%
+                  new  3,499 a year | first year  2,797 | first money day  92 (average 111.2) | own cash  448 /  1262 | first payout  413 | red 11.1% | +0.0%, -0.9 days not worse
+  bad  24-26 slow  now  3,567 a year | first year  2,862 | first money day  93 (average 113.5) | own cash  336 /  1120 | first payout  386 | red  8.7%
+                  new  3,567 a year | first year  2,855 | first money day  93 (average 112.8) | own cash  336 /  1067 | first payout  389 | red  8.5% | +0.0%, -0.7 days not worse
+RESULT|Blueberry Prime 10K|A|FAIL|66 24-26 slow: profit -0.0%; 66 24-26 quick: profit -0.0%
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+## BrightFunded 10K, B
+  66   16-23 slow  now  1,906 a year | first year  1,610 | first money day  98 (average 129.3) | own cash  480 /  1854 | first payout  336 | red 23.5%
+                  new  1,932 a year | first year  1,636 | first money day  95 (average 127.1) | own cash  480 /  1789 | first payout  336 | red 23.6% | +1.4%, -2.3 days not worse
+  66   24-26 slow  now  2,175 a year | first year  1,804 | first money day  92 (average 116.7) | own cash  384 /  1342 | first payout  388 | red 18.5%
+                  new  2,104 a year | first year  1,769 | first money day  88 (average 114.6) | own cash  376 /  1327 | first payout  372 | red 17.5% | -3.3%, -2.1 days not worse
+  66   16-23 quick now  2,152 a year | first year  1,856 | first money day  85 (average 115.4) | own cash  448 /  1824 | first payout  344 | red 21.9%
+                  new  2,134 a year | first year  1,845 | first money day  84 (average 112.5) | own cash  435 /  1811 | first payout  350 | red 21.7% | -0.8%, -2.9 days not worse
+  66   24-26 quick now  2,285 a year | first year  1,945 | first money day  79 (average 109.0) | own cash  323 /  1334 | first payout  374 | red 17.7%
+                  new  2,259 a year | first year  1,920 | first money day  79 (average 107.5) | own cash  358 /  1344 | first payout  354 | red 17.2% | -1.1%, -1.5 days ['own cash']
+  full 16-23 slow  now  2,219 a year | first year  1,907 | first money day  95 (average 125.0) | own cash  384 /  1718 | first payout  363 | red 20.4%
+                  new  2,240 a year | first year  1,930 | first money day  94 (average 122.7) | own cash  408 /  1717 | first payout  354 | red 20.0% | +0.9%, -2.3 days not worse
+  full 24-26 slow  now  2,809 a year | first year  2,406 | first money day  85 (average 110.1) | own cash  288 /  1234 | first payout  420 | red 13.3%
+                  new  2,743 a year | first year  2,345 | first money day  81 (average 108.2) | own cash  288 /  1188 | first payout  406 | red 13.0% | -2.3%, -1.9 days not worse
+  bad  16-23 slow  now  1,769 a year | first year  1,479 | first money day 100 (average 131.1) | own cash  517 /  1932 | first payout  337 | red 26.4%
+                  new  1,801 a year | first year  1,521 | first money day  98 (average 128.4) | own cash  515 /  1960 | first payout  340 | red 25.2% | +1.8%, -2.7 days not worse
+  bad  24-26 slow  now  2,103 a year | first year  1,744 | first money day  93 (average 118.9) | own cash  384 /  1384 | first payout  383 | red 19.6%
+                  new  2,034 a year | first year  1,714 | first money day  91 (average 116.5) | own cash  384 /  1408 | first payout  367 | red 18.9% | -3.3%, -2.4 days not worse
+RESULT|BrightFunded 10K|B|FAIL|66 24-26 slow: profit -3.3%; 66 16-23 quick: profit -0.8%; 66 24-26 quick: ['own cash']; 66 24-26 quick: profit -1.1%; full 24-26 slow: profit -2.3%; bad 24-26 slow: profit -3.3%
+## BrightFunded 10K, A
+  66   16-23 slow  now  1,906 a year | first year  1,610 | first money day  98 (average 129.3) | own cash  480 /  1854 | first payout  336 | red 23.5%
+                  new  1,962 a year | first year  1,678 | first money day  95 (average 127.1) | own cash  480 /  1824 | first payout  336 | red 23.2% | +3.0%, -2.3 days not worse
+  66   24-26 slow  now  2,175 a year | first year  1,804 | first money day  92 (average 116.7) | own cash  384 /  1342 | first payout  388 | red 18.5%
+                  new  2,150 a year | first year  1,805 | first money day  88 (average 114.6) | own cash  379 /  1344 | first payout  372 | red 18.2% | -1.1%, -2.1 days not worse
+  66   16-23 quick now  2,152 a year | first year  1,856 | first money day  85 (average 115.4) | own cash  448 /  1824 | first payout  344 | red 21.9%
+                  new  2,141 a year | first year  1,849 | first money day  84 (average 112.5) | own cash  425 /  1803 | first payout  350 | red 21.5% | -0.5%, -2.9 days not worse
+  66   24-26 quick now  2,285 a year | first year  1,945 | first money day  79 (average 109.0) | own cash  323 /  1334 | first payout  374 | red 17.7%
+                  new  2,289 a year | first year  1,937 | first money day  79 (average 107.5) | own cash  334 /  1344 | first payout  354 | red 17.6% | +0.2%, -1.5 days ['own cash']
+  full 16-23 slow  now  2,219 a year | first year  1,907 | first money day  95 (average 125.0) | own cash  384 /  1718 | first payout  363 | red 20.4%
+                  new  2,267 a year | first year  1,970 | first money day  94 (average 122.7) | own cash  408 /  1689 | first payout  354 | red 20.2% | +2.2%, -2.3 days not worse
+  full 24-26 slow  now  2,809 a year | first year  2,406 | first money day  85 (average 110.1) | own cash  288 /  1234 | first payout  420 | red 13.3%
+                  new  2,775 a year | first year  2,385 | first money day  81 (average 108.2) | own cash  288 /  1188 | first payout  406 | red 13.1% | -1.2%, -1.9 days not worse
+  bad  16-23 slow  now  1,769 a year | first year  1,479 | first money day 100 (average 131.1) | own cash  517 /  1932 | first payout  337 | red 26.4%
+                  new  1,815 a year | first year  1,554 | first money day  98 (average 128.4) | own cash  480 /  1969 | first payout  340 | red 25.2% | +2.6%, -2.7 days not worse
+  bad  24-26 slow  now  2,103 a year | first year  1,744 | first money day  93 (average 118.9) | own cash  384 /  1384 | first payout  383 | red 19.6%
+                  new  2,076 a year | first year  1,736 | first money day  91 (average 116.5) | own cash  384 /  1427 | first payout  367 | red 19.5% | -1.3%, -2.4 days not worse
+RESULT|BrightFunded 10K|A|FAIL|66 24-26 slow: profit -1.1%; 66 16-23 quick: profit -0.5%; 66 24-26 quick: ['own cash']; full 24-26 slow: profit -1.2%; bad 24-26 slow: profit -1.3%
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+## FTMO Swing 10K, A
+  66   16-23 slow  now  2,324 a year | first year  1,805 | first money day 120 (average 149.8) | own cash  196 /   784 | first payout  214 | red 16.6%
+                  new  2,307 a year | first year  1,813 | first money day 119 (average 148.0) | own cash  196 /   784 | first payout  214 | red 15.8% | -0.7%, -1.9 days not worse
+  66   24-26 slow  now  2,985 a year | first year  2,291 | first money day 115 (average 143.6) | own cash  196 /   588 | first payout  245 | red  8.8%
+                  new  2,978 a year | first year  2,288 | first money day 114 (average 142.5) | own cash  196 /   588 | first payout  246 | red  8.8% | -0.3%, -1.0 days not worse
+  66   16-23 quick now  2,362 a year | first year  1,912 | first money day 114 (average 145.6) | own cash  294 /   784 | first payout  220 | red 15.3%
+                  new  2,373 a year | first year  1,913 | first money day 112 (average 142.7) | own cash  274 /   784 | first payout  211 | red 16.0% | +0.5%, -2.9 days ['red']
+  66   24-26 quick now  2,931 a year | first year  2,323 | first money day 106 (average 139.3) | own cash  196 /   588 | first payout  235 | red 10.5%
+                  new  2,948 a year | first year  2,345 | first money day 106 (average 137.6) | own cash  196 /   588 | first payout  243 | red 10.2% | +0.6%, -1.7 days not worse
+  full 16-23 slow  now  2,707 a year | first year  2,171 | first money day 112 (average 138.9) | own cash  196 /   746 | first payout  237 | red 11.9%
+                  new  2,695 a year | first year  2,173 | first money day 109 (average 137.3) | own cash  196 /   696 | first payout  234 | red 11.6% | -0.5%, -1.6 days not worse
+  full 24-26 slow  now  3,776 a year | first year  2,974 | first money day 101 (average 127.3) | own cash  196 /   490 | first payout  272 | red  6.1%
+                  new  3,757 a year | first year  2,966 | first money day  99 (average 125.6) | own cash  196 /   490 | first payout  278 | red  5.6% | -0.5%, -1.7 days not worse
+  bad  16-23 slow  now  2,243 a year | first year  1,770 | first money day 121 (average 154.2) | own cash  218 /   872 | first payout  215 | red 16.8%
+                  new  2,220 a year | first year  1,760 | first money day 120 (average 152.5) | own cash  221 /   843 | first payout  214 | red 16.8% | -1.0%, -1.6 days not worse
+  bad  24-26 slow  now  2,934 a year | first year  2,240 | first money day 119 (average 147.2) | own cash  196 /   588 | first payout  244 | red 10.0%
+                  new  2,916 a year | first year  2,231 | first money day 116 (average 145.8) | own cash  196 /   588 | first payout  245 | red 10.4% | -0.6%, -1.4 days not worse
+RESULT|FTMO Swing 10K|A|FAIL|66 16-23 slow: profit -0.7%; 66 24-26 slow: profit -0.3%; 66 16-23 quick: ['red']; full 16-23 slow: profit -0.5%; full 24-26 slow: profit -0.5%; bad 16-23 slow: profit -1.0%; bad 24-26 slow: profit -0.6%
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+## WSFunded Ultra 10K, A
+  66   16-23 slow  now  2,716 a year | first year  2,358 | first money day  95 (average 124.2) | own cash  237 /   948 | first payout  407 | red 11.0%
+                  new  2,711 a year | first year  2,357 | first money day  94 (average 121.8) | own cash  237 /   948 | first payout  382 | red 11.4% | -0.2%, -2.4 days not worse
+  66   24-26 slow  now  2,911 a year | first year  2,518 | first money day  88 (average 117.4) | own cash  158 /   711 | first payout  411 | red  8.1%
+                  new  2,914 a year | first year  2,507 | first money day  87 (average 115.0) | own cash  158 /   784 | first payout  386 | red  7.8% | +0.1%, -2.4 days ['bad-case cash']
+  66   16-23 quick now  2,948 a year | first year  2,670 | first money day  87 (average 114.9) | own cash  237 /  1019 | first payout  420 | red 10.2%
+                  new  2,939 a year | first year  2,621 | first money day  87 (average 113.2) | own cash  237 /   982 | first payout  380 | red  9.9% | -0.3%, -1.7 days not worse
+  66   24-26 quick now  2,921 a year | first year  2,552 | first money day  80 (average 108.1) | own cash  158 /   756 | first payout  396 | red  6.8%
+                  new  2,923 a year | first year  2,549 | first money day  80 (average 106.6) | own cash  158 /   790 | first payout  388 | red  6.8% | +0.1%, -1.5 days ['bad-case cash']
+  full 16-23 slow  now  3,113 a year | first year  2,751 | first money day  92 (average 118.0) | own cash  237 /   815 | first payout  430 | red  7.9%
+                  new  3,106 a year | first year  2,748 | first money day  91 (average 116.2) | own cash  237 /   800 | first payout  411 | red  8.0% | -0.2%, -1.8 days not worse
+  full 24-26 slow  now  3,651 a year | first year  3,194 | first money day  80 (average 104.4) | own cash  158 /   622 | first payout  435 | red  4.8%
+                  new  3,649 a year | first year  3,177 | first money day  80 (average 103.0) | own cash  158 /   553 | first payout  418 | red  4.6% | -0.1%, -1.4 days not worse
+  bad  16-23 slow  now  2,657 a year | first year  2,291 | first money day  98 (average 124.5) | own cash  237 /   948 | first payout  411 | red 11.8%
+                  new  2,647 a year | first year  2,292 | first money day  94 (average 122.9) | own cash  237 /   948 | first payout  383 | red 12.5% | -0.4%, -1.6 days not worse
+  bad  24-26 slow  now  2,855 a year | first year  2,432 | first money day  93 (average 119.8) | own cash  222 /   790 | first payout  419 | red  8.8%
+                  new  2,855 a year | first year  2,431 | first money day  88 (average 116.7) | own cash  169 /   790 | first payout  383 | red  8.8% | -0.0%, -3.0 days not worse
+RESULT|WSFunded Ultra 10K|A|FAIL|66 16-23 slow: profit -0.2%; 66 24-26 slow: ['bad-case cash']; 66 16-23 quick: profit -0.3%; 66 24-26 quick: ['bad-case cash']; full 16-23 slow: profit -0.2%; full 24-26 slow: profit -0.1%; bad 16-23 slow: profit -0.4%; bad 24-26 slow: profit -0.0%
