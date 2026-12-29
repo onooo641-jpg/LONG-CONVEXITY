@@ -11,7 +11,7 @@ T = P["t"]["full"]
 f = pd.DataFrame({k: np.array(T[k], float) for k in ("S", "px", "pts", "mfe")} | {"m": np.array(P["ent"], float), "eff": np.array(P["eff"], float)}).dropna()
 f["d"] = pd.to_datetime(f.m.astype("int64"), unit="m")
 f["R"], f["best"], f["stop_pct"] = f.pts / f.S, f.mfe / f.S, f.S / f.px * 100
-f["cost"] = (.000075 + 1 / 29919.25) * f.px / f.S      # as the engine: 0.0075% of price plus 1 point at today's price level
+f["cost"] = .000075 * f.px / f.S                       # corrected 29 Dec: the 1 point of worse fills is already in pts
 f = f[f.d >= "2016"]
 def show(g):
     return pd.DataFrame({"n": g.size(), "win%": g.R.apply(lambda x: (x > 0).mean() * 100).round(1), "sum": g.R.sum().round(1), "target%": g.R.apply(lambda x: (x >= 7.5).mean() * 100).round(1),

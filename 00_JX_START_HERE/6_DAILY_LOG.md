@@ -53,6 +53,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 Together 559 of 2822, 20%. 2018 and 2020 lost money.
 
+**Why 2018 and 2020 lost:** a few bad months (March and December 2018; January, July and November 2020) and messy mornings. Clean mornings made money in both years (+34.5 and +25.3 stops), messy ones lost (-44.2 and -40.1). By chance alone about 3 in 10 years would lose, so two in eleven is normal.
+
 **Win rate of all of 2026 (to 28 December):** 54 of 255 trades won, 21%. By month: 29, 30, 9, 10, 29, 14, 13, 24, 23, 14, 24, 42%. Longest losing run: 19 trades. January to 28 October alone was about break-even after costs; the gain came in November and December.
 
 **Win rate of the last 8 months (May to 28 December 2026):** 38 of 171 trades won, 22%. By month: 29, 14, 13, 24, 23, 14, 24, 42%. Three months lost money (June, July, October), five made money. Longest losing run: 13 trades. To 28 October from our data before costs, after that from FundingPips' own prices.
