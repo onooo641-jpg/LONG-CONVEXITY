@@ -66,3 +66,6 @@ Blueberry's 30% cheaper reset lowers the money paid in before the first payout (
 **CMC, repeated with its fee refund counted correctly:** the best rule gives +0.3%: closed.
 **Reading:** the present sizes are already close to the best for the first two tries. Where the first year gains (BrightFunded, Audacity), it is bought with fewer dollars later or a later first payout, so by the rule neither replaces today's setting. Both may be shown to Jx as a choice for exactly two tries, like "clean mornings until the first payout" was.
 
+## Part D, the other ten accounts: FAIL everywhere (29 Dec; `docs/jx_runs/twotries_lock1_20261229.txt`)
+Closing the trade once the first payout is safe (1.2 / 2 / 3 / 4%, risk x0.6 / 0.8 / 1) gets more accounts paid at most firms (AIFO 56 -> 64% in a year, Blueberry Prime 42 -> 48%, WSFunded 47 -> 52%), but the first payout shrinks (AIFO $359 -> $81, Prime $425 -> $225) and the first year or the long run falls. No version meets the rule at any account.
+

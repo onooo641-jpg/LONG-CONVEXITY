@@ -1,0 +1,42 @@
+AIFO 2-Step 10K
+   16-23 slow  profit a year  4,409 ->  4,514 (+2.4% ±0.4%) | first year  3,776 ->  3,914 (+3.7%) | funded accounts that grow 1.3%, histories with one 16%, highest level 2 | own cash 230 / 711 -> 230 / 711 | first money day 72 -> 72
+   16-23 quick profit a year  4,713 ->  4,756 (+0.9% ±0.2%) | first year  4,278 ->  4,343 (+1.5%) | funded accounts that grow 0.7%, histories with one 9%, highest level 1 | own cash 237 / 766 -> 237 / 766 | first money day 66 -> 66
+   24-26 slow  profit a year  5,179 ->  5,408 (+4.4% ±0.5%) | first year  4,358 ->  4,665 (+7.0%) | funded accounts that grow 2.9%, histories with one 32%, highest level 2 | own cash 158 / 474 -> 158 / 474 | first money day 67 -> 67
+   24-26 quick profit a year  5,669 ->  5,798 (+2.3% ±0.4%) | first year  5,011 ->  5,287 (+5.5%) | funded accounts that grow 1.5%, histories with one 19%, highest level 2 | own cash 158 / 474 -> 158 / 474 | first money day 63 -> 63
+RESULT|AIFO 2-Step 10K|profit a year +2.5%, first year +4.4%|lowest cell +0.9% / +1.5%
+Audacity Ability One 10K
+   16-23 slow  profit a year  3,903 ->  3,952 (+1.3% ±0.4%) | first year  3,106 ->  3,143 (+1.2%) | funded accounts that grow 1.4%, histories with one 23%, highest level 2 | own cash 395 / 1580 -> 395 / 1580 | first money day 130 -> 130
+   16-23 quick profit a year  4,426 ->  4,491 (+1.5% ±0.3%) | first year  3,584 ->  3,621 (+1.0%) | funded accounts that grow 1.5%, histories with one 23%, highest level 2 | own cash 395 / 1452 -> 395 / 1452 | first money day 127 -> 127
+   24-26 slow  profit a year  4,563 ->  4,690 (+2.8% ±0.4%) | first year  3,708 ->  3,790 (+2.2%) | funded accounts that grow 1.8%, histories with one 27%, highest level 2 | own cash 237 / 948 -> 237 / 948 | first money day 120 -> 120
+   24-26 quick profit a year  4,672 ->  4,778 (+2.3% ±0.4%) | first year  3,828 ->  3,878 (+1.3%) | funded accounts that grow 1.8%, histories with one 29%, highest level 2 | own cash 316 / 1027 -> 316 / 1027 | first money day 115 -> 115
+RESULT|Audacity Ability One 10K|profit a year +1.9%, first year +1.4%|lowest cell +1.3% / +1.0%
+Blueberry Prime 10K
+   16-23 slow  profit a year  3,542 ->  3,597 (+1.6% ±0.3%) | first year  2,933 ->  2,938 (+0.2%) | funded accounts that grow 7.9%, histories with one 61%, highest level 3 | own cash 348 / 1200 -> 348 / 1200 | first money day 91 -> 91
+   16-23 quick profit a year  3,666 ->  3,739 (+2.0% ±0.3%) | first year  3,207 ->  3,246 (+1.2%) | funded accounts that grow 7.3%, histories with one 60%, highest level 3 | own cash 336 / 1232 -> 336 / 1232 | first money day 70 -> 70
+   24-26 slow  profit a year  3,563 ->  3,667 (+2.9% ±0.4%) | first year  2,924 ->  2,978 (+1.9%) | funded accounts that grow 15.2%, histories with one 79%, highest level 7 | own cash 336 / 896 -> 336 / 896 | first money day 92 -> 92
+   24-26 quick profit a year  3,612 ->  3,743 (+3.6% ±0.4%) | first year  3,157 ->  3,214 (+1.8%) | funded accounts that grow 14.9%, histories with one 78%, highest level 7 | own cash 336 / 1008 -> 336 / 1008 | first money day 72 -> 72
+RESULT|Blueberry Prime 10K|profit a year +2.5%, first year +1.3%|lowest cell +1.6% / +0.2%
+Blueberry Flex 10K
+   16-23 slow  profit a year    762 ->    781 (+2.5% ±0.6%) | first year    516 ->    523 (+1.5%) | funded accounts that grow 12.2%, histories with one 56%, highest level 4 | own cash 465 / 1395 -> 465 / 1395 | first money day 184 -> 184
+   16-23 quick profit a year    786 ->    812 (+3.2% ±0.6%) | first year    585 ->    596 (+2.0%) | funded accounts that grow 12.1%, histories with one 56%, highest level 4 | own cash 465 / 1410 -> 465 / 1410 | first money day 169 -> 169
+   24-26 slow  profit a year  1,362 ->  1,420 (+4.2% ±0.7%) | first year  1,005 ->  1,009 (+0.3%) | funded accounts that grow 24.7%, histories with one 83%, highest level 5 | own cash 310 / 1085 -> 310 / 1085 | first money day 165 -> 165
+   24-26 quick profit a year  1,392 ->  1,468 (+5.4% ±0.6%) | first year  1,104 ->  1,130 (+2.3%) | funded accounts that grow 25.0%, histories with one 83%, highest level 5 | own cash 310 / 1085 -> 310 / 1085 | first money day 147 -> 147
+RESULT|Blueberry Flex 10K|profit a year +3.8%, first year +1.5%|lowest cell +2.5% / +0.3%
+FTMO Swing 10K
+   16-23 slow  profit a year  2,114 ->  2,305 (+9.0% ±0.7%) | first year  1,816 ->  1,901 (+4.6%) | funded accounts that grow 17.3%, histories with one 72%, highest level 5 | own cash 196 / 784 -> 196 / 784 | first money day 112 -> 112
+   16-23 quick profit a year  2,159 ->  2,354 (+9.1% ±0.6%) | first year  1,868 ->  1,982 (+6.1%) | funded accounts that grow 15.5%, histories with one 67%, highest level 5 | own cash 196 / 791 -> 196 / 791 | first money day 106 -> 106
+   24-26 slow  profit a year  2,529 ->  2,926 (+15.7% ±0.8%) | first year  2,095 ->  2,288 (+9.2%) | funded accounts that grow 28.4%, histories with one 86%, highest level 6 | own cash 196 / 588 -> 196 / 588 | first money day 113 -> 113
+   24-26 quick profit a year  2,580 ->  2,965 (+14.9% ±0.7%) | first year  2,159 ->  2,346 (+8.7%) | funded accounts that grow 25.9%, histories with one 84%, highest level 7 | own cash 196 / 588 -> 196 / 588 | first money day 108 -> 108
+RESULT|FTMO Swing 10K|profit a year +12.2%, first year +7.2%|lowest cell +9.0% / +4.6%
+BrightFunded 10K
+   16-23 slow  profit a year  1,885 ->  1,932 (+2.5% ±0.5%) | first year  1,621 ->  1,630 (+0.5%) | funded accounts that grow 5.2%, histories with one 40%, highest level 3 | own cash 480 / 1708 -> 480 / 1708 | first money day 99 -> 99
+   16-23 quick profit a year  2,060 ->  2,090 (+1.4% ±0.3%) | first year  1,851 ->  1,868 (+0.9%) | funded accounts that grow 4.1%, histories with one 34%, highest level 2 | own cash 462 / 1638 -> 462 / 1638 | first money day 88 -> 88
+   24-26 slow  profit a year  2,040 ->  2,162 (+6.0% ±0.6%) | first year  1,776 ->  1,840 (+3.6%) | funded accounts that grow 11.7%, histories with one 66%, highest level 4 | own cash 364 / 1248 -> 364 / 1248 | first money day 94 -> 94
+   24-26 quick profit a year  2,223 ->  2,316 (+4.2% ±0.4%) | first year  1,964 ->  2,022 (+3.0%) | funded accounts that grow 9.3%, histories with one 60%, highest level 3 | own cash 318 / 1171 -> 318 / 1171 | first money day 86 -> 86
+RESULT|BrightFunded 10K|profit a year +3.5%, first year +2.0%|lowest cell +1.4% / +0.5%
+WSFunded Ultra 10K
+   16-23 slow  profit a year  2,549 ->  2,675 (+4.9% ±0.5%) | first year  2,313 ->  2,384 (+3.1%) | funded accounts that grow 16.1%, histories with one 79%, highest level 5 | own cash 237 / 944 -> 237 / 944 | first money day 94 -> 94
+   16-23 quick profit a year  2,761 ->  2,902 (+5.1% ±0.4%) | first year  2,568 ->  2,653 (+3.3%) | funded accounts that grow 15.1%, histories with one 79%, highest level 4 | own cash 237 / 948 -> 237 / 948 | first money day 85 -> 85
+   24-26 slow  profit a year  2,754 ->  3,039 (+10.4% ±0.6%) | first year  2,458 ->  2,606 (+6.0%) | funded accounts that grow 26.2%, histories with one 92%, highest level 6 | own cash 158 / 632 -> 158 / 632 | first money day 93 -> 93
+   24-26 quick profit a year  2,794 ->  3,055 (+9.3% ±0.5%) | first year  2,494 ->  2,645 (+6.0%) | funded accounts that grow 24.5%, histories with one 92%, highest level 7 | own cash 158 / 711 -> 158 / 711 | first money day 91 -> 91
+RESULT|WSFunded Ultra 10K|profit a year +7.4%, first year +4.6%|lowest cell +4.9% / +3.1%

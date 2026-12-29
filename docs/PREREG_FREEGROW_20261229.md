@@ -45,3 +45,23 @@ One selection, no second grid.
 
 ## Afterwards
 Figures quoted to Jx only for what passes, always next to "if the firm does not increase the account". Settings need no new bot: the bot already works in percent of the account; after an increase START has to be run once.
+
+## Result of the checks and of part 1 (29 Dec; `docs/jx_runs/freegrow_part1_20261229.txt`)
+Checks: growth off = the simulator behind the tables, 0 differences in 1,400 histories; the dates of all 1,333 increases found again from the log alone, 0 differences (a period 3 days shorter is noticed in 265 histories); up to the first payout 0 differences.
+| Account | Profit a year | First year | Lowest of the four cells | Funded accounts that grow |
+|---|---|---|---|---|
+| FTMO | **+12.2%** | +7.2% | +9.0 / +4.6% | 16-28% |
+| WSFunded | **+7.4%** | +4.6% | +4.9 / +3.1% | 15-26% |
+| Blueberry Flex | +3.8% | +1.5% | +2.5 / +0.3% | 12-25% |
+| BrightFunded | +3.5% | +2.0% | +1.4 / +0.5% | 4-12% |
+| AIFO | +2.5% | +4.4% | +0.9 / +1.5% | 1-3% |
+| Blueberry Prime | +2.5% | +1.3% | +1.6 / +0.2% | 7-15% |
+| Audacity | +1.9% | +1.4% | +1.3 / +1.0% | 1-2% |
+Own cash and first money day unchanged. **All seven are counted from now on** (not lower in any cell, rule on the firm's own page).
+
+## Amendment 1 (written after part 1, before any grid of part 2 was run)
+1. **The +5% gate for part 2 is dropped, declared:** AIFO and Audacity missed it (+2.5%, +1.9%) exactly because today's sizes are not made for surviving 3-4 months, which is the question of part 2; and Jx wants every firm to get the same effort. All seven firms get a grid. The choice rule and the pass rule stay as written.
+2. **AIFO's grid:** the condition counts payouts, so the pause matters more than a bigger request: request 1%; first size 0.6 / 0.8 / 1.0 / 1.25 / 1.5 / 2.25%, grown 0.8 / 1.0 / 1.25 / 1.5 / 2.25%, pause at 1 / 2 / 4% / none (120 settings).
+3. **Audacity:** payouts from very big accounts are unproven, so the choice and the pass count at most three doublings ($80K, the same as AIFO's own maximum). 50 settings as registered.
+4. The other five: first size x grown 0.6 / 0.8 / 1 / 1.25 of today's risk, request as now / 1% more (32 settings each).
+
