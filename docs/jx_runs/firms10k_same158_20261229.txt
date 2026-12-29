@@ -1,0 +1,24 @@
+FundingPips Flex 10K       16-23 | payout 70.8% | day  67 | first payout   515 | first year  2,829 | below zero 31.1% | paid by day 60/90/120: 32% / 50% / 61%
+FundingPips Flex 10K       24-26 | payout 88.2% | day  63 | first payout   460 | first year  3,907 | below zero 12.4% | paid by day 60/90/120: 43% / 64% / 76%
+Finotive 1-Phase 10K       16-23 | payout 31.2% | day  24 | first payout   348 | first year  1,047 | below zero 76.9% | paid by day 60/90/120: 31% / 31% / 31%
+Finotive 1-Phase 10K       24-26 | payout 35.4% | day  29 | first payout   312 | first year  1,390 | below zero 71.4% | paid by day 60/90/120: 33% / 35% / 35%
+Blueberry Prime 10K        16-23 | payout 20.2% | day  56 | first payout   415 | first year    634 | below zero 81.8% | paid by day 60/90/120: 12% / 19% / 20%
+Blueberry Prime 10K        24-26 | payout 23.6% | day  58 | first payout   447 | first year    816 | below zero 77.6% | paid by day 60/90/120: 13% / 21% / 23%
+Blueberry Flex 10K         16-23 | payout 25.6% | day  95 | first payout   307 | first year    213 | below zero 78.1% | paid by day 60/90/120: 5% / 12% / 19%
+Blueberry Flex 10K         24-26 | payout 43.9% | day 106 | first payout   255 | first year    650 | below zero 61.3% | paid by day 60/90/120: 8% / 18% / 26%
+WSFunded Ultra 10K         16-23 | payout 45.2% | day  57 | first payout   428 | first year  1,230 | below zero 60.1% | paid by day 60/90/120: 26% / 38% / 43%
+WSFunded Ultra 10K         24-26 | payout 55.0% | day  64 | first payout   393 | first year  1,627 | below zero 47.6% | paid by day 60/90/120: 25% / 45% / 52%
+BrightFunded 10K           16-23 | payout 19.9% | day  44 | first payout   391 | first year    389 | below zero 84.1% | paid by day 60/90/120: 18% / 20% / 20%
+BrightFunded 10K           24-26 | payout 21.2% | day  46 | first payout   385 | first year    482 | below zero 81.1% | paid by day 60/90/120: 18% / 21% / 21%
+FXIFY Pay Later 200K 10K   16-23 | payout 60.4% | day 107 | first payout   455 | first year    846 | below zero 47.5% | paid by day 60/90/120: 3% / 18% / 40%
+FXIFY Pay Later 200K 10K   24-26 | payout 78.5% | day 106 | first payout   450 | first year  1,299 | below zero 25.9% | paid by day 60/90/120: 2% / 19% / 51%
+FTMO Swing 10K             16-23 | payout 32.4% | day  65 | first payout   236 | first year    732 | below zero 69.8% | paid by day 60/90/120: 16% / 25% / 29%
+FTMO Swing 10K             24-26 | payout 41.8% | day  77 | first payout   253 | first year  1,212 | below zero 59.5% | paid by day 60/90/120: 13% / 27% / 36%
+AIFO 2-Step 10K            16-23 | payout 56.0% | day  45 | first payout   399 | first year  2,602 | below zero 50.7% | paid by day 60/90/120: 42% / 53% / 56%
+AIFO 2-Step 10K            24-26 | payout 64.6% | day  51 | first payout   363 | first year  3,673 | below zero 39.0% | paid by day 60/90/120: 46% / 61% / 64%
+CMC Direct 10K             16-23 | payout 31.2% | day  17 | first payout   260 | first year  1,518 | below zero 75.6% | paid by day 60/90/120: 30% / 31% / 31%
+CMC Direct 10K             24-26 | payout 36.4% | day  18 | first payout   161 | first year  1,634 | below zero 73.6% | paid by day 60/90/120: 35% / 36% / 36%
+Audacity 2-Step 10K        16-23 | payout 39.9% | day  45 | first payout   577 | first year  2,102 | below zero 64.1% | paid by day 60/90/120: 35% / 40% / 40%
+Audacity 2-Step 10K        24-26 | payout 47.1% | day  45 | first payout   668 | first year  2,921 | below zero 55.6% | paid by day 60/90/120: 40% / 47% / 47%
+AIFO 10K at $5 a lot       16-23 | payout 44.6% | day  45 | first payout   393 | first year  1,366 | below zero 65.6% | paid by day 60/90/120: 34% / 43% / 44%
+AIFO 10K at $5 a lot       24-26 | payout 52.2% | day  50 | first payout   349 | first year  2,168 | below zero 53.1% | paid by day 60/90/120: 40% / 49% / 52%

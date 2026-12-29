@@ -55,15 +55,26 @@ I tested 15 other $10K programmes of the same firms, other sizes before and afte
 - **The CMC bot has the new plan built in:** 0 mistakes on all 2,848 weekdays since 2016, except the market halt of 16 March 2020.
 - **Your choice, not passes:** FTMO's Standard type: 26% more, but 2 to 4 days later and up to 6% more own cash. Finotive with bigger trades after the first payout: 11% more, up to 8% more own cash in the bad case. CMC Classic from the start: a third less own cash, first money 8 days later.
 
-### Which account for how much money?
-| $10K account | Money you can lose | Chance of a payout | Typical day | First payout | Average after a year |
-|---|---|---|---|---|---|
-| **FundingPips, your plan** | $154 (2 tries) | **71% / 88%** | 67 / 63 | $515 / $460 | **$2,829 / $3,907** |
-| Audacity 2-Step | $158 (2 tries) | 40% / 47% | 45 / 45 | $577 / $668 | $2,102 / $2,921 |
-| CMC | $298 (2 tries) | 55% / 58% | 23 / 24 | $288 / $180 | $2,637 / $2,816 |
-| CMC | $149 (1 try) | 31% / 36% | 17 / 18 | $260 / $161 | $1,518 / $1,602 |
+### With $154, which account is best? All 11, same money
+$154 for each, or $158 where that buys a second try.
 
-**FundingPips stays the right first account for $154.** CMC and Audacity only win when you can keep buying after failures.
+| $10K account | Tries it buys | Chance of a payout | Typical day | First payout | Average after a year |
+|---|---|---|---|---|---|
+| **FundingPips, your plan** | 2 | **71% / 88%** | 67 / 63 | $515 / $460 | **$2,829 / $3,907** |
+| AIFO, if it charges no commission | 2 | 56% / 65% | 45 / 51 | $399 / $363 | $2,602 / $3,673 |
+| Audacity 2-Step | 2 | 40% / 47% | 45 / 45 | $577 / $668 | $2,102 / $2,921 |
+| CMC | 1 | 31% / 36% | 17 / 18 | $260 / $161 | $1,518 / $1,634 |
+| WSFunded | 2 | 45% / 55% | 57 / 64 | $428 / $393 | $1,230 / $1,627 |
+| Finotive | 1 | 31% / 35% | 24 / 29 | $348 / $312 | $1,047 / $1,390 |
+| FXIFY Pay Later | $5 each, $79 at the pass | 60% / 79% | 107 / 106 | $455 / $450 | $846 / $1,299 |
+| FTMO | 1 | 32% / 42% | 65 / 77 | $236 / $253 | $732 / $1,212 |
+| Blueberry Prime | 1 | 20% / 24% | 56 / 58 | $415 / $447 | $634 / $816 |
+| BrightFunded | 1 | 20% / 21% | 44 / 46 | $391 / $385 | $389 / $482 |
+| Blueberry Flex | 1 | 26% / 44% | 95 / 106 | $307 / $255 | $213 / $650 |
+
+**FundingPips is first on both the chance and the money.** AIFO comes closest, but its commission isn't confirmed: at $5 a lot it drops to 45% / 52% and $1,366 / $2,168. CMC with $298 (2 tries): 55% / 58% and $2,637 / $2,816.
+
+**CMC and Audacity only win if you can keep buying after failures** (next table).
 
 ## All CFD firms at $10K, no limit on tries
 <!-- table 10K -->

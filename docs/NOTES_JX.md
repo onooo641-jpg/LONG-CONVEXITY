@@ -2999,3 +2999,5 @@ Jx pasted `PAST_PRICES.txt` (raw file not committed; the paste lacks only the cl
 - 2026-12-29 CMC bot: 2.4% after the first payout and the two-phase Classic account (phase kept by the bot, the Trader API shows none). 29 tests, 11-year replay with one explained difference, Windows run 52480505427 passed. Still open: a real CMC login.
 
 - 2026-12-29 dashboard shortened from 607 to 133 lines; the page of 27-28 December is at the top of `00_JX_START_HERE/7_OLDER_RESULTS.md`.
+
+- 2026-12-29 Jx: "Funding pips still the best?" All eleven $10K accounts with the same $158 (docs/jx_runs/firms10k_same158_20261229.txt): FundingPips plan C first on payout chance and first-year money, AIFO second (commission open). CMC and Audacity pass it only with an open budget.

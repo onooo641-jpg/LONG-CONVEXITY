@@ -12,6 +12,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 - **Your FundingPips plan:** its other programmes, other sizes and a special two-try rule were all worse. Its chance of a payout with $154 is now 71% / 88% (was 71% / 86%): I had not allowed news trades in the challenge, FundingPips does.
 - Both new plans also made more than the old ones on Nasdaq 2013-15, which nobody tuned on.
 
+**Is FundingPips still the best for $154? Yes.** All 11 accounts with the same money: FundingPips has a 71% / 88% chance of a payout and $2,829 / $3,907 after a year on average. Next is AIFO with 56% / 65% and $2,602 / $3,673, if it charges no commission. All 11 are on the [dashboard](1_DASHBOARD.md).
+
 **Four mistakes in the bot files found and fixed:** at WSFunded and Audacity the funded bot could have waited forever for a payout, at Finotive the same setting cost up to 5%, and BrightFunded had no $10K files. All ten accounts now trade exactly like the backtest (0 differences in 1,000 histories). FundingPips' files were right.
 
 **Can you see a bad year coming?** No. After a weak stretch (under 18% winners in the last 60 trades), the next 60 won 20.5%; after a normal stretch, 19.3%. The yearly swings from 16% to 22% are no bigger than plain luck around 19.6%. So a bad stretch is no reason to stop, and a good one no reason to risk more.
