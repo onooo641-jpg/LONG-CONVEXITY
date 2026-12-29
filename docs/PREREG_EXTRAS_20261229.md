@@ -83,3 +83,22 @@ plan C +11.4%, +13.8%, +9.1%, +23.2%, but losing first years 3.5% -> 4.5% and av
 ## Amendment 2 (29 Dec, written after amendment 1 and before anything below was run)
 **The same one last look for the next-firm rule, by the same step as in amendment 1a:** c doubled to 4 (from $668 ahead: a losing first year then needs five failed CMC accounts in a row instead of three).
 All ten accounts other than CMC, fresh seeds 2391-2394 (800 histories a cell), same cells, same PASS rule (nothing worse and at least +5% in all four 57% cells, profit not lower at the full and bad edge). Nothing else changes, no other c, no third look.
+
+
+## Results of amendment 2 (29 Dec)
+Next account at CMC Classic with both extras from $668 ahead, seeds 2391-2394 (`docs/jx_runs/extras_n3_20261229.txt`). First payout, first money day and own cash are the same everywhere.
+
+| Account | Gain a year (16-23 slow, 24-26 slow, 16-23 quick, 24-26 quick) | Verdict |
+|---|---|---|
+| WSFunded | +88%, +100%, +91%, +120% | **PASS** |
+| FTMO (on top of the Standard type) | +21%, +33%, +19%, +36% | **PASS** |
+| **FundingPips, plan C** | +12.5%, +14.0%, +9.2%, +21.3% | FAIL in 1 cell of 4: typical first year $3,355 -> $3,216 in 2016-23 slow (the average rises, $3,468 -> $3,679); own cash and losing first years unchanged. A choice at most |
+| AIFO | +21%, +17%, +24%, +25% | FAIL: bad-case own cash, 1 cell |
+| Audacity | +19%, +15%, +21%, +20% | FAIL: own cash, losing first years |
+| Finotive, Blueberry Prime | +49% to +64%, +52% to +77% | FAIL: own cash, 1 cell each |
+| BrightFunded, FXIFY, Blueberry Flex | +136% to +165%, +162% to +204%, +174% to +250% | FAIL: own cash or typical first year |
+
+No third look. The two passes need an account at CMC, whose bot has not yet been logged in once; they are shown as an extra step after the first payout, not in the firms' table rows.
+
+## Repeats
+FTMO stage 2 and the three last looks were run a second time: identical output, byte for byte.
