@@ -1,0 +1,28 @@
+starts January to June, money and payouts counted until 28 October of the same year
+2016 | 26 starts | payout  85% | average   +662
+2017 | 26 starts | payout   0% | average   -145
+2018 | 26 starts | payout  73% | average +1,068
+2019 | 25 starts | payout 100% | average +2,837
+2020 | 26 starts | payout 100% | average +1,783
+2021 | 26 starts | payout 100% | average +4,558
+2022 | 26 starts | payout  85% | average +1,983
+2023 | 26 starts | payout  46% | average   +197
+2024 | 26 starts | payout  96% | average +1,973
+2025 | 26 starts | payout  96% | average +2,318
+2026 | 26 starts | payout  46% | average   +674
+2026 started in month 1: 4 starts | payout 100% | average by 28 October +2,493
+2026 started in month 2: 4 starts | payout  25% | average by 28 October   +349
+2026 started in month 3: 5 starts | payout  40% | average by 28 October   +929
+2026 started in month 4: 4 starts | payout   0% | average by 28 October   -149
+2026 started in month 5: 4 starts | payout   0% | average by 28 October   -146
+2026 started in month 6: 5 starts | payout 100% | average by 28 October   +535
+2026 clean mornings, month  1: 4 of 12 won, +2.5 stops
+2026 clean mornings, month  2: 5 of 9 won, +22.2 stops
+2026 clean mornings, month  3: 2 of 14 won, -1.4 stops
+2026 clean mornings, month  4: 1 of 10 won, -5.0 stops
+2026 clean mornings, month  5: 5 of 13 won, +8.2 stops
+2026 clean mornings, month  6: 1 of 8 won, -5.1 stops
+2026 clean mornings, month  7: 2 of 8 won, +1.9 stops
+2026 clean mornings, month  8: 2 of 10 won, +2.6 stops
+2026 clean mornings, month  9: 3 of 10 won, +12.3 stops
+2026 clean mornings, month 10: 1 of 4 won, +5.4 stops

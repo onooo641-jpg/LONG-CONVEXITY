@@ -53,6 +53,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 2026 counts starts from January to June, up to 28 October. All starts 2016 to 2025: 74% got a payout, first money on day 63, first payout $444, $3,073 after 12 months.
 
+**Why 2026 looks weak:** it is cut off at 28 October (cut the same way, 2016 to 2025 make $1,723 on average, not $3,073), and only 3 of 24 clean mornings won in March and April. January and June starts all got a payout; April and May starts all lost both tries.
+
 **Win rate per year, trading every morning (one stop = one normal loss):**
 
 | Year | Wins / trades | Win rate | After costs, in stops | Longest losing run |
