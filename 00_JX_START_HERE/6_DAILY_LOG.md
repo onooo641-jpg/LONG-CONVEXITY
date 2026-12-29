@@ -12,6 +12,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | Trades that win | Payout chance | Average after a year |
 |---|---|---|
 | About 2 in 10 (backtest) | 74% / 88% | $3,041 / $3,835 |
+| 17% | 61% / 68% | $1,853 / $1,692 |
+| 16% | 56% / 66% | $1,367 / $1,685 |
 | 15% | 45% / 44% | $917 / $590 |
 | 12.5% (1 in 8) | 34% / 26% | $273 / $83 |
 | 1 in 10 | 21% / 18% | -$38 / -$61 |
