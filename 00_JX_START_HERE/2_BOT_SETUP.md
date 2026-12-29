@@ -54,6 +54,16 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 - If the trial isn't $10K, START adjusts the size by itself.
 - **Tested (26 Dec)** on a Windows server with a real MT5: installing MT5, trial, bought account, reset, passed, two payouts, a restart. Always the right settings and exactly one bot. The logins were simulated. The same steps without anybody at the PC: tested 27 Dec. Clean mornings only until the first payout, and the switch back: tested 29 Dec, all checks passed. A real FundingPips trial login: worked on 27 Dec (in MT5 search for **FundingPips**, take **FundingPips Corp**, existing account, server **FundingPips-Trial**). **Not tested:** a real trade there, how FundingPips books a payout, a real phone message, and whether your PC wakes up (START offers that test the first time).
 
+## See the trade on TradingView (optional, 29 Dec)
+
+The script draws the trade every evening at 10:36pm: green box = win side, red box = loss side, plus how far the stop is. It never places a trade.
+
+1. On a computer, open tradingview.com, log in and open the US 100 Index chart (NDQ), 1 minute.
+2. Open **Pine Editor**, delete what is there and paste all of [`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt).
+3. Press **Save**, then **Add to chart**.
+
+Leave "Clean mornings only" off during the free trial. Turn it on for the paid account until the first payout. Its prices can differ from FundingPips by a few points, and its stop and target come from TradingView's prices, so MT5 has the final say. Checked: same trade and result as the backtest on 224 of 224 days. Not checked: running it inside TradingView itself.
+
 ## By hand (only if START doesn't work)
 **1. Open the trial and MT5**
 1. Start the free trial on fundingpips.com. Choose **2 Step Standard**, **MT5** and **$10K**. It lasts 14 days. The 1 Step plan you will buy isn't offered as a trial, but the prices and spreads are the same.

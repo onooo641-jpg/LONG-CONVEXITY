@@ -16,6 +16,8 @@ simulations, raw data and logs. You never need to open it.
 
 **For your PC, one download:** [`OpeningDriveBot.zip`](OpeningDriveBot.zip). Unpack it and double-click START.bat ([steps](2_BOT_SETUP.md)).
 
+**See the bot's trade on TradingView:** [`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt). It draws the entry, stop and target by itself ([steps](2_BOT_SETUP.md#see-the-trade-on-tradingview-optional-29-dec)).
+
 **CMC only (optional, later):** [`CmcBot.zip`](CmcBot.zip) ([steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec)).
 
 **The same files one by one (not needed with the ZIP).** They stay in `mt5/` because the GitHub jobs build and test them from there:

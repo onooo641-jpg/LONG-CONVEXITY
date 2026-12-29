@@ -5,6 +5,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 29 Dec
 
+- **TradingView script:** draws the bot's trade by itself every evening ([`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt)). Its rule gives the same trade as the backtest on 224 of 224 days. No change to profit.
+
 **All $10K accounts searched again (you asked for more profit, faster and with less money, nothing worse):**
 - **CMC: $2,924 / $3,132 -> $5,637 / $6,009 a year.** 2.4% a trade after the first payout, and later accounts are the cheaper Classic ($99). First money and first payout stay the same. The CMC bot can do it already.
 - **Audacity: $3,656 / $4,157 -> $5,167 / $6,088 a year, first money 8 weeks sooner, about a third less own cash.** Its 2-Step programme instead of Ability One, same $79.

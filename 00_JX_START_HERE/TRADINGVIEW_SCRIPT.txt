@@ -1,0 +1,104 @@
+//@version=5
+// Draws the bot's trade by itself every day. Only draws: it never places a trade.
+// Chart: US 100 Index (NDQ), 1 minute. Prices can differ from FundingPips by a few points; MT5 has the final say.
+indicator("Bot trade", overlay = true, max_boxes_count = 200, max_labels_count = 200)
+
+onlyClean = input.bool(false, "Clean mornings only (paid account until the first payout)")
+string TZ = "America/New_York"
+
+// middle value of the last 20 days' ranges (09:30 to 15:55 New York), from 5-minute bars
+f_med() =>
+    int m5 = hour(time, TZ) * 60 + minute(time, TZ)
+    int d5 = year(time, TZ) * 10000 + month(time, TZ) * 100 + dayofmonth(time, TZ)
+    var float[] ranges = array.new_float()
+    var float dayHigh = na
+    var float dayLow = na
+    var int dayNow = 0
+    var float middle = na
+    if m5 >= 570 and m5 < 955
+        if d5 != dayNow
+            if dayNow != 0
+                array.push(ranges, dayHigh - dayLow)
+                if array.size(ranges) > 20
+                    array.shift(ranges)
+                if array.size(ranges) == 20
+                    middle := array.median(ranges)
+            dayNow := d5
+            dayHigh := high
+            dayLow := low
+        else
+            dayHigh := math.max(dayHigh, high)
+            dayLow := math.min(dayLow, low)
+    middle
+
+float med = request.security(syminfo.tickerid, "5", f_med())
+bool oneMinute = timeframe.period == "1"
+int m = hour(time, TZ) * 60 + minute(time, TZ)
+
+var float firstOpen = na
+var float firstHigh = na
+var float firstLow = na
+var float signalClose = na
+var int dir = 0
+var float entry = na
+var float stopSize = na
+var float clean = na
+var int state = 0
+var string status = "Waiting for 9:36 New York"
+var box winBox = na
+var box lossBox = na
+
+// a half day ends without a 15:55 bar: finish that trade at its last price
+if oneMinute and m == 570
+    if state == 1
+        float r0 = dir * (close[1] - entry) / stopSize
+        label.new(bar_index - 1, close[1], "Closed " + str.tostring(r0, "0.0") + " stops", color = r0 > 0 ? color.green : color.red, textcolor = color.white)
+    firstOpen := open
+    firstHigh := high
+    firstLow := low
+    signalClose := na
+    state := 0
+    status := "Waiting for 9:36 New York"
+
+if oneMinute and m > 570 and m <= 575 and not na(firstOpen)
+    firstHigh := math.max(firstHigh, high)
+    firstLow := math.min(firstLow, low)
+    if m == 575
+        signalClose := close
+
+// 09:36 New York: the bot trades in the direction of the first six minutes
+if oneMinute and m >= 576 and m <= 579 and state == 0 and not na(signalClose) and not na(med)
+    dir := signalClose > firstOpen ? 1 : signalClose < firstOpen ? -1 : 0
+    clean := math.abs(signalClose - firstOpen) / math.max(firstHigh - firstLow, 0.01)
+    entry := open
+    stopSize := 0.125 * med
+    if dir == 0 or (onlyClean and clean < 0.5)
+        state := 2
+        status := "No trade today: messy morning"
+        label.new(bar_index, high, "No trade", color = color.gray, textcolor = color.white)
+    else
+        state := 1
+        winBox := box.new(bar_index, math.max(entry, entry + dir * 8 * stopSize), bar_index + 1, math.min(entry, entry + dir * 8 * stopSize), border_color = color.green, bgcolor = color.new(color.green, 85))
+        lossBox := box.new(bar_index, math.max(entry, entry - dir * stopSize), bar_index + 1, math.min(entry, entry - dir * stopSize), border_color = color.red, bgcolor = color.new(color.red, 80))
+        string side = dir > 0 ? "BUY " : "SELL "
+        string plan = side + str.tostring(entry, "0") + "  stop " + str.tostring(entry - dir * stopSize, "0") + "  target " + str.tostring(entry + dir * 8 * stopSize, "0")
+        label.new(bar_index, dir > 0 ? low : high, plan, style = dir > 0 ? label.style_label_up : label.style_label_down, color = color.blue, textcolor = color.white)
+        alert(plan, alert.freq_once_per_bar)
+
+if state == 1 and oneMinute
+    box.set_right(winBox, bar_index + 1)
+    box.set_right(lossBox, bar_index + 1)
+    float against = dir > 0 ? entry - low : high - entry
+    float inFavour = dir > 0 ? high - entry : entry - low
+    float points = dir * (close - entry)
+    status := (dir > 0 ? "BUY " : "SELL ") + str.tostring(entry, "0") + ": now " + str.tostring(points, "0") + " points, stop is " + str.tostring(points + stopSize, "0") + " away"
+    string done = against >= stopSize ? "Stopped: -1 stop" : inFavour >= 8 * stopSize ? "Target: +8 stops" : m >= 955 and barstate.isconfirmed ? "Closed: " + str.tostring(points / stopSize, "0.0") + " stops" : ""
+    if done != ""
+        state := 2
+        status := done
+        label.new(bar_index, close, done, color = against >= stopSize or points <= 0 ? color.red : color.green, textcolor = color.white)
+        alert(done, alert.freq_once_per_bar)
+
+var table info = table.new(position.bottom_left, 1, 1)
+if barstate.islast
+    table.cell(info, 0, 0, oneMinute ? status : "Set the chart to 1 minute", text_color = color.white, bgcolor = color.new(color.blue, 20))
