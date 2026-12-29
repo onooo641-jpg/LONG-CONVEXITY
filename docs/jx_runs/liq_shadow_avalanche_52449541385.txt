@@ -1,0 +1,8 @@
+avalanche: v2 start, head 104348251
+avalanche: loaded 16029 cached positions
+avalanche: recalibrated 172 cached positions
+avalanche: positions ready: 16029 users, 3349 with debt
+avalanche: reopened 96 recorded unhealthy episodes
+avalanche: head 104348469 cycles 289 debtors 3349 cand 90 last_cycle 685 ms rpc ok/err 1419/32
+avalanche: head 104348690 cycles 578 debtors 3349 cand 90 last_cycle 599 ms rpc ok/err 2793/65
+avalanche: head 104348902 cycles 815 debtors 3349 cand 90 last_cycle 3679 ms rpc ok/err 3925/129
