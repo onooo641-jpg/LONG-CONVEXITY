@@ -1,0 +1,40 @@
+Finotive 1-Phase 10K
+   16-23 slow: 462 -> 473 (+2.5%), typical 330 -> 330, bad case 1282 -> 1315, not better: ['mean cash', 'red']
+   24-26 slow: 350 -> 349 (-0.3%), typical 240 -> 220, bad case 880 -> 880, not better: []
+   16-23 quick: 464 -> 474 (+2.0%), typical 330 -> 330, bad case 1238 -> 1315, not better: ['bad-case cash', 'mean cash', 'year 1']
+   24-26 quick: 356 -> 352 (-1.1%), typical 261 -> 220, bad case 880 -> 880, not better: []
+Blueberry Prime 10K
+   16-23 slow: 488 -> 475 (-2.5%), typical 336 -> 336, bad case 1232 -> 1232, not better: []
+   24-26 slow: 389 -> 357 (-8.4%), typical 336 -> 336, bad case 896 -> 869, not better: []
+   16-23 quick: 484 -> 468 (-3.3%), typical 336 -> 336, bad case 1232 -> 1160, not better: []
+   24-26 quick: 402 -> 366 (-9.1%), typical 336 -> 336, bad case 1008 -> 896, not better: []
+Blueberry Flex 10K
+   16-23 slow: 643 -> 621 (-3.4%), typical 473 -> 465, bad case 1567 -> 1546, not better: ['year 1']
+   24-26 slow: 423 -> 406 (-4.1%), typical 310 -> 310, bad case 1080 -> 1000, not better: ['year 1']
+   16-23 quick: 639 -> 608 (-4.8%), typical 465 -> 465, bad case 1581 -> 1550, not better: ['year 1']
+   24-26 quick: 425 -> 413 (-2.8%), typical 310 -> 310, bad case 1085 -> 1033, not better: ['year 1']
+WSFunded Ultra 10K
+   16-23 slow: 349 -> 331 (-5.0%), typical 237 -> 237, bad case 948 -> 948, not better: ['year 1', 'red']
+   24-26 slow: 252 -> 231 (-8.5%), typical 158 -> 158, bad case 632 -> 586, not better: []
+   16-23 quick: 342 -> 321 (-6.2%), typical 237 -> 237, bad case 948 -> 871, not better: ['year 1', 'red']
+   24-26 quick: 264 -> 243 (-7.9%), typical 158 -> 158, bad case 711 -> 632, not better: []
+BrightFunded 10K
+   16-23 slow: 626 -> 625 (-0.2%), typical 480 -> 480, bad case 1709 -> 1728, not better: ['year 1', 'red']
+   24-26 slow: 486 -> 459 (-5.6%), typical 384 -> 351, bad case 1344 -> 1263, not better: ['year 1']
+   16-23 quick: 615 -> 606 (-1.4%), typical 384 -> 427, bad case 1774 -> 1793, not better: ['own cash', 'year 1']
+   24-26 quick: 459 -> 434 (-5.4%), typical 384 -> 314, bad case 1248 -> 1160, not better: []
+AIFO 2-Step 10K
+   16-23 slow: 285 -> 277 (-2.5%), typical 237 -> 237, bad case 790 -> 723, not better: ['year 1', 'red']
+   24-26 slow: 199 -> 197 (-1.3%), typical 158 -> 158, bad case 520 -> 493, not better: ['year 1', 'red']
+   16-23 quick: 297 -> 287 (-3.3%), typical 237 -> 237, bad case 796 -> 790, not better: ['year 1']
+   24-26 quick: 200 -> 195 (-2.5%), typical 158 -> 158, bad case 474 -> 474, not better: ['year 1']
+Audacity 2-Step 10K
+   16-23 slow: 377 -> 369 (-2.1%), typical 247 -> 237, bad case 1068 -> 1054, not better: ['year 1', 'red']
+   24-26 slow: 307 -> 287 (-6.7%), typical 237 -> 237, bad case 836 -> 790, not better: ['year 1']
+   16-23 quick: 384 -> 356 (-7.4%), typical 237 -> 237, bad case 1097 -> 980, not better: []
+   24-26 quick: 299 -> 285 (-4.7%), typical 237 -> 237, bad case 799 -> 790, not better: ['year 1', 'red']
+FundingPips Flex 10K
+   16-23 slow: 164 -> 155 (-5.4%), typical 145 -> 145, bad case 374 -> 367, not better: ['year 1']
+   24-26 slow: 115 -> 111 (-3.6%), typical 77 -> 77, bad case 226 -> 226, not better: ['year 1']
+   16-23 quick: 163 -> 155 (-4.6%), typical 145 -> 145, bad case 370 -> 370, not better: ['year 1']
+   24-26 quick: 119 -> 113 (-5.4%), typical 77 -> 77, bad case 226 -> 226, not better: ['year 1']

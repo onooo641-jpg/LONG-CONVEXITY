@@ -47,3 +47,8 @@ WSFunded (4 trading days), Blueberry Prime and BrightFunded (3 profitable days):
 
 ## Amendment 4 (after part C at CMC, before its confirmation)
 Part C passed at CMC with the small lock: 0.825% (= smallest request, 0.625% profit = $50 payout, + 0.2%), only until the first payout ever, on the Direct account. Confirmation on fresh seeds 2511-2516: `worse()` empty in all four 57% cells, first-money day earlier on average in each, profit not lower at 57% / full / bad edge; the bot's own limits (no new trade from the lock minus 0.05%). Then table row, transfer costs, the same $158, the bot's replay. The 3% lock at CMC failed and gets no confirmation.
+
+## Amendment 5 (after CMC's confirmation, FAIL, and the own-cash table over whole histories; before the run)
+CMC: FAIL (own cash over the whole history up to 1.1% / 4.8% higher in two cells). Its bot change is taken back, kept as `docs/cmc_lock_first_payout_20261229.patch`.
+"Own cash until the first payout" hides what is paid afterwards, so own cash is judged on whole histories (`sparedays cash`). There the 3% lock is not worse in any of the four cells at **Blueberry Prime** only; part C called it a choice because of profit -0.2% (noise is about 1%).
+**Confirmation, Blueberry Prime + 3% lock, one time only:** 16 fresh seeds 2521-2536 (3,200 histories a cell and side). PASS = `worse()` empty in all four 57% cells, first-money day earlier on average in each, profit averaged over the four cells not lower, and not more than 1% lower at full or bad edge. This profit condition is the one of amendment 1. No other account gets this second look.

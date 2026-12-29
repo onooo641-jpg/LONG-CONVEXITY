@@ -1609,6 +1609,14 @@ REGISTER["FTMO 2-Step Standard 10K, later accounts (CFD bot)"] = {
     "stacking_gambling_rolling": ("risk", _FT + "forbidden-trading-practices", "'overleveraging, overexposure, one-sided bets, account rolling' at its own judgement, no number. 2.4% planned loss a trade, position up to 20x: larger than on Swing. "
                                   "Only payouts are at stake, never the own cash."),
 }
+REGISTER["FTMO 2-Step Swing GBP 10,000 (CFD bot)"] = {          # SPAREDAYS (29 Dec)
+    **REGISTER["FTMO 2-Step Swing 100K (CFD bot)"],
+    "account_caps": ("modelled", _FT + "faq/how-many-accounts-can-i-have", "One account at a time; the total limit is GBP 280,000 per trader or strategy."),
+    "fees_price_reset_activation": ("modelled", _FT + "2-step-challenge (price data of the page, 29 Dec 2026)", "One fee per size, always in euros: EUR 89 for 10,000 in USD, EUR, GBP or CHF. GBP 10,000 = $12,770 at 1.277; also "
+                                    "tested at 1.15. FAQ: 'Our accounts can be denominated in USD, EUR, GBP, CHF, CZK, CAD or AUD.' Fee back with the first reward."),
+    "payout_rules": ("modelled", _FT + "faq/how-to-start", "'The chosen account currency does not determine the currency in which we send you a reward.' Exchange rate at each payout not fixed: risk. "
+                     "The bot closes at +3% until the first payout (InpPassPct 2.95 on the funded account), then the reward is asked for 14 days after the first trade."),
+}
 REGISTER["CMC Funded Classic 10K with both extras (CFD bot)"] = {
     **REGISTER["CMC Funded Classic 10K (CFD bot)"],
     "purchase_limits_availability": ("ok", CMC, "On sale: Classic $10K $99, Reward Split Boost +20%, No Minimum Trading Days +15% ($133.65 together). Bought only once $1,203 ahead at CMC."),

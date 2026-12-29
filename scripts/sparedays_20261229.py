@@ -165,6 +165,15 @@ if __name__ == "__main__":
                 bad += [f"{lab} {k}" for k, v in {"average day": d > 0, "middle day": m > 0, "own cash": c > .01, "red": red > .005}.items() if v]
         bad += [k for k, v in {"days": not np.mean(dd) <= -1, "cash": np.mean(cc) > 0, "profit": np.mean(gg) < 0}.items() if v]
         print(f"RESULT|{n}|{'PASS' if not bad else 'FAIL'}|{np.mean(dd):+.1f} days|cash {np.mean(cc):+.1%}|profit {np.mean(gg):+.1%}|{'; '.join(bad)}", flush=True)
+    if ARGS[0] == "cash":                                                   # the choice at +3%: own cash over the whole history, not only until the first payout
+        for n in [x for x in W if "FXIFY" not in x and any(k in x for k in ARGS[1:])]:
+            C4 = [(q, z) for z in (False, True) for q in N.POOLS]
+            g = Q.pool(fullc, [(n, 1., l, q, z, y) for l in (0., .03) for q, z in C4 for y in range(2481, 2489)])
+            out = []
+            for q, z in C4:
+                O, V = (np.concatenate([g[n, 1., l, q, z, y] for y in range(2481, 2489)]) for l in (0., .03))
+                out.append(f"{q} {('slow', 'quick')[z]}: {O[:, 3].mean():.0f} -> {V[:, 3].mean():.0f} ({V[:, 3].mean() / O[:, 3].mean() - 1:+.1%}), typical {N.med(O[:, 3]):.0f} -> {N.med(V[:, 3]):.0f}, bad case {N.med(O[:, 3], .95):.0f} -> {N.med(V[:, 3], .95):.0f}, not better: {X.worse(O, V)}")
+            print(f"{n}\n   " + "\n   ".join(out), flush=True)
     if ARGS[0] == "c":
         for n in [x for x in W if "FXIFY" not in x and any(k in x for k in ARGS[1:])]:
             F, a = W[n][:2]
@@ -189,17 +198,19 @@ if __name__ == "__main__":
                     v = "PASS" if not bad else "CHOICE" if t[0] <= -5 and t[1] <= -.05 and t[2] >= -.02 else "FAIL"
                     print(f"RESULT|{n}|{'pound ' if m[0] > 1 else ''}lock {m[1]:.1%}|{v}|{t[0]:+.1f} days|cash {t[1]:+.1%}|profit {t[2]:+.1%}|year 1 {t[3]:+.1%}|{', '.join(bad)}", flush=True)
     if ARGS[0] in ("confirm", "table", "costs", "same", "ftmo3"):           # amendment 2: FTMO in pounds, closed at +3% until the first payout
-        G = float(ARGS[1]) if len(ARGS) > 1 and ARGS[1] != "cmc" else 1.277
+        G = float(ARGS[1]) if len(ARGS) > 1 and ARGS[1] not in ("cmc", "prime") else 1.277
         lk = .03
         if ARGS[1:] == ["cmc"]:                                             # amendment 4: CMC Direct, closed once the smallest payout is safe
             FT, G, lk = CMC, 1., max(W[CMC][1].m, W[CMC][0].minpay, W[CMC][0].thr) + .002
+        if ARGS[1:] == ["prime"]:                                           # amendment 5
+            FT, G = "Blueberry Prime 10K", 1.
         best = lambda n, p, z=False, e="66", l=None, c=0., log=None: run(n, p, z, e, 0, G, log, lk=lk, lo=.0005)
         cell = lambda r, k, sd: np.concatenate([r[(*k, y)] for y in sd])
         if ARGS[0] == "confirm":
             def cj(j):
                 new, e, q, z, y = j
                 return j, np.array([N.stats(best(FT, p, z, e) if new else run(FT, p, z, e)) for p in N.paths(q, y)])
-            sd = range(2511, 2517) if FT == CMC else range(2501, 2507)
+            sd = range(2511, 2517) if FT == CMC else range(2521, 2537) if G == 1. else range(2501, 2507)
             cl = [("66", q, z) for z in (False, True) for q in N.POOLS] + [(e, q, False) for e in ("full", "bad") for q in N.POOLS]
             r, bad, gg = Q.pool(cj, [(m, *c, y) for m in (0, 1) for c in cl for y in sd]), [], []
             for e, q, z in cl:
@@ -210,8 +221,9 @@ if __name__ == "__main__":
                 print(f"  {lab:18s} now {show(o)}\n{'':20s} new {show(x)} | {g:+.1%}, {d:+.1f} days {v or 'not worse'}", flush=True)
                 gg.append((g, d))
                 bad += [f"{lab} {v}"] if v else []
-                bad += [f"{lab} profit"] if g < 0 else []
+                bad += [f"{lab} profit"] if g < (0 if ARGS[1:] != ["prime"] else -1. if e == "66" else -.01) else []
                 bad += [f"{lab} days"] if e == "66" and d > 0 else []
+            bad += ["average profit"] if np.mean(gg[:4], 0)[0] < 0 else []
             print(f"RESULT|{FT}, {G} dollars each, lock {lk:.3%}|{'PASS' if not bad else 'FAIL'}|{np.mean(gg[:4], 0)[1]:+.1f} days|{np.mean(gg[:4], 0)[0]:+.1%}|{'; '.join(bad)}")
         if ARGS[0] == "ftmo3":
             E1 = R.E1

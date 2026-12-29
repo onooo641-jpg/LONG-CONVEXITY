@@ -1,0 +1,86 @@
+diff --git a/00_JX_START_HERE/cmc_pc/bot.py b/00_JX_START_HERE/cmc_pc/bot.py
+index 67f75f078..bc9b89271 100644
+--- a/00_JX_START_HERE/cmc_pc/bot.py
++++ b/00_JX_START_HERE/cmc_pc/bot.py
+@@ -31,6 +31,7 @@ GOAL = {"direct": (0.10,), "classic": (0.08, 0.05)}      # profit target of each
+ LOSS = {"direct": 0.06, "classic": 0.10}
+ PHASE_WAIT = 2                                  # evenings without a trade after Classic's first phase: CMC confirms a pass within two business days
+ MIN_REQUEST = 62.5                              # profit for the smallest payout ($50 of an 80% share)
++SAFE = 0.00825                                  # Direct $10,000, before the first payout: a trade closes at this profit (smallest payout + 0.2%), then the bot waits for the payout
+ RISK = {                                        # % of the account lost at the stop: clean and messy mornings in four balance bands
+     10_000: {"challenge": ((2.0, 2.0, 2.0, 2.0), (0.0, 0.0, 0.0, 1.5)), "funded": 0.75, "paid": 2.4,      # paid: 1.25 until 29 Dec
+              "classic": {"challenge": ((2.4,) * 4, (2.4,) * 4), "funded": 1.0, "paid": 2.4}},
+@@ -469,6 +470,10 @@ class Bot:
+                 if days >= self.least():
+                     return self.skip(today, "PASSED: the target is reached. When CMC gives you the funded account, double-click START")
+                 tiny, need, pct = True, None, 1.0                    # only a trading day is missing: smallest size
++        if stage == "funded" and self.prog() == "direct" and size == 10_000:
++            if profit >= SAFE - 0.0005:
++                return self.skip(today, "the first payout is safe: ask CMC for it on the first day it allows")
++            need = size * SAFE + base - bal
+         if pct <= 0:
+             return self.skip(today, "messy opening move")
+         if self.other_bot(today) == -side:
+@@ -515,7 +520,7 @@ class Bot:
+             if v < sym["min"]:
+                 return self.skip(today, "size below the smallest lot")
+             sl, tp = trigger - side * S, trigger + side * K * S
+-            if need is not None:                                     # the trade ends when it passes the challenge
++            if need is not None:                                     # the trade ends when it passes the challenge or the first payout is safe
+                 p = price + side * (need + COMMISSION * price * v * sym["point"]) / (v * sym["point"])
+                 tp = min(tp, p) if side > 0 else max(tp, p)
+             sl, tp = round(sl, sym["digits"]), round(tp, sym["digits"])
+diff --git a/scripts/cmcbot_replay_20261227.py b/scripts/cmcbot_replay_20261227.py
+index be66cbbfb..197ce30c3 100644
+--- a/scripts/cmcbot_replay_20261227.py
++++ b/scripts/cmcbot_replay_20261227.py
+@@ -41,6 +41,9 @@ def expected(s, S, arrs, last, stage, prof, days, bal, point, phase=1, base=SIZE
+         return None
+     if not risk and not tiny:
+         return None
++    first = stage == "funded" and not CLASSIC                                 # SPAREDAYS (29 Dec): closes at +0.825% until the first payout, then waits
++    if first and bal >= SIZE * 1.00775:
++        return None
+     d, px = s["drive"], s["px"]
+     fill = px + SPREAD if d > 0 else px
+     lots = .01 if tiny else math.floor(min(risk / 100 * SIZE / (S * point), 20 * SIZE / (fill * point)) * 100 + 1e-7) / 100
+@@ -49,6 +52,8 @@ def expected(s, S, arrs, last, stage, prof, days, bal, point, phase=1, base=SIZE
+         goal = top + SIZE * (.0005 if days >= LEAST - 1 else .003) - bal
+         pts = (goal + .00005 * fill * lots * point) / (lots * point)          # from the fill price
+         k = min(8.0, (pts + SPREAD) / S)
++    if first:
++        k = min(8.0, ((SIZE * 1.00825 - bal) / (lots * point) + .00005 * fill + SPREAD) / S)
+     h, l, c, ts = arrs
+     g = F.leg((h, l, c, ts), s["e"], last, px, d, S, k, False)
+     return d, lots, g["kind"], g["pts"]
+diff --git a/tests/test_cmc_bot.py b/tests/test_cmc_bot.py
+index 1cb0aec74..87db92ce1 100644
+--- a/tests/test_cmc_bot.py
++++ b/tests/test_cmc_bot.py
+@@ -483,3 +483,26 @@ def test_key_never_written(tmp_path, monkeypatch, capsys):
+     b.log("x")
+     b.keep(a=1)
+     assert "SECRET" not in capsys.readouterr().out + "".join(p.read_text() for p in tmp_path.iterdir() if p.name != "cmc_key.txt" and p.is_file())
++
++
++def test_first_payout_is_locked(tmp_path):
++    """SPAREDAYS (29 Dec): Direct $10,000 before the first payout: the trade closes at +0.825% after commission, then the bot waits; after the payout, at $100,000 and on Classic nothing changes"""
++    f, b = start(tmp_path, UP, stage="funded")
++    b.tonight()
++    assert f.done[-1]["closeReason"] == "TAKE_PROFIT" and 82 <= f.balance - 10_000 < 86
++    f.clock.t = B.at(DAY, 552)
++    b.state = {}
++    assert "first payout is safe" in b.run() and len(f.log) == 1
++    low = tmp_path / "loss"
++    low.mkdir()
++    g, b = start(low, UP, stage="funded", balance=9_850.0)
++    b.tonight()
++    assert 232 <= g.balance - 9_850 < 236                                                            # makes up the loss first
++    tps = []
++    for k, (stage, size) in enumerate((("paid", 10_000), ("funded", 100_000))):
++        d = tmp_path / str(k)
++        d.mkdir()
++        h, b = start(d, UP, stage=stage, size=size, balance=float(size))
++        b.tonight()
++        tps.append(h.log[0][1]["tpPrice"] - h.log[0][1]["slPrice"])
++    assert tps == [450, 450]                                                                         # 1 + 8 stops: the normal target
