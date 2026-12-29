@@ -37,3 +37,7 @@ TWOTRIES part D (closing the funded trade once the first payout is safe) failed 
 **Accounts:** all except FXIFY (its 7 profitable days: already shown to break the rule). Baseline = today's table. FTMO also with the pound account.
 **Measured** as in amendment 1: 24,000 two-year histories up to the first payout (seeds 2451-2474), profit and first year on full histories (seeds 2481-2488), both markets, slow and quick, 57% edge.
 **PASS:** in all four cells average day and own cash lower, profit and typical first year not lower. Otherwise **a choice for Jx** if on average the first money comes at least 5 days sooner and own cash falls at least 5% while profit falls at most 2%; else FAIL. For FTMO the pound account with the lock is also compared with today's dollar account.
+
+## Amendment 2 (after part C at FTMO, before the confirmation): what is adopted at FTMO, once more on fresh histories
+Adopted candidate: GBP 10,000 account + lock 3% until the first payout, exactly as the bot does it with an existing function (challenge mode on the funded account: `InpPassPct` 2.95, closes at +3.0%, no trade from +2.95% on; messy mornings no trade; no change of the bot).
+Confirmation on seeds 2501-2506 against today's dollar account, at 1.277 and at 1.15, 57% / full / bad edge: `worse()` empty in all four 57% cells, first-money day not later on average in any of them, profit not lower at any edge. Then the table rows (seeds of the other rows), the transfer costs, the same $158, and the 3% daily limit counted separately.

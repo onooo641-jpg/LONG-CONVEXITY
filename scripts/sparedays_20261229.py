@@ -29,7 +29,7 @@ s = sub(s, "days >= F.days and pd >= F.pdays", "(F.wk or days >= F.days) and pd 
 assert s.count("lk, rx, pz, rs1 = 0., 1., None, False") == 1
 s = s.replace("lk, rx, pz, rs1 = 0., 1., None, False", "lk, rx, pz, rs1 = F.lk, 1., None, False")
 assert s.count("(a.g2[2] if ahead else a.pause)") == 2
-s = s.replace("(a.g2[2] if ahead else a.pause)", "(a.g2[2] if ahead else min(a.pause, lk - .002) if lk and not ever else a.pause)")
+s = s.replace("(a.g2[2] if ahead else a.pause)", "(a.g2[2] if ahead else min(a.pause, lk - F.lo) if lk and not ever else a.pause)")
 s = sub(s, "    for i, sh in path:\n", "    for i, sh in path:\n        if F.brk and ever:\n            break\n")
 exec(s, R.__dict__)
 
@@ -37,6 +37,7 @@ exec(s, R.__dict__)
 @dataclass(frozen=True)
 class Firm(Q.Firm):
     lk: float = 0.                                                          # part C: the funded trade closes here until the first payout
+    lo: float = .002                                                        # no new trade within this of the lock (the bot: .0005)
     brk: bool = False                                                       # stop after the first payout request (amendment 1)
     wk: int = 0                                                             # 1 = missing days filled after the target, 2 = also before it
 
@@ -48,14 +49,14 @@ def firm(F, **k):
     return Firm(**{**f, **k})
 
 
-def run(n, p, z=False, e="66", w=0, size=1., log=None, brk=False, lk=0.):
+def run(n, p, z=False, e="66", w=0, size=1., log=None, brk=False, lk=0., lo=.002):
     """today's table (second versions included) with the days filled (w) and a bigger account for the same fee (size)"""
     if n == E.FP:
         return E.T.one(E.T.C.FP, None, None, 0, p, e, z, lk=lk)
     F, a, kw, plan, mid = W[n]
     l, c = E.PASS.get(n, (None, 0.))
     q = (lambda x: replace(x, end=1)) if z else (lambda x: x)
-    f = lambda v: firm(v, wk=w, size=v.size * size, brk=brk, lk=lk)
+    f = lambda v: firm(v, wk=w, size=v.size * size, brk=brk, lk=lk, lo=lo)
     t = lambda v: v and (f(v[0]), q(v[1]), v[2])
     return R.run_w(p, f(F), q(a), e, G=plan, log=log, later=t(L[n][l]) if l else None, cushion=c, mid=t(mid), **kw)
 
@@ -187,6 +188,50 @@ if __name__ == "__main__":
                 if m != base:
                     v = "PASS" if not bad else "CHOICE" if t[0] <= -5 and t[1] <= -.05 and t[2] >= -.02 else "FAIL"
                     print(f"RESULT|{n}|{'pound ' if m[0] > 1 else ''}lock {m[1]:.1%}|{v}|{t[0]:+.1f} days|cash {t[1]:+.1%}|profit {t[2]:+.1%}|year 1 {t[3]:+.1%}|{', '.join(bad)}", flush=True)
+    if ARGS[0] in ("confirm", "table", "costs", "same", "ftmo3"):           # amendment 2: FTMO in pounds, closed at +3% until the first payout
+        G = float(ARGS[1]) if len(ARGS) > 1 else 1.277
+        best = lambda n, p, z=False, e="66", l=None, c=0., log=None: run(n, p, z, e, 0, G, log, lk=.03, lo=.0005)
+        cell = lambda r, k, sd: np.concatenate([r[(*k, y)] for y in sd])
+        if ARGS[0] == "confirm":
+            def cj(j):
+                new, e, q, z, y = j
+                return j, np.array([N.stats(best(FT, p, z, e) if new else run(FT, p, z, e)) for p in N.paths(q, y)])
+            sd = range(2501, 2507)
+            cl = [("66", q, z) for z in (False, True) for q in N.POOLS] + [(e, q, False) for e in ("full", "bad") for q in N.POOLS]
+            r, bad, gg = Q.pool(cj, [(m, *c, y) for m in (0, 1) for c in cl for y in sd]), [], []
+            for e, q, z in cl:
+                o, x = cell(r, (0, e, q, z), sd), cell(r, (1, e, q, z), sd)
+                cap = lambda v: np.minimum(np.nan_to_num(v[:, 2], nan=1095.), 1095.).mean()
+                g, d, v = x[:, 0].mean() / o[:, 0].mean() - 1, cap(x) - cap(o), X.worse(o, x) if e == "66" else []
+                lab = f"{e} {q} {('slow', 'quick')[z]}"
+                print(f"  {lab:18s} now {show(o)}\n{'':20s} new {show(x)} | {g:+.1%}, {d:+.1f} days {v or 'not worse'}", flush=True)
+                gg.append((g, d))
+                bad += [f"{lab} {v}"] if v else []
+                bad += [f"{lab} profit"] if g < 0 else []
+                bad += [f"{lab} days"] if e == "66" and d > 0 else []
+            print(f"RESULT|FTMO pounds at {G} + lock 3%|{'PASS' if not bad else 'FAIL'}|{np.mean(gg[:4], 0)[1]:+.1f} days|{np.mean(gg[:4], 0)[0]:+.1%}|{'; '.join(bad)}")
+        if ARGS[0] == "ftmo3":
+            E1 = R.E1
+            cut = lambda F: replace(F, evals=(E1(.10, .03, .10, 4), E1(.06, .03, .10, 4)), daily=.03)
+            k = E.PASS[FT][0]
+            W[FT] = (cut(W[FT][0]), *W[FT][1:])
+            L[FT][k] = (cut(L[FT][k][0]), *L[FT][k][1:])
+        E.run, sd = best, range(311, 315)
+        if ARGS[0] in ("table", "ftmo3"):
+            r = Q.pool(E.tab, [(FT, q, z, y) for q in N.POOLS for z in (False, True) for y in sd])
+            for z in (False, True):
+                for q in N.POOLS:
+                    print(E.K10.line(FT if ARGS[0] == "table" else "FTMO, 3% daily limit", q, z, "now", cell(r, (FT, q, z), sd)), flush=True)
+        if ARGS[0] == "costs":
+            r = Q.pool(E.cost, [(FT, q, y, on) for q in N.POOLS for y in sd for on in (0, 1)])
+            for q in N.POOLS:
+                a, b = (np.concatenate([r[FT, q, y, on] for y in sd]) for on in (0, 1))
+                print(f"{FT:26s} {q} | before costs {a[:, 0].mean():6,.0f} a year | after {b[:, 0].mean():6,.0f} ({b[:, 0].mean() / a[:, 0].mean() - 1:+.1%}) | own cash {N.med(a[:, 3]):.0f} -> {N.med(b[:, 3]):.0f} | below zero after a year {np.mean(b[:, 4] < 0):.1%}", flush=True)
+        if ARGS[0] == "same":
+            r = Q.pool(E.same, [(FT, q, y) for q in N.POOLS for y in range(2231, 2235)])
+            for q in N.POOLS:
+                x = cell(r, (FT, q), range(2231, 2235))
+                print(f"{FT:26s} {q} | payout {x[:, 0].mean():5.1%} | day {np.nanmedian(x[:, 1]):3.0f} | first payout {np.nanmedian(x[:, 2]):5.0f} | first year {x[:, 3].mean():6,.0f} | below zero {np.mean(x[:, 3] < 0):5.1%}", flush=True)
     if ARGS[0] == "b":
         w = int(ARGS[1])
         for x in (1.277, 1.15):

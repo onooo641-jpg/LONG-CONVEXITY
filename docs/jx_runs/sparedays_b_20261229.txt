@@ -1,0 +1,36 @@
+## FTMO GBP 10,000 at 1.277
+  66 16-23 slow      now  3,899 a year | first year  1,493 | first money day 114, 1 in 10 294 (average 149.3) | own cash  196 /   784 (average  305) | first payout  233
+                     new  5,442 a year | first year  2,215 | first money day 115, 1 in 10 295 (average 149.5) | own cash  196 /   784 (average  299) | first payout  301 | +39.6%, +0.2 days not worse
+  66 24-26 slow      now  4,280 a year | first year  2,246 | first money day 113, 1 in 10 255 (average 140.8) | own cash  196 /   581 (average  222) | first payout  252
+                     new  5,801 a year | first year  3,115 | first money day 113, 1 in 10 255 (average 140.8) | own cash  196 /   527 (average  221) | first payout  326 | +35.5%, +0.0 days not worse
+  66 16-23 quick     now  4,242 a year | first year  1,666 | first money day 109, 1 in 10 289 (average 144.4) | own cash  196 /   838 (average  312) | first payout  231
+                     new  5,880 a year | first year  2,485 | first money day 109, 1 in 10 289 (average 144.4) | own cash  196 /   784 (average  306) | first payout  301 | +38.6%, +0.0 days not worse
+  66 24-26 quick     now  4,541 a year | first year  2,234 | first money day 108, 1 in 10 262 (average 136.1) | own cash  196 /   588 (average  228) | first payout  235
+                     new  6,155 a year | first year  3,140 | first money day 108, 1 in 10 262 (average 135.9) | own cash  196 /   588 (average  226) | first payout  305 | +35.6%, -0.1 days not worse
+  full 16-23 slow    now  4,424 a year | first year  1,780 | first money day 109, 1 in 10 263 (average 139.5) | own cash  196 /   706 (average  280) | first payout  253
+                     new  6,116 a year | first year  2,653 | first money day 108, 1 in 10 262 (average 139.0) | own cash  196 /   686 (average  274) | first payout  326 | +38.2%, -0.5 days not worse
+  full 24-26 slow    now  5,239 a year | first year  2,883 | first money day 106, 1 in 10 239 (average 128.5) | own cash  196 /   490 (average  203) | first payout  277
+                     new  6,990 a year | first year  3,960 | first money day 106, 1 in 10 239 (average 128.5) | own cash  196 /   490 (average  201) | first payout  358 | +33.4%, +0.0 days not worse
+  bad 16-23 slow     now  3,826 a year | first year  1,481 | first money day 115, 1 in 10 289 (average   inf) | own cash  196 /   836 (average  312) | first payout  227
+                     new  5,404 a year | first year  2,210 | first money day 115, 1 in 10 289 (average   inf) | own cash  196 /   784 (average  306) | first payout  294 | +41.2%, +nan days not worse
+  bad 24-26 slow     now  4,010 a year | first year  2,078 | first money day 114, 1 in 10 274 (average 145.2) | own cash  196 /   588 (average  231) | first payout  252
+                     new  5,422 a year | first year  2,872 | first money day 114, 1 in 10 274 (average 145.0) | own cash  196 /   588 (average  230) | first payout  326 | +35.2%, -0.2 days not worse
+RESULT|FTMO in pounds at 1.277|PASS|+0.0 days|+37.3%|
+## FTMO GBP 10,000 at 1.15
+  66 16-23 slow      now  3,899 a year | first year  1,493 | first money day 114, 1 in 10 294 (average 149.3) | own cash  196 /   784 (average  305) | first payout  233
+                     new  4,720 a year | first year  1,823 | first money day 115, 1 in 10 294 (average 149.6) | own cash  196 /   784 (average  302) | first payout  272 | +21.1%, +0.3 days not worse
+  66 24-26 slow      now  4,280 a year | first year  2,246 | first money day 113, 1 in 10 255 (average 140.8) | own cash  196 /   581 (average  222) | first payout  252
+                     new  5,106 a year | first year  2,711 | first money day 113, 1 in 10 255 (average 140.8) | own cash  196 /   535 (average  222) | first payout  292 | +19.3%, +0.0 days not worse
+  66 16-23 quick     now  4,242 a year | first year  1,666 | first money day 109, 1 in 10 289 (average 144.4) | own cash  196 /   838 (average  312) | first payout  231
+                     new  5,127 a year | first year  2,138 | first money day 109, 1 in 10 289 (average 144.4) | own cash  196 /   784 (average  308) | first payout  268 | +20.9%, +0.0 days not worse
+  66 24-26 quick     now  4,541 a year | first year  2,234 | first money day 108, 1 in 10 262 (average 136.1) | own cash  196 /   588 (average  228) | first payout  235
+                     new  5,432 a year | first year  2,720 | first money day 108, 1 in 10 262 (average 135.9) | own cash  196 /   588 (average  227) | first payout  273 | +19.6%, -0.1 days not worse
+  full 16-23 slow    now  4,424 a year | first year  1,780 | first money day 109, 1 in 10 263 (average 139.5) | own cash  196 /   706 (average  280) | first payout  253
+                     new  5,351 a year | first year  2,231 | first money day 109, 1 in 10 262 (average 139.2) | own cash  196 /   686 (average  276) | first payout  293 | +20.9%, -0.4 days not worse
+  full 24-26 slow    now  5,239 a year | first year  2,883 | first money day 106, 1 in 10 239 (average 128.5) | own cash  196 /   490 (average  203) | first payout  277
+                     new  6,196 a year | first year  3,440 | first money day 106, 1 in 10 239 (average 128.5) | own cash  196 /   490 (average  202) | first payout  321 | +18.3%, +0.0 days not worse
+  bad 16-23 slow     now  3,826 a year | first year  1,481 | first money day 115, 1 in 10 289 (average   inf) | own cash  196 /   836 (average  312) | first payout  227
+                     new  4,652 a year | first year  1,819 | first money day 116, 1 in 10 289 (average   inf) | own cash  196 /   784 (average  309) | first payout  264 | +21.6%, +nan days not worse
+  bad 24-26 slow     now  4,010 a year | first year  2,078 | first money day 114, 1 in 10 274 (average 145.2) | own cash  196 /   588 (average  231) | first payout  252
+                     new  4,815 a year | first year  2,497 | first money day 114, 1 in 10 274 (average 145.0) | own cash  196 /   588 (average  231) | first payout  292 | +20.1%, -0.2 days not worse
+RESULT|FTMO in pounds at 1.15|PASS|+0.1 days|+20.2%|
