@@ -19,7 +19,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 - **Blueberry Flex: $807 / $1,423 -> $1,327 / $1,980.** From $1,904 ahead, Prime instead.
 - All of them also made more on Nasdaq 2013-15, which nobody tuned on (Blueberry Flex couldn't be checked there).
 - **Your plan:** nothing passed fully. One choice for later: the next account at CMC once $668 ahead, +9% to +21% a year on average, but a 4% weaker typical first year in one of four checks.
-- **Didn't work:** information the bot never used (24 rules), other stock indexes on messy mornings, a free trade on the first day, free competitions, switching a running account. See [what failed](4_WHAT_FAILED.md).
+- **Didn't work:** information the bot never used (24 rules), other stock indexes on messy mornings, a tiny trade on the first funded day at the other firms, free competitions, switching a running account. See [what failed](4_WHAT_FAILED.md).
 - New bot files for FTMO Standard and Finotive 20x trade exactly like the backtest. The CMC bot knows the extras: 1,954 trades on 2,848 weekdays, one difference (the market halt of 16 March 2020).
 - FTMO $100K corrected for its real opening time (up to 4 working days): $14,189 / $16,909 a year (was $14,297 / $17,137).
 

@@ -7,7 +7,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 - **Next account at CMC instead of the same firm,** once payouts are $668 ahead. Your plan would make 9% to 21% more a year with the same own cash, but in one of four checks the typical first year was 4% lower. So it's your choice, not a pass. At $401 ahead it also had more losing first years. It passed at WSFunded and FTMO only; the seven others needed a little more own cash or had a weaker first year.
 - **Knowing more before the trade:** options prices, last night's high and low, gaps, the calendar and other information the bot never used, 24 rules. None held up.
 - **Trading the S&P, Dow or Russell when the Nasdaq morning is messy:** too weak (Dow and S&P lose a little, the Russell gain could be luck).
-- **A free trade on the day the challenge opens:** seven accounts tried, none better.
+- **A tiny trade by hand on the day the funded account opens** (it starts the payout clock): at seven other accounts the first money came 1 to 3 days sooner, but the profit was up to 3% lower. It stays in use at FundingPips, where it passed.
 - **Free trading competitions:** the best way to play one had a 5% chance of a top-10 place, worth at most $145 a month on paper. Several ban bots.
 - **Switching a running account to the stronger version after a payout** (FTMO allows it): FTMO +6% a year but a typical first year 6% lower; Finotive nothing. Buying the next account stronger works, see the [dashboard](1_DASHBOARD.md).
 - **WSFunded 8% + 5% and FXIFY 1-Phase Static as later accounts:** no gain without a disadvantage.
