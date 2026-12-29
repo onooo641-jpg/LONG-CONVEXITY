@@ -10,7 +10,7 @@ Open one at a time: most expire. Only FundingPips is needed for the plan.
 | **FundingPips** | [fundingpips.com](https://fundingpips.com/), log in, Free Trial | 14 days (its own help page). Choose **2 Step Standard, $10K** (1 Step isn't offered). Not possible while you hold a paid account | **Running since 27 Dec** |
 | **AIFO** | [app.aifo.com](https://app.aifo.com/challenges?productType=free) | 30 days | Next: its commission decides |
 | **Audacity** | [free trial page](https://audacity.capital/prop-firm-free-trial/) | No limit | Not needed: lot size and spread checked 26 Dec |
-| **FTMO** | [trader.ftmo.com/free-trial](https://trader.ftmo.com/free-trial) | 14 days, repeatable | Only before buying there. At its checkout look at **Swing**: 5% or 3% maximum daily loss? 3% means Malaysia is one of the countries with the new rule (6% to 9% less profit) |
+| **FTMO** | [trader.ftmo.com/free-trial](https://trader.ftmo.com/free-trial) | 14 days, repeatable | Only before buying there. At its checkout look at two things: is **£10,000** still €89, and does **Swing** say 5% or 3% maximum daily loss? 3% means Malaysia is one of the countries with the new rule (6% to 9% less profit) |
 | **Finotive** | [log in](https://finotivefunding.com/login) (its FAQ lists free trials) | Not read | Only before buying there |
 | **Blueberry** | No trial for our account; [public account to see spreads](https://help.blueberryfunded.com/en/articles/17059938-do-you-offer-trial-accounts) | - | Only before buying there |
 | **BrightFunded** | No trial found; [one free $1K challenge](https://help.brightfunded.com/en/articles/15946298-brightfunded-free-1k-challenge-f1kc) with real payouts, bot not tested on it | - | Optional, one per person |

@@ -36,7 +36,7 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 
 Only you can buy, reset, log in and press the payout button. How FundingPips books a payout in MT5 is not confirmed yet: if the money has arrived and `BOT STATUS.txt` still says "before the first payout", double-click START once.
 
-## New on 29 December: all $10K accounts searched twice
+## New on 29 December: all $10K accounts searched three times
 Same firm, one account, same bot. Own cash and days to the first money are the same as before, or better. The full figures are in the [big table](#all-cfd-firms-at-10k-no-limit-on-tries) below.
 
 | $10K account | Profit a year on 28 Dec | **Now** | What changed |
@@ -46,7 +46,7 @@ Same firm, one account, same bot. Own cash and days to the first money are the s
 | **FundingPips (your plan)** | $4,989 / $5,471 | same | Nothing passed fully. Payout chance with $154: 71% / 88%. One choice for later, see below |
 | AIFO | $4,470 / $5,117 | **$4,781 / $5,808** | Free account growth counted |
 | **Finotive** | $3,852 / $4,500 | **$4,274 / $5,169** | From $1,870 ahead, the next account takes bigger positions (20x) |
-| **FTMO** | $2,137 / $2,485 | **$3,891 / $4,150** | From $882 ahead, the next account is type Standard instead of Swing. Free growth counted |
+| **FTMO** | $2,137 / $2,485 | **$5,361 / $5,611** | A £10,000 account costs the same €89 as $10,000. Trades close at +3% until the first payout. From $882 ahead, the next account is type Standard. Free growth counted |
 | Blueberry Prime | $3,644 / $3,491 | $3,685 / $3,605 | Free growth counted |
 | WSFunded | $2,610 / $2,674 | $2,742 / $2,833 | Free growth counted |
 | BrightFunded | $1,980 / $1,962 | $1,981 / $2,025 | Free growth counted |
@@ -55,9 +55,27 @@ Same firm, one account, same bot. Own cash and days to the first money are the s
 
 "Ahead" means: payouts received minus all fees paid at that firm. The stronger version is bought **only with money the firm already paid you**, so it can't cost you more of your own. [How to do it](2_BOT_SETUP.md#stronger-accounts-only-from-money-the-firm-already-paid-you-29-dec).
 
-- **Checked on prices nobody tuned on (Nasdaq 2013-15), all better there too:** CMC $1,903 to **$3,933** a year, Audacity $2,688 to **$3,378**, Finotive $2,500 to **$2,730**, FTMO $1,166 to **$1,770**. Your plan: 66% payout chance with $154 (59% trading every morning).
+- **Checked on prices nobody tuned on (Nasdaq 2013-15), all better there too:** CMC $1,903 to **$3,933** a year, Audacity $2,688 to **$3,378**, Finotive $2,500 to **$2,730**, FTMO $1,166 to **$1,770** (still with a dollar account). Your plan: 66% payout chance with $154 (59% trading every morning).
 - **Two mistakes of mine corrected:** CMC gives its paid extras back when you pass (I had counted them as lost), and FTMO can take 4 working days to open an account (I had used 2).
 - **The bot files trade exactly like the backtest** at all accounts (0 differences), also the new ones.
+
+### Faster first payout and less own cash: what is possible (29 Dec, third search)
+**FTMO improved in all three:** 37% more a year, first money about 8 days sooner, own cash the same or a little lower. The rest is a trade: the funded trade can close at **+3% until your first payout**. Then more accounts reach a payout, sooner, but the first payout is only about $225.
+
+| $10K account | Typical day of the first money | First payout | Own cash, average | Profit a year | First year |
+|---|---|---|---|---|---|
+| Blueberry Prime | 91 / 92 -> **84 / 84** | $411 / $393 -> $225 | -6% | 0% | -1% |
+| Finotive | 45 / 44 -> **39 / 39** | $361 / $333 -> $225 | +1% | 0% | -1% |
+| WSFunded | 94 / 93 -> **81 / 81** | $413 / $392 -> $225 | -7% | +1% | -1% |
+| Audacity | 78 / 71 -> **60 / 59** | $557 / $587 -> $210 | -5% | -1% | -4% |
+| AIFO | 70 / 64 -> **60 / 59** | $355 / $348 -> $225 | -2% | -1% | -4% |
+| BrightFunded | 98 / 94 -> **85 / 84** | $349 / $383 -> $225 | -3% | -1% | -5% |
+| Blueberry Flex | 191 / 169 -> **177 / 158** | $274 / $249 -> $240 | -4% | -1% | -4% |
+| **FundingPips (your plan)** | 86 / 72 -> **77 / 66** | $469 / $445 -> $225 | -5% | -3% | -7% |
+
+- None of these eight is switched on, because each makes something a little worse. At CMC the close would come at the smallest payout: first money about 14 days sooner and 1% more a year, but only $51 as the first payout and up to 5% more own cash in a bad case.
+- **Your plan stays as it is:** it has no minimum trading days to save, its accounts are only in dollars, and closing early costs 7% of the first year.
+- FXIFY needs 7 profitable days, so closing early doesn't work there.
 
 ### Your choice for later: next account at CMC
 Once your payouts are **$668 more than all fees** and an account ends, the next one could be CMC's Classic with both extras ($134) instead of the same firm. Same own cash and same first payout, because it's bought from payouts.
@@ -66,7 +84,7 @@ Once your payouts are **$668 more than all fees** and an account ends, the next 
 |---|---|---|---|
 | **FundingPips (your plan)** | $4,874 / $5,519 | **$5,483 / $6,294** | Your choice. Better on average in all four checks (+9% to +21%), but in one of them the typical first year was 4% lower ($3,355 to $3,216) |
 | WSFunded | $2,704 / $2,909 | **$5,072 / $5,804** | Passed |
-| FTMO, on top of the change above | $3,820 / $4,157 | **$4,626 / $5,523** | Passed |
+| FTMO, dollar account | $3,820 / $4,157 | $4,626 / $5,523 | Not needed any more: the pound account makes $5,361 / $5,611 by itself |
 | The seven others | | +15% to +250% | Not passed: in at least one check a weaker first year or more own cash (up to 5%, at Audacity up to 31%) |
 
 It needs two things first: that CMC accepts Malaysia, and one check of its bot on a CMC login. Nothing to decide now.
@@ -82,7 +100,7 @@ $154 for each, or $158 where that buys a second try.
 | CMC | 1 | 31% / 36% | 17 / 18 | $260 / $161 | $1,603 / $1,815 |
 | WSFunded | 2 | 45% / 55% | 57 / 64 | $428 / $393 | $1,230 / $1,627 |
 | Finotive | 1 | 31% / 35% | 24 / 29 | $348 / $312 | $1,130 / $1,478 |
-| FTMO | 1 | 33% / 43% | 68 / 78 | $247 / $258 | $914 / $1,386 |
+| FTMO (£10,000) | 1 | 34% / 43% | 65 / 77 | $291 / $291 | $1,295 / $1,917 |
 | FXIFY Pay Later | $5 each, $79 at the pass | 60% / 79% | 107 / 106 | $455 / $450 | $846 / $1,299 |
 | Blueberry Prime | 1 | 20% / 24% | 56 / 58 | $415 / $447 | $634 / $816 |
 | BrightFunded | 1 | 20% / 21% | 44 / 46 | $391 / $385 | $389 / $482 |
@@ -97,8 +115,8 @@ $154 for each, or $158 where that buys a second try.
 | Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Audacity Ability Challenge 2-Step $10K | Ready | $79 | **$5,167 / $6,088** | 78 / 74 | 205 / 169 | $549 / $644 | $237 / $237 | $1,106 / $869 | $4,128 / $4,865 | 8.6 / 2.6 | $982 / $879 | 526 / 693 |
+| FTMO 2-Step Swing in pounds (£10,000), later Standard $10K | Ready | $98 (€89) | **$5,361 / $5,611** | 106 / 115 | 276 / 247 | $291 / $291 | $196 / $196 | $784 / $490 | $2,281 / $2,982 | 12.5 / 7.9 | $974 / $855 | 550 / 656 |
 | FundingPips 1-Step Flex $10K | Ready | $77 | **$4,989 / $5,471** | 86 / 70 | 217 / 168 | $446 / $466 | $145 / $77 | $374 / $226 | $3,417 / $4,114 | 3.9 / 1.1 | $798 / $639 | 625 / 856 |
-| FTMO 2-Step Swing, later Standard $10K | Ready | $98 | **$3,891 / $4,150** | 115 / 119 | 297 / 260 | $250 / $242 | $196 / $196 | $804 / $490 | $1,527 / $2,179 | 15.1 / 8.5 | $939 / $828 | 414 / 501 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$3,685 / $3,605** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,908 / $2,649 | 9.4 / 5.8 | $910 / $636 | 405 / 567 |
 | BrightFunded Bright $10K | Ready | $96 | **$1,981 / $2,025** | 94 / 93 | 245 / 234 | $343 / $350 | $384 / $384 | $1,748 / $1,384 | $1,421 / $1,505 | 23.2 / 19.2 | $1,005 / $798 | 197 / 254 |
 | FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,615 / $1,827** | 130 / 121 | 312 / 246 | $516 / $421 | $94 / $89 | $380 / $262 | $1,075 / $1,304 | 18.5 / 10.9 | $318 / $281 | 508 / 650 |
@@ -111,7 +129,7 @@ $154 for each, or $158 where that buys a second try.
 
 - After card and payout fees, 3% to 5.5% of the profit goes away. FundingPips keeps $4,809 / $5,289, Audacity $4,995 / $5,893, CMC $5,990 / $6,474 ([list](3_ALL_FIRMS_ONE_ACCOUNT.md#after-card-and-payout-fees-29-dec)).
 - FundingPips here is your 1.4% plan. The older 1.7% version made $5,294 / $5,783 with more own cash ($203 / $145 typical, $663 / $438 in a bad case).
-- **FTMO:** since 17 December some countries have a 3% daily limit. Not known if Malaysia is one. Then it is $3,534 / $3,914.
+- **FTMO** is counted at 1.277 dollars a pound (28 Dec). If the pound falls 10%, it still makes about 20% more than the dollar account. Since 17 December some countries have a 3% daily limit; not known if Malaysia is one. Then it is $4,867 / $5,257.
 - **BrightFunded** also pays 15% of your challenge profit after 10% on the funded account, if you ask for it. Not counted: about 9% more.
 - **AIFO** still needs its commission checked. Up to $5 a lot is fine.
 - **Free growth:** if a firm raises your account, the bot must be told the new size ([how](2_BOT_SETUP.md#if-the-firm-raises-your-account-29-dec)).

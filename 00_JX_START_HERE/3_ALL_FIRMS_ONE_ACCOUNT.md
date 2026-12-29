@@ -7,8 +7,8 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 | Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Audacity Ability Challenge 2-Step $10K | Ready | $79 | **$5,167 / $6,088** | 78 / 74 | 205 / 169 | $549 / $644 | $237 / $237 | $1,106 / $869 | $4,128 / $4,865 | 8.6 / 2.6 | $982 / $879 | 526 / 693 |
+| FTMO 2-Step Swing in pounds (£10,000), later Standard $10K | Ready | $98 (€89) | **$5,361 / $5,611** | 106 / 115 | 276 / 247 | $291 / $291 | $196 / $196 | $784 / $490 | $2,281 / $2,982 | 12.5 / 7.9 | $974 / $855 | 550 / 656 |
 | FundingPips 1-Step Flex $10K | Ready | $77 | **$4,989 / $5,471** | 86 / 70 | 217 / 168 | $446 / $466 | $145 / $77 | $374 / $226 | $3,417 / $4,114 | 3.9 / 1.1 | $798 / $639 | 625 / 856 |
-| FTMO 2-Step Swing, later Standard $10K | Ready | $98 | **$3,891 / $4,150** | 115 / 119 | 297 / 260 | $250 / $242 | $196 / $196 | $804 / $490 | $1,527 / $2,179 | 15.1 / 8.5 | $939 / $828 | 414 / 501 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$3,685 / $3,605** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,908 / $2,649 | 9.4 / 5.8 | $910 / $636 | 405 / 567 |
 | BrightFunded Bright $10K | Ready | $96 | **$1,981 / $2,025** | 94 / 93 | 245 / 234 | $343 / $350 | $384 / $384 | $1,748 / $1,384 | $1,421 / $1,505 | 23.2 / 19.2 | $1,005 / $798 | 197 / 254 |
 | FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,615 / $1,827** | 130 / 121 | 312 / 246 | $516 / $421 | $94 / $89 | $380 / $262 | $1,075 / $1,304 | 18.5 / 10.9 | $318 / $281 | 508 / 650 |
@@ -39,9 +39,9 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 <!-- end table 100K -->
 
 - **FundingPips $100K uses two funded files.** The $10K does better for its price, because FundingPips gives small positions more leverage.
-- **$10K, new on 29 Dec:** FundingPips is your 1.4% plan. Audacity is its 2-Step programme. CMC buys Direct first, the cheaper Classic after the first payout, and Classic with both extras ($134) from $1,203 ahead. FTMO (from $882 ahead), Finotive ($1,870) and Blueberry Flex ($1,904) buy a stronger version next, only from payouts ([how](2_BOT_SETUP.md#stronger-accounts-only-from-money-the-firm-already-paid-you-29-dec)). AIFO, Blueberry, FTMO, BrightFunded and WSFunded include the free growth of good accounts (+2% to +12% a year). See [what changed](1_DASHBOARD.md).
+- **$10K, new on 29 Dec:** FundingPips is your 1.4% plan. Audacity is its 2-Step programme. CMC buys Direct first, the cheaper Classic after the first payout, and Classic with both extras ($134) from $1,203 ahead. FTMO is a £10,000 account for the same €89, closed at +3% until the first payout. FTMO (from $882 ahead), Finotive ($1,870) and Blueberry Flex ($1,904) buy a stronger version next, only from payouts ([how](2_BOT_SETUP.md#stronger-accounts-only-from-money-the-firm-already-paid-you-29-dec)). AIFO, Blueberry, FTMO, BrightFunded and WSFunded include the free growth of good accounts (+2% to +12% a year). See [what changed](1_DASHBOARD.md).
 - Audacity and CMC include their real commission. **AIFO** assumes none; at $5 a lot its $10K makes $3,351 / $4,234. AIFO also includes its two paid upgrades, bought once $632 ahead.
-- **Finotive** $10K if 1 payout in 4 is cut to 10%: $2,792 / $3,533. **FTMO** $10K if Malaysia is one of the countries with the new 3% daily limit: $3,534 / $3,914. **BrightFunded** $10K with the 15% reward you must ask for: $2,179 / $2,218. **Venus** has no proof that it pays.
+- **Finotive** $10K if 1 payout in 4 is cut to 10%: $2,792 / $3,533. **FTMO** $10K if Malaysia is one of the countries with the new 3% daily limit: $4,867 / $5,257. **BrightFunded** $10K with the 15% reward you must ask for: $2,179 / $2,218. **Venus** has no proof that it pays.
 - Payouts under $500 have $15 taken off (assumed transfer cost), larger ones nothing. Real costs are in the transfer table at the bottom of this page. At $10K the smallest payout is $100 ($50 at FXIFY, FTMO and CMC).
 - **26 Dec correction:** a trade's own cost now counts toward the loss limits, and the 1% limits at FXIFY and Blueberry Flex are in, at $10K and $100K. The older $10K variants mentioned in these notes were measured before that.
 - Some firms give no opening or processing time (Finotive, Blueberry, BrightFunded, FXIFY and Audacity in part). There I assumed 2 to 3 working days. FTMO says 1 to 4 business days; since 29 Dec the slow case uses 4, at $10K and $100K.
@@ -57,7 +57,7 @@ Same $10K accounts, with 2.5% card fee on every purchase and $10 plus 2% off eve
 | FundingPips 1-Step Flex (your plan) | $4,989 / $5,471 | **$4,809 / $5,289** | 3.6% / 3.3% | $148 / $79 |
 | Finotive 1-Phase, later at 20x | $4,274 / $5,169 | **$4,041 / $4,929** | 5.5% / 4.6% | $338 / $225 |
 | Blueberry Prime | $3,685 / $3,605 | **$3,542 / $3,476** | 3.9% / 3.6% | $344 / $344 |
-| FTMO Swing, later Standard | $3,891 / $4,150 | **$3,749 / $4,013** | 3.7% / 3.3% | $201 / $201 |
+| FTMO Swing (£10,000), later Standard | $5,361 / $5,611 | **$5,174 / $5,424** | 3.5% / 3.3% | $201 / $201 |
 | WSFunded Ultra | $2,742 / $2,833 | **$2,654 / $2,753** | 3.2% / 2.8% | $243 / $243 |
 | BrightFunded Bright | $1,981 / $2,025 | **$1,888 / $1,944** | 4.7% / 4.0% | $394 / $394 |
 | FXIFY Pay Later | $1,615 / $1,827 | **$1,555 / $1,763** | 3.7% / 3.5% | $96 / $91 |

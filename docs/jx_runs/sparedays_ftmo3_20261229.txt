@@ -1,0 +1,4 @@
+FTMO, 3% daily limit | 16-23 | slow | now | 4,867/yr | first money day 113 (10/25/75/90%: 51/72/189/289) | first payout 291 | own cash 196 / 801 | year 1 2,000 / 2,913 | red 15.4% | fees/yr 1,002
+FTMO, 3% daily limit | 24-26 | slow | now | 5,257/yr | first money day 120 (10/25/75/90%: 53/78/179/263) | first payout 291 | own cash 196 / 588 | year 1 2,700 / 3,246 | red 9.4% | fees/yr 886
+FTMO, 3% daily limit | 16-23 | quick | now | 5,336/yr | first money day 107 (10/25/75/90%: 45/66/186/289) | first payout 291 | own cash 196 / 885 | year 1 2,225 / 3,223 | red 15.8% | fees/yr 1,139
+FTMO, 3% daily limit | 24-26 | quick | now | 5,735/yr | first money day 109 (10/25/75/90%: 46/71/177/274) | first payout 291 | own cash 196 / 588 | year 1 2,963 / 3,515 | red 9.4% | fees/yr 999

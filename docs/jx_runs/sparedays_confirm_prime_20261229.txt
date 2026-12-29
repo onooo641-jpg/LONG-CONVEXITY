@@ -1,0 +1,17 @@
+  66 16-23 slow      now  3,689 a year | first year  2,750 | first money day  92, 1 in 10 196 (average 110.2) | own cash  336 /  1232 (average  482) | first payout  399
+                     new  3,679 a year | first year  2,691 | first money day  81, 1 in 10 170 (average  98.2) | own cash  336 /  1120 (average  459) | first payout  225 | -0.3%, -12.0 days ['year 1']
+  66 24-26 slow      now  3,652 a year | first year  2,753 | first money day  91, 1 in 10 191 (average 109.3) | own cash  336 /   896 (average  388) | first payout  396
+                     new  3,653 a year | first year  2,718 | first money day  84, 1 in 10 164 (average  96.6) | own cash  336 /   895 (average  356) | first payout  225 | +0.0%, -12.8 days not worse
+  66 16-23 quick     now  3,820 a year | first year  2,961 | first money day  70, 1 in 10 171 (average  90.0) | own cash  336 /  1241 (average  482) | first payout  408
+                     new  3,818 a year | first year  2,944 | first money day  63, 1 in 10 150 (average  78.5) | own cash  336 /  1198 (average  459) | first payout  225 | -0.0%, -11.4 days ['red']
+  66 24-26 quick     now  3,738 a year | first year  3,083 | first money day  72, 1 in 10 165 (average  89.2) | own cash  336 /   926 (average  399) | first payout  392
+                     new  3,745 a year | first year  3,051 | first money day  64, 1 in 10 147 (average  77.7) | own cash  336 /   896 (average  362) | first payout  225 | +0.2%, -11.6 days not worse
+  full 16-23 slow    now  4,190 a year | first year  3,213 | first money day  86, 1 in 10 183 (average 104.4) | own cash  336 /  1120 (average  447) | first payout  438
+                     new  4,174 a year | first year  3,149 | first money day  78, 1 in 10 162 (average  93.7) | own cash  336 /  1051 (average  427) | first payout  225 | -0.4%, -10.8 days not worse
+  full 24-26 slow    now  4,542 a year | first year  3,581 | first money day  84, 1 in 10 169 (average  99.8) | own cash  336 /   857 (average  347) | first payout  444
+                     new  4,543 a year | first year  3,534 | first money day  77, 1 in 10 144 (average  88.4) | own cash  224 /   783 (average  316) | first payout  225 | +0.0%, -11.4 days not worse
+  bad 16-23 slow     now  3,582 a year | first year  2,642 | first money day  92, 1 in 10 197 (average 110.7) | own cash  396 /  1263 (average  504) | first payout  400
+                     new  3,572 a year | first year  2,610 | first money day  81, 1 in 10 171 (average  98.8) | own cash  336 /  1231 (average  483) | first payout  225 | -0.3%, -11.9 days not worse
+  bad 24-26 slow     now  3,588 a year | first year  2,663 | first money day  92, 1 in 10 192 (average 110.6) | own cash  336 /  1008 (average  401) | first payout  393
+                     new  3,595 a year | first year  2,702 | first money day  84, 1 in 10 168 (average  97.7) | own cash  336 /   896 (average  368) | first payout  225 | +0.2%, -12.9 days not worse
+RESULT|Blueberry Prime 10K, 1.0 dollars each, lock 3.000%|FAIL|-11.9 days|-0.0%|66 16-23 slow ['year 1']; 66 16-23 quick ['red']; average profit

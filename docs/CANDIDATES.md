@@ -692,3 +692,6 @@ Not a separate idea, so not numbered.
 | FREECUP | The bot's trade by hand in Audacity's free monthly competition | `docs/PREREG_FREECUP_20261229.md` | KILLED stage 1 | freecup_20261229.txt |
 | NEWINFO | Options market, last night's levels, gaps, calendar: 24 rules for good and bad mornings | `docs/PREREG_NEWINFO_20261229.md` | FAIL, all 24; dealers' gamma registered, not run (needs squeezemetrics.com, low chance) | newinfo_20261229.txt |
 | OTHERIX | S&P, Dow or Russell when the Nasdaq morning is messy | `docs/PREREG_OTHERIX_20261229.md` | KILLED stage 1 | otherix_20261229.txt |
+| SPAREDAYS A | Minimum trading days filled by hand at weekends and on skipped mornings (FTMO, WSFunded, AIFO, CMC, Audacity) | `docs/PREREG_SPAREDAYS_20261229.md` | FAIL all five: 0 to 3.5 days, not in every check | sparedays_a_20261229.txt |
+| SPAREDAYS B+C, FTMO | GBP 10,000 account for the same EUR 89, funded trade closed at +3% until the first payout | `docs/PREREG_SPAREDAYS_20261229.md` | **PASS, adopted** | sparedays_confirm_ftmo_20261229.txt |
+| SPAREDAYS C, others | Same close at nine other $10K accounts | `docs/PREREG_SPAREDAYS_20261229.md` | FAIL / choice: 7 to 19 days sooner on average, small cost; CMC and Blueberry Prime failed their confirmation | sparedays_c_20261229.txt |

@@ -23,6 +23,12 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 - New bot files for FTMO Standard and Finotive 20x trade exactly like the backtest. The CMC bot knows the extras: 1,954 trades on 2,848 weekdays, one difference (the market halt of 16 March 2020).
 - FTMO $100K corrected for its real opening time (up to 4 working days): $14,189 / $16,909 a year (was $14,297 / $17,137).
 
+**Third search the same day (you asked about payout time and own cash):**
+- **FTMO: $3,891 / $4,150 -> $5,361 / $5,611 a year, first money about 8 days sooner.** Its £10,000 account costs the same €89 as $10,000, and the bot now closes at +3% until the first payout. Repeated on new histories, and with a pound 10% weaker: still about 20% more.
+- **Eight other accounts could get the first money 5 to 18 days sooner** with the same early close, but each has a small cost, so nothing is switched on. The table is on the [dashboard](1_DASHBOARD.md).
+- **Your plan: no change.** Everything that makes it faster also makes the first year weaker.
+- Filling missing trading days at weekends helps too little to count.
+
 **Is FundingPips still the best for $154? Yes.** All 11 accounts with the same money: FundingPips has a 71% / 88% chance of a payout and $2,829 / $3,907 after a year on average. Next is AIFO with 56% / 65% and $2,602 / $3,673, if it charges no commission. All 11 are on the [dashboard](1_DASHBOARD.md).
 
 **Four mistakes in the bot files found and fixed:** at WSFunded and Audacity the funded bot could have waited forever for a payout, at Finotive the same setting cost up to 5%, and BrightFunded had no $10K files. All ten accounts now trade exactly like the backtest (0 differences in 1,000 histories). FundingPips' files were right.

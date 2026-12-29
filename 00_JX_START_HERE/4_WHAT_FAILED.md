@@ -3,6 +3,11 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Third search of 29 December (faster first payout, less own cash, all $10K accounts):**
+- **Filling missing trading days at weekends** (a tiny crypto trade counts as a trading day at FTMO, probably also at WSFunded, AIFO, Audacity and CMC): on average 0 to 3.5 days sooner and 1% to 4% more profit, but not better in every check. Nothing against doing it if you're at the PC; it isn't counted.
+- **Closing the funded trade early until the first payout:** passed at FTMO only. Elsewhere sooner, but with a smaller first payout and mostly a weaker first year ([table](1_DASHBOARD.md)). CMC and Blueberry Prime missed by very little.
+- **Accounts in another currency:** only FTMO charges the same for £10,000. Finotive asks £110 for it, the others sell dollar accounts.
+
 **Second search of 29 December (your plan and the ten other $10K accounts):**
 - **Next account at CMC instead of the same firm,** once payouts are $668 ahead. Your plan would make 9% to 21% more a year with the same own cash, but in one of four checks the typical first year was 4% lower. So it's your choice, not a pass. At $401 ahead it also had more losing first years. It passed at WSFunded and FTMO only; the seven others needed a little more own cash or had a weaker first year.
 - **Knowing more before the trade:** options prices, last night's high and low, gaps, the calendar and other information the bot never used, 24 rules. None held up.

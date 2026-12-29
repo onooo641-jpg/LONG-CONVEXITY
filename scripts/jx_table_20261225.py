@@ -11,7 +11,7 @@ INFO = {"FundingPips Flex": ("FundingPips 1-Step Flex", "Ready", "$666", "$77"),
         "FTMO Swing": ("FTMO 2-Step Swing", "Ready", "$594", "$98"), "CMC Direct": ("CMC Direct", "Passed (bot built, check it on a CMC login first)", "$549", "$149"), "AIFO 2-Step": ("AIFO 2-Step", "Waiting: commission", "$449", "$79"),
         "Audacity Ability One": ("Audacity Ability One", "Ready", "$549", ""), "Audacity 2-Step": ("Audacity Ability Challenge 2-Step", "Ready", "", "$79")}
 SMALL = {"CMC Direct": ("CMC Direct, after the first payout Classic", "$149, later $99, then $134"),                                    # another plan at $10K than at $100K (SAMEFIRM and EXTRAS, 29 Dec)
-         "FTMO Swing": ("FTMO 2-Step Swing, later Standard", "$98"), "Blueberry Flex": ("Blueberry Flex 1-Step, later Prime", "$155, later $112"), "Finotive 1-Phase": ("Finotive 1-Phase, later at 20x", "$110")}
+         "FTMO Swing": ("FTMO 2-Step Swing in pounds (£10,000), later Standard", "$98 (€89)"), "Blueberry Flex": ("Blueberry Flex 1-Step, later Prime", "$155, later $112"), "Finotive 1-Phase": ("Finotive 1-Phase, later at 20x", "$110")}
 FUT = [("Lucid Flex 50K", "$80 with code ($115 list)", "5,938", "1,513", "74 / 244", "1,615", "1,762 / 3,053", "2,522"), ("Elevate X Standard 50K", "$29 a month + $53 at the pass", "4,017", "1,032", "131 / 381", "1,746", "3,126 / 5,196", "3,182"),
        ("TTP Prime 50K", "$99", "3,886", "-165", "97 / 306", "1,164", "2,091 / 3,531", "2,099"), ("Topstep 50K (only if you joined Topstep before 15 Dec)", "$49 a month + $149 at the pass", "3,549", "-113", "111 / 341", "1,660", "3,058 / 4,775", "3,320")]
 PAT = re.compile(r"([\d,-]+)/yr \| first money day\s+(\d+) \(10/25/75/90%: (\d+)/\d+/\d+/(\d+)\).*first payout\s+(\d+) \| own cash\s+(\d+) /\s+(\d+) \| year 1\s+([\d,-]+) /.*red\s+([\d.]+)% \| fees/yr\s+([\d,]+)")
@@ -44,7 +44,7 @@ def rows():
         if x[2:4] == ["slow", "now"]:
             assert (x[0], x[1]) in o, x[:2]
             o[(x[0], x[1])] = PAT.search(x[4]).groups()
-    for f in ("wsfunded100k_nopause_20261229.txt", "firms10k_20261229.txt", "extras_table_20261229.txt", "ftmo100k_open_20261229.txt"):    # 29 Dec: no pause at WSFunded; every $10K account as in its settings files, free growth, Audacity 2-Step, CMC Direct then Classic, plan C; EXTRAS: stronger later accounts at FTMO, CMC, Finotive, Blueberry Flex, and FTMO's real opening time
+    for f in ("wsfunded100k_nopause_20261229.txt", "firms10k_20261229.txt", "extras_table_20261229.txt", "sparedays_table_20261229.txt", "ftmo100k_open_20261229.txt"):    # 29 Dec: no pause at WSFunded; every $10K account as in its settings files, free growth, Audacity 2-Step, CMC Direct then Classic, plan C; EXTRAS: stronger later accounts at FTMO, CMC, Finotive, Blueberry Flex, and FTMO's real opening time
         for l in (RUN / f).read_text().splitlines():
             x = [y.strip() for y in l.split("|", 4)]
             if x[2:4] == ["slow", "now"]:

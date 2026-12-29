@@ -92,7 +92,7 @@ Only if you buy there. **Download the files again from [`presets/`](presets/), s
 | **Blueberry Prime** | `blueberry_prime10k_challenge` (2.4%) | `blueberry_prime10k_challenge_phase2` (2.4%) | `blueberry_prime10k_funded` (0.94%, every morning) | `blueberry_prime10k_funded_after_first_payout` (2.34%) |
 | **Blueberry Flex** | `blueberry_flex10k_challenge` (0.75%) | - | `blueberry_flex10k_funded` (0.75%, every morning) | same file |
 | **WSFunded Ultra** | `wsfunded10k_challenge` (2.4%) | `wsfunded10k_challenge_phase2` (2.4%) | `wsfunded10k_funded` (1.875%) | same file |
-| **FTMO 2-Step Swing** | `ftmo10k_challenge` (up to 2.4%) | `ftmo10k_challenge_phase2` | `ftmo10k_funded` (0.84%) | `ftmo10k_funded_after_first_payout` (0.9%); `ftmo10k_funded_once_392_ahead` (1.125%) while payouts are $392 or more above all fees |
+| **FTMO 2-Step Swing** (buy **£10,000**, not $10,000) | `ftmo10k_challenge` (up to 2.4%) | `ftmo10k_challenge_phase2` | `ftmo10k_funded_until_first_payout` (0.84%, closes at +3%, then waits) | `ftmo10k_funded_after_first_payout` (0.9%); `ftmo10k_funded_once_392_ahead` (1.125%) while payouts are $392 or more above all fees |
 | **BrightFunded Bright** (its own $10K files, new) | `brightfunded10k_challenge` (1.95%) | `brightfunded10k_challenge_phase2` (1.95%) | `brightfunded10k_funded` (1.41%) | `brightfunded10k_funded_after_first_payout` (1.875%) |
 | **FXIFY Pay Later** | `fxify10k_challenge` (1.5%) | - | `fxify10k_funded` (0.5%) | `fxify10k_funded_after_first_payout` (0.75%) |
 | **CMC** | its own bot, [see below](#cmc-its-own-bot-27-dec) | | | |
@@ -104,7 +104,7 @@ Four firms sell or allow a stronger version. Buying it first costs more own cash
 
 | Firm | When your payouts are ahead of its fees by | Next account | Files |
 |---|---|---|---|
-| **FTMO** | $882 | Same $98 challenge, but type **Standard** instead of Swing | `ftmo_standard10k_challenge`, `ftmo_standard10k_challenge_phase2`, `ftmo_standard10k_funded` |
+| **FTMO** | $882 | Same €89 challenge, again **£10,000**, but type **Standard** instead of Swing | `ftmo_standard10k_challenge`, `ftmo_standard10k_challenge_phase2`, `ftmo_standard10k_funded` |
 | **CMC** | $1,203 | Classic $10K with both extras ticked: **Reward Split Boost** and **No Minimum Trading Days** ($134, comes back when you pass) | Its bot asks about it in START |
 | **Finotive** | $1,870 | The same account, bigger size limit | `finotive20x10k_challenge`, `finotive20x10k_funded` |
 | **Blueberry Flex** | $1,904 | **Prime** $112 instead of Flex | The Blueberry Prime files |
@@ -118,7 +118,7 @@ Four firms sell or allow a stronger version. Buying it first costs more own cash
 - **Payouts:** ask on the first allowed day, also when the bot didn't trade that morning. Audacity from $110 of profit (then your $79 comes back with it), Finotive from $200, the others from the firm's smallest amount.
 - **Audacity:** buy the **2-Step**, not Ability One. Put the bot on **TECH100**. An ID check is required. Above $1,000 of profit in 30 days you keep 85% instead of 75%.
 - **AIFO:** check the commission first ([question 1](5_QUESTIONS_TO_CHECK.md)). One account only. When an account ends and your AIFO payouts are at least **$632 more than all AIFO fees**, tick **90% split** and **Fast Payout** for the next one (about $103 instead of $79). It allows a VPS with a fixed IP.
-- **FTMO:** choose type **Swing** (Standard only later, see the table above). **BrightFunded:** choose **MT5**; it wants 3 profitable days per phase, the bot waits for them. **Blueberry Flex:** needs the news file (bottom of this page).
+- **FTMO:** choose type **Swing** (Standard only later, see the table above) and account currency **GBP, £10,000**: same €89, about 28% more money in the account. Before paying, check that the price still says €89. Leave `InpAccountSize` at 10000: the bot counts in the account's own currency. If the first funded morning has no trade, place one tiny trade by hand, it starts the 14 days. Ask for the first payout on day 14 if you are at least £50 up, before that evening's trade. **BrightFunded:** choose **MT5**; it wants 3 profitable days per phase, the bot waits for them. **Blueberry Flex:** needs the news file (bottom of this page).
 - FTMO and FXIFY ban "overleveraging" and Audacity "lot size abuse", all without a number. At any warning, stop the bot and tell me.
 
 ### If the firm raises your account (29 Dec)
