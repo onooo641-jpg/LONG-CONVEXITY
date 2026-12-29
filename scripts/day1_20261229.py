@@ -14,7 +14,7 @@ K10, M, R, N, X = Q.K10, Q.M, Q.R, Q.N, Q.X
 A = ("FTMO Swing 10K", K10.AUD, "BrightFunded 10K", "Blueberry Prime 10K", "Blueberry Flex 10K", "WSFunded Ultra 10K", "AIFO 2-Step 10K")
 s = Q.s
 CYC = "due = None if cyc else (done + F.every) * DAY + t0 % DAY"
-assert s.count(CYC) == 6, s.count(CYC)
+assert s.count(CYC) == 5, s.count(CYC)
 s = s.replace(CYC, "due = None if cyc and not F.hand else (done + F.every) * DAY + t0 % DAY")
 s = M.sub(s, "        bal = F.buffer * K + kept\n", "        bal = F.buffer * K + kept - (1. if F.hand else 0.)\n")
 s = M.sub(s, "def run_n(", "def run_d(")
@@ -28,6 +28,8 @@ class Firm(Q.Firm):
 
 def firm(F, **k):
     f = {x.name: getattr(F, x.name) for x in fields(F)}
+    if f["up"]:                                                             # AIFO's paid upgrades: the later accounts too
+        f["up"] = (f["up"][0], firm(f["up"][1], **k))
     return Firm(**{**f, **k})
 
 
@@ -40,7 +42,7 @@ def setup():
 
 def run(n, p, z=False, e="66", w="now"):
     F, a, kw, plan = V[n]
-    F = F if w == "now" else replace(F, day1=True, hand=w == "B")
+    F = F if w == "now" else firm(F, day1=True, hand=w == "B")
     return R.run_d(p, F, replace(a, end=1) if z else a, e, G=plan, cushion=-1e9, **kw)
 
 
