@@ -78,3 +78,22 @@ Known at each decision: whether a payout has been received; the programme is cho
 ## Amendment 4 (29 Dec, before any stage 3)
 1. Audacity's commission ($10 a lot = 1 point) was missing in stages 1 and 2 on both sides; added, stage 2 repeated (+40%, first money day 141 -> 77, own cash 474 -> 237, nothing worse).
 2. The choice there risks 3.6% on a trade once 8 fees ahead. **No trade may risk more than 2.4%, steps included,** the biggest size in any file so far (discretionary bans on "excessive risk" at Audacity and "overleveraging" at FTMO). Stage 2 of Audacity is repeated with that limit; for the follow-up arms the limit applies to the choice as well. This only takes settings away.
+
+## Stage 2 (all seven, 2016-23, 800 histories; `samefirm_stage2_20261229.txt`, Audacity with its commission `samefirm_stage2_audacity_20261229.txt`)
+Choice with nothing worse: Audacity 2-Step. None: FTMO Standard (+153%, more own cash), CMC Classic (+99%, 8 days later), WSFunded 8+5 (+22%, more own cash), FXIFY 1-Phase Static (+27%, more own cash), FTMO 1-Step (+30%, more cash, later), Finotive 2-Step (-4%).
+Follow-up arms (`samefirm_todayfirst_20261229.txt`): choice with nothing worse at H1 FTMO, H2 CMC, H5 Finotive; none at H3 WSFunded and H4 FXIFY.
+
+## Stage 3 (fresh histories, 1,200 a cell; `samefirm_stage3_20261229.txt`)
+| | Profit a year (lowest cell) | Own cash | First money | Verdict |
+|---|---|---|---|---|
+| **Audacity 2-Step** (2.4% challenge every morning, funded 1.8% clean until the first payout, then 2.4%) | **+40% (+32%)** | **-33%** | **56 days sooner** | **PASS**; full edge +22% at least, bad edge +41% at least, nothing worse in any of 12 cells |
+| **H2 CMC** (Direct as today until the first payout; then funded 2.4% clean, and later accounts are Classic at 2.4%) | **+96% (+91%)** | same or lower | same | **PASS**; full edge +83% at least, bad edge +88% at least, nothing worse in any of 12 cells |
+| H1 FTMO (Standard type, 20x after the first payout) | +26% (+10%) | average cash 1-6% more | 2024-26: 2 to 4 days later | FAIL |
+| H5 Finotive (20x after the first payout) | +11% (+9%) | bad case up to 8% more | same | FAIL |
+Closed. No second grid.
+
+## Table (written before it is run)
+`scripts/firms10k_20261229.py table`: all eleven $10K accounts on the histories of the present table (seeds 311-314, FundingPips 871-876), with everything decided today: pause and later-account risk as in the settings files (amendments 1, 2), FundingPips' three simulator fixes and plan C (clean mornings until the first payout ever) with an open budget, free growth where FREEGROW counts it, Audacity 2-Step and CMC Direct-then-Classic.
+`budget`: chance, day and size of the first payout when only $79, $149, $154, $158 or $298 is available at the two new plans against plan C; information, no search.
+`audit`: planned loss, open loss and position size per trade at the two new plans.
+`extras`: Finotive's day-30 refund, BrightFunded's reward, FTMO Swing with 6% / 3% (counted separately).

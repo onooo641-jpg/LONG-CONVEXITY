@@ -1,0 +1,76 @@
+## H1 FTMO (now: FTMO Swing 10K; afterwards FTMO Standard)
+66   16-23 slow  now  2,122 a year | first year  1,872 | first money day 107 | own cash  196 /   784 | first payout  248 | fees   463
+66   16-23 slow  new  2,944 a year | first year  2,344 | first money day 107 | own cash  196 /   784 | first payout  246 | fees   643 | profit +38.7%, first year +25.2% | ['mean cash']
+66   16-23 quick now  2,195 a year | first year  1,910 | first money day 106 | own cash  196 /   818 | first payout  233 | fees   487
+66   16-23 quick new  3,098 a year | first year  2,477 | first money day 105 | own cash  196 /   882 | first payout  246 | fees   671 | profit +41.1%, first year +29.7% | ['bad-case cash', 'mean cash']
+66   24-26 slow  now  2,520 a year | first year  2,127 | first money day 119 | own cash  196 /   495 | first payout  244 | fees   320
+66   24-26 slow  new  2,772 a year | first year  2,127 | first money day 123 | own cash  196 /   588 | first payout  240 | fees   492 | profit +10.0%, first year -0.0% | ['days', 'slow case', 'bad-case cash', 'mean cash', 'year 1', 'red']
+66   24-26 quick now  2,590 a year | first year  2,158 | first money day 114 | own cash  196 /   588 | first payout  240 | fees   335
+66   24-26 quick new  2,939 a year | first year  2,249 | first money day 116 | own cash  196 /   588 | first payout  235 | fees   514 | profit +13.5%, first year +4.2% | ['days', 'mean cash', 'year 1', 'red']
+STAGE3|H1 FTMO|FAIL|profit +25.8% (lowest +10.0%), first year +14.8%|worse in: ['bad-case cash', 'days', 'mean cash', 'red', 'slow case', 'year 1']|c1=0.014 m1=0.5 f1=0.01 g=(8, 1.5)
+## H2 CMC (now: CMC Direct 10K; afterwards CMC Classic)
+66   16-23 slow  now  2,922 a year | first year  2,772 | first money day  37 | own cash  447 /  1705 | first payout  247 | fees 2,643
+66   16-23 slow  new  5,583 a year | first year  5,167 | first money day  37 | own cash  447 /  1490 | first payout  247 | fees 1,945 | profit +91.0%, first year +86.4% | nothing worse
+66   16-23 quick now  2,942 a year | first year  2,823 | first money day  35 | own cash  447 /  1705 | first payout  247 | fees 2,643
+66   16-23 quick new  5,742 a year | first year  5,341 | first money day  35 | own cash  440 /  1490 | first payout  247 | fees 2,037 | profit +95.2%, first year +89.2% | nothing worse
+66   24-26 slow  now  3,151 a year | first year  2,902 | first money day  42 | own cash  423 /  1192 | first payout  196 | fees 2,112
+66   24-26 slow  new  6,049 a year | first year  5,330 | first money day  42 | own cash  393 /  1192 | first payout  196 | fees 1,764 | profit +91.9%, first year +83.6% | nothing worse
+66   24-26 quick now  3,168 a year | first year  2,959 | first money day  38 | own cash  423 /  1192 | first payout  196 | fees 2,112
+66   24-26 quick new  6,564 a year | first year  5,863 | first money day  38 | own cash  415 /  1192 | first payout  196 | fees 1,785 | profit +107.2%, first year +98.2% | nothing worse
+STAGE3|H2 CMC|PASS|profit +96.3% (lowest +91.0%), first year +89.3%|worse in: nothing|c1=0.024 m1=1 f1=0.024 g=()
+## H2 CMC (now: CMC Direct 10K; afterwards CMC Classic)
+full 16-23 slow  now  3,301 a year | first year  3,155 | first money day  37 | own cash  447 /  1621 | first payout  262 | fees 2,639
+full 16-23 slow  new  6,028 a year | first year  5,599 | first money day  37 | own cash  386 /  1374 | first payout  262 | fees 1,928 | profit +82.6%, first year +77.5% | nothing worse
+full 16-23 quick now  3,322 a year | first year  3,210 | first money day  35 | own cash  447 /  1621 | first payout  262 | fees 2,639
+full 16-23 quick new  6,206 a year | first year  5,815 | first money day  35 | own cash  410 /  1475 | first payout  262 | fees 2,021 | profit +86.8%, first year +81.2% | nothing worse
+full 24-26 slow  now  3,780 a year | first year  3,530 | first money day  37 | own cash  298 /  1043 | first payout  177 | fees 2,091
+full 24-26 slow  new  7,126 a year | first year  6,372 | first money day  37 | own cash  298 /  1043 | first payout  177 | fees 1,724 | profit +88.5%, first year +80.5% | nothing worse
+full 24-26 quick now  3,797 a year | first year  3,592 | first money day  35 | own cash  298 /  1043 | first payout  177 | fees 2,091
+full 24-26 quick new  7,736 a year | first year  7,067 | first money day  35 | own cash  298 /  1043 | first payout  177 | fees 1,741 | profit +103.7%, first year +96.8% | nothing worse
+bad  16-23 slow  now  2,940 a year | first year  2,790 | first money day  37 | own cash  447 /  1774 | first payout  243 | fees 2,693
+bad  16-23 slow  new  5,531 a year | first year  5,149 | first money day  37 | own cash  447 /  1490 | first payout  243 | fees 2,003 | profit +88.2%, first year +84.6% | nothing worse
+bad  16-23 quick now  2,959 a year | first year  2,844 | first money day  35 | own cash  447 /  1762 | first payout  243 | fees 2,693
+bad  16-23 quick new  5,759 a year | first year  5,353 | first money day  35 | own cash  447 /  1493 | first payout  243 | fees 2,094 | profit +94.6%, first year +88.2% | nothing worse
+bad  24-26 slow  now  3,070 a year | first year  2,814 | first money day  43 | own cash  447 /  1341 | first payout  188 | fees 2,168
+bad  24-26 slow  new  6,059 a year | first year  5,306 | first money day  43 | own cash  447 /  1202 | first payout  188 | fees 1,802 | profit +97.4%, first year +88.6% | nothing worse
+bad  24-26 quick now  3,087 a year | first year  2,871 | first money day  39 | own cash  447 /  1341 | first payout  188 | fees 2,168
+bad  24-26 quick new  6,533 a year | first year  5,829 | first money day  39 | own cash  447 /  1210 | first payout  188 | fees 1,822 | profit +111.7%, first year +103.0% | nothing worse
+EDGES|H2 CMC|ok|lowest +82.6%
+## H5 Finotive (now: Finotive 1-Phase 10K; afterwards the same at up to 20x)
+66   16-23 slow  now  3,875 a year | first year  3,731 | first money day  43 | own cash  330 /  1122 | first payout  368 | fees 1,755
+66   16-23 slow  new  4,281 a year | first year  4,048 | first money day  43 | own cash  330 /  1210 | first payout  368 | fees 2,005 | profit +10.5%, first year +8.5% | ['bad-case cash', 'mean cash']
+66   16-23 quick now  3,961 a year | first year  3,855 | first money day  36 | own cash  330 /  1209 | first payout  352 | fees 1,809
+66   16-23 quick new  4,402 a year | first year  4,253 | first money day  36 | own cash  330 /  1239 | first payout  352 | fees 2,067 | profit +11.1%, first year +10.3% | ['mean cash']
+66   24-26 slow  now  4,498 a year | first year  4,186 | first money day  44 | own cash  255 /   876 | first payout  333 | fees 1,440
+66   24-26 slow  new  4,903 a year | first year  4,496 | first money day  44 | own cash  274 /   880 | first payout  333 | fees 1,536 | profit +9.0%, first year +7.4% | ['own cash', 'mean cash']
+66   24-26 quick now  4,550 a year | first year  4,362 | first money day  37 | own cash  275 /   880 | first payout  326 | fees 1,467
+66   24-26 quick new  5,152 a year | first year  4,876 | first money day  37 | own cash  279 /   880 | first payout  326 | fees 1,567 | profit +13.2%, first year +11.8% | nothing worse
+STAGE3|H5 Finotive|FAIL|profit +11.0% (lowest +9.0%), first year +9.5%|worse in: ['bad-case cash', 'mean cash', 'own cash']|c1=0.024 m1=1 f1=0.014 g=()
+## Audacity 2-Step (now: Audacity Ability One 10K) | c0=0.024 m0=1 q0=1 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=()
+66   16-23 slow  now  3,754 a year | first year  3,068 | first money day 136 | own cash  420 /  1817 | first payout 1525 | fees 1,386
+66   16-23 slow  new  5,067 a year | first year  4,787 | first money day  73 | own cash  237 /  1027 | first payout  579 | fees   980 | profit +35.0%, own cash -43.5%, 63 days sooner | nothing worse
+66   16-23 quick now  4,163 a year | first year  3,555 | first money day 128 | own cash  395 /  1738 | first payout 1528 | fees 1,397
+66   16-23 quick new  5,478 a year | first year  5,325 | first money day  66 | own cash  237 /  1047 | first payout  556 | fees 1,084 | profit +31.6%, own cash -40.0%, 62 days sooner | nothing worse
+66   24-26 slow  now  4,215 a year | first year  3,504 | first money day 121 | own cash  316 /  1106 | first payout 1486 | fees 1,243
+66   24-26 slow  new  5,888 a year | first year  5,358 | first money day  73 | own cash  237 /   790 | first payout  604 | fees   872 | profit +39.7%, own cash -25.0%, 48 days sooner | nothing worse
+66   24-26 quick now  4,088 a year | first year  3,299 | first money day 116 | own cash  316 /  1185 | first payout 1488 | fees 1,321
+66   24-26 quick new  6,288 a year | first year  5,849 | first money day  66 | own cash  237 /   790 | first payout  555 | fees   976 | profit +53.8%, own cash -25.0%, 50 days sooner | nothing worse
+STAGE3|Audacity 2-Step|PASS|profit +40.0% (lowest +31.6%), own cash -33.4%, 56 days sooner|worse in: nothing
+## Audacity 2-Step (now: Audacity Ability One 10K) | c0=0.024 m0=1 q0=1 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=()
+full 16-23 slow  now  4,511 a year | first year  3,744 | first money day 127 | own cash  395 /  1638 | first payout 1583 | fees 1,382
+full 16-23 slow  new  5,635 a year | first year  5,337 | first money day  72 | own cash  237 /  1027 | first payout  603 | fees   973 | profit +24.9%, own cash -40.0%, 55 days sooner | nothing worse
+full 16-23 quick now  4,966 a year | first year  4,154 | first money day 121 | own cash  395 /  1580 | first payout 1595 | fees 1,388
+full 16-23 quick new  6,075 a year | first year  5,943 | first money day  64 | own cash  237 /   948 | first payout  596 | fees 1,078 | profit +22.3%, own cash -40.0%, 57 days sooner | nothing worse
+full 24-26 slow  now  5,556 a year | first year  4,691 | first money day 113 | own cash  237 /   879 | first payout 1605 | fees 1,227
+full 24-26 slow  new  7,238 a year | first year  6,569 | first money day  66 | own cash  237 /   711 | first payout  646 | fees   834 | profit +30.3%, own cash +0.0%, 47 days sooner | nothing worse
+full 24-26 quick now  5,336 a year | first year  4,515 | first money day 107 | own cash  316 /  1027 | first payout 1584 | fees 1,334
+full 24-26 quick new  7,809 a year | first year  7,257 | first money day  59 | own cash  237 /   711 | first payout  616 | fees   935 | profit +46.3%, own cash -25.0%, 48 days sooner | nothing worse
+bad  16-23 slow  now  3,428 a year | first year  2,904 | first money day 137 | own cash  474 /  2107 | first payout 1530 | fees 1,465
+bad  16-23 slow  new  4,987 a year | first year  4,713 | first money day  73 | own cash  237 /  1048 | first payout  581 | fees   997 | profit +45.5%, own cash -50.0%, 64 days sooner | nothing worse
+bad  16-23 quick now  3,796 a year | first year  3,266 | first money day 130 | own cash  474 /  1896 | first payout 1531 | fees 1,496
+bad  16-23 quick new  5,361 a year | first year  5,227 | first money day  66 | own cash  245 /  1047 | first payout  552 | fees 1,109 | profit +41.2%, own cash -48.3%, 64 days sooner | nothing worse
+bad  24-26 slow  now  3,611 a year | first year  3,100 | first money day 126 | own cash  395 /  1313 | first payout 1486 | fees 1,342
+bad  24-26 slow  new  5,488 a year | first year  5,035 | first money day  74 | own cash  237 /   793 | first payout  604 | fees   903 | profit +52.0%, own cash -40.0%, 52 days sooner | nothing worse
+bad  24-26 quick now  3,476 a year | first year  2,965 | first money day 121 | own cash  395 /  1343 | first payout 1481 | fees 1,424
+bad  24-26 quick new  5,824 a year | first year  5,498 | first money day  66 | own cash  237 /   790 | first payout  554 | fees 1,007 | profit +67.5%, own cash -40.0%, 55 days sooner | nothing worse
+EDGES|Audacity 2-Step|ok|lowest +22.3%
