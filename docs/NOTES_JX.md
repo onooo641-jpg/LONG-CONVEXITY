@@ -2987,3 +2987,5 @@ Jx pasted `PAST_PRICES.txt` (raw file not committed; the paste lacks only the cl
 - 2026-12-29 WINRATE (docs/PREREG_WINRATE_20261229.md, information only): plan C breaks even at about 10-12% winning trades; yearly win rate since 2016 was 16-22%, worst 60 / 125 / 250 trades in a row 8.3 / 13.6 / 15.6%.
 
 - 2026-12-29 setup.ps1: START with an open trade returned without checking that the bot runs; now `Resume-Open` brings it back (test in setup_mt5.ps1).
+
+- 2026-12-29 WINNEXT (docs/PREREG_WINNEXT_20261229.md, information): past win rate does not predict the next 60/125 trades; yearly 16-22% is within chance around 19.6%.

@@ -1,0 +1,4 @@
+2780 trades, 19.6% win | years 16% to 22%, spread 1.77%; pure chance: spread 2.33%, usual lowest year 16%, highest 23%, at least this spread in 85%
+chance alone puts a year of 250 trades under 18%: 23%
+last 60 trades under 18% (31% of the time): next 60 win 20.5%, +0.23 stops | 18% or more: next win 19.3%, +0.11 stops | correlation -0.16, chance gives that in 28%
+last 125 trades under 18% (30% of the time): next 125 win 20.1%, +0.21 stops | 18% or more: next win 19.5%, +0.12 stops | correlation +0.04, chance gives that in 84%

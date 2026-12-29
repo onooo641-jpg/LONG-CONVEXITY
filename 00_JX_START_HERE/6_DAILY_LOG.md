@@ -5,6 +5,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 29 Dec
 
+**Can you see a bad year coming?** No. After a weak stretch (under 18% winners in the last 60 trades), the next 60 won 20.5%; after a normal stretch, 19.3%. The yearly swings from 16% to 22% are no bigger than plain luck around 19.6%. So a bad stretch is no reason to stop, and a good one no reason to risk more.
+
 **START after a shutdown during an open trade:** it said "nothing to do" without starting the bot again, so the 4:56am close would have been missed (the stop and target still work without the PC). Fixed in the new ZIP.
 
 **What if fewer than 2 in 10 trades win?** Your plan, $154 at most (2016-23 / 2024-26):
