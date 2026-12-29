@@ -1,6 +1,7 @@
 """SAMEFIRM (docs/PREREG_SAMEFIRM_20261229.md): the other $10K programmes of the passing firms, and fees given back that were not counted.
 COSTLIM=1 uv run python -u -m scripts.samefirm_20261229 check | s1 K.. | fp | s2 K | s3 K | back"""
 import datetime as dt
+import itertools
 import multiprocessing as mp
 import pickle
 import sys
@@ -104,6 +105,10 @@ def setup():
         F, b = NOW[n]
         OLD_PAUSE[n] = NOW[n]
         NOW[n] = F, replace(b, pause=9., g2=(*b.g2[:2], 9.) if b.g2 else ())
+    for n in ("AIFO 2-Step 10K", "BrightFunded 10K", "Audacity Ability One 10K"):               # amendment 2: a later account starts with the after-first-payout file, as the pages say
+        F, b = NOW[n]
+        OLD_PAUSE.setdefault(n, NOW[n])
+        NOW[n] = F, replace(b, cf2=.5)
     E1, now = R.E1, {n: F for n, (F, _) in NOW.items()}
     two = lambda t1, t2, d, m, days=0, pd=0: (E1(t1, d, m, days, pd), E1(t2, d, m, days, pd))
     ft, cm, au, ai, ws, fi, bb, fx = (now[k + " 10K"] for k in ("FTMO Swing", "CMC Direct", "Audacity Ability One", "AIFO 2-Step", "WSFunded Ultra", "Finotive 1-Phase", "Blueberry Prime", "FXIFY Pay Later 200K"))
@@ -126,7 +131,7 @@ def setup():
 
 
 FPB = dict(size=1e4, wait=(4, 2), pwait=(2, 1), proc=(3, 1), arrive=(5, 2), news="5", minpay=.01, daybal=True, unit=N.UNIT)
-FPL = (15.8, 15.84)
+FPL = (15.8, 15.0)
 FPP = {
     "1-Step Flex": Firm(77., (R.E1(.12, .02, .12),), .02, .12, .8, (.01, .01), FPL, 14, off=(.88, .93), **FPB),
     "Standard 3%": Firm(59., (R.E1(.08, .03, .10), R.E1(.05, .03, .10)), .03, .10, .8, (.01, .01), FPL, 14, refund=True, nref=4, off=RES, **FPB),
@@ -199,6 +204,29 @@ def fpjob(j):
 fps = lambda o: (f"payout {o[:, 0].mean():5.1%} | day {np.nanmedian(o[:, 1]):3.0f} | first year {o[:, 2].mean():6,.0f} | first payout {np.nanmedian(o[:, 3]):4.0f} | own cash average {o[:, 4].mean():4.0f} | "
                  f"no limit: {o[:, 5].mean():6,.0f} a year, own cash {N.med(o[:, 8]):4.0f} / {N.med(o[:, 8], .95):4.0f}")
 
+PRE = dict(c0=(.010, .014, .018, .024), m0=(0., .5, 1.), q0=(.7, 1.), f0=(.007, .010, .014, .018), k0=(0, 1))
+AFT = dict(c1=(.014, .018, .024), m1=(.5, 1.), f1=(.010, .014, .018, .024), g=((), (4, 1.25), (4, 1.5), (8, 1.5)))
+grid = lambda d: [dict(zip(d, v)) for v in itertools.product(*d.values())]
+
+
+def two_part(F, x, lv, top=1.):
+    """(Arm, rule until the first payout ever): c0 m0 q0 = challenge risk, share on messy mornings, share in phase 2; f0 = funded risk, k0 = 1: clean mornings only; then c1 m1 f1 g"""
+    k, r1 = len(F.evals), lambda v: min(v, top)
+    tab = ((x["c1"],) * 4 + (x["c1"] * x["m1"],) * 4,) * k
+    a = R.Arm(tab=tab, rf=r1(x["f1"]) / F.risk[1], rf0=1., cf=0., cf2=.5, pause=9., m=0., ask=True, st=1, nwait=F.news in ("5", "2"), lv=(lv, lv), g2=(*x["g"], 9.) if x["g"] else ())
+    ch = [x["c0"] * (x["q0"] if j else 1.) for j in range(k)]
+    return a, (lambda ph, b, clean, ev: r1(x["f0"]) * (clean or not x["k0"]) if ph == k else ch[ph] * (1. if clean else x["m0"]))
+
+
+def job2(j):
+    k, F, x, lv, top, e, q, sd, z, h = j
+    if x is None:                                                           # today's account
+        P, a, rule = *NOW[F], None
+    else:
+        P, (a, rule) = F, two_part(F, x, lv, top)
+    return k, np.array([N.stats(R.run_s(p, P, replace(a, end=1) if z else a, e, rule=rule)) for p in N.paths(q, sd, h)])
+
+
 if __name__ == "__main__":
     setup()
     if ARGS[0] == "check":
@@ -269,3 +297,49 @@ if __name__ == "__main__":
                     print(f"   {nm}: {fps(w[k])} | {txt(m[k])}")
             dead = max(x[:, 0].mean() for x in w.values()) < o[:, 0].mean() and max(x[:, 2].mean() for x in w.values()) < o[:, 2].mean()
             print(f"STAGE1|FundingPips {n}|{'KILLED' if dead else 'goes on'}", flush=True)
+
+    if ARGS[0] == "s2":
+        for n in [list(CAND)[int(k)] for k in ARGS[1:]]:
+            old, F, lvs = CAND[n]
+            lv, top = max(lvs), next((v for k, v in RISK.items() if n.startswith(k)), 1.)
+            base = dict(c1=.024, m1=1., f1=.018, g=())
+            print(f"## {n} (now: {old})", flush=True)
+
+            def test(xs, seeds, h=200):
+                r = many([(("now", sd), old, None, 0, 0, "66", "16-23", sd, False, h) for sd in seeds] + [((key(x), sd), F, x, lv, top, "66", "16-23", sd, False, h) for x in xs for sd in seeds], job2)
+                al = lambda k: np.concatenate([r[k, sd] for sd in seeds])
+                return al("now"), [(x, al(key(x))) for x in xs]
+
+            def line(o, x, w):
+                return f"   {show(w)} | {w[:, 0].mean() / o[:, 0].mean() - 1:+.1%} {X.worse(o, w) or 'not worse'} | {txt(x)}"
+
+            pre = [x for x in grid(PRE) if len(F.evals) > 1 or x["q0"] == 1.]
+            o, w = test([{**x, **base} for x in pre], (2211,))
+            cash = lambda o, w: max(N.med(w[:, 3]) / N.med(o[:, 3]) / 1.02, N.med(w[:, 3], .95) / N.med(o[:, 3], .95) / 1.03, w[:, 3].mean() / o[:, 3].mean() / 1.01)
+            days = lambda o, w: max((N.med(w[:, 2]) - 1) / N.med(o[:, 2]), N.med(w[:, 2], .9) / N.med(o[:, 2], .9) / 1.03 if np.isfinite(N.med(o[:, 2], .9)) else 0.)
+            bad = lambda o, w: max(1., cash(o, w)) * max(1., days(o, w))
+            w.sort(key=lambda v: (round(bad(o, v[1]), 2), -v[1][:, 4].mean()))
+            print(f" now {show(o)}")
+            for x, v in w[:4]:
+                print(line(o, x, v))
+            o, w = test([x for x, _ in w[:12]], (2212, 2213))
+            w.sort(key=lambda v: (round(bad(o, v[1]), 2), -v[1][:, 4].mean()))
+            print(f" until the first payout, two more seeds\n now {show(o)}")
+            for x, v in w[:4]:
+                print(line(o, x, v))
+            front = [{k: x[k] for k in PRE} for x, _ in w[:3]]
+            o, w = test([{**front[0], **y} for y in grid(AFT)], (2214,))
+            w.sort(key=lambda v: (round(bad(o, v[1]), 2), -v[1][:, 0].mean()))
+            aft = [{k: x[k] for k in AFT} for x, _ in sorted(w, key=lambda v: -v[1][:, 0].mean())[:3] + w[:3]]
+            xs = {key({**f, **y}): {**f, **y} for f in front for y in aft}
+            o, w = test(list(xs.values()), (2211, 2212, 2213, 2214))
+            w.sort(key=lambda v: -v[1][:, 0].mean())
+            ok = [v for v in w if not X.worse(o, v[1])]
+            print(f" all together, four seeds\n now {show(o)}")
+            for x, v in w[:4]:
+                print(line(o, x, v))
+            for x, v in ok[:3]:
+                print("  not worse:" + line(o, x, v))
+            pick = ok[0][0] if ok else min(w, key=lambda v: bad(o, v[1]))[0]
+            pickle.dump((pick, [x for x, _ in ok[:3]], [x for x, _ in w[:4]]), open(f"{S_}/sf2_{n.replace(' ', '_')}.pkl", "wb"))
+            print(f"STAGE2|{n}|{'choice' if ok else 'nothing without a disadvantage; nearest'}|{txt(pick)}", flush=True)

@@ -1,0 +1,173 @@
+## FTMO Standard (now: FTMO Swing 10K)
+   now  2,283 a year | first year  1,924 | first money day 114 | own cash  196 /   588 | first payout  213 | fees   450
+        5,051 a year | first year  4,505 | first money day  71 | own cash  353 /  1212 | first payout  204 | fees 1,249 | +121.2% | c=0.018 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+        4,569 a year | first year  3,864 | first money day 122 | own cash  490 /  1604 | first payout  969 | fees 1,063 | +100.1% | c=0.018 m=0.5 p2=1 f0=0.018 f1=0.024 cl=1 z=9 rq=0 lv=20
+        4,476 a year | first year  4,177 | first money day  81 | own cash  364 /  1144 | first payout  219 | fees 1,051 | +96.0% | c=0.014 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+   now  2,140 a year | first year  1,710 | first money day 120 | own cash  196 /   890 | first payout  243 | fees   464
+        5,240 a year | first year  4,623 | first money day  60 | own cash  294 /  1433 | first payout  212 | fees 1,390 | +144.8% ['own cash', 'bad-case cash', 'mean cash'] | c=0.024 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+        4,984 a year | first year  4,531 | first money day  73 | own cash  392 /  1595 | first payout  606 | fees 1,315 | +132.9% ['own cash', 'bad-case cash', 'mean cash'] | c=0.018 m=1 p2=1 f0=0.018 f1=0.024 cl=2 z=9 rq=0 lv=20
+        4,942 a year | first year  4,428 | first money day  66 | own cash  392 /  1568 | first payout  451 | fees 1,307 | +130.9% ['own cash', 'bad-case cash', 'mean cash'] | c=0.018 m=1 p2=1 f0=0.014 f1=0.024 cl=2 z=9 rq=0 lv=20
+        4,918 a year | first year  4,356 | first money day  66 | own cash  392 /  1534 | first payout  311 | fees 1,297 | +129.8% ['own cash', 'bad-case cash', 'mean cash'] | c=0.018 m=1 p2=1 f0=0.01 f1=0.024 cl=2 z=9 rq=0 lv=20
+STAGE1|FTMO Standard|goes on|+144.8%
+## CMC Classic (now: CMC Direct 10K)
+   now  3,046 a year | first year  2,906 | first money day  37 | own cash  447 /  1882 | first payout  260 | fees 2,620
+        5,194 a year | first year  4,847 | first money day  51 | own cash  258 /   892 | first payout  201 | fees 1,677 | +70.5% | c=0.018 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+        4,906 a year | first year  4,711 | first money day  51 | own cash  198 /   854 | first payout  201 | fees 1,423 | +61.1% | c=0.018 m=1 p2=1 f0=0.007 f1=0.018 cl=2 z=0.03 rq=0 lv=20
+        4,801 a year | first year  4,503 | first money day  52 | own cash  297 /  1089 | first payout  395 | fees 1,417 | +57.6% | c=0.024 m=0.5 p2=1 f0=0.014 f1=0.018 cl=1 z=0.05 rq=0 lv=20
+   now  2,968 a year | first year  2,706 | first money day  38 | own cash  447 /  1684 | first payout  252 | fees 2,655
+        5,568 a year | first year  5,007 | first money day  43 | own cash  297 /  1038 | first payout  201 | fees 1,860 | +87.6% ['days', 'slow case'] | c=0.024 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+        5,214 a year | first year  4,633 | first money day  43 | own cash  297 /  1187 | first payout  201 | fees 1,581 | +75.7% ['days', 'slow case'] | c=0.024 m=1 p2=1 f0=0.007 f1=0.018 cl=2 z=0.03 rq=0 lv=20
+        5,136 a year | first year  4,871 | first money day  50 | own cash  297 /  1235 | first payout  578 | fees 1,722 | +73.0% ['days', 'slow case'] | c=0.018 m=1 p2=1 f0=0.018 f1=0.024 cl=2 z=9 rq=0 lv=20
+        5,120 a year | first year  4,823 | first money day  45 | own cash  297 /  1188 | first payout  432 | fees 1,716 | +72.5% ['days', 'slow case'] | c=0.018 m=1 p2=1 f0=0.014 f1=0.024 cl=2 z=9 rq=0 lv=20
+STAGE1|CMC Classic|goes on|+87.6%
+## Audacity 2-Step (now: Audacity Ability One 10K)
+   now  4,326 a year | first year  3,623 | first money day 142 | own cash  395 /  1652 | first payout 1524 | fees 1,299
+        4,658 a year | first year  4,061 | first money day  79 | own cash  237 /   948 | first payout  227 | fees   830 | +7.7% | c=0.018 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+        4,313 a year | first year  3,702 | first money day 128 | own cash  316 /  1106 | first payout  962 | fees   684 | -0.3% | c=0.018 m=0.5 p2=1 f0=0.018 f1=0.024 cl=1 z=9 rq=0 lv=20
+        4,077 a year | first year  3,837 | first money day  85 | own cash  174 /   788 | first payout  219 | fees   676 | -5.8% | c=0.014 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+   now  4,261 a year | first year  3,275 | first money day 130 | own cash  395 /  1659 | first payout 1546 | fees 1,323
+        5,172 a year | first year  4,327 | first money day  64 | own cash  237 /   948 | first payout  218 | fees   933 | +21.4% not worse | c=0.024 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+        4,647 a year | first year  4,067 | first money day  80 | own cash  237 /  1027 | first payout  418 | fees   849 | +9.1% not worse | c=0.018 m=1 p2=1 f0=0.014 f1=0.024 cl=2 z=9 rq=0 lv=20
+        4,646 a year | first year  4,061 | first money day  91 | own cash  237 /  1012 | first payout  564 | fees   855 | +9.0% not worse | c=0.018 m=1 p2=1 f0=0.018 f1=0.024 cl=2 z=9 rq=0 lv=20
+        4,618 a year | first year  3,870 | first money day  85 | own cash  237 /   886 | first payout  283 | fees   833 | +8.4% not worse | c=0.018 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0.02 lv=20
+   best not worse:
+        5,172 a year | first year  4,327 | first money day  64 | own cash  237 /   948 | first payout  218 | fees   933 | +21.4% | c=0.024 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+STAGE1|Audacity 2-Step|goes on|+21.4%
+## WSFunded 8+5 (now: WSFunded Ultra 10K)
+   now  2,670 a year | first year  2,501 | first money day  98 | own cash  237 /   711 | first payout  425 | fees   581
+        2,987 a year | first year  2,859 | first money day  94 | own cash  348 /  1457 | first payout  629 | fees 1,005 | +11.9% | c=0.018 m=0.5 p2=0.7 f0=0.018 f1=0.024 cl=2 z=9 rq=0 lv=13.3
+        2,968 a year | first year  2,774 | first money day  79 | own cash  348 /  1333 | first payout  327 | fees   994 | +11.2% | c=0.018 m=0.5 p2=0.7 f0=0.01 f1=0.024 cl=2 z=9 rq=0 lv=13.3
+        2,961 a year | first year  2,711 | first money day  85 | own cash  344 /  1531 | first payout  286 | fees   982 | +10.9% | c=0.018 m=0.5 p2=0.7 f0=0.007 f1=0.024 cl=2 z=9 rq=0.02 lv=13.3
+   now  2,611 a year | first year  2,307 | first money day  98 | own cash  237 /   951 | first payout  435 | fees   589
+        3,027 a year | first year  2,714 | first money day  85 | own cash  435 /  1740 | first payout  721 | fees 1,201 | +15.9% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.024 m=0.5 p2=0.7 f0=0.018 f1=0.024 cl=2 z=9 rq=0 lv=13.3
+        2,955 a year | first year  2,518 | first money day  73 | own cash  435 /  1785 | first payout  397 | fees 1,190 | +13.2% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.024 m=0.5 p2=0.7 f0=0.01 f1=0.024 cl=2 z=9 rq=0 lv=13.3
+        2,921 a year | first year  2,556 | first money day  86 | own cash  435 /  1914 | first payout  620 | fees 1,264 | +11.9% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.018 m=1 p2=0.7 f0=0.018 f1=0.024 cl=2 z=9 rq=0 lv=13.3
+        2,872 a year | first year  2,408 | first money day  74 | own cash  435 /  1823 | first payout  386 | fees 1,250 | +10.0% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.018 m=1 p2=0.7 f0=0.01 f1=0.024 cl=2 z=9 rq=0 lv=13.3
+STAGE1|WSFunded 8+5|goes on|+15.9%
+## WSFunded 6+6 (now: WSFunded Ultra 10K)
+   now  2,670 a year | first year  2,501 | first money day  98 | own cash  237 /   711 | first payout  425 | fees   581
+        1,369 a year | first year  1,066 | first money day  91 | own cash 1055 /  3882 | first payout  310 | fees 1,768 | -48.7% | c=0.018 m=0.5 p2=0.7 f0=0.007 f1=0.024 cl=2 z=9 rq=0.02 lv=13.3
+        1,363 a year | first year  1,099 | first money day  95 | own cash 1090 /  4135 | first payout  356 | fees 1,785 | -49.0% | c=0.018 m=0.5 p2=0.7 f0=0.01 f1=0.024 cl=2 z=9 rq=0 lv=13.3
+        1,348 a year | first year  1,024 | first money day 106 | own cash  981 /  4688 | first payout  592 | fees 1,896 | -49.5% | c=0.014 m=1 p2=0.7 f0=0.018 f1=0.024 cl=2 z=9 rq=0 lv=13.3
+   now  2,611 a year | first year  2,307 | first money day  98 | own cash  237 /   951 | first payout  435 | fees   589
+        1,321 a year | first year    831 | first money day  87 | own cash 1199 /  4294 | first payout  426 | fees 2,100 | -49.4% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=0.5 p2=0.7 f0=0.01 f1=0.024 cl=2 z=9 rq=0 lv=13.3
+        1,318 a year | first year    813 | first money day  86 | own cash 1119 /  4154 | first payout  353 | fees 2,075 | -49.5% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=0.5 p2=0.7 f0=0.007 f1=0.024 cl=2 z=9 rq=0.02 lv=13.3
+        1,288 a year | first year    990 | first money day 113 | own cash  763 /  2942 | first payout  350 | fees 1,291 | -50.7% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=0 p2=0.7 f0=0.007 f1=0.024 cl=2 z=9 rq=0.02 lv=13.3
+        1,282 a year | first year    784 | first money day  88 | own cash 1308 /  4256 | first payout  340 | fees 2,139 | -50.9% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=1 p2=0.7 f0=0.007 f1=0.024 cl=2 z=9 rq=0.02 lv=13.3
+STAGE1|WSFunded 6+6|KILLED|-49.4%
+## WSFunded 1-Step (now: WSFunded Ultra 10K)
+   now  2,670 a year | first year  2,501 | first money day  98 | own cash  237 /   711 | first payout  425 | fees   581
+        2,083 a year | first year  1,891 | first money day 102 | own cash  380 /  1249 | first payout  715 | fees   965 | -22.0% | c=0.024 m=1 p2=0.7 f0=0.018 f1=0.018 cl=2 z=9 rq=0.02 lv=6.7
+        2,026 a year | first year  1,815 | first money day  99 | own cash  380 /  1615 | first payout  592 | fees   997 | -24.1% | c=0.024 m=1 p2=0.7 f0=0.014 f1=0.024 cl=2 z=9 rq=0.02 lv=6.7
+        1,958 a year | first year  1,799 | first money day 101 | own cash  380 /  1644 | first payout  598 | fees   994 | -26.7% | c=0.018 m=1 p2=0.7 f0=0.014 f1=0.024 cl=2 z=9 rq=0.02 lv=6.7
+   now  2,611 a year | first year  2,307 | first money day  98 | own cash  237 /   951 | first payout  435 | fees   589
+        1,923 a year | first year  1,542 | first money day 100 | own cash  386 /  1710 | first payout  589 | fees 1,012 | -26.4% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=1 p2=0.7 f0=0.018 f1=0.018 cl=2 z=9 rq=0.02 lv=6.7
+        1,923 a year | first year  1,542 | first money day 100 | own cash  386 /  1710 | first payout  589 | fees 1,012 | -26.4% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=1 p2=1 f0=0.018 f1=0.018 cl=2 z=9 rq=0.02 lv=6.7
+        1,919 a year | first year  1,550 | first money day  99 | own cash  380 /  1787 | first payout  577 | fees 1,033 | -26.5% ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=1 p2=0.7 f0=0.014 f1=0.024 cl=2 z=9 rq=0.02 lv=6.7
+        1,919 a year | first year  1,550 | first money day  99 | own cash  380 /  1787 | first payout  577 | fees 1,033 | -26.5% ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=1 p2=1 f0=0.014 f1=0.024 cl=2 z=9 rq=0.02 lv=6.7
+STAGE1|WSFunded 1-Step|KILLED|-26.4%
+## FTMO 1-Step (now: FTMO Swing 10K)
+   now  2,283 a year | first year  1,924 | first money day 114 | own cash  196 /   588 | first payout  213 | fees   450
+        2,667 a year | first year  2,142 | first money day 151 | own cash  522 /  2191 | first payout 1608 | fees   991 | +16.8% | c=0.024 m=0.5 p2=1 f0=0.01 f1=0.014 cl=1 z=9 rq=0.02 lv=20
+        2,386 a year | first year  2,030 | first money day 163 | own cash  261 /  1088 | first payout 1096 | fees   550 | +4.5% | c=0.024 m=0.5 p2=1 f0=0.007 f1=0.01 cl=2 z=9 rq=0 lv=10
+        2,351 a year | first year  1,628 | first money day 234 | own cash  783 /  2958 | first payout 2069 | fees   832 | +2.9% | c=0.018 m=1 p2=0.7 f0=0.014 f1=0.014 cl=1 z=9 rq=0.02 lv=10
+   now  2,140 a year | first year  1,710 | first money day 120 | own cash  196 /   890 | first payout  243 | fees   464
+        2,713 a year | first year  2,098 | first money day 154 | own cash  609 /  2349 | first payout 1610 | fees 1,147 | +26.8% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.024 m=1 p2=1 f0=0.01 f1=0.014 cl=1 z=9 rq=0.02 lv=20
+        2,597 a year | first year  2,308 | first money day 149 | own cash  435 /  1653 | first payout 1532 | fees   942 | +21.4% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.024 m=0.5 p2=1 f0=0.01 f1=0.014 cl=2 z=9 rq=0.02 lv=20
+        2,493 a year | first year  1,988 | first money day 165 | own cash  609 /  2436 | first payout 1590 | fees 1,023 | +16.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=0.5 p2=1 f0=0.01 f1=0.014 cl=1 z=9 rq=0.02 lv=20
+        2,493 a year | first year  1,988 | first money day 165 | own cash  609 /  2436 | first payout 1590 | fees 1,023 | +16.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=0.5 p2=0.7 f0=0.01 f1=0.014 cl=1 z=9 rq=0.02 lv=20
+STAGE1|FTMO 1-Step|goes on|+26.8%
+## AIFO 1-Step (now: AIFO 2-Step 10K)
+   now  4,631 a year | first year  3,790 | first money day  71 | own cash  186 /   632 | first payout  368 | fees   984
+        2,039 a year | first year  1,867 | first money day 106 | own cash  267 /   979 | first payout  461 | fees   719 | -56.0% | c=0.024 m=0 p2=0.7 f0=0.018 f1=0.018 cl=2 z=9 rq=0 lv=6.7
+        2,011 a year | first year  1,858 | first money day  80 | own cash  445 /  1433 | first payout  437 | fees   972 | -56.6% | c=0.024 m=0.5 p2=1 f0=0.01 f1=0.014 cl=1 z=9 rq=0.02 lv=6.7
+        1,997 a year | first year  1,782 | first money day  77 | own cash  445 /  1476 | first payout  443 | fees 1,029 | -56.9% | c=0.018 m=1 p2=0.7 f0=0.014 f1=0.014 cl=1 z=9 rq=0 lv=6.7
+   now  4,549 a year | first year  3,744 | first money day  71 | own cash  180 /   790 | first payout  355 | fees   990
+        2,117 a year | first year  1,787 | first money day  77 | own cash  358 /  1453 | first payout  422 | fees 1,084 | -53.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=1 p2=0.7 f0=0.018 f1=0.018 cl=2 z=9 rq=0 lv=6.7
+        1,981 a year | first year  1,564 | first money day  84 | own cash  445 /  1780 | first payout  421 | fees 1,055 | -56.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=1 p2=1 f0=0.01 f1=0.014 cl=1 z=9 rq=0.02 lv=6.7
+        1,949 a year | first year  1,581 | first money day  79 | own cash  412 /  1691 | first payout  396 | fees 1,025 | -57.2% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=0.5 p2=0.7 f0=0.018 f1=0.018 cl=2 z=9 rq=0 lv=6.7
+        1,941 a year | first year  1,736 | first money day 105 | own cash  267 /   979 | first payout  506 | fees   735 | -57.3% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=0 p2=0.7 f0=0.018 f1=0.018 cl=2 z=9 rq=0.02 lv=6.7
+STAGE1|AIFO 1-Step|KILLED|-53.5%
+## Finotive 2-Step (now: Finotive 1-Phase 10K)
+   now  3,942 a year | first year  3,812 | first money day  44 | own cash  330 /  1168 | first payout  403 | fees 1,756
+        3,729 a year | first year  3,420 | first money day  53 | own cash  360 /  1468 | first payout  259 | fees 1,592 | -5.4% | c=0.018 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+        3,580 a year | first year  3,281 | first money day  53 | own cash  345 /  1364 | first payout  259 | fees 1,591 | -9.2% | c=0.018 m=1 p2=1 f0=0.007 f1=0.018 cl=2 z=0.03 rq=0 lv=20
+        3,478 a year | first year  3,366 | first money day  72 | own cash  300 /  1300 | first payout  556 | fees 1,180 | -11.8% | c=0.024 m=0 p2=1 f0=0.018 f1=0.024 cl=2 z=0.03 rq=0.02 lv=20
+   now  3,836 a year | first year  3,515 | first money day  45 | own cash  330 /  1220 | first payout  371 | fees 1,764
+        3,633 a year | first year  3,183 | first money day  46 | own cash  400 /  1709 | first payout  253 | fees 1,825 | -5.3% ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=1 p2=1 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+        3,554 a year | first year  3,095 | first money day  57 | own cash  330 /  1624 | first payout  246 | fees 1,518 | -7.4% ['days', 'slow case', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=1 p2=0.7 f0=0.007 f1=0.024 cl=2 z=9 rq=0 lv=20
+        3,515 a year | first year  3,200 | first money day  56 | own cash  400 /  1800 | first payout  576 | fees 1,663 | -8.4% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=1 p2=1 f0=0.018 f1=0.024 cl=2 z=9 rq=0 lv=20
+        3,512 a year | first year  3,193 | first money day  52 | own cash  400 /  1696 | first payout  467 | fees 1,657 | -8.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=1 p2=1 f0=0.014 f1=0.024 cl=2 z=9 rq=0 lv=20
+STAGE1|Finotive 2-Step|goes on|-5.3%
+## Blueberry 1-Step (now: Blueberry Prime 10K)
+   now  3,764 a year | first year  3,270 | first money day  87 | own cash  336 /  1008 | first payout  379 | fees   891
+        2,107 a year | first year  1,766 | first money day 127 | own cash  300 /  1050 | first payout  745 | fees   726 | -44.0% | c=0.024 m=1 p2=0.7 f0=0.018 f1=0.018 cl=2 z=9 rq=0.02 lv=8
+        2,107 a year | first year  1,766 | first money day 127 | own cash  300 /  1050 | first payout  745 | fees   726 | -44.0% | c=0.024 m=1 p2=0.7 f0=0.014 f1=0.024 cl=2 z=9 rq=0.02 lv=8
+        2,082 a year | first year  1,738 | first money day 102 | own cash  417 /  1425 | first payout  765 | fees   779 | -44.7% | c=0.024 m=1 p2=1 f0=0.018 f1=0.014 cl=1 z=9 rq=0.02 lv=8
+   now  3,477 a year | first year  2,723 | first money day  92 | own cash  374 /  1397 | first payout  429 | fees   937
+        2,024 a year | first year  1,682 | first money day 116 | own cash  300 /  1200 | first payout  720 | fees   752 | -41.8% ['days', 'slow case', 'year 1', 'red'] | c=0.024 m=1 p2=0.7 f0=0.018 f1=0.018 cl=2 z=9 rq=0.02 lv=8
+        2,024 a year | first year  1,682 | first money day 116 | own cash  300 /  1200 | first payout  720 | fees   752 | -41.8% ['days', 'slow case', 'year 1', 'red'] | c=0.024 m=1 p2=1 f0=0.018 f1=0.018 cl=2 z=9 rq=0.02 lv=8
+        2,024 a year | first year  1,682 | first money day 116 | own cash  300 /  1200 | first payout  720 | fees   752 | -41.8% ['days', 'slow case', 'year 1', 'red'] | c=0.024 m=1 p2=0.7 f0=0.014 f1=0.018 cl=2 z=9 rq=0.02 lv=8
+        2,024 a year | first year  1,682 | first money day 116 | own cash  300 /  1200 | first payout  720 | fees   752 | -41.8% ['days', 'slow case', 'year 1', 'red'] | c=0.024 m=1 p2=0.7 f0=0.018 f1=0.014 cl=2 z=9 rq=0.02 lv=8
+STAGE1|Blueberry 1-Step|KILLED|-41.8%
+## FXIFY 1-Phase Static (now: FXIFY Pay Later 200K 10K)
+   now  1,641 a year | first year  1,283 | first money day 142 | own cash  105 /   346 | first payout  537 | fees   311
+        2,195 a year | first year  2,013 | first money day 101 | own cash  436 /  1526 | first payout  685 | fees 1,154 | +33.8% | c=0.024 m=1 p2=0.7 f0=0.014 f1=0.024 cl=2 z=9 rq=0.02 lv=6.7
+        2,194 a year | first year  2,053 | first money day 114 | own cash  436 /  1635 | first payout  733 | fees 1,117 | +33.7% | c=0.024 m=1 p2=0.7 f0=0.018 f1=0.018 cl=2 z=9 rq=0.02 lv=6.7
+        2,182 a year | first year  1,991 | first money day 101 | own cash  436 /  1635 | first payout  703 | fees 1,150 | +33.0% | c=0.018 m=1 p2=0.7 f0=0.014 f1=0.024 cl=2 z=9 rq=0.02 lv=6.7
+   now  1,629 a year | first year  1,195 | first money day 129 | own cash   99 /   440 | first payout  502 | fees   318
+        1,990 a year | first year  1,654 | first money day 101 | own cash  545 /  1849 | first payout  673 | fees 1,188 | +22.2% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.024 m=1 p2=0.7 f0=0.014 f1=0.024 cl=2 z=9 rq=0 lv=6.7
+        1,987 a year | first year  1,670 | first money day 105 | own cash  545 /  1962 | first payout  711 | fees 1,195 | +22.0% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.024 m=1 p2=0.7 f0=0.018 f1=0.024 cl=2 z=9 rq=0.02 lv=6.7
+        1,976 a year | first year  1,646 | first money day 102 | own cash  512 /  1853 | first payout  689 | fees 1,190 | +21.3% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.024 m=1 p2=0.7 f0=0.014 f1=0.024 cl=2 z=9 rq=0.02 lv=6.7
+        1,976 a year | first year  1,646 | first money day 102 | own cash  512 /  1853 | first payout  689 | fees 1,190 | +21.3% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c=0.024 m=1 p2=1 f0=0.014 f1=0.024 cl=2 z=9 rq=0.02 lv=6.7
+STAGE1|FXIFY 1-Phase Static|goes on|+22.2%
+## FXIFY 1-Phase (now: FXIFY Pay Later 200K 10K)
+   now  1,641 a year | first year  1,283 | first money day 142 | own cash  105 /   346 | first payout  537 | fees   311
+          383 a year | first year    254 | first money day  92 | own cash  534 /  1549 | first payout  333 | fees 1,117 | -76.7% | c=0.018 m=0 p2=0.7 f0=0.014 f1=0.024 cl=1 z=0.03 rq=0.02 lv=6.7
+          373 a year | first year    228 | first money day  91 | own cash  534 /  1513 | first payout  250 | fees 1,107 | -77.3% | c=0.018 m=0 p2=1 f0=0.007 f1=0.024 cl=1 z=0.03 rq=0.02 lv=6.7
+          356 a year | first year    277 | first money day  72 | own cash  749 /  2043 | first payout  364 | fees 1,759 | -78.3% | c=0.014 m=1 p2=0.7 f0=0.018 f1=0.024 cl=2 z=0.05 rq=0.02 lv=6.7
+   now  1,629 a year | first year  1,195 | first money day 129 | own cash   99 /   440 | first payout  502 | fees   318
+          401 a year | first year    295 | first money day  88 | own cash  526 /  1527 | first payout  361 | fees 1,139 | -75.4% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=0 p2=0.7 f0=0.014 f1=0.024 cl=1 z=0.03 rq=0.02 lv=6.7
+          395 a year | first year    328 | first money day  87 | own cash  450 /  1636 | first payout  382 | fees 1,109 | -75.8% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=0 p2=0.7 f0=0.014 f1=0.024 cl=2 z=0.03 rq=0.02 lv=6.7
+          379 a year | first year    269 | first money day  93 | own cash  534 /  1602 | first payout  358 | fees 1,115 | -76.7% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=0 p2=0.7 f0=0.014 f1=0.018 cl=1 z=0.03 rq=0.02 lv=6.7
+          375 a year | first year    261 | first money day  98 | own cash  534 /  1735 | first payout  362 | fees 1,121 | -77.0% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=0 p2=0.7 f0=0.018 f1=0.024 cl=1 z=0.03 rq=0.02 lv=6.7
+STAGE1|FXIFY 1-Phase|KILLED|-75.4%
+## FXIFY 2-Step Trailing (now: FXIFY Pay Later 200K 10K)
+   now  1,641 a year | first year  1,283 | first money day 142 | own cash  105 /   346 | first payout  537 | fees   311
+          404 a year | first year    273 | first money day 106 | own cash  445 /  1513 | first payout  358 | fees   956 | -75.4% | c=0.014 m=1 p2=1 f0=0.014 f1=0.018 cl=1 z=9 rq=0.02 lv=6.7
+          397 a year | first year    305 | first money day 147 | own cash  267 /   919 | first payout  330 | fees   551 | -75.8% | c=0.018 m=0 p2=0.7 f0=0.014 f1=0.024 cl=1 z=0.03 rq=0.02 lv=6.7
+          393 a year | first year    247 | first money day 140 | own cash  267 /   926 | first payout  278 | fees   565 | -76.0% | c=0.018 m=0 p2=1 f0=0.007 f1=0.024 cl=1 z=0.03 rq=0.02 lv=6.7
+   now  1,629 a year | first year  1,195 | first money day 129 | own cash   99 /   440 | first payout  502 | fees   318
+          401 a year | first year    273 | first money day 133 | own cash  304 /   979 | first payout  332 | fees   587 | -75.4% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.024 m=0 p2=0.7 f0=0.014 f1=0.024 cl=1 z=0.03 rq=0.02 lv=6.7
+          399 a year | first year    286 | first money day 140 | own cash  267 /   890 | first payout  356 | fees   551 | -75.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=0 p2=0.7 f0=0.014 f1=0.024 cl=2 z=0.03 rq=0.02 lv=6.7
+          390 a year | first year    255 | first money day 141 | own cash  319 /   979 | first payout  332 | fees   573 | -76.0% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=0 p2=1 f0=0.014 f1=0.024 cl=1 z=0.03 rq=0.02 lv=6.7
+          376 a year | first year    239 | first money day 143 | own cash  312 /   979 | first payout  319 | fees   558 | -76.9% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c=0.018 m=0 p2=0.7 f0=0.018 f1=0.024 cl=1 z=0.03 rq=0.02 lv=6.7
+STAGE1|FXIFY 2-Step Trailing|KILLED|-75.4%
+## FundingPips 2 Step Standard 3%
+   plan C payout 73.0% | day  64 | first year  3,082 | first payout  457 | own cash average  110 | no limit:  5,134 a year, own cash   77 /  367
+   most first-year money: payout 59.0% | day  66 | first year  2,395 | first payout  556 | own cash average   92 | no limit:  3,743 a year, own cash  114 /  445 | c=0.014 m=0 p2=1 f0=0.014 f1=0.024 cl=1 z=0.05 rq=0 lv=15.84
+   most first-year money: payout 51.0% | day  52 | first year  2,360 | first payout  538 | own cash average   96 | no limit:  4,416 a year, own cash  170 /  520 | c=0.024 m=0 p2=0.7 f0=0.0165 f1=0.018 cl=2 z=9 rq=0 lv=15.84
+   best chance: payout 68.0% | day  96 | first year  1,553 | first payout  391 | own cash average   90 | no limit:  2,367 a year, own cash  111 /  334 | c=0.01 m=0 p2=1 f0=0.01 f1=0.014 cl=2 z=0.03 rq=0 lv=15.84
+   best chance: payout 67.5% | day 113 | first year  1,675 | first payout  307 | own cash average   89 | no limit:  2,637 a year, own cash  111 /  337 | c=0.01 m=0 p2=0.7 f0=0.01 f1=0.018 cl=2 z=9 rq=0 lv=15.84
+   most a year without the limit: payout 56.0% | day  49 | first year  2,241 | first payout  243 | own cash average   94 | no limit:  4,464 a year, own cash  170 /  506 | c=0.024 m=1 p2=0.7 f0=0.007 f1=0.024 cl=2 z=0.05 rq=0 lv=15.84
+   most a year without the limit: payout 51.0% | day  52 | first year  2,360 | first payout  538 | own cash average   96 | no limit:  4,416 a year, own cash  170 /  520 | c=0.024 m=0 p2=0.7 f0=0.0165 f1=0.018 cl=2 z=9 rq=0 lv=15.84
+   plan C payout 72.0% | day  64 | first year  2,736 | first payout  506 | own cash average  113 | no limit:  4,913 a year, own cash  145 /  370
+   most first-year money: payout 50.2% | day  49 | first year  2,217 | first payout  577 | own cash average   95 | no limit:  4,406 a year, own cash  170 /  562 | c=0.024 m=0 p2=1 f0=0.014 f1=0.024 cl=1 z=0.05 rq=0 lv=15.84
+   most first-year money: payout 51.5% | day  56 | first year  2,161 | first payout  566 | own cash average   95 | no limit:  4,080 a year, own cash  170 /  512 | c=0.018 m=0 p2=1 f0=0.014 f1=0.024 cl=1 z=0.05 rq=0 lv=15.84
+   best chance: payout 67.2% | day  92 | first year  1,506 | first payout  282 | own cash average   89 | no limit:  2,311 a year, own cash  111 /  378 | c=0.01 m=0 p2=1 f0=0.007 f1=0.014 cl=2 z=0.03 rq=0 lv=15.84
+   best chance: payout 64.8% | day  98 | first year  1,386 | first payout  383 | own cash average   90 | no limit:  2,088 a year, own cash  111 /  398 | c=0.01 m=0 p2=0.7 f0=0.01 f1=0.014 cl=2 z=0.03 rq=0 lv=15.84
+STAGE1|FundingPips Standard 3%|KILLED
+## FundingPips 2 Step Standard 5%
+   plan C payout 73.0% | day  64 | first year  3,082 | first payout  457 | own cash average  110 | no limit:  5,134 a year, own cash   77 /  367
+   most first-year money: payout 59.5% | day  63 | first year  2,448 | first payout  471 | own cash average  111 | no limit:  3,900 a year, own cash  137 /  478 | c=0.018 m=0 p2=0.7 f0=0.014 f1=0.024 cl=1 z=0.03 rq=0.02 lv=15.84
+   most first-year money: payout 61.0% | day  67 | first year  2,329 | first payout  332 | own cash average  108 | no limit:  3,934 a year, own cash  137 /  656 | c=0.018 m=0 p2=1 f0=0.007 f1=0.024 cl=1 z=0.03 rq=0.02 lv=15.84
+   best chance: payout 68.5% | day  98 | first year  1,551 | first payout  395 | own cash average  108 | no limit:  2,338 a year, own cash  135 /  441 | c=0.01 m=0 p2=1 f0=0.01 f1=0.014 cl=2 z=0.03 rq=0 lv=15.84
+   best chance: payout 68.5% | day 113 | first year  1,738 | first payout  307 | own cash average  107 | no limit:  2,607 a year, own cash  135 /  487 | c=0.01 m=0 p2=0.7 f0=0.01 f1=0.018 cl=2 z=9 rq=0 lv=15.84
+   most a year without the limit: payout 59.0% | day  50 | first year  2,188 | first payout  249 | own cash average  114 | no limit:  4,354 a year, own cash  139 /  616 | c=0.024 m=1 p2=0.7 f0=0.007 f1=0.024 cl=2 z=0.05 rq=0 lv=15.84
+   most a year without the limit: payout 55.5% | day  58 | first year  2,147 | first payout  280 | own cash average  115 | no limit:  4,290 a year, own cash  207 /  616 | c=0.018 m=0.5 p2=0.7 f0=0.007 f1=0.024 cl=2 z=9 rq=0.02 lv=15.84
+   plan C payout 72.0% | day  64 | first year  2,736 | first payout  506 | own cash average  113 | no limit:  4,913 a year, own cash  145 /  370
+   most first-year money: payout 53.0% | day  63 | first year  2,118 | first payout  552 | own cash average  113 | no limit:  4,118 a year, own cash  207 /  626 | c=0.018 m=0 p2=0.7 f0=0.014 f1=0.024 cl=1 z=9 rq=0.02 lv=15.84
+   most first-year money: payout 53.5% | day  62 | first year  1,908 | first payout  581 | own cash average  113 | no limit:  3,698 a year, own cash  139 /  622 | c=0.018 m=0 p2=0.7 f0=0.014 f1=0.024 cl=1 z=0.05 rq=0.02 lv=15.84
+   best chance: payout 67.0% | day  92 | first year  1,441 | first payout  291 | own cash average  108 | no limit:  2,219 a year, own cash  135 /  487 | c=0.01 m=0 p2=1 f0=0.007 f1=0.014 cl=2 z=0.03 rq=0 lv=15.84
+   best chance: payout 64.5% | day  98 | first year  1,357 | first payout  384 | own cash average  109 | no limit:  2,022 a year, own cash  135 /  517 | c=0.01 m=0 p2=0.7 f0=0.01 f1=0.014 cl=2 z=0.03 rq=0 lv=15.84
+STAGE1|FundingPips Standard 5%|KILLED

@@ -20,6 +20,7 @@ FEE2, FEE3 = 77., 111.
 DAY = 1440
 NW_FIX = os.environ.get("NW_FIX", "1") == "1"                               # 0 = the runs before the news-wait fix
 PAY_DAY = os.environ.get("PAY_DAY", "1") == "1"                             # 29 Dec: a paused bot makes no trade on the pay day either (the payout is asked for first); 0 = the runs before
+FILE_LEV = float(os.environ.get("FILE_LEV", "15"))                         # 29 Dec: size limit of the funded settings files (the runs before used 15.84)
 NEWS_EVAL = os.environ.get("NEWS_EVAL", "1") == "1"                         # 29 Dec: news trading is allowed in the challenge (official page); 0 = the runs before, which cancelled 10 winners there too
 POOLS = {"16-23": ("2016-01-01", "2024-01-01"), "24-26": ("2024-01-01", None)}
 _P = {}
@@ -234,7 +235,7 @@ def run(path, a, edge="66"):
     p = load()
     T, ent, ex = p["t"][edge], p["ent"], p["ex"]
     S, PX, PTS, MAE, MFE = (T[c] for c in ("S", "px", "pts", "mae", "mfe"))
-    cap, frac, old_news = p["cap"], p["FRAC"], p["NEWS"]
+    cap, frac, old_news = min(p["cap"], FILE_LEV), p["FRAC"], p["NEWS"]
     lo, hi = (int(np.datetime64(x, "m").astype("int64")) for x in (p["LO"], p["HI"]))
     three = a.first3 > 0
     isreset = False
@@ -323,7 +324,7 @@ def run(path, a, edge="66"):
         rk = er if not funded else a.rf3 if three else (locked if locked is not None else a.rf1 if t0 > big else a.rf0)
         lev = cap if funded else (40 / 3 if three else a.levc)
         if funded and first_chain and t0 <= paid:
-            rk, lev = a.rf00 * (a.fb[0 if bal < -1e-6 else 1 if bal < .02 * K else 2] if a.fb else 1.), a.lv00
+            rk, lev = a.rf00 * (a.fb[0 if bal < -1e-6 else 1 if bal < .02 * K else 2] if a.fb else 1.), min(a.lv00, FILE_LEV)
         if funded and not three and a.g2 and t0 > paid and pot >= a.g2[0] * FEE2:
             rk = a.g2[1]
         if not funded and a.mc != 1 and p["eff"][i] < .5:
