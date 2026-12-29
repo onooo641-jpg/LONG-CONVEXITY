@@ -1,0 +1,26 @@
+added 42 days, 2026-10-29 to 2026-12-28, winners' haircut 0.932
+clean mornings added: 7 of 25 won, +18.8 stops; 2026-10: 0 of 2, -2.1, 2026-11: 4 of 14, +15.9, 2026-12: 3 of 9, +4.9
+messy mornings added: 6 of 17 won, +16.0 stops
+money and payouts counted until 28 December of the same year
+2016 started in month 1-6: 26 starts | payout  85% | average +2,209 | typical day 68 | first payout 294
+2017 started in month 1-6: 26 starts | payout   0% | average   -145 | typical day nan | first payout nan
+2018 started in month 1-6: 26 starts | payout  73% | average   +951 | typical day 74 | first payout 322
+2019 started in month 1-6: 25 starts | payout 100% | average +4,597 | typical day 53 | first payout 320
+2020 started in month 1-6: 26 starts | payout 100% | average +1,495 | typical day 55 | first payout 379
+2021 started in month 1-6: 26 starts | payout 100% | average +4,296 | typical day 44 | first payout 578
+2022 started in month 1-6: 26 starts | payout  85% | average +2,559 | typical day 52 | first payout 206
+2023 started in month 1-6: 26 starts | payout  46% | average   +171 | typical day 90 | first payout 328
+2024 started in month 1-6: 26 starts | payout  96% | average +3,643 | typical day 99 | first payout 548
+2025 started in month 1-6: 26 starts | payout  96% | average +4,261 | typical day 77 | first payout 563
+2026 started in month 1-6: 26 starts | payout  46% | average +1,857 | typical day 51 | first payout 414
+2026 started in month 1-1: 4 starts | payout 100% | average +6,060 | typical day 44 | first payout 260
+2026 started in month 2-2: 4 starts | payout  25% | average +1,241 | typical day 28 | first payout 260
+2026 started in month 3-3: 5 starts | payout  40% | average +2,356 | typical day 38 | first payout 414
+2026 started in month 4-4: 4 starts | payout   0% | average   -149 | typical day nan | first payout nan
+2026 started in month 5-5: 4 starts | payout   0% | average   -146 | typical day nan | first payout nan
+2026 started in month 6-6: 5 starts | payout 100% | average +1,693 | typical day 123 | first payout 518
+2026 started in month 7-7: 4 starts | payout 100% | average +1,594 | typical day 98 | first payout 518
+2026 started in month 8-8: 5 starts | payout 100% | average +1,622 | typical day 67 | first payout 518
+2026 started in month 9-9: 4 starts | payout  75% | average +1,162 | typical day 39 | first payout 518
+2026 started in month 10-10: 4 starts | payout  50% | average   +201 | typical day 54 | first payout 234
+2026 started in month 1-9: 39 starts | payout  62% | average +1,728 | typical day 64 | first payout 518

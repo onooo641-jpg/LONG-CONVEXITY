@@ -49,11 +49,11 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 | 2023 | 21 / 125 | 17% | -1.4 | 52% | 85 | $361 | $992 |
 | 2024 | 32 / 121 | 26% | +57.2 | 89% | 65 | $417 | $3,414 |
 | 2025 | 31 / 124 | 25% | +55.5 | 98% | 62 | $563 | $5,027 |
-| 2026 | 26 / 98 | 26% | +43.7 | 46% so far | 51 | $414 | $674 so far |
+| 2026 | 33 / 123 | 27% | +62.5 | 46% so far | 51 | $414 | $1,857 so far |
 
-2026 counts starts from January to June, up to 28 October. All starts 2016 to 2025: 74% got a payout, first money on day 63, first payout $444, $3,073 after 12 months.
+2026 counts starts from January to June, up to 28 December. All starts 2016 to 2025: 74% got a payout, first money on day 63, first payout $444, $3,073 after 12 months.
 
-**Why 2026 looks weak:** it is cut off at 28 October (cut the same way, 2016 to 2025 make $1,723 on average, not $3,073), and only 3 of 24 clean mornings won in March and April. January and June starts all got a payout; April and May starts all lost both tries.
+**Why 2026 looks weak:** its 12 months aren't over. Cut off at 28 December in the same way, 2016 to 2025 make $2,404 on average and 2026 makes $1,857. The rest is March and April: only 3 of 24 clean mornings won, and all April and May starts lost both tries. The minute data I bought ends on 28 October; the days after that now come from FundingPips' own past prices and free minute data.
 
 **Win rate per year, trading every morning (one stop = one normal loss):**
 
