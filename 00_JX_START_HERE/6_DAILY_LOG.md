@@ -35,6 +35,24 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 **Can you see a bad year coming?** No. After a weak stretch (under 18% winners in the last 60 trades), the next 60 won 20.5%; after a normal stretch, 19.3%. The yearly swings from 16% to 22% are no bigger than plain luck around 19.6%. So a bad stretch is no reason to stop, and a good one no reason to risk more.
 
+**Win rate per year, trading every morning (one stop = one normal loss):**
+
+| Year | Wins / trades | Win rate | After costs, in stops | Longest losing run |
+|---|---|---|---|---|
+| 2016 | 49 / 254 | 19% | +12.2 | 18 |
+| 2017 | 50 / 256 | 20% | +12.9 | 25 |
+| 2018 | 41 / 256 | 16% | -9.7 | 31 |
+| 2019 | 52 / 256 | 20% | +41.2 | 14 |
+| 2020 | 46 / 259 | 18% | -14.8 | 16 |
+| 2021 | 56 / 257 | 22% | +56.3 | 15 |
+| 2022 | 55 / 258 | 21% | +42.9 | 14 |
+| 2023 | 46 / 257 | 18% | +2.7 | 32 |
+| 2024 | 56 / 257 | 22% | +78.6 | 18 |
+| 2025 | 54 / 257 | 21% | +25.9 | 13 |
+| 2026 | 54 / 255 | 21% | +32.7 | 19 |
+
+Together 559 of 2822, 20%. 2018 and 2020 lost money.
+
 **Win rate of all of 2026 (to 28 December):** 54 of 255 trades won, 21%. By month: 29, 30, 9, 10, 29, 14, 13, 24, 23, 14, 24, 42%. Longest losing run: 19 trades. January to 28 October alone was about break-even after costs; the gain came in November and December.
 
 **Win rate of the last 8 months (May to 28 December 2026):** 38 of 171 trades won, 22%. By month: 29, 14, 13, 24, 23, 14, 24, 42%. Three months lost money (June, July, October), five made money. Longest losing run: 13 trades. To 28 October from our data before costs, after that from FundingPips' own prices.

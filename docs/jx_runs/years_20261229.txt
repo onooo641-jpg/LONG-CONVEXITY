@@ -1,0 +1,14 @@
+cost share of the price 7.5e-05 | first day 2015-02-16
+2015 | 210 trades |  30 win 14.3% | before costs  -46.3 | after costs  -58.5 stops | months that lost  9 of 11 | longest losing run 28
+2016 | 254 trades |  49 win 19.3% | before costs  +28.9 | after costs  +12.2 stops | months that lost  6 of 12 | longest losing run 18
+2017 | 256 trades |  50 win 19.5% | before costs  +36.7 | after costs  +12.9 stops | months that lost  6 of 12 | longest losing run 25
+2018 | 256 trades |  41 win 16.0% | before costs   +3.8 | after costs   -9.7 stops | months that lost  8 of 12 | longest losing run 31
+2019 | 256 trades |  52 win 20.3% | before costs  +57.2 | after costs  +41.2 stops | months that lost  5 of 12 | longest losing run 14
+2020 | 259 trades |  46 win 17.8% | before costs   -4.5 | after costs  -14.8 stops | months that lost  8 of 12 | longest losing run 16
+2021 | 257 trades |  56 win 21.8% | before costs  +69.8 | after costs  +56.3 stops | months that lost  5 of 12 | longest losing run 15
+2022 | 258 trades |  55 win 21.3% | before costs  +50.0 | after costs  +42.9 stops | months that lost  5 of 12 | longest losing run 14
+2023 | 257 trades |  46 win 17.9% | before costs  +14.7 | after costs   +2.7 stops | months that lost  6 of 12 | longest losing run 32
+2024 | 257 trades |  56 win 21.8% | before costs  +92.8 | after costs  +78.6 stops | months that lost  4 of 12 | longest losing run 18
+2025 | 257 trades |  54 win 21.0% | before costs  +39.2 | after costs  +25.9 stops | months that lost  5 of 12 | longest losing run 13
+2026 | 255 trades |  54 win 21.2% | before costs  +43.3 | after costs  +32.7 stops | months that lost  5 of 12 | longest losing run 19
+all  | 3032 trades | win 19.4% | after costs +222.3 stops
