@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-28)
+# Prop-firm automation / country sentences (2026-12-29)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -141,6 +141,46 @@
 - AUTO: Except as may be the result of standard search engine or Internet browser usage, use, launch, develop, or distribute any automated system, including without limitation, any AI, spider, robot, cheat utility, scraper, or offline reader that accesses the Site, or using or launching any unauthorized script or other software.
 - AUTO: Make any unauthorized use of the Site, including collecting usernames and/or email addresses of users by electronic or other means for the purpose of sending unsolicited email, or creating user accounts by automated means or under false pretenses.
 
+## Alpha Futures — https://help.alpha-futures.com/en/articles/10573989-copy-trading
+- AUTO: Copy Trading | Alpha Futures Limited Help Center Skip to main content
+- AUTO: Copy trading in general is permitted as long as it is a single user executing the trades, and it is the single individual listed on the Alpha Futures Accounts.
+- AUTO: ​ Automated, Group, and Reverse Trading are strictly prohibited.
+- AUTO: To avoid complications with copy trading, use your smallest account/one with the least amount of profit or leverage as your leader account.
+- AUTO: Please be aware copy traders are not perfect and impose risk, even if they are available directly on your trading platform.
+
+## Alpha Futures — https://help.alpha-futures.com/en/articles/10743344-path-to-live
+- AUTO: Developing automated strategies with our in house Quantitative Team
+
+## Alpha Futures — https://help.alpha-futures.com/en/articles/10743344-path-to-live-structure
+- AUTO: Developing automated strategies with our in house Quantitative Team
+
+## Alpha Futures — https://help.alpha-futures.com/en/articles/13709629-crypto-payments
+- AUTO: Automatic billing is not possible via crypto and will need to manually make this payment via the dashboard on your rebill date.
+
+## Alpha Futures — https://help.alpha-futures.com/en/articles/18783028-alpha-daily-account-overview
+- AUTO: The additional condition Daily Accounts have is a Maximum Daily Sim Profit of $8,000, this will result in an automatic move to live.
+
+## Alpha Futures — https://help.alpha-futures.com/en/articles/9492068-monthly-subscription
+- AUTO: The Evaluation subscription automatically ends once you pass.
+
+## Alpha Futures — https://help.alpha-futures.com/en/articles/9508585-prohibited-trading-practices
+- AUTO: Can I automate my trading?
+- AUTO: Alpha Futures enforces the following guidelines on automation to maintain a fair and transparent trading environment:
+- AUTO: Alpha Futures restricts the use of automated systems designed for high-frequency trading (HFT), particularly those resulting in over 100 trades per day.
+- AUTO: Alpha Futures & Alpha Prime team are not interested in working with strategies taking 100+ trades per day, automated or not.
+- AUTO: The use of AI, bots, and other automated trading mechanisms is strictly prohibited across all account types.
+- AUTO: Semi-Automated Trading, such as a custom indicator that gives buy or sell signals, is permissible under the condition that the user manually places, monitors, and manages the trade while understanding the system and semi-automation's purpose.
+- AUTO: Any form of hands-off, continuous day and night trading, or any other type of full automation is strictly forbidden.
+- AUTO: "Tick or Micro Scalping" (trades less than 10 ticks AND less than 2 minutes)
+- AUTO: Consistently just opening and closing positions less than 2 minutes to make profits is tick scalping.
+
+## Alpha Futures — https://help.alpha-futures.com/en/articles/9523389-countries-with-limitations
+- COUNTRY: To be able to trade with us, you need to be either a resident or a citizen of a non-restricted country.
+- COUNTRY: List of restricted countries below:
+
+## Alpha Futures — https://help.alpha-futures.com/en/articles/9820801-activating-your-qualified-account
+- AUTO: We recommend this be done DURING or BEFORE your Evaluation since our Compliance Team needs to manually approve.
+
 ## AquaFunded Futures — https://aquafunded.com/forex-funded-account
 - AUTO: If you breach the rules or parameters of our forex prop firm challenge, you will automatically be disqualified and will have to start again.
 
@@ -189,7 +229,6 @@
 - AUTO: EAs المسموح بها/نسخ التداول
 - AUTO: EAs المسموح بها/نسخ التداول
 - AUTO: يُسمح باستخدام المستشارين الخبراء (EAs) على MT5 و DxTrade، بشرط أن يمتثلوا لقواعد الإستراتيجية المحظورة الخاصة بنا وألا يتم الحصول عليهم من إشارات طرف ثالث.
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: يُسمح بـ EAs إذا امتثلت لقواعد الإستراتيجية المحظورة الخاصة بنا ولم يتم الحصول عليها من إشارات الطرف الثالث.
 - AUTO: على العكس من ذلك، يُسمح باستخدام VPS، بشرط أن يتم استخدامه لـ Expert Advisors (EAs) بطريقة لا تؤدي إلى إساءة استخدام الخادم.
 - AUTO: إذا اكتشفنا أي إساءة استخدام للخادم من خلال استخدام المراجحة أو HFT أو DCA أو غيرها من الاستراتيجيات المحظورة، فسنقوم بإلغاء تنشيط الحساب على الفور وبشكل دائم.
@@ -248,7 +287,6 @@
 - AUTO: Automatisieren Sie Ihren Edge oder spiegeln Sie Ihr eigenes bewährtes System wider.
 - AUTO: Expert Advisors (EAs) sind auf MT5 und DXTrade zugelassen, sofern sie unsere Regeln für verbotene Strategien einhalten und nicht von Signalen Dritter stammen.
 - AUTO: Copytrading ist nur zwischen Ihren eigenen persönlichen Konten erlaubt
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: EAs sind zulässig, wenn sie unseren Regeln für verbotene Strategien entsprechen und nicht von Signalen Dritter stammen.
 - AUTO: Ich bestehe das Kostenlose Testversion bringt Ihnen nicht automatisch ein Konto mit Guthaben ein.
 - AUTO: Umgekehrt ist die Verwendung eines VPS zulässig, sofern er für Expert Advisors (EAs) auf eine Weise verwendet wird, die nicht zu einem Servermissbrauch führt.
@@ -323,7 +361,6 @@
 - AUTO: EA y comercio de copias
 - AUTO: Automatice su periferia o refleje su propio sistema probado.
 - AUTO: Los asesores expertos (EA) están permitidos en MT5 y DXTrade, siempre que cumplan con nuestras reglas de estrategia prohibidas y no provengan de señales de terceros.
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: Los EA están permitidos si cumplen con nuestras normas sobre estrategias prohibidas y no provienen de señales de terceros.
 - AUTO: Por el contrario, se permite el uso de un VPS, siempre que se utilice para asesores expertos (EA) de manera que no se abuse del servidor.
 - AUTO: Si detectamos algún uso indebido del servidor mediante el uso del arbitraje, el HFT, el DCA u otras estrategias prohibidas, desactivaremos la cuenta de forma inmediata y permanente.
@@ -401,7 +438,6 @@
 - AUTO: Automatisez votre Edge ou reproduisez votre propre système éprouvé.
 - AUTO: Les Expert Advisors (EA) sont autorisés sur MT5 et DXtrade, à condition qu'ils respectent nos règles de stratégie interdite et ne proviennent pas de signaux tiers.
 - AUTO: Le copy trading n'est autorisé qu'entre vos comptes personnels
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: Les EA sont autorisés s'ils sont conformes à nos règles de stratégie interdite et ne proviennent pas de signaux tiers.
 - AUTO: Le copy trading n'est autorisé qu'entre vos comptes personnels.
 - AUTO: En passant le Essai gratuit ne vous permet pas d'obtenir automatiquement un compte approvisionné.
@@ -474,7 +510,6 @@
 - AUTO: Automate your edge or mirror your own proven system.
 - AUTO: Expert Advisors (EAs) are permitted on MT5 and DXtrade, provided they comply with our prohibited-strategy rules and are not sourced from third-party signals.
 - AUTO: Copy trading is permitted only between your own personal accounts
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: EAs are allowed if they comply with our prohibited-strategy rules and are not sourced from third-party signals.
 - AUTO: Copy trading is allowed only between your own personal accounts.
 - AUTO: Passing the Free Trial does not automatically earn you a funded account.
@@ -502,7 +537,6 @@
 
 ## Audacity Capital — https://audacitycapital.co.uk/hi/funded-trader-program/
 - AUTO: अपने किनारे को स्वचालित करें या अपनी खुद की सिद्ध प्रणाली को प्रतिबिंबित करें। MT5 और DxTrade पर विशेषज्ञ सलाहकारों (EA) को अनुमति दी जाती है, बशर्ते वे हमारे प्रतिबंधित-रणनीति नियमों का अनुपालन करते हैं और उन्हें तृतीय-पक्ष संकेतों से प्राप्त नहीं किया जाता है। कॉपी ट्रेडिंग की अनुमति केवल आपके अपने व्यक्तिगत खातों के बीच ही दी जाती है
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: इसके विपरीत, VPS के उपयोग की अनुमति है, बशर्ते इसका उपयोग विशेषज्ञ सलाहकारों (EAs) के लिए इस तरीके से किया जाए, जिसके परिणामस्वरूप सर्वर का दुरुपयोग न हो।
 - AUTO: आपको अन्य WiFi नेटवर्क का उपयोग करके व्यापार करने की अनुमति है। हालांकि, कृपया ध्यान रखें कि हमारी जोखिम टीम व्यापारियों के खातों की बारीकी से निगरानी कर रही है। यदि हम आर्बिट्रेज, HFT, DCA, या अन्य निषिद्ध रणनीतियों के उपयोग के माध्यम से किसी भी सर्वर के दुरुपयोग का पता लगाते हैं, तो हम खाते को तुरंत और स्थायी रूप से निष्क्रिय कर देंगे। समझने के लिए धन्यवाद।
 - AUTO: हाई-फ़्रीक्वेंसी ट्रेडिंग (HFT)
@@ -540,7 +574,6 @@
 - AUTO: Automatizza il tuo edge o rispecchia il tuo sistema collaudato.
 - AUTO: Gli Expert Advisor (EA) sono ammessi su MT5 e DXtrade, a condizione che rispettino le nostre regole strategiche proibite e non provengano da segnali di terze parti.
 - AUTO: Il copy trading è consentito solo tra i tuoi conti personali
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: Gli EA sono consentiti se rispettano le nostre regole strategiche proibite e non provengono da segnali di terze parti.
 - AUTO: Il copy trading è consentito solo tra i tuoi account personali.
 - AUTO: Passando il Prova gratuita non ti fa guadagnare automaticamente un conto finanziato.
@@ -610,7 +643,6 @@
 
 ## Audacity Capital — https://audacitycapital.co.uk/ja/funded-trader-program/
 - AUTO: エッジを自動化するか、実績のある独自のシステムをミラーリングします。エキスパートアドバイザー (EA) がMT5とDxTradeで許可されているのは、禁止されているストラテジールールを遵守し、第三者のシグナルをソースとしていない場合に限ります。コピートレードは、ご自身の個人口座間でのみ許可されています。
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: 逆に、VPSの使用は許可されます。ただし、サーバーの悪用を招かない方法でエキスパートアドバイザー（EA）が使用される場合に限ります。
 - AUTO: 他のWiFiネットワークを使用して取引することができます。ただし、リスクチームはトレーダーの口座を綿密に監視していることにご注意ください。アービトラージ、HFT、DCA、その他禁止されているストラテジーの使用によるサーバーの悪用を発見した場合、そのアカウントを即時かつ永久に無効にします。ご理解のほどよろしくお願いします。
 - AUTO: 高頻度取引（HFT）ボット、エキスパートアドバイザー（EA）、およびHFTアルゴリズムの使用は、いかなる状況においても当社のプラットフォームでは許可されていません。
@@ -676,7 +708,6 @@
 - AUTO: EAs e comércio de cópias
 - AUTO: Automatize sua borda ou espelhe seu próprio sistema comprovado.
 - AUTO: Os Expert Advisors (EAs) são permitidos no MT5 e no DXTrade, desde que cumpram nossas regras de estratégia proibida e não sejam provenientes de sinais de terceiros.
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: Os EAs são permitidos se cumprirem nossas regras de estratégia proibida e não forem provenientes de sinais de terceiros.
 - AUTO: Passando pelo Teste gratuito não gera automaticamente uma conta financiada para você.
 - AUTO: Por outro lado, o uso de um VPS é permitido, desde que seja utilizado para Expert Advisors (EAs) de uma maneira que não resulte em abuso de servidor.
@@ -745,7 +776,6 @@
 - AUTO: Разрешены eaS /Копи-трейдинг
 - AUTO: Разрешены eaS /Копи-трейдинг
 - AUTO: Разрешены eaS /Копи-трейдинг
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: И наоборот, использование VPS разрешено при условии, что он используется для советников (EA) таким образом, чтобы не привести к злоупотреблениям сервером.
 - AUTO: Если мы обнаружим какое-либо злоупотребление сервером в результате использования арбитража, HFT, DCA или других запрещенных стратегий, мы немедленно и навсегда деактивируем учетную запись.
 - AUTO: Высокочастотная торговля (HFT)
@@ -832,7 +862,6 @@
 - AUTO: I-automate ang iyong gilid o salamin ang iyong sariling napatunayan na sistema.
 - AUTO: Pinapayagan ang Expert Advisors (EA) sa MT5 at DxTrade, sa kondisyon na sumusunod sila sa aming mga panuntunan sa ipinagbabawal na diskarte at hindi pinagmumulan mula sa mga signal ng third-party.
 - AUTO: Pinapayagan lamang ang pag-copy trading sa pagitan ng iyong sariling personal na account
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: Sa kabaligtaran, pinapayagan ang paggamit ng isang VPS, sa kondisyon na ginagamit ito para sa Expert Advisors (EA) sa isang paraan na hindi nagreresulta sa pag-abuso sa server.
 - AUTO: Kung nakita namin ang anumang pang-aabuso sa server sa pamamagitan ng paggamit ng arbitrage, HFT, DCA, o iba pang mga ipinagbabawal na diskarte, agad at permanenteng i-deactivate namin ang account.
 - AUTO: Pinapayagan ba ang scalping?
@@ -901,7 +930,6 @@
 - AUTO: EA'lara İzin Verilen/Kopya Ticareti
 - AUTO: EA'lar ve Kopya Ticareti
 - AUTO: Yasaklanmış strateji kurallarımıza uymaları ve üçüncü taraf sinyallerinden kaynaklanmaması koşuluyla MT5 ve DXTrade'de Uzman Danışmanlara (EA'lar) izin verilir.
-- AUTO: #3 Scalp_King +12.9%
 - AUTO: EA'lara yasaklanmış strateji kurallarımıza uyuyorlarsa ve üçüncü taraf sinyallerinden kaynaklanmadıkları takdirde izin verilir.
 - AUTO: Tersine, Uzman Danışmanlar (EA) için sunucu kötüye kullanımına yol açmayacak şekilde kullanılması koşuluyla VPS kullanımına izin verilir.
 - AUTO: Arbitraj, HFT, DCA veya diğer yasaklanmış stratejiler yoluyla herhangi bir sunucu kötüye kullanımı tespit edersek, hesabı derhal ve kalıcı olarak devre dışı bırakırız.
@@ -1582,9 +1610,6 @@
 ## City Traders Imperium — https://citytradersimperium.com/what-is-drawdown-in-prop-trading/
 - AUTO: Use platform alerts or automation to lock you out.
 
-## Crypto Fund Trader — https://cryptofundtrader.com/
-- AUTO: ea�c��/ ��S��p^�#%g�d�8�r�����r��ȿџ��@]T.��CxQ���h�Q2�M~p~~Ng�qz��...�Xu>y�]N���V��Q=�5���٭J�� +ֳSG�f�e����?��G�8�JY���i��)�Wbk8����
-
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
 - AUTO: Fast, automated systems
@@ -1902,105 +1927,6 @@
 - AUTO: Connect/Disconnect : To manually connect or disconnect.
 - AUTO: Order Confirmation After Alerts :
 
-## E8 Futures — https://help.e8markets.com/en/articles/11769446-daily-drawdown
-- AUTO: Coach Play: Never let your manual risk reach the 4% limit.
-- AUTO: Bear in mind that after the account breaches your loss level, the system will enforce closing the position automatically, which might take a while.
-
-## E8 Futures — https://help.e8markets.com/en/articles/11775980-e8-one
-- AUTO: E8 Markets allows copy trading across all accounts, including SimFi™ challenge and SimFI™ Performance accounts or other personal accounts, as long as these accounts belong to you.
-
-## E8 Futures — https://help.e8markets.com/en/articles/11782996-trailing-drawdown
-- AUTO: After the account breaches your loss level, the system will enforce closing the position automatically, which might take a while.
-
-## E8 Futures — https://help.e8markets.com/en/articles/13653031-static-drawdown
-- AUTO: Bear in mind that after the account breaches your loss level, the system will enforce closing the position automatically, which might take a while.
-
-## E8 Futures — https://help.e8markets.com/en/articles/15274219-e8-pro
-- AUTO: E8 Markets allows copy trading across all accounts, including SimFi™ challenge and SimFI™ Performance accounts or personal accounts, as long as these accounts belong to you.
-
-## E8 Futures — https://help.e8markets.com/en/articles/18310577-e8-classic-v-2
-- AUTO: E8 Markets allows copy trading across all accounts, including SimFi™ challenge and SimFI™ Performance accounts or personal accounts, as long as these accounts belong to you.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/10155917-max-available-contract-sizes
-- AUTO: The account scales automatically at the start of each new trading day.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/10209270-trading-policies-and-prohibited-trading-strategies
-- AUTO: Semi-Automated or Fully-Automated Trading, such as trading bots, AI tools, HFT trading (more than 300 trades per day), etc.
-- AUTO: Tick Scalping - A minimum of 50% of all profits must come from trades with a holding period of no less than 10 seconds.
-- AUTO: This includes, but is not limited to, reliance on micro-scalping during illiquid market hours, trading illiquid instruments, excessive or disproportionate risk-taking, account rolling, or any behavior that would not reasonably translate to real market execution.
-- AUTO: We do not allow teams to make the same trades or copy trades on our simulated platform, and we also do NOT permit signal services.
-- AUTO: ​ Copy trading across your own accounts is allowed, including across SimFi Challenge Accounts, SimFi Performance Accounts, or any personal accounts, as long as all accounts belong to you and you alone.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/11755943-e8-signature
-- AUTO: E8 Markets allows copy trading across all accounts, including SimFi™ challenge and SimFI™ Performance accounts or personal accounts, as long as these accounts belong to you.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/11864596-eod-dynamic-drawdown
-- AUTO: After the account breaches your loss level, the system will enforce closing the position automatically, which might take a while.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/13941837-tax-information
-- AUTO: W-8 Form is being automatically provided by our third-party processors for payouts (such as WorkMarket or Rise).
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/14352481-thomas-gibbs-promotion
-- AUTO: This is an automatic process, and you will receive a new account within 60-120 minutes after the failure.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/15030237-friends-program
-- AUTO: Any credits you have collected are automatically deducted from the total price of the Challenge at checkout.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast
-- COUNTRY: ​ Rise unsupported countries and unsupported States or Territories in the USA
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/15285298-what-is-e8x-dashboard
-- AUTO: The dashboard is being updated every 60 seconds automatically.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/15935817-e8-zero-starter-and-max
-- AUTO: E8 Markets allows copy trading across all accounts, including SimFi™ challenge and SimFI™ Performance accounts or personal accounts, as long as these accounts belong to you.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/5514275-can-i-try-e8-markets-for-free
-- AUTO: Please note that all trial accounts are automatically closed after 30 days from the date the account was created.
-- AUTO: If you're within your limit (2 free trials every 28 days), your trial account is created automatically - no checkout, no manual setup.
-- AUTO: All the same conditions and limits above still apply - trial accounts are not eligible for payouts and close automatically after 30 days.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/5514278-accepted-countries
-- COUNTRY: List of restricted countries.
-- COUNTRY: Rise unsupported countries and US states/territories
-- COUNTRY: Due to regulatory requirements and the policies of our platform and payment partners, we can not accept traders from the countries below.
-- COUNTRY: Restricted country list (Classic markets + Perpetuals):
-- COUNTRY: Restricted country list (Futures):
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/6463833-is-verification-required
-- AUTO: Our team manually rechecks your verification details within 24 hours before your Performance account is ready.
-- AUTO: Manual check by our team
-- AUTO: It is automated and usually takes only a few minutes.
-- AUTO: (It takes too long to finish) Verification is automatic and should be finished within a few minutes.
-- AUTO: To sign ESPA, you need to access it with a password code that is automatically sent to your email.
-- COUNTRY: If you are temporarily traveling to a country that is not accepted , you can still use your account there.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/9448427-can-i-get-a-custom-discount-code-for-my-community
-- AUTO: If they use your affiliate link, the custom code will be automatically applied at checkout when making the purchase.
-- AUTO: Before it is approved, we need to manually check it if it meets our guidelines.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/9453455-are-there-currently-any-discounts
-- AUTO: No need to buy anything; once you are verified, entry is automatic.
-- COUNTRY: Make sure you are registered, verified, and not from a restricted country for Classic Markets/perpetuals .
-- COUNTRY: Your country might also be restricted for other reasons - full list here .
-
-## E8 Futures — https://helpfutures.e8markets.com/en/articles/9453469-can-i-copy-trades-or-trade-as-a-team
-- AUTO: Can I copy trades or trade as a team?
-- AUTO: Can I copy trades or trade as a team?
-- AUTO: Can I copy trades or trade as a team?
-- AUTO: Copy trading, signals, team trading
-- AUTO: E8 Markets allows copy trading across all accounts, including SimFi™ Challenge account and SimFi™ Performance account or personal accounts, as long as these accounts belong to you.
-- AUTO: We do not allow teams to make the same trades or copy trades on our simulated platform, and we also do NOT permit signal services.
-
-## E8 Futures — https://helpfutures.e8markets.com/en/collections/10983843-products-rules
-- AUTO: Can I copy trades or trade as a team?
-
-## E8 Futures — https://helpfutures.e8markets.com/en/collections/11069608-general-rules
-- AUTO: Can I copy trades or trade as a team?
-
-## E8 Futures — https://helpfutures.e8markets.com/tr/articles/11864596-eod-dynamic-drawdown
-- AUTO: After the account breaches your loss level, the system will enforce closing the position automatically, which might take a while.
-
 ## E8 Markets — https://e8markets.com/
 - AUTO: ALG Algorand ALGOUSD
 - AUTO: ALG Algorand ALGOUSD
@@ -2042,11 +1968,6 @@
 
 ## Earn2Trade — https://help.earn2trade.com/en/articles/3224526-are-there-any-restrictions-on-when-i-can-trade-in-my-evaluation-account
 - AUTO: Earn2Trade® Access: Access follows the same approved CME trading hours, with approved trading times automatically enforced before market close (see Access Evaluation Rules ).
-
-## Earn2Trade — https://help.earn2trade.com/en/articles/5660666-can-i-have-multiple-trader-career-path-gauntlet-mini-and-live-livesim-accounts
-- AUTO: Understand our policy for multiple accounts and the use of copy trading, which is forbidden.
-- AUTO: Am I Allowed to Copy Trades Across Multiple Accounts?
-- AUTO: Am I Allowed to Copy Trades Across Multiple Accounts?
 
 ## Earn2Trade — https://www.earn2trade.com/
 - AUTO: Every account has a contract limit, which is enforced automatically by the system.
@@ -2094,9 +2015,6 @@
 - AUTO: Inquiries submitted via live chat, electronic mail, or messaging platforms may be initially processed or responded to by automated artificial intelligence (AI) systems.
 - AUTO: Automated responses are provided solely for informational and convenience purposes.
 - AUTO: Customers retain the right to request human agent intervention, and human support personnel remain available to address complex inquiries or verify automated responses.
-
-## Earn2Trade — https://www.earn2trade.com/purchase
-- AUTO: * These rules are monitored automatically by the system and do not cause account failure.
 
 ## Earn2Trade — https://www.earn2trade.com/terms-and-conditions
 - AUTO: and your membership will automatically cancel.
@@ -2360,7 +2278,7 @@
 - AUTO: Also, please keep in mind that the platform’s servers have an API limit on the number of orders per predefined time period.
 
 ## FTMO — https://ftmo.com/en/futures/faq/how-does-the-transfer-to-a-live-funded-account-work/
-- AUTO: If you have profit that is eligible for a payout but you have not requested it yet, we automatically process one additional payout at the maximum available amount.
+- AUTO: If you have eligible profit that you haven’t requested, we will automatically process all eligible Payouts across your Sim-Funded Accounts, each for its eligible amount.
 
 ## FTMO — https://ftmo.com/en/futures/faq/i-paid-for-my-evaluation-when-will-i-get-the-account/
 - AUTO: Evaluation accounts are created automatically, usually within an hour of your payment.
@@ -2542,8 +2460,15 @@
 ## FXIFY — https://fxify.com/blog/funded-trader-day-trading-memes/
 - AUTO: Set an alert at your level and step away from the screen.
 
+## FXIFY — https://fxify.com/blog/why-most-traders-never-get-a-payout/
+- AUTO: EAs are not permitted on Instant Funding tier.
+- AUTO: Manual trading only.
+
 ## FXIFY — https://fxify.com/faqs/all-faqs
 - AUTO: If you have trades open, they will automatically closed.
+
+## FXIFY — https://fxify.com/faqs/all-faqs/if-i-breach-the-rules-what-happens-next/
+- AUTO: In the event of breaching any of the trading parameters (such as breaching the Daily Drawdown or the MAX Drawdown or any other parameter, depending on the account plan), the account will be automatically invalid and ultimately you will not be able to continue trading on that particular account.
 
 ## FXIFY — https://fxify.com/faqs/dxtrade
 - AUTO: Where can I view all my previously set Alerts?
@@ -2558,6 +2483,9 @@
 
 ## FXIFY — https://fxify.com/faqs/educational-course
 - AUTO: Prohibited strategies are the same as FXIFY challenges, with the exception that on Instant Funded, no EA’s, bots or copytraders are allowed.
+
+## FXIFY — https://fxify.com/pass-now-pay-later/
+- AUTO: Use Expert Advisors within FXIFY’s trading rules.
 
 ## Finotive Funding (CFD plan) — https://finotivefunding.com/ar/terms-and-conditions
 - AUTO: Suspension, Termination, Manual Review, and Permanent Exclusion
@@ -3202,12 +3130,13 @@
 
 ## Funded Futures Network — https://fundedfuturesnetwork.com/faq
 - AUTO: How many accounts can I copy trade?
-- AUTO: You can copy trade a maximum of 5 accounts.
+- AUTO: You can copy trade a maximum of 5 accounts at one time, across all of your accounts and phases.
+- AUTO: The automatic close does not run on those days, and an open trade fails the account.
+- AUTO: A reset on or after October 22, 2026 moves the account to the current payout caps and HFT rule.
 - AUTO: Can I use my trading bot?
-- AUTO: Automated trading is allowed but at the discretion of FFN.
-- AUTO: Any traders implementing HFT trading bots or attempting to exploit the simulated environment will lose access to their account.
-- AUTO: This amount is cumulative across all of your accounts and you are not permitted to request several withdrawals across several accounts if they are copy traded.
-- AUTO: For example, if you copy trade 5 accounts and withdraw from 2 of them, only those 2 accounts have their consistency reset: the other 3 are unaffected.
+- AUTO: Automated trading of your own strategy is allowed, at the discretion of FFN.
+- AUTO: High-frequency trading is measured each trading day (6:00 PM ET to 5:00 PM ET) and applies to manual and automated trading:
+- AUTO: Accounts that do not meet this are cancelled automatically, without warning.
 - COUNTRY: Which Countries Are Restricted?
 - COUNTRY: For the full list of restricted countries and available trading products, see our Country Restrictions & Product List article.
 
@@ -3278,11 +3207,6 @@
 - AUTO: Is tick scalping legal?
 - COUNTRY: Are any countries restricted on FundedNext CFDs?
 
-## FundedNext Futures — https://fundednext.com/aml-policy
-- AUTO: In adherence to the legal obligations, a meticulous manual approval process is diligently undertaken for each transaction, employing the principles of due diligence.
-- AUTO: Within GrowthNext F.Z.E., a distinct and dedicated risk management unit exists, tasked with the meticulous manual examination of individual client profiles.
-- AUTO: conducts a meticulous manual review and approval of each transaction, applying the principles of due diligence.
-
 ## FundedNext Futures — https://fundednext.com/cfd-challenge-terms
 - AUTO: Risk Controls; Automatic Restrictions; Platform Integrity
 - AUTO: The Customer acknowledges that risk controls and enforcement measures may be applied automatically, including restricting trading and/or disabling functions when loss limits are reached.
@@ -3300,13 +3224,6 @@
 - AUTO: Without limitation, prohibited patterns may include excessive one-sided exposure, repeated "all-in" bets, grid trading, tick scalping, unrealistic order patterns, artificial trade fragmentation, account rolling, abusive patterns, or any comparable pattern which the Provider reasonably determines to be inconsistent with the evaluation purpose and indicative of abuse, manipulation, or circumvention.
 - AUTO: The Customer must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
 - AUTO: The Provider may apply measures, including through automated or manual systems, it deems appropriate to protect programme integrity, including warnings, restrictions, suspensions, profit adjustments, disqualification, termination, denial of progression, and permanent bans, and/or the withholding, suspension, adjustment, reversal, denial, or set-off of any Performance Reward.
-
-## FundedNext Futures — https://fundednext.com/cookie-policy
-- AUTO: Most browsers automatically accept cookies by default.
-- AUTO: Enabling these cookies is automatic and cannot be turned off, as they are necessary for the operation of the Website.
-- AUTO: In the case of automated processing based on your consent or performance of the contract, you have the right to receive the data in a structured, commonly used and machine-readable format and to have them transmitted by us to another personal data controller.
-- AUTO: Right not to be the subject of automated decision-making
-- AUTO: Except where processing is necessary for entering into, or performance of, a contract, where this is permitted by applicable law, or based on your express consent, you have the right not to be the subject of any decision which is based solely on automated processing, including profiling, which produces legal effects concerning you or similarly affects you to a significant extent.
 
 ## FundedNext Futures — https://fundednext.com/futures-challenge-terms
 - AUTO: Upon reaching or exceeding the applicable Maximum Loss Limit (MLL) or Daily Loss Limit (DLL), FundedNext reserves the right to automatically restrict trading activity on the affected account for a certain period of time or indefinitely.
@@ -3364,6 +3281,45 @@
 - AUTO: the right to request review in relation to certain automated decisions, where applicable law so provides; and
 
 ## FundedNext Futures — https://fundednext.com/terms-of-service
+- AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
+- AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
+- AUTO: To preserve the integrity of the Services and prevent abuse, the Provider may impose limits on the number of Orders/Accounts that a User may purchase, maintain or operate, including on the basis of reasonable linkage indicators (for example, related accounts, common control, shared payment methods, same residence, IP address, device or other connection signals).
+- AUTO: The Provider may supplement, detail and clarify the Trading Rules through FAQs, guides, manuals, operational notices and communications on the Platform, provided that such supplements do not contradict the contractual core of the purchased product.
+- AUTO: (h) Copy Trading; Mirroring; Signal Following (Without Authorisation).
+- AUTO: Copy trading, mirroring, signal following, trade replication or any substantially similar activity (whether manual or automated) is prohibited unless expressly authorised in writing by the Provider and permitted under the applicable programme rules.
+- AUTO: For the avoidance of doubt, any replication of another person's trading activity, or systematic execution of trades based primarily on external signals, shared instructions, or third-party trade streams, may be treated as prohibited copying/mirroring.
+- AUTO: The User must not sell, assign, lease, sublicense, share credentials, grant remote access, permit use by third parties, or use account management services, unauthorised copy trading, "passing services", or any third-party management arrangement (whether paid or unpaid).
+- AUTO: This includes use of VPNs, proxies, emulators, device spoofing, automation intended to circumvent controls, or any similar method.
+- AUTO: (m) Unauthorised Automation; HFT; Mass-Order Behaviour; Platform Overload.
+- AUTO: The User must not use bots, scripts, algorithms, software, AI agents, or automated methods not expressly authorised by the Provider.
+- AUTO: Even where certain tools may be permitted under programme rules, the User must not use automation, high-frequency execution, mass-order behaviour, or mass data entry intended to manipulate platform behaviour, overload systems, interfere with monitoring, degrade performance, or create an unfair advantage.
+- AUTO: Without limitation, prohibited patterns may include excessive one-sided exposure, repeated "all-in" bets, grid trading, tick scalping, unrealistic order patterns, artificial trade fragmentation, account rolling, or any comparable pattern which the Provider reasonably determines to be inconsistent with the evaluation purpose and indicative of abuse, manipulation, or circumvention.
+- AUTO: The User must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
+- AUTO: In making such determinations, the Provider may take into account, without limitation, trading records, account activity, device and access data, payment records, technical indicators, compliance findings, antifraud signals, account linkage analysis, behavioural patterns and any other information the Provider reasonably considers relevant.
+- AUTO: The mere achievement of numerical targets, performance parameters or positive results in Simulated Trading does not, in itself, create an automatic entitlement to any Performance Reward.
+- AUTO: (c) engaging in scraping, crawling, harvesting, data mining or using robots, scripts or automated systems to access the Website/Services, extract data, circumvent rules, test limits, exploit latencies or manipulate evaluations — except for the use of automation (EAs/algorithms) only when expressly permitted by the Trading Rules and within the authorised platform;
+- AUTO: Such changes shall not create an automatic right to indemnification, refund or compensation for the User, except where mandatory laws provide otherwise.
+- AUTO: (e) application of enforcement measures, automatic blocks, invalidations, restrictions, corrections or adjustments arising from breach of these Terms, the Trading Rules, the Programme Parameters, compliance policies or legal requirements;
+- AUTO: (e) exploitation of technical failures, latency, feed inconsistencies, prohibited automation, prohibited arbitrage or any Prohibited Conduct;
+- AUTO: The Provider may adopt cumulative and progressive measures, including partial suspension, automatic blocks, functional restrictions and permanent termination.
+- AUTO: Termination alone shall not create any automatic right to refund, compensation or Performance Reward payment, unless expressly provided in an applicable specific policy or required by mandatory law.
+- AUTO: The User understands and accepts that the Provider may use automated systems and tools incorporating artificial intelligence to support the operation, monitoring, and technical support of the Services.
+- AUTO: Unless unequivocally proven otherwise, Formal Notices sent by e-mail shall be deemed received on the date and time of sending, according to the sender's electronic records, provided that no automatic permanent delivery failure message ("hard bounce") is generated.
+- COUNTRY: "Restricted Jurisdictions" means any country, territory, jurisdiction, locality or category of persons in respect of which the Provider does not offer or restricts access to one or more Services (including specifically CFDs and/or Futures products), for regulatory, compliance, sanctions, risk mitigation, Third Party requirements (including PSPs), or commercial decision reasons.
+
+## FundedNext Futures — https://fundednext.com/usa/aml-policy
+- AUTO: In adherence to the legal obligations, a meticulous manual approval process is diligently undertaken for each transaction, employing the principles of due diligence.
+- AUTO: Within GrowthNext F.Z.E., a distinct and dedicated risk management unit exists, tasked with the meticulous manual examination of individual client profiles.
+- AUTO: conducts a meticulous manual review and approval of each transaction, applying the principles of due diligence.
+
+## FundedNext Futures — https://fundednext.com/usa/cookie-policy
+- AUTO: Most browsers automatically accept cookies by default.
+- AUTO: Enabling these cookies is automatic and cannot be turned off, as they are necessary for the operation of the Website.
+- AUTO: In the case of automated processing based on your consent or performance of the contract, you have the right to receive the data in a structured, commonly used and machine-readable format and to have them transmitted by us to another personal data controller.
+- AUTO: Right not to be the subject of automated decision-making
+- AUTO: Except where processing is necessary for entering into, or performance of, a contract, where this is permitted by applicable law, or based on your express consent, you have the right not to be the subject of any decision which is based solely on automated processing, including profiling, which produces legal effects concerning you or similarly affects you to a significant extent.
+
+## FundedNext Futures — https://fundednext.com/usa/terms-of-service
 - AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
 - AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
 - AUTO: To preserve the integrity of the Services and prevent abuse, the Provider may impose limits on the number of Orders/Accounts that a User may purchase, maintain or operate, including on the basis of reasonable linkage indicators (for example, related accounts, common control, shared payment methods, same residence, IP address, device or other connection signals).
@@ -3936,6 +3892,7 @@
 - AUTO: Якщо ви обираєте Bybit, підключіть свій біржовий акаунт через безпечний API.
 
 ## Legends Trading — https://legendstrading.com/crypto-prop-firm-no-evaluation
+- AUTO: Legend app review The legend.trade app's fees, deposits, copy trading and free accounts.
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Legends Trading — https://legendstrading.com/faq
@@ -5218,27 +5175,11 @@
 - AUTO: Notwithstanding the foregoing, the Company prohibits use of any Automated Trading Software owned or developed by any third party other than the User.
 - AUTO: The use of Automated Trading Software does not guarantee the User’s success at the Evaluation of Professional stage and the Company’s approval of any Automated Trading Software shall not be deemed as endorsement or guarantee of success.
 
-## Top One Futures — https://help.toponefutures.com/en/articles/10907463-what-is-the-maximum-number-of-accounts-i-can-trade
-- AUTO: The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
-- AUTO: This article lists the maximum per category, the total capacity, and the restrictions that apply to Live Funded accounts and copy trading .
-- AUTO: Your responsibility: our checkout does not automatically stop you from purchasing beyond these limits.
-- AUTO: Copy trading restrictions
-- AUTO: However, the following forms of copy trading are strictly prohibited :
-- AUTO: Copy trading between your accounts and another person's accounts, regardless of your relationship to that trader (even a family member or roommate).
-- AUTO: Copy trading across different account types or different account sizes, for example mirroring the same trades between an Elite ACCESS account and an Ignite account, or between a 50K and a 150K account.
-- AUTO: See our Copy Trading Policy for the full details.
-- AUTO: Account limits and copy trading restrictions are standard industry practices designed to protect the integrity of the trading ecosystem.
-
-## Top One Futures — https://help.toponefutures.com/en/articles/11532971-what-is-the-limit-for-funded-accounts-per-household
-- AUTO: The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
-- AUTO: Our checkout does not automatically stop purchases beyond these limits, so it is your responsibility to keep track of them.
-- AUTO: Copy trading restrictions
-- AUTO: While multiple individuals in a household can have their own accounts (subject to the limits above), copy trading between different users is strictly prohibited .
-- AUTO: Household limits and copy trading restrictions are standard industry practices designed to protect the integrity of the trading ecosystem.
-
-## Top One Futures — https://help.toponefutures.com/en/articles/11680891-copy-trading-policy
-- AUTO: Copy Trading Policy | Top One Futures Help Center Skip to main content
-- AUTO: Our copy trading policy: same type and same size only, what counts as prohibited copy trading, correlated assets, and your responsibility when using a trade copier.
+## Top One Futures — https://faq.toponefutures.com/articles/copy-trading-policy
+- AUTO: Copy Trading Policy · Top One Futures Help center
+- AUTO: What counts as prohibited copy trading?
+- AUTO: What does "individual trading responsibility" mean for copy trading?
+- AUTO: Note on copy trading between firms Your responsibility for copy trading adjustments and outcomes More related articles
 - AUTO: Top One Futures allows you to copy trades to manage multiple accounts efficiently.
 - AUTO: However, to maintain risk integrity, copy trading is strictly limited to accounts of the exact same type and exact same size .
 - AUTO: Mixing different account programs, sizes, or trying to bypass these rules through manual mirroring or correlated assets is a strict violation of our terms.
@@ -5246,8 +5187,7 @@
 - AUTO: What counts as prohibited copy trading?
 - AUTO: Copy trading violations are not just limited to software settings.
 - AUTO: The following actions are classified as unauthorized copy trading :
-- AUTO: Manual mirroring (delayed entries)
-- AUTO: Manually entering the same trade across different account types or sizes to copy your own positions.
+- AUTO: Manual mirroring (delayed entries) Manually entering the same trade across different account types or sizes to copy your own positions.
 - AUTO: If you buy or sell the same instrument across mismatched accounts, even if it is minutes or an hour later, it is still classified as copy trading.
 - AUTO: As long as the position is still active on your first account and the different account size or type goes in the same direction as well, it is classified as copy trading
 - AUTO: Violating this Copy Trading Policy is treated as a prohibited trading practice.
@@ -5258,17 +5198,91 @@
 - AUTO: Signal following, group trading, or mirroring someone else’s trades is also strictly prohibited.
 - AUTO: Your responsibility for copy trading adjustments and outcomes
 - AUTO: Each trader is solely responsible for the configuration, supervision, and final outcomes of all trades executed via third-party copy trading software.
-- AUTO: We cannot void losses, reset accounts, or provide refunds for trades originated by external software, regardless of whether the trader manually initiated the trade or not
+- AUTO: No reversals We cannot void losses, reset accounts, or provide refunds for trades originated by external software, regardless of whether the trader manually initiated the trade or not
 - AUTO: Pre-trade requirement: it is crucial that you test and verify your copy trading settings thoroughly in a simulated environment before active trading to ensure accurate replication and alignment with your risk management strategy.
-- AUTO: Can I Use EA's/Bots?
+- AUTO: • Can I Use EA's/Bots?
+- AUTO: Help Copy Trading Policy
+- AUTO: What counts as prohibited copy trading?
+- AUTO: What does "individual trading responsibility" mean for copy trading?
+- AUTO: Note on copy trading between firms Your responsibility for copy trading adjustments and outcomes More related articles
+- AUTO: Top One Futures allows you to copy trades to manage multiple accounts efficiently.
 
-## Top One Futures — https://help.toponefutures.com/en/collections/12160208-general-rules
-- AUTO: The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
-- AUTO: The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
-- AUTO: Copy Trading Policy Our copy trading policy: same type and same size only, what counts as prohibited copy trading, correlated assets, and your responsibility when using a trade copier.
+## Top One Futures — https://faq.toponefutures.com/articles/no-consistency-rule-in-evaluation-accounts
+- AUTO: More flexibility in trading strategies Whether you are scalping or intraday trading, you won't be restricted by a consistency rule for your Evaluation.
+- AUTO: More flexibility in trading strategies Whether you are scalping or intraday trading, you won't be restricted by a consistency rule for your Evaluation.
+
+## Top One Futures — https://faq.toponefutures.com/articles/what-is-the-limit-for-funded-accounts-per-household
+- AUTO: Maximum funded accounts per household Purchase limits The Live Funded account restriction Copy trading restrictions Why do we have these rules?
+- AUTO: Our checkout does not automatically stop purchases beyond these limits, so it is your responsibility to keep track of them.
+- AUTO: Copy trading restrictions
+- AUTO: While multiple individuals in a household can have their own accounts (subject to the limits above), copy trading between different users is strictly prohibited .
+- AUTO: Household limits and copy trading restrictions are standard industry practices designed to protect the integrity of the trading ecosystem.
+- AUTO: Copy Trading Policy Account Ownership and Registration Policies
+- AUTO: On this page Maximum funded accounts per household Purchase limits The Live Funded account restriction Copy trading restrictions Why do we have these rules?
+- AUTO: Our checkout does not automatically stop purchases beyond these limits, so it is your responsibility to keep track of them.
+- AUTO: Copy trading restrictions
+- AUTO: While multiple individuals in a household can have their own accounts (subject to the limits above), copy trading between different users is strictly prohibited .
+- AUTO: Household limits and copy trading restrictions are standard industry practices designed to protect the integrity of the trading ecosystem.
+- AUTO: Copy Trading Policy Account Ownership and Registration Policies
+
+## Top One Futures — https://faq.toponefutures.com/articles/what-is-the-maximum-number-of-accounts-i-can-trade
+- AUTO: Maximum active accounts per category Purchase limits (rolling 30 days) The Live Funded account restriction Copy trading restrictions Why do we have these rules?
+- AUTO: This article lists the maximum per category, the total capacity, and the restrictions that apply to Live Funded accounts and copy trading .
+- AUTO: Your responsibility: our checkout does not automatically stop you from purchasing beyond these limits.
+- AUTO: Copy trading restrictions
+- AUTO: However, the following forms of copy trading are strictly prohibited :
+- AUTO: Copy trading between your accounts and another person's accounts, regardless of your relationship to that trader (even a family member or roommate).
+- AUTO: Copy trading across different account types or different account sizes, for example mirroring the same trades between an Elite ACCESS account and an Ignite account, or between a 50K and a 150K account.
+- AUTO: See our Copy Trading Policy for the full details.
+- AUTO: Account limits and copy trading restrictions are standard industry practices designed to protect the integrity of the trading ecosystem.
+- AUTO: Copy Trading Policy Account Ownership and Registration Policies
+- AUTO: On this page Maximum active accounts per category Purchase limits (rolling 30 days) The Live Funded account restriction Copy trading restrictions Why do we have these rules?
+- AUTO: This article lists the maximum per category, the total capacity, and the restrictions that apply to Live Funded accounts and copy trading .
+- AUTO: Your responsibility: our checkout does not automatically stop you from purchasing beyond these limits.
+- AUTO: Copy trading restrictions
+- AUTO: However, the following forms of copy trading are strictly prohibited :
+- AUTO: Copy trading between your accounts and another person's accounts, regardless of your relationship to that trader (even a family member or roommate).
+- AUTO: Copy trading across different account types or different account sizes, for example mirroring the same trades between an Elite ACCESS account and an Ignite account, or between a 50K and a 150K account.
+- AUTO: See our Copy Trading Policy for the full details.
+- AUTO: Account limits and copy trading restrictions are standard industry practices designed to protect the integrity of the trading ecosystem.
+- AUTO: Copy Trading Policy Account Ownership and Registration Policies
+
+## Top One Futures — https://faq.toponefutures.com/plans/instant-sim-funded
 - AUTO: Can I Use EA's/Bots?
 - AUTO: Our EA and Bot policy: automated trading is not allowed on any account, and what happens if it is detected.
+- AUTO: Our copy trading policy: same type and same size only, what counts as prohibited copy trading, correlated assets, and your responsibility when using a trade copier.
+- AUTO: The trading session schedule at Top One Futures, the daily break, and the automatic close-out of all trades at 4:10 PM EST.
+- AUTO: The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
+- AUTO: The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
+- AUTO: Sign in to Hyperprop with the same email you used to buy and your account links automatically.
+- AUTO: How to copy trade on BlackArrow
+- AUTO: How to Copy Trade on WealthCharts
+- AUTO: Can I Use EA's/Bots?
+- AUTO: Our EA and Bot policy: automated trading is not allowed on any account, and what happens if it is detected.
+- AUTO: Our copy trading policy: same type and same size only, what counts as prohibited copy trading, correlated assets, and your responsibility when using a trade copier.
+- AUTO: The trading session schedule at Top One Futures, the daily break, and the automatic close-out of all trades at 4:10 PM EST.
+- AUTO: The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
+- AUTO: The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
+- AUTO: Sign in to Hyperprop with the same email you used to buy and your account links automatically.
+- AUTO: How to copy trade on BlackArrow
+- AUTO: How to Copy Trade on WealthCharts
+- COUNTRY: The list of restricted countries, and what to do when traveling to a restricted or non-restricted country to keep your account compliant.
+- COUNTRY: The list of restricted countries, and what to do when traveling to a restricted or non-restricted country to keep your account compliant.
+
+## Top One Futures — https://faq.toponefutures.com/topics/trading-rules
+- AUTO: Can I Use EA's/Bots?
+- AUTO: Our EA and Bot policy: automated trading is not allowed on any account, and what happens if it is detected.
+- AUTO: Copy Trading Policy Our copy trading policy: same type and same size only, what counts as prohibited copy trading, correlated assets, and your responsibility when using a trade copier.
 - AUTO: Trading Hours at Top One Futures The trading session schedule at Top One Futures, the daily break, and the automatic close-out of all trades at 4:10 PM EST.
+- AUTO: The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
+- AUTO: The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
+- AUTO: Can I Use EA's/Bots?
+- AUTO: Our EA and Bot policy: automated trading is not allowed on any account, and what happens if it is detected.
+- AUTO: Copy Trading Policy Our copy trading policy: same type and same size only, what counts as prohibited copy trading, correlated assets, and your responsibility when using a trade copier.
+- AUTO: Trading Hours at Top One Futures The trading session schedule at Top One Futures, the daily break, and the automatic close-out of all trades at 4:10 PM EST.
+- AUTO: The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
+- AUTO: The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
+- COUNTRY: Countries With Limitations and Restrictions The list of restricted countries, and what to do when traveling to a restricted or non-restricted country to keep your account compliant.
 - COUNTRY: Countries With Limitations and Restrictions The list of restricted countries, and what to do when traveling to a restricted or non-restricted country to keep your account compliant.
 
 ## Top One Futures — https://www.toponefutures.com/
@@ -5652,8 +5666,8 @@
 - AUTO: On top of that, every Live Funded Account is automatically entered into Topstep Octagon , a monthly competition where the top 100 traders on the leaderboard split a $250,000 bonus pool.
 
 ## Topstep — https://www.topstep.com/express-funded-account-rules
-- AUTO: If no action is taken within 7 days, the Back2Funded offer expires and will be automatically declined .
-- AUTO: If no action is taken within 7 days, the Back2Funded offer expires and will be automatically declined.
+- AUTO: If no action is taken within 30 days, the Back2Funded offer expires and will be automatically declined .
+- AUTO: If no action is taken within 30 days, the Back2Funded offer expires and will be automatically declined.
 
 ## Topstep — https://www.topstep.com/live-funded-account-rules
 - AUTO: To help you stay within your limits, we’ll also automatically flatten all positions about ten seconds before the trading session ends (3:10 PM CT), as determined by Topstep.

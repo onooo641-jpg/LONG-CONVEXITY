@@ -8,7 +8,7 @@ The Basics
 Accepted Payment Methods
 Accepted Payment Methods
 Learn which payment methods are accepted when purchasing a MyFundedFutures account.
-Updated over a week ago
+Updated over 2 weeks ago
 Table of contents
 MyFundedFutures accepts payment by credit/debit card. This article outlines each accepted payment method and what to do after completing a purchase.
 Credit/Debit Card
@@ -35,6 +35,7 @@ Card payments must be made with a card in your name.
 Google Pay and Apple Pay are available at certain states only.
 Check your Stats tab for the credentials after making a purchase.
 Related Articles
+Can I use someone else's card?
 KYC/AML Policies
 Refund & Cancellation Policy - Transparent and Trader-First
 Dispute & Chargeback Abuse Policy

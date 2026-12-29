@@ -32,7 +32,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms Sierra Charts Connecting Sierra Chart to Rithmic Connecting Sierra Chart to Rithmic
 Learn how to connect Sierra Chart to Rithmic with this easy guide.
-Updated over a week ago
+Updated over 2 weeks ago
 Copy for LLM
 For updated instructions on how to connect Sierra Chart to Rithmic, please visit their connection guide .
 Sierra Chart offers full support for the Rithmic trading platform, allowing access to the exchanges that Rithmic provides.

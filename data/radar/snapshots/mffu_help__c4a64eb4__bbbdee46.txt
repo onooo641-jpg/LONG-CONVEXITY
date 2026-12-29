@@ -8,7 +8,7 @@ Intraday Drawdown Rapid Plans
 Rapid Plan 25k - A Comprehensive Look
 Rapid Plan 25k - A Comprehensive Look
 This article explains only how the Rapid 25k Evaluation and Sim Funded account works - with the funded stage of the plan split into Account Parameters and Payouts.
-Updated over 2 weeks ago
+Updated over 3 weeks ago
 Table of contents
 MyFunded Futures has adopted a streamlined approach to evaluations. Traders can now follow a standardized evaluation process on their path to simulated funding and live account trading. The evaluation rules remain consistent, regardless of the account type you choose.
 Rapid Plan Evaluation Stage Account Parameters
@@ -92,6 +92,6 @@ Rapid Plan 50k - A Comprehensive Look
 Rapid Plan 100k - A Comprehensive Look
 Rapid Plan 150k - A Comprehensive Look
 Builder Plan 50k - A Comprehensive Guide
-Rapid EOD 25k - A Comprehensive Look
+Builder Plan 25k - A Comprehensive Look
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

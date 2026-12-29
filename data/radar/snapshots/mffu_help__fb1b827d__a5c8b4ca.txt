@@ -7,7 +7,7 @@ Live Accounts
 Understanding Live Funded Account at MyFunded Futures
 Understanding Live Funded Account at MyFunded Futures
 Path to Live Funding
-Updated over 2 weeks ago
+Updated today
 Table of contents
 Upon completing your evaluation, you will be transitioned to a Sim Funded Account. After demonstrating consistent profitability, a Risk Manager will reach out, inviting you to trade on a Live Funded Account.
 What is the Difference Between a Sim Funded Account and a Live Funded Account?
@@ -18,7 +18,7 @@ Live Funded Account :
 A live account involves a real brokerage account and trades on the live markets. This is where your trading journey truly begins at MFFU! The frequency of profit withdrawals from the Live Funded Account is determined based on an agreement between you and our Risk Team.
 Key Features of Your Live Funded Account
 Since the Live Funded Account functions as a genuine brokerage account experience, MyFunded Futures provides unique features that differentiate it from the Sim Funded Account. See below:
-Static Drawdown : This feature sets a fixed maximum loss limit to manage risk effectively.
+End of Day Drawdown : Draw down limits which trails at conclusion of trading session.
 Customizable Daily Loss Limit : You can set a daily loss limit tailored to your risk tolerance and trading style.
 Scaling Opportunities : Demonstrating consistent performance opens opportunities to increase your contract size, enhancing your earning potential.
 Dedicated Support Team : A specialized support team is assigned to assist live traders with guidance and resources.

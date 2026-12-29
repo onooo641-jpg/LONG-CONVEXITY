@@ -29,45 +29,45 @@ $ 0 M+
 私たちのプログラムを見る 資金付きアカウントプランを見る
 参加してください
 私たちの成功したトレーダー
-Omar Al-Harbi Saudi Arabia 0 DAYS AGO
+Omar Al-Harbi Saudi Arabia 1 DAYS AGO
 $850
-Mubarak Y. Nigeria 0 DAYS AGO
+Mubarak Y. Nigeria 1 DAYS AGO
 $1,002
-André F. Portugal 0 DAYS AGO
+André F. Portugal 1 DAYS AGO
 $2,131
-David D. United Kingdom 0 DAYS AGO
+David D. United Kingdom 1 DAYS AGO
 $1,200
-Hitesh H. United Kingdom 0 DAYS AGO
+Hitesh H. United Kingdom 1 DAYS AGO
 $1,508
-Omar Al-Harbi Saudi Arabia 0 DAYS AGO
+Omar Al-Harbi Saudi Arabia 1 DAYS AGO
 $850
-Mubarak Y. Nigeria 0 DAYS AGO
+Mubarak Y. Nigeria 1 DAYS AGO
 $1,002
-André F. Portugal 0 DAYS AGO
+André F. Portugal 1 DAYS AGO
 $2,131
-David D. United Kingdom 0 DAYS AGO
+David D. United Kingdom 1 DAYS AGO
 $1,200
-Hitesh H. United Kingdom 0 DAYS AGO
+Hitesh H. United Kingdom 1 DAYS AGO
 $1,508
-Christian B. Italy 0 DAYS AGO
+Christian B. Italy 1 DAYS AGO
 $1,723
-Oleksandr K. Ukraine 0 DAYS AGO
+Oleksandr K. Ukraine 1 DAYS AGO
 $7,650
-Muhammad Aiman Z. Malaysia 0 DAYS AGO
+Muhammad Aiman Z. Malaysia 1 DAYS AGO
 $3,450
-Minh Quang T. Viet Nam 0 DAYS AGO
+Minh Quang T. Viet Nam 1 DAYS AGO
 $1,780
-Lachlan M. Australia 0 DAYS AGO
+Lachlan M. Australia 1 DAYS AGO
 $4,250
-Christian B. Italy 0 DAYS AGO
+Christian B. Italy 1 DAYS AGO
 $1,723
-Oleksandr K. Ukraine 0 DAYS AGO
+Oleksandr K. Ukraine 1 DAYS AGO
 $7,650
-Muhammad Aiman Z. Malaysia 0 DAYS AGO
+Muhammad Aiman Z. Malaysia 1 DAYS AGO
 $3,450
-Minh Quang T. Viet Nam 0 DAYS AGO
+Minh Quang T. Viet Nam 1 DAYS AGO
 $1,780
-Lachlan M. Australia 0 DAYS AGO
+Lachlan M. Australia 1 DAYS AGO
 $4,250
 資金提供を受けたトレーダープログラムとは？
 プロップ企業は、熟練したトレーダーに多額の自己資本のリスクを課すのではなく、自己資本で支援します。評価を通して自分の取引を証明するか、即座に資金を調達して、その会社の口座を取引して、得た利益の分をAudacityで最大 90% まで引き継ぎます。これは、スキルと規律によって獲得される多額の資本への道です。
@@ -404,9 +404,7 @@ MetaTrader 5 DXTrade
 入場料をスキップして、代わりにスポットを獲得してください。毎月、当社の無料取引コンテストでは、トレーダーは資金調達への無料ルートをめぐって直接対決し、トップ近くでフィニッシュすると、リアルマネー相当の無料評価である資金付きアカウントチャレンジが当たります。これは本物のフリープロップファームチャレンジで、エントリーコストゼロ、無料の資金付き口座への道が開けて、獲得金額の最大 90% まで上がります。リーダーボードに登り、チャレンジをクリアして、資金をトレードしましょう。
 無料コンテストに参加
 ライブリーダーボード ライブアップデート
-#1 CryptoWhale_88 +18.4%
-#2 Market_Genius +14.2%
-#3 Scalp_King +12.9%
+…
 資金提供を受けたトレーダーの成功事例
 Audacity Capitalを使用して、トレーダーがどのように一貫性を資金調達取引の成功に変えたかをご覧ください。評価合格から定期的なペイアウトの獲得まで、これらのストーリーは、規律ある取引、効果的なリスク管理、長期的な一貫性によって何が可能になるかを示しています。
 Wissam

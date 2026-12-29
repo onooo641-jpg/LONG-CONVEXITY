@@ -7,7 +7,7 @@ General FAQ
 Account Information
 How much is the Reward Share in FundedNext?
 How much is the Reward Share in FundedNext?
-Updated today
+Updated yesterday
 In Express FundedNext Accounts, traders receive a 60% Reward Share on their first withdrawal. Reward Share increases with subsequent withdrawals to 75% and then 90%.
 ​
 For Evaluation, Stellar Lite, Stellar 1-Step, and Stellar 2-Step FundedNext Accounts, traders initially receive an 80% Reward Share. With Scale-Up , this increases to 90%.

@@ -1,6 +1,7 @@
 Quelles sont les principales règles promotionnelles que je dois respecter ? | FTMO.com
-Offre Spéciale :
-20 % de Réduction sur le 1-Step Challenge de 100 000 $.
+FTMO Parrainez & Économisez :
+Offrez 20 %. Recevez 20 %.
+En savoir plus
 {
 document.body.classList.toggle('no-scroll', value);
 });
@@ -104,6 +105,8 @@ Tarifs
 Choisissez votre FTMO Challenge
 Comment ça marche
 Devenez un FTMO Trader
+Tableau de comparaison
+2-Step, 1-Step et Instant côte à côte
 Free Trial
 Pratique illimitée pour votre stratégie
 Objectifs de Trading
@@ -115,6 +118,8 @@ Premium Programme
 Pour les meilleurs performeurs
 Plan de Scaling
 Progressez vers des récompenses plus importantes
+Refer & Save
+Invitez des amis et économisez ensemble
 Démarrer le FTMO Challenge
 Commencer maintenant
 = 1024) && activeItem === 'futures'"
@@ -230,12 +235,14 @@ Commencez
 Aperçu des CFD
 Tarifs
 Comment ça marche
+Tableau de comparaison
 Free Trial
 Objectifs de Trading
 Atteignez davantage
 Psychologie du Trading
 Premium Programme
 Plan de Scaling
+Refer & Save
 Futures
 New
 Get Started
@@ -328,6 +335,8 @@ Comment me connecter à MT5
 Comment me connecter à cTrader ?
 Comment me connecter à TradingView ?
 Applications & autres services
+Comment fonctionne le programme FTMO Refer & Save ?
+Qui peut participer au programme FTMO Refer & Save ?
 Autre que le FTMO Account, offrez-vous d’autres avantages pour les traders ?
 Proposez-vous un Free Trial ?
 A propos de la psychologie en trading ? Offrez-vous un accompagnement ?
@@ -369,6 +378,7 @@ Aucune fausse déclaration sur les produits de FTMO ou sur les réductions : une
 Utilisation de vos récompenses
 Lorsque vous recevez un produit FTMO gratuit en guise de récompense, vous pouvez l’utiliser vous-même ou l’offrir à vos amis ou à vos abonnés. Dès que vous recevez la récompense, tout projet de l’utiliser dans le cadre d’un giveaway, par exemple un concours, une tombola ou une promotion, doit d’abord être examiné et approuvé par l’Affiliate Manager.
 Recherches populaires
+Comment fonctionne le programme FTMO Refer & Save ?
 Pourquoi devrais-je rejoindre FTMO ?
 Pourquoi y'a-t-il des frais ?
 Qui est un FTMO Trader et comment le devenir ?

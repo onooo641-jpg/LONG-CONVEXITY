@@ -372,7 +372,7 @@ A Live Funded Account cannot be reset.
 If you lose all of your Live Funded Accounts, FTMO may allow you to continue by purchasing a new Evaluation. However, the final decision is at FTMO’s discretion.
 Your Sim-Funded payouts
 Payouts already in process are honoured and finalised.
-If you have profit that is eligible for a payout but you have not requested it yet, we automatically process one additional payout at the maximum available amount. If more than one payout is eligible across your Sim-Funded Accounts, only the highest one is processed, and the others are forfeited.
+If you have eligible profit that you haven’t requested, we will automatically process all eligible Payouts across your Sim-Funded Accounts, each for its eligible amount.
 Any profit on your Sim-Funded Accounts above the amount you can receive as a payout is forfeited.
 How does the FTMO Refer & Save program work?
 Why should I join FTMO?

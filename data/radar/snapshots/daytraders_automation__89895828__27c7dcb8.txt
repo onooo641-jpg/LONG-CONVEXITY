@@ -32,7 +32,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms MotiveWave Connecting MotiveWave to Rithmic Connecting MotiveWave to Rithmic
 Follow this simple guide to download, install, and configure MotiveWave to start trading efficiently with DayTraders.
-Updated over a week ago
+Updated over 2 weeks ago
 Copy for LLM
 Some MotiveWave users may want to connect multiple trading platforms to their Rithmic account. In order to avoid paying multiple platform fees you can use Rithmic R|Trader Pro to feed data to your trading platforms (including MotiveWave). Here are the instructions:
 Step 1: Download and Install MotiveWave
@@ -79,10 +79,10 @@ With this guide, you’ve successfully downloaded, set up MotiveWave, and connec
 Disclaimer: MotiveWave is a third-party platform. You can connect it to your DayTraders account through Rithmic, but DayTraders does not develop or troubleshoot it, and access is not guaranteed. Some features may require a separate license, subscription or add-on from MotiveWave. For setup, feature or billing questions, please contact MotiveWave's support.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
-Connecting Finamark to Rithmic
 Connecting to Rithmic Services
 Connect WealthCharts to Rithmic
 Connecting Quantower to Rithmic
+Connecting ATAS to Rithmic
 Connecting VolFix to Rithmic
 On this page
 Step 1: Download and Install MotiveWave

@@ -27,7 +27,7 @@ Live Funded Account®
 What is a Pro Account?
 What is a Pro Account?
 You proved yourself. A Pro Account keeps you in the game while Live access is limited.
-Updated over a week ago
+Updated today
 Table of contents
 A Pro Account is offered to Traders who would typically earn a Live Funded Account (LFA), but whose jurisdiction currently doesn’t support live market access ( learn more here ). It’s a simulated account with parameters similar to an LFA. Topstep offers it so you can keep progressing while they work to expand access.
 Pro Account Parameters
@@ -110,11 +110,11 @@ In some jurisdictions, Topstep is not currently able to offer live market access
 What happens if Live Funded Account access becomes available in my country?
 Topstep will reach out to notify you if their Live Funded Account policy or live market access changes for your jurisdiction.
 Can I decline a Call Up to a Pro Account?
-No, there's no option to decline a Call Up to a Pro Account at this time.
+Yes. Starting on December 28, 2026, you can choose how you take your Call Up. You can decline the Call Up to live, and select a Final Payout to Cash Out, or you can be called up to a Pro Account. Both options will close your Express Funded Account. Learn more here .
 Related Articles
 What is the Maximum Loss Limit?
+Express Funded Account™ Parameters
 Live Funded Account Parameters
-Dynamic Live Risk Expansion
 Risk Adjustments: High Risk/High Volatility
 Topstep Labs
 Table of contents

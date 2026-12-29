@@ -1,0 +1,261 @@
+Why Most Traders Never Get a Payout | FXIFY
+We use essential cookies to make the site work. With your permission we also use
+cookies to measure traffic and to show you relevant ads. Non-essential cookies stay off until you
+allow them, and you can change your choice at any time from "Cookie settings" in the footer.
+Analytics
+Advertising
+Ad measurement
+Personalised ads
+Functional
+Always on
+Security
+Always on
+Preferences
+Reject all
+Let me choose
+Allow all
+Privacy Policy
+USA
+UK
+Europe
+Canada
+Skip to content
+Crypto NEW
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+NEW27
+SAVE WITH OUR EXCLUSIVE PROMOS
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+English
+Português
+Español
+Get Funded
+English
+Português
+Español
+Login / Register
+Home
+Free Trading Course
+One Phase
+Two Phase
+Three Phase
+Instant Funding
+Become a Partner
+Resources
+Blog Fast Payouts Backed By A Broker How It Works Newsroom
+FAQs
+Contact
+Free Trading Course
+Programs
+One Phase
+Two Phase
+Three Phase
+Instant Funding
+Crypto
+Support
+Support Hub
+FAQs
+Contact Us
+Careers
+Resources
+Blog
+Newsroom
+Fast Payouts
+Backed by a Broker
+How It Works
+Become a Partner
+Login / Register
+Get Funded
+Guides
+Why Most Traders Never Get a Payout
+Here is the honest answer to why most traders never see a payout from a prop firm: they do not survive long enough to reach…
+September 22, 2026
+by
+Sheperd Morena
+10 min
+Here is the honest answer to why most traders never see a payout from a prop firm: they do not survive long enough to reach one.
+The rules are not unfair. They are clearly published before you purchase the account. The strategy is usually not the issue either. Most traders entering prop firms already have an approach that works under normal market conditions. Most accounts end because traders respond to the rules at the wrong moment, on the wrong trade, under self-imposed pressure.
+This article walks through where accounts actually break down, including the specific mechanics and the behaviours that cause them.
+Key Terms
+Term What it means
+Daily loss limit Maximum loss in a single trading day. Calculated from the previous day’s closing balance at 5 PM EST. Real-time equity triggers the breach
+Max trailing drawdown A drawdown line that rises when the account closes a trade at a new balance high. Locks at starting balance when profits reach the drawdown percentage, or when a payout is processed
+Max static drawdown A drawdown line fixed at the starting balance for the life of the account
+Highest Daily Profit (HDP) The largest profit recorded on any single trading day. Used in the consistency formula: HDP divided by the consistency percentage equals the required total profit
+First Payout On Demand (FPOD) Available on One Phase, Two Phase Standard, and Three Phase Challenge. Request the first payout the moment the first profitable funded trade closes
+The Honest Answer
+A funded account ends one of two ways. You either reach the payout, or you breach the rules. Those are the only two outcomes.
+Most traders breach first. Three patterns account for most breaches.
+The first is rushing the evaluation: oversizing a trade and breaching the daily loss limit before ever reaching the funded stage. The second is misreading the consistency rule, placing trades outside normal criteria to push total profit higher, and breaching the daily loss limit on a recovery trade. The third happens after funding: the trader is on a fixed payout cycle programme, hits a drawdown approaching the payout date, takes an oversized recovery position, and breaches.
+Three patterns, same result. The firm didn’t set up a situation to catch the trader out. The trader made a decision.
+Pattern 1: Rushing the Evaluation
+You bought a 10,000 OnePhase evaluation.Profit target: 10%(1,000). Daily loss limit: 3% ($300). Max trailing drawdown: 6%.
+On day one, you make $30. By day three, you are at $60. The pace feels slow. You wanted this done in 10 days, not 30. On day four, you triple the position size. Loss is $90. On day five, another oversized position to recover. Loss: $210. The account is now close to the daily loss limit.
+The strategy was never the problem. The position size was, and it was increased to fit a deadline the trader created.
+Most FXIFY evaluations have no time limit on trading days. Sizing for a timeline invented by the trader, instead of sizing for the rules the firm published, is the most common evaluation failure.
+Pattern 2: Misreading the Consistency Rule
+Before explaining how this pattern breaks accounts, it is worth clarifying which programmes carry a consistency rule, because there is some confusion about this.
+On FXIFY, the consistency rule applies to exactly three programmes:
+Two Phase Classic on the funded account only: 25% rule
+Instant Funding Lite on the funded account only: 20% rule
+One Phase, Two Phase Standard, Two Phase Pro, Three Phase Challenge, and Instant Funding Standard have no consistency rule. If you are on one of those programmes, this pattern does not apply to you.
+For the three programmes that carry it, here is the mechanic. The Highest Daily Profit divided by the consistency percentage equals the total profit required before you can request a payout. If the largest single-day profit on a Two Phase Classic funded account was $50, the required total profit is $200, because $50 divided by 25% equals $200.
+Here is where traders go wrong. They treat the rule as a barrier and start placing trades outside their normal criteria to push total profit higher. Trades go against them. They take a recovery position. The daily loss limit fires. The account closes.
+The consistency rule does not breach the account. It delays the payout until the profit distribution qualifies. Trading at a normal pace allows total profit to build until the consistency requirement is met.
+One more thing: the Highest Daily Profit does not reset after a withdrawal on the programmes that carry a consistency rule. Whatever the largest single-day profit was, it carries into the next cycle and only changes if a larger daily profit is recorded later.
+If your strategy concentrates profit on one or two large days each month, a programme without a consistency rule removes this complication entirely.
+Pattern 3: Missing a Program-Specific Rule
+Some accounts end because the trader did not read the full programme rules before purchasing. The rules that catch traders out most often:
+News trading is restricted on Instant Funding Standard and Instant Funding Lite. A strategy built around NFP, CPI, or central bank announcements is working against the wrong programme from day one.
+Weekend holding is restricted on Instant Funding Standard and Instant Funding Lite. Positions force-close at Friday close on those two programmes. All other FXIFY programmes permit weekend holding.
+EAs are not permitted on Instant Funding tier. Manual trading only.
+Breach is triggered by real-time equity, not the closing balance. If equity drops below the breach level for even a moment on a price movement, the account is breached, even if the trade closes at a better price afterward.
+Pattern 4: Trading Into the Payout Date
+This pattern applies only to programmes with a fixed payout cycle: Two Phase Classic (14 or 30 days), Two Phase Pro (10 days), Instant Funding Standard (bi-weekly), and Instant Funding Lite (10 days).
+The account is funded. The account is healthy. The payout date is approaching, and then drawdown arrives.
+Three trading days before the payout date, the account shows $200 in profit on a $10,000 account. The trader decides this payout is too small to matter. The trader places an oversized recovery position at three times the normal size. It loses. Another follows. The daily loss limit fires. The account closes.
+What the trader could have done instead: take the smaller payout and continue trading. Funded accounts run as long as the rules are not breached. No rule requires a specific profit amount by a specific date. That deadline existed only in the trader’s own calculation.
+How Drawdown Actually Works
+Three drawdown rules, each behaving differently.
+Daily loss limit is calculated from the previous day’s closing balance at 5 PM EST. Each new trading day, the limit recalculates. A breach is triggered by real-time equity.
+Max trailing drawdown rises when the account closes a trade at a new balance high. Once profits reach the drawdown percentage of the initial balance, the trailing line locks at the starting balance. It also locks the moment a payout is processed.
+Max static drawdown is fixed at the starting balance from day one and never moves.
+Program Drawdown type
+One Phase Trailing
+Two Phase Standard Trailing
+Two Phase Classic Static
+Two Phase Pro Static
+Three Phase Challenge Static
+Instant Funding Standard Trailing
+Instant Funding Lite Trailing
+The withdrawal mechanic that ends the most funded accounts:
+On a $10,000 One Phase account with 6% max trailing drawdown, the trail distance is $600. After reaching $11,000 in closed balance, the floor has moved to $10,400. The trader withdraws the full $1,000 profit.
+When the payout processes, the max trailing drawdown locks at $10,000, the starting balance. The account equity drops back to $10,000. The balance is now exactly at the breach level. The next losing trade breaches the account.
+Run the same scenario and withdraw $500 instead. The account sits at $10,500. The floor is locked at $10,000. There is a $500 buffer. The account survives, and trading continues.
+Always leave a buffer after any withdrawal. The minimum buffer should be at least the size of a normal losing trade on the strategy.
+What Traders Who Reach Payouts Do Differently
+They size positions against the daily loss limit and their strategy maximum losing streak. Not against the profit target.
+They read the full programme rules before purchasing and match the programme to how their strategy actually produces profit.
+They track the Highest Daily Profit from the first funded trading day if they are on a consistency-rule programme.
+They recalculate position size after the max trailing floor locks. Before the lock, risk is a percentage of equity. After the lock, it is a percentage of the buffer between equity and the floor.
+They do not trade into the payout date. When the account is in drawdown approaching a fixed payout date, they reduce size or sit out. The account continues after the payout. The payout date is not a deadline.
+How FXIFY Programs Compare
+Program DD type Daily limit Max DD Consistency Payout
+One Phase Trailing 3% 6% None First Payout On Demand
+Two Phase Standard Trailing 4% 10% None First Payout On Demand
+Two Phase Classic Static 4% 10% 25% funded only 14- or 30-day cycle
+Two Phase Pro Static 4% 8% None 10-day cycle. $4K daily cap on funded
+Three Phase Challenge Static 5% 5% None First Payout On Demand
+Instant Funding Standard Trailing 8% 8% None 14-day first, then bi-weekly
+Instant Funding Lite Trailing 3% 4% 20% funded only 10-day cycle
+FXIFY has paid out over $40 million to its trader base, with the largest single payout reaching $117,000.
+FAQs
+Why do most prop firm traders never get a payout?
+Most do not survive long enough to reach one. The breach happens during the evaluation when they rush the profit target with oversized positions, or in the funded account when they place trades outside their normal criteria to satisfy a consistency rule, miss a programme-specific restriction, or take an oversized recovery position approaching a fixed payout date.
+Which FXIFY programmes have a consistency rule?
+Two programmes carry a consistency rule. Two Phase Classic applies a 25% rule on the funded account only. Instant Funding Lite applies a 20% rule on the funded account only. Every other FXIFY programme has no consistency rule at any stage.
+How does the consistency rule work?
+The Highest Daily Profit is divided by the consistency percentage. The result is the total profit required before you can request a payout. If the largest single-day profit on a 25% programme was $100, the total profit must reach $400. The Highest Daily Profit does not reset after a withdrawal on the programmes that carry a consistency rule.
+How does FXIFY First Payout On Demand work?
+On One Phase, Two Phase Standard, and Three Phase Challenge, the first payout can be requested the moment the first profitable funded trade closes. No minimum number of trading days is required, and there is no minimum profit threshold for the first payout. Subsequent payouts run every 30 days by default, or every 14 days with the bi-weekly add-on. Processing takes 3 business days through Rise.
+What happens if I withdraw my full profit on a trailing drawdown account?
+When a payout is processed on a trailing drawdown programme, the max drawdown floor locks at the starting balance. If you withdraw all available profit, the account balance returns to the starting balance, which is now the breach level. The next losing trade breaches the account. Withdraw a portion and leave a buffer equal to at least one normal losing trade on your strategy.
+For more on payout timing and the drawdown buffer mechanic, see Prop Firm Payout Process Explained .
+Bottom Line
+Most traders never get a payout because they do not survive long enough to reach one.
+The breaks happen at predictable points: rushing the evaluation, misreading the consistency rule, missing a program-specific rule, or trading toward a payout date that existed only in the trader’s own calculation. None of these are rule failures. Every one is a decision the trader made when they encountered the rule.
+The traders who reach payouts pick programmes that match how their strategy produces profit, read the rules end to end before purchasing, and apply consistent risk management throughout the account lifecycle.
+Explore FXIFY’s programmes to find the rule set that matches your strategy.
+Prove Your Trading Skills
+and Get Funded by a Trusted Prop Firm
+S t a r t a C h a l l e n g e
+S i g n U p
+Educational Content Notice
+This article is provided for educational and informational purposes only. FXIFY operates as a proprietary trading firm offering funded trader evaluation programs. We do not provide brokerage services, investment advice, or recommendations to buy or sell any financial instruments.
+Participation in FXIFY evaluation programs involves fees that may not be recovered. Trading results vary significantly, and most traders do not achieve profitability. Past performance of funded traders does not guarantee future results.
+The information presented reflects FXIFY’s programs and policies at the time of publication and is subject to change. Always review current program terms before purchasing an evaluation or trading on a funded account.
+For FXIFY’s full terms and conditions, see our Terms & Conditions .
+Categories
+General
+Guides
+Prop Trading Insights
+Spotlight
+Trading Culture
+Trading Strategies
+Updates
+Related articles
+Trading Psychology: Lessons From Competitive Gaming December 18, 2026
+Inverse Cramer: Should You Really Trade Opposite Jim Cramer? December 27, 2026
+A Day in the Life of a Funded Trader (As Told by Trading Memes) December 27, 2026
+Do Moon Phases Work? We Backtested a Moon Phase Trading Strategy December 17, 2026
+Follow us
+FXIFY Solutions Limited ( FXIFY )
+142, Central Street, Clerkenwell, London, United Kingdom, EC1V 8AR
+Cookie settings
+Contacts
+Support Portal
+Live Chat
+Contact
+FAQs
+Become a Partner
+Important Links
+Trader Dashboard
+Competitions
+Jobs
+Purchase Assessment
+Programs
+How It Works
+One Phase
+Two Phase
+Three Phase
+Instant Funding
+Community
+Official Discord Community
+Official Twitter Community
+Official Facebook Community
+Official Instagram Community
+Documents
+Privacy Policy
+USA
+UK
+EU
+Canada
+AU
+FXIFY Solutions Limited is a registered company in the United Kingdom (Company No. 14451720), with its registered office at 142 Central Street, Clerkenwell, London, United Kingdom, EC1V 8AR, operating as a payment agent.
+All information provided on this website is intended for educational purposes only and is not directed at residents of any jurisdiction where such distribution or use would be contrary to local laws or regulations.
+The content on this site does not constitute investment advice, business recommendations, investment opportunity analysis, or any form of general recommendation regarding the trading of financial instruments and is intended for users 18 years and older. Before engaging in trading, ensure you fully understand the risks involved and, if necessary, seek independent financial advice.
+Restricted Jurisdictions: We do not establish accounts to residents of certain jurisdictions including the United States, Zimbabwe, Iran, Iraq, North Korea, Somalia, Vietnam, Burundi, Central African Republic, Ivory Coast, Liberia, Libya, Sudan, Cuba, Syria, Afghanistan, Yemen, Palestine, Myanmar, Nicaragua, Congo Republic, Crimea, Democratic Republic of Congo, Eritrea, Guinea, Guinea-Bissau, Papua New Guinea, South Sudan, Vanuatu, Venezuela, Algeria, Russia, Belarus, Kenya and Ghana and / or any particular country or jurisdiction where such distribution or use would be contrary to local law or regulation. This website is intended for users who are 18 years and older.
+JOIN US NOW!
+JOIN US NOW!
+JOIN US NOW!
+GET EARLY ACCESS TO UPCOMING OFFERS
+*By submitting this form, you agree to receive marketing emails from FXIFY.
+NOTIFY ME

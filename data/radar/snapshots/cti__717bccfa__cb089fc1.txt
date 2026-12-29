@@ -1,4 +1,4 @@
-Instant Funding Prop Firm Accounts, No Evaluation | CTI
+Instant Funding Prop Firm: Instant Funded Accounts | CTI
 Home
 Funding Programs
 1-Step Challenge
@@ -76,44 +76,25 @@ Excellent
 Highly Rated
 $4M
 Max Scaling
-5
-Days to First Payout
+100%
+Max Profit Share
 Get Funded Now
 Try the free trial
 *No card needed
-What Is CTI Instant Funding?
-CTI Instant Funding skips the challenge entirely, so you start funded the moment you sign up. Choose an account from $2,500 to $80,000, with a 6% max drawdown based on balance, not equity, no daily limit, no time limit, and scaling to $4,000,000.
-0
-STEPS
-No challenge to pass
-The Essentials
-Instant Funding
-Rules at a glance
-No evaluation phase. No daily drawdown. No time limit.
-Here’s what governs the trade itself.
-Funding Metrics
-Trading Perks
-Funding Metrics
-Evaluation Phase None – funded from day one
-Starting Capital 50% of the fully funded account size
-First Scaling Milestone 10%
-Scaling 100% balance increase per 10% milestone
-Max Drawdown 6% static from initial balance
-Max Daily Drawdown None
-Time Limit None
-Profit Share Starting Balance 50%
-Profit Share Fully Funded 70% to 100%
-Trading Perks
-News Trading Allowed
-Expert Advisors Personal EAs only – no third-party
-Martingale Not Allowed
-Weekend Holds Allowed
-Overnight Holds Allowed
-1st Payout 5 days (Fully Funded)
-Max Scaling per Account $2M
-Max Funding $4M
-Reset on Failure 15% Discount
-Platforms MetaTrader 5 & Match-Trader
+What Is an Instant Funded Account?
+It’s a funded account you get without passing a challenge. Pick your size, pay once and start trading with CTI.
+You begin with half. Make 10% profit, and you trade the full account.
+50%
++10% profit
+100%
+$4M
+Day 1 Half your account
+First step Your full account
+Next steps Keep scaling
+$2,500 to $80,000 account sizes
+6% drawdown static, never trails
+No daily limit on your losses
+No time limit go at your pace
 FUND YOUR EDGE
 Instant Funding Plans
 ALL FUNDING PLANS INCLUDE ACCESS TO CTI ACADEMY
@@ -145,8 +126,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $1,250
@@ -177,8 +158,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $2,500
@@ -209,8 +190,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $5,000
@@ -241,8 +222,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $10,000
@@ -273,8 +254,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $20,000
@@ -305,8 +286,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $40,000
@@ -318,6 +299,37 @@ $1,599
 Get Funded Now
 One-time funding fee, no monthly subscription.
 Payment options available
+Want to skip the first level?
+With Direct Funding, you trade the full account from day one.
+See Direct Funding
+The Essentials
+Instant Funding
+Rules at a glance
+No evaluation phase. No daily drawdown. No time limit.
+Here’s what governs the trade itself.
+Funding Metrics
+Trading Perks
+Funding Metrics
+Evaluation Phase None – funded from day one
+Starting Capital 50% of the fully funded account size
+First Scaling Milestone 10%
+Scaling 100% balance increase per 10% milestone
+Max Drawdown 6% static from initial balance
+Max Daily Drawdown None
+Time Limit None
+Profit Share Starting Balance 50%
+Profit Share Fully Funded 70% to 100%
+Trading Perks
+News Trading Allowed
+Expert Advisors Personal EAs only – no third-party
+Martingale Not Allowed
+Weekend Holds Allowed
+Overnight Holds Allowed
+1st Payout After the 10% milestone, then 5 profitable days
+Max Scaling per Account $2M
+Max Funding $4M
+Reset on Failure 15% Discount
+Platforms MetaTrader 5 & Match-Trader
 Simple process
 How Instant Funding Works
 1
@@ -368,11 +380,8 @@ Your 6% drawdown is static, with no daily limit and
 no trailing floor chasing your gains. One simple
 rule to track, and nothing else to worry about.
 Balance Based Drawdown
-No equity based drawdown
-Drawdown is calculated from your account balance,
-not your equity, giving you room to let a good
-trade play out instead of getting stopped out
-early.
+Your limit never trails open profits
+Your drawdown limit is set from your closed balance, so it never trails your open profits. Open losses still count towards it.
 Scale to $4M
 Double your balance every 10%
 Hit your 10% profit target and your account balance
@@ -513,9 +522,7 @@ drawdown limit, and scales up to $2,000,000 per
 account ($4,000,000 across two), well beyond the
 $200K/$400K cap on the Challenge programs.
 How does the 6% drawdown work?
-Your 6% maximum drawdown is calculated from your
-initial account balance, not your peak equity, so it
-never trails your profits. There is no separate daily
+Your 6% maximum drawdown is static and set from your initial account balance, so it never trails your profits. Open losses count towards it, so your equity must stay above the limit. There is no separate daily
 drawdown limit and no daily pause on your trading, so
 a strong trading day never shrinks tomorrow’s
 buffer.
@@ -527,7 +534,9 @@ your account doubles to full size. Every additional
 balance, up to a maximum of $2,000,000 per account
 ($4,000,000 across two accounts), while your profit
 share climbs from 50% up to 70%, then 80%, and
-eventually 90% or 100% through the CTI VIP program. To scale, you also need a 20% consistency score.
+eventually 90% or 100% through the CTI VIP program. The first step to full size only needs the 10% profit. Every scaling step after that also needs a 20% consistency score.
+How much does an instant funded account cost?
+You pay a one-time fee, with no monthly subscription. It starts at $79 for the $2,500 account and goes up to $1,599 for the $80,000 account.
 BLOG & INSIGHTS
 Latest From
 the Trading Desk
@@ -648,3 +657,6 @@ Beware of Impersonators: This is our only official website.
 © 2026 Copyright
 City Traders Imperium & City Traders Imperium Academy.
 All Rights Reserved.
+New Year at City Traders Imperium: start 2027 funded
+Select the code NYCTI2027 to copy it, then claim 30% off all 1-Step accounts.
+✕ Copy code NYCTI2027: All 1-Step accounts, 30% off Copy Claim My Discount Already have an account? Log in

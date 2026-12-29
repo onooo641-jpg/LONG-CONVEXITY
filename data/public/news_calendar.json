@@ -2563,6 +2563,12 @@
 "impact": "Low"
 },
 {
+"time_utc": "2026-12-28T14:30:00+00:00",
+"title": "President Trump Speaks",
+"country": "USD",
+"impact": "Medium"
+},
+{
 "time_utc": "2026-12-29T14:00:00+00:00",
 "title": "HPI m/m",
 "country": "USD",

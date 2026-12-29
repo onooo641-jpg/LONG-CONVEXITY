@@ -681,10 +681,8 @@ FTMO Challenge: 1-Step
 The FTMO Challenge: 1-Step does not include a Verification phase. After you successfully pass all the Trading Objectives in your FTMO Challenge, you will see a notification in your Account MetriX confirming that the Trading Objectives have been passed and your account is set for review, which typically takes 1-4 business…
 Read more about I have successfully passed, what to do now?
 Can I trade news?
-Restrictions for trading during selected news releases apply only to the Standard account type . The Swing account type have no restrictions on trading during news releases.
-For Standard accounts, these restrictions apply only once you start trading on an FTMO Account . They do not apply during the Evaluation Process .
-Evaluation Process
-While trading during the Evaluation Process, the restriction does not apply regardless of the account type (Standard account or Swing). You may trade freely during all…
+FTMO restricts order execution for 2 minutes before and 2 minutes after selected news releases for all accounts, excluding the exceptions mentioned below. You are allowed to hold open positions on the targeted instruments if they were opened more than 2 minutes before the restricted event. This restriction applies to  any order execution , including your Stop Loss, Take Profit or any other pending orders. Violating this rule may result in termination of an FTMO Account / FTMO Instant Account.
+A…
 Read more about Can I trade news?
 Who is an FTMO Trader, and how do I become one?
 To become an FTMO Trader, you must successfully meet the conditions of one of our two products: FTMO Challenge: 1-Step or FTMO Challenge: 2-Step . Each product follows a different structure, which is outlined below.

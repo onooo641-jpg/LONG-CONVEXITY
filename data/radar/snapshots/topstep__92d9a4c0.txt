@@ -64,22 +64,22 @@ The XFA was lost on or after 9/3/2025.
 The XFA is on TopstepX in the new Topstep Dashboard.
 Once a payout is taken from an XFA, it is no longer eligible for Back2Funded. The trader must be in good standing with no Focused Trader Plan restrictions or compliance concerns.
 How to use Back2Funded Lose your XFA before your first payout.
-Within 7 days, decide if you want to go Back2Funded.
+Within 30 days, decide if you want to go Back2Funded.
 Log in to the new Topstep Dashboard, select your account, and choose the Back2Funded option.
 Pay the reactivation fee for your XFA size (including sales tax).
 Your account will be reactivated and ready to trade at the start of the next trading session.
 XFA limit Traders can have a maximum of 5 active or pending XFAs at one time.
 Once you pay the reactivation fee your account will be pending until the start of the next trading session.
-A Back2Funded-eligible XFA remains eligible for 7 calendar days before expiring.
+A Back2Funded-eligible XFA remains eligible for 30 calendar days before expiring.
 If you are at the 5 active or pending XFA limit, you cannot activate a new XFA
-If no action is taken within 7 days, the Back2Funded offer expires and will be automatically declined .
+If no action is taken within 30 days, the Back2Funded offer expires and will be automatically declined .
 Expectations Each XFA can be reactivated up to 2 times.
 Reactivations must be for the same size as the original XFA.
 Pricing is based on the original XFA size (plus applicable sales tax): $50K Express Funded Account: $599
 $100K Express Funded Account: $699
 $150K Express Funded Account: $829
 Each reactivation is purchased separately and is final and non-refundable.
-Reactivation window You have seven calendar days from the time your XFA is closed to decide if you want to go Back2Funded. If no action is taken within 7 days, the Back2Funded offer expires and will be automatically declined.
+Reactivation window You have thirty calendar days from the time your XFA is closed to decide if you want to go Back2Funded. If no action is taken within 30 days, the Back2Funded offer expires and will be automatically declined.
 Payout policy Back2Funded XFAs follow the same payout rules as the XFA you reactivated.
 Reactivated Standard XFAs may request a payout after five (5) winning days of $150 or more.
 Reactivated Consistency XFAs may request a payout after meeting the 40% consistency target.

@@ -19,72 +19,120 @@ Signup
 Frequently Asked Questions
 Straight answers on accounts, rules, payouts and platforms. Still stuck? Talk to us .
 How many accounts can I copy trade?
-You can copy trade a maximum of 5 accounts. You cannot have more than 5 accounts trading at one time on the same product simultaneously. If that happens, none of the accounts that took that trade will be eligible for funding.
+You can copy trade a maximum of 5 accounts at one time, across all of your accounts and phases. A trade counts as copied when the entry or exit times match across accounts. Running two separate groups of 5 on the same or similar products is not allowed. If more than 5 accounts take a copied trade, none of those accounts are eligible for funding and they must be reset.
 What are the preferred platforms?
-At FFN, we offer the following platforms: Onyx, Quantower (FundX), EdgeProX, MotiveWave Mobile. To learn more, head over to our Preferred Platforms page .
-How much does it cost to Reset my Exhibition Account?
-Instead of starting over in the Evaluation account, you can reset your Exhibition account for the following fees:
-$25k: $312.50
-$50k: $625
-$100k: $1,250
-$150k: $1,875
-$250k: $3,125
+At FFN, we offer the following platforms: Onyx, Nexus, Quantower (FundX), EdgeProX, MotiveWave Mobile. To learn more, head over to our Preferred Platforms page .
 Can I have more than one account?
-Yes. There is no limit on how many evaluations you can buy or hold. You can have up to 5 active Sim Funded accounts at one time. If you pass an evaluation while you already hold 5, the pass waits in your queue and its Sim Funded account activates when one of your 5 slots opens. Note that MAX accounts skip the exhibition stage entirely. All final decisions are at the sole discretion of FFN.
+Yes. There is no limit on how many evaluations you can buy or hold. You can have up to 5 active Sim Funded accounts at one time. If you pass an evaluation while you already hold 5, the pass waits in your queue and its Sim Funded account activates when one of your 5 slots opens. All final decisions are at the sole discretion of FFN.
+Which account should I choose: Standard MAX or STEADY?
+Standard MAX: pass with the profit target plus 5 winning days, 40% consistency, a daily loss limit, and an 80/20 profit split once funded.
+STEADY: pass with the profit target plus 2 winning days, 52% consistency, no daily loss limit, and a 90/10 profit split once funded. Payouts require 5 winning days.
+Both use an End of Day trailing drawdown and go straight from the Evaluation to a Sim Funded account.
+What is Skip the Eval?
+Skip the Eval is a checkout option on Standard MAX and STEADY that starts you directly in a Sim Funded account. It trades under the same funded rules as that account type and size. Skip the Eval is never discounted, does not earn a BOGO account, is limited to one per order, and cannot be reset.
 Do you offer an affiliate program?
 Yes! Click HERE to join Funded Futures Network's affiliate program.
 What fees do I pay once I pass the evaluation?
-Professional market data fees apply to FFN Institution accounts only and do not apply to Sim Funded accounts. The Institution market data fee is TBD . It is paid from your Institution account balance.
+There is currently no activation fee on Standard MAX or STEADY accounts. When you pass your evaluation, your Sim Funded account opens at no extra cost.
+There is no market data fee on Sim Funded accounts. Commissions are applied to your sim balance on every trade.
+FFN Institution accounts pay commissions and a professional market data fee from the Institution account balance. Both amounts are TBD .
 What are the commissions on each product & what products can I trade?
 For detailed information on each of the trading products we offer, see our Country Restrictions & Product List article in our Help Center, which includes the full product and commission table.
 Am I (The Trader) responsible for fees?
-During your evaluation period, the fees and commissions WILL be calculated and applied to your evaluation SIM balance, so it's important when tracking your PnL to account for the costs involved in each transaction.
+Yes. Commissions are calculated and applied to your sim balance in both the Evaluation and Sim Funded accounts, so account for the cost of each trade when tracking your P&L.
 Am I allowed to trade Micro products? Which Micros do I have access to?
 Yes, you may trade E-micro products such as MES, MNQ, M2K, MYM, MCL, MBT, and MET . If there is a particular Micro product that you wish to trade, and it is not listed as one of our available products, feel free to reach out to the support team and we are likely to make the necessary adjustments for you to trade that product.
 We currently list Micro ES, Micro NQ, Micro Dow, Micro Crude Oil, Micro Bitcoin, Micro Eth, and soon to come Nano-BTC (an even smaller Bitcoin contract!).
 Can I trade during high impact news events?
-During the Evaluation period: Yes.
-While trading the Exhibition or Funded-Pro Account: For details on trading during high impact news events in both the Exhibition and Funded-Pro Accounts, please take the time to watch our video found HERE .
-You must make use of Financial Juice news calendar: no other news calendar is accepted.
+Evaluation: Yes. Profit made during news counts toward your consistency.
+Sim Funded and FFN Institution accounts: No. You must be flat, with no positions and no resting orders, from 1 minute before until 1 minute after any T1 news release. A T1 news violation means immediate liquidation and all profits are forfeited, with no appeal.
+You must use the Financial Juice news calendar. No other news calendar is accepted.
 What is considered a T1 News Event?
-T1 News Events cannot be traded. Tier 1 News includes:
-For All Traders in Exhibition and Funded Accounts: FOMC Meetings (Wednesdays 2pm ET), FOMC Minutes, Employment Report (NFP), CPI
+T1 News Events cannot be traded in Sim Funded or FFN Institution accounts. Tier 1 News includes:
+For all traders: FOMC Meetings (Wednesdays 2pm ET), FOMC Minutes, Employment Report (NFP), CPI, GDP
 For Energy Traders: EIA
 For Agricultural Traders: Agricultural Reports
 You must be flat , meaning no positions or orders (including limit orders) can be open 1 minute before and 1 minute after the release. Having a resting order on your chart is not considered flat. All positions must be flattened at least one minute before the scheduled T1 News event, you must remain flat until 1 minute after the event's start time.
 For example, if news is at 8:30, positions must be closed by 8:29:00 or earlier, and may only be reopened after 8:31:00.
 Although news Trading Protocols are in place, you are permitted to trade around other news releases if you so choose. However, it's important to recognize that broker data issues or disruptions can happen during these events. Therefore, it is highly recommended to avoid trading during news releases to minimize potential risks. FFN does not assume responsibility for any problems that may occur if you decide to trade during these times.
 Can I hold trades overnight, or through multiple trading sessions?
-No. ALL positions opened by our traders MUST be closed by 04:50pm EST . Traders are permitted to trade DURING the overnight session if they wish to do so, beginning at 06:00 pm EST , all the way through to 04:50 pm EST the following day.
+No. All positions and pending orders must be closed by 4:50 PM EST every day. Trading reopens at 6:00 PM EST , and you may trade the overnight session through to 4:50 PM EST the following day. The market is closed from Friday 4:50 PM EST to Sunday 6:00 PM EST.
+A position still open at market close is liquidated and the account is failed.
+On holidays with an early close, you must be flat 1 minute before the close. The automatic close does not run on those days, and an open trade fails the account.
 How does the Trailing Drawdown work?
-Check out our video to understand exactly how the Trailing Maximum Drawdown works, by clicking HERE .
+Standard MAX and STEADY accounts use an End of Day (EOD) trailing drawdown . Your drawdown level moves up once per day, at the session close, based on your closing balance. It never moves down. Once it reaches your starting balance plus $100, it locks there permanently. For example, a 50K Sim Funded account starts with a drawdown level of $48,000, and it locks at $50,100.
+If your balance touches the drawdown level at any time, the account is failed.
+For a walkthrough, watch our video by clicking HERE .
+What is the Daily Loss Limit?
+The Daily Loss Limit applies to Standard MAX accounts only , in both the Evaluation and Sim Funded stages. If you reach it, your positions are closed and the account is locked for the rest of the session. Trading resumes at 6:00 PM EST. It is not an account failure. STEADY has no Daily Loss Limit.
+25K 50K 100K 150K 250K
+Daily Loss Limit $1,000 $1,250 $2,500 $3,750 $4,500
+What counts as a winning day?
+A winning day is a session that ends with net P&L at or above the minimum for your account size. Intraday highs do not count.
+25K 50K 100K 150K 250K
+Standard MAX $100 $150 $200 $250 $300
+STEADY $100 $150 $200 $250 $350
+How many contracts can I trade in my Sim Funded account?
+Your contract limit is set at the end of each trading day from your end-of-day profit, and it can step up or down. The limit is your total across all products. One mini equals 10 micros. Exceeding the limit fails the account.
+Size Tier 1 Tier 2 Tier 3
+25K $0 to $800: 1 mini $801 to $1,000: 2 minis $1,001+: 3 minis
+50K $0 to $1,000: 2 minis $1,001 to $2,000: 3 minis $2,001+: 4 minis
+100K $0 to $3,000: 4 minis $3,001 to $4,500: 6 minis $4,501+: 10 minis
+150K $0 to $3,000: 4 minis $3,001 to $4,500: 8 minis $4,501+: 15 minis
+250K $0 to $5,000: 6 minis $5,001 to $9,000: 12 minis $9,001+: 20 minis
+Can I reset my account?
+Evaluation: Yes, from your dashboard. Standard MAX costs $100 for any size. STEADY costs $114 (25K), $180 (50K), $270 (100K), $480 (150K) or $620 (250K).
+Sim Funded: one time only, and only if no payout has ever been processed on the account. The fee is $475 (25K), $625 (50K), $1,250 (100K), $1,875 (150K) or $3,125 (250K). Skip the Eval and FFN Institution accounts cannot be reset.
+A reset on or after October 22, 2026 moves the account to the current payout caps and HFT rule.
 Why should I choose FFN?
 At FFN we pride ourselves on being the most trader-focused remote prop firm in existence. FFN is a company created by REAL traders with REAL experience, and a passion for running a shop that operates with honesty, integrity, and transparency.
 FFN's main goal is to bring as many funded traders on board as possible. Others in the funded trading space require overly restrictive stipulations that hinder trading, and trap traders in a frustrating cycle. FFN puts the funding of profitable traders, and the education of aspiring funded traders of the future, at the forefront of their entire operation.
 FFN's founders are made up of active traders and successful business owners, who know exactly what it takes to succeed in trading, and most importantly, achieve consistency and longevity in the business of being an active trader.
 You can learn a little more about us by clicking HERE .
 Can I use my trading bot?
-Automated trading is allowed but at the discretion of FFN. Any traders implementing HFT trading bots or attempting to exploit the simulated environment will lose access to their account.
+Automated trading of your own strategy is allowed, at the discretion of FFN. Attempting to exploit the simulated environment will lose you access to your account.
+High-frequency trading is measured each trading day (6:00 PM ET to 5:00 PM ET) and applies to manual and automated trading:
+Accounts purchased or reset on or after October 22, 2026: if more than 30% of your trades that day are held for 5 seconds or less, the profit from that day's winning trades held 5 seconds or less is not eligible for payout. The account is not failed.
+Accounts purchased before October 22, 2026 and not reset since: if more than 30% of your trades in a session are held for 5 seconds or less, the account is failed and all profits are forfeited.
 How do Payouts work?
-Be aware of the restricted times you are not allowed to trade during news events. Please refer to the rules page "trading the news" text and "Allowed Hours" video on our website.
-Sim Funded Pro Account: Payouts can be requested the same day you're eligible, provided you have met your account minimum threshold and are within the consistency rule (40% for OG and Standard MAX funded accounts, 25% for Express MAX funded accounts). This account has an 80/20 profit split . When a withdrawal is initiated & processed, FFN will take 20% and distribute the remaining 80% to the trader. Maximum withdrawal of $10,000 per user per payout . This amount is cumulative across all of your accounts and you are not permitted to request several withdrawals across several accounts if they are copy traded.
+Payouts can be requested the same day your account is eligible. The minimum withdrawal is $500 . Only profit above your buffer can be withdrawn.
+Standard MAX Sim Funded (80/20 profit split). To request a payout:
+Your buffer is fully built
+Your balance is at least $500 above your buffer level
+Your consistency is 40% or below
+STEADY Sim Funded (90/10 profit split). To request a payout:
+Your buffer is fully built
+You have 5 winning days in the current payout cycle
+Your balance is above the balance left after your previous payout
+There is no consistency rule
+Buffer by account size:
+25K 50K 100K 150K 250K
+Standard MAX $1,500 $2,000 $3,600 $5,000 $6,000
+STEADY $1,200 $2,000 $3,200 $4,700 $5,500
+Maximum payout per account:
+25K 50K 100K 150K 250K
+Payouts 1 to 3 $750 $1,000 $1,500 $1,750 $2,000
+Payout 4 and later $900 $1,250 $1,750 $2,000 $2,500
+These caps apply to accounts purchased or reset on or after October 22, 2026. Accounts purchased before that date and not reset since keep their earlier caps (payouts 1 to 3: $1,000 / $1,500 / $2,000 / $2,500 / $3,000; payout 4 and later: $1,200 / $2,000 / $2,500 / $3,000 / $3,500).
+Maximum per user: $10,000 per payout, cumulative across all of your accounts. The lower of the per-account cap and the $10,000 user cap applies.
+Consistency Reset (Standard MAX): When you make a withdrawal, the profit count for your consistency rule restarts on that account only. For example, if you withdraw from 2 of your 5 accounts, only those 2 are reset. Your best day P&L never resets.
+After you request: do not trade the account until your balance has been adjusted. Trading before the payout is sent will get the payout declined.
 FFN Institution (Live) Account: No consistency rule, and same-business-day payouts. Traders promoted to the FFN Institution start with $3,000 of real FFN capital , which can never be withdrawn. Institution accounts have a 90/10 profit split : you keep 90% of eligible live profit, and FFN's 10% generally stays in your account as additional FFN capital. Payouts must leave your Permanent Risk Buffer in place to keep the account open (see Article 4.3).
-Consistency Reset: When you make a withdrawal, your consistency rule resets on that account. The consistency reset is per account after each payout. For example, if you copy trade 5 accounts and withdraw from 2 of them, only those 2 accounts have their consistency reset: the other 3 are unaffected. Note: your best day P&L never resets.
-Minimum withdrawal: $500
-Account Minimum Thresholds (your balance must be at least $500 above the threshold to qualify for a withdrawal):
-25K Account: $26,500
-50K Account: $52,000
-100K Account: $103,600
-150K Account: $155,000
-250K Account: $256,000
-A balance below the Account Minimum Threshold alone does not mean a broken rule, but you will have to meet the Account Minimum Threshold before withdrawing again.
 Payout methods: PayPal, Rise, or Wise.
+What is the Promotion Review?
+A Promotion Review is triggered by your 4th payout request on one Sim Funded account (3rd on a Skip the Eval account), or your 10th payout request across all accounts since your last review, whichever comes first.
+When it is triggered, all of your Sim Funded accounts close and the triggering payout is still processed. Your evaluations stay open. The Risk Team reviews your trading and holds a 1:1 interview. If promoted, you receive an FFN Institution account with $3,000 of real FFN capital. See Article 4.3.
 Which Countries Are Restricted?
 For the full list of restricted countries and available trading products, see our Country Restrictions & Product List article.
 Can I Hedge?
-No. When you are in the Evaluation, Exhibition and Funded stage, hedging is considered a broken rule making you no longer eligible for funding. Hedging means holding a long and a short position at the same time in the same product, or across the ES and NQ index futures.
+No. Hedging is a broken rule in both the Evaluation and Sim Funded stages, and makes you no longer eligible for funding. Hedging means holding a long and a short position at the same time in the same product, or across the ES and NQ index futures.
 The same product includes its mini and micro contracts. For example, you cannot go long on NQ and short on MNQ, or long on ES and short on MES.
 ES, MES, NQ and MNQ count as one family in any size. A long in one and a short in another is hedging in any combination, for example ES against NQ, MES against MNQ, ES against MNQ, or MES against NQ. No other pair of different products is covered by the hedging rule.
+What happens if I don't trade my account?
+Every account needs at least 3 qualifying trading days in every rolling 29-day period . A qualifying day closes with a realized profit or loss of at least $5. Accounts that do not meet this are cancelled automatically, without warning. This includes failed accounts that are not reset.
+How do free BOGO accounts work?
+During a BOGO promotion, each Standard MAX evaluation you buy earns one free evaluation of the same type and size. STEADY and Skip the Eval do not earn BOGO accounts.
+You must activate a free account from your dashboard within 45 calendar days of the purchase or it is forfeited. You can have one free account open at a time. A free account must sit alongside an active paid account or an active Sim Funded account, otherwise it is removed. See Article 8.3.
 Can I keep all the funds I make if I decide to close out all of my accounts?
 If you choose to close your accounts, you will forfeit your profits on any accounts closed. This includes funded accounts.
 No questions match. Ask us directly .

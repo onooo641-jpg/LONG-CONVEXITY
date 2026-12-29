@@ -1,0 +1,234 @@
+What Is a Funded Trading Account? How It Works and What It Costs | FXIFY
+We use essential cookies to make the site work. With your permission we also use
+cookies to measure traffic and to show you relevant ads. Non-essential cookies stay off until you
+allow them, and you can change your choice at any time from "Cookie settings" in the footer.
+Analytics
+Advertising
+Ad measurement
+Personalised ads
+Functional
+Always on
+Security
+Always on
+Preferences
+Reject all
+Let me choose
+Allow all
+Privacy Policy
+USA
+UK
+Europe
+Canada
+Skip to content
+Crypto NEW
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+NEW27
+SAVE WITH OUR EXCLUSIVE PROMOS
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+English
+Português
+Español
+Get Funded
+English
+Português
+Español
+Login / Register
+Home
+Free Trading Course
+One Phase
+Two Phase
+Three Phase
+Instant Funding
+Become a Partner
+Resources
+Blog Fast Payouts Backed By A Broker How It Works Newsroom
+FAQs
+Contact
+Free Trading Course
+Programs
+One Phase
+Two Phase
+Three Phase
+Instant Funding
+Crypto
+Support
+Support Hub
+FAQs
+Contact Us
+Careers
+Resources
+Blog
+Newsroom
+Fast Payouts
+Backed by a Broker
+How It Works
+Become a Partner
+Login / Register
+Get Funded
+Guides
+What Is a Funded Trading Account? How It Works and What It Costs
+What you pay, how much you can lose before the account closes, and what a first payout really looks like.
+December 29, 2026
+by
+Sheperd Morena
+7 min
+A funded trading account is an account a prop firm gives you to trade under its rules. You don’t deposit trading capital. You pay a fee, usually prove yourself in an evaluation first, and keep a share of any profit you make. If you break a loss limit, the account closes.
+That’s the short version. What many guides leave out is the money: what you pay, how much you can lose before it’s over, and what reaches you after a first payout. So this guide follows one real account, our own $10,000 Two Phase Standard, from checkout to payout.
+Prices and rules are from FXIFY’s program pages and help centre, checked on 29 December 2026. Prices are list prices, before any discount code.
+The Account Size Isn’t the Number to Look At
+A $10,000 funded account doesn’t give you $10,000 to lose, and you can’t withdraw the $10,000. It lets you place trades as if the balance were $10,000.
+The number that matters is the max drawdown , which is how far the account can fall before it closes. On our $10,000 Two Phase Standard account that’s 10%, so you have $1,000 of room. There’s also a daily limit of 4%, which is $400 on the first day.
+So what you’re really buying for $89 is $1,000 of room to prove a strategy works.
+How Do Funded Accounts Work?
+Here’s the $10,000 Two Phase Standard account, step by step.
+You pay the fee. It’s $89, paid once.
+You pass phase 1. Make $1,000 (10%) without breaking the daily limit or the max drawdown. You need at least 5 trading days, and there’s no deadline as long as you trade at least once every 60 days. (Two Phase Pro is stricter: it needs 3 days a phase, and each one has to make at least 0.5%.)
+You pass phase 2. The target drops to $500 (5%). The loss limits are the same, and it’s another 5 trading days at least.
+You verify your identity and sign a contract. There are two identity checks , one with us and one with our payout provider, Rise. You can’t be paid without passing both.
+You trade the funded account. There’s no profit target now, but the loss limits still apply. You keep 80% of what you withdraw, or 90% if you bought that add-on.
+With Instant Funding you skip steps 2 and 3, and pay a lot more for it.
+What Does a Funded Trading Account Cost?
+This is what a $10,000 account costs on five of our programs, and how much room each one gives you.
+Program Fee Profit target Daily loss limit Room before it closes Fee refunded?
+One Phase $89 $1,000 $300 $600, trailing Yes
+Two Phase Standard $89 $1,000, then $500 $400 $1,000, trailing Yes
+Two Phase Classic $89 $500, then $1,000 $400 $1,000, static No
+Three Phase $59 $500, three times $500 $500, static Yes
+Instant Funding Standard $449 None $800 $800, trailing No
+Daily limits are for the first day. After that they’re worked out from the previous day’s closing balance.
+Three of these cost the same $89, but One Phase gives you $600 of room and the two Two Phase accounts give you $1,000. Compare the room as well as the price.
+Static means the closing level never moves. Trailing means it follows your highest closed balance up, and stops once it reaches your starting balance.
+Two costs are easy to miss:
+Commission. On our raw spread feed, forex costs $6 per lot. The all-in feed has no forex commission, but the spreads are wider.
+Second attempts. If you break a rule, the fee is gone . You can start again at a discounted rate, but three tries at the full $89 would be $267.
+What a First Payout Looks Like
+Say you pass both phases and make $600 on the funded account. You decide to withdraw $300 and leave the rest.
+Your 80% share of $300 is $240.
+Your $89 fee is refunded with the first payout.
+You receive $329. After the $89 you paid at the start, you’re $240 up.
+You can ask for that first payout as soon as you’ve closed a profitable trade, from a $50 minimum. Once your account and Rise details are verified, payouts are typically processed within 3 business days . After that it’s every 30 days, or every 14 with an add-on. You’re treated as an independent contractor, so any tax is yours to pay .
+The part that catches people out
+On this account, the closing level moves up to your starting balance when you take a payout. Look at the last column.
+Stage Balance Account closes at Room left
+Funded account opens $10,000 $9,000 $1,000
+You make $600 $10,600 $9,600 $1,000
+You withdraw $300 $10,300 $10,000 $300
+You had $1,000 of room before the payout and $300 after it. If you risk $100 a trade, that’s ten losing trades before the payout, spread over a few days, and only three after it.
+If you’d withdrawn the full $600, there would be no room at all. You’d still be paid, but the account would close on your next trade . If you want to keep the account, leave some profit in and trade smaller afterwards. We cover this in more detail in why most traders never get a payout .
+A static account such as Two Phase Classic works differently. The closing level stays at $9,000 after a payout. In exchange, the fee isn’t refunded, and no single day can make up more than 25% of your profit when you ask for a payout.
+How Many People Actually Get Paid?
+Many don’t. Two firms have shared figures:
+FTMO: its CEO said 8% to 10% of people pass its challenge .
+Topstep (a futures firm): in 2025, 16.8% of its evaluations were passed . Counted by person, 51.8% passed at least one. Of the traders who reached a funded account, 33.3% received a payout.
+These firms have different rules from ours and from each other, so they aren’t a forecast for you. They’re a good reason to treat the fee as money you may not see again, and not to buy an account with money you need.
+Is the Money Real?
+The payouts are real money. The trading may not be.
+At FXIFY, the evaluation is simulated. Our terms say the trading isn’t real and the funds are fictitious. Once you pass, you’re given a live account .
+Other firms do it differently. Some keep you on simulated accounts after you pass, so your trades never reach the market. Funding Pips, for example, says all its accounts are demo accounts. When you make a profit, the firm pays your share itself.
+That isn’t a problem in itself, but you should know which one you’re getting. Before you pay any firm, ask support: “Are trades on my funded account sent to the market or simulated?” Our guide to how prop firms make money explains why firms do it.
+Funded Account or Your Own Money?
+A funded account makes sense if you have a strategy with a track record, even a demo one, and not much capital. The fee is small next to the room you get, but only if you can already keep your losses small.
+Your own account makes more sense if you’re still learning, or your strategy needs to sit through big losing runs. There’s no target to chase, you keep all the profit, and a bad day doesn’t end it. The trade-off is that every loss is your own money.
+A quick test: look at your last 50 trades and find your worst day and your biggest drop from a peak. Work out each one as a percentage of your balance at the time. On Two Phase Standard, a day worse than 4% or a drop of 10% from your peak could have closed the account. If yours went past either one, fix that before you pay for anything.
+Five Things to Check Before You Pay Any Firm
+How many dollars can I lose before the account closes, and does that level move?
+Does it move when I take a payout?
+Is the fee refunded, and on which programs?
+When can I ask for the first payout, and what’s the minimum?
+Is there a consistency rule that could hold a payout back?
+If a firm’s website doesn’t answer all five, ask support before you buy.
+You can compare the rules for all our prop firm programs side by side. If you’re not sure which size suits you, start with how to pick an account size .
+Prove Your Trading Skills
+and Get Funded by a Trusted Prop Firm
+S t a r t a C h a l l e n g e
+S i g n U p
+Educational Content Notice
+This article is provided for educational and informational purposes only. FXIFY operates as a proprietary trading firm offering funded trader evaluation programs. We do not provide brokerage services, investment advice, or recommendations to buy or sell any financial instruments.
+Participation in FXIFY evaluation programs involves fees that may not be recovered. Trading results vary significantly, and most traders do not achieve profitability. Past performance of funded traders does not guarantee future results.
+The information presented reflects FXIFY’s programs and policies at the time of publication and is subject to change. Always review current program terms before purchasing an evaluation or trading on a funded account.
+For FXIFY’s full terms and conditions, see our Terms & Conditions .
+Categories
+General
+Guides
+Prop Trading Insights
+Spotlight
+Trading Culture
+Trading Strategies
+Updates
+Related articles
+Trading Psychology: Lessons From Competitive Gaming December 18, 2026
+Inverse Cramer: Should You Really Trade Opposite Jim Cramer? December 27, 2026
+A Day in the Life of a Funded Trader (As Told by Trading Memes) December 27, 2026
+Do Moon Phases Work? We Backtested a Moon Phase Trading Strategy December 17, 2026
+Follow us
+FXIFY Solutions Limited ( FXIFY )
+142, Central Street, Clerkenwell, London, United Kingdom, EC1V 8AR
+Cookie settings
+Contacts
+Support Portal
+Live Chat
+Contact
+FAQs
+Become a Partner
+Important Links
+Trader Dashboard
+Competitions
+Jobs
+Purchase Assessment
+Programs
+How It Works
+One Phase
+Two Phase
+Three Phase
+Instant Funding
+Community
+Official Discord Community
+Official Twitter Community
+Official Facebook Community
+Official Instagram Community
+Documents
+Privacy Policy
+USA
+UK
+EU
+Canada
+AU
+FXIFY Solutions Limited is a registered company in the United Kingdom (Company No. 14451720), with its registered office at 142 Central Street, Clerkenwell, London, United Kingdom, EC1V 8AR, operating as a payment agent.
+All information provided on this website is intended for educational purposes only and is not directed at residents of any jurisdiction where such distribution or use would be contrary to local laws or regulations.
+The content on this site does not constitute investment advice, business recommendations, investment opportunity analysis, or any form of general recommendation regarding the trading of financial instruments and is intended for users 18 years and older. Before engaging in trading, ensure you fully understand the risks involved and, if necessary, seek independent financial advice.
+Restricted Jurisdictions: We do not establish accounts to residents of certain jurisdictions including the United States, Zimbabwe, Iran, Iraq, North Korea, Somalia, Vietnam, Burundi, Central African Republic, Ivory Coast, Liberia, Libya, Sudan, Cuba, Syria, Afghanistan, Yemen, Palestine, Myanmar, Nicaragua, Congo Republic, Crimea, Democratic Republic of Congo, Eritrea, Guinea, Guinea-Bissau, Papua New Guinea, South Sudan, Vanuatu, Venezuela, Algeria, Russia, Belarus, Kenya and Ghana and / or any particular country or jurisdiction where such distribution or use would be contrary to local law or regulation. This website is intended for users who are 18 years and older.
+JOIN US NOW!
+JOIN US NOW!
+JOIN US NOW!
+GET EARLY ACCESS TO UPCOMING OFFERS
+*By submitting this form, you agree to receive marketing emails from FXIFY.
+NOTIFY ME

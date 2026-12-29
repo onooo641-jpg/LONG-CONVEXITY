@@ -1,0 +1,531 @@
+Instant Sim Funded · Top One Futures Help center
+Top One Futures Help center Plans General rules Platforms
+Search the help center /
+toponefutures.com Contact support
+Help / Plans / Instant Sim Funded
+Instant Sim Funded
+Instant funding 69 articles 25K · 50K · 100K · 150K
+Rules for a 25K account
+25K 50K 100K 150K
+Rule Funded
+Daily loss limit $625
+Drawdown type End-of-day trailing
+Max loss / max drawdown $1,000
+Max contracts 1 mini (10 micros)
+Minimum trading days None
+Profit split 90/10
+Consistency rule (best day / total profit) 20%
+Profit needed before a payout $1,500
+Maximum payout per request $1,000
+Maximum accounts 5
+Price $419
+News trading rule None: news trading allowed
+Overnight holding Not allowed: close all positions by 4:10 PM EST
+Payouts before Live review 3
+Before you buy
+1 article
+Overview of the Instant Sim Funded Program
+Everything you need to know about the Instant Sim Funded account in one place, for both the original and the 2.0 rules.
+Read the full article →
+Funded account
+3 articles
+Are There Contract Scaling Requirements in the Instant Sim Funded Program?
+Whether Instant Sim Funded accounts have a contract scaling plan, and why your maximum contracts stay fixed.
+Read the full article →
+Consistency Rule in Instant Sim Funded Accounts Explained
+How the 20% Consistency Rule works on Instant Sim Funded accounts, how it is calculated, and tips to stay within it.
+Consistency rule (best day / total profit) 20%
+Read the full article →
+Trailing Drawdown on Instant Sim Funded Accounts: How It Works
+How the end-of-day trailing drawdown works on Instant Sim Funded accounts, the starting drawdown per account size and where it locks.
+Max loss / max drawdown $1,000
+Read the full article →
+Payouts
+1 article
+📈 Instant Sim Funded Account: Payout Requirements
+The three payout requirements on Instant Sim Funded accounts: the dynamic profit target, the 20% Consistency Rule, and the maximum payout amount.
+Read the full article →
+General questions
+10 articles
+Can I Switch My Trading Platform (Tradovate / NinjaTrader or BlackArrow)?
+When purchasing an account with Top One Futures, you can select your preferred trading platform—such as Tradovate / NinjaTrader or BlackArrow.
+Read the full article →
+Contract Rollovers – Futures Contracts Explained
+What contract rollovers are, how to read a futures contract code, why low-volume contracts are risky, and how to check which contract is active.
+Read the full article →
+How Long Do I Have to Pay My Activation Fee?
+This article explains how long you have to pay your activation fee after passing your evaluation
+Read the full article →
+How to Complete Your KYC Verification
+Why KYC identity verification is required for funded accounts, what to prepare, and how to complete it in your dashboard in a few minutes.
+Read the full article →
+Refund Policy
+Our strict no refund policy on all account purchases, including accounts that have not been traded yet.
+Read the full article →
+Top One Futures - Commissions and Fees
+Round-turn commissions and fees per instrument at Top One Futures, and how to read the NinjaTrader commission table.
+Read the full article →
+Top One Futures Account Comparison: Elite vs. Instant vs. Ignite accounts
+A side-by-side comparison of the Elite, Instant Sim Funded, and Ignite account models to help you choose the right path to funding.
+Read the full article →
+Trading Instruments Available at Top One Futures
+The full list of futures instruments you can trade at Top One Futures: indices, energy, metals, currencies, agricultural commodities, and crypto.
+Read the full article →
+Which Accounts Are Eligible for a Reset?
+Which account types offer a reset after a breach and which do not, and the conditions that apply to resets.
+Read the full article →
+Why is my account paused?
+The three common reasons an account is paused (unsigned contract, Daily Loss Limit, pending payout) and when it is reactivated.
+Read the full article →
+Competitions
+6 articles
+How Do Referrals Work in the Last Trader Standing Competition?
+Every friend you bring into the Last Trader Standing competition earns you a free $50,000 Elite Access account. You can earn up to 10 of them. Here's how it works from start to finish.
+Read the full article →
+Last Trader Standing – Competition Account Rules
+Starting balance, risk limits and trading rules for Last Trader Standing accounts
+Read the full article →
+Last Trader Standing – Eliminations & Buy-Backs
+How daily eliminations work and how to buy back in
+Read the full article →
+Last Trader Standing – Overview
+What the Last Trader Standing competition is, how to join and what you can win
+Read the full article →
+Last Trader Standing – Prizes & Payouts
+Cash and funded account prizes for the top 20 and how they are paid
+Read the full article →
+Last Trader Standing – Survivor Rewards, Daily Giveaway & Referrals
+Rewards you can earn in Last Trader Standing even if you do not finish in the top 20
+Read the full article →
+General rules
+19 articles
+Account Ownership and Registration Policies
+The one account per user policy, prohibited registration actions, KYC identity verification, and the consequences of violations.
+Read the full article →
+Are There IP Address Restrictions?
+Our IP address monitoring and security policy: what is allowed, what counts as a violation, VPS requirements, and why VPNs are not advised.
+Read the full article →
+Can I Hold Trades Overnight?
+The no overnight holding rule: all trades must be closed by 4:10 PM EST, and what happens if positions are left open.
+Overnight holding Not allowed: close all positions by 4:10 PM EST
+Read the full article →
+Can I Trade News?
+Our news trading policy: news trading is allowed on all accounts, with specific rules for Elite Daily and Elite ACCESS funded accounts.
+News trading rule None: news trading allowed
+Read the full article →
+Can I Use EA's/Bots?
+Our EA and Bot policy: automated trading is not allowed on any account, and what happens if it is detected.
+Read the full article →
+Copy Trading Policy
+Our copy trading policy: same type and same size only, what counts as prohibited copy trading, correlated assets, and your responsibility when using a trade copier.
+Read the full article →
+Countries With Limitations and Restrictions
+The list of restricted countries, and what to do when traveling to a restricted or non-restricted country to keep your account compliant.
+Read the full article →
+Daily Drawdown: What You Need to Know
+The Daily Loss Limit per account type and size, what happens when you hit it, and how it is calculated from your previous day's close.
+Daily loss limit $625
+Read the full article →
+Inactivity Rule Explained
+The 14-day Inactivity Rule: how it is counted, what happens if you do not trade in time, and tips to stay active.
+Read the full article →
+Maximum Contracts Explained
+Maximum allowed contracts per account size and program, how contract scaling works on funded accounts, and the separate limits for Micro Bitcoin Futures.
+Max contracts 1 mini (10 micros)
+Read the full article →
+Minimum Trade Time Rule Explained
+The 10-second minimum trade time rule: why it exists, how it is applied, and what happens to trades closed too early.
+Read the full article →
+Path to Trading Live
+How you move from a sim funded account to Pre-Live and Live trading: the transition, live account parameters, scaling, payout policy, and FAQ.
+Read the full article →
+Payment Method Ownership & Verification Policy
+You must pay only with payment methods you own. Before a payout, we may ask for proof of ownership, and failing to provide it can delay or reject the payout, restrict the account, or lead to termination.
+Read the full article →
+Prohibited Trading Practices
+The full list of trading practices that are prohibited on all Top One Futures accounts, and how violations are enforced.
+Read the full article →
+Trading Hours at Top One Futures
+The trading session schedule at Top One Futures, the daily break, and the automatic close-out of all trades at 4:10 PM EST.
+Read the full article →
+Understanding the Drawdown Lock
+How the trailing drawdown lock works: when it locks based on profits achieved, examples per account size, and the lock upon your first payout.
+Read the full article →
+What Happens During a CME Circuit Breaker or Trading Halt?
+What CME circuit breakers and trading halts are, and what happens to your open positions when a market is halted.
+Read the full article →
+What is the Limit for Funded Accounts Per Household?
+The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
+Maximum accounts 5
+Read the full article →
+What is the Maximum Number of Accounts I Can Trade?
+The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
+Maximum accounts 5
+Read the full article →
+Affiliates
+5 articles
+How 2nd tier commissions work
+This article explains how tier-2 affiliate commissions work and where to find your referral link.
+Read the full article →
+How Do I Get Started as a Top One Futures Affiliate?
+This article explains how to get involved with Top One Futures as an Affiliate!
+Read the full article →
+How Much Can I Earn As a Top One Futures Affiliate?
+This article explains your earning potential as an Affiliate!
+Read the full article →
+How to access your affiliate link?
+This article describes how to access your affiliate link!
+Read the full article →
+When and how will I receive commissions?
+This article explains how to receive your commissions with our Affiliate program.
+Read the full article →
+Payouts (all plans)
+6 articles
+Important Payout Update: A Verified Rise Account Is Now Required
+A verified Rise account linked to your profile is now required to request a payout. How to create, verify, and link it in your dashboard.
+Read the full article →
+Maximum Payout Until Live Explained
+The maximum amount you can withdraw per payout in the Sim Funded stage, per account type and size, until you move to a Live Account.
+Maximum payout per request $1,000
+Read the full article →
+Understanding Lock Upon Payout
+How a payout locks your maximum trailing drawdown at the starting balance plus $100, with an example and tips to keep a buffer.
+Read the full article →
+Understanding the Profit Split on Sim Funded Accounts
+How the 90/10 profit split works on all Sim Funded accounts and where to track your earnings and payouts.
+Profit split 90/10
+Read the full article →
+What are the Payout Platforms?
+The payout methods available (crypto and bank transfer via Rise) and what to do if you cannot use Rise.
+Read the full article →
+What are the requirements to request a payout?
+Where to find the exact payout requirements for your account type, with links to each program's payout guide.
+Read the full article →
+Platforms
+18 articles
+Getting Started: Your First BlackArrow Account with Top One Futures
+A guide for Top One Futures traders using BlackArrow. Learn how to create your account, set your password, and log in to the trading platform.
+Read the full article →
+Getting Started: Your First Tradovate Account with Top One Futures and How To Log In To The Platform
+Mandatory steps: Activating your tradovate account and signing the market data subscriber certification.
+Read the full article →
+Getting Started: Your First WealthCharts Account with Top One Futures
+WealthCharts emails you a temporary password. Log in at app.wealthcharts.com/login, set a new password and username, then link Top One Futures under the WealthCharts Prop tab to access all your accounts.
+Read the full article →
+How to access DeepCharts with Top One Futures
+How to log in to DeepCharts and open your trading platform.
+Read the full article →
+How to Connect Your Account to Hyperprop
+Sign in to Hyperprop with the same email you used to buy and your account links automatically. If you used a different email, or your funded account is missing, import it with the key from your Account Ready email.
+Read the full article →
+How to Connect Your Tradovate Account to NinjaTrader 8
+Step-by-step guide to linking your Tradovate credentials to the NinjaTrader desktop platform
+Read the full article →
+How to Connect Your Tradovate Account to TradingView
+Step-by-step guide to connecting your Tradovate credentials to the TradingView Trading Panel
+Read the full article →
+How to copy trade on BlackArrow
+BlackArrow's Order Replicator, found under Trade > Replicator, mirrors orders from one master account to up to 10 follower accounts, each with a multiplier of up to 10x. Traders must monitor it, as Top One Futures isn't
+Read the full article →
+How to Copy Trade on WealthCharts
+Open the Trade Copier from Main Menu > Trading, then create strategies that pair a symbol and leader account with follower accounts, ratio, and cross settings. Click Set Strategy to save, and use Sync Settings to control
+Read the full article →
+How to Download and Log In to the BlackArrow Platform
+Now that your BlackArrow account password is set up, you can download the platform and log in using your registered credentials.
+Read the full article →
+How to Download, Install, and Connect to DeepCharts
+Download DeepCharts, install it on your computer and connect it to your Top One Futures datafeed in five steps.
+Read the full article →
+How to Turn On Market Data on Hyperprop
+Complete four steps once: accept the CME data agreement, fill every profile field, fully authorize Discord, and link an active trading account. The checklist then clears itself and live prices load.
+Read the full article →
+Hyperprop Platform Overview
+Hyperprop is a browser-based futures trading platform that shows your prop firm rules and drawdown beside the order panel. It works with select Top One Futures accounts, and your platform choice is permanent.
+Read the full article →
+Hyperprop Troubleshooting and FAQ
+Answers to the most common Hyperprop questions: linking, login, locked accounts and rejected orders.
+Read the full article →
+Ninjatrader Maintenance Schedule – Account Creation Delays Explained
+Why your account may not process immediately after purchase during maintenance hours
+Read the full article →
+Passing, Resets and New Accounts on Hyperprop
+What happens on Hyperprop when you pass your evaluation, reset an account or buy a new one.
+Read the full article →
+Using ATM Strategies in NinjaTrader Desktop
+Important information for traders using ATM strategies on Tradovate/Ninjatrader accounts
+Read the full article →
+Your Account Rules on Hyperprop
+Hyperprop shows your account rules in Trading Accounts, the top bar and the order ticket. A soft daily loss breach locks you until the next day, a max drawdown breach fails the account, and all trades close at 4:10 PM ET
+Read the full article →
+On this page
+Rules Before you buy 1 Funded account 3 Payouts 1 General questions 10 Competitions 6 General rules 19 Affiliates 5 Payouts (all plans) 6 Platforms 18
+Question about your Instant Sim Funded account? Our support team is in live chat around the clock.
+Chat with support
+Still stuck? Chat with us.
+Our support team is in live chat around the clock, and they’ll see which article you were reading.
+Chat with support
+Top One Futures Help center © 2026 Top One Futures toponefutures.com Help center Plans
+Top One Futures Help center Chat
+Help / Plans / Instant Sim Funded
+Instant Sim Funded
+Instant funding 69 articles 25K · 50K · 100K · 150K
+Rules for a 25K account
+25K 50K 100K 150K
+Rule Funded
+Daily loss limit $625
+Drawdown type End-of-day trailing
+Max loss / max drawdown $1,000
+Max contracts 1 mini (10 micros)
+Minimum trading days None
+Profit split 90/10
+Consistency rule (best day / total profit) 20%
+Profit needed before a payout $1,500
+Maximum payout per request $1,000
+Maximum accounts 5
+Price $419
+News trading rule None: news trading allowed
+Overnight holding Not allowed: close all positions by 4:10 PM EST
+Payouts before Live review 3
+Before you buy
+1 article
+Overview of the Instant Sim Funded Program
+Everything you need to know about the Instant Sim Funded account in one place, for both the original and the 2.0 rules.
+Read the full article →
+Funded account
+3 articles
+Are There Contract Scaling Requirements in the Instant Sim Funded Program?
+Whether Instant Sim Funded accounts have a contract scaling plan, and why your maximum contracts stay fixed.
+Read the full article →
+Consistency Rule in Instant Sim Funded Accounts Explained
+How the 20% Consistency Rule works on Instant Sim Funded accounts, how it is calculated, and tips to stay within it.
+Consistency rule (best day / total profit) 20%
+Read the full article →
+Trailing Drawdown on Instant Sim Funded Accounts: How It Works
+How the end-of-day trailing drawdown works on Instant Sim Funded accounts, the starting drawdown per account size and where it locks.
+Max loss / max drawdown $1,000
+Read the full article →
+Payouts
+1 article
+📈 Instant Sim Funded Account: Payout Requirements
+The three payout requirements on Instant Sim Funded accounts: the dynamic profit target, the 20% Consistency Rule, and the maximum payout amount.
+Read the full article →
+General questions
+10 articles
+Can I Switch My Trading Platform (Tradovate / NinjaTrader or BlackArrow)?
+When purchasing an account with Top One Futures, you can select your preferred trading platform—such as Tradovate / NinjaTrader or BlackArrow.
+Read the full article →
+Contract Rollovers – Futures Contracts Explained
+What contract rollovers are, how to read a futures contract code, why low-volume contracts are risky, and how to check which contract is active.
+Read the full article →
+How Long Do I Have to Pay My Activation Fee?
+This article explains how long you have to pay your activation fee after passing your evaluation
+Read the full article →
+How to Complete Your KYC Verification
+Why KYC identity verification is required for funded accounts, what to prepare, and how to complete it in your dashboard in a few minutes.
+Read the full article →
+Refund Policy
+Our strict no refund policy on all account purchases, including accounts that have not been traded yet.
+Read the full article →
+Top One Futures - Commissions and Fees
+Round-turn commissions and fees per instrument at Top One Futures, and how to read the NinjaTrader commission table.
+Read the full article →
+Top One Futures Account Comparison: Elite vs. Instant vs. Ignite accounts
+A side-by-side comparison of the Elite, Instant Sim Funded, and Ignite account models to help you choose the right path to funding.
+Read the full article →
+Trading Instruments Available at Top One Futures
+The full list of futures instruments you can trade at Top One Futures: indices, energy, metals, currencies, agricultural commodities, and crypto.
+Read the full article →
+Which Accounts Are Eligible for a Reset?
+Which account types offer a reset after a breach and which do not, and the conditions that apply to resets.
+Read the full article →
+Why is my account paused?
+The three common reasons an account is paused (unsigned contract, Daily Loss Limit, pending payout) and when it is reactivated.
+Read the full article →
+Competitions
+6 articles
+How Do Referrals Work in the Last Trader Standing Competition?
+Every friend you bring into the Last Trader Standing competition earns you a free $50,000 Elite Access account. You can earn up to 10 of them. Here's how it works from start to finish.
+Read the full article →
+Last Trader Standing – Competition Account Rules
+Starting balance, risk limits and trading rules for Last Trader Standing accounts
+Read the full article →
+Last Trader Standing – Eliminations & Buy-Backs
+How daily eliminations work and how to buy back in
+Read the full article →
+Last Trader Standing – Overview
+What the Last Trader Standing competition is, how to join and what you can win
+Read the full article →
+Last Trader Standing – Prizes & Payouts
+Cash and funded account prizes for the top 20 and how they are paid
+Read the full article →
+Last Trader Standing – Survivor Rewards, Daily Giveaway & Referrals
+Rewards you can earn in Last Trader Standing even if you do not finish in the top 20
+Read the full article →
+General rules
+19 articles
+Account Ownership and Registration Policies
+The one account per user policy, prohibited registration actions, KYC identity verification, and the consequences of violations.
+Read the full article →
+Are There IP Address Restrictions?
+Our IP address monitoring and security policy: what is allowed, what counts as a violation, VPS requirements, and why VPNs are not advised.
+Read the full article →
+Can I Hold Trades Overnight?
+The no overnight holding rule: all trades must be closed by 4:10 PM EST, and what happens if positions are left open.
+Overnight holding Not allowed: close all positions by 4:10 PM EST
+Read the full article →
+Can I Trade News?
+Our news trading policy: news trading is allowed on all accounts, with specific rules for Elite Daily and Elite ACCESS funded accounts.
+News trading rule None: news trading allowed
+Read the full article →
+Can I Use EA's/Bots?
+Our EA and Bot policy: automated trading is not allowed on any account, and what happens if it is detected.
+Read the full article →
+Copy Trading Policy
+Our copy trading policy: same type and same size only, what counts as prohibited copy trading, correlated assets, and your responsibility when using a trade copier.
+Read the full article →
+Countries With Limitations and Restrictions
+The list of restricted countries, and what to do when traveling to a restricted or non-restricted country to keep your account compliant.
+Read the full article →
+Daily Drawdown: What You Need to Know
+The Daily Loss Limit per account type and size, what happens when you hit it, and how it is calculated from your previous day's close.
+Daily loss limit $625
+Read the full article →
+Inactivity Rule Explained
+The 14-day Inactivity Rule: how it is counted, what happens if you do not trade in time, and tips to stay active.
+Read the full article →
+Maximum Contracts Explained
+Maximum allowed contracts per account size and program, how contract scaling works on funded accounts, and the separate limits for Micro Bitcoin Futures.
+Max contracts 1 mini (10 micros)
+Read the full article →
+Minimum Trade Time Rule Explained
+The 10-second minimum trade time rule: why it exists, how it is applied, and what happens to trades closed too early.
+Read the full article →
+Path to Trading Live
+How you move from a sim funded account to Pre-Live and Live trading: the transition, live account parameters, scaling, payout policy, and FAQ.
+Read the full article →
+Payment Method Ownership & Verification Policy
+You must pay only with payment methods you own. Before a payout, we may ask for proof of ownership, and failing to provide it can delay or reject the payout, restrict the account, or lead to termination.
+Read the full article →
+Prohibited Trading Practices
+The full list of trading practices that are prohibited on all Top One Futures accounts, and how violations are enforced.
+Read the full article →
+Trading Hours at Top One Futures
+The trading session schedule at Top One Futures, the daily break, and the automatic close-out of all trades at 4:10 PM EST.
+Read the full article →
+Understanding the Drawdown Lock
+How the trailing drawdown lock works: when it locks based on profits achieved, examples per account size, and the lock upon your first payout.
+Read the full article →
+What Happens During a CME Circuit Breaker or Trading Halt?
+What CME circuit breakers and trading halts are, and what happens to your open positions when a market is halted.
+Read the full article →
+What is the Limit for Funded Accounts Per Household?
+The maximum number of active funded accounts allowed per household, the Live Funded restriction, and the copy trading rules between household members.
+Maximum accounts 5
+Read the full article →
+What is the Maximum Number of Accounts I Can Trade?
+The maximum number of active funded accounts per account category, the total capacity, the Live Funded restriction, and copy trading limits.
+Maximum accounts 5
+Read the full article →
+Affiliates
+5 articles
+How 2nd tier commissions work
+This article explains how tier-2 affiliate commissions work and where to find your referral link.
+Read the full article →
+How Do I Get Started as a Top One Futures Affiliate?
+This article explains how to get involved with Top One Futures as an Affiliate!
+Read the full article →
+How Much Can I Earn As a Top One Futures Affiliate?
+This article explains your earning potential as an Affiliate!
+Read the full article →
+How to access your affiliate link?
+This article describes how to access your affiliate link!
+Read the full article →
+When and how will I receive commissions?
+This article explains how to receive your commissions with our Affiliate program.
+Read the full article →
+Payouts (all plans)
+6 articles
+Important Payout Update: A Verified Rise Account Is Now Required
+A verified Rise account linked to your profile is now required to request a payout. How to create, verify, and link it in your dashboard.
+Read the full article →
+Maximum Payout Until Live Explained
+The maximum amount you can withdraw per payout in the Sim Funded stage, per account type and size, until you move to a Live Account.
+Maximum payout per request $1,000
+Read the full article →
+Understanding Lock Upon Payout
+How a payout locks your maximum trailing drawdown at the starting balance plus $100, with an example and tips to keep a buffer.
+Read the full article →
+Understanding the Profit Split on Sim Funded Accounts
+How the 90/10 profit split works on all Sim Funded accounts and where to track your earnings and payouts.
+Profit split 90/10
+Read the full article →
+What are the Payout Platforms?
+The payout methods available (crypto and bank transfer via Rise) and what to do if you cannot use Rise.
+Read the full article →
+What are the requirements to request a payout?
+Where to find the exact payout requirements for your account type, with links to each program's payout guide.
+Read the full article →
+Platforms
+18 articles
+Getting Started: Your First BlackArrow Account with Top One Futures
+A guide for Top One Futures traders using BlackArrow. Learn how to create your account, set your password, and log in to the trading platform.
+Read the full article →
+Getting Started: Your First Tradovate Account with Top One Futures and How To Log In To The Platform
+Mandatory steps: Activating your tradovate account and signing the market data subscriber certification.
+Read the full article →
+Getting Started: Your First WealthCharts Account with Top One Futures
+WealthCharts emails you a temporary password. Log in at app.wealthcharts.com/login, set a new password and username, then link Top One Futures under the WealthCharts Prop tab to access all your accounts.
+Read the full article →
+How to access DeepCharts with Top One Futures
+How to log in to DeepCharts and open your trading platform.
+Read the full article →
+How to Connect Your Account to Hyperprop
+Sign in to Hyperprop with the same email you used to buy and your account links automatically. If you used a different email, or your funded account is missing, import it with the key from your Account Ready email.
+Read the full article →
+How to Connect Your Tradovate Account to NinjaTrader 8
+Step-by-step guide to linking your Tradovate credentials to the NinjaTrader desktop platform
+Read the full article →
+How to Connect Your Tradovate Account to TradingView
+Step-by-step guide to connecting your Tradovate credentials to the TradingView Trading Panel
+Read the full article →
+How to copy trade on BlackArrow
+BlackArrow's Order Replicator, found under Trade > Replicator, mirrors orders from one master account to up to 10 follower accounts, each with a multiplier of up to 10x. Traders must monitor it, as Top One Futures isn't
+Read the full article →
+How to Copy Trade on WealthCharts
+Open the Trade Copier from Main Menu > Trading, then create strategies that pair a symbol and leader account with follower accounts, ratio, and cross settings. Click Set Strategy to save, and use Sync Settings to control
+Read the full article →
+How to Download and Log In to the BlackArrow Platform
+Now that your BlackArrow account password is set up, you can download the platform and log in using your registered credentials.
+Read the full article →
+How to Download, Install, and Connect to DeepCharts
+Download DeepCharts, install it on your computer and connect it to your Top One Futures datafeed in five steps.
+Read the full article →
+How to Turn On Market Data on Hyperprop
+Complete four steps once: accept the CME data agreement, fill every profile field, fully authorize Discord, and link an active trading account. The checklist then clears itself and live prices load.
+Read the full article →
+Hyperprop Platform Overview
+Hyperprop is a browser-based futures trading platform that shows your prop firm rules and drawdown beside the order panel. It works with select Top One Futures accounts, and your platform choice is permanent.
+Read the full article →
+Hyperprop Troubleshooting and FAQ
+Answers to the most common Hyperprop questions: linking, login, locked accounts and rejected orders.
+Read the full article →
+Ninjatrader Maintenance Schedule – Account Creation Delays Explained
+Why your account may not process immediately after purchase during maintenance hours
+Read the full article →
+Passing, Resets and New Accounts on Hyperprop
+What happens on Hyperprop when you pass your evaluation, reset an account or buy a new one.
+Read the full article →
+Using ATM Strategies in NinjaTrader Desktop
+Important information for traders using ATM strategies on Tradovate/Ninjatrader accounts
+Read the full article →
+Your Account Rules on Hyperprop
+Hyperprop shows your account rules in Trading Accounts, the top bar and the order ticket. A soft daily loss breach locks you until the next day, a max drawdown breach fails the account, and all trades close at 4:10 PM ET
+Read the full article →
+On this page
+Rules Before you buy 1 Funded account 3 Payouts 1 General questions 10 Competitions 6 General rules 19 Affiliates 5 Payouts (all plans) 6 Platforms 18
+Question about your Instant Sim Funded account? Our support team is in live chat around the clock.
+Chat with support
+Still stuck? Chat with us.
+Our support team is in live chat around the clock, and they’ll see which article you were reading.
+Chat with support
+Top One Futures Help center © 2026 Top One Futures toponefutures.com Help center Plans

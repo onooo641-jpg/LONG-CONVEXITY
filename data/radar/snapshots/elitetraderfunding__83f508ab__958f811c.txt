@@ -116,7 +116,7 @@ If both criteria are not met, the day will not qualify as an ATD, but profits st
 Check out the example below:
 Note: Your best trading day P&L does not reset after a reward. It only resets if you establish a new best day with a higher realized profit.
 2. Achieve the Safety Net
-You must reach your safety net to meet the first reward requirement. Once you earn realized profits equal to the account max drawdown + $100, the max drawdown and daily loss limit (if applicable) are removed permanently. You cannot withdraw from the safety net during any reward cycles.
+You must reach your safety net to meet the first reward requirement. Once you earn realized profits equal to the account max drawdown + $100, you've met the safety net. Your minimum allowed balance doesn't change: it stays at its fixed level (for example, $48,000 on a 50K Static), and your account fails if your balance falls to it. You cannot withdraw from the safety net during any reward cycles.
 A Reward can never take your balance below the safety net. You can request only the amount above it, up to your cycle's maximum.
 Reward Steps
 Meet Requirements: Ensure you’ve met the safety net and ATDs. Once you have, your Request Reward button becomes available.
