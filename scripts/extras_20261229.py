@@ -1,5 +1,5 @@
 """EXTRAS (docs/PREREG_EXTRAS_20261229.md): the dearer or stronger version of an account, bought only from payouts already received.
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -u -W ignore -m scripts.extras_20261229 check | s1 [NAME..] | s2 [NAME..] | s3 [NAME..] | n1 | n2 [NAME..] | prime | audit"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -u -W ignore -m scripts.extras_20261229 check | s1 [NAME..] | s2 [NAME..] | s3 [NAME..] | n1 | n2 [NAME..] | n3 [NAME..] | prime | audit"""
 import pickle
 import sys
 from dataclasses import replace
@@ -198,6 +198,9 @@ if __name__ == "__main__":
         c = pickle.load(open(f"{S_}/extras_next.pkl", "rb"))
         for n in [n for n in W if n != CMC and (len(ARGS) < 2 or any(k in n for k in ARGS[1:]))]:
             two(n, BASE.get(n, (None, 0.)), (NX, c), range(2381, 2385), .05, pool)
+    if ARGS[0] == "n3":                                                     # amendment 2
+        for n in [n for n in W if n != CMC and (len(ARGS) < 2 or any(k in n for k in ARGS[1:]))]:
+            two(n, BASE.get(n, (None, 0.)), (NX, 4.), range(2391, 2395), .05, pool)
     if ARGS[0] == "prime":                                                  # FTMO Prime: how often, and what it is worth
         def pj(j):
             q, sd = j

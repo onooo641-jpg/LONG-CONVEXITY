@@ -64,3 +64,22 @@ after the first payout, when an account fails and money ahead >= (1 + c) x $133.
 - Stage 1: plan C, 2016-23 slow, seeds 2371-2373, c = 2, 4, 8. Pick the most profit with nothing worse; under +5%: killed.
 - Stage 2: that c at all ten accounts other than CMC, fresh seeds 2381-2384 (800 histories a cell), against today's plan (FTMO: with the pass above). PASS per account as in NEXTFIRM: nothing worse and at least +5% in all four 57% cells, profit not lower at the full and bad edge.
 CMC keeps its open points (first login of the bot, does it take Malaysians), so a pass is shown as an extra step after the first payout and does not replace the table row of the firm.
+
+
+## Results of amendment 1 (29 Dec)
+**a. Last look: all three PASS**, nothing worse in any of the 24 cells (`docs/jx_runs/extras_s3_20261229.txt`):
+
+| Account | Gain a year (16-23 slow, 24-26 slow, 16-23 quick, 24-26 quick) | At the full edge / bad edge |
+|---|---|---|
+| CMC: both extras on later Classic accounts, from $1,203 ahead | +11.7%, +13.4%, +14.6%, +16.1% | +12.5/+17.1%, +11.2/+11.3% |
+| Finotive: later accounts at up to 20x (2.4% / funded 1.65%, clean only), from $1,870 ahead | +10.6%, +15.5%, +12.0%, +18.0% | +9.7/+13.9%, +6.5/+16.2% |
+| Blueberry Flex: then Prime, from $1,904 ahead | +55.6%, +43.1%, +58.7%, +43.8% | +61.6/+46.6%, +62.9/+69.6% |
+
+**b. Next account at CMC Classic with both extras.** Stage 1 (plan C): +12.9% at c = 2, nothing worse, goes on. Stage 2 at c = 2 (from $401 ahead), seeds 2381-2384: **FAIL at all ten accounts**, although every one earns more (`docs/jx_runs/extras_n2_20261229.txt`):
+plan C +11.4%, +13.8%, +9.1%, +23.2%, but losing first years 3.5% -> 4.5% and average own cash $158 -> $160 in 2016-23. The others fail the same way (own cash or losing first years up to 1 point worse).
+
+**FTMO Prime:** reached by 12% / 23% of funded accounts, worth $29 / $50 a year (+1.3% / +1.7%): under 3%, so a note, not in the table (`docs/jx_runs/extras_prime_20261229.txt`).
+
+## Amendment 2 (29 Dec, written after amendment 1 and before anything below was run)
+**The same one last look for the next-firm rule, by the same step as in amendment 1a:** c doubled to 4 (from $668 ahead: a losing first year then needs five failed CMC accounts in a row instead of three).
+All ten accounts other than CMC, fresh seeds 2391-2394 (800 histories a cell), same cells, same PASS rule (nothing worse and at least +5% in all four 57% cells, profit not lower at the full and bad edge). Nothing else changes, no other c, no third look.

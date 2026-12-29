@@ -1,0 +1,8 @@
+2016-23: Nasdaq clean 1008 trades +0.361 t +3.87 wins 21% | messy  979 trades -0.056 t -0.69 wins 16% | messy share 49%
+2016-19: Nasdaq clean  510 trades +0.384 t +2.86 wins 21% | messy  480 trades -0.122 t -1.08 wins 15% | messy share 48%
+2020-23: Nasdaq clean  498 trades +0.337 t +2.60 wins 21% | messy  499 trades +0.007 t +0.06 wins 16% | messy share 50%
+A cleanest of the three  2016-23  652 trades +0.130 t +1.19 wins 19% | 2016-19  293 trades +0.083 t +0.51 wins 18% | 2020-23  359 trades +0.168 t +1.14 wins 19% -> KILLED
+B S&P                    2016-23  335 trades -0.054 t -0.38 wins 16% | 2016-19  163 trades +0.044 t +0.21 wins 18% | 2020-23  172 trades -0.148 t -0.79 wins 15% -> KILLED
+C Dow                    2016-23  427 trades -0.003 t -0.02 wins 17% | 2016-19  198 trades -0.039 t -0.22 wins 18% | 2020-23  229 trades +0.029 t +0.16 wins 17% -> KILLED
+D Russell                2016-23  341 trades +0.169 t +1.12 wins 21% | 2016-19  120 trades +0.044 t +0.17 wins 18% | 2020-23  221 trades +0.237 t +1.26 wins 22% -> KILLED
+KILLED at stage 1

@@ -1,0 +1,5 @@
+plan C today  4,876 a year | first year  3,527 | first money day  87 | own cash  145 /   370 | first payout  517 | fees   807
+   c 2        5,507 a year | first year  3,872 | first money day  87 | own cash  145 /   370 | first payout  517 | fees 2,077 | +12.9% not worse
+   c 4        5,443 a year | first year  3,781 | first money day  87 | own cash  145 /   370 | first payout  517 | fees 2,027 | +11.6% not worse
+   c 8        5,297 a year | first year  3,550 | first money day  87 | own cash  145 /   370 | first payout  517 | fees 1,915 | +8.6% ['year 1']
+STAGE1|next firm|goes on, c 2

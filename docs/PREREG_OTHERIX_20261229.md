@@ -15,3 +15,7 @@ Arms (4): A the cleanest of the three, if clean; B S&P; C Dow; D Russell.
 **Stage 2:** 2024-26 and 2010-15 both above zero and together t >= 1.5. Then the day-by-day account test with the extra trades (plan C and the ten others, `cfdfair.worse`, +3%), registered as an amendment before it is run.
 Practical: needs a second chart and a new input in the bot, so nothing changes before the first purchase.
 Command: `uv run python -u -W ignore -m scripts.otherix_20261229` -> `docs/jx_runs/otherix_20261229.txt`
+
+## Result (29 Dec): KILLED at stage 1
+2016-23, stops after costs: Nasdaq clean +0.361 (t 3.9), Nasdaq messy -0.056. On the messy mornings: cleanest of the three +0.130 (t 1.2, 652 trades), S&P -0.054, Dow -0.003, Russell +0.169 (t 1.1). None reaches t 2.0.
+Output: `otherix_20261229.txt`. Not looked at again.
