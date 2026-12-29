@@ -1,11 +1,11 @@
 """Opening-drive bot for CMC Funded (Match-Trader Trader API). One US 100 trade a day; the same rule as mt5/OpeningDriveScaled.mq5.
 
     python bot.py check          looks at the account and the prices, never trades
-    python bot.py setup STAGE    saves the stage: challenge, funded or paid (paid = CMC has paid you once); the key is read from CMC_TOKEN
+    python bot.py setup STAGE [direct|classic] [1|2]    saves the stage (challenge, funded or paid; paid = CMC has paid you once), the programme and Classic's phase; the key is read from CMC_TOKEN
     python bot.py run            tonight's trade: started by Windows before the New York open
     python bot.py guard          every 10 minutes: takes over if the bot was closed or the PC restarted; otherwise does nothing
 
-docs/PREREG_CMCBOT_20261227.md. Standard library only. The key stays on this PC (cmc_key.txt) and goes only to the platform's own address.
+docs/PREREG_CMCBOT_20261227.md, docs/PREREG_SAMEFIRM_20261229.md (sizes after the first payout, Classic). Standard library only. The key stays on this PC (cmc_key.txt) and goes only to the platform's own address.
 """
 import csv
 import glob
@@ -26,10 +26,14 @@ OPEN, SIGNAL, LAST, FLAT = 570, 575, 955, 956   # New York minutes: 09:30, the 0
 LATE = 3                                        # minutes after 09:36 in which an entry is still allowed
 MAX_SPREAD, MAX_LEV = 6.0, 20.0                 # index points; position value / account size
 COMMISSION = 0.00005                            # $25 per $1 million each way
-TARGET, LOSS, MIN_DAYS = 0.10, 0.06, 3          # CMC Direct challenge
+MIN_DAYS = 3                                    # trading days a phase
+GOAL = {"direct": (0.10,), "classic": (0.08, 0.05)}      # profit target of each phase, from the balance the phase starts with
+LOSS = {"direct": 0.06, "classic": 0.10}
+PHASE_WAIT = 2                                  # evenings without a trade after Classic's first phase: CMC confirms a pass within two business days
 MIN_REQUEST = 62.5                              # profit for the smallest payout ($50 of an 80% share)
 RISK = {                                        # % of the account lost at the stop: clean and messy mornings in four balance bands
-    10_000: {"challenge": ((2.0, 2.0, 2.0, 2.0), (0.0, 0.0, 0.0, 1.5)), "funded": 0.75, "paid": 1.25},
+    10_000: {"challenge": ((2.0, 2.0, 2.0, 2.0), (0.0, 0.0, 0.0, 1.5)), "funded": 0.75, "paid": 2.4,      # paid: 1.25 until 29 Dec
+             "classic": {"challenge": ((2.4,) * 4, (2.4,) * 4), "funded": 1.0, "paid": 2.4}},
     100_000: {"challenge": ((1.3,) * 4, (1.3,) * 4), "funded": 0.75, "paid": 1.25},
 }
 NAMES = ("NDAQ100", "USNDAQ100", "US100", "NAS100", "USTEC", "USTECH100", "NASDAQ100", "NDX100")
@@ -193,15 +197,15 @@ def floor_to(x, step):
     return round(n * step, 8)
 
 
-def band(profit):
+def band(profit, prog="direct", phase=1):
     """0 below -1/3 of the loss limit, 1 below the start, 2 up to half the target, 3 above (share of the account)"""
-    return 0 if profit <= -LOSS / 3 else 1 if profit < -1e-9 else 2 if profit < TARGET / 2 - 1e-9 else 3
+    return 0 if profit <= -LOSS[prog] / 3 else 1 if profit < -1e-9 else 2 if profit < GOAL[prog][phase - 1] / 2 - 1e-9 else 3
 
 
-def risk_pct(size, stage, profit, clean):
-    r = RISK[size][stage]
+def risk_pct(size, stage, profit, clean, prog="direct", phase=1):
+    r = (RISK[size]["classic"] if prog == "classic" else RISK[size])[stage]
     if stage == "challenge":
-        return r[0 if clean >= 0.5 else 1][band(profit)]
+        return r[0 if clean >= 0.5 else 1][band(profit, prog, phase)]
     return r if stage == "funded" or clean >= 0.5 else 0.0
 
 
@@ -244,7 +248,7 @@ class Bot:
 
     def log(self, what, *more):
         t = self.clock.now()
-        row = [datetime.fromtimestamp(t, timezone.utc).strftime("%Y.%m.%d %H:%M:%S"), ny(t).strftime("%Y.%m.%d %H:%M:%S"), "CMC Direct", what, *map(str, more)]
+        row = [datetime.fromtimestamp(t, timezone.utc).strftime("%Y.%m.%d %H:%M:%S"), ny(t).strftime("%Y.%m.%d %H:%M:%S"), "CMC Classic" if self.prog() == "classic" else "CMC Direct", what, *map(str, more)]
         try:
             with open(os.path.join(self.dir, "cmc_journal.csv"), "a", newline="", encoding="utf-8") as f:
                 csv.writer(f).writerow(row)
@@ -335,6 +339,34 @@ class Bot:
         r = self.api.call("GET", "/v1/closed-positions", {"from": int(t0 * 1000), "to": int((self.clock.now() + 60) * 1000), "limit": 500})
         return [p for p in r.get("closedPositions") or [] if self.ours(p)]
 
+    def prog(self):
+        return "classic" if self.cfg.get("programme") == "classic" else "direct"
+
+    def phase(self, account, bal, size, today):
+        """(phase, balance it started with, start in epoch seconds, reason not to trade tonight). Classic: 8%, then two evenings' pause, then 5% from the balance of that evening"""
+        made = int(account.get("createTime") or 0) // 1000
+        x = self.state.get("phase") or {}
+        short = bal < size * (1 + GOAL["classic"][0]) - 0.005
+        if self.prog() == "direct" or x.get("n", 1) == 1 and not x.get("waited") and (short or self.days(made) < MIN_DAYS):
+            return 1, size, made, None
+        if x.get("n", 1) == 1 and short:                             # passed before, and now the balance is lower without a trade: CMC started phase 2 from a fresh balance
+            x = {"n": 2}
+        if x.get("n", 1) == 1:
+            seen = sorted({*x.get("waited", []), today})
+            if len(seen) <= PHASE_WAIT:
+                self.keep(phase=dict(n=1, waited=seen))
+                return 1, size, made, "PHASE 1 PASSED. The bot waits two evenings while CMC opens phase 2, then goes on by itself"
+            x = {"n": 2}
+        if "start" not in x:                                         # the first evening of phase 2
+            x = dict(n=2, start=bal, since=int(self.clock.now()))
+            self.keep(phase=x)
+            self.log("phase 2", f"starts with {bal:.2f}")
+        return 2, x["start"], x["since"], None
+
+    def days(self, t0):
+        """trading days since t0 (CMC's day starts at 00:00 UTC, before our evening)"""
+        return len({datetime.fromtimestamp(int(p["openTime"]) // 1000, timezone.utc).date() for p in self.closed(t0)})
+
     def stage(self, account):
         """the first payout is seen in the account's own bookings"""
         s = self.cfg.get("stage")
@@ -420,14 +452,17 @@ class Bot:
             return self.skip(today, "no opening move")
         clean = abs(c - o) / (hi - lo)
         bal, equity, free = self.balance()
-        profit = bal / size - 1
-        pct = risk_pct(size, stage, profit, clean)
+        phase, base, since, wait = self.phase(a, bal, size, today) if stage == "challenge" else (1, size, 0, None)
+        if wait:
+            return self.skip(today, wait)
+        goal, profit = GOAL[self.prog()][phase - 1], (bal - base) / size
+        pct = risk_pct(size, stage, profit, clean, self.prog(), phase)
         self.log("signal", "buy" if side > 0 else "sell", f"open {o}", f"close {c}", f"stop distance {S:.2f}", f"clean {clean:.2f}", f"risk {pct}%", f"balance {bal:.2f}")
         need, tiny = None, False
         if stage == "challenge":
-            days = len({datetime.fromtimestamp(int(p["openTime"]) // 1000, timezone.utc).date() for p in self.closed(int(a.get("createTime") or 0) // 1000)})
-            need = size * (1 + TARGET + (0.0005 if days >= MIN_DAYS - 1 else 0.003)) - bal      # days missing: spare money for the small trades that fill them
-            if bal >= size * (1 + TARGET) - 0.005:
+            days = self.days(since)
+            need = base + size * (goal + (0.0005 if days >= MIN_DAYS - 1 else 0.003)) - bal      # days missing: spare money for the small trades that fill them
+            if bal >= base + size * goal - 0.005:
                 if days >= MIN_DAYS:
                     return self.skip(today, "PASSED: the target is reached. When CMC gives you the funded account, double-click START")
                 tiny, need, pct = True, None, 1.0                    # only a trading day is missing: smallest size
@@ -587,7 +622,8 @@ class Bot:
         try:
             bal = self.balance()[0]
             size, stage = self.cfg.get("size"), self.cfg.get("stage")
-            lines += [f"Balance: {bal:.2f}", f"Stage: {({'challenge': 'challenge', 'funded': 'funded, before the first payout', 'paid': 'funded, after the first payout'}).get(stage, stage)}"]
+            two = f", phase {(self.state.get('phase') or {}).get('n', 1)} of 2" if self.prog() == "classic" and stage == "challenge" else ""
+            lines += [f"Balance: {bal:.2f}", f"Stage: {({'challenge': 'challenge', 'funded': 'funded, before the first payout', 'paid': 'funded, after the first payout'}).get(stage, stage)}{two}"]
             if stage in ("funded", "paid") and size and bal - size >= MIN_REQUEST and not self.mine():
                 lines[2:2] = [f"DO THIS: ask CMC for a payout now ({bal - size:.2f} profit, your share about {0.8 * (bal - size):.2f}).", ""]
         except (ApiError, KeyError, ValueError):
@@ -613,11 +649,11 @@ class Bot:
                    clock_shift=round(self.clock.shift, 1))
         out["median_range"] = round(self.history(sym, ny(self.clock.now()).strftime("%Y-%m-%d")), 2)
         S = F * out["median_range"]
-        size = next((s for s in RISK if abs(bal / s - 1) < 0.13), None)
+        size = next((s for s in RISK if 0.85 < bal / s < 1.6), None)      # one winning trade can add 19%
         out["account_size"] = size
         if size:
-            v = self.volume(sym, 1.25, size, S, ask, bal, bal, False)
-            out["example_lots_at_1.25%"] = v
+            v = self.volume(sym, 1.0, size, S, ask, bal, bal, False)
+            out["example_lots_at_1%"] = v
             if v < sym["min"]:
                 raise Stop("The smallest lot is too big for this account.")
             if sym["lev"] and 0.48 * sym["lev"] < MAX_LEV:
@@ -673,9 +709,20 @@ def main(argv):
             if cmd == "setup":
                 if not r["account_size"]:
                     raise Stop("The bot is tested for $10K and $100K accounts only.")
-                bot.cfg.update(stage=argv[1], size=r["account_size"], desktop=os.environ.get("CMC_DESKTOP") or "")
+                prog = "classic" if "classic" in argv[2:3] else "direct"
+                if prog == "classic" and "classic" not in RISK[r["account_size"]]:
+                    raise Stop("Classic is tested for $10K accounts only.")
+                made = bot.account().get("createTime")
+                same = made and made == bot.cfg.get("made") and argv[1] == bot.cfg.get("stage") and prog == bot.prog()      # START again on the same account: go on where it was
+                bot.cfg.update(stage=argv[1], programme=prog, made=made, size=r["account_size"], desktop=os.environ.get("CMC_DESKTOP") or "")
                 bot.save("cmc_config.json", bot.cfg)
-                keep = {} if argv[1] == "challenge" else {k: bot.state[k] for k in ("trades", "last") if k in bot.state}
+                keep = {k: bot.state[k] for k in ("trades", "last") if k in bot.state} if same or argv[1] != "challenge" else {}
+                old = bot.state.get("phase") if same else None
+                if prog == "classic" and argv[1] == "challenge":
+                    if "2" in argv[3:4]:
+                        keep["phase"] = old if old and old.get("n") == 2 else {"n": 2}
+                    elif old and "1" not in argv[3:4]:
+                        keep["phase"] = old
                 bot.state = dict(keep, symbol=r["symbol"])
                 bot.save("cmc_state.json", bot.state)
                 bot.status("Set up. Nothing to do.")

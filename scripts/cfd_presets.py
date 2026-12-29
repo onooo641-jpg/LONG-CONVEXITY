@@ -67,21 +67,23 @@ FIRMS = {
     "brightfunded": ("BrightFunded 2-Step Bright", 935, 1.40625, 1.95, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020014),
     # CFDSPECS (26 Dec): contract size 10, $10 a lot. $10K: CFDKEEP10 part S; $100K: the settings in the table
     "audacity10k": ("Audacity Ability One 10K", 935, 1.05, 1.5, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}}, 6020042),
+    # SAMEFIRM (29 Dec): the 2-step programme beats Ability One at $10K (+40% profit, a third less own cash, first payout 8 weeks sooner)
+    "audacity2step10k": ("Audacity Ability Challenge 2-Step 10K", 935, 1.8, 2.4, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}}, 6020048),
     "audacity": ("Audacity Ability One", 935, 1.0, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020043),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
 PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fundingpips10k": (12.0, 0), "fundingpips3pct10k": (12.0, 0), "fundingpips25k": (12.0, 0), "fxify50k": (5.0, 0), "fxify25k": (5.0, 0), "fxify10k": (5.0, 0),
         "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "aifo10k": (8.0, 0), "ftmo10k": (10.0, 0), "brightfunded": (8.0, 3),
-        "blueberry_flex": (12.0, 0), "audacity10k": (10.0, 0), "audacity": (10.0, 0), "wsfunded": (10.0, 0),
+        "blueberry_flex": (12.0, 0), "audacity10k": (10.0, 0), "audacity2step10k": (10.0, 0), "audacity": (10.0, 0), "wsfunded": (10.0, 0),
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
-PHASE2 = {"blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "aifo10k": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
+PHASE2 = {"audacity2step10k": (5.0, 0), "blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "aifo10k": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
 # v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured. 10K: 3% and challenge risk 1.7% since CFDRULES2 (25 Dec)
 # CFDSTATE: challenge risk by balance band (clean, messy), phase 1 and phase 2; InpEvalRiskPct is then not used
 BANDS = {"ftmo10k": (("2.4/2.4/2.4/2.4", "2.3/2.3/2.3/2.4"), ("2.3/2.3/2.4/2.4", "0/0/0/2.3")),
          "aifo10k": (("2.4/2.4/2.4/2.4", "0/0/1.25/1.25"), ("1.75/1.75/2.4/2.4", "0/0/1/1"))}
 RISKP2 = {"ftmo10k": 1.0}                                   # CFDDAYS: challenge risk in phase 2 where it differs from phase 1
-COMM = {"audacity10k": 10.0, "audacity": 10.0}             # $ per lot, round trip: the pass target is then set after commission
+COMM = {"audacity10k": 10.0, "audacity2step10k": 10.0, "audacity": 10.0}             # $ per lot, round trip: the pass target is then set after commission
 # 29 Dec (SAMEFIRM amendment 1): no pause at Audacity, WSFunded and Finotive: with their day and best-day conditions a paused bot could wait forever
 PAUSE = {"fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
 # CFDTIER B (24 Dec): after the first payout, 0.8% risk with the size FundingPips' lot tiers allow (contract 20; margin at most 2/3 of the account).
@@ -91,11 +93,11 @@ RISK2 = {"fundingpips10k": 1.1, "fundingpips25k": 0.8}      # funded risk after 
 AHEAD = {"audacity10k": 2.25, "fundingpips10k": 1.4, "aifo10k": 2.25, "ftmo10k": 1.125}
 AT = {"audacity10k": 632, "fundingpips10k": 300, "aifo10k": 1264, "ftmo10k": 392}               # dollars ahead for that file (FundingPips: $308; AIFO: 16 fees of $79)
 # CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
-AFTER = {"audacity10k": 1.5, "audacity": 1.25, "aifo10k": 1.5, "ftmo10k": 0.9, "brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 2.34375, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
+AFTER = {"audacity10k": 1.5, "audacity2step10k": 2.4, "audacity": 1.25, "aifo10k": 1.5, "ftmo10k": 0.9, "brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 2.34375, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
 BUDGET = {"fundingpips10k": (154, 1.4)}                   # CFD154 (26 Dec): challenge risk when own money stops at $154
 NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)
 # v1.32 (CFDAGREE, 25 Dec): funded trades only when the opening move covers at least half of its own range; the funded risks above were raised with it
-CLEAN = ("audacity10k", "fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "aifo10k", "finotive10k", "fxify10k")
+CLEAN = ("audacity10k", "audacity2step10k", "fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "aifo10k", "finotive10k", "fxify10k")
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpChalClean", "InpChalMessy", "InpChalLossPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpNewsWait", "InpMinClean", "InpClockLots", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",

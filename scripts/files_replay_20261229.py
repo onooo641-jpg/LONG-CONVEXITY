@@ -16,7 +16,10 @@ import scripts.samefirm_20261229 as M
 
 N, R, DIR = M.N, M.R, Path(__file__).resolve().parents[1] / "00_JX_START_HERE/presets"
 KEY = {"Finotive 1-Phase 10K": "finotive10k", "Blueberry Prime 10K": "blueberry_prime10k", "Blueberry Flex 10K": "blueberry_flex10k", "WSFunded Ultra 10K": "wsfunded10k", "BrightFunded 10K": "brightfunded10k",
-       "FXIFY Pay Later 200K 10K": "fxify10k", "FTMO Swing 10K": "ftmo10k", "AIFO 2-Step 10K": "aifo10k", "Audacity Ability One 10K": "audacity10k", "FundingPips 10K": "fundingpips10k"}
+       "FXIFY Pay Later 200K 10K": "fxify10k", "FTMO Swing 10K": "ftmo10k", "AIFO 2-Step 10K": "aifo10k", "Audacity 2-Step": "audacity2step10k", "FundingPips 10K": "fundingpips10k"}
+
+
+PICK = dict(c0=.024, m0=1., q0=1., f0=.018, k0=1, c1=.024, m1=1., f1=.024, g=())      # Audacity 2-Step, SAMEFIRM stage 3
 
 
 @lru_cache(None)
@@ -28,12 +31,14 @@ def read(name):
 def ahead(key):
     """fees-ahead file of this account: (name, dollars) or None"""
     f = [x.stem for x in DIR.glob(f"{key}_funded_once_*_ahead.set")]
-    return (f[0], float(f[0].split("_")[-2])) if f else None
+    return (f[0], 308. if key == "fundingpips10k" else float(f[0].split("_")[-2])) if f else None      # setup.ps1 switches at $308
 
 
 def file(key, ph, funded, ever, money):
     """the file loaded at this moment, as the pages tell Jx"""
     has = lambda n: (DIR / f"{key}_{n}.set").exists()
+    if not funded and key == "fundingpips10k":                              # plan C (29 Dec): clean mornings only until the first payout, then every morning
+        return read(f"{key}_challenge_budget154" if ever else f"{key}_challenge_until_first_payout")
     if not funded:
         return read(f"{key}_challenge_phase2" if ph and has("challenge_phase2") else f"{key}_challenge")
     x = ahead(key)
@@ -60,7 +65,7 @@ def decide(f, funded, b, clean, first):
     return "trade", risk / 100, g("InpMaxLev")
 
 
-s, a, b = M.s, "        if not eap:\n", "        q = min(rk * K / S[i], (a.lv or F.lev)[funded] * K / PX[i])\n"
+s, a, b = M.s, "        if not eap:\n", "        q = min(rk * K / S[i], (lv0 if lv0 and not ever else a.lv or F.lev)[funded] * K / PX[i])\n"
 assert s.count(a) == s.count(b) == 1
 s = s[:s.index(a)] + """        tiny = funded and not F.qdays and tiny
         what, rk, lvx = decide(files(ph, funded, ever, sum(v for w, v in ev if w <= t0)), funded, bal / K * 100, float(p["eff"][i]), tiny)
@@ -88,13 +93,17 @@ def job(j):
     n, q, z, h = j
     if n == M.T.C.FP:
         F, x = M.FPP["1-Step Flex"], M.T.V[n][1]
-        a = R.Arm(tab=((x.er,) * 8,), rf=x.rf1 / F.risk[1], rf0=x.rf00 / x.rf1, cf=.5, ask=True, st=1, nwait=True, pause=.03, g2=(x.g2[0], x.g2[1] / x.rf1, x.g2[2]) if x.g2 else ())
+        rule = lambda ph, b, clean, ev: .014 if clean else 0.
+        a = R.Arm(tab=((.014,) * 8,), rf=x.rf0 / F.risk[1], rf0=x.rf00 / x.rf0, cf=.5, cf2=.5, ask=True, st=1, nwait=True, pause=x.pause, g2=(x.n1, x.rf1 / x.rf0, x.pause))      # without the $111 account
+    elif n in M.CAND:
+        F, lv = M.CAND[n][1], max(M.CAND[n][2])
+        a, rule = M.two_part(F, PICK, lv)
     else:
-        F, a = M.NOW[n]
+        (F, a), rule = M.NOW[n], None
     a = replace(a, end=1) if z else a
     bad = [0, 0., 0.]
     for p in N.paths(q, 2261, h):
-        x, y = R.run_s(p, F, a), R.run_f(p, F, a, lambda *k: file(KEY[n], *k), decide)
+        x, y = R.run_s(p, F, a, rule=rule), R.run_f(p, F, a, lambda *k: file(KEY[n], *k), decide)
         bad[0] += not same(x, y)
         bad[1] += N.stats(x)[0]
         bad[2] += N.stats(y)[0]

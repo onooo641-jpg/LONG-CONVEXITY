@@ -1,0 +1,28 @@
+== direct
+{'year': 2016, 'days': 261, 'trades': 149, 'skips': 112, 'passes': 11, 'fails': 33, 'payouts': 5, 'over': 0, 'calls': 0} differences: 0
+{'year': 2017, 'days': 260, 'trades': 145, 'skips': 115, 'passes': 10, 'fails': 30, 'payouts': 3, 'over': 0, 'calls': 0} differences: 0
+{'year': 2018, 'days': 261, 'trades': 138, 'skips': 123, 'passes': 11, 'fails': 26, 'payouts': 4, 'over': 0, 'calls': 0} differences: 0
+{'year': 2019, 'days': 261, 'trades': 150, 'skips': 111, 'passes': 14, 'fails': 22, 'payouts': 7, 'over': 0, 'calls': 0} differences: 0
+{'year': 2020, 'days': 262, 'trades': 138, 'skips': 123, 'passes': 9, 'fails': 25, 'payouts': 8, 'over': 0, 'calls': 0} differences: 1
+    2020-03-16 challenge no trade, reference (-1, 5.43, 'stop', -36.796875) | no 09:35 candle
+{'year': 2021, 'days': 261, 'trades': 141, 'skips': 120, 'passes': 13, 'fails': 23, 'payouts': 10, 'over': 0, 'calls': 0} differences: 0
+{'year': 2022, 'days': 260, 'trades': 144, 'skips': 116, 'passes': 13, 'fails': 25, 'payouts': 6, 'over': 0, 'calls': 0} differences: 0
+{'year': 2023, 'days': 260, 'trades': 131, 'skips': 129, 'passes': 8, 'fails': 27, 'payouts': 9, 'over': 0, 'calls': 0} differences: 0
+{'year': 2024, 'days': 262, 'trades': 136, 'skips': 126, 'passes': 12, 'fails': 22, 'payouts': 11, 'over': 0, 'calls': 0} differences: 0
+{'year': 2025, 'days': 261, 'trades': 133, 'skips': 128, 'passes': 13, 'fails': 18, 'payouts': 9, 'over': 0, 'calls': 0} differences: 0
+{'year': 2026, 'days': 239, 'trades': 121, 'skips': 118, 'passes': 10, 'fails': 21, 'payouts': 5, 'over': 0, 'calls': 0} differences: 0
+TOTAL days 2848 trades 1526
+== classic
+{'year': 2016, 'days': 261, 'trades': 191, 'skips': 70, 'passes': 8, 'fails': 21, 'payouts': 8, 'over': 0, 'calls': 0, 'phase1': 12} differences: 0
+{'year': 2017, 'days': 260, 'trades': 196, 'skips': 64, 'passes': 8, 'fails': 19, 'payouts': 7, 'over': 0, 'calls': 0, 'phase1': 9} differences: 0
+{'year': 2018, 'days': 261, 'trades': 189, 'skips': 72, 'passes': 7, 'fails': 20, 'payouts': 7, 'over': 0, 'calls': 0, 'phase1': 12} differences: 0
+{'year': 2019, 'days': 261, 'trades': 183, 'skips': 78, 'passes': 9, 'fails': 14, 'payouts': 13, 'over': 0, 'calls': 0, 'phase1': 12} differences: 0
+{'year': 2020, 'days': 262, 'trades': 181, 'skips': 80, 'passes': 8, 'fails': 17, 'payouts': 10, 'over': 0, 'calls': 0, 'phase1': 9} differences: 1
+    2020-03-16 challenge no trade, reference (-1, 0.01, 'stop', -36.796875) | no 09:35 candle
+{'year': 2021, 'days': 261, 'trades': 192, 'skips': 69, 'passes': 7, 'fails': 16, 'payouts': 11, 'over': 0, 'calls': 0, 'phase1': 10} differences: 0
+{'year': 2022, 'days': 260, 'trades': 174, 'skips': 86, 'passes': 7, 'fails': 15, 'payouts': 11, 'over': 0, 'calls': 0, 'phase1': 11} differences: 0
+{'year': 2023, 'days': 260, 'trades': 205, 'skips': 55, 'passes': 5, 'fails': 22, 'payouts': 9, 'over': 0, 'calls': 0, 'phase1': 11} differences: 0
+{'year': 2024, 'days': 262, 'trades': 162, 'skips': 100, 'passes': 7, 'fails': 12, 'payouts': 16, 'over': 0, 'calls': 0, 'phase1': 11} differences: 0
+{'year': 2025, 'days': 261, 'trades': 160, 'skips': 101, 'passes': 7, 'fails': 11, 'payouts': 15, 'over': 0, 'calls': 0, 'phase1': 7} differences: 0
+{'year': 2026, 'days': 239, 'trades': 154, 'skips': 85, 'passes': 6, 'fails': 16, 'payouts': 15, 'over': 0, 'calls': 0, 'phase1': 6} differences: 0
+TOTAL days 2848 trades 1987

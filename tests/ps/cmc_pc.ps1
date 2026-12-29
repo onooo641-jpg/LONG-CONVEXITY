@@ -13,11 +13,22 @@ Register-ScheduledTask -TaskName 'OpeningDriveNight' -Action (New-ScheduledTaskA
 
 . (Join-Path $Kit 'start_cmc.ps1')
 Write-Host "expected python hash $PySha"
-$Answers = @('N', ('x' * 40), 'Y', $token)                   # challenge; a wrong key; try again; the right key
+$Answers = @('N', 'N', ('x' * 40), 'Y', $token)              # Direct; challenge; a wrong key; try again; the right key
 Check 'setup finished' (Start-Setup)
 Check 'answers used up' (-not "$Answers".Trim())
 $cfg = Get-Content "$Dir\cmc_config.json" -Raw | ConvertFrom-Json
-Check 'stage and size' ($cfg.stage -eq 'challenge' -and $cfg.size -eq 10000)
+Check 'stage and size' ($cfg.stage -eq 'challenge' -and $cfg.size -eq 10000 -and $cfg.programme -eq 'direct')
+Start-Sleep -Seconds 61                                      # CMC counts requests per minute
+$Answers = @('Y', 'Y', 'N', 'Y')                             # START again: the saved key; Classic; challenge; phase 2
+Check 'setup again as Classic' (Start-Setup)
+$cfg = Get-Content "$Dir\cmc_config.json" -Raw | ConvertFrom-Json
+Check 'Classic, phase 2' ($cfg.programme -eq 'classic' -and $cfg.size -eq 10000 -and (Get-Content "$Dir\cmc_state.json" -Raw | ConvertFrom-Json).phase.n -eq 2)
+Check 'phase on the desktop' ((Get-Content "$([Environment]::GetFolderPath('Desktop'))\CMC BOT STATUS.txt" -Raw) -match 'phase 2 of 2')
+Start-Sleep -Seconds 61
+$Answers = @('Y', 'N', 'N')                                  # and back to Direct
+Check 'setup again as Direct' (Start-Setup)
+$cfg = Get-Content "$Dir\cmc_config.json" -Raw | ConvertFrom-Json
+Check 'Direct again' ($cfg.programme -eq 'direct' -and -not (Get-Content "$Dir\cmc_state.json" -Raw | ConvertFrom-Json).phase)
 $desk = [Environment]::GetFolderPath('Desktop')
 $say = Get-Content "$desk\CMC FOR CLAUDE.txt" -Raw; Write-Host $say
 Check 'no key in the file for Claude' ($say -notmatch $token -and $say -match 'NDAQ100.cmc' -and $say -match 'median_range: 400')

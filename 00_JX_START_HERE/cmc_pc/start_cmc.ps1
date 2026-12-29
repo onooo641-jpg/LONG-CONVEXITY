@@ -69,7 +69,10 @@ function Start-Setup {
     $key = Join-Path $Dir 'cmc_key.txt'
     $stage = $null
     if ((Test-Path $key) -and -not (Ask-Yes 'A key is already saved. Is it for the account you trade now?')) { Remove-Item $key }
-    if (Ask-Yes 'Is this a FUNDED account (you already passed)?') { $stage = if (Ask-Yes 'Has CMC ever paid you?') { 'paid' } else { 'funded' } } else { $stage = 'challenge' }
+    $prog = if (Ask-Yes 'Is it a CLASSIC account (two phases, $99)? N = Direct') { 'classic' } else { 'direct' }
+    $phase = '1'
+    if (Ask-Yes 'Is it a FUNDED account (you already passed)?') { $stage = if (Ask-Yes 'Has CMC ever paid you, on any account?') { 'paid' } else { 'funded' } }
+    else { $stage = 'challenge'; if ($prog -eq 'classic' -and (Ask-Yes 'Does CMC say PHASE 2 (or step 2)?')) { $phase = '2' } }
     while ($true) {
         $env:CMC_TOKEN = ''
         if (-not (Test-Path $key)) {
@@ -81,7 +84,7 @@ function Start-Setup {
         }
         $env:CMC_DESKTOP = [Environment]::GetFolderPath('Desktop')
         Write-Host 'Looking at the account and 20 days of prices. This takes about a minute ...'
-        & $py (Join-Path $Dir 'bot.py') setup $stage | Tee-Object -Variable out | Out-Host
+        & $py (Join-Path $Dir 'bot.py') setup $stage $prog $phase | Tee-Object -Variable out | Out-Host
         $code = $LASTEXITCODE
         $env:CMC_TOKEN = ''
         if (Test-Path $key) { icacls $key /inheritance:r /grant:r "$([Security.Principal.WindowsIdentity]::GetCurrent().Name):F" | Out-Null }      # only this Windows user can read it

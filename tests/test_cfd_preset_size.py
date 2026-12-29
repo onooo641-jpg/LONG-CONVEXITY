@@ -125,7 +125,7 @@ def test_clean_mornings_only():
     from scripts.cfd_presets import AFTER, CLEAN
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4), "brightfunded10k": ("1.40625", 4),
-            "ftmo_swing": ("1.125", 5), "ftmo10k": ("0.84375", 5), "aifo10k": ("1.125", 5), "finotive10k": ("1.0", 2), "fxify10k": ("0.5", 1), "audacity10k": ("1.05", 3)}
+            "ftmo_swing": ("1.125", 5), "ftmo10k": ("0.84375", 5), "aifo10k": ("1.125", 5), "finotive10k": ("1.0", 2), "fxify10k": ("0.5", 1), "audacity10k": ("1.05", 3), "audacity2step10k": ("1.8", 5)}
     assert set(want) == set(CLEAN)
     # CFDCLEAN2: filter and size only once a payout was made; limits: Finotive's 2% strike, Blueberry 4%, FXIFY 4%, FundingPips 3%
     late = {"finotive_1phase": 2, "finotive_pro": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fundingpips": 3, "audacity": 3}
@@ -157,6 +157,24 @@ def test_clean_mornings_only():
     assert [x["InpRiskPct"] for x in u[1:]] == ["1.05", "1.5", "2.25"] and u[0]["InpEvalRiskPct"] == "1.5" and {x["InpMaxLev"] for x in u} == {"20.0"} and {x["InpPausePct"] for x in u} == {"0.0"}
     b = read(OUT / "fundingpips5k_funded.set")
     assert (b["InpRiskPct"], b["InpMaxLev"], b["InpMinClean"]) == ("0.9", "5.0", "0.0")
+
+
+def test_audacity_two_steps():
+    """SAMEFIRM (29 Dec): 2.4% on every morning in both phases, 1.8% on clean mornings until the first payout, 2.4% after it, at most 20x, no pause."""
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    a, b, c, d = [read(OUT / f"audacity2step10k_{x}.set") for x in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout")]
+    risk = lambda x: float(x["InpEvalRiskPct"]) if x["InpIsFunded"] == "false" and float(x["InpEvalRiskPct"]) > 0 else float(x["InpRiskPct"])
+    assert [risk(x) for x in (a, b, c, d)] == [2.4, 2.4, 1.8, 2.4]
+    assert [x["InpIsFunded"] for x in (a, b, c, d)] == ["false", "false", "true", "true"] and [float(x["InpMinClean"]) for x in (a, b, c, d)] == [0, 0, .5, .5]
+    assert [float(x["InpPassPct"]) for x in (a, b)] == [10, 5] and not a.get("InpChalClean") and not b.get("InpChalClean")
+    assert {(float(x["InpMaxLev"]), float(x["InpAccountSize"]), float(x["InpPausePct"])) for x in (a, b, c, d)} == {(20, 10_000, 0)}
+
+
+def test_no_pause_where_the_simulator_has_none():
+    """The bot stops at InpPausePct until a payout resets the balance. The firms' simulator never pauses, so only FundingPips' and Blueberry's old files may."""
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    on = {f.stem.split("_funded")[0] for f in OUT.glob("*_funded*.set") if float(read(f).get("InpPausePct") or 0) > 0}
+    assert not on & {k for k in FIRMS if k.endswith("10k") and k not in ("fundingpips10k", "fundingpips3pct10k")}, on
 
 
 def test_pause_only_where_a_payout_needs_no_days():

@@ -81,13 +81,13 @@ def test_stop_target_and_messy(tmp_path):
     f, b = start(tmp_path, DOWN)
     b.tonight()
     assert f.done[-1]["closeReason"] == "STOP_LOSS" and -215 < f.balance - 10_000 < -200
-    for stage, bars, risk in (("funded", MESSY, .75), ("paid", MESSY, 0), ("paid", UP, 1.25), ("challenge", MESSY, 0)):
+    for stage, bars, risk in (("funded", MESSY, .75), ("paid", MESSY, 0), ("paid", UP, 2.4), ("challenge", MESSY, 0)):
         d = tmp_path / (stage + str(risk))
         d.mkdir()
         f, b = start(d, bars, stage=stage)
         b.tonight()
         assert [round(o["volume"] * 50 / 100, 2) for _, o, _ in f.log] == ([risk] if risk else [])
-        if risk == 1.25:
+        if risk == 2.4:
             assert f.done[-1]["closeReason"] == "TAKE_PROFIT"
 
 
@@ -263,7 +263,73 @@ def test_pass_days_and_payout_stage(tmp_path):
     f, b = start(d, UP, stage="funded")
     f.book.append(dict(id="w", type="WITHDRAWAL", amount=-400, timestamp=int(f.clock.t * 1000) - 5, comment=""))
     b.tonight()
-    assert f.log[0][1]["volume"] == 2.5 and json.loads((d / "cmc_config.json").read_text())["stage"] == "paid"
+    assert f.log[0][1]["volume"] == 4.8 and json.loads((d / "cmc_config.json").read_text())["stage"] == "paid"
+
+
+def test_classic_two_phases(tmp_path):
+    """SAMEFIRM: 8%, two evenings without a trade, then 5% from the balance of that evening; 2.4% on every morning, also messy ones"""
+    f, b = start(tmp_path, MESSY)
+    b.cfg["programme"] = "classic"
+    b.tonight()
+    assert f.log[0][1]["volume"] == 4.8 and f.log[0][1]["tpPrice"] < P + 60 + 400                       # 2.4% of 10,000 / 50 points; the target is cut to 8% (and 0.3% spare)
+    a = dict(createTime=int((f.clock.t - 10 * 86400) * 1000))
+    assert b.phase(a, 10_900.0, 10_000, "2026-12-15")[3] is None                                        # target reached, only one trading day: goes on (smallest size)
+    one = f.done[0]
+    f.done += [dict(one, id=str(i), openTime=one["openTime"] - i * 86_400_000, closeTime=one["closeTime"] - i * 86_400_000) for i in (1, 2)]
+    for day in ("2026-12-15", "2026-12-15", "2026-12-16"):                                              # asked twice on one evening counts once
+        n, base, _, why = b.phase(a, 10_900.0, 10_000, day)
+        assert (n, base) == (1, 10_000) and "PHASE 1 PASSED" in why
+    f.clock.t += 86400                                                                                  # the third evening
+    n, base, since, why = b.phase(a, 10_900.0, 10_000, "2026-12-17")
+    assert (n, base, why) == (2, 10_900.0, None) and since == int(f.clock.t)
+    assert b.phase(a, 10_700.0, 10_000, "2026-12-18")[:3] == (2, 10_900.0, since) and b.days(since) == 0      # days of phase 1 don't count again
+    b.state = dict(phase=dict(n=1, waited=["2026-12-15"]))                                              # CMC starts phase 2 from a fresh balance: no longer a wait, no second 8%
+    assert b.phase(a, 10_000.0, 10_000, "2026-12-16")[:2] == (2, 10_000.0)
+    assert B.band(.03, "classic", 2) == 3 and B.band(.03, "classic", 1) == 2 and B.risk_pct(10_000, "funded", 0, .2, "classic") == 1.0
+    d = tmp_path / "two"
+    d.mkdir()
+    f, b = start(d, balance=11_300.0)                                                                   # phase 2 from 10,900: 11,400 is needed plus 0.3% spare
+    b.cfg["programme"], b.state["phase"] = "classic", dict(n=2, start=10_900.0, since=int(f.clock.t) - 86400)
+    b.tonight()
+    o = f.log[0][1]
+    assert o["volume"] == 4.8 and 130 < (o["tpPrice"] - f.done[0]["openPrice"]) * o["volume"] < 145
+    f, b = start(d, balance=11_430.0)
+    b.cfg["programme"], b.state = "classic", dict(phase=dict(n=2, start=10_900.0, since=int(f.clock.t) - 86400))
+    b.tonight()
+    assert f.log[0][1]["volume"] == .01                                                                 # target reached, days missing
+    f.done += [dict(f.done[0], id=str(i), openTime=f.done[0]["openTime"] - i * 86_400_000, closeTime=f.done[0]["closeTime"] - i * 86_400_000) for i in (1, 2, 3)]
+    b.state = dict(phase=dict(n=2, start=10_900.0, since=int(f.clock.t) - 9 * 86400))
+    f.clock.t = B.at(DAY, 552)
+    assert "PASSED" in b.run() and len(f.log) == 1
+
+
+def test_setup_again_keeps_the_phase(tmp_path, monkeypatch, capsys):
+    """START a second time on the same account goes on where it was; a new account starts at phase 1; a 19% winner doesn't confuse the size"""
+    f, b = start(tmp_path, balance=11_900.0)
+    f.clock.shift = 0.0
+    monkeypatch.setattr(B, "__file__", str(tmp_path / "bot.py"))
+    monkeypatch.setattr(B, "Http", lambda token, base: f)
+    monkeypatch.setattr(B, "Clock", type("Clock", (), {"__new__": lambda c: f.clock}))
+    (tmp_path / "cmc_key.txt").write_text("x" * 40)
+    state = lambda: json.loads((tmp_path / "cmc_state.json").read_text())  # noqa: E731
+    cfg = lambda: json.loads((tmp_path / "cmc_config.json").read_text())  # noqa: E731
+
+    def go(*a):
+        f.clock.t += 120                                                                                # CMC counts requests per minute
+        return B.main(["setup", *a])
+
+    assert go("challenge", "classic") == 0
+    assert (cfg()["programme"], cfg()["size"], state().get("phase")) == ("classic", 10_000, None)
+    (tmp_path / "cmc_state.json").write_text(json.dumps(dict(state(), phase=dict(n=2, start=10_900.0, since=5), trades=7)))
+    assert go("challenge", "classic") == 0 and state()["phase"]["start"] == 10_900.0 and state()["trades"] == 7
+    assert go("challenge", "classic", "2") == 0 and state()["phase"]["start"] == 10_900.0
+    f.created -= 86400                                                                                  # another account
+    assert go("challenge", "classic", "2") == 0 and state()["phase"] == {"n": 2} and "trades" not in state()
+    assert go("challenge", "classic") == 0 and state()["phase"] == {"n": 2}
+    assert go("challenge", "classic", "1") == 0 and "phase" not in state()               # the answer to START's question counts
+    assert go("challenge") == 0 and cfg()["programme"] == "direct"
+    f.balance = 100_000.0
+    assert go("challenge", "classic") == 1 and "Classic is tested" in capsys.readouterr().out
 
 
 def test_paused_other_bot_and_symbols(tmp_path):

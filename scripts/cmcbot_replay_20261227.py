@@ -1,6 +1,7 @@
 """CMCBOT test A (docs/PREREG_CMCBOT_20261227.md): the real bot against the stand-in platform, every weekday, compared with the reference program.
 
-    uv run python -m scripts.cmcbot_replay_20261227 2024 2025 2026        one process per year; prints days, trades and every difference
+    uv run python -m scripts.cmcbot_replay_20261227 [classic] 2024 2025 2026        one process per year; prints days, trades and every difference
+Sizes as adopted on 29 Dec (docs/PREREG_SAMEFIRM_20261229.md): 2.4% after the first payout; classic = the two-phase account.
 """
 import json
 import math
@@ -21,17 +22,21 @@ from ict import data as D  # noqa: E402
 from scripts import forward_cfd as F  # noqa: E402
 
 SPREAD, SIZE = 1.6, 10_000
+CLASSIC = "classic" in sys.argv
 
 
-def expected(s, S, arrs, last, stage, prof, days, bal, point):
+def expected(s, S, arrs, last, stage, prof, days, bal, point, phase=1, base=SIZE):
     """the reference trade of one day, written without the bot's code: (side, lots, kind, points before the spread) or None"""
-    if stage == "challenge":
+    if CLASSIC and stage == "challenge":
+        risk = 2.4
+    elif stage == "challenge":
         lvl = 0 if prof <= -0.02 else 1 if prof < 0 else 2 if prof < 0.05 else 3
         risk = [2, 2, 2, 2][lvl] if s["clean"] >= .5 else [0, 0, 0, 1.5][lvl]
     else:
-        risk = .75 if stage == "funded" else 1.25 if s["clean"] >= .5 else 0
-    tiny = stage == "challenge" and bal >= 11_000 - .005 and days < 3
-    if stage == "challenge" and bal >= 11_000 - .005 and days >= 3:
+        risk = (1.0 if CLASSIC else .75) if stage == "funded" else 2.4 if s["clean"] >= .5 else 0
+    top = base + (([800, 500][phase - 1]) if CLASSIC else 1_000)
+    tiny = stage == "challenge" and bal >= top - .005 and days < 3
+    if stage == "challenge" and bal >= top - .005 and days >= 3:
         return None
     if not risk and not tiny:
         return None
@@ -40,7 +45,7 @@ def expected(s, S, arrs, last, stage, prof, days, bal, point):
     lots = .01 if tiny else math.floor(min(risk / 100 * SIZE / (S * point), 20 * SIZE / (fill * point)) * 100 + 1e-7) / 100
     k = F.K
     if stage == "challenge" and not tiny:
-        goal = SIZE * (1.1 + (.0005 if days >= 2 else .003)) - bal
+        goal = top + SIZE * (.0005 if days >= 2 else .003) - bal
         pts = (goal + .00005 * fill * lots * point) / (lots * point)          # from the fill price
         k = min(8.0, (pts + SPREAD) / S)
     h, l, c, ts = arrs
@@ -65,13 +70,13 @@ def year(y):
     clock = FK.SimClock(sec[0])
     point = 1.0
     out = dict(year=y, days=0, trades=0, skips=0, passes=0, fails=0, payouts=0, diff=[], over=0, calls=0)
-    ever, stage = False, "challenge"
+    ever, stage, phase, base, pause, t_ph = False, "challenge", 1, float(SIZE), 0, 0
 
     def account(stage, t):
         f = FK.Fake(clock, bars, spread=SPREAD, point=point)
         f.created = t
         tmp = tempfile.mkdtemp()
-        (Path(tmp) / "cmc_config.json").write_text(json.dumps(dict(stage=stage, size=SIZE, quiet=True)))
+        (Path(tmp) / "cmc_config.json").write_text(json.dumps(dict(stage=stage, size=SIZE, quiet=True, programme="classic" if CLASSIC else "direct")))
         return f, tmp
 
     fake = None
@@ -83,10 +88,10 @@ def year(y):
         clock.t = float(t0)
         if fake is None:
             fake, tmp = account(stage, t0 - 60)
-            since = t0
+            since, phase, base, pause, t_ph = t0, 1, float(SIZE), 0, 0
         fake.seen = t0
         bal, n0 = fake.balance, len(fake.log)
-        days = len({pd.Timestamp(p["openTime"], unit="ms").date() for p in fake.done})
+        days = len({pd.Timestamp(p["openTime"], unit="ms").date() for p in fake.done if p["openTime"] >= t_ph * 1000})
         said = "paid" if stage != "challenge" and (ever or any(x["type"] == "WITHDRAWAL" for x in fake.book)) else stage
         bot = B.Bot(tmp, send=fake, clock=clock, early=early, journals=[])
         try:
@@ -101,8 +106,8 @@ def year(y):
             if k in early:
                 while last > s["e"] and mins[last] >= 775:
                     last -= 1
-            if last > s["e"]:
-                want = expected(s, .125 * m, arrs, last, said, bal / SIZE - 1, days, bal, point)
+            if last > s["e"] and pause <= 0:
+                want = expected(s, .125 * m, arrs, last, said, bal / SIZE - 1, days, bal, point, phase, base)
         got = fake.log[n0:]
         bad = lambda x: out["diff"].append(f"{k} {said} {x} | {r}")  # noqa: E731
         if fake.open or len(got) > 1:
@@ -125,12 +130,20 @@ def year(y):
                 bad(f"got {side, p['volume'], kind, round(pts, 2), round(S, 3)} want {want} S {.125 * m:.3f}")
         # the firm: loss limits, pass, payout
         prof = fake.balance - SIZE
-        days = len({pd.Timestamp(p["openTime"], unit="ms").date() for p in fake.done})
+        days = len({pd.Timestamp(p["openTime"], unit="ms").date() for p in fake.done if p["openTime"] >= t_ph * 1000})
         out["over"] += fake.over
-        if fake.lowest <= SIZE * .94 or fake.lowest <= bal - .04 * SIZE:
+        if pause and s is not None:                                  # Classic's first phase is passed: two market evenings without a trade, then the second phase
+            pause -= 1
+            if not pause:
+                phase, base, t_ph = 2, fake.balance, clock.t + 3600
+        if fake.lowest <= SIZE * (.90 if CLASSIC else .94) or fake.lowest <= bal - (.05 if CLASSIC else .04) * SIZE:
             out["fails"] += 1
             fake, stage = None, "challenge"
-        elif stage == "challenge" and prof >= .1 * SIZE - .005 and days >= 3:
+        elif CLASSIC and stage == "challenge" and phase == 1:
+            if not pause and prof >= 800 - .005 and days >= 3:
+                pause = 2
+                out["phase1"] = out.get("phase1", 0) + 1
+        elif stage == "challenge" and fake.balance - base >= (500 if CLASSIC else 1_000) - .005 and days >= 3:
             out["passes"] += 1
             fake, stage = None, "funded" if not ever else "paid"
         elif stage != "challenge" and prof >= 62.5 and clock.t - since >= 48 * 3600:
@@ -144,7 +157,7 @@ def year(y):
 
 
 if __name__ == "__main__":
-    ys = [int(a) for a in sys.argv[1:]] or [2024, 2025, 2026]
+    ys = [int(a) for a in sys.argv[1:] if a.isdigit()] or [2024, 2025, 2026]
     with mp.get_context("fork").Pool(4) as p:
         rs = p.map(year, ys, chunksize=1)
     for r in rs:
