@@ -1,0 +1,110 @@
+FundingPips 10K
+   now                            year 1  2,832 | paid within a year 69.2% typical day  63 first $ 453 |  +0.0% | paid by 30:3 45:21 60:34 90:51 120:62 180:68 365:69 | lowest difference +0.0
+   1                              year 1  2,776 | paid within a year 68.5% typical day  63 first $ 443 |  -1.9% | paid by 30:5 45:21 60:34 90:50 120:61 180:67 365:69 | lowest difference -0.7 | error 0.6% | ['year 1']
+      clean 1.39/1.39/1.39/1.65 messy 0/0/0/1.6
+   2                              year 1  2,854 | paid within a year 68.8% typical day  58 first $ 445 |  +0.8% | paid by 30:6 45:24 60:37 90:52 120:62 180:68 365:69 | lowest difference -0.3 | error 0.7% | ok
+      try 1: clean 1.5/1.6/1.6/1.65 messy 0/0/0/1.2 | try 2: clean 1.12/1.39/1.39/1.39 messy 0/0/0/0
+   1f                             year 1  2,793 | paid within a year 68.5% typical day  59 first $ 430 |  -1.4% | paid by 30:6 45:23 60:36 90:52 120:62 180:68 365:69 | lowest difference -0.6 | error 0.7% | ['first payout', 'year 1']
+      clean 1.39/1.5/1.5/1.5 messy 0/0/0/1.6 | funded 1.4% below the start, 1.4% above, pause 1%
+   2f                             year 1  2,796 | paid within a year 70.4% typical day  60 first $ 388 |  -1.3% | paid by 30:4 45:22 60:35 90:53 120:63 180:69 365:70 | lowest difference +0.4 | error 0.7% | ['first payout', 'year 1']
+      try 1: clean 1.5/1.5/1.5/1.5 messy 0/0/0/0.9 | try 2: clean 1.5/1.5/1.5/1.5 messy 0/0/0/0.4 | funded 1.1% below the start, 1.1% above, pause 5%
+PICK|FundingPips 10K|2
+Finotive 1-Phase 10K
+   now                            year 1  1,726 | paid within a year 51.5% typical day  29 first $ 368 |  +0.0% | paid by 30:29 45:42 60:48 90:51 120:51 180:52 365:52 | lowest difference +0.0
+   1                              year 1  1,710 | paid within a year 51.0% typical day  30 first $ 371 |  -0.9% | paid by 30:28 45:42 60:48 90:51 120:51 180:51 365:51 | lowest difference -0.8 | error 1.0% | ['year 1']
+      clean 2.2/2.4/2.4/2.4 messy 1.95/2.4/2.4/2.4
+   2                              year 1  1,779 | paid within a year 53.1% typical day  30 first $ 359 |  +3.0% | paid by 30:29 45:43 60:49 90:52 120:53 180:53 365:53 | lowest difference -0.0 | error 1.0% | ok
+      try 1: clean 2.2/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4 | try 2: clean 2/2.4/2.4/2.4 messy 0.4/1.8/1.95/1.95
+   1f                             year 1  1,710 | paid within a year 51.0% typical day  30 first $ 371 |  -0.9% | paid by 30:28 45:42 60:48 90:51 120:51 180:51 365:51 | lowest difference -0.8 | error 1.0% | ['year 1']
+      clean 2.2/2.4/2.4/2.4 messy 1.95/2.4/2.4/2.4 | funded 1% below the start, 1% above, pause 5%
+   2f                             year 1  1,779 | paid within a year 53.1% typical day  30 first $ 359 |  +3.0% | paid by 30:29 45:43 60:49 90:52 120:53 180:53 365:53 | lowest difference -0.0 | error 1.0% | ok
+      try 1: clean 2.2/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4 | try 2: clean 2/2.4/2.4/2.4 messy 0.4/1.8/1.95/1.95 | funded 1% below the start, 1% above, pause 5%
+PICK|Finotive 1-Phase 10K|2
+Blueberry Prime 10K
+   now                            year 1  1,260 | paid within a year 38.7% typical day  66 first $ 401 |  +0.0% | paid by 30:0 45:3 60:16 90:32 120:37 180:39 365:39 | lowest difference +0.0
+   1                              year 1  1,236 | paid within a year 38.4% typical day  67 first $ 393 |  -1.9% | paid by 30:0 45:3 60:16 90:31 120:36 180:38 365:38 | lowest difference -0.8 | error 0.7% | ['year 1']
+      phase 1 clean 1.8/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4; phase 2 clean 2.4/2.4/2.4/2.4 messy 2.2/2.4/2.4/2.4
+   1f                             year 1  1,236 | paid within a year 38.4% typical day  67 first $ 393 |  -1.9% | paid by 30:0 45:3 60:16 90:31 120:36 180:38 365:38 | lowest difference -0.8 | error 0.7% | ['year 1']
+      phase 1 clean 1.8/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4; phase 2 clean 2.4/2.4/2.4/2.4 messy 2.2/2.4/2.4/2.4 | funded 0.94% below the start, 0.94% above, pause 900%
+   2                              year 1  1,323 | paid within a year 40.8% typical day  67 first $ 398 |  +5.0% | paid by 30:0 45:3 60:16 90:32 120:38 180:41 365:41 | lowest difference -0.5 | error 1.5% | ok
+      try 1: phase 1 clean 2.4/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4; phase 2 clean 2.4/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4 | try 2: phase 1 clean 1.2/2.2/2.4/2.4 messy 0/2.2/2.2/2.4; phase 2 clean 2.4/2.4/2.4/2.4 messy 0/1.4/2/2
+   2f                             year 1  1,323 | paid within a year 40.8% typical day  67 first $ 398 |  +5.0% | paid by 30:0 45:3 60:16 90:32 120:38 180:41 365:41 | lowest difference -0.5 | error 1.5% | ok
+      try 1: phase 1 clean 2.4/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4; phase 2 clean 2.4/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4 | try 2: phase 1 clean 1.2/2.2/2.4/2.4 messy 0/2.2/2.2/2.4; phase 2 clean 2.4/2.4/2.4/2.4 messy 0/1.4/2/2 | funded 0.94% below the start, 0.94% above, pause 900%
+PICK|Blueberry Prime 10K|2
+Blueberry Flex 10K
+   now                            year 1    350 | paid within a year 48.7% typical day 128 first $ 271 |  +0.0% | paid by 30:0 45:1 60:6 90:15 120:23 180:36 365:49 | lowest difference +0.0
+   1                              year 1    347 | paid within a year 48.5% typical day 128 first $ 272 |  -0.9% | paid by 30:0 45:1 60:6 90:15 120:22 180:35 365:49 | lowest difference -0.5 | error 0.8% | ['year 1']
+      clean 0.75/0.75/0.75/0.75 messy 0.71/0.75/0.75/0.75
+   1f                             year 1    371 | paid within a year 50.6% typical day 135 first $ 268 |  +6.1% | paid by 30:0 45:1 60:5 90:14 120:22 180:35 365:51 | lowest difference -1.0 | error 1.7% | ['paid by 120']
+      clean 0.75/0.75/0.75/0.75 messy 0.64/0.64/0.71/0.71 | funded 0.75% below the start, 0.75% above, pause 3%
+   2                              year 1    351 | paid within a year 50.2% typical day 133 first $ 272 |  +0.5% | paid by 30:0 45:1 60:6 90:15 120:22 180:35 365:50 | lowest difference -0.7 | error 1.5% | ok
+      try 1: clean 0.75/0.75/0.75/0.75 messy 0.71/0.75/0.75/0.75 | try 2: clean 0.7/0.75/0.75/0.75 messy 0/0.64/0.7/0.71
+   2f                             year 1    374 | paid within a year 52.8% typical day 144 first $ 278 |  +6.9% | paid by 30:0 45:1 60:5 90:14 120:21 180:33 365:53 | lowest difference -2.5 | error 2.4% | ['paid by 120', 'paid by 180']
+      try 1: clean 0.75/0.75/0.75/0.75 messy 0.68/0.68/0.71/0.71 | try 2: clean 0.71/0.71/0.71/0.71 messy 0/0/0/0.71 | funded 0.75% below the start, 0.75% above, pause 3%
+PICK|Blueberry Flex 10K|none
+WSFunded Ultra 10K
+   now                            year 1  1,198 | paid within a year 44.4% typical day  59 first $ 445 |  +0.0% | paid by 30:0 45:12 60:24 90:37 120:42 180:44 365:44 | lowest difference +0.0
+   1                              year 1  1,164 | paid within a year 43.5% typical day  59 first $ 444 |  -2.8% | paid by 30:0 45:12 60:23 90:36 120:42 180:43 365:43 | lowest difference -1.0 | error 0.7% | ['year 1']
+      phase 1 clean 2.4/2.4/2.4/2.4 messy 1.8/2.4/2.4/2.4; phase 2 clean 2.2/2.2/2.2/2.2 messy 2.2/2.2/2.2/2.2
+   1f                             year 1  1,164 | paid within a year 43.5% typical day  59 first $ 444 |  -2.8% | paid by 30:0 45:12 60:23 90:36 120:42 180:43 365:43 | lowest difference -1.0 | error 0.7% | ['year 1']
+      phase 1 clean 2.4/2.4/2.4/2.4 messy 1.8/2.4/2.4/2.4; phase 2 clean 2.2/2.2/2.2/2.2 messy 2.2/2.2/2.2/2.2 | funded 1.9% below the start, 1.9% above, pause 5%
+   2                              year 1  1,233 | paid within a year 45.8% typical day  59 first $ 441 |  +3.0% | paid by 30:0 45:12 60:24 90:37 120:43 180:46 365:46 | lowest difference -0.1 | error 1.1% | ok
+      try 1: phase 1 clean 2.4/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4; phase 2 clean 2.4/2.4/2.4/2.4 messy 1.95/2.2/2.4/2.4 | try 2: phase 1 clean 2.4/2.4/2.4/2.4 messy 0/2.4/2.4/2.4; phase 2 clean 1.95/2.2/2.2/2.2 messy 1.8/1.95/2.2/2.2
+   2f                             year 1  1,314 | paid within a year 48.7% typical day  60 first $ 438 |  +9.7% | paid by 30:0 45:12 60:24 90:38 120:45 180:49 365:49 | lowest difference +0.0 | error 1.8% | ok
+      try 1: phase 1 clean 2.4/2.4/2.4/2.4 messy 2.4/2.4/2.4/2.4; phase 2 clean 2.4/2.4/2.4/2.4 messy 0.6/2.4/2.4/2.4 | try 2: phase 1 clean 2.4/2.4/2.4/2.4 messy 0/0/1.5/1.6; phase 2 clean 2/2.2/2.4/2.4 messy 0.6/2.2/2.2/2.2 | funded 1.9% below the start, 1.9% above, pause 900%
+PICK|WSFunded Ultra 10K|2f
+BrightFunded 10K
+   now                            year 1    691 | paid within a year 36.2% typical day  53 first $ 372 |  +0.0% | paid by 30:0 45:12 60:24 90:33 120:36 180:36 365:36 | lowest difference +0.0
+   1                              year 1    782 | paid within a year 39.2% typical day  53 first $ 376 | +13.2% | paid by 30:0 45:12 60:24 90:35 120:38 180:39 365:39 | lowest difference +0.0 | error 2.4% | ok
+      phase 1 clean 2.4/2.4/2.4/2.4 messy 2.2/2.4/2.4/2.4; phase 2 clean 1.5/2/2.2/2.2 messy 0/2/2.2/2.2
+   1f                             year 1    774 | paid within a year 39.9% typical day  57 first $ 336 | +12.1% | paid by 30:0 45:11 60:23 90:34 120:38 180:40 365:40 | lowest difference -0.6 | error 2.7% | ['first payout']
+      phase 1 clean 2.4/2.4/2.4/2.4 messy 1.6/2.2/2.4/2.4; phase 2 clean 1.4/2/2.4/2.4 messy 0/1.05/2/2 | funded 1.1% below the start, 1.1% above, pause 5%
+   2                              year 1    799 | paid within a year 40.5% typical day  56 first $ 385 | +15.7% | paid by 30:0 45:12 60:25 90:36 120:40 180:40 365:40 | lowest difference +0.0 | error 2.6% | ok
+      try 1: phase 1 clean 2.4/2.4/2.4/2.4 messy 1.6/2/2.4/2.4; phase 2 clean 2/2/2/2 messy 0.4/1.4/1.8/1.8 | try 2: phase 1 clean 1.8/1.8/2.2/2.2 messy 0/1.4/1.6/1.6; phase 2 clean 1.6/1.6/2.2/2.2 messy 0/2.2/2.4/2.4
+   2f                             year 1    796 | paid within a year 41.6% typical day  58 first $ 349 | +15.2% | paid by 30:0 45:12 60:23 90:35 120:40 180:42 365:42 | lowest difference -0.4 | error 2.8% | ['first payout']
+      try 1: phase 1 clean 1.95/2.4/2.4/2.4 messy 1.5/1.8/1.95/2.4; phase 2 clean 1.6/1.6/1.8/1.8 messy 2/2.2/2.2/2.2 | try 2: phase 1 clean 1.05/2.4/2.4/2.4 messy 0/2.2/2.2/2.2; phase 2 clean 1.05/1.4/1.6/2.2 messy 0/0/1.05/1.2 | funded 1.1% below the start, 1.1% above, pause 5%
+PICK|BrightFunded 10K|2
+FTMO Swing 10K
+   now                            year 1  1,193 | paid within a year 54.7% typical day  77 first $ 231 |  +0.0% | paid by 30:0 45:8 60:17 90:34 120:44 180:53 365:55 | lowest difference +0.0
+   1                              year 1  1,203 | paid within a year 55.3% typical day  77 first $ 234 |  +0.9% | paid by 30:0 45:8 60:17 90:34 120:44 180:53 365:55 | lowest difference -0.1 | error 0.4% | ok
+      phase 1 clean 2.4/2.4/2.4/2.4 messy 1.8/1.8/1.8/2; phase 2 clean 2.2/2.2/2.2/2.2 messy 0/0/0/0.6
+   1f                             year 1  1,206 | paid within a year 57.9% typical day  80 first $ 184 |  +1.0% | paid by 30:0 45:7 60:16 90:33 120:45 180:55 365:58 | lowest difference -0.5 | error 0.7% | ['first payout']
+      phase 1 clean 2.4/2.4/2.4/2.4 messy 1.8/1.8/1.8/2; phase 2 clean 2.2/2.2/2.2/2.2 messy 0/0/0/0.4 | funded 0.68% below the start, 0.68% above, pause 3%
+   2                              year 1  1,206 | paid within a year 56.0% typical day  78 first $ 224 |  +1.1% | paid by 30:0 45:8 60:17 90:33 120:44 180:53 365:56 | lowest difference -0.4 | error 1.0% | ok
+      try 1: phase 1 clean 2.4/2.4/2.4/2.4 messy 1.95/2/2/2.2; phase 2 clean 2.2/2.2/2.2/2.2 messy 0/0/0/0.6 | try 2: phase 1 clean 2.2/2.4/2.4/2.4 messy 0/1.8/2/2.4; phase 2 clean 2.2/2.2/2.2/2.4 messy 0/0/0.4/1
+   2f                             year 1  1,194 | paid within a year 55.7% typical day  78 first $ 227 |  +0.0% | paid by 30:0 45:8 60:17 90:33 120:44 180:53 365:56 | lowest difference -0.7 | error 1.0% | ok
+      try 1: phase 1 clean 2/2.4/2.4/2.4 messy 1.95/2/2.2/2.2; phase 2 clean 2.4/2.4/2.4/2.4 messy 0/0/0/0.8 | try 2: phase 1 clean 2.4/2.4/2.4/2.4 messy 0/2.2/2.2/2.4; phase 2 clean 1.4/1.8/2.2/2.4 messy 0/0/0.6/1 | funded 0.84% below the start, 0.84% above, pause 900%
+PICK|FTMO Swing 10K|none
+AIFO 2-Step 10K
+   now                            year 1  2,159 | paid within a year 52.4% typical day  46 first $ 367 |  +0.0% | paid by 30:0 45:25 60:40 90:50 120:52 180:52 365:52 | lowest difference +0.0
+   1                              year 1  2,128 | paid within a year 52.1% typical day  49 first $ 367 |  -1.4% | paid by 30:0 45:24 60:40 90:49 120:52 180:52 365:52 | lowest difference -0.8 | error 0.7% | ['year 1']
+      phase 1 clean 2.4/2.4/2.4/2.4 messy 0/0/1.05/1.95; phase 2 clean 1.75/1.75/2.4/2.4 messy 0/0/0.8/1
+   1f                             year 1  2,178 | paid within a year 56.0% typical day  50 first $ 297 |  +0.9% | paid by 30:0 45:24 60:40 90:51 120:55 180:56 365:56 | lowest difference -1.1 | error 1.1% | ['paid by 45', 'first payout']
+      phase 1 clean 2.4/2.4/2.4/2.4 messy 0/0/1.05/1.95; phase 2 clean 1.75/1.75/2.4/2.4 messy 0/0/0.8/0.8 | funded 0.9% below the start, 0.9% above, pause 5%
+   2                              year 1  2,241 | paid within a year 54.4% typical day  49 first $ 362 |  +3.8% | paid by 30:0 45:25 60:41 90:51 120:54 180:54 365:54 | lowest difference +0.0 | error 1.2% | ok
+      try 1: phase 1 clean 2.4/2.4/2.4/2.4 messy 0/0/1.05/1.8; phase 2 clean 2/2/2.4/2.4 messy 0/0.4/1/1 | try 2: phase 1 clean 2.2/2.4/2.4/2.4 messy 0/0/0/1; phase 2 clean 1.5/1.6/1.6/2.2 messy 0/0/1.6/1.8
+   2f                             year 1  2,223 | paid within a year 56.7% typical day  46 first $ 287 |  +3.0% | paid by 30:0 45:27 60:40 90:50 120:55 180:57 365:57 | lowest difference -0.6 | error 1.6% | ['first payout']
+      try 1: phase 1 clean 2.4/2.4/2.4/2.4 messy 2.2/2.2/2.4/2.4; phase 2 clean 1.95/1.95/2.2/2.2 messy 0/0/1.6/2 | try 2: phase 1 clean 1.5/1.5/1.5/1.5 messy 0/0/2.2/2.2; phase 2 clean 1.05/1.05/1.4/1.6 messy 0/0/0/0.4 | funded 0.9% below the start, 0.9% above, pause 5%
+PICK|AIFO 2-Step 10K|2
+CMC Direct 10K
+   now                            year 1  1,303 | paid within a year 53.5% typical day  23 first $ 252 |  +0.0% | paid by 30:38 45:48 60:51 90:53 120:53 180:54 365:54 | lowest difference +0.0
+   1                              year 1  1,303 | paid within a year 53.4% typical day  23 first $ 252 |  +0.0% | paid by 30:37 45:48 60:51 90:53 120:53 180:53 365:53 | lowest difference -0.3 | error 0.5% | ok
+      clean 1.95/1.95/1.95/1.95 messy 0/0/0/1.6
+   1f                             year 1  1,303 | paid within a year 53.4% typical day  23 first $ 252 |  +0.0% | paid by 30:37 45:48 60:51 90:53 120:53 180:53 365:53 | lowest difference -0.3 | error 0.5% | ok
+      clean 1.95/1.95/1.95/1.95 messy 0/0/0/1.6 | funded 0.75% below the start, 0.75% above, pause 900%
+   2                              year 1  1,306 | paid within a year 54.5% typical day  25 first $ 243 |  +0.3% | paid by 30:35 45:47 60:51 90:54 120:54 180:55 365:55 | lowest difference -2.3 | error 1.3% | ['paid by 30']
+      try 0: clean 2/2/2/2 messy 0/0/0/1.5 | try 1: clean 2/2/2/2.4 messy 0/0/0/0 | try 2: clean 1.95/1.95/1.95/1.95 messy 0/0/0/0
+   2f                             year 1  1,282 | paid within a year 53.1% typical day  24 first $ 240 |  -1.7% | paid by 30:36 45:47 60:50 90:53 120:53 180:53 365:53 | lowest difference -2.0 | error 0.7% | ['paid by 30', 'paid by 45', 'paid by 60', 'year 1']
+      try 0: clean 2/2/2/2 messy 0/0/0/1.5 | try 1: clean 2/2/2/2.2 messy 0/0/0/1.05 | try 2: clean 1.8/1.8/1.95/1.95 messy 0/0/0/0.4 | funded 0.75% below the start, 0.75% above, pause 900%
+PICK|CMC Direct 10K|none
+Audacity Ability One 10K
+   now                            year 1  1,240 | paid within a year 28.7% typical day  70 first $1537 |  +0.0% | paid by 30:1 45:7 60:12 90:19 120:23 180:27 365:29 | lowest difference +0.0
+   1                              year 1  1,347 | paid within a year 31.7% typical day  70 first $1536 |  +8.7% | paid by 30:1 45:7 60:13 90:20 120:25 180:30 365:32 | lowest difference -0.0 | error 2.9% | ok
+      clean 1.8/1.95/1.95/2 messy 0/0/0/0.8
+   1f                             year 1  1,431 | paid within a year 34.0% typical day  79 first $1522 | +15.4% | paid by 30:1 45:7 60:13 90:20 120:25 180:30 365:34 | lowest difference +0.1 | error 3.1% | ok
+      clean 1.8/1.8/1.8/2 messy 0/0/0/2.4 | funded 0.63% below the start, 1% above, pause 900%
+   2                              year 1  1,379 | paid within a year 32.6% typical day  77 first $1524 | +11.2% | paid by 30:1 45:7 60:12 90:20 120:25 180:30 365:33 | lowest difference -0.3 | error 3.0% | ok
+      try 1: clean 1.95/2.4/2.4/2.4 messy 0/0/0/1 | try 2: clean 0.6/1.4/1.4/1.6 messy 0/0/0/1.4
+   2f                             year 1  1,370 | paid within a year 33.1% typical day  81 first $1529 | +10.5% | paid by 30:1 45:7 60:11 90:18 120:24 180:29 365:33 | lowest difference -1.0 | error 3.2% | ['paid by 60', 'paid by 90']
+      try 1: clean 1.95/2.4/2.4/2.4 messy 0/0/0/1.2 | try 2: clean 0.6/1.6/1.6/2.4 messy 0/0/0/1.4 | funded 0.63% below the start, 1% above, pause 900%
+PICK|Audacity Ability One 10K|1f

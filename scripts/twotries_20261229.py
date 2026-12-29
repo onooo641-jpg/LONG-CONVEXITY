@@ -53,10 +53,11 @@ def accounts():
 
 
 def money(e, budget):
-    """events -> dollars and days up to the point where the budget is gone"""
-    v, d = np.array([y for _, y in e[0]]), np.array([(m - e[2]) // DAY for m, _ in e[0]])
+    """events -> dollars, days and the payouts' places (a fee given back is no payout) up to the point where the budget is gone"""
+    v, d = np.array([float(y) for _, y in e[0]]), np.array([(m - e[2]) // DAY for m, _ in e[0]])
     z = np.flatnonzero(np.cumsum(v) < -budget)
-    return (v[:z[0]], d[:z[0]]) if len(z) else (v, d)
+    n = z[0] if len(z) else len(v)
+    return v[:n], d[:n], np.array([i for i in range(n) if v[i] > 0 and not isinstance(e[0][i][1], N.Back)], int)
 
 
 def one(n, F, a, budget, p, edge="66", quick=False, rule=None, after=None, lk=0., rx=1., rq=False, pz=None, rs1=False):
@@ -79,8 +80,7 @@ def contjob(j):
     F, a, b = ACC[n]
     out = []
     for p in N.paths("16-23", sd):
-        v, d = money(one(n, F, a, b, p), b)
-        k = np.flatnonzero(v > 0)
+        v, d, k = money(one(n, F, a, b, p), b)
         if len(k) and d[k[0]] <= 600:
             m = np.arange(len(v)) > k[0]
             out.append(np.bincount(np.minimum(d[m] - d[k[0]], 400), v[m], 401).cumsum()[:366])
@@ -570,9 +570,8 @@ def yearjob(j):
         fu = fu if "f" in k else None
         rule = follow(n, np.asarray(tab), fu)
     out = []
-    for p in paths_y(q, sd):
-        v, d = money(one(n, F, a, b, p, e, z, rule, None, *((0., 1., False, fu[2]) if fu else ()), **({"rs1": True} if rs1 else {})), b)
-        g = np.flatnonzero(v > 0)
+    for p in paths_y(q, sd, 1000 if sd < 2070 else 700):                     # stage 1: 4 seeds, stage 2: 6 seeds, over 4,000 histories a cell
+        v, d, g = money(one(n, F, a, b, p, e, z, rule, None, *((0., 1., False, fu[2]) if fu else ()), **({"rs1": True} if rs1 else {})), b)
         out.append((v[d <= 365].sum(), d[g[0]] if len(g) else np.nan, v[g[0]] if len(g) else np.nan, -v[:g[0] if len(g) else None].sum()))
     return j, np.array(out, float)
 
@@ -595,8 +594,7 @@ def tabjob(j):
     out = []
     for p in N.paths(q, sd):
         ev = one(n, F, a, b, p, e, z, rule, None, *((0., 1., False, fu[2]) if fu else ()), **({"rs1": True} if rs1 else {}))
-        v, d = money(ev, b)
-        g = np.flatnonzero(v > 0)
+        v, d, g = money(ev, b)
         x = N.stats(ev)
         out.append((x[0], x[3], d[g[0]] if len(g) else np.nan, v[g[0]] if len(g) else np.nan, *(v[d <= t].sum() for t in DT)))
     return j, np.array(out, float)
@@ -611,8 +609,7 @@ def lockjob(j):
     out = []
     for p in N.paths(q, sd):
         ev = one(n, F, a, b, p, e, z, None, arm[2] if len(arm) > 2 else None, *arm[:2], rq=arm == (0., 1., None, 1)) if len(arm) != 4 else one(n, F, a, b, p, e, z, None, None, 0., 1., True)
-        v, d = money(ev, b)
-        g = np.flatnonzero(v > 0)
+        v, d, g = money(ev, b)
         x = N.stats(ev)
         out.append((x[0], x[3], d[g[0]] if len(g) else np.nan, v[g[0]] if len(g) else np.nan, *(v[d <= t].sum() for t in DT)))
     return j, np.array(out, float)
@@ -754,6 +751,7 @@ if __name__ == "__main__":
         r = many(yearjob, [(n, x, q, sd, "66", z) for x in ("now", k) for q in N.POOLS for z in (False, True) for sd in SS] + [(n, x, q, sd, e, False) for x in ("now", k) for q in N.POOLS for e in ("full", "bad") for sd in SS])
         l = many(tabjob, [(n, x, q, sd, "66", z) for x in ("now", k) for q in N.POOLS for z in (False, True) for sd in SS])
         al = lambda *c: np.concatenate([(r if c[0] == "y" else l)[n, c[1], c[2], sd, c[3], c[4]] for sd in SS])
+        pickle.dump((r, l), open(f"{S_}/tt_tab2_{ARGS[1]}.pkl", "wb"))
         print(f"{n}: table {k}\\n   {tabtxt(Acc(n), np.asarray(FIT[n, k][0]))}" + (f" | funded {FIT[n, k][1][:3]}" if "f" in k else ""))
         for q in N.POOLS:
             for z in (False, True):
@@ -785,3 +783,13 @@ if __name__ == "__main__":
                 f = lambda x: f"paid in before the first payout: average ${x[:, 3].mean():.0f}, middle ${np.median(x[:, 3]):.0f}, 9 in 10 at most ${np.quantile(x[:, 3], .9):.0f}"
                 print(f"{n} {q} {'quick' if z else 'slow'}\n{line(n, 'now', w.T, w.T)} | long run {L[:, 0].mean():,.0f} | {f(w)}\n{line(n, 'failed phase 1 reset', o.T, w.T)} | long run {M[:, 0].mean():,.0f} | {f(o)} | {b or 'ok'}", flush=True)
             print(f"RESULT|{n}|{'PASS' if not bad else 'FAIL'}|{'; '.join(bad)}", flush=True)
+    if ARGS[0] == "base":                                                   # all accounts with money for exactly two tries, settings in use (or the adopted table: base 0=2 ...)
+        FIT = pickle.load(open(f"{S_}/tt_fit.pkl", "rb"))
+        use = dict(x.split("=") for x in ARGS[1:])
+        K = {n: use.get(str(i), "now") for i, n in enumerate(NM)}
+        r = many(yearjob, [(n, K[n], q, sd, "66", False) for n in NM for q in N.POOLS for sd in range(2071, 2077)])
+        for n in NM:
+            o = [np.concatenate([r[n, K[n], q, sd, "66", False] for sd in range(2071, 2077)]) for q in N.POOLS]
+            f = lambda g: " / ".join(g(x) for x in o)
+            t = lambda x: x[x[:, 1] <= 365]
+            print(f"| {n} | {K[n]} | ${ACC[n][2] - .5:,.0f} | {f(lambda x: f'{100 * len(t(x)) / len(x):.0f}%')} | {f(lambda x: f'{100 * np.mean(x[:, 1] <= 60):.0f}%')} | {f(lambda x: f'{100 * np.mean(x[:, 1] <= 90):.0f}%')} | {f(lambda x: f'{np.median(t(x)[:, 1]):.0f}')} | {f(lambda x: f'${np.median(t(x)[:, 2]):,.0f}')} | {f(lambda x: f'${x[:, 0].mean():,.0f}')} |", flush=True)

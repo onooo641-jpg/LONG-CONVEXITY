@@ -1,0 +1,8 @@
+Blueberry Prime 10K 16-23 slow
+   now                            year 1  1,260 | paid within a year 38.7% typical day  66 first $ 401 |  +0.0% | paid by 30:0 45:3 60:16 90:32 120:37 180:39 365:39 | lowest difference +0.0 | long run 3,634 | paid in before the first payout: average $198, middle $224, 9 in 10 at most $224
+   failed phase 1 reset           year 1  1,240 | paid within a year 38.4% typical day  66 first $ 401 |  -1.6% | paid by 30:0 45:3 60:16 90:31 120:37 180:38 365:38 | lowest difference -0.4 | long run 3,595 | paid in before the first payout: average $185, middle $190, 9 in 10 at most $224 | ['year 1', 'long run']
+RESULT|Blueberry Prime 10K|FAIL|year 1; long run
+Blueberry Flex 10K 16-23 slow
+   now                            year 1    350 | paid within a year 48.7% typical day 128 first $ 271 |  +0.0% | paid by 30:0 45:1 60:6 90:15 120:23 180:36 365:49 | lowest difference +0.0 | long run 755 | paid in before the first payout: average $264, middle $310, 9 in 10 at most $310
+   failed phase 1 reset           year 1    353 | paid within a year 48.6% typical day 128 first $ 272 |  +1.0% | paid by 30:0 45:1 60:6 90:14 120:22 180:36 365:49 | lowest difference -0.5 | long run 738 | paid in before the first payout: average $237, middle $264, 9 in 10 at most $310 | ['long run']
+RESULT|Blueberry Flex 10K|FAIL|long run

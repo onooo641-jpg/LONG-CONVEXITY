@@ -44,3 +44,25 @@ A seed holds 200 histories, so stage 1 would measure the share paid by a date wi
 Blueberry's price list (help article 15285827, read from the saved page): each account can be reset once within 7 days of the breach: **phase 1 at 30% off ($78 instead of $112 on Prime 10K, $108 instead of $155 on Flex 10K)**, phase 2 at the normal price, a funded account at twice the price. The present rule skips the phase 1 reset because it uses up the only reset, which pays off later in the long run (25 Dec). With money for exactly two tries that reason is weaker.
 **Rule:** until the first payout ever, a challenge lost in phase 1 is reset at 30% off if the account has not been reset yet; everything else as now. Known at the decision: the stage in which the account was lost.
 **Measured** on 4,000 one-year histories per cell plus the registered full-length seeds, budget two list prices as now, present sizes. Stage 1: seeds 2061-2064, 2016-23, slow. Stage 2: 2071-2076, both markets, slow and quick. **PASS:** in every cell nobody paid later (1 point), year 1 not lower, long run at least -0.5%, and the money paid in before the first payout lower on average.
+
+## Stage 1 of the tables (29 Dec; seeds 2061-2064, 2016-23, 4,000 one-year histories; `docs/jx_runs/twotries_stage1_20261229.txt`)
+Picked for stage 2 by the rule: FundingPips "each try" (58 instead of 63 days), Finotive "each try" (+3.0%), Blueberry Prime "each try" (+5.0%), WSFunded "each try + funded" (+9.7%), BrightFunded "each try" (+15.7%), AIFO "each try" (+3.8%), Audacity "one table + funded" (+15.4%).
+**Closed:** FTMO (best +1.1%), Blueberry Flex (the version with +6.1% pays slightly fewer by day 120).
+**CMC is repeated:** the test counted its fee refund at the pass as the first payout. Fixed before looking at any other version; the same mistake was in CMC's money curve, so its limit and fit are repeated too.
+
+## Part E, stage 1: FAIL
+Blueberry's 30% cheaper reset lowers the money paid in before the first payout (middle case Prime $224 -> $190, Flex $310 -> $264), but the reset account can't be reset again later: long run -1.1% / -2.3%, Prime's year 1 -1.6%. Not adopted. It stays an option for somebody short of $34 / $47.
+
+## Stage 2 of the tables: FAIL at every account (29 Dec; seeds 2071-2076, both markets, slow and quick; `docs/jx_runs/twotries_stage2_20261229.txt`)
+| Account | Version | Year 1 | Typical day | Paid within a year | Long run | What it missed |
+|---|---|---|---|---|---|---|
+| FundingPips | each try | +0.0% | 5 days sooner | -1.0 point | +0.1% | fewer paid in the end, year 1 -0.1 / -0.5% in two cells |
+| Finotive | each try | +0.0% | +1 | +0.6 | -0.6% | nothing left on 2024-26 |
+| Blueberry Prime | each try | +2.8% | +2 | +1.4 | -1.5% | long run |
+| WSFunded | each try + funded | +5.0% | +3 | +3.4 | -1.6% | long run, paid by day 45-90 |
+| BrightFunded | each try | **+15.1%** | +4 | **+5.3** | -0.7% | long run (-1.8% in one cell), first payout -5.1% in one cell |
+| AIFO | each try | +1.1% | 0 | +0.3 | -0.2% | lower on 2024-26 |
+| Audacity | one table + funded | **+29.1%** | 18 days later | **+11.5** | -4.1% | long run, two points fewer paid by day 45-60 |
+**CMC, repeated with its fee refund counted correctly:** the best rule gives +0.3%: closed.
+**Reading:** the present sizes are already close to the best for the first two tries. Where the first year gains (BrightFunded, Audacity), it is bought with fewer dollars later or a later first payout, so by the rule neither replaces today's setting. Both may be shown to Jx as a choice for exactly two tries, like "clean mornings until the first payout" was.
+
