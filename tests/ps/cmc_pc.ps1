@@ -19,15 +19,18 @@ Check 'answers used up' (-not "$Answers".Trim())
 $cfg = Get-Content "$Dir\cmc_config.json" -Raw | ConvertFrom-Json
 Check 'stage and size' ($cfg.stage -eq 'challenge' -and $cfg.size -eq 10000 -and $cfg.programme -eq 'direct')
 Start-Sleep -Seconds 61                                      # CMC counts requests per minute
-$Answers = @('Y', 'Y', 'N', 'Y')                             # START again: the saved key; Classic; challenge; phase 2
+$Answers = @('Y', 'Y', 'N', 'Y', 'Y')                        # START again: the saved key; Classic; challenge; phase 2; no minimum days
 Check 'setup again as Classic' (Start-Setup)
 $cfg = Get-Content "$Dir\cmc_config.json" -Raw | ConvertFrom-Json
+Check 'answers used up again' (-not "$Answers".Trim())
+Check 'no minimum days' ($cfg.nodays -eq $true)
 Check 'Classic, phase 2' ($cfg.programme -eq 'classic' -and $cfg.size -eq 10000 -and (Get-Content "$Dir\cmc_state.json" -Raw | ConvertFrom-Json).phase.n -eq 2)
 Check 'phase on the desktop' ((Get-Content "$([Environment]::GetFolderPath('Desktop'))\CMC BOT STATUS.txt" -Raw) -match 'phase 2 of 2')
 Start-Sleep -Seconds 61
 $Answers = @('Y', 'N', 'N')                                  # and back to Direct
 Check 'setup again as Direct' (Start-Setup)
 $cfg = Get-Content "$Dir\cmc_config.json" -Raw | ConvertFrom-Json
+Check 'minimum days again' ($cfg.nodays -eq $false)
 Check 'Direct again' ($cfg.programme -eq 'direct' -and -not (Get-Content "$Dir\cmc_state.json" -Raw | ConvertFrom-Json).phase)
 $desk = [Environment]::GetFolderPath('Desktop')
 $say = Get-Content "$desk\CMC FOR CLAUDE.txt" -Raw; Write-Host $say

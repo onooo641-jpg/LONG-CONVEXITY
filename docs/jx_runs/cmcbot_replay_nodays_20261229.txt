@@ -1,0 +1,13 @@
+{'year': 2016, 'days': 261, 'trades': 198, 'skips': 63, 'passes': 8, 'fails': 25, 'payouts': 8, 'over': 0, 'calls': 0, 'phase1': 13} differences: 0
+{'year': 2017, 'days': 260, 'trades': 206, 'skips': 54, 'passes': 8, 'fails': 24, 'payouts': 3, 'over': 0, 'calls': 0, 'phase1': 10} differences: 0
+{'year': 2018, 'days': 261, 'trades': 172, 'skips': 89, 'passes': 8, 'fails': 20, 'payouts': 11, 'over': 0, 'calls': 0, 'phase1': 12} differences: 0
+{'year': 2019, 'days': 261, 'trades': 185, 'skips': 76, 'passes': 9, 'fails': 14, 'payouts': 11, 'over': 0, 'calls': 0, 'phase1': 12} differences: 0
+{'year': 2020, 'days': 262, 'trades': 173, 'skips': 88, 'passes': 10, 'fails': 22, 'payouts': 9, 'over': 0, 'calls': 0, 'phase1': 11} differences: 1
+    2020-03-17 challenge no trade, reference (-1, 5.98, 'target', np.float64(86.40591053511704)) | PHASE 1 PASSED. The bot waits two evenings while CMC opens phase 2, then goes on by itself
+{'year': 2021, 'days': 261, 'trades': 181, 'skips': 80, 'passes': 9, 'fails': 17, 'payouts': 11, 'over': 0, 'calls': 0, 'phase1': 12} differences: 0
+{'year': 2022, 'days': 260, 'trades': 168, 'skips': 92, 'passes': 11, 'fails': 18, 'payouts': 7, 'over': 0, 'calls': 0, 'phase1': 15} differences: 0
+{'year': 2023, 'days': 260, 'trades': 195, 'skips': 65, 'passes': 6, 'fails': 23, 'payouts': 11, 'over': 0, 'calls': 0, 'phase1': 11} differences: 0
+{'year': 2024, 'days': 262, 'trades': 161, 'skips': 101, 'passes': 10, 'fails': 15, 'payouts': 16, 'over': 0, 'calls': 0, 'phase1': 13} differences: 0
+{'year': 2025, 'days': 261, 'trades': 149, 'skips': 112, 'passes': 8, 'fails': 12, 'payouts': 18, 'over': 0, 'calls': 0, 'phase1': 8} differences: 0
+{'year': 2026, 'days': 239, 'trades': 166, 'skips': 73, 'passes': 6, 'fails': 18, 'payouts': 13, 'over': 0, 'calls': 0, 'phase1': 8} differences: 0
+TOTAL days 2848 trades 1954

@@ -39,6 +39,7 @@ if __name__ == "__main__":
     h = int(ARGS[0]) if ARGS else 200
     E.W, E.L = E.setup()
     keep = set(N._P)
+    P.LOAD = P.D.load
     p = N._P
     r = p["real"]
     y = np.array([str(x)[:4] for x in r.day])

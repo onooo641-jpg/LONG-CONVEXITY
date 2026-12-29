@@ -1,0 +1,8 @@
+FTMO Swing 10K             16-23 | payout 33.0% | day  68 | first payout   247 | first year    914 | below zero 69.4% | paid by day 60/90/120: 14% / 25% / 30%
+FTMO Swing 10K             24-26 | payout 42.5% | day  78 | first payout   258 | first year  1,386 | below zero 58.0% | paid by day 60/90/120: 12% / 26% / 37%
+CMC Direct 10K             16-23 | payout 31.2% | day  17 | first payout   260 | first year  1,603 | below zero 75.6% | paid by day 60/90/120: 30% / 31% / 31%
+CMC Direct 10K             24-26 | payout 36.4% | day  18 | first payout   161 | first year  1,815 | below zero 73.6% | paid by day 60/90/120: 35% / 36% / 36%
+Finotive 1-Phase 10K       16-23 | payout 31.2% | day  24 | first payout   348 | first year  1,130 | below zero 76.9% | paid by day 60/90/120: 31% / 31% / 31%
+Finotive 1-Phase 10K       24-26 | payout 35.4% | day  29 | first payout   312 | first year  1,478 | below zero 71.4% | paid by day 60/90/120: 33% / 35% / 35%
+Blueberry Flex 10K         16-23 | payout 25.6% | day  95 | first payout   307 | first year    238 | below zero 78.1% | paid by day 60/90/120: 5% / 12% / 19%
+Blueberry Flex 10K         24-26 | payout 43.9% | day 106 | first payout   255 | first year    672 | below zero 61.3% | paid by day 60/90/120: 8% / 18% / 26%

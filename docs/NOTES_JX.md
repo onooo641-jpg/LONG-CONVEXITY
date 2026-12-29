@@ -3001,3 +3001,11 @@ Jx pasted `PAST_PRICES.txt` (raw file not committed; the paste lacks only the cl
 - 2026-12-29 dashboard shortened from 607 to 133 lines; the page of 27-28 December is at the top of `00_JX_START_HERE/7_OLDER_RESULTS.md`.
 
 - 2026-12-29 Jx: "Funding pips still the best?" All eleven $10K accounts with the same $158 (docs/jx_runs/firms10k_same158_20261229.txt): FundingPips plan C first on payout chance and first-year money, AIFO second (commission open). CMC and Audacity pass it only with an open budget.
+
+- 2026-12-29 (second search, same request) EXTRAS (docs/PREREG_EXTRAS_20261229.md): things that failed because they were bought too early pass when bought only from payouts already received. FTMO later accounts as type Standard from $882 ahead (2,305 / 2,873 -> 3,891 / 4,150), CMC Classic with both refunded extras from $1,203 (5,637 / 6,009 -> 6,278 / 6,761), Finotive 20x from $1,870 (3,852 / 4,500 -> 4,274 / 5,169), Blueberry Flex then Prime from $1,904 (807 / 1,423 -> 1,327 / 1,980). First payout and own cash unchanged. Better on Nasdaq 2013-15 too. New presets `ftmo_standard10k_*`, `finotive20x10k_*`, `mt5/news_fed_2027.csv` (the bot trades if that file is missing: check the journal; EA v1.39 later). CMC bot: config `nodays`.
+
+- 2026-12-29 next account at CMC Classic with both extras from $668 ahead: PASS after WSFunded and FTMO; plan C +9 to +21% a year with one of four cells failing (typical first year -4.1%): Jx's choice, later; needs CMC to accept Malaysia and a check on a CMC login. Offered on the dashboard.
+
+- 2026-12-29 corrections: CMC refunds paid extras at the pass (CFDUPGRADE of 26 Dec assumed not); FTMO opens an account in 1-4 business days (simulator had 2 in the slow case), fixed at $10K and $100K (14,189 / 16,909); ten $100K accounts after fees 264,442 / 275,781.
+
+- 2026-12-29 dead ends of the second search: NEWINFO (24 information rules), OTHERIX (S&P, Dow, Russell on messy mornings), DAY1, FREECUP, NEXTFIRM without extras, SWITCH (running account), WSFunded 8+5, FXIFY 1-Phase Static, FTMO Prime ($29-50 a year). No further look.

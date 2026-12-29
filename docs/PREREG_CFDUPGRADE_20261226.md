@@ -40,3 +40,7 @@ Same stage 1 (2016-23, seeds 1371-1374) and stage 2 rules (seeds 1381-1392). Onl
 
 ## Correction after the part D confirmation
 On an upgraded AIFO account the model moved the bigger-size switch to 16 upgraded fees ($1,643); the bot file says $1,264 (16 plain fees). Fixed to the plain fee, confirmation repeated on the same seeds, unchanged rules. Only AIFO is affected.
+
+## Correction (29 Dec 2026)
+The CMC arms assumed the paid extras are never refunded. CMC's payout and refund policies say the whole order comes back at the pass, "including any add-ons". Re-tested in `docs/PREREG_EXTRAS_20261229.md`:
+both extras on later Classic accounts pass once CMC's payouts are $1,203 ahead of its fees (+11.7% to +16.1% a year, nothing worse).

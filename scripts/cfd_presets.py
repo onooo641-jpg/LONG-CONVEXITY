@@ -69,15 +69,21 @@ FIRMS = {
     "audacity10k": ("Audacity Ability One 10K", 935, 1.05, 1.5, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}}, 6020042),
     # SAMEFIRM (29 Dec): the 2-step programme beats Ability One at $10K (+40% profit, a third less own cash, first payout 8 weeks sooner)
     "audacity2step10k": ("Audacity Ability Challenge 2-Step 10K", 935, 1.8, 2.4, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}}, 6020048),
+    # EXTRAS (29 Dec): the stronger version of the same account, bought only from payouts already received (FTMO from $882 ahead, Finotive from $1,870).
+    # FTMO's Standard type bans orders around restricted news once funded: no trade on Fed decision and Fed minutes days
+    "ftmo_standard10k": ("FTMO 2-Step Standard 10K", 935, 2.4, 2.4, 0, 0, 0.0, 0.125,
+                         {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}, "InpNewsHold": "true", "InpNewsFile": "news_fed_2027.csv"}, 6020049),
+    "finotive20x10k": ("Finotive 1-Phase 10K at 20x", 935, 1.65, 2.4, 0, 0, 0.0, 0.125, {"both": {"InpAccountSize": 10000.0, "InpMaxLev": 20.0}}, 6020050),
     "audacity": ("Audacity Ability One", 935, 1.0, 1.0, 0, 0, 0.0, 0.125, {"both": {"InpMaxLev": 8.0}}, 6020043),
     "fundedsquad": ("Funded Squad 1-Step Lite", 950, 0.375, 2.5, 60, 0, 0.0, 0.15, {}, 6020007),   # funded 0.375%: $3K/day cap (CFDADDON A)
 }
 # v1.29 (CFDBIG, 23 Dec): the challenge closes at the target: (target %, profitable days needed). Not listed = off (not tested there)
 PASS = {"finotive_pro": (10.0, 3), "finotive_1phase": (10.0, 3), "fundingpips": (12.0, 0), "fundingpips50k": (12.0, 0), "fundingpips10k": (12.0, 0), "fundingpips3pct10k": (12.0, 0), "fundingpips25k": (12.0, 0), "fxify50k": (5.0, 0), "fxify25k": (5.0, 0), "fxify10k": (5.0, 0),
         "fxify200k": (5.0, 0), "venus": (8.0, 0), "blueberry": (10.0, 3), "ftmo_swing": (10.0, 0), "aifo10k": (8.0, 0), "ftmo10k": (10.0, 0), "brightfunded": (8.0, 3),
+        "ftmo_standard10k": (10.0, 0), "finotive20x10k": (10.0, 3),
         "blueberry_flex": (12.0, 0), "audacity10k": (10.0, 0), "audacity2step10k": (10.0, 0), "audacity": (10.0, 0), "wsfunded": (10.0, 0),
         "blueberry_prime": (8.0, 0), "blueberry_prime50k": (8.0, 0)}
-PHASE2 = {"audacity2step10k": (5.0, 0), "blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "aifo10k": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
+PHASE2 = {"ftmo_standard10k": (5.0, 0), "audacity2step10k": (5.0, 0), "blueberry_prime": (6.0, 0), "blueberry_prime50k": (6.0, 0), "wsfunded": (5.0, 0), "ftmo_swing": (5.0, 0), "aifo10k": (5.0, 0), "ftmo10k": (5.0, 0), "brightfunded": (5.0, 3)}
 # v1.30 (CFDCOAST, 24 Dec): a FundingPips funded account pauses once a payout is secured. 10K: 3% and challenge risk 1.7% since CFDRULES2 (25 Dec)
 # CFDSTATE: challenge risk by balance band (clean, messy), phase 1 and phase 2; InpEvalRiskPct is then not used
 BANDS = {"ftmo10k": (("2.4/2.4/2.4/2.4", "2.3/2.3/2.3/2.4"), ("2.3/2.3/2.4/2.4", "0/0/0/2.3")),
@@ -97,7 +103,7 @@ AFTER = {"audacity10k": 1.5, "audacity2step10k": 2.4, "audacity": 1.25, "aifo10k
 BUDGET = {"fundingpips10k": (154, 1.4)}                   # CFD154 (26 Dec): challenge risk when own money stops at $154
 NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)
 # v1.32 (CFDAGREE, 25 Dec): funded trades only when the opening move covers at least half of its own range; the funded risks above were raised with it
-CLEAN = ("audacity10k", "audacity2step10k", "fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "aifo10k", "finotive10k", "fxify10k")
+CLEAN = ("ftmo_standard10k", "finotive20x10k", "audacity10k", "audacity2step10k", "fundingpips10k", "fundingpips3pct10k", "venus", "wsfunded", "wsfunded10k", "brightfunded", "ftmo_swing", "ftmo10k", "aifo10k", "finotive10k", "fxify10k")
 ORDER = ["InpProgram", "InpMode", "InpEntryHHMM", "InpOrbLastHHMM", "InpK", "InpF", "InpM", "InpRiskPct",
          "InpEvalRiskPct", "InpChalClean", "InpChalMessy", "InpChalLossPct", "InpIsFunded", "InpPassPct", "InpPassMinDays", "InpPassDayPct", "InpPassCommLot", "InpPausePct", "InpNewsWait", "InpMinClean", "InpClockLots", "InpMinHoldSec", "InpMaxLev", "InpLimitSec", "InpLimitAtMid",
          "InpAnchorTrigger", "InpSoftStopH", "InpCatStopMult", "InpAccountSize", "InpFlatHHMM", "InpRangeDays",

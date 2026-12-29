@@ -1,7 +1,7 @@
 """Opening-drive bot for CMC Funded (Match-Trader Trader API). One US 100 trade a day; the same rule as mt5/OpeningDriveScaled.mq5.
 
     python bot.py check          looks at the account and the prices, never trades
-    python bot.py setup STAGE [direct|classic] [1|2]    saves the stage (challenge, funded or paid; paid = CMC has paid you once), the programme and Classic's phase; the key is read from CMC_TOKEN
+    python bot.py setup STAGE [direct|classic] [1|2] [nodays]    saves the stage (challenge, funded or paid; paid = CMC has paid you once), the programme and Classic's phase; the key is read from CMC_TOKEN
     python bot.py run            tonight's trade: started by Windows before the New York open
     python bot.py guard          every 10 minutes: takes over if the bot was closed or the PC restarted; otherwise does nothing
 
@@ -26,7 +26,7 @@ OPEN, SIGNAL, LAST, FLAT = 570, 575, 955, 956   # New York minutes: 09:30, the 0
 LATE = 3                                        # minutes after 09:36 in which an entry is still allowed
 MAX_SPREAD, MAX_LEV = 6.0, 20.0                 # index points; position value / account size
 COMMISSION = 0.00005                            # $25 per $1 million each way
-MIN_DAYS = 3                                    # trading days a phase
+MIN_DAYS = 3                                    # trading days a phase; none on an account bought with the "No Minimum Trading Days" extra
 GOAL = {"direct": (0.10,), "classic": (0.08, 0.05)}      # profit target of each phase, from the balance the phase starts with
 LOSS = {"direct": 0.06, "classic": 0.10}
 PHASE_WAIT = 2                                  # evenings without a trade after Classic's first phase: CMC confirms a pass within two business days
@@ -339,6 +339,9 @@ class Bot:
         r = self.api.call("GET", "/v1/closed-positions", {"from": int(t0 * 1000), "to": int((self.clock.now() + 60) * 1000), "limit": 500})
         return [p for p in r.get("closedPositions") or [] if self.ours(p)]
 
+    def least(self):
+        return 0 if self.cfg.get("nodays") else MIN_DAYS
+
     def prog(self):
         return "classic" if self.cfg.get("programme") == "classic" else "direct"
 
@@ -347,7 +350,7 @@ class Bot:
         made = int(account.get("createTime") or 0) // 1000
         x = self.state.get("phase") or {}
         short = bal < size * (1 + GOAL["classic"][0]) - 0.005
-        if self.prog() == "direct" or x.get("n", 1) == 1 and not x.get("waited") and (short or self.days(made) < MIN_DAYS):
+        if self.prog() == "direct" or x.get("n", 1) == 1 and not x.get("waited") and (short or self.days(made) < self.least()):
             return 1, size, made, None
         if x.get("n", 1) == 1 and short:                             # passed before, and now the balance is lower without a trade: CMC started phase 2 from a fresh balance
             x = {"n": 2}
@@ -461,9 +464,9 @@ class Bot:
         need, tiny = None, False
         if stage == "challenge":
             days = self.days(since)
-            need = base + size * (goal + (0.0005 if days >= MIN_DAYS - 1 else 0.003)) - bal      # days missing: spare money for the small trades that fill them
+            need = base + size * (goal + (0.0005 if days >= self.least() - 1 else 0.003)) - bal      # days missing: spare money for the small trades that fill them
             if bal >= base + size * goal - 0.005:
-                if days >= MIN_DAYS:
+                if days >= self.least():
                     return self.skip(today, "PASSED: the target is reached. When CMC gives you the funded account, double-click START")
                 tiny, need, pct = True, None, 1.0                    # only a trading day is missing: smallest size
         if pct <= 0:
@@ -714,7 +717,7 @@ def main(argv):
                     raise Stop("Classic is tested for $10K accounts only.")
                 made = bot.account().get("createTime")
                 same = made and made == bot.cfg.get("made") and argv[1] == bot.cfg.get("stage") and prog == bot.prog()      # START again on the same account: go on where it was
-                bot.cfg.update(stage=argv[1], programme=prog, made=made, size=r["account_size"], desktop=os.environ.get("CMC_DESKTOP") or "")
+                bot.cfg.update(stage=argv[1], programme=prog, made=made, size=r["account_size"], nodays="nodays" in argv[2:], desktop=os.environ.get("CMC_DESKTOP") or "")
                 bot.save("cmc_config.json", bot.cfg)
                 keep = {k: bot.state[k] for k in ("trades", "last") if k in bot.state} if same or argv[1] != "challenge" else {}
                 old = bot.state.get("phase") if same else None

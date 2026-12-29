@@ -26,6 +26,11 @@ START installs MT5 if it isn't there (press **Finish**; press **Cancel** when MT
 
 If you forget something, nothing breaks: it keeps trading with the old settings, or waits, and keeps telling you. **If something looks wrong, double-click START.**
 
+**Three FundingPips steps that save days (29 Dec):**
+- **Right after buying, do the ID check:** FundingPips dashboard > **Settings > Account Verification**, a few minutes. Then it's done before you pass.
+- **Payout under $500:** take **crypto** (USDT or USDC) or a card if it is offered. Bank transfer and Rise start at $500.
+- **Before you ask for a payout:** no open trade, and at least 15 minutes after the last one closed.
+
 **Get the messages on your phone (once, 2 minutes, recommended):**
 1. MetaTrader 5 app on your phone: open **Messages** (in Settings or the side menu). Your **MetaQuotes ID** (MQID) is at the bottom on iPhone, or behind **MQID** at the top on Android. Allow notifications for the app.
 2. MT5 on the PC: **Tools > Options > Notifications**. Tick **Enable Push Notifications**, type the ID, press **Test**, then OK.
@@ -94,12 +99,26 @@ Only if you buy there. **Download the files again from [`presets/`](presets/), s
 
 Funded files trade clean mornings only, except where the table says every morning.
 
+### Stronger accounts, only from money the firm already paid you (29 Dec)
+Four firms sell or allow a stronger version. Buying it first costs more own cash, so wait: **when an account ends** and that firm has paid you clearly more than all fees you paid it, buy the next one like this. Until then nothing changes.
+
+| Firm | When your payouts are ahead of its fees by | Next account | Files |
+|---|---|---|---|
+| **FTMO** | $882 | Same $98 challenge, but type **Standard** instead of Swing | `ftmo_standard10k_challenge`, `ftmo_standard10k_challenge_phase2`, `ftmo_standard10k_funded` |
+| **CMC** | $1,203 | Classic $10K with both extras ticked: **Reward Split Boost** and **No Minimum Trading Days** ($134, comes back when you pass) | Its bot asks about it in START |
+| **Finotive** | $1,870 | The same account, bigger size limit | `finotive20x10k_challenge`, `finotive20x10k_funded` |
+| **Blueberry Flex** | $1,904 | **Prime** $112 instead of Flex | The Blueberry Prime files |
+
+**Your choice (29 Dec): next account at CMC.** Once your payouts are **$668 more than all fees** and an account ends, CMC's Classic $10K with both extras ($134) can follow instead of the same firm. Passed after WSFunded and FTMO. After FundingPips it makes 9% to 21% more on average, but one of four checks had a 4% weaker typical first year. Ask me first: CMC and Malaysia, and its bot on a real CMC login, are not checked yet.
+
+**FTMO Standard only:** once funded, FTMO allows no order within 2 minutes of big news, not even a stop. The bot therefore skips the 16 Fed days a year. It needs the file [`news_fed_2027.csv`](../mt5/news_fed_2027.csv) in the terminal's `MQL5/Files` folder. **Without that file it would trade on those days,** so send me the bot's journal before the first funded trade.
+
 **What you do by hand:**
 - **Missing trading days.** If the target is reached early, the bot stops. Then open and close one tiny trade on each missing day: Audacity 2-Step, FTMO and WSFunded want 4 trading days per phase, AIFO 3. At WSFunded with a stop loss and longer than 60 seconds.
 - **Payouts:** ask on the first allowed day, also when the bot didn't trade that morning. Audacity from $110 of profit (then your $79 comes back with it), Finotive from $200, the others from the firm's smallest amount.
 - **Audacity:** buy the **2-Step**, not Ability One. Put the bot on **TECH100**. An ID check is required. Above $1,000 of profit in 30 days you keep 85% instead of 75%.
 - **AIFO:** check the commission first ([question 1](5_QUESTIONS_TO_CHECK.md)). One account only. When an account ends and your AIFO payouts are at least **$632 more than all AIFO fees**, tick **90% split** and **Fast Payout** for the next one (about $103 instead of $79). It allows a VPS with a fixed IP.
-- **FTMO:** choose type **Swing**. **BrightFunded:** choose **MT5**; it wants 3 profitable days per phase, the bot waits for them. **Blueberry Flex:** needs the news file (bottom of this page).
+- **FTMO:** choose type **Swing** (Standard only later, see the table above). **BrightFunded:** choose **MT5**; it wants 3 profitable days per phase, the bot waits for them. **Blueberry Flex:** needs the news file (bottom of this page).
 - FTMO and FXIFY ban "overleveraging" and Audacity "lot size abuse", all without a number. At any warning, stop the bot and tell me.
 
 ### If the firm raises your account (29 Dec)
@@ -144,13 +163,13 @@ Not MT5: CMC runs on Match-Trader. FundingPips goes first, so this can wait.
 
 1. Buy (or start a trial of) the **Direct $10K, one step**. Choose leverage **1:100**; it can't be changed later. CMC's site shows no free trial at the moment, only its terms mention one.
 2. In CMC's platform: menu, **API Access**, make a key with **full access**, 1 year. Copy it.
-3. Download [CmcBot.zip](CmcBot.zip) (new version, 29 Dec), right-click, Extract All, double-click **START**.
+3. Download [CmcBot.zip](CmcBot.zip) (newest version, 29 Dec evening), right-click, Extract All, double-click **START**.
 4. Answer the questions (first account: Classic **N**, funded **N**) and paste the key into that window. **It stays on your PC. Never send it to anyone, also not to me.**
 5. Send me the file `CMC FOR CLAUDE` from your desktop (no key in it) **before the first evening**. I check lot size, spread and symbol.
 
 After that it runs by itself like the other bot: PC asleep and plugged in before 9:12pm. `CMC BOT STATUS` on the desktop says when to ask for a payout. Passed the challenge? CMC gives a new account: make a new key there and double-click START again. The change after your first payout happens by itself.
 
-**Once CMC has paid you (new, 29 Dec): when an account ends, buy the cheaper Classic $10K ($99, two phases)** instead of Direct. START asks which one it is. After phase 1 the bot waits until CMC has opened phase 2 and goes on by itself. It also makes the 3 trading days per phase by itself.
+**Once CMC has paid you (29 Dec): when an account ends, buy the cheaper Classic $10K ($99, two phases)** instead of Direct. Once CMC's payouts are **$1,203 more than all CMC fees**, tick both extras as well (**Reward Split Boost**, **No Minimum Trading Days**, $134 in all): CMC gives extras back too when you pass. START asks which one it is. After phase 1 the bot waits until CMC has opened phase 2 and goes on by itself. It also makes the 3 trading days per phase by itself.
 
 | | Direct, first account | Classic, later accounts |
 |---|---|---|

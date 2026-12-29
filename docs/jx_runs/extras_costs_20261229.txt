@@ -1,0 +1,8 @@
+FTMO Swing 10K             16-23 | before costs  3,891 a year | after  3,749 (-3.6%) | own cash 196 -> 201 | below zero after a year 15.2%
+FTMO Swing 10K             24-26 | before costs  4,150 a year | after  4,013 (-3.3%) | own cash 196 -> 201 | below zero after a year 9.0%
+CMC Direct 10K             16-23 | before costs  6,278 a year | after  5,990 (-4.6%) | own cash 447 -> 458 | below zero after a year 6.1%
+CMC Direct 10K             24-26 | before costs  6,761 a year | after  6,474 (-4.2%) | own cash 383 -> 407 | below zero after a year 3.0%
+Finotive 1-Phase 10K       16-23 | before costs  4,274 a year | after  4,041 (-5.5%) | own cash 330 -> 338 | below zero after a year 7.4%
+Finotive 1-Phase 10K       24-26 | before costs  5,169 a year | after  4,929 (-4.6%) | own cash 220 -> 225 | below zero after a year 2.1%
+Blueberry Flex 10K         16-23 | before costs  1,327 a year | after  1,257 (-5.3%) | own cash 474 -> 508 | below zero after a year 44.4%
+Blueberry Flex 10K         24-26 | before costs  1,980 a year | after  1,901 (-4.0%) | own cash 333 -> 360 | below zero after a year 32.8%

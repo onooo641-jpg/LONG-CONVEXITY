@@ -1,13 +1,23 @@
-# What failed, and why (updated 2026-12-21)
+# What failed, and why (updated 2026-12-29)
 
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
+
+**Second search of 29 December (your plan and the ten other $10K accounts):**
+- **Next account at CMC instead of the same firm,** once payouts are $668 ahead. Your plan would make 9% to 21% more a year with the same own cash, but in one of four checks the typical first year was 4% lower. So it's your choice, not a pass. At $401 ahead it also had more losing first years. It passed at WSFunded and FTMO only; the seven others needed a little more own cash or had a weaker first year.
+- **Knowing more before the trade:** options prices, last night's high and low, gaps, the calendar and other information the bot never used, 24 rules. None held up.
+- **Trading the S&P, Dow or Russell when the Nasdaq morning is messy:** too weak (Dow and S&P lose a little, the Russell gain could be luck).
+- **A free trade on the day the challenge opens:** seven accounts tried, none better.
+- **Free trading competitions:** the best way to play one had a 5% chance of a top-10 place, worth at most $145 a month on paper. Several ban bots.
+- **Switching a running account to the stronger version after a payout** (FTMO allows it): FTMO +6% a year but a typical first year 6% lower; Finotive nothing. Buying the next account stronger works, see the [dashboard](1_DASHBOARD.md).
+- **WSFunded 8% + 5% and FXIFY 1-Phase Static as later accounts:** no gain without a disadvantage.
+- **FTMO's Prime status** (90% share and a free challenge after four good payouts on one account): only 12% to 23% of funded accounts get there, worth $29 to $50 a year. Nice if it comes, not counted.
 
 **Other $10K programmes of the same firms (29 Dec):** 15 programmes, 48 random settings each, then finer steps. Two passed (Audacity 2-Step, CMC Classic after the first payout, see the [dashboard](1_DASHBOARD.md)). Failed:
 - FundingPips 2 Step Standard, both versions: worse than your plan on chance and on money.
 - AIFO 1-Step, WSFunded 1-Step, WSFunded 6% + 6%, Blueberry 1-Step, Finotive 2-Step, FXIFY 1-Phase and 2-Step Trailing: less money (4% to 75% less).
 - FTMO 1-Step (30% more a year), WSFunded 8% + 5% (22% more) and FXIFY 1-Phase Static (27% more): all need more own cash, FTMO's is also slower.
-- FTMO's Standard type (26% more, but 2 to 4 days later and up to 6% more own cash) and Finotive with 20x trades after the first payout (11% more, up to 8% more own cash in a bad case): only as a choice.
+- FTMO's Standard type and Finotive with 20x trades **right after the first payout**: more profit, but up to 6% to 8% more own cash. Bought later, from payouts far enough ahead, both passed the same day (see the [dashboard](1_DASHBOARD.md)).
 
 **Bigger or smaller trades to reach the firms' free growth sooner (29 Dec):** no gain at any of the seven firms. The free growth itself is now counted, with the sizes we already had.
 
@@ -99,7 +109,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 | **Two accounts: challenge first, or the account with the higher or lower balance or the nearest payout date first** (26 Dec) | No gain | The present order (funded first, then the older one) is as good. The two accounts trading without looking at each other earn 50% to 70% more, but cost a bit more own cash or lose more first years nearly everywhere; only FXIFY passed |
 | **Trades 6% or 12% smaller at the $10K accounts** (26 Dec) | No gain | Less profit, a slower payout, a weaker first year or almost no gain, depending on the firm. At Audacity it adds 14% to 18% only if stops fill badly |
 | **Adding to a trade that is already winning** (26 Dec, 10 versions, challenge and funded separately, all $10K accounts) | Fail | Price comes back to the entry too often (44% to 79% of the time), so it costs more tries. Audacity and Blueberry Flex got faster but needed more own cash |
-| **Paid upgrades from the first day** (26 Dec) | Need more cash | BrightFunded +17% to +31%, AIFO +5% to +12%, but every failed try costs 30% to 55% more. CMC and Blueberry Prime gain nothing |
+| **Paid upgrades from the first day** (26 Dec) | Need more cash | BrightFunded +17% to +31%, AIFO +5% to +12%, but every failed try costs 30% to 55% more. Blueberry Prime gains nothing. *CMC corrected 29 Dec: it refunds extras when you pass, so they are worth it once $1,203 ahead* |
 
 ## Prop firms that are out
 

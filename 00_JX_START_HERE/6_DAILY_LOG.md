@@ -12,6 +12,17 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 - **Your FundingPips plan:** its other programmes, other sizes and a special two-try rule were all worse. Its chance of a payout with $154 is now 71% / 88% (was 71% / 86%): I had not allowed news trades in the challenge, FundingPips does.
 - Both new plans also made more than the old ones on Nasdaq 2013-15, which nobody tuned on.
 
+**Second search the same day (you asked again):** a stronger or dearer version of each account, bought only from payouts already received. Own cash and first payout stay the same. Four passed, repeated with identical results:
+- **FTMO: $2,305 / $2,873 -> $3,891 / $4,150 a year.** From $882 ahead, the next account is type Standard instead of Swing.
+- **CMC: $5,637 / $6,009 -> $6,278 / $6,761.** From $1,203 ahead, Classic with both paid extras. I had wrongly assumed the extras are lost; CMC gives them back when you pass.
+- **Finotive: $3,852 / $4,500 -> $4,274 / $5,169.** From $1,870 ahead, bigger positions (20x).
+- **Blueberry Flex: $807 / $1,423 -> $1,327 / $1,980.** From $1,904 ahead, Prime instead.
+- All of them also made more on Nasdaq 2013-15, which nobody tuned on (Blueberry Flex couldn't be checked there).
+- **Your plan:** nothing passed fully. One choice for later: the next account at CMC once $668 ahead, +9% to +21% a year on average, but a 4% weaker typical first year in one of four checks.
+- **Didn't work:** information the bot never used (24 rules), other stock indexes on messy mornings, a free trade on the first day, free competitions, switching a running account. See [what failed](4_WHAT_FAILED.md).
+- New bot files for FTMO Standard and Finotive 20x trade exactly like the backtest. The CMC bot knows the extras: 1,954 trades on 2,848 weekdays, one difference (the market halt of 16 March 2020).
+- FTMO $100K corrected for its real opening time (up to 4 working days): $14,189 / $16,909 a year (was $14,297 / $17,137).
+
 **Is FundingPips still the best for $154? Yes.** All 11 accounts with the same money: FundingPips has a 71% / 88% chance of a payout and $2,829 / $3,907 after a year on average. Next is AIFO with 56% / 65% and $2,602 / $3,673, if it charges no commission. All 11 are on the [dashboard](1_DASHBOARD.md).
 
 **Four mistakes in the bot files found and fixed:** at WSFunded and Audacity the funded bot could have waited forever for a payout, at Finotive the same setting cost up to 5%, and BrightFunded had no $10K files. All ten accounts now trade exactly like the backtest (0 differences in 1,000 histories). FundingPips' files were right.

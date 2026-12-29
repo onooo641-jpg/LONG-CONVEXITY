@@ -86,7 +86,7 @@ All ten accounts other than CMC, fresh seeds 2391-2394 (800 histories a cell), s
 
 
 ## Results of amendment 2 (29 Dec)
-Next account at CMC Classic with both extras from $668 ahead, seeds 2391-2394 (`docs/jx_runs/extras_n3_20261229.txt`). First payout, first money day and own cash are the same everywhere.
+Next account at CMC Classic with both extras from $668 ahead, seeds 2391-2394 (`docs/jx_runs/extras_n3_20261229.txt`). First payout and first money day are the same everywhere; own cash too, except where the table names it (typical +31% and +7% in two Audacity cells, up to 5% elsewhere).
 
 | Account | Gain a year (16-23 slow, 24-26 slow, 16-23 quick, 24-26 quick) | Verdict |
 |---|---|---|
@@ -107,3 +107,18 @@ FTMO stage 2 and the three last looks were run a second time: identical output, 
 As SAMEFIRM amendment 5: `scripts/extras1315_20261229.py`, builder of PLAN1015 (checked on 2016-23 first, at most 10% away), 57% edge, slow calendars, 800 histories, today's plan against the plan with the pass, at FTMO, CMC and Finotive.
 Fed days of 2013-15 for FTMO's Standard type: the Fed's published decision dates, minutes three weeks later. Blueberry Flex is left out: its news-day list does not go back that far.
 Reading: the passes stand or fall with their registered stages. If a changed plan loses money on 2013-15 it is shown only as a choice; if it earns less there than today's plan, the pages say so.
+
+### Result of amendment 3 (29 Dec): all three earn more there too
+Builder check on 2016-23: -1.2% to +1.7%, ok. Nasdaq 2013-15, a year, today's plan against the plan with the pass, 57% edge, slow calendars:
+| | Today | New | First money day | Own cash typical / bad | Below zero after a year |
+|---|---|---|---|---|---|
+| FTMO (later Standard, $882 ahead) | 1,166 | **1,770** (+52%) | 205 | 294 / 980, unchanged | 36%, unchanged |
+| CMC (later Classic with both extras, $1,203 ahead) | 3,504 | **3,933** (+12%) | 46 | 596 / 1,982, unchanged | 18%, unchanged |
+| Finotive (later 20x, $1,870 ahead) | 2,500 | **2,730** (+9%) | 63 | 440 / 1,671, unchanged | 17%, unchanged |
+The first run stopped before 2016-23 on a missing price loader (`P.LOAD`), fixed; nothing else was changed. Output: `docs/jx_runs/extras1315_20261229.txt`.
+
+### FTMO with a 6% second phase and a 3% daily limit (counted separately)
+Slow calendar: 2,151 / 2,806 (Swing always) -> 3,534 / 3,914 (later Standard). Output: `docs/jx_runs/extras_ftmo3_20261229.txt`.
+
+### CMC bot with "No Minimum Trading Days", every weekday 2016-26
+1,954 trades in 2,848 weekdays, one difference: on 16 March 2020 the market halted at the open, the bot did not count that evening as one of its two waiting evenings and went on one day later than the reference. Output: `docs/jx_runs/cmcbot_replay_nodays_20261229.txt`.

@@ -1,0 +1,4 @@
+FTMO Swing 10K         switch to today's settings: 0 of 160 histories differ | to 20% smaller trades: 160 of 160 | no switch against EXTRAS: 0 of 160
+   one history: switches 2024-06-27 with $1,268 ahead (added up by hand $1,268), balance +0, level 1; needs $882
+Finotive 1-Phase 10K   switch to today's settings: 0 of 160 histories differ | to 20% smaller trades: 160 of 160 | no switch against EXTRAS: 0 of 160
+   one history: switches 2025-06-02 with $1,874 ahead (added up by hand $1,874), balance +0, level 0; needs $1,870

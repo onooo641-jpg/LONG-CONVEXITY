@@ -1594,3 +1594,31 @@ REGISTER["BrightFunded 2-Step Bright 100K (CFD bot)"] = {
     "device_ip_vps": ("ok", _BF + "9436443", "VPN/VPS permitted when the owner trades."),
     "stacking_gambling_rolling": ("risk", "brightfunded.com/terms-and-conditions", "Asks for normal, steady position sizes. Reviews (Prop Firm Match 4.4 from 146) praise fast payouts, but several funded accounts were ended for unexplained 'internal risk'; Trustpilot page flagged for soliciting reviews."),
 }
+
+# EXTRAS (29 Dec): the stronger versions, bought only from payouts already received (docs/PREREG_EXTRAS_20261229.md)
+REGISTER["FTMO 2-Step Standard 10K, later accounts (CFD bot)"] = {
+    **REGISTER["FTMO 2-Step Swing 100K (CFD bot)"],
+    "account_caps": ("modelled", _FT + "faq/how-many-accounts-can-i-have", "One $10K account at a time; $400,000 in total per trader or strategy."),
+    "fees_price_reset_activation": ("modelled", _FT + "2-step-challenge", "$98 for Swing or Standard; fee back with the first reward. Bought only once $882 ahead at FTMO."),
+    "daily_loss_limit": ("modelled", _FT + "trading-objectives", "5% of the start size from the midnight balance; with the 3% limit and 6% second target of some countries 3,534 / 3,914 a year instead of 3,891 / 4,150 "
+                         "(docs/jx_runs/extras_ftmo3_20261229.txt)."),
+    "payout_rules": ("modelled", _FT + "faq/how-do-i-withdraw-my-profits", "14 days after the first trade, 80%; opening of the next account 1-4 business days (4 in the slow case)."),
+    "scaling_plan_contract_caps": ("modelled", _FT + "blog/a-few-answers-to-your-questions", "Standard: indices 1:50; position capped at 20x (40% of the margin). Scaling plan counted as on Swing."),
+    "news_rules": ("modelled", _FT + "faq/can-i-trade-news", "Funded Standard: no order may be executed, stop and target included, within 2 minutes of the listed releases; holding is allowed. Inside the bot's trade "
+                   "(09:36-15:55 New York) only the Fed decisions and minutes at 14:00: no trade on those 16 days (mt5/news_fed_2027.csv). Challenge and Verification have no news rule."),
+    "stacking_gambling_rolling": ("risk", _FT + "forbidden-trading-practices", "'overleveraging, overexposure, one-sided bets, account rolling' at its own judgement, no number. 2.4% planned loss a trade, position up to 20x: larger than on Swing. "
+                                  "Only payouts are at stake, never the own cash."),
+}
+REGISTER["CMC Funded Classic 10K with both extras (CFD bot)"] = {
+    **REGISTER["CMC Funded Classic 10K (CFD bot)"],
+    "purchase_limits_availability": ("ok", CMC, "On sale: Classic $10K $99, Reward Split Boost +20%, No Minimum Trading Days +15% ($133.65 together). Bought only once $1,203 ahead at CMC."),
+    "fees_price_reset_activation": ("modelled", "cmcmarketsfunded.com/payout-policy and refund policy", "$133.65; the whole order comes back at the final pass, 'including any add-ons' (modelled at the pass, not as a payout)."),
+    "eval_consistency_min_days_time_limit": ("modelled", "Programme Rules PDF s.2-3 and checkout", "No minimum days with the extra; no time limit; no consistency. The bot asks for it (config nodays)."),
+    "payout_rules": ("modelled", "Programme Rules PDF, checkout", "As Classic, 90% instead of 80%."),
+}
+REGISTER["Finotive 1-Phase 10K at 20x, later accounts (CFD bot)"] = {
+    **REGISTER["Finotive 1-Phase 100K (CFD bot)"],
+    "fees_price_reset_activation": ("modelled", "finotivefunding.com", "$110. Bought only once $1,870 ahead at Finotive. Fee back after 30 days in profit not counted (+0.6-0.7%)."),
+    "scaling_plan_contract_caps": ("modelled", FT + " s6.4/s7.6", "Notional limit 3,000% = 30x at $10K, leverage 1:40; the bot stays at 20x or below."),
+    "payout_rules": ("modelled", FT + " s8.3/8.4/7.8.3", "First on demand, then 7 days; min 1%; 80%. Funded risk 1.65% keeps the open loss of a normal stop below the 2% per symbol that counts as a strike; strikes are modelled."),
+}

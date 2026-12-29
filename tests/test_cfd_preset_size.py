@@ -125,7 +125,8 @@ def test_clean_mornings_only():
     from scripts.cfd_presets import AFTER, CLEAN
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4), "brightfunded10k": ("1.40625", 4),
-            "ftmo_swing": ("1.125", 5), "ftmo10k": ("0.84375", 5), "aifo10k": ("1.125", 5), "finotive10k": ("1.0", 2), "fxify10k": ("0.5", 1), "audacity10k": ("1.05", 3), "audacity2step10k": ("1.8", 5)}
+            "ftmo_swing": ("1.125", 5), "ftmo10k": ("0.84375", 5), "aifo10k": ("1.125", 5), "finotive10k": ("1.0", 2), "fxify10k": ("0.5", 1), "audacity10k": ("1.05", 3), "audacity2step10k": ("1.8", 5),
+            "ftmo_standard10k": ("2.4", 5), "finotive20x10k": ("1.65", 2)}      # EXTRAS (29 Dec): later accounts only
     assert set(want) == set(CLEAN)
     # CFDCLEAN2: filter and size only once a payout was made; limits: Finotive's 2% strike, Blueberry 4%, FXIFY 4%, FundingPips 3%
     late = {"finotive_1phase": 2, "finotive_pro": 2, "blueberry_prime": 4, "blueberry_prime50k": 4, "blueberry_prime10k": 4, "fundingpips": 3, "audacity": 3}
@@ -151,6 +152,12 @@ def test_clean_mornings_only():
     assert [x["InpMaxLev"] for x in q["finotive10k"]] == ["12.0"] * 3 and [x["InpMaxLev"] for x in q["fxify10k"]] == ["6.6667"] * 3 and [x["InpMaxLev"] for x in q["ftmo10k"]] == ["6.0"] + ["10.0"] * 3
     assert [x["InpRiskPct"] for x in q["finotive10k"][1:]] == ["1.0", "1.5"] and q["finotive10k"][0]["InpEvalRiskPct"] == "2.4" and {x["InpPausePct"] for x in q["finotive10k"]} == {"0.0"}
     assert [x["InpRiskPct"] for x in q["ftmo10k"][1:]] == ["0.84375", "0.9", "1.125"] and [x["InpRiskPct"] for x in q["fxify10k"][1:]] == ["0.5", "0.75"]
+    f = {k: [read(OUT / f"{k}_{x}.set") for x in v] for k, v in {"ftmo_standard10k": ("challenge", "challenge_phase2", "funded"), "finotive20x10k": ("challenge", "funded")}.items()}      # EXTRAS
+    assert all(x["InpMaxLev"] == "20.0" and x["InpEvalRiskPct"] == "2.4" and x["InpAccountSize"] == "10000.0" and not x["InpChalClean"] for v in f.values() for x in v)
+    assert [(x["InpNewsHold"], x["InpNewsFile"]) for x in f["ftmo_standard10k"]] == [("false", "")] * 2 + [("true", "news_fed_2027.csv")]      # FTMO: free in both phases, no order near Fed news when funded
+    fed = (OUT.parents[1] / "mt5" / "news_fed_2027.csv").read_text().split("\n")[:-1]
+    red = set((OUT.parents[1] / "mt5" / "news_red_2027.csv").read_text().split("\n"))
+    assert len(fed) == 16 and all(x.endswith(" 14:00") for x in fed) and {x for x in red if x.endswith("14:00")} <= set(fed)
     p = [read(OUT / f"blueberry_prime10k_{x}.set") for x in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout")]      # CFDFAIR; Blueberry's daily limit is 4%
     assert [float(p[i][k]) for i, k in enumerate(("InpEvalRiskPct", "InpEvalRiskPct", "InpRiskPct", "InpRiskPct"))] == [2.4, 2.4, .9375, 2.34375] and {x["InpMaxLev"] for x in p} == {"8.0"}
     u = [read(OUT / f"audacity10k_{x}.set") for x in ("challenge", "funded", "funded_after_first_payout", "funded_once_632_ahead")]      # CFDKEEP10 part S, CFDSPECS

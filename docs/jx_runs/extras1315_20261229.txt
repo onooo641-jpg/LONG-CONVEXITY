@@ -1,0 +1,33 @@
+table 2016-23 | FTMO Swing 10K         today |  2,303 a year | first money day 116 | own cash  196 /   784 | first year  1,895 | below zero after a year 15%
+table 2016-23 | FTMO Swing 10K         new   |  3,811 a year | first money day 116 | own cash  196 /   784 | first year  2,210 | below zero after a year 15% | +65%
+table 2016-23 | CMC Direct 10K         today |  5,511 a year | first money day  38 | own cash  447 /  1423 | first year  5,071 | below zero after a year 4%
+table 2016-23 | CMC Direct 10K         new   |  6,202 a year | first money day  38 | own cash  447 /  1423 | first year  5,448 | below zero after a year 4% | +13%
+table 2016-23 | Finotive 1-Phase 10K   today |  3,875 a year | first money day  43 | own cash  330 /  1210 | first year  3,654 | below zero after a year 6%
+table 2016-23 | Finotive 1-Phase 10K   new   |  4,259 a year | first money day  43 | own cash  330 /  1210 | first year  3,848 | below zero after a year 6% | +10%
+   Fed days in the table: 120
+
+NQ 2016-23 | FTMO Swing 10K         today |  2,319 a year | first money day 109 | own cash  196 /   686 | first year  1,921 | below zero after a year 14%
+
+NQ 2016-23 | FTMO Swing 10K         new   |  3,875 a year | first money day 109 | own cash  196 /   686 | first year  2,267 | below zero after a year 14% | +67%
+
+NQ 2016-23 | CMC Direct 10K         today |  5,503 a year | first money day  38 | own cash  447 /  1481 | first year  5,008 | below zero after a year 4%
+
+NQ 2016-23 | CMC Direct 10K         new   |  6,128 a year | first money day  38 | own cash  447 /  1481 | first year  5,415 | below zero after a year 4% | +11%
+
+NQ 2016-23 | Finotive 1-Phase 10K   today |  3,917 a year | first money day  42 | own cash  330 /  1199 | first year  3,715 | below zero after a year 5%
+
+NQ 2016-23 | Finotive 1-Phase 10K   new   |  4,307 a year | first money day  42 | own cash  330 /  1199 | first year  3,927 | below zero after a year 5% | +10%
+BUILDER CHECK FTMO today +0.7%, FTMO new +1.7%, CMC today -0.1%, CMC new -1.2%, Finotive today +1.1%, Finotive new +1.1% | ok
+   Fed days in the table: 36
+
+NQ 2013-15 | FTMO Swing 10K         today |  1,166 a year | first money day 205 | own cash  294 /   980 | first year    816 | below zero after a year 36%
+
+NQ 2013-15 | FTMO Swing 10K         new   |  1,770 a year | first money day 205 | own cash  294 /   980 | first year    903 | below zero after a year 36% | +52%
+
+NQ 2013-15 | CMC Direct 10K         today |  3,504 a year | first money day  46 | own cash  596 /  1982 | first year  2,954 | below zero after a year 18%
+
+NQ 2013-15 | CMC Direct 10K         new   |  3,933 a year | first money day  46 | own cash  596 /  1982 | first year  3,114 | below zero after a year 18% | +12%
+
+NQ 2013-15 | Finotive 1-Phase 10K   today |  2,500 a year | first money day  63 | own cash  440 /  1671 | first year  2,208 | below zero after a year 17%
+
+NQ 2013-15 | Finotive 1-Phase 10K   new   |  2,730 a year | first money day  63 | own cash  440 /  1671 | first year  2,275 | below zero after a year 17% | +9%

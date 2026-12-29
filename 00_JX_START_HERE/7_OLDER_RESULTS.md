@@ -497,7 +497,7 @@ Some firms sell extras at checkout for a percentage of the fee. I tested every o
 | **AIFO** | 90% split (+20%) and daily payouts (+10%) | **Used, but only once payouts are $632 more than all fees.** +4% to +9% a year, own cash and first payout unchanged. Bought from the first day it earns more (+5% to +12%), but every try costs 30% more |
 | **BrightFunded** | No minimum days (+20%), 90% split (+20%), fee refund (+15%) | Not used: +17% to +31% a year ($2,500 to $2,600) and first money 10 to 21 days sooner, but typical own cash rises by $60 to $350 |
 | BrightFunded | Weekly payouts (+25%) | Not worth it |
-| CMC | 90% split (+20%), no minimum days (+15%) | Not worth it: more cash, no real gain |
+| CMC | 90% split (+20%), no minimum days (+15%) | **Corrected 29 Dec:** I had assumed the extras are lost, but CMC refunds them when you pass. Used now once CMC payouts are $1,203 ahead (+11% to +16% a year) |
 | Blueberry Prime | Payout every 7 days (+20%) | Not worth it: 3% to 4% less profit |
 | WSFunded | 90% split | Price shown only at checkout. Worth it below about $55 on the $79 account |
 | FundingPips, FTMO, FXIFY, Finotive, Audacity, Blueberry Flex | None that helps here | |

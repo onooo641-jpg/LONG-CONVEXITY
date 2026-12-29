@@ -1,5 +1,6 @@
 """EXTRAS (docs/PREREG_EXTRAS_20261229.md): the dearer or stronger version of an account, bought only from payouts already received.
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -u -W ignore -m scripts.extras_20261229 check | s1 [NAME..] | s2 [NAME..] | s3 [NAME..] | n1 | n2 [NAME..] | n3 [NAME..] | prime | audit"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -u -W ignore -m scripts.extras_20261229 check | s1 [NAME..] | s2 [NAME..] | s3 [NAME..] | n1 | n2 [NAME..] | n3 [NAME..] | prime | table | costs | same | ftmo3 | fincut
+(table, costs and same: the changed rows of Jx's pages, as in firms10k_20261229; trade sizes: scripts.switch_20261229 audit)"""
 import pickle
 import sys
 from dataclasses import replace
@@ -88,6 +89,7 @@ def chk(j):
     return j, d
 
 
+PASS = {FT: ("2.4% x1 / 2.40%", 8.), CMC: ("both", 8.), FI: ("2.4% x1 / 1.65%", 16.), BF: ("Prime", 16.)}      # what passed
 BASE = {FT: ("2.4% x1 / 2.40%", 8.)}                                        # adopted in stage 2
 
 
@@ -114,6 +116,32 @@ def two(n, base, k, sd, need, pool):
 
 def cells(n, l, c, sd, E=("66", "full", "bad")):
     return [(n, l, c, q, z, x, e) for q in N.POOLS for z in (False, True) for e in E for x in sd if e == "66" or not z]
+
+
+def tab(j):
+    n, q, z, sd = j
+    return j, np.array([N.stats(run(n, p, z, l=PASS[n][0], c=PASS[n][1])) for p in N.paths(q, sd)])
+
+
+def cost(j):
+    """as firms10k_20261229.costs: a 2.5% card fee on every purchase, $10 + 2% off every payout"""
+    n, q, sd, on = j
+    R.XFER = N.XFER = (10., .02) if on else ()
+    out = []
+    for p in N.paths(q, sd):
+        e = run(n, p, l=PASS[n][0], c=PASS[n][1])
+        out.append(N.stats(([(t, v * (1.025 if on and v < 0 else 1.)) for t, v in e[0]], *e[1:])))
+    return j, np.array(out)
+
+
+def same(j):
+    """as firms10k_20261229.pay: the same $158 for every account"""
+    n, q, sd = j
+    out = []
+    for p in N.paths(q, sd):
+        v, d, k = T.money(run(n, p, l=PASS[n][0], c=PASS[n][1]), 158.5)
+        out.append((len(k) > 0, d[k[0]] if len(k) else np.nan, v[k[0]] if len(k) else np.nan, v[d <= 365].sum()))
+    return j, np.array(out, float)
 
 
 if __name__ == "__main__":
@@ -198,6 +226,47 @@ if __name__ == "__main__":
         c = pickle.load(open(f"{S_}/extras_next.pkl", "rb"))
         for n in [n for n in W if n != CMC and (len(ARGS) < 2 or any(k in n for k in ARGS[1:]))]:
             two(n, BASE.get(n, (None, 0.)), (NX, c), range(2381, 2385), .05, pool)
+    if ARGS[0] == "table":
+        r = pool(tab, [(n, q, z, sd) for n in PASS for q in N.POOLS for z in (False, True) for sd in range(311, 315)])
+        for n in PASS:
+            for z in (False, True):
+                for q in N.POOLS:
+                    print(K10.line(n, q, z, "now", np.concatenate([r[n, q, z, sd] for sd in range(311, 315)])), flush=True)
+    if ARGS[0] == "ftmo3":                                                  # counted separately: some countries have a 6% second phase and a 3% daily limit since 17 December
+        E1 = R.E1
+        cut = lambda F: replace(F, evals=(E1(.10, .03, .10, 4), E1(.06, .03, .10, 4)), daily=.03)
+        F, a, kw, g, mid = W[FT]
+        W[FT] = (cut(F), a, kw, g, mid)
+        k = PASS[FT][0]
+        L[FT][k] = (cut(L[FT][k][0]), *L[FT][k][1:])
+        r = pool(job, [(FT, l, c, q, z, sd, "66") for l, c in ((None, 0.), PASS[FT]) for q in N.POOLS for z in (False, True) for sd in range(311, 315)])
+        for l, c in ((None, 0.), PASS[FT]):
+            for z in (False, True):
+                for q in N.POOLS:
+                    print(K10.line("FTMO, 3% daily limit", q, z, "Standard later" if l else "Swing always", np.concatenate([r[FT, l, c, q, z, sd, "66"] for sd in range(311, 315)])), flush=True)
+    if ARGS[0] == "fincut":                                                 # counted separately: 1 Finotive payout in 4 is cut to 10% (as cfdverify_20261225 fin)
+        c4 = lambda a: replace(a, cut=(.25, .1))
+        F, a, kw, g, mid = W[FI]
+        W[FI] = (F, c4(a), kw, g, mid)
+        k = PASS[FI][0]
+        L[FI][k] = (L[FI][k][0], c4(L[FI][k][1]), L[FI][k][2])
+        r = pool(job, [(FI, l, c, q, False, sd, "66") for l, c in ((None, 0.), PASS[FI]) for q in N.POOLS for sd in range(311, 315)])
+        for l, c in ((None, 0.), PASS[FI]):
+            for q in N.POOLS:
+                print(K10.line("Finotive, 1 payout in 4 cut to 10%", q, False, "later at 20x" if l else "today's size always", np.concatenate([r[FI, l, c, q, False, sd, "66"] for sd in range(311, 315)])), flush=True)
+    if ARGS[0] == "costs":
+        r = pool(cost, [(n, q, sd, on) for n in PASS for q in N.POOLS for sd in range(311, 315) for on in (0, 1)])
+        for n in PASS:
+            for q in N.POOLS:
+                a, b = (np.concatenate([r[n, q, sd, on] for sd in range(311, 315)]) for on in (0, 1))
+                print(f"{n:26s} {q} | before costs {a[:, 0].mean():6,.0f} a year | after {b[:, 0].mean():6,.0f} ({b[:, 0].mean() / a[:, 0].mean() - 1:+.1%}) | own cash {N.med(a[:, 3]):.0f} -> {N.med(b[:, 3]):.0f} | below zero after a year {np.mean(b[:, 4] < 0):.1%}", flush=True)
+    if ARGS[0] == "same":
+        r = pool(same, [(n, q, sd) for n in PASS for q in N.POOLS for sd in range(2231, 2235)])
+        for n in PASS:
+            for q in N.POOLS:
+                x = np.concatenate([r[n, q, sd] for sd in range(2231, 2235)])
+                print(f"{n:26s} {q} | payout {x[:, 0].mean():5.1%} | day {np.nanmedian(x[:, 1]):3.0f} | first payout {np.nanmedian(x[:, 2]):5.0f} | first year {x[:, 3].mean():6,.0f} | below zero {np.mean(x[:, 3] < 0):5.1%} | "
+                      f"paid by day 60/90/120: {' / '.join(f'{np.mean(x[:, 1] <= v):.0%}' for v in (60, 90, 120))}", flush=True)
     if ARGS[0] == "n3":                                                     # amendment 2
         for n in [n for n in W if n != CMC and (len(ARGS) < 2 or any(k in n for k in ARGS[1:]))]:
             two(n, BASE.get(n, (None, 0.)), (NX, 4.), range(2391, 2395), .05, pool)

@@ -1,0 +1,8 @@
+FTMO Swing 10K         challenge 122798 trades (56% in the second version) | planned loss middle 2.08%, most 2.40% | open loss 99% 2.88%, worst 7.08% | position x account: middle 10.2, 99% 20.0, most 20.0
+FTMO Swing 10K         funded     81178 trades (49% in the second version) | planned loss middle 1.12%, most 2.40% | open loss 99% 2.83%, worst 3.31% | position x account: middle 10.0, 99% 20.0, most 20.0
+Finotive 1-Phase 10K   challenge 113110 trades (71% in the second version) | planned loss middle 2.40%, most 2.40% | open loss 99% 2.89%, worst 7.08% | position x account: middle 13.5, 99% 20.0, most 20.0
+Finotive 1-Phase 10K   funded    110827 trades (70% in the second version) | planned loss middle 1.65%, most 1.65% | open loss 99% 1.99%, worst 2.27% | position x account: middle 10.7, 99% 20.0, most 20.0
+CMC Direct 10K         challenge 133653 trades (96% in the second version) | planned loss middle 2.40%, most 2.40% | open loss 99% 2.98%, worst 7.15% | position x account: middle 16.8, 99% 20.0, most 20.0
+CMC Direct 10K         funded     79856 trades (92% in the second version) | planned loss middle 2.40%, most 2.40% | open loss 99% 2.96%, worst 3.39% | position x account: middle 15.8, 99% 20.0, most 20.0
+Blueberry Flex 10K     challenge  98498 trades (17% in the second version) | planned loss middle 0.75%, most 2.40% | open loss 99% 2.13%, worst 3.72% | position x account: middle 5.7, 99% 8.0, most 8.0
+Blueberry Flex 10K     funded    131128 trades (20% in the second version) | planned loss middle 0.75%, most 2.34% | open loss 99% 2.39%, worst 2.86% | position x account: middle 5.7, 99% 8.0, most 8.0

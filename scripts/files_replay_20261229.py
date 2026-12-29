@@ -1,6 +1,6 @@
 """Do the bot's settings files trade like the simulator behind the tables? The simulator runs twice on the same histories: once with its own settings, once with every
 decision (trade, wait, smallest trade, size, size limit) taken from the .set files the way mt5/OpeningDriveScaled.mq5 reads them. The money must be identical.
-COSTLIM=1 uv run python -m scripts.files_replay_20261229 [histories]"""
+COSTLIM=1 uv run python -m scripts.files_replay_20261229 [histories] [names]"""
 import multiprocessing as mp
 import sys
 from dataclasses import replace
@@ -12,11 +12,14 @@ sys.argv = ["x"]
 
 import numpy as np
 
+import scripts.extras_20261229 as E
 import scripts.samefirm_20261229 as M
 
 N, R, DIR = M.N, M.R, Path(__file__).resolve().parents[1] / "00_JX_START_HERE/presets"
 KEY = {"Finotive 1-Phase 10K": "finotive10k", "Blueberry Prime 10K": "blueberry_prime10k", "Blueberry Flex 10K": "blueberry_flex10k", "WSFunded Ultra 10K": "wsfunded10k", "BrightFunded 10K": "brightfunded10k",
        "FXIFY Pay Later 200K 10K": "fxify10k", "FTMO Swing 10K": "ftmo10k", "AIFO 2-Step 10K": "aifo10k", "Audacity 2-Step": "audacity2step10k", "FundingPips 10K": "fundingpips10k"}
+SECOND = {"FTMO Standard 10K": ("ftmo_standard10k", E.FT, "2.4% x1 / 2.40%"), "Finotive 1-Phase 10K at 20x": ("finotive20x10k", E.FI, "2.4% x1 / 1.65%")}      # EXTRAS (29 Dec): the stronger versions
+KEY.update({k: v[0] for k, v in SECOND.items()})
 
 
 PICK = dict(c0=.024, m0=1., q0=1., f0=.018, k0=1, c1=.024, m1=1., f1=.024, g=())      # Audacity 2-Step, SAMEFIRM stage 3
@@ -82,6 +85,9 @@ s = s[:s.index(a)] + """        tiny = funded and not F.qdays and tiny
 """ + s[s.index(b) + len(b):]
 s = M.sub(s, "def run_s(path, F, a,", "def run_f(path, F, a, files, decide,")
 exec(s, R.__dict__)
+LATER = "struck, due, start, ever = False, None, -1, False", "struck, due, start, ever = False, None, -1, True"      # a second version is only bought after a payout
+exec(M.sub(M.sub(s, "def run_f(", "def run_f2("), *LATER), R.__dict__)
+exec(M.sub(M.sub(M.s, "def run_s(", "def run_s2("), *LATER), R.__dict__)
 
 
 def same(x, y):
@@ -95,6 +101,10 @@ def job(j):
         F, x = M.FPP["1-Step Flex"], M.T.V[n][1]
         rule = lambda ph, b, clean, ev: .014 if clean else 0.
         a = R.Arm(tab=((.014,) * 8,), rf=x.rf0 / F.risk[1], rf0=x.rf00 / x.rf0, cf=.5, cf2=.5, ask=True, st=1, nwait=True, pause=x.pause, g2=(x.n1, x.rf1 / x.rf0, x.pause))      # without the $111 account
+    elif n in SECOND:
+        (F, a, _), rule = E.L[SECOND[n][1]][SECOND[n][2]], None
+        x = read(KEY[n] + "_funded")
+        assert not F.fed or (x["InpNewsHold"], x["InpNewsFile"]) == ("true", "news_fed_2027.csv")      # no funded trade on Fed days: both simulators skip them, the bot by this file
     elif n in M.CAND:
         F, lv = M.CAND[n][1], max(M.CAND[n][2])
         a, rule = M.two_part(F, PICK, lv)
@@ -103,23 +113,25 @@ def job(j):
     a = replace(a, end=1) if z else a
     bad = [0, 0., 0.]
     for p in N.paths(q, 2261, h):
-        x, y = R.run_s(p, F, a, rule=rule), R.run_f(p, F, a, lambda *k: file(KEY[n], *k), decide)
+        one, two = (R.run_s2, R.run_f2) if n in SECOND else (R.run_s, R.run_f)
+        x, y = one(p, F, a, rule=rule), two(p, F, a, lambda *k: file(KEY[n], *k), decide)
         bad[0] += not same(x, y)
         bad[1] += N.stats(x)[0]
         bad[2] += N.stats(y)[0]
     return j, bad
 
 
-def run(h=40):
+def run(h=40, names=()):
+    E.W, E.L = E.setup()
+    M.setup()
     with mp.get_context("fork").Pool(4) as p:
-        r = dict(p.map(job, [(n, q, z, h) for n in KEY if (DIR / f"{KEY[n]}_challenge.set").exists() for q in N.POOLS for z in (False, True)], chunksize=1))
+        r = dict(p.map(job, [(n, q, z, h) for n in KEY if (not names or n in names) and (DIR / f"{KEY[n]}_challenge.set").exists() for q in N.POOLS for z in (False, True)], chunksize=1))
     return {n: (sum(v[0] for k, v in r.items() if k[0] == n), 4 * h, sum(v[2] for k, v in r.items() if k[0] == n) / sum(v[1] for k, v in r.items() if k[0] == n) - 1) for n in {k[0]: 0 for k in r}}
 
 
 if __name__ == "__main__":
-    M.setup()
     for n in KEY:
         if not (DIR / f"{KEY[n]}_challenge.set").exists():
             print(f"{n:26s} NO $10K SETTINGS FILES")
-    for n, (d, h, g) in run(int(ARGS[0]) if ARGS else 40).items():
+    for n, (d, h, g) in run(int(ARGS[0]) if ARGS else 40, ARGS[1:]).items():
         print(f"{n:26s} different in {d} of {h} histories | profit with the files {g:+.1%}")

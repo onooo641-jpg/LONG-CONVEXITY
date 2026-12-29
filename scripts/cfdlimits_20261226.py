@@ -1,4 +1,4 @@
-"""CFDHIDDEN addendum 3. uv run python -u -m scripts.cfdlimits_20261226 audit | table "range(311, 315)" | one (the two 1% limits at $10K, before and after) | nopause "range(311, 315)" (29 Dec: WSFunded $100K without the +5% pause its files no longer have)"""
+"""CFDHIDDEN addendum 3. uv run python -u -m scripts.cfdlimits_20261226 audit | table "range(311, 315)" | one (the two 1% limits at $10K, before and after) | ftmo41 "range(311, 315)" (29 Dec: FTMO $100K with its real opening time) | nopause "range(311, 315)" (29 Dec: WSFunded $100K without the +5% pause its files no longer have)"""
 import inspect
 import multiprocessing as mp
 import sys
@@ -44,6 +44,8 @@ if __name__ == "__main__":
                 V[n] = (replace(F, daily=.01), a)
             if "Blueberry Flex" in n:
                 V[n] = (replace(F, daily=.01, evals=tuple((e[0], .01, *e[2:]) for e in F.evals)), a)
+    if ARGS[0] == "ftmo41":                                                 # 29 Dec: FTMO opens an account within "1-4 business days", so 4 in the slow case instead of 2
+        V = {"FTMO Swing": (replace(V["FTMO Swing"][0], wait=(4, 1)), V["FTMO Swing"][1])}
     if ARGS[0] == "nopause":
         V = {"WSFunded Ultra": (V["WSFunded Ultra"][0], replace(V["WSFunded Ultra"][1], pause=9.))}
     with mp.get_context("fork").Pool(4) as p:

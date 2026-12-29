@@ -303,6 +303,29 @@ def test_classic_two_phases(tmp_path):
     assert "PASSED" in b.run() and len(f.log) == 1
 
 
+def test_no_minimum_days(tmp_path):
+    """EXTRAS (29 Dec): an account bought with "No Minimum Trading Days" is passed at the target, without the small trades that fill missing days"""
+    f, b = start(tmp_path, balance=10_830.0)
+    b.cfg.update(programme="classic", nodays=True)
+    a = dict(createTime=int((f.clock.t - 86400) * 1000))
+    assert "PHASE 1 PASSED" in b.phase(a, 10_830.0, 10_000, "2026-12-15")[3]                            # no trading day yet needed
+    b.state = {}
+    assert "PHASE 1 PASSED" in b.tonight() and not f.log
+    d = tmp_path / "goal"
+    d.mkdir()
+    f, b = start(d, balance=10_700.0)
+    b.cfg.update(programme="classic", nodays=True)
+    b.tonight()
+    o = f.log[0][1]
+    assert o["volume"] == 4.8 and 105 < (o["tpPrice"] - f.done[0]["openPrice"]) * o["volume"] < 115      # $100, 0.05% and costs; with days missing it would be about $136
+    d = tmp_path / "two"
+    d.mkdir()
+    f, b = start(d, balance=11_430.0)
+    b.cfg.update(programme="classic", nodays=True)
+    b.state = dict(phase=dict(n=2, start=10_900.0, since=int(f.clock.t) - 86400))
+    assert "PASSED" in b.tonight() and not f.log
+
+
 def test_setup_again_keeps_the_phase(tmp_path, monkeypatch, capsys):
     """START a second time on the same account goes on where it was; a new account starts at phase 1; a 19% winner doesn't confuse the size"""
     f, b = start(tmp_path, balance=11_900.0)
@@ -327,6 +350,8 @@ def test_setup_again_keeps_the_phase(tmp_path, monkeypatch, capsys):
     assert go("challenge", "classic", "2") == 0 and state()["phase"] == {"n": 2} and "trades" not in state()
     assert go("challenge", "classic") == 0 and state()["phase"] == {"n": 2}
     assert go("challenge", "classic", "1") == 0 and "phase" not in state()               # the answer to START's question counts
+    assert go("challenge", "classic", "1", "nodays") == 0 and cfg()["nodays"] is True
+    assert go("challenge", "classic", "1", "") == 0 and cfg()["nodays"] is False
     assert go("challenge") == 0 and cfg()["programme"] == "direct"
     f.balance = 100_000.0
     assert go("challenge", "classic") == 1 and "Classic is tested" in capsys.readouterr().out

@@ -1,0 +1,6 @@
+STAGE1|FTMO Swing 10K
+   adopted  3,764 a year | first year  2,184 | first money day 121 | own cash  281 /   736 | first payout  220 | fees   940
+   switch   3,999 a year | first year  2,537 | first money day 121 | own cash  281 /   736 | first payout  220 | fees 1,008 | +6.2% ['year 1'] | goes on
+STAGE1|Finotive 1-Phase 10K
+   adopted  4,219 a year | first year  3,716 | first money day  44 | own cash  330 /  1246 | first payout  358 | fees 2,139
+   switch   4,213 a year | first year  3,706 | first money day  44 | own cash  330 /  1246 | first payout  358 | fees 2,150 | -0.1% not worse | KILLED

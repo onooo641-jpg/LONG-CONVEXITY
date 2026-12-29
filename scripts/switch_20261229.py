@@ -12,6 +12,7 @@ import scripts.extras_20261229 as E
 
 R, N, M, X, G, sub = E.R, E.N, E.M, E.X, E.G, E.sub
 FT, FI = E.FT, E.FI
+SW = {FT: False, FI: False}                                                 # True = the switch passed (set after stage 2)
 PICK = {FT: ("2.4% x1 / 2.40%", 8.), FI: ("2.4% x1 / 1.65%", 16.)}
 
 s = sub(E.s, "def run_x(", "def run_y(")
@@ -83,6 +84,27 @@ if __name__ == "__main__":
                     hand = sum(v for u, v in ev if u <= t)
                     print(f"   one history: switches {np.datetime64(int(t), 'm').astype('datetime64[D]')} with ${w[0][2]:,.0f} ahead (added up by hand ${hand:,.0f}), balance {w[0][3]:+.0f}, level {w[0][4]}; needs ${(1 + PICK[n][1]) * E.L[n][PICK[n][0]][0].fee:,.0f}")
                     break
+    if ARGS[0] == "audit":                                                  # every trade of every account after the changes of EXTRAS and SWITCH: planned loss, open loss, position
+        LINE = "net, mae, mfe = q * PTS[i] - cost, q * MAE[i] + cost, q * MFE[i]"
+        exec(sub(sub(s, "def run_y(", "def run_yy("), LINE, LINE + "\n        LOG.append((funded, q * S[i] / K, mae / K, q * PX[i] / K, cur is not home))"), R.__dict__)
+        V = {n: (*PICK[n], n in PICK and SW.get(n, False)) for n in PICK} | {E.CMC: ("both", 8., False), E.BF: ("Prime", 16., False)}
+
+        def au(j):
+            n, q, sd = j
+            R.LOG = LOG = []
+            F, a, kw, plan, mid = E.W[n]
+            l, c, sw = V[n]
+            for p in N.paths(q, sd, 60):
+                R.run_yy(p, F, a, "66", G=plan, later=E.L[n][l], cushion=c, mid=mid, sw=sw, **kw)
+            return j, np.array(LOG, float)
+
+        r = pool(au, [(n, q, sd) for n in V for q in N.POOLS for sd in range(331, 335)])
+        for n in V:
+            x = np.concatenate([v for k, v in r.items() if k[0] == n])
+            for f, lab in ((0, "challenge"), (1, "funded")):
+                y = x[x[:, 0] == f]
+                print(f"{n:22s} {lab:9s} {len(y):6d} trades ({y[:, 4].mean():.0%} in the second version) | planned loss middle {np.median(y[:, 1]):.2%}, most {y[:, 1].max():.2%} | open loss 99% {np.quantile(y[:, 2], .99):.2%}, worst {y[:, 2].max():.2%} | "
+                      f"position x account: middle {np.median(y[:, 3]):.1f}, 99% {np.quantile(y[:, 3], .99):.1f}, most {y[:, 3].max():.1f}")
     if ARGS[0] == "s1":
         sd = range(2401, 2404)
         r = pool(job, [(n, sw, "16-23", False, x, "66") for n in PICK for sw in (False, True) for x in sd])

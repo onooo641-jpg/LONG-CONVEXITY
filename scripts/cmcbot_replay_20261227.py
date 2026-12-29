@@ -1,7 +1,7 @@
 """CMCBOT test A (docs/PREREG_CMCBOT_20261227.md): the real bot against the stand-in platform, every weekday, compared with the reference program.
 
-    uv run python -m scripts.cmcbot_replay_20261227 [classic] 2024 2025 2026        one process per year; prints days, trades and every difference
-Sizes as adopted on 29 Dec (docs/PREREG_SAMEFIRM_20261229.md): 2.4% after the first payout; classic = the two-phase account.
+    uv run python -m scripts.cmcbot_replay_20261227 [classic] [nodays] 2024 2025 2026        one process per year; prints days, trades and every difference
+Sizes as adopted on 29 Dec (docs/PREREG_SAMEFIRM_20261229.md): 2.4% after the first payout; classic = the two-phase account; nodays = bought with "No Minimum Trading Days" (docs/PREREG_EXTRAS_20261229.md).
 """
 import json
 import math
@@ -23,6 +23,7 @@ from scripts import forward_cfd as F  # noqa: E402
 
 SPREAD, SIZE = 1.6, 10_000
 CLASSIC = "classic" in sys.argv
+LEAST = 0 if "nodays" in sys.argv else 3
 
 
 def expected(s, S, arrs, last, stage, prof, days, bal, point, phase=1, base=SIZE):
@@ -35,8 +36,8 @@ def expected(s, S, arrs, last, stage, prof, days, bal, point, phase=1, base=SIZE
     else:
         risk = (1.0 if CLASSIC else .75) if stage == "funded" else 2.4 if s["clean"] >= .5 else 0
     top = base + (([800, 500][phase - 1]) if CLASSIC else 1_000)
-    tiny = stage == "challenge" and bal >= top - .005 and days < 3
-    if stage == "challenge" and bal >= top - .005 and days >= 3:
+    tiny = stage == "challenge" and bal >= top - .005 and days < LEAST
+    if stage == "challenge" and bal >= top - .005 and days >= LEAST:
         return None
     if not risk and not tiny:
         return None
@@ -45,7 +46,7 @@ def expected(s, S, arrs, last, stage, prof, days, bal, point, phase=1, base=SIZE
     lots = .01 if tiny else math.floor(min(risk / 100 * SIZE / (S * point), 20 * SIZE / (fill * point)) * 100 + 1e-7) / 100
     k = F.K
     if stage == "challenge" and not tiny:
-        goal = top + SIZE * (.0005 if days >= 2 else .003) - bal
+        goal = top + SIZE * (.0005 if days >= LEAST - 1 else .003) - bal
         pts = (goal + .00005 * fill * lots * point) / (lots * point)          # from the fill price
         k = min(8.0, (pts + SPREAD) / S)
     h, l, c, ts = arrs
@@ -76,7 +77,7 @@ def year(y):
         f = FK.Fake(clock, bars, spread=SPREAD, point=point)
         f.created = t
         tmp = tempfile.mkdtemp()
-        (Path(tmp) / "cmc_config.json").write_text(json.dumps(dict(stage=stage, size=SIZE, quiet=True, programme="classic" if CLASSIC else "direct")))
+        (Path(tmp) / "cmc_config.json").write_text(json.dumps(dict(stage=stage, size=SIZE, quiet=True, programme="classic" if CLASSIC else "direct", nodays=not LEAST)))
         return f, tmp
 
     fake = None
@@ -140,10 +141,10 @@ def year(y):
             out["fails"] += 1
             fake, stage = None, "challenge"
         elif CLASSIC and stage == "challenge" and phase == 1:
-            if not pause and prof >= 800 - .005 and days >= 3:
+            if not pause and prof >= 800 - .005 and days >= LEAST:
                 pause = 2
                 out["phase1"] = out.get("phase1", 0) + 1
-        elif stage == "challenge" and fake.balance - base >= (500 if CLASSIC else 1_000) - .005 and days >= 3:
+        elif stage == "challenge" and fake.balance - base >= (500 if CLASSIC else 1_000) - .005 and days >= LEAST:
             out["passes"] += 1
             fake, stage = None, "funded" if not ever else "paid"
         elif stage != "challenge" and prof >= 62.5 and clock.t - since >= 48 * 3600:

@@ -1,0 +1,8 @@
+FTMO, 3% daily limit | 16-23 | slow | Swing always | 2,151/yr | first money day 122 (10/25/75/90%: 53/77/206/315) | first payout 242 | own cash 227 / 882 | year 1 1,334 / 1,722 | red 18.0% | fees/yr 456
+FTMO, 3% daily limit | 24-26 | slow | Swing always | 2,806/yr | first money day 123 (10/25/75/90%: 57/81/189/274) | first payout 245 | own cash 196 / 588 | year 1 1,837 / 2,232 | red 9.5% | fees/yr 315
+FTMO, 3% daily limit | 16-23 | quick | Swing always | 2,232/yr | first money day 116 (10/25/75/90%: 49/71/198/324) | first payout 223 | own cash 294 / 980 | year 1 1,546 / 1,876 | red 17.6% | fees/yr 483
+FTMO, 3% daily limit | 24-26 | quick | Swing always | 2,810/yr | first money day 115 (10/25/75/90%: 50/73/183/291) | first payout 236 | own cash 196 / 588 | year 1 1,817 / 2,230 | red 10.8% | fees/yr 336
+FTMO, 3% daily limit | 16-23 | slow | Standard later | 3,534/yr | first money day 122 (10/25/75/90%: 53/77/206/315) | first payout 242 | own cash 227 / 882 | year 1 1,368 / 2,129 | red 18.0% | fees/yr 948
+FTMO, 3% daily limit | 24-26 | slow | Standard later | 3,914/yr | first money day 123 (10/25/75/90%: 57/81/189/274) | first payout 245 | own cash 196 / 588 | year 1 1,954 / 2,433 | red 9.5% | fees/yr 852
+FTMO, 3% daily limit | 16-23 | quick | Standard later | 3,821/yr | first money day 116 (10/25/75/90%: 49/71/198/324) | first payout 223 | own cash 294 / 980 | year 1 1,584 / 2,368 | red 17.6% | fees/yr 1,078
+FTMO, 3% daily limit | 24-26 | quick | Standard later | 4,197/yr | first money day 115 (10/25/75/90%: 50/73/183/291) | first payout 236 | own cash 196 / 588 | year 1 1,988 / 2,562 | red 10.8% | fees/yr 951

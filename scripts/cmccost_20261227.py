@@ -1,9 +1,9 @@
-"""CMCBOT: CMC $100K after card and payout costs (cfdhidden100 for one firm). COSTLIM=1 uv run python -u -m scripts.cmccost_20261227 [wsfunded]        wsfunded: WSFunded Ultra without its old pause (29 Dec)"""
+"""CMCBOT: CMC $100K after card and payout costs (cfdhidden100 for one firm). COSTLIM=1 uv run python -u -m scripts.cmccost_20261227 [wsfunded | ftmo]        wsfunded: WSFunded Ultra without its old pause (29 Dec); ftmo: FTMO Swing with its real opening time (29 Dec)"""
 import multiprocessing as mp
 import sys
 from dataclasses import replace
 
-WSF = "wsfunded" in sys.argv
+WSF, FTMO = "wsfunded" in sys.argv, "ftmo" in sys.argv
 
 import numpy as np
 
@@ -15,8 +15,8 @@ if __name__ == "__main__":
     assert H.C.COSTLIM
     R.load()
     now = R.setup()
-    n = "WSFunded Ultra" if WSF else "CMC Direct"
-    H.V, H.BASE = {n: (R.FIRMS[n], replace(now[n], pause=9.) if WSF else now[n])}, N._P["FRAC"]
+    n = "WSFunded Ultra" if WSF else "FTMO Swing" if FTMO else "CMC Direct"
+    H.V, H.BASE = {n: (replace(R.FIRMS[n], wait=(4, 1)) if FTMO else R.FIRMS[n], replace(now[n], pause=9.) if WSF else now[n])}, N._P["FRAC"]
     K = ("A today", "B realistic")
     with mp.get_context("fork").Pool(4) as p:
         r = dict(p.imap_unordered(H.cost, [(n, H.V[n], q, s, H.SC[k]) for q in N.POOLS for s in range(311, 315) for k in K]))

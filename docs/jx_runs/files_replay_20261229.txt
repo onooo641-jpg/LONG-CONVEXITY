@@ -8,3 +8,5 @@ FTMO Swing 10K             different in 0 of 100 histories | profit with the fil
 AIFO 2-Step 10K            different in 0 of 100 histories | profit with the files +0.0%
 Audacity 2-Step            different in 0 of 100 histories | profit with the files +0.0%
 FundingPips 10K            different in 0 of 100 histories | profit with the files +0.0%
+FTMO Standard 10K          different in 0 of 100 histories | profit with the files +0.0%
+Finotive 1-Phase 10K at 20x different in 0 of 100 histories | profit with the files +0.0%
