@@ -44,3 +44,6 @@ Confirmation on seeds 2501-2506 against today's dollar account, at 1.277 and at 
 
 ## Amendment 3 (fault in part C at accounts with day conditions on the funded account)
 WSFunded (4 trading days), Blueberry Prime and BrightFunded (3 profitable days): my program let the bot stop at the lock although those days were still missing, so it waited forever (first payout "never"). Those results are void. Now: the bot only stops at the lock when nothing but the date is missing; with days missing it trades on as today. At WSFunded the missing trading days are filled by hand (part A, W1, funded account only). Same seeds, same limits. These accounts run anew; the others have no such condition and stay as they are.
+
+## Amendment 4 (after part C at CMC, before its confirmation)
+Part C passed at CMC with the small lock: 0.825% (= smallest request, 0.625% profit = $50 payout, + 0.2%), only until the first payout ever, on the Direct account. Confirmation on fresh seeds 2511-2516: `worse()` empty in all four 57% cells, first-money day earlier on average in each, profit not lower at 57% / full / bad edge; the bot's own limits (no new trade from the lock minus 0.05%). Then table row, transfer costs, the same $158, the bot's replay. The 3% lock at CMC failed and gets no confirmation.
