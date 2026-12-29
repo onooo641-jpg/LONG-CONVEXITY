@@ -146,7 +146,7 @@ Your plan, $154 at most:
 | 12.5% (1 in 8) | 34% / 26% | $273 / $83 |
 | 1 in 10 | 21% / 18% | -$38 / -$61 |
 
-In 2,780 trades since 2016, every year had 16% to 22% winners. The last 8 months: 38 of 171, 22%.
+In 2,780 trades since 2016, every year had 16% to 22% winners. All of 2026: 54 of 255, 21%, longest losing run 19. The last 8 months: 38 of 171, 22%.
 
 ## Waiting on you
 1. **FundingPips free trial: 3 clean trades.** Trade 1 was Monday 28 December (sold, stopped out, about -$1,400 of trial money; the entry, direction and stop looked right). Trades 2 and 3 are due Tuesday and Wednesday at 10:36pm. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.

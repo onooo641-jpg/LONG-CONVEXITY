@@ -1,8 +1,8 @@
 """Win rate per month, May to December 2026: our price data to 28 October, then FundingPips' own prices (the owner's PAST_PRICES.txt, never committed), then the trial.
-uv run python -W ignore -m scripts.months_20261229 <PAST_PRICES.txt>"""
+uv run python -W ignore -m scripts.months_20261229 <PAST_PRICES.txt> [first day, 2026-05-01]"""
 import sys
 
-FILE = sys.argv[1]
+FILE, FIRST = sys.argv[1], (sys.argv[2:] or ["2026-05-01"])[0]
 import numpy as np, pandas as pd
 import scripts.cfdrelay_20261226 as C
 C.R.load(); P=C.N._P
@@ -10,7 +10,7 @@ f=pd.DataFrame({"m":np.array(P["ent"],float),"R":np.array(P["t"]["full"]["pts"],
 f["d"]=pd.to_datetime(f.m.astype("int64"),unit="m"); f=f.sort_values("d")
 p=pd.read_csv(FILE,skiprows=1); p=p[pd.to_numeric(p.R,errors="coerce").notna()&p.day.astype(str).str.match(r"^\d{4}\.")]
 p["d"]=pd.to_datetime(p.day,format="%Y.%m.%d"); p["R"]=p.R.astype(float); p=p[p.dir.astype(float)!=0]
-a=f[(f.d>="2026-05-01")][["d","R"]].copy(); a["s"]="ours"
+a=f[(f.d>=FIRST)][["d","R"]].copy(); a["s"]="ours"
 b=p[p.d>f.d.max().normalize()][["d","R"]].copy(); b["s"]="fp"
 x=pd.concat([a,b,pd.DataFrame({"d":[pd.Timestamp("2026-12-28")],"R":[-1.],"s":["trial"]})])
 g=x.groupby(x.d.dt.to_period("M")).R
