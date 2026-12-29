@@ -1,0 +1,72 @@
+FundingPips Flex 10K | 16-23 | slow | now | 4,989/yr | first money day 86 (10/25/75/90%: 37/51/144/217) | first payout 446 | own cash 145 / 374 | year 1 3,417 / 3,624 | red 3.9% | fees/yr 798
+FundingPips Flex 10K | 24-26 | slow | now | 5,471/yr | first money day 70 (10/25/75/90%: 36/46/112/168) | first payout 466 | own cash 77 / 226 | year 1 4,114 / 4,228 | red 1.1% | fees/yr 639
+FundingPips Flex 10K | 16-23 | quick | now | 5,547/yr | first money day 79 (10/25/75/90%: 29/44/140/217) | first payout 450 | own cash 145 / 370 | year 1 3,998 / 4,216 | red 2.8% | fees/yr 895
+FundingPips Flex 10K | 24-26 | quick | now | 5,759/yr | first money day 64 (10/25/75/90%: 29/42/109/165) | first payout 417 | own cash 77 / 226 | year 1 4,378 / 4,549 | red 1.0% | fees/yr 722
+Finotive 1-Phase 10K | 16-23 | slow | now | 3,852/yr | first money day 43 (10/25/75/90%: 21/25/73/115) | first payout 359 | own cash 330 / 1336 | year 1 3,523 / 3,712 | red 6.6% | fees/yr 1,760
+Finotive 1-Phase 10K | 24-26 | slow | now | 4,500/yr | first money day 43 (10/25/75/90%: 22/29/66/98) | first payout 333 | own cash 220 / 880 | year 1 3,881 / 4,175 | red 1.9% | fees/yr 1,442
+Finotive 1-Phase 10K | 16-23 | quick | now | 3,940/yr | first money day 37 (10/25/75/90%: 14/21/66/112) | first payout 356 | own cash 330 / 1338 | year 1 3,629 / 3,839 | red 6.4% | fees/yr 1,811
+Finotive 1-Phase 10K | 24-26 | quick | now | 4,548/yr | first money day 36 (10/25/75/90%: 15/22/60/94) | first payout 320 | own cash 220 / 908 | year 1 4,025 / 4,279 | red 1.9% | fees/yr 1,472
+Blueberry Prime 10K | 16-23 | slow | now | 3,685/yr | first money day 91 (10/25/75/90%: 51/67/129/189) | first payout 425 | own cash 336 / 1232 | year 1 2,908 / 3,145 | red 9.4% | fees/yr 910
+Blueberry Prime 10K | 24-26 | slow | now | 3,605/yr | first money day 92 (10/25/75/90%: 53/70/136/205) | first payout 390 | own cash 336 / 1008 | year 1 2,649 / 2,888 | red 5.8% | fees/yr 636
+Blueberry Prime 10K | 16-23 | quick | now | 3,862/yr | first money day 71 (10/25/75/90%: 31/46/108/163) | first payout 409 | own cash 336 / 1120 | year 1 3,130 / 3,475 | red 7.1% | fees/yr 942
+Blueberry Prime 10K | 24-26 | quick | now | 3,687/yr | first money day 72 (10/25/75/90%: 37/51/116/171) | first payout 369 | own cash 336 / 978 | year 1 2,910 / 3,076 | red 6.8% | fees/yr 669
+Blueberry Prime 10K | 16-23 | slow | no growth | 3,641/yr | first money day 91 (10/25/75/90%: 51/67/129/189) | first payout 425 | own cash 336 / 1232 | year 1 2,904 / 3,124 | red 9.4% | fees/yr 921
+Blueberry Prime 10K | 24-26 | slow | no growth | 3,499/yr | first money day 92 (10/25/75/90%: 53/70/136/205) | first payout 390 | own cash 336 / 1008 | year 1 2,689 / 2,842 | red 5.8% | fees/yr 649
+Blueberry Prime 10K | 16-23 | quick | no growth | 3,813/yr | first money day 71 (10/25/75/90%: 31/46/108/163) | first payout 409 | own cash 336 / 1120 | year 1 3,125 / 3,435 | red 7.1% | fees/yr 948
+Blueberry Prime 10K | 24-26 | quick | no growth | 3,561/yr | first money day 72 (10/25/75/90%: 37/51/116/171) | first payout 369 | own cash 336 / 978 | year 1 2,932 / 3,015 | red 6.8% | fees/yr 674
+Blueberry Flex 10K | 16-23 | slow | now | 807/yr | first money day 186 (10/25/75/90%: 72/112/312/491) | first payout 290 | own cash 474 / 1463 | year 1 239 / 573 | red 43.6% | fees/yr 653
+Blueberry Flex 10K | 24-26 | slow | now | 1,423/yr | first money day 168 (10/25/75/90%: 71/106/280/429) | first payout 247 | own cash 333 / 1085 | year 1 705 / 966 | red 31.9% | fees/yr 528
+Blueberry Flex 10K | 16-23 | quick | now | 821/yr | first money day 169 (10/25/75/90%: 51/91/308/476) | first payout 273 | own cash 490 / 1574 | year 1 287 / 647 | red 41.1% | fees/yr 663
+Blueberry Flex 10K | 24-26 | quick | now | 1,444/yr | first money day 150 (10/25/75/90%: 52/88/262/416) | first payout 229 | own cash 351 / 1085 | year 1 751 / 1,053 | red 30.5% | fees/yr 529
+Blueberry Flex 10K | 16-23 | slow | no growth | 783/yr | first money day 186 (10/25/75/90%: 72/112/312/491) | first payout 290 | own cash 471 / 1454 | year 1 227 / 562 | red 43.6% | fees/yr 677
+Blueberry Flex 10K | 24-26 | slow | no growth | 1,350/yr | first money day 168 (10/25/75/90%: 71/106/280/429) | first payout 247 | own cash 333 / 1085 | year 1 734 / 943 | red 31.9% | fees/yr 559
+Blueberry Flex 10K | 16-23 | quick | no growth | 794/yr | first money day 169 (10/25/75/90%: 51/91/308/476) | first payout 273 | own cash 490 / 1574 | year 1 289 / 626 | red 41.2% | fees/yr 681
+Blueberry Flex 10K | 24-26 | quick | no growth | 1,366/yr | first money day 150 (10/25/75/90%: 52/88/262/416) | first payout 229 | own cash 351 / 1085 | year 1 773 / 1,024 | red 30.4% | fees/yr 561
+WSFunded Ultra 10K | 16-23 | slow | now | 2,742/yr | first money day 91 (10/25/75/90%: 44/59/155/240) | first payout 409 | own cash 237 / 936 | year 1 2,116 / 2,543 | red 10.5% | fees/yr 586
+WSFunded Ultra 10K | 24-26 | slow | now | 2,833/yr | first money day 94 (10/25/75/90%: 45/63/156/224) | first payout 382 | own cash 237 / 632 | year 1 2,215 / 2,403 | red 9.0% | fees/yr 426
+WSFunded Ultra 10K | 16-23 | quick | now | 2,912/yr | first money day 85 (10/25/75/90%: 35/50/147/226) | first payout 435 | own cash 237 / 977 | year 1 2,510 / 2,742 | red 10.4% | fees/yr 638
+WSFunded Ultra 10K | 24-26 | quick | now | 2,851/yr | first money day 87 (10/25/75/90%: 42/56/142/218) | first payout 383 | own cash 237 / 711 | year 1 2,276 / 2,477 | red 8.4% | fees/yr 467
+WSFunded Ultra 10K | 16-23 | slow | no growth | 2,602/yr | first money day 91 (10/25/75/90%: 44/59/155/240) | first payout 409 | own cash 237 / 936 | year 1 2,111 / 2,420 | red 10.5% | fees/yr 592
+WSFunded Ultra 10K | 24-26 | slow | no growth | 2,610/yr | first money day 94 (10/25/75/90%: 45/63/156/224) | first payout 382 | own cash 237 / 632 | year 1 2,148 / 2,271 | red 9.0% | fees/yr 431
+WSFunded Ultra 10K | 16-23 | quick | no growth | 2,825/yr | first money day 85 (10/25/75/90%: 35/50/147/226) | first payout 435 | own cash 237 / 977 | year 1 2,532 / 2,693 | red 10.4% | fees/yr 638
+WSFunded Ultra 10K | 24-26 | quick | no growth | 2,648/yr | first money day 87 (10/25/75/90%: 42/56/142/218) | first payout 383 | own cash 237 / 711 | year 1 2,212 / 2,355 | red 8.4% | fees/yr 468
+BrightFunded 10K | 16-23 | slow | now | 1,981/yr | first money day 94 (10/25/75/90%: 44/59/162/245) | first payout 343 | own cash 384 / 1748 | year 1 1,421 / 1,777 | red 23.2% | fees/yr 1,005
+BrightFunded 10K | 24-26 | slow | now | 2,025/yr | first money day 93 (10/25/75/90%: 45/58/154/234) | first payout 350 | own cash 384 / 1384 | year 1 1,505 / 1,680 | red 19.2% | fees/yr 798
+BrightFunded 10K | 16-23 | quick | now | 2,210/yr | first money day 86 (10/25/75/90%: 35/51/142/233) | first payout 355 | own cash 480 / 1728 | year 1 1,831 / 2,039 | red 20.1% | fees/yr 1,083
+BrightFunded 10K | 24-26 | quick | now | 2,243/yr | first money day 85 (10/25/75/90%: 39/52/142/217) | first payout 355 | own cash 384 / 1252 | year 1 1,648 / 1,881 | red 17.2% | fees/yr 831
+BrightFunded 10K | 16-23 | slow | no growth | 1,935/yr | first money day 94 (10/25/75/90%: 44/59/162/245) | first payout 343 | own cash 384 / 1748 | year 1 1,421 / 1,751 | red 23.2% | fees/yr 1,011
+BrightFunded 10K | 24-26 | slow | no growth | 1,946/yr | first money day 93 (10/25/75/90%: 45/58/154/234) | first payout 350 | own cash 384 / 1394 | year 1 1,501 / 1,644 | red 19.2% | fees/yr 807
+BrightFunded 10K | 16-23 | quick | no growth | 2,185/yr | first money day 86 (10/25/75/90%: 35/51/142/233) | first payout 355 | own cash 480 / 1728 | year 1 1,831 / 2,029 | red 20.1% | fees/yr 1,085
+BrightFunded 10K | 24-26 | quick | no growth | 2,170/yr | first money day 85 (10/25/75/90%: 39/52/142/217) | first payout 355 | own cash 384 / 1252 | year 1 1,648 / 1,838 | red 17.2% | fees/yr 836
+FXIFY Pay Later 200K 10K | 16-23 | slow | now | 1,615/yr | first money day 130 (10/25/75/90%: 78/95/211/312) | first payout 516 | own cash 94 / 380 | year 1 1,075 / 1,272 | red 18.5% | fees/yr 318
+FXIFY Pay Later 200K 10K | 24-26 | slow | now | 1,827/yr | first money day 121 (10/25/75/90%: 79/95/165/246) | first payout 421 | own cash 89 / 262 | year 1 1,304 / 1,427 | red 10.9% | fees/yr 281
+FXIFY Pay Later 200K 10K | 16-23 | quick | now | 1,741/yr | first money day 122 (10/25/75/90%: 71/91/199/301) | first payout 512 | own cash 94 / 371 | year 1 1,196 / 1,390 | red 16.0% | fees/yr 328
+FXIFY Pay Later 200K 10K | 24-26 | quick | now | 1,897/yr | first money day 114 (10/25/75/90%: 73/87/157/242) | first payout 411 | own cash 89 / 267 | year 1 1,386 / 1,495 | red 12.1% | fees/yr 298
+FTMO Swing 10K | 16-23 | slow | now | 2,305/yr | first money day 113 (10/25/75/90%: 49/70/193/290) | first payout 229 | own cash 196 / 882 | year 1 1,550 / 1,913 | red 13.8% | fees/yr 461
+FTMO Swing 10K | 24-26 | slow | now | 2,873/yr | first money day 116 (10/25/75/90%: 52/77/179/266) | first payout 244 | own cash 196 / 588 | year 1 1,952 / 2,294 | red 9.6% | fees/yr 322
+FTMO Swing 10K | 16-23 | quick | now | 2,391/yr | first money day 105 (10/25/75/90%: 44/64/184/284) | first payout 222 | own cash 196 / 882 | year 1 1,657 / 2,047 | red 14.9% | fees/yr 484
+FTMO Swing 10K | 24-26 | quick | now | 2,898/yr | first money day 113 (10/25/75/90%: 46/70/176/275) | first payout 235 | own cash 196 / 588 | year 1 1,913 / 2,309 | red 9.9% | fees/yr 342
+FTMO Swing 10K | 16-23 | slow | no growth | 2,137/yr | first money day 113 (10/25/75/90%: 49/70/193/290) | first payout 229 | own cash 196 / 882 | year 1 1,531 / 1,840 | red 13.8% | fees/yr 464
+FTMO Swing 10K | 24-26 | slow | no growth | 2,485/yr | first money day 116 (10/25/75/90%: 52/77/179/266) | first payout 244 | own cash 196 / 588 | year 1 1,835 / 2,086 | red 9.6% | fees/yr 327
+FTMO Swing 10K | 16-23 | quick | no growth | 2,216/yr | first money day 105 (10/25/75/90%: 44/64/184/284) | first payout 222 | own cash 196 / 882 | year 1 1,656 / 1,942 | red 14.9% | fees/yr 485
+FTMO Swing 10K | 24-26 | quick | no growth | 2,559/yr | first money day 113 (10/25/75/90%: 46/70/176/275) | first payout 235 | own cash 196 / 588 | year 1 1,888 / 2,139 | red 9.9% | fees/yr 343
+AIFO 2-Step 10K | 16-23 | slow | now | 4,781/yr | first money day 66 (10/25/75/90%: 35/44/109/168) | first payout 355 | own cash 206 / 790 | year 1 3,559 / 4,186 | red 6.0% | fees/yr 1,075
+AIFO 2-Step 10K | 24-26 | slow | now | 5,808/yr | first money day 64 (10/25/75/90%: 37/45/95/140) | first payout 343 | own cash 158 / 474 | year 1 4,322 / 4,891 | red 2.2% | fees/yr 878
+AIFO 2-Step 10K | 16-23 | quick | now | 5,036/yr | first money day 60 (10/25/75/90%: 28/37/106/165) | first payout 365 | own cash 237 / 789 | year 1 3,955 / 4,548 | red 7.1% | fees/yr 1,185
+AIFO 2-Step 10K | 24-26 | quick | now | 6,104/yr | first money day 58 (10/25/75/90%: 30/38/88/130) | first payout 340 | own cash 158 / 502 | year 1 4,894 / 5,451 | red 1.8% | fees/yr 993
+AIFO 2-Step 10K | 16-23 | slow | no growth | 4,719/yr | first money day 66 (10/25/75/90%: 35/44/109/168) | first payout 355 | own cash 206 / 790 | year 1 3,553 / 4,051 | red 6.0% | fees/yr 1,077
+AIFO 2-Step 10K | 24-26 | slow | no growth | 5,606/yr | first money day 64 (10/25/75/90%: 37/45/95/140) | first payout 343 | own cash 158 / 474 | year 1 4,277 / 4,669 | red 2.2% | fees/yr 882
+AIFO 2-Step 10K | 16-23 | quick | no growth | 5,013/yr | first money day 60 (10/25/75/90%: 28/37/106/165) | first payout 365 | own cash 237 / 789 | year 1 3,921 / 4,501 | red 7.1% | fees/yr 1,186
+AIFO 2-Step 10K | 24-26 | quick | no growth | 5,998/yr | first money day 58 (10/25/75/90%: 30/38/88/130) | first payout 340 | own cash 158 / 502 | year 1 4,793 / 5,254 | red 1.8% | fees/yr 995
+CMC Direct 10K | 16-23 | slow | now | 5,637/yr | first money day 37 (10/25/75/90%: 15/22/66/108) | first payout 260 | own cash 447 / 1464 | year 1 4,852 / 5,256 | red 5.6% | fees/yr 1,943
+CMC Direct 10K | 24-26 | slow | now | 6,009/yr | first money day 42 (10/25/75/90%: 15/23/67/105) | first payout 196 | own cash 383 / 1192 | year 1 5,159 / 5,348 | red 2.5% | fees/yr 1,774
+CMC Direct 10K | 16-23 | quick | now | 5,697/yr | first money day 35 (10/25/75/90%: 11/18/64/106) | first payout 260 | own cash 447 / 1434 | year 1 5,084 / 5,458 | red 4.2% | fees/yr 2,034
+CMC Direct 10K | 24-26 | quick | now | 6,573/yr | first money day 38 (10/25/75/90%: 11/21/65/101) | first payout 196 | own cash 340 / 1192 | year 1 5,698 / 5,909 | red 1.8% | fees/yr 1,793
+Audacity 2-Step 10K | 16-23 | slow | now | 5,167/yr | first money day 78 (10/25/75/90%: 38/50/133/205) | first payout 549 | own cash 237 / 1106 | year 1 4,128 / 4,792 | red 8.6% | fees/yr 982
+Audacity 2-Step 10K | 24-26 | slow | now | 6,088/yr | first money day 74 (10/25/75/90%: 38/46/115/169) | first payout 644 | own cash 237 / 869 | year 1 4,865 / 5,473 | red 2.6% | fees/yr 879
+Audacity 2-Step 10K | 16-23 | quick | now | 5,598/yr | first money day 67 (10/25/75/90%: 30/39/109/175) | first payout 552 | own cash 253 / 1049 | year 1 4,731 / 5,396 | red 6.2% | fees/yr 1,088
+Audacity 2-Step 10K | 24-26 | quick | now | 6,494/yr | first money day 65 (10/25/75/90%: 31/42/105/155) | first payout 570 | own cash 237 / 858 | year 1 5,662 / 5,928 | red 3.0% | fees/yr 977
+Audacity 2-Step 10K | 16-23 | slow | no growth | 5,033/yr | first money day 78 (10/25/75/90%: 38/50/133/205) | first payout 549 | own cash 237 / 1106 | year 1 4,070 / 4,693 | red 8.6% | fees/yr 985
+Audacity 2-Step 10K | 24-26 | slow | no growth | 5,804/yr | first money day 74 (10/25/75/90%: 38/46/115/169) | first payout 644 | own cash 237 / 869 | year 1 4,878 / 5,271 | red 2.6% | fees/yr 883
+Audacity 2-Step 10K | 16-23 | quick | no growth | 5,467/yr | first money day 67 (10/25/75/90%: 30/39/109/175) | first payout 552 | own cash 253 / 1049 | year 1 4,698 / 5,272 | red 6.2% | fees/yr 1,088
+Audacity 2-Step 10K | 24-26 | quick | no growth | 6,313/yr | first money day 65 (10/25/75/90%: 31/42/105/155) | first payout 570 | own cash 237 / 858 | year 1 5,662 / 5,844 | red 3.0% | fees/yr 978
