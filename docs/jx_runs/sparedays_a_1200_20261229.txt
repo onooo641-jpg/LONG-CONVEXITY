@@ -1,0 +1,180 @@
+## FTMO Swing 10K, W1
+  66 16-23 slow      now  3,809 a year | first year  1,453 | first money day 119, 1 in 10 294 (average 149.0) | own cash  196 /   784 (average  308) | first payout  246
+                     new  3,851 a year | first year  1,459 | first money day 119, 1 in 10 289 (average 147.9) | own cash  196 /   784 (average  305) | first payout  236 | +1.1%, -1.1 days not worse
+  66 24-26 slow      now  4,136 a year | first year  2,191 | first money day 115, 1 in 10 282 (average 149.1) | own cash  196 /   588 (average  230) | first payout  257
+                     new  4,268 a year | first year  2,248 | first money day 115, 1 in 10 283 (average 149.8) | own cash  196 /   588 (average  231) | first payout  256 | +3.2%, +0.7 days not worse
+  66 16-23 quick     now  4,122 a year | first year  1,598 | first money day 109, 1 in 10 291 (average 143.7) | own cash  196 /   845 (average  325) | first payout  238
+                     new  4,287 a year | first year  1,643 | first money day 108, 1 in 10 287 (average 141.6) | own cash  196 /   882 (average  324) | first payout  235 | +4.0%, -2.1 days ['bad-case cash']
+  66 24-26 quick     now  4,545 a year | first year  2,340 | first money day 109, 1 in 10 275 (average 140.6) | own cash  196 /   588 (average  232) | first payout  243
+                     new  4,790 a year | first year  2,392 | first money day 109, 1 in 10 275 (average 140.5) | own cash  196 /   588 (average  232) | first payout  245 | +5.4%, -0.2 days not worse
+  full 16-23 slow    now  4,380 a year | first year  1,867 | first money day 109, 1 in 10 256 (average 138.9) | own cash  196 /   686 (average  282) | first payout  254
+                     new  4,418 a year | first year  1,904 | first money day 108, 1 in 10 261 (average 137.7) | own cash  196 /   686 (average  283) | first payout  236 | +0.9%, -1.2 days not worse
+  full 24-26 slow    now  5,245 a year | first year  3,050 | first money day 105, 1 in 10 252 (average 129.0) | own cash  196 /   490 (average  203) | first payout  283
+                     new  5,352 a year | first year  3,124 | first money day 105, 1 in 10 249 (average 128.6) | own cash  196 /   490 (average  204) | first payout  282 | +2.0%, -0.4 days not worse
+  bad 16-23 slow     now  3,716 a year | first year  1,413 | first money day 120, 1 in 10 289 (average 150.0) | own cash  235 /   784 (average  316) | first payout  248
+                     new  3,745 a year | first year  1,441 | first money day 120, 1 in 10 289 (average 148.8) | own cash  196 /   784 (average  316) | first payout  244 | +0.8%, -1.2 days not worse
+  bad 24-26 slow     now  3,920 a year | first year  2,135 | first money day 115, 1 in 10 282 (average 149.1) | own cash  196 /   588 (average  234) | first payout  258
+                     new  4,035 a year | first year  2,191 | first money day 115, 1 in 10 282 (average 149.7) | own cash  196 /   588 (average  234) | first payout  256 | +2.9%, +0.6 days not worse
+RESULT|FTMO Swing 10K|W1|FAIL|-0.7 days|+3.4%|66 24-26 slow: +0.7 days; 66 16-23 quick: ['bad-case cash']; only -0.7 days on average
+## FTMO Swing 10K, W2
+  66 16-23 slow      now  3,809 a year | first year  1,453 | first money day 119, 1 in 10 294 (average 149.0) | own cash  196 /   784 (average  308) | first payout  246
+                     new  3,910 a year | first year  1,459 | first money day 119, 1 in 10 291 (average 148.5) | own cash  196 /   784 (average  311) | first payout  229 | +2.7%, -0.5 days ['red']
+  66 24-26 slow      now  4,136 a year | first year  2,191 | first money day 115, 1 in 10 282 (average 149.1) | own cash  196 /   588 (average  230) | first payout  257
+                     new  4,245 a year | first year  2,213 | first money day 115, 1 in 10 288 (average 150.1) | own cash  196 /   588 (average  232) | first payout  254 | +2.6%, +1.0 days ['mean cash']
+  66 16-23 quick     now  4,122 a year | first year  1,598 | first money day 109, 1 in 10 291 (average 143.7) | own cash  196 /   845 (average  325) | first payout  238
+                     new  4,249 a year | first year  1,625 | first money day 109, 1 in 10 288 (average 142.8) | own cash  196 /   882 (average  325) | first payout  240 | +3.1%, -1.0 days ['bad-case cash']
+  66 24-26 quick     now  4,545 a year | first year  2,340 | first money day 109, 1 in 10 275 (average 140.6) | own cash  196 /   588 (average  232) | first payout  243
+                     new  4,809 a year | first year  2,351 | first money day 109, 1 in 10 276 (average 141.3) | own cash  196 /   588 (average  233) | first payout  243 | +5.8%, +0.7 days ['red']
+  full 16-23 slow    now  4,380 a year | first year  1,867 | first money day 109, 1 in 10 256 (average 138.9) | own cash  196 /   686 (average  282) | first payout  254
+                     new  4,452 a year | first year  1,886 | first money day 108, 1 in 10 266 (average 138.4) | own cash  196 /   686 (average  285) | first payout  231 | +1.7%, -0.5 days not worse
+  full 24-26 slow    now  5,245 a year | first year  3,050 | first money day 105, 1 in 10 252 (average 129.0) | own cash  196 /   490 (average  203) | first payout  283
+                     new  5,393 a year | first year  3,109 | first money day 105, 1 in 10 253 (average 129.2) | own cash  196 /   490 (average  205) | first payout  280 | +2.8%, +0.3 days not worse
+  bad 16-23 slow     now  3,716 a year | first year  1,413 | first money day 120, 1 in 10 289 (average 150.0) | own cash  235 /   784 (average  316) | first payout  248
+                     new  3,747 a year | first year  1,418 | first money day 119, 1 in 10 291 (average 148.9) | own cash  196 /   784 (average  319) | first payout  236 | +0.8%, -1.1 days not worse
+  bad 24-26 slow     now  3,920 a year | first year  2,135 | first money day 115, 1 in 10 282 (average 149.1) | own cash  196 /   588 (average  234) | first payout  258
+                     new  4,032 a year | first year  2,180 | first money day 115, 1 in 10 282 (average 149.9) | own cash  196 /   588 (average  236) | first payout  254 | +2.9%, +0.8 days not worse
+RESULT|FTMO Swing 10K|W2|FAIL|+0.1 days|+3.5%|66 16-23 slow: ['red']; 66 24-26 slow: ['mean cash']; 66 24-26 slow: +1.0 days; 66 16-23 quick: ['bad-case cash']; 66 24-26 quick: ['red']; 66 24-26 quick: +0.7 days; only +0.1 days on average
+## WSFunded Ultra 10K, W1
+  66 16-23 slow      now  2,692 a year | first year  2,041 | first money day  92, 1 in 10 238 (average 123.0) | own cash  237 /   948 (average  335) | first payout  438
+                     new  2,749 a year | first year  2,050 | first money day  91, 1 in 10 241 (average 120.7) | own cash  237 /   869 (average  328) | first payout  428 | +2.1%, -2.3 days not worse
+  66 24-26 slow      now  2,966 a year | first year  2,307 | first money day  88, 1 in 10 225 (average 115.4) | own cash  158 /   659 (average  257) | first payout  403
+                     new  3,029 a year | first year  2,328 | first money day  91, 1 in 10 227 (average 117.3) | own cash  237 /   711 (average  264) | first payout  417 | +2.1%, +1.9 days ['days', 'own cash', 'bad-case cash', 'mean cash']
+  66 16-23 quick     now  2,893 a year | first year  2,263 | first money day  84, 1 in 10 231 (average 112.9) | own cash  237 /   948 (average  340) | first payout  417
+                     new  2,984 a year | first year  2,326 | first money day  81, 1 in 10 227 (average 110.0) | own cash  237 /   948 (average  336) | first payout  432 | +3.1%, -2.9 days not worse
+  66 24-26 quick     now  2,963 a year | first year  2,325 | first money day  87, 1 in 10 211 (average 109.3) | own cash  237 /   711 (average  267) | first payout  395
+                     new  3,054 a year | first year  2,446 | first money day  86, 1 in 10 207 (average 109.1) | own cash  237 /   711 (average  269) | first payout  390 | +3.1%, -0.2 days not worse
+  full 16-23 slow    now  3,078 a year | first year  2,360 | first money day  87, 1 in 10 233 (average 116.9) | own cash  237 /   869 (average  308) | first payout  452
+                     new  3,106 a year | first year  2,403 | first money day  87, 1 in 10 227 (average 113.9) | own cash  237 /   790 (average  302) | first payout  437 | +0.9%, -3.1 days not worse
+  full 24-26 slow    now  3,716 a year | first year  3,001 | first money day  80, 1 in 10 184 (average  99.9) | own cash  158 /   553 (average  219) | first payout  436
+                     new  3,782 a year | first year  3,068 | first money day  80, 1 in 10 192 (average 101.7) | own cash  158 /   553 (average  224) | first payout  436 | +1.8%, +1.8 days not worse
+  bad 16-23 slow     now  2,629 a year | first year  1,971 | first money day  93, 1 in 10 245 (average 123.6) | own cash  237 /   981 (average  347) | first payout  436
+                     new  2,687 a year | first year  2,046 | first money day  91, 1 in 10 242 (average 121.8) | own cash  237 /   948 (average  340) | first payout  437 | +2.2%, -1.8 days not worse
+  bad 24-26 slow     now  2,912 a year | first year  2,217 | first money day  91, 1 in 10 233 (average 117.9) | own cash  237 /   711 (average  266) | first payout  398
+                     new  2,955 a year | first year  2,261 | first money day  93, 1 in 10 235 (average 120.1) | own cash  237 /   711 (average  274) | first payout  402 | +1.5%, +2.2 days not worse
+RESULT|WSFunded Ultra 10K|W1|FAIL|-0.9 days|+2.6%|66 24-26 slow: ['days', 'own cash', 'bad-case cash', 'mean cash']; 66 24-26 slow: +1.9 days; only -0.9 days on average
+## WSFunded Ultra 10K, W2
+  66 16-23 slow      now  2,692 a year | first year  2,041 | first money day  92, 1 in 10 238 (average 123.0) | own cash  237 /   948 (average  335) | first payout  438
+                     new  2,779 a year | first year  2,104 | first money day  91, 1 in 10 241 (average 121.0) | own cash  237 /   869 (average  326) | first payout  437 | +3.2%, -2.1 days not worse
+  66 24-26 slow      now  2,966 a year | first year  2,307 | first money day  88, 1 in 10 225 (average 115.4) | own cash  158 /   659 (average  257) | first payout  403
+                     new  3,035 a year | first year  2,343 | first money day  88, 1 in 10 221 (average 115.2) | own cash  232 /   711 (average  262) | first payout  414 | +2.3%, -0.2 days ['own cash', 'bad-case cash', 'mean cash']
+  66 16-23 quick     now  2,893 a year | first year  2,263 | first money day  84, 1 in 10 231 (average 112.9) | own cash  237 /   948 (average  340) | first payout  417
+                     new  2,998 a year | first year  2,349 | first money day  81, 1 in 10 221 (average 109.2) | own cash  237 /   948 (average  332) | first payout  430 | +3.7%, -3.6 days not worse
+  66 24-26 quick     now  2,963 a year | first year  2,325 | first money day  87, 1 in 10 211 (average 109.3) | own cash  237 /   711 (average  267) | first payout  395
+                     new  3,073 a year | first year  2,442 | first money day  86, 1 in 10 207 (average 108.7) | own cash  237 /   711 (average  268) | first payout  387 | +3.7%, -0.5 days not worse
+  full 16-23 slow    now  3,078 a year | first year  2,360 | first money day  87, 1 in 10 233 (average 116.9) | own cash  237 /   869 (average  308) | first payout  452
+                     new  3,119 a year | first year  2,425 | first money day  87, 1 in 10 228 (average 114.2) | own cash  237 /   814 (average  301) | first payout  435 | +1.4%, -2.7 days not worse
+  full 24-26 slow    now  3,716 a year | first year  3,001 | first money day  80, 1 in 10 184 (average  99.9) | own cash  158 /   553 (average  219) | first payout  436
+                     new  3,782 a year | first year  3,065 | first money day  80, 1 in 10 186 (average 101.1) | own cash  158 /   553 (average  225) | first payout  437 | +1.8%, +1.3 days not worse
+  bad 16-23 slow     now  2,629 a year | first year  1,971 | first money day  93, 1 in 10 245 (average 123.6) | own cash  237 /   981 (average  347) | first payout  436
+                     new  2,712 a year | first year  2,050 | first money day  91, 1 in 10 247 (average 121.9) | own cash  237 /   948 (average  338) | first payout  435 | +3.2%, -1.7 days not worse
+  bad 24-26 slow     now  2,912 a year | first year  2,217 | first money day  91, 1 in 10 233 (average 117.9) | own cash  237 /   711 (average  266) | first payout  398
+                     new  2,966 a year | first year  2,269 | first money day  93, 1 in 10 232 (average 118.1) | own cash  237 /   711 (average  273) | first payout  403 | +1.8%, +0.2 days not worse
+RESULT|WSFunded Ultra 10K|W2|FAIL|-1.6 days|+3.2%|66 24-26 slow: ['own cash', 'bad-case cash', 'mean cash']
+## AIFO 2-Step 10K, W1
+  66 16-23 slow      now  4,805 a year | first year  3,353 | first money day  70, 1 in 10 172 (average  90.8) | own cash  237 /   768 (average  282) | first payout  368
+                     new  4,853 a year | first year  3,316 | first money day  67, 1 in 10 172 (average  89.3) | own cash  237 /   790 (average  281) | first payout  361 | +1.0%, -1.5 days not worse
+  66 24-26 slow      now  5,869 a year | first year  4,586 | first money day  64, 1 in 10 141 (average  78.8) | own cash  158 /   474 (average  197) | first payout  355
+                     new  5,873 a year | first year  4,507 | first money day  64, 1 in 10 141 (average  79.1) | own cash  158 /   485 (average  201) | first payout  348 | +0.1%, +0.3 days ['mean cash']
+  66 16-23 quick     now  4,961 a year | first year  3,520 | first money day  65, 1 in 10 176 (average  86.1) | own cash  237 /   790 (average  292) | first payout  355
+                     new  5,097 a year | first year  3,764 | first money day  63, 1 in 10 165 (average  84.2) | own cash  237 /   856 (average  290) | first payout  361 | +2.8%, -1.9 days ['bad-case cash']
+  66 24-26 quick     now  6,133 a year | first year  4,919 | first money day  58, 1 in 10 136 (average  73.0) | own cash  158 /   553 (average  204) | first payout  340
+                     new  6,052 a year | first year  4,887 | first money day  57, 1 in 10 135 (average  72.3) | own cash  158 /   553 (average  204) | first payout  331 | -1.3%, -0.7 days not worse
+  full 16-23 slow    now  5,258 a year | first year  3,696 | first money day  67, 1 in 10 170 (average  88.1) | own cash  169 /   711 (average  272) | first payout  376
+                     new  5,308 a year | first year  3,746 | first money day  66, 1 in 10 168 (average  87.4) | own cash  162 /   711 (average  270) | first payout  381 | +0.9%, -0.6 days not worse
+  full 24-26 slow    now  6,869 a year | first year  5,487 | first money day  63, 1 in 10 136 (average  76.2) | own cash  158 /   474 (average  188) | first payout  384
+                     new  6,864 a year | first year  5,487 | first money day  63, 1 in 10 135 (average  75.9) | own cash  158 /   474 (average  190) | first payout  378 | -0.1%, -0.2 days not worse
+  bad 16-23 slow     now  4,674 a year | first year  3,243 | first money day  70, 1 in 10 175 (average  91.9) | own cash  237 /   790 (average  295) | first payout  369
+                     new  4,757 a year | first year  3,231 | first money day  67, 1 in 10 172 (average  89.7) | own cash  237 /   790 (average  290) | first payout  365 | +1.8%, -2.2 days not worse
+  bad 24-26 slow     now  5,783 a year | first year  4,517 | first money day  64, 1 in 10 142 (average  79.5) | own cash  158 /   553 (average  202) | first payout  359
+                     new  5,804 a year | first year  4,418 | first money day  64, 1 in 10 141 (average  79.4) | own cash  158 /   540 (average  203) | first payout  349 | +0.4%, -0.1 days not worse
+RESULT|AIFO 2-Step 10K|W1|FAIL|-0.9 days|+0.6%|66 24-26 slow: ['mean cash']; 66 24-26 slow: +0.3 days; 66 16-23 quick: ['bad-case cash']; 66 24-26 quick: profit -1.3%; full 24-26 slow: profit -0.1%; only -0.9 days on average
+## AIFO 2-Step 10K, W2
+  66 16-23 slow      now  4,805 a year | first year  3,353 | first money day  70, 1 in 10 172 (average  90.8) | own cash  237 /   768 (average  282) | first payout  368
+                     new  4,813 a year | first year  3,256 | first money day  67, 1 in 10 172 (average  88.7) | own cash  237 /   731 (average  281) | first payout  358 | +0.2%, -2.1 days ['year 1']
+  66 24-26 slow      now  5,869 a year | first year  4,586 | first money day  64, 1 in 10 141 (average  78.8) | own cash  158 /   474 (average  197) | first payout  355
+                     new  5,915 a year | first year  4,501 | first money day  63, 1 in 10 140 (average  77.8) | own cash  158 /   474 (average  198) | first payout  347 | +0.8%, -0.9 days not worse
+  66 16-23 quick     now  4,961 a year | first year  3,520 | first money day  65, 1 in 10 176 (average  86.1) | own cash  237 /   790 (average  292) | first payout  355
+                     new  5,079 a year | first year  3,686 | first money day  64, 1 in 10 164 (average  83.9) | own cash  237 /   840 (average  292) | first payout  360 | +2.4%, -2.1 days ['bad-case cash']
+  66 24-26 quick     now  6,133 a year | first year  4,919 | first money day  58, 1 in 10 136 (average  73.0) | own cash  158 /   553 (average  204) | first payout  340
+                     new  6,225 a year | first year  5,089 | first money day  57, 1 in 10 135 (average  71.5) | own cash  158 /   501 (average  200) | first payout  331 | +1.5%, -1.4 days not worse
+  full 16-23 slow    now  5,258 a year | first year  3,696 | first money day  67, 1 in 10 170 (average  88.1) | own cash  169 /   711 (average  272) | first payout  376
+                     new  5,277 a year | first year  3,688 | first money day  66, 1 in 10 168 (average  86.5) | own cash  196 /   711 (average  270) | first payout  383 | +0.3%, -1.6 days not worse
+  full 24-26 slow    now  6,869 a year | first year  5,487 | first money day  63, 1 in 10 136 (average  76.2) | own cash  158 /   474 (average  188) | first payout  384
+                     new  6,931 a year | first year  5,573 | first money day  59, 1 in 10 134 (average  75.0) | own cash  158 /   474 (average  189) | first payout  377 | +0.9%, -1.1 days not worse
+  bad 16-23 slow     now  4,674 a year | first year  3,243 | first money day  70, 1 in 10 175 (average  91.9) | own cash  237 /   790 (average  295) | first payout  369
+                     new  4,709 a year | first year  3,175 | first money day  67, 1 in 10 175 (average  89.2) | own cash  237 /   790 (average  293) | first payout  360 | +0.8%, -2.7 days not worse
+  bad 24-26 slow     now  5,783 a year | first year  4,517 | first money day  64, 1 in 10 142 (average  79.5) | own cash  158 /   553 (average  202) | first payout  359
+                     new  5,842 a year | first year  4,501 | first money day  63, 1 in 10 141 (average  77.8) | own cash  158 /   497 (average  199) | first payout  347 | +1.0%, -1.7 days not worse
+RESULT|AIFO 2-Step 10K|W2|FAIL|-1.6 days|+1.2%|66 16-23 slow: ['year 1']; 66 16-23 quick: ['bad-case cash']
+## CMC Direct 10K, W1
+  66 16-23 slow      now  6,102 a year | first year  4,758 | first money day  37, 1 in 10 108 (average  52.1) | own cash  447 /  1490 (average  571) | first payout  252
+                     new  6,143 a year | first year  5,028 | first money day  37, 1 in 10 109 (average  52.0) | own cash  447 /  1490 (average  564) | first payout  248 | +0.7%, -0.1 days not worse
+  66 24-26 slow      now  6,798 a year | first year  5,502 | first money day  39, 1 in 10 107 (average  53.9) | own cash  447 /  1165 (average  477) | first payout  185
+                     new  6,862 a year | first year  5,770 | first money day  39, 1 in 10 105 (average  53.1) | own cash  430 /  1159 (average  475) | first payout  185 | +0.9%, -0.9 days not worse
+  66 16-23 quick     now  6,461 a year | first year  5,177 | first money day  35, 1 in 10 106 (average  49.3) | own cash  447 /  1490 (average  566) | first payout  252
+                     new  6,515 a year | first year  5,304 | first money day  35, 1 in 10 107 (average  49.1) | own cash  447 /  1490 (average  566) | first payout  248 | +0.8%, -0.2 days not worse
+  66 24-26 quick     now  7,645 a year | first year  6,195 | first money day  37, 1 in 10 105 (average  51.0) | own cash  440 /  1074 (average  466) | first payout  185
+                     new  7,689 a year | first year  6,330 | first money day  37, 1 in 10 101 (average  50.1) | own cash  433 /  1063 (average  461) | first payout  185 | +0.6%, -0.9 days not worse
+  full 16-23 slow    now  6,619 a year | first year  5,255 | first money day  37, 1 in 10 106 (average  50.5) | own cash  447 /  1490 (average  550) | first payout  266
+                     new  6,674 a year | first year  5,426 | first money day  37, 1 in 10 106 (average  50.0) | own cash  447 /  1392 (average  543) | first payout  258 | +0.8%, -0.5 days not worse
+  full 24-26 slow    now  8,312 a year | first year  6,833 | first money day  35, 1 in 10  99 (average  48.3) | own cash  329 /  1043 (average  436) | first payout  180
+                     new  8,364 a year | first year  6,966 | first money day  35, 1 in 10  95 (average  47.8) | own cash  298 /  1043 (average  430) | first payout  174 | +0.6%, -0.4 days not worse
+  bad 16-23 slow     now  6,058 a year | first year  4,750 | first money day  38, 1 in 10 108 (average  52.1) | own cash  447 /  1490 (average  584) | first payout  258
+                     new  6,099 a year | first year  4,915 | first money day  38, 1 in 10 109 (average  52.0) | own cash  447 /  1490 (average  578) | first payout  252 | +0.7%, -0.2 days not worse
+  bad 24-26 slow     now  6,689 a year | first year  5,447 | first money day  42, 1 in 10 108 (average  54.3) | own cash  447 /  1192 (average  489) | first payout  180
+                     new  6,742 a year | first year  5,675 | first money day  42, 1 in 10 105 (average  53.2) | own cash  444 /  1192 (average  486) | first payout  183 | +0.8%, -1.2 days not worse
+RESULT|CMC Direct 10K|W1|FAIL|-0.5 days|+0.8%|only -0.5 days on average
+## CMC Direct 10K, W2
+  66 16-23 slow      now  6,102 a year | first year  4,758 | first money day  37, 1 in 10 108 (average  52.1) | own cash  447 /  1490 (average  571) | first payout  252
+                     new  6,163 a year | first year  5,018 | first money day  37, 1 in 10 107 (average  50.7) | own cash  447 /  1490 (average  563) | first payout  227 | +1.0%, -1.4 days not worse
+  66 24-26 slow      now  6,798 a year | first year  5,502 | first money day  39, 1 in 10 107 (average  53.9) | own cash  447 /  1165 (average  477) | first payout  185
+                     new  6,865 a year | first year  5,770 | first money day  39, 1 in 10 107 (average  52.9) | own cash  447 /  1135 (average  476) | first payout  167 | +1.0%, -1.0 days not worse
+  66 16-23 quick     now  6,461 a year | first year  5,177 | first money day  35, 1 in 10 106 (average  49.3) | own cash  447 /  1490 (average  566) | first payout  252
+                     new  6,519 a year | first year  5,289 | first money day  35, 1 in 10 105 (average  47.9) | own cash  447 /  1446 (average  560) | first payout  227 | +0.9%, -1.4 days not worse
+  66 24-26 quick     now  7,645 a year | first year  6,195 | first money day  37, 1 in 10 105 (average  51.0) | own cash  440 /  1074 (average  466) | first payout  185
+                     new  7,681 a year | first year  6,285 | first money day  37, 1 in 10 105 (average  50.1) | own cash  447 /  1064 (average  466) | first payout  167 | +0.5%, -0.9 days not worse
+  full 16-23 slow    now  6,619 a year | first year  5,255 | first money day  37, 1 in 10 106 (average  50.5) | own cash  447 /  1490 (average  550) | first payout  266
+                     new  6,688 a year | first year  5,417 | first money day  37, 1 in 10 102 (average  48.7) | own cash  447 /  1438 (average  542) | first payout  247 | +1.0%, -1.7 days not worse
+  full 24-26 slow    now  8,312 a year | first year  6,833 | first money day  35, 1 in 10  99 (average  48.3) | own cash  329 /  1043 (average  436) | first payout  180
+                     new  8,371 a year | first year  7,067 | first money day  36, 1 in 10  98 (average  48.4) | own cash  326 /  1043 (average  431) | first payout  157 | +0.7%, +0.1 days not worse
+  bad 16-23 slow     now  6,058 a year | first year  4,750 | first money day  38, 1 in 10 108 (average  52.1) | own cash  447 /  1490 (average  584) | first payout  258
+                     new  6,105 a year | first year  4,905 | first money day  37, 1 in 10 106 (average  50.4) | own cash  447 /  1490 (average  579) | first payout  228 | +0.8%, -1.7 days not worse
+  bad 24-26 slow     now  6,689 a year | first year  5,447 | first money day  42, 1 in 10 108 (average  54.3) | own cash  447 /  1192 (average  489) | first payout  180
+                     new  6,749 a year | first year  5,699 | first money day  42, 1 in 10 107 (average  53.3) | own cash  447 /  1162 (average  484) | first payout  178 | +0.9%, -1.1 days not worse
+RESULT|CMC Direct 10K|W2|PASS|-1.2 days|+0.8%|
+## Audacity 2-Step 10K, W1
+  66 16-23 slow      now  5,061 a year | first year  4,136 | first money day  74, 1 in 10 193 (average  98.1) | own cash  237 /  1063 (average  365) | first payout  582
+                     new  5,081 a year | first year  4,169 | first money day  72, 1 in 10 183 (average  95.3) | own cash  237 /  1044 (average  369) | first payout  605 | +0.4%, -2.8 days not worse
+  66 24-26 slow      now  6,250 a year | first year  5,231 | first money day  70, 1 in 10 150 (average  85.1) | own cash  237 /   790 (average  295) | first payout  564
+                     new  6,653 a year | first year  5,480 | first money day  65, 1 in 10 142 (average  80.8) | own cash  237 /   711 (average  276) | first payout  599 | +6.4%, -4.3 days not worse
+  66 16-23 quick     now  5,516 a year | first year  4,404 | first money day  67, 1 in 10 178 (average  89.5) | own cash  237 /  1054 (average  384) | first payout  565
+                     new  5,634 a year | first year  4,562 | first money day  66, 1 in 10 169 (average  85.2) | own cash  237 /  1027 (average  378) | first payout  546 | +2.1%, -4.3 days not worse
+  66 24-26 quick     now  6,554 a year | first year  5,665 | first money day  64, 1 in 10 149 (average  80.1) | own cash  237 /   790 (average  307) | first payout  574
+                     new  6,899 a year | first year  5,930 | first money day  60, 1 in 10 149 (average  77.6) | own cash  237 /   790 (average  300) | first payout  582 | +5.3%, -2.6 days not worse
+  full 16-23 slow    now  5,635 a year | first year  4,485 | first money day  72, 1 in 10 189 (average  94.8) | own cash  237 /   948 (average  349) | first payout  613
+                     new  5,632 a year | first year  4,637 | first money day  72, 1 in 10 177 (average  91.4) | own cash  237 /   948 (average  349) | first payout  649 | -0.1%, -3.4 days not worse
+  full 24-26 slow    now  7,727 a year | first year  6,414 | first money day  64, 1 in 10 144 (average  80.8) | own cash  223 /   711 (average  272) | first payout  657
+                     new  8,066 a year | first year  6,843 | first money day  58, 1 in 10 135 (average  76.2) | own cash  158 /   632 (average  253) | first payout  660 | +4.4%, -4.6 days not worse
+  bad 16-23 slow     now  5,020 a year | first year  4,063 | first money day  74, 1 in 10 193 (average  97.9) | own cash  237 /  1067 (average  367) | first payout  582
+                     new  5,043 a year | first year  4,229 | first money day  72, 1 in 10 178 (average  95.6) | own cash  237 /  1069 (average  374) | first payout  618 | +0.5%, -2.3 days not worse
+  bad 24-26 slow     now  5,733 a year | first year  4,843 | first money day  72, 1 in 10 158 (average  87.7) | own cash  237 /   794 (average  316) | first payout  566
+                     new  6,161 a year | first year  5,133 | first money day  67, 1 in 10 149 (average  83.2) | own cash  237 /   763 (average  292) | first payout  589 | +7.5%, -4.6 days not worse
+RESULT|Audacity 2-Step 10K|W1|FAIL|-3.5 days|+3.6%|full 16-23 slow: profit -0.1%
+## Audacity 2-Step 10K, W2
+  66 16-23 slow      now  5,061 a year | first year  4,136 | first money day  74, 1 in 10 193 (average  98.1) | own cash  237 /  1063 (average  365) | first payout  582
+                     new  5,126 a year | first year  4,167 | first money day  72, 1 in 10 183 (average  95.1) | own cash  237 /  1027 (average  368) | first payout  617 | +1.3%, -3.0 days not worse
+  66 24-26 slow      now  6,250 a year | first year  5,231 | first money day  70, 1 in 10 150 (average  85.1) | own cash  237 /   790 (average  295) | first payout  564
+                     new  6,708 a year | first year  5,609 | first money day  65, 1 in 10 140 (average  79.8) | own cash  237 /   711 (average  275) | first payout  603 | +7.3%, -5.3 days not worse
+  66 16-23 quick     now  5,516 a year | first year  4,404 | first money day  67, 1 in 10 178 (average  89.5) | own cash  237 /  1054 (average  384) | first payout  565
+                     new  5,598 a year | first year  4,652 | first money day  66, 1 in 10 172 (average  85.7) | own cash  237 /  1027 (average  381) | first payout  561 | +1.5%, -3.8 days not worse
+  66 24-26 quick     now  6,554 a year | first year  5,665 | first money day  64, 1 in 10 149 (average  80.1) | own cash  237 /   790 (average  307) | first payout  574
+                     new  6,980 a year | first year  6,007 | first money day  59, 1 in 10 143 (average  76.2) | own cash  237 /   790 (average  294) | first payout  583 | +6.5%, -3.9 days not worse
+  full 16-23 slow    now  5,635 a year | first year  4,485 | first money day  72, 1 in 10 189 (average  94.8) | own cash  237 /   948 (average  349) | first payout  613
+                     new  5,633 a year | first year  4,601 | first money day  72, 1 in 10 177 (average  92.0) | own cash  237 /   958 (average  355) | first payout  659 | -0.0%, -2.9 days not worse
+  full 24-26 slow    now  7,727 a year | first year  6,414 | first money day  64, 1 in 10 144 (average  80.8) | own cash  223 /   711 (average  272) | first payout  657
+                     new  8,244 a year | first year  6,980 | first money day  58, 1 in 10 134 (average  74.8) | own cash  158 /   632 (average  250) | first payout  658 | +6.7%, -6.0 days not worse
+  bad 16-23 slow     now  5,020 a year | first year  4,063 | first money day  74, 1 in 10 193 (average  97.9) | own cash  237 /  1067 (average  367) | first payout  582
+                     new  5,042 a year | first year  4,247 | first money day  72, 1 in 10 177 (average  95.6) | own cash  237 /  1106 (average  377) | first payout  617 | +0.5%, -2.3 days not worse
+  bad 24-26 slow     now  5,733 a year | first year  4,843 | first money day  72, 1 in 10 158 (average  87.7) | own cash  237 /   794 (average  316) | first payout  566
+                     new  6,190 a year | first year  5,255 | first money day  67, 1 in 10 143 (average  82.0) | own cash  237 /   740 (average  294) | first payout  599 | +8.0%, -5.7 days not worse
+RESULT|Audacity 2-Step 10K|W2|FAIL|-4.0 days|+4.1%|full 16-23 slow: profit -0.0%

@@ -26,12 +26,17 @@ s = sub(s, "            if bal >= tg * K and days >= md and pd >= mpd:\n", """  
 """)
 s = sub(s, "                start = N.wd_add(day, n) + 1 if n else -1\n                cum", "                start = N.wd_add(day, n) + 1 if n else day + 1 if F.wk else -1\n                cum")
 s = sub(s, "days >= F.days and pd >= F.pdays", "(F.wk or days >= F.days) and pd >= F.pdays")
+assert s.count("lk, rx, pz, rs1 = 0., 1., None, False") == 1
+s = s.replace("lk, rx, pz, rs1 = 0., 1., None, False", "lk, rx, pz, rs1 = F.lk, 1., None, False")
+assert s.count("(a.g2[2] if ahead else a.pause)") == 2
+s = s.replace("(a.g2[2] if ahead else a.pause)", "(a.g2[2] if ahead else min(a.pause, lk - .002) if lk and not ever else a.pause)")
 s = sub(s, "    for i, sh in path:\n", "    for i, sh in path:\n        if F.brk and ever:\n            break\n")
 exec(s, R.__dict__)
 
 
 @dataclass(frozen=True)
 class Firm(Q.Firm):
+    lk: float = 0.                                                          # part C: the funded trade closes here until the first payout
     brk: bool = False                                                       # stop after the first payout request (amendment 1)
     wk: int = 0                                                             # 1 = missing days filled after the target, 2 = also before it
 
@@ -43,12 +48,14 @@ def firm(F, **k):
     return Firm(**{**f, **k})
 
 
-def run(n, p, z=False, e="66", w=0, size=1., log=None, brk=False):
+def run(n, p, z=False, e="66", w=0, size=1., log=None, brk=False, lk=0.):
     """today's table (second versions included) with the days filled (w) and a bigger account for the same fee (size)"""
+    if n == E.FP:
+        return E.T.one(E.T.C.FP, None, None, 0, p, e, z, lk=lk)
     F, a, kw, plan, mid = W[n]
     l, c = E.PASS.get(n, (None, 0.))
     q = (lambda x: replace(x, end=1)) if z else (lambda x: x)
-    f = lambda v: firm(v, wk=w, size=v.size * size, brk=brk)
+    f = lambda v: firm(v, wk=w, size=v.size * size, brk=brk, lk=lk)
     t = lambda v: v and (f(v[0]), q(v[1]), v[2])
     return R.run_w(p, f(F), q(a), e, G=plan, log=log, later=t(L[n][l]) if l else None, cushion=c, mid=t(mid), **kw)
 
@@ -61,6 +68,20 @@ def job(j):
 def fast(j):
     n, w, x, q, z, sd = j
     return j, np.array([N.stats(run(n, p, z, "66", w, x, brk=True))[2:4] for p in E.T.paths_y(q, sd, 1000, 105)], float)
+
+
+def fastc(j):
+    n, x, lk, q, z, sd = j
+    out = []
+    for p in E.T.paths_y(q, sd, 1000, 105):
+        o = N.stats(run(n, p, z, "66", 0, x, brk=True, lk=lk))
+        out.append((min(o[2], 730.) if o[2] == o[2] else 730., o[3], o[6]))
+    return j, np.array(out, float)
+
+
+def fullc(j):
+    n, x, lk, q, z, sd = j
+    return j, np.array([N.stats(run(n, p, z, "66", 0, x, lk=lk)) for p in N.paths(q, sd)])
 
 
 def chk(j):
@@ -131,16 +152,41 @@ if __name__ == "__main__":
             for q in N.POOLS:
                 o, x = (np.concatenate([r[n, w, 1., q, z, y] for y in sd]) for w in (0, 1))
                 O, V = (np.concatenate([g[n, w, 1., q, z, y, "66"] for y in full]) for w in (0, 1))
+                paid = [np.mean(v[:, 0] < 730) for v in (o, x)]
+                o, x = (np.c_[np.minimum(np.nan_to_num(v[:, 0], nan=730.), 730.), v[:, 1]] for v in (o, x))    # nobody paid in two years = 730 days
                 d, m, c = np.nanmean(x[:, 0]) - np.nanmean(o[:, 0]), N.med(x[:, 0]) - N.med(o[:, 0]), x[:, 1].mean() / o[:, 1].mean() - 1
                 red, p = np.mean(V[:, 4] < 0) - np.mean(O[:, 4] < 0), V[:, 0].mean() / O[:, 0].mean() - 1
                 err = np.hypot(np.nanstd(o[:, 0]), np.nanstd(x[:, 0])) / len(o) ** .5
                 lab = f"{q} {('slow', 'quick')[z]}"
-                print(f"  {lab:12s} first money day {N.med(o[:, 0]):.0f} -> {N.med(x[:, 0]):.0f}, average {np.nanmean(o[:, 0]):.1f} -> {np.nanmean(x[:, 0]):.1f} ({d:+.1f}, error {err:.1f}) | paid in 2 years {np.mean(~np.isnan(o[:, 0])):.1%} -> {np.mean(~np.isnan(x[:, 0])):.1%} | "
+                print(f"  {lab:12s} first money day {N.med(o[:, 0]):.0f} -> {N.med(x[:, 0]):.0f}, average {np.nanmean(o[:, 0]):.1f} -> {np.nanmean(x[:, 0]):.1f} ({d:+.1f}, error {err:.1f}) | paid in 2 years {paid[0]:.1%} -> {paid[1]:.1%} | "
                       f"own cash {o[:, 1].mean():.0f} -> {x[:, 1].mean():.0f} ({c:+.1%}) | profit {O[:, 0].mean():,.0f} -> {V[:, 0].mean():,.0f} ({p:+.1%}) | losing first years {red:+.1%}", flush=True)
                 dd.append(d), cc.append(c), gg.append(p)
                 bad += [f"{lab} {k}" for k, v in {"average day": d > 0, "middle day": m > 0, "own cash": c > .01, "red": red > .005}.items() if v]
-        bad += [k for k, v in {"days": np.mean(dd) > -1, "cash": np.mean(cc) > 0, "profit": np.mean(gg) < 0}.items() if v]
+        bad += [k for k, v in {"days": not np.mean(dd) <= -1, "cash": np.mean(cc) > 0, "profit": np.mean(gg) < 0}.items() if v]
         print(f"RESULT|{n}|{'PASS' if not bad else 'FAIL'}|{np.mean(dd):+.1f} days|cash {np.mean(cc):+.1%}|profit {np.mean(gg):+.1%}|{'; '.join(bad)}", flush=True)
+    if ARGS[0] == "c":
+        for n in [x for x in W if "FXIFY" not in x and any(k in x for k in ARGS[1:])]:
+            F, a = W[n][:2]
+            least = (.01 if n == E.FP else max(a.m, F.minpay, F.thr)) + .002
+            arms = [(1., 0.), (1., least), (1., max(.03, least))] + ([(1.277, 0.), (1.277, least), (1.277, .03)] if n == FT else [])
+            sd, full = range(2451, 2459) if n == E.FP else range(2451, 2475), range(2481, 2489)
+            C4 = [(q, z) for z in (False, True) for q in N.POOLS]
+            r = Q.pool(fastc, [(n, *m, q, z, y) for m in arms for q, z in C4 for y in sd])
+            g = Q.pool(fullc, [(n, *m, q, z, y) for m in arms for q, z in C4 for y in full])
+            print(f"## {n}, smallest lock {least:.1%}")
+            al = lambda d, m, q, z, k: np.concatenate([d[(n, *m, q, z, y)] for y in k])
+            for m in arms:
+                base, rows, bad = arms[0], [], []
+                for q, z in C4:
+                    o, x, O, V = al(r, base, q, z, sd), al(r, m, q, z, sd), al(g, base, q, z, full), al(g, m, q, z, full)
+                    t = (x[:, 0].mean() - o[:, 0].mean(), x[:, 1].mean() / o[:, 1].mean() - 1, V[:, 0].mean() / O[:, 0].mean() - 1, np.median(V[:, 4]) / np.median(O[:, 4]) - 1)
+                    rows.append(t)
+                    bad += [f"{q} {'quick' if z else 'slow'} {k}" for k, v in zip(("days", "cash", "profit", "year 1"), (t[0] >= 0, t[1] >= 0, t[2] < 0, t[3] < 0)) if v]
+                    print(f"  {'pound ' if m[0] > 1 else ''}lock {m[1]:.1%} {q} {('slow', 'quick')[z]:5s} first money day {N.med(x[:, 0]):3.0f}, average {x[:, 0].mean():5.1f} | own cash until then {x[:, 1].mean():4.0f} | first payout {np.nanmedian(x[:, 2]):4.0f} | first year {np.median(V[:, 4]):6,.0f} | profit {V[:, 0].mean():6,.0f}", flush=True)
+                t = np.mean(rows, 0)
+                if m != base:
+                    v = "PASS" if not bad else "CHOICE" if t[0] <= -5 and t[1] <= -.05 and t[2] >= -.02 else "FAIL"
+                    print(f"RESULT|{n}|{'pound ' if m[0] > 1 else ''}lock {m[1]:.1%}|{v}|{t[0]:+.1f} days|cash {t[1]:+.1%}|profit {t[2]:+.1%}|year 1 {t[3]:+.1%}|{', '.join(bad)}", flush=True)
     if ARGS[0] == "b":
         w = int(ARGS[1])
         for x in (1.277, 1.15):
