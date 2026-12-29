@@ -15,6 +15,13 @@ import scripts.fpchance_year_20261228 as Y                                  # pl
 
 C = Y.C
 N, R, sub = C.N, C.R, C.sub
+# FundingPips: `W.ea` = challenge risk of accounts bought after the first payout; `W.rule(try, funded, balance, clean)` = risk until the first payout ever (None = plan)
+x = sub(Y.x, "            er = a.er3 if three else a.er\n", "            er = a.er3 if three else W.ea if W.ea and W.paid < np.inf else a.er\n")
+x = sub(x, "        if (a.cf if funded else W.cc(a, t0)) and p[", "        ork = W.rule(sum(v < 0 for _, v in W.ev) - 1, funded, bal / K, p[\"eff\"][i] >= .5) if W.rule and W.paid == np.inf else None\n        if (not ork if ork is not None else (a.cf if funded else W.cc(a, t0)) and p[")
+x = sub(x, "(a.cf if funded else W.cc(a, t0)):\n", "(a.cf if funded else W.cc(a, t0))):\n")
+x = sub(x, "        u = math.floor(min(rk * K", "        if ork:\n            rk = ork\n        u = math.floor(min(rk * K")
+exec(x, N.__dict__)
+C.World.ea = C.World.rule = None
 import scripts.cfdall10_20261227 as Z
 
 DAY, YEAR, WK = N.DAY, 261, 1.4                                             # working days in 365 days; calendar days per working day
@@ -26,13 +33,13 @@ FPA = R.Arm(er=1.4, rf=1.4, cf=.5, pause=.03, ask=True, st=1, nwait=True, m=.01,
 # the simulator of the other firms: trade cost inside the limits, a Blueberry account lost before the first payout is bought new (its $224 reset is over the budget),
 # and `W.rule(...)` may set the risk until the first payout ever
 s = sub(inspect.getsource(R.run), "q * MAE[i], q * MFE[i]", "q * MAE[i] + cost, q * MFE[i]")
-s = sub(s, 'def run(path, F, a, edge="66"):', 'def run_t(path, F, a, edge="66", rule=None, lk=0., rx=1.):')
+s = sub(s, 'def run(path, F, a, edge="66"):', 'def run_t(path, F, a, edge="66", rule=None, lk=0., rx=1., pz=None, rs1=False):')
 s = sub(s, "        tiny = funded and not F.qdays and tiny\n", "        if lk and funded and not ever and not F.qdays and t0 >= due and ready():      # part D: ask before trading\n            pay(t0)\n            done = N.wd_add(day, proc)\n            start = done + 1 if proc else -1\n            due = None if cyc else (done + F.every) * DAY + t0 % DAY\n            continue\n        tiny = funded and not F.qdays and tiny\n")
 s = sub(s, "        q = min(rk * K / S[i], (a.lv", "        if funded and not ever and not tiny:\n            rk *= rx\n        q = min(rk * K / S[i], (a.lv")
 s = sub(s, "        if funded and i in nw and net > 0:\n", "        net0 = net\n        if funded and i in nw and net > 0:\n")
 s = sub(s, "        if not funded:\n            tg, daily, dd, md, mpd", "        if lk and funded and not ever and lk * K > bal - F.buffer * K:\n            net = N.lock(p, i, edge, q, lk * K + F.buffer * K - bal, cost, net, net0 <= 0, mfe)\n        if not funded:\n            tg, daily, dd, md, mpd")
-s = sub(s, "        if funded and bal - F.buffer * K - kept >= (a.g2[2] if ahead else a.pause) * K and not ready():", "        if funded and bal - F.buffer * K - kept >= (a.g2[2] if ahead else min(a.pause, lk - .002) if lk and not ever else a.pause) * K and not ready():")
-s = sub(s, "(funded or str(ph + 1) in a.rs", "(funded and ever or str(ph + 1) in a.rs")
+s = sub(s, "        if funded and bal - F.buffer * K - kept >= (a.g2[2] if ahead else a.pause) * K and not ready():", "        if funded and bal - F.buffer * K - kept >= (a.g2[2] if ahead else min(a.pause, lk - .002) if lk and not ever else pz if pz is not None and not ever else a.pause) * K and not ready():")
+s = sub(s, "(funded or str(ph + 1) in a.rs", "(funded and ever or rs1 and ph == 0 and not ever or str(ph + 1) in a.rs")
 s = sub(s, "        if funded and (a.cf and p[\"eff\"][i] < a.cf or", "        ork = rule(ph, bal / K, p[\"eff\"][i] >= .5, ev) if rule and not ever else None\n        if ork is not None and funded:\n            tiny0 = tiny\n        if funded and (not ork if ork is not None else a.cf and p[\"eff\"][i] < a.cf or")
 s = sub(s, "        if not funded and a.tab:\n", "        if ork is not None:\n            rk = ork\n            if not rk and not tiny:\n                continue\n        elif not funded and a.tab:\n")
 exec(s, R.__dict__)
@@ -52,17 +59,19 @@ def money(e, budget):
     return (v[:z[0]], d[:z[0]]) if len(z) else (v, d)
 
 
-def one(n, F, a, budget, p, edge="66", quick=False, rule=None, after=None, lk=0., rx=1., rq=False):
+def one(n, F, a, budget, p, edge="66", quick=False, rule=None, after=None, lk=0., rx=1., rq=False, pz=None, rs1=False):
     if n == C.FP:
-        b = replace(V[C.FP][1], er=after or .014, rf00=.014 * rx, cc=.5)
+        b = replace(V[C.FP][1], er=.014, rf00=.014 * rx, cc=.5)
         if lk or rq:
             b = replace(b, L1=lk, rq=True, pause=min(.03, lk - .002) if lk else .03, p2=.03)
+        if pz is not None:
+            b = replace(b, pause=pz, p2=.03)
         if quick:
             b = replace(b, **N.QUICK)
         w = C.World(p, None, b, edge, None)
-        w.first, w.rule = True, rule
+        w.first, w.rule, w.ea = True, rule, after
         return w.run()
-    return R.run_t(p, F, replace(a, end=1) if quick else a, edge, rule, lk, rx)
+    return R.run_t(p, F, replace(a, end=1) if quick else a, edge, rule, lk, rx, pz, rs1)
 
 
 def contjob(j):
@@ -441,60 +450,58 @@ def allcheck():
         print(f"{n:26s} different histories: {bad} of 60,000 | {t1:.2f} s for 20,000 years | {txt(o)} | paid by day " + ", ".join(f"{d}: {v:.0%}" for d, v in zip(DD, paidby(o))), flush=True)
 
 
-def search(A_, g, two=False, fund=False, free=False, seeds=3):
-    """best table by coordinate steps from several starts: highest year-1 money, not slower and not less often paid than now (free = without that condition)"""
-    now = g()
-    ref, ch0, f0 = paidby(now), (now[1] <= 365).mean(), np.median(now[2][now[1] <= 365])
+def search(A_, gs, two=False, fund=False, free=False):
+    """best table by coordinate steps: few histories and coarse sizes from three starts, then all histories and fine sizes from the best two.
+    Highest year-1 money, nobody paid later than now (free = without that condition). gs = simulators with few and many histories"""
     top, step = A_.top[0], .001 if A_.top[0] < .02 else .002
-    lv = np.array([0.] + [x for x in np.round(np.arange(.004, top + 1e-9, step), 4)] + ([top] if abs((top - .004) / step - round((top - .004) / step)) > 1e-6 else []))
-    lf = np.array([x for x in np.round(np.arange(.004, A_.top[1] + 1e-9, .002), 4)] + [A_.r1])
+    fine = np.unique(np.round(np.r_[0., np.arange(.004, top + 1e-9, step), top], 4))
+    coarse = np.unique(np.round(np.r_[0., np.linspace(.006, top, 5)], 4))
+    r0, base = A_.r1, (A_.r1, A_.r1, A_.a.pause)
     ng = A_.nr if two else 1
-    base = (A_.r1, A_.r1, A_.a.pause, -2e-4, 0.)
+    now = [g() for g in gs]
+    refs, f0 = [paidby(o) for o in now], np.median(now[1][2][now[1][1] <= 365])
+    full = lambda tab: tab if two else np.repeat(tab, A_.nr, 0)
 
-    def full(tab):
-        return tab if two else np.repeat(tab, A_.nr, 0)
-
-    def score(tab, fu):
-        o = g(full(tab), fu)
+    def score(k, tab, fu):
+        o = gs[k](full(tab), (*fu, -2e-4, 0.))
         if free:
             return o[0].mean()
         ok = o[1] <= 365
-        f1 = np.median(o[2][ok]) if ok.any() else 0.
-        return o[0].mean() - 2e4 * np.maximum(ref - .003 - paidby(o), 0).sum() - (20 * max(0., .95 * f0 - f1) if fund else 0.)
+        return o[0].mean() - 2e4 * np.maximum(refs[k] - .003 - paidby(o), 0).sum() - (20 * max(0., .95 * f0 - (np.median(o[2][ok]) if ok.any() else 0.)) if fund else 0.)
 
     mono = lambda tab: (np.diff(tab.reshape(-1, 4), axis=1) >= -1e-9).all()
-    best = None
+    cells = [(a, b, c) for a in range(ng) for b in range(A_.last) for c in range(8)]
     rng = np.random.default_rng(1)
-    for sd in range(seeds):
-        T0 = np.repeat(np.sort(A_.tab.reshape(-1, 4), 1).reshape(1, A_.last, 8), ng, 0) if sd == 0 else np.sort(rng.choice(lv, (ng, A_.last, 2, 4)), -1).reshape(ng, A_.last, 8)
-        fu, v = base, score(T0, base)
-        for _ in range(6):
+
+    def climb(k, T0, fu, levels, rounds, tol):
+        v = score(k, T0, fu)
+        for _ in range(rounds):
             v0 = v
-            cells = [(a, b, c) for a in range(ng) for b in range(A_.last) for c in range(8)]
-            for k in rng.permutation(len(cells)):
-                a, b, c = cells[k]
-                for x in lv:
+            for m in rng.permutation(len(cells)):
+                a, b, c = cells[m]
+                for x in levels(T0[a, b, c]):
                     for w in (1, 2, 4):                                     # one band, or this band and the next ones together
                         T = T0.copy()
-                        e = min(c % 4 + w, 4) + c // 4 * 4
-                        T[a, b, c:e] = x
+                        T[a, b, c:min(c % 4 + w, 4) + c // 4 * 4] = x
                         if (T == T0).all() or not mono(T):
                             continue
-                        y = score(T, fu)
+                        y = score(k, T, fu)
                         if y > v + 1e-9:
                             T0, v = T, y
             if fund:
-                for lo in lf:
-                    for hi in lf[lf >= lo - 1e-9]:
-                        for pz in (.01, .02, .03, .05, 9.):
-                            y = score(T0, (lo, hi, pz, -2e-4, 0.))
-                            if y > v + 1e-9:
-                                fu, v = (float(lo), float(hi), pz, -2e-4, 0.), y
-            if v < v0 + 1:
+                for f in [(l * r0, h * r0, z) for l in (.4, .6, .8, 1., 1.2) for h in (.6, .8, 1., 1.2, 1.4) if l <= h and h * r0 <= A_.top[1] + 1e-9 for z in ((.01, .02, .03, .05, 9.) if k == 0 else {fu[2]})]:
+                    y = score(k, T0, f)
+                    if y > v + 1e-9:
+                        fu, v = f, y
+            if v < v0 + tol:
                 break
-        if best is None or v > best[0]:
-            best = (v, T0, fu)
-    return full(best[1]), best[2]
+        return v, T0, fu
+
+    near = lambda x: fine[[i for i in range(len(fine)) if 0 < abs(i - int(np.argmin(abs(fine - x)))) <= 2]]
+    st = [np.repeat(np.sort(A_.tab.reshape(-1, 4), 1).reshape(1, A_.last, 8), ng, 0)] + [np.sort(rng.choice(coarse, (ng, A_.last, 2, 4)), -1).reshape(ng, A_.last, 8) for _ in range(2)]
+    c1 = sorted((climb(0, T, base, lambda x: coarse, 4, 2.) for T in st), key=lambda z: -z[0])[:2]
+    best = max((climb(1, T, fu, near, 4, 1.) for _, T, fu in c1), key=lambda z: z[0])
+    return full(best[1]), (*best[2], -2e-4, 0.)
 
 
 def tabtxt(A_, tab):
@@ -511,14 +518,88 @@ def fitjob(j):
     n, kind = j
     A_ = Acc(n)
     os.environ["OMP_NUM_THREADS"] = "1"
-    g = Fast(A_, draws(A_.F, 20000, YEAR + 1), CONT[n])
-    tab, fu = search(A_, g, two="2" in kind, fund="f" in kind, free="x" in kind)
+    X = draws(A_.F, 20000, YEAR + 1)
+    tab, fu = search(A_, (Fast(A_, X[:6000], CONT[n]), Fast(A_, X, CONT[n])), two="2" in kind, fund="f" in kind, free="x" in kind)
     h = Fast(A_, draws(A_.F, 40000, YEAR + 1, 21), CONT[n])                  # judged on other draws
     return j, tab, fu, h(tab, fu)
 
 
 def line(n, t, o, w):
     return f"   {t:30s} {txt(o)} | {o[0].mean() / w[0].mean() - 1:+6.1%} | paid by " + " ".join(f"{d}:{100 * v:.0f}" for d, v in zip(DD, paidby(o))) + f" | lowest difference {100 * (paidby(o) - paidby(w)).min():+.1f}"
+
+
+def follow(n, tab, fu):
+    """a fitted table as the rule of the real simulators; the money state is the number of fees out of pocket"""
+    F, a, _ = ACC[n]
+    r0, nr, cf = (1, 3, a.cf) if F.pback else (0, 2, a.cf)
+    E = [e[:3] for e in F.evals]
+
+    def risk(r, ph, funded, b, clean):
+        if funded:
+            return None if fu is None else 0. if cf and not clean else fu[0] if b < -2e-4 else fu[1]
+        e = E[ph]
+        return tab[min(max(r, 0), nr - 1)][ph][N.band(b, e[0], e[2]) + (0 if clean else 4)]
+    if n == C.FP:
+        return lambda k, funded, b, clean: risk(k, 0, funded, b, clean)
+    return lambda ph, b, clean, ev: risk(int(round(-sum(v for _, v in ev if v < 0 or isinstance(v, N.Back)) / F.fee)) - 1 + r0, ph, ph == len(F.evals), b, clean)
+
+
+def paths_y(q, seed, n=1000, weeks=53):
+    """N.paths, but one year only: blocks of four consecutive weeks drawn with replacement"""
+    import datetime as dt
+    p = N.load()
+    lo = dt.date.fromisoformat(p["LO"])
+    w0 = lo - dt.timedelta(lo.weekday())
+    slot = [w0 + dt.timedelta(7 * k) for k in range(weeks)]
+    a, b = N.POOLS[q]
+    w = [x for x in sorted(p["ix"]) if x >= dt.date.fromisoformat(a) and (b is None or x < dt.date.fromisoformat(b))]
+    rng, out = np.random.default_rng(seed), []
+    for _ in range(n):
+        g = [w[(j + c) % len(w)] for j in rng.integers(0, len(w), weeks // 4 + 1) for c in range(4)][:weeks]
+        out.append([(i, (t - v).days) for t, v in zip(slot, g) for i in p["ix"][v]])
+    return out
+
+
+def yearjob(j):
+    """one-year histories in the real simulator -> year-1 money, day of the first money, first payout"""
+    n, k, q, sd, e, z = j
+    F, a, b = ACC[n]
+    rule, fu, rs1, k = None, None, k.endswith("r"), k.rstrip("r")
+    if k != "now":
+        tab, fu = FIT[n, k]
+        fu = fu if "f" in k else None
+        rule = follow(n, np.asarray(tab), fu)
+    out = []
+    for p in paths_y(q, sd):
+        v, d = money(one(n, F, a, b, p, e, z, rule, None, *((0., 1., False, fu[2]) if fu else ()), **({"rs1": True} if rs1 else {})), b)
+        g = np.flatnonzero(v > 0)
+        out.append((v[d <= 365].sum(), d[g[0]] if len(g) else np.nan, v[g[0]] if len(g) else np.nan, -v[:g[0] if len(g) else None].sum()))
+    return j, np.array(out, float)
+
+
+def worse_y(w, o):
+    """limits of amendment 3 for one cell (rows = histories)"""
+    bad = [f"paid by {d}" for d, x, y in zip(DD, paidby(w.T), paidby(o.T)) if y < x - .01]
+    f = lambda x: np.median(x[x[:, 1] <= 365, 2])
+    return bad + (["first payout"] if f(o) < .95 * f(w) else []) + (["year 1"] if o[:, 0].mean() < w[:, 0].mean() else [])
+
+
+def tabjob(j):
+    n, k, q, sd, e, z = j
+    F, a, b = ACC[n]
+    rule, fu, rs1, k = None, None, k.endswith("r"), k.rstrip("r")
+    if k != "now":
+        tab, fu = FIT[n, k]
+        fu = fu if "f" in k else None
+        rule = follow(n, np.asarray(tab), fu)
+    out = []
+    for p in N.paths(q, sd):
+        ev = one(n, F, a, b, p, e, z, rule, None, *((0., 1., False, fu[2]) if fu else ()), **({"rs1": True} if rs1 else {}))
+        v, d = money(ev, b)
+        g = np.flatnonzero(v > 0)
+        x = N.stats(ev)
+        out.append((x[0], x[3], d[g[0]] if len(g) else np.nan, v[g[0]] if len(g) else np.nan, *(v[d <= t].sum() for t in DT)))
+    return j, np.array(out, float)
 
 
 DT = (60, 90, 120, 180, 270, 365)
@@ -631,3 +712,76 @@ if __name__ == "__main__":
                     ok[a] = o[:, 9].mean()
                 print(f"   {'ask before trading  ' if len(a) > 2 else f'lock {a[0]:.1%} risk x{a[1]:.1f}  '} {row(o)} | {g:+.1%} {dd:+.0f} days {bad or 'ok'}", flush=True)
             print(f"PICK|{n}|{max(ok, key=ok.get) if ok else 'none'}", flush=True)
+    if ARGS[0] in ("after1", "after2"):
+        n, one_ = C.FP, ARGS[0] == "after1"
+        G = [(0., 1., x) for x in ((.014, .0155, .017, .018) if one_ else (.014, float(ARGS[1])))]
+        SS, cells = (range(2061, 2065), [("16-23", False)]) if one_ else (range(2071, 2077), [(q, z) for z in (False, True) for q in N.POOLS])
+        r, gains, bad = many(lockjob, [(n, a, q, sd, "66", z) for a in G for q, z in cells for sd in SS]), [], []
+        for q, z in cells:
+            al = lambda a: np.concatenate([r[n, a, q, sd, "66", z] for sd in SS])
+            w = al(G[0])
+            for a in G:
+                o = al(a)
+                y, l = (o[:, k].mean() / w[:, k].mean() - 1 for k in (9, 0))
+                print(f"{q} {'quick' if z else 'slow '} after the first payout {a[2]:.2%}: {row(o)} | own cash {N.med(o[:, 1]):.0f} / {N.med(o[:, 1], .95):.0f} | year 1 {y:+.1%} long run {l:+.1%}", flush=True)
+                if a != G[0]:
+                    gains.append(l)
+                    bad += [f"{q} {'quick' if z else 'slow'}"] if min(y, l) < 0 else []
+        if not one_:
+            print("RESULT", "PASS" if not bad and np.mean(gains) >= .02 else f"FAIL {bad} average long run {np.mean(gains):+.1%}")
+    if ARGS[0] == "tab1":                                                   # stage 1 in the real simulators
+        FIT = pickle.load(open(f"{S_}/tt_fit.pkl", "rb"))
+        pick, SS = [NM[int(k)] for k in ARGS[1:]], range(2061, 2065)
+        G = {n: ["now"] + [k for m, k in FIT if m == n and "x" not in k] for n in pick}
+        r = many(yearjob, [(n, k, "16-23", sd, "66", False) for n in pick for k in G[n] for sd in SS])
+        for n in pick:
+            al = lambda k: np.concatenate([r[n, k, "16-23", sd, "66", False] for sd in SS])
+            w, ok = al("now"), {}
+            print(f"{n}\n{line(n, 'now', w.T, w.T)}", flush=True)
+            for k in G[n][1:]:
+                o, fu = al(k), FIT[n, k][1]
+                bad = worse_y(w, o)
+                g, dd, ch = o[:, 0].mean() / w[:, 0].mean() - 1, np.nanmedian(o[:, 1]) - np.nanmedian(w[:, 1]), np.mean(o[:, 1] <= 365) - np.mean(w[:, 1] <= 365)
+                if not bad and (g >= .03 or dd <= -5 or ch >= .03):
+                    ok[k] = o[:, 0].mean()
+                se = (o[:, 0] - w[:, 0]).std() / len(o) ** .5 / w[:, 0].mean()
+                print(f"{line(n, k, o.T, w.T)} | error {se:.1%} | {bad or 'ok'}\n      {tabtxt(Acc(n), np.asarray(FIT[n, k][0]))}" + (f" | funded {100 * fu[0]:.2g}% below the start, {100 * fu[1]:.2g}% above, pause {fu[2]:.0%}" if "f" in k else ""), flush=True)
+            print(f"PICK|{n}|{max(ok, key=ok.get) if ok else 'none'}", flush=True)
+    if ARGS[0] == "tab2":                                                   # stage 2: tab2 <account number> <table>
+        FIT = pickle.load(open(f"{S_}/tt_fit.pkl", "rb"))
+        n, k = NM[int(ARGS[1])], ARGS[2]
+        SS, bad, D = range(2071, 2077), [], []
+        r = many(yearjob, [(n, x, q, sd, "66", z) for x in ("now", k) for q in N.POOLS for z in (False, True) for sd in SS] + [(n, x, q, sd, e, False) for x in ("now", k) for q in N.POOLS for e in ("full", "bad") for sd in SS])
+        l = many(tabjob, [(n, x, q, sd, "66", z) for x in ("now", k) for q in N.POOLS for z in (False, True) for sd in SS])
+        al = lambda *c: np.concatenate([(r if c[0] == "y" else l)[n, c[1], c[2], sd, c[3], c[4]] for sd in SS])
+        print(f"{n}: table {k}\\n   {tabtxt(Acc(n), np.asarray(FIT[n, k][0]))}" + (f" | funded {FIT[n, k][1][:3]}" if "f" in k else ""))
+        for q in N.POOLS:
+            for z in (False, True):
+                w, o = al("y", "now", q, "66", z), al("y", k, q, "66", z)
+                L, M = (al("l", x, q, "66", z)[:, 0].mean() for x in ("now", k))
+                b = worse_y(w, o) + (["long run"] if M < .995 * L else [])
+                c = f"{q} {'quick' if z else 'slow'}"
+                bad += [f"{c}: {', '.join(b)}"] if b else []
+                D.append((o[:, 0].mean() / w[:, 0].mean() - 1, np.nanmedian(o[:, 1]) - np.nanmedian(w[:, 1]), 100 * (np.mean(o[:, 1] <= 365) - np.mean(w[:, 1] <= 365)), M / L - 1))
+                print(f" {c}\\n{line(n, 'now', w.T, w.T)} | long run {L:,.0f}\\n{line(n, 'new', o.T, w.T)} | long run {M:,.0f} | {b or 'ok'}", flush=True)
+            for e in ("full", "bad"):
+                w, o = al("y", "now", q, e, False), al("y", k, q, e, False)
+                g = o[:, 0].mean() / w[:, 0].mean() - 1
+                bad += [f"{q} {e} edge: year 1 {g:+.1%}"] if g < -.01 else []
+                print(f" {q} {e} edge: year 1 {w[:, 0].mean():,.0f} -> {o[:, 0].mean():,.0f} ({g:+.1%}), paid {np.mean(w[:, 1] <= 365):.1%} -> {np.mean(o[:, 1] <= 365):.1%}", flush=True)
+        g = np.mean(D, 0)
+        print(f"RESULT|{n}|{k}|{'PASS' if not bad and (g[0] >= .04 or g[1] <= -5 or g[2] >= 4) else 'FAIL'}|average year 1 {g[0]:+.1%}, typical day {g[1]:+.1f}, paid within a year {g[2]:+.1f} points, long run {g[3]:+.1%}|{'; '.join(bad)}", flush=True)
+    if ARGS[0] in ("reset1", "reset2"):                                     # part E: Blueberry's 30% cheaper reset of a failed phase 1, until the first payout
+        SS, cells = (range(2061, 2065), [("16-23", False)]) if ARGS[0] == "reset1" else (range(2071, 2077), [(q, z) for q in N.POOLS for z in (False, True)])
+        pick = [NM[int(k)] for k in ARGS[1:]] or [n for n in NM if "Blueberry" in n]
+        J = [(n, k, q, sd, "66", z) for n in pick for k in ("now", "nowr") for q, z in cells for sd in SS]
+        r, l = many(yearjob, J), many(tabjob, J)
+        for n in pick:
+            bad = []
+            for q, z in cells:
+                (w, o), (L, M) = ([np.concatenate([x[n, k, q, sd, "66", z] for sd in SS]) for k in ("now", "nowr")] for x in (r, l))
+                b = worse_y(w, o) + (["long run"] if M[:, 0].mean() < .995 * L[:, 0].mean() else []) + (["money in"] if o[:, 3].mean() >= w[:, 3].mean() else [])
+                bad += b
+                f = lambda x: f"paid in before the first payout: average ${x[:, 3].mean():.0f}, middle ${np.median(x[:, 3]):.0f}, 9 in 10 at most ${np.quantile(x[:, 3], .9):.0f}"
+                print(f"{n} {q} {'quick' if z else 'slow'}\n{line(n, 'now', w.T, w.T)} | long run {L[:, 0].mean():,.0f} | {f(w)}\n{line(n, 'failed phase 1 reset', o.T, w.T)} | long run {M[:, 0].mean():,.0f} | {f(o)} | {b or 'ok'}", flush=True)
+            print(f"RESULT|{n}|{'PASS' if not bad else 'FAIL'}|{'; '.join(bad)}", flush=True)

@@ -30,3 +30,17 @@ The "typical day" is taken among the paid only. A rule that rescues accounts whi
 **Judged on all histories, not only the paid ones:** average money (payouts minus fees) and share paid by day 60, 90, 120, 180, 270, 365. The first payout gets smaller with a low lock; it is shown and Jx decides, but the money at every date may not be lower.
 **Stage 1** (2016-23, seeds 2061-2064, slow): average money at each date not lower than now by more than $10, share paid at each date not lower by more than 1 point, long run at least -0.5%; and year 1 at least +3% or the typical day at least 5 sooner. Pick the highest year 1. **Stage 2** (2071-2076, both markets, slow and quick, 57%): the same limits in every cell, year 1 not lower in any cell, and on average year 1 +4% or 5 days sooner or +4 points of chance; full edge and bad stops: year 1 at least -1%.
 A pass needs a bot change (the challenge already closes at a level), an MT5 replay and the settings files.
+
+## Part C result (29 Dec): FAIL
+FundingPips challenge size after the first payout, stage 1 (seeds 2061-2064, 2016-23): 1.55 / 1.7 / 1.8% instead of 1.4% change the long run by +0.3 / +0.4 / -0.0% and year 1 by +0.6 / +1.6 / -0.7%. The bar was +2%. 1.4% stays.
+
+## Part D at FundingPips, stage 1: FAIL
+Closing the trade at 1.2 to 4% until the first payout: 3 to 9 points more histories get paid, but the first payout shrinks from $453 to $81-305 and the average money is lower at every date (year 1 -4.6 to -8.8%). The big winners carry the edge. Asking before trading alone: year 1 -1.4%. No follow-up there.
+
+## Amendment 3 (written before stage 1 of the tables)
+A seed holds 200 histories, so stage 1 would measure the share paid by a date with an error of about 1 point, as large as the limit itself. Therefore chance, speed, first payout and year-1 money are measured on 4,000 one-year histories per cell (the same shuffles, cut after 53 weeks, seeds as registered, the same draws for both rules); the long run stays on the registered full-length histories. Limits per cell unchanged: at most 1 point fewer paid by day 30, 45, 60, 90, 120, 180 and 365, first payout at most -5%, year 1 not lower, long run at most -0.5%. Candidates per account: one table; one table per try; each of them also with a fitted funded size and pause until the first payout.
+
+## Amendment 4, part E: Blueberry's cheaper second try (written before running)
+Blueberry's price list (help article 15285827, read from the saved page): each account can be reset once within 7 days of the breach: **phase 1 at 30% off ($78 instead of $112 on Prime 10K, $108 instead of $155 on Flex 10K)**, phase 2 at the normal price, a funded account at twice the price. The present rule skips the phase 1 reset because it uses up the only reset, which pays off later in the long run (25 Dec). With money for exactly two tries that reason is weaker.
+**Rule:** until the first payout ever, a challenge lost in phase 1 is reset at 30% off if the account has not been reset yet; everything else as now. Known at the decision: the stage in which the account was lost.
+**Measured** on 4,000 one-year histories per cell plus the registered full-length seeds, budget two list prices as now, present sizes. Stage 1: seeds 2061-2064, 2016-23, slow. Stage 2: 2071-2076, both markets, slow and quick. **PASS:** in every cell nobody paid later (1 point), year 1 not lower, long run at least -0.5%, and the money paid in before the first payout lower on average.
