@@ -61,7 +61,7 @@ class Plan:
 
 PLAN = {
     "AIFO 2-Step 10K": Plan(122, (4, 6, 10), double=True, top=3, split=(.9, .9, .95), dd=.01, every=(14, 7, 1), retry=3),
-    "Audacity Ability One 10K": Plan(90, (1,), .025, "review", double=True, top=7),
+    "Audacity Ability One 10K": Plan(90, (1,), .025, "review", double=True, top=int(os.environ.get("AUDTOP", "3"))),
     "Blueberry Prime 10K": Plan(91, (4,), .10),
     "Blueberry Flex 10K": Plan(91, (4,), .10),
     "FTMO Swing 10K": Plan(122, (2,), .10, split=(.9,)),
@@ -267,6 +267,16 @@ def p1job(j):
     return j, np.array(out, float)                                          # profit a year, first 365 days, own cash, first money day, first payout, funded accounts, those that grew, highest level, fees a year
 
 
+def grid(n):
+    if n.startswith("AIFO"):
+        return [Set(a / 100, b / 100, pause=z, req=.01) for a in (.6, .8, 1., 1.25, 1.5, 2.25) for b in (.8, 1., 1.25, 1.5, 2.25) for z in (.01, .02, .04, 9.)]
+    if n.startswith("Audacity"):
+        return [Set(a / 100, b / 100, req=.02, pause=9., month=m) for a in (.6, .8, 1., 1.25, 1.5) for b in (.6, .8, 1., 1.25, 1.5) for m in (0., .026)]
+    F, a, _ = ACC[n]
+    now = max(a.m, F.minpay)
+    return [Set(x, y, True, r) for x in (.6, .8, 1., 1.25) for y in (.6, .8, 1., 1.25) for r in (now, now + .01)]
+
+
 def row(w, o):
     return o[:, 0].mean() / w[:, 0].mean() - 1, o[:, 1].mean() / w[:, 1].mean() - 1
 
@@ -300,3 +310,41 @@ if __name__ == "__main__":
                     print(f"   {q} {'quick' if z else 'slow ':5s} {text(w, o)}", flush=True)
             m = np.mean(tot, 0)
             print(f"RESULT|{n}|profit a year {m[0]:+.1%}, first year {m[1]:+.1%}|lowest cell {min(x[0] for x in tot):+.1%} / {min(x[1] for x in tot):+.1%}", flush=True)
+    if ARGS[0] == "grid":
+        n, SS = NM[int(ARGS[1])], range(2091, 2095)
+        g = grid(n)
+        r = T.many(p1job, [(n, 1, "16-23", sd, False, "66", x) for x in [None] + g for sd in SS])
+        w = np.concatenate([r[n, 1, "16-23", sd, False, "66", None] for sd in SS])
+        o = {x: np.concatenate([r[n, 1, "16-23", sd, False, "66", x] for sd in SS]) for x in g}
+        print(f"{n}: now {w[:, 0].mean():,.0f} a year, first year {w[:, 1].mean():,.0f}")
+        best = sorted(g, key=lambda x: -o[x][:, 0].mean())
+        ok = [x for x in best if o[x][:, 1].mean() >= w[:, 1].mean()]
+        for x in best[:8]:
+            print("  ", x, text(w, o[x]), "| first year not lower" if x in ok else "| first year lower")
+        print("   allowed, best first:")
+        for x in ok[:5]:
+            print("  ", x, text(w, o[x]))
+        pickle.dump(ok[0] if ok else None, open(f"{S_}/fg_pick_{ARGS[1]}.pkl", "wb"))
+        print(f"PICK|{n}|{ok[0] if ok else None}", flush=True)
+    if ARGS[0] == "part2":
+        n, SS = NM[int(ARGS[1])], range(2101, 2107)
+        gs = pickle.load(open(f"{S_}/fg_pick_{ARGS[1]}.pkl", "rb"))
+        cells = [(q, z, "66") for q in N.POOLS for z in (False, True)] + [(q, False, e) for q in N.POOLS for e in ("full", "bad")]
+        r = T.many(p1job, [(n, g, q, sd, z, e, x) for g in (0, 1) for q, z, e in cells for sd in SS for x in (None, gs)])
+        get = lambda g, c, x: np.concatenate([r[n, g, c[0], sd, c[1], c[2], x] for sd in SS])
+        print(f"{n}: {gs}", flush=True)
+        a, b, cash, side = [], [], [], []
+        for c in cells:
+            w, o = get(1, c, None), get(1, c, gs)
+            x, y = row(w, o)
+            print(f"   {c[0]} {'quick' if c[1] else 'slow ':5s} {c[2]:4s} {text(w, o)}", flush=True)
+            if c[2] == "66":
+                a.append(x), b.append(y)
+                cash.append(N.med(o[:, 2]) <= N.med(w[:, 2]) + .5 and N.med(o[:, 2], .95) <= N.med(w[:, 2], .95) + .5)
+            else:
+                side.append(x)
+            w, o = get(0, c, None), get(0, c, gs)
+            x, y = row(w, o)
+            print(f"      if the firm refuses every increase: profit a year {w[:, 0].mean():,.0f} -> {o[:, 0].mean():,.0f} ({x:+.1%}), first year {w[:, 1].mean():,.0f} -> {o[:, 1].mean():,.0f} ({y:+.1%})", flush=True)
+        ok = [("profit +5% on average", np.mean(a) >= .05), ("profit not lower in any cell", min(a) >= 0), ("first year", min(b) >= -.01 and np.mean(b) >= 0), ("own cash", all(cash)), ("full and bad edge", min(side) >= 0)]
+        print(f"RESULT|{n}|{'PASS' if all(v for _, v in ok) else 'FAIL: ' + ', '.join(k for k, v in ok if not v)}|profit a year {np.mean(a):+.1%} (lowest {min(a):+.1%}), first year {np.mean(b):+.1%} (lowest {min(b):+.1%}), other edges lowest {min(side):+.1%}", flush=True)

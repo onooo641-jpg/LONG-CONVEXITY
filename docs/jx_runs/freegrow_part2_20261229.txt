@@ -1,0 +1,72 @@
+FTMO Swing 10K: Set(r0=1.25, r1=1.25, rel=True, req=0.005, pause=0.0, month=0.0)
+   16-23 slow  66   profit a year  2,387 ->  2,553 (+6.9% ±0.8%) | first year  1,870 ->  2,034 (+8.7%) | funded accounts that grow 11.8%, histories with one 59%, highest level 4 | own cash 196 / 784 -> 196 / 806 | first money day 113 -> 113
+      if the firm refuses every increase: profit a year 2,182 -> 2,423 (+11.0%), first year 1,775 -> 1,969 (+10.9%)
+   16-23 quick 66   profit a year  2,411 ->  2,582 (+7.1% ±0.8%) | first year  1,916 ->  2,084 (+8.8%) | funded accounts that grow 10.6%, histories with one 55%, highest level 4 | own cash 211 / 848 -> 262 / 882 | first money day 109 -> 109
+      if the firm refuses every increase: profit a year 2,220 -> 2,455 (+10.6%), first year 1,827 -> 2,032 (+11.2%)
+   24-26 slow  66   profit a year  2,944 ->  2,914 (-1.0% ±0.9%) | first year  2,249 ->  2,309 (+2.6%) | funded accounts that grow 18.5%, histories with one 74%, highest level 5 | own cash 196 / 506 -> 196 / 588 | first money day 120 -> 120
+      if the firm refuses every increase: profit a year 2,525 -> 2,647 (+4.8%), first year 2,071 -> 2,209 (+6.6%)
+   24-26 quick 66   profit a year  2,980 ->  2,948 (-1.1% ±0.8%) | first year  2,358 ->  2,409 (+2.2%) | funded accounts that grow 17.0%, histories with one 70%, highest level 5 | own cash 196 / 509 -> 196 / 588 | first money day 115 -> 115
+      if the firm refuses every increase: profit a year 2,579 -> 2,695 (+4.5%), first year 2,151 -> 2,263 (+5.2%)
+   16-23 slow  full profit a year  2,778 ->  2,968 (+6.8% ±0.8%) | first year  2,219 ->  2,428 (+9.4%) | funded accounts that grow 12.3%, histories with one 62%, highest level 4 | own cash 196 / 686 -> 196 / 686 | first money day 102 -> 102
+      if the firm refuses every increase: profit a year 2,538 -> 2,810 (+10.7%), first year 2,100 -> 2,345 (+11.7%)
+   16-23 slow  bad  profit a year  2,323 ->  2,476 (+6.6% ±0.8%) | first year  1,813 ->  1,977 (+9.0%) | funded accounts that grow 11.3%, histories with one 57%, highest level 3 | own cash 196 / 882 -> 239 / 882 | first money day 114 -> 114
+      if the firm refuses every increase: profit a year 2,136 -> 2,361 (+10.6%), first year 1,725 -> 1,912 (+10.8%)
+   24-26 slow  full profit a year  3,760 ->  3,707 (-1.4% ±0.8%) | first year  2,922 ->  3,027 (+3.6%) | funded accounts that grow 20.1%, histories with one 80%, highest level 5 | own cash 196 / 490 -> 196 / 490 | first money day 105 -> 105
+      if the firm refuses every increase: profit a year 3,195 -> 3,351 (+4.9%), first year 2,653 -> 2,854 (+7.6%)
+   24-26 slow  bad  profit a year  2,887 ->  2,850 (-1.3% ±0.9%) | first year  2,198 ->  2,257 (+2.7%) | funded accounts that grow 18.5%, histories with one 73%, highest level 4 | own cash 196 / 588 -> 196 / 588 | first money day 122 -> 122
+      if the firm refuses every increase: profit a year 2,471 -> 2,585 (+4.6%), first year 2,021 -> 2,153 (+6.5%)
+RESULT|FTMO Swing 10K|FAIL: profit +5% on average, profit not lower in any cell, own cash, full and bad edge|profit a year +3.0% (lowest -1.1%), first year +5.6% (lowest +2.2%), other edges lowest -1.4%
+WSFunded Ultra 10K: Set(r0=1.25, r1=1.25, rel=True, req=0.02, pause=0.0, month=0.0)
+   16-23 slow  66   profit a year  2,846 ->  2,906 (+2.1% ±0.9%) | first year  2,467 ->  2,499 (+1.3%) | funded accounts that grow 14.3%, histories with one 75%, highest level 4 | own cash 237 / 869 -> 237 / 869 | first money day 95 -> 100
+      if the firm refuses every increase: profit a year 2,686 -> 2,774 (+3.3%), first year 2,394 -> 2,420 (+1.1%)
+   16-23 quick 66   profit a year  3,056 ->  3,139 (+2.7% ±0.8%) | first year  2,679 ->  2,811 (+4.9%) | funded accounts that grow 12.6%, histories with one 74%, highest level 4 | own cash 237 / 869 -> 237 / 948 | first money day 86 -> 91
+      if the firm refuses every increase: profit a year 2,909 -> 3,016 (+3.7%), first year 2,604 -> 2,739 (+5.2%)
+   24-26 slow  66   profit a year  2,955 ->  2,823 (-4.4% ±0.7%) | first year  2,470 ->  2,384 (-3.5%) | funded accounts that grow 23.5%, histories with one 89%, highest level 5 | own cash 158 / 683 -> 158 / 711 | first money day 93 -> 99
+      if the firm refuses every increase: profit a year 2,689 -> 2,596 (-3.5%), first year 2,339 -> 2,271 (-2.9%)
+   24-26 quick 66   profit a year  3,016 ->  2,893 (-4.1% ±0.6%) | first year  2,589 ->  2,510 (-3.1%) | funded accounts that grow 22.0%, histories with one 90%, highest level 5 | own cash 237 / 711 -> 237 / 728 | first money day 88 -> 93
+      if the firm refuses every increase: profit a year 2,769 -> 2,664 (-3.8%), first year 2,440 -> 2,367 (-3.0%)
+   16-23 slow  full profit a year  3,186 ->  3,281 (+3.0% ±0.8%) | first year  2,772 ->  2,866 (+3.4%) | funded accounts that grow 15.1%, histories with one 78%, highest level 4 | own cash 237 / 803 -> 237 / 869 | first money day 91 -> 94
+      if the firm refuses every increase: profit a year 3,029 -> 3,140 (+3.7%), first year 2,696 -> 2,784 (+3.2%)
+   16-23 slow  bad  profit a year  2,780 ->  2,857 (+2.8% ±0.9%) | first year  2,412 ->  2,467 (+2.3%) | funded accounts that grow 13.7%, histories with one 74%, highest level 4 | own cash 237 / 869 -> 237 / 895 | first money day 94 -> 100
+      if the firm refuses every increase: profit a year 2,644 -> 2,723 (+3.0%), first year 2,342 -> 2,390 (+2.1%)
+   24-26 slow  full profit a year  3,697 ->  3,605 (-2.5% ±0.6%) | first year  3,150 ->  3,083 (-2.1%) | funded accounts that grow 26.0%, histories with one 93%, highest level 6 | own cash 158 / 553 -> 158 / 611 | first money day 86 -> 91
+      if the firm refuses every increase: profit a year 3,332 -> 3,278 (-1.6%), first year 2,967 -> 2,903 (-2.1%)
+   24-26 slow  bad  profit a year  2,914 ->  2,768 (-5.0% ±0.7%) | first year  2,406 ->  2,293 (-4.7%) | funded accounts that grow 23.2%, histories with one 89%, highest level 5 | own cash 237 / 711 -> 237 / 711 | first money day 98 -> 101
+      if the firm refuses every increase: profit a year 2,651 -> 2,539 (-4.2%), first year 2,270 -> 2,188 (-3.6%)
+RESULT|WSFunded Ultra 10K|FAIL: profit +5% on average, profit not lower in any cell, first year, own cash, full and bad edge|profit a year -0.9% (lowest -4.4%), first year -0.1% (lowest -3.5%), other edges lowest -5.0%
+AIFO 2-Step 10K: Set(r0=0.0225, r1=0.0225, rel=False, req=0.01, pause=0.01, month=0.0)
+   16-23 slow  66   profit a year  4,655 ->  5,032 (+8.1% ±0.7%) | first year  3,821 ->  4,256 (+11.4%) | funded accounts that grow 0.7%, histories with one 10%, highest level 2 | own cash 237 / 728 -> 237 / 919 | first money day 73 -> 73
+      if the firm refuses every increase: profit a year 4,565 -> 4,974 (+8.9%), first year 3,706 -> 4,178 (+12.7%)
+   16-23 quick 66   profit a year  4,965 ->  5,281 (+6.4% ±0.6%) | first year  4,325 ->  4,771 (+10.3%) | funded accounts that grow 0.4%, histories with one 6%, highest level 2 | own cash 237 / 726 -> 237 / 961 | first money day 67 -> 67
+      if the firm refuses every increase: profit a year 4,889 -> 5,236 (+7.1%), first year 4,203 -> 4,698 (+11.8%)
+   24-26 slow  66   profit a year  5,318 ->  5,672 (+6.7% ±0.7%) | first year  4,612 ->  5,028 (+9.0%) | funded accounts that grow 1.5%, histories with one 19%, highest level 2 | own cash 158 / 474 -> 158 / 553 | first money day 66 -> 66
+      if the firm refuses every increase: profit a year 5,098 -> 5,540 (+8.7%), first year 4,281 -> 4,871 (+13.8%)
+   24-26 quick 66   profit a year  5,819 ->  6,106 (+4.9% ±0.6%) | first year  5,217 ->  5,663 (+8.6%) | funded accounts that grow 0.8%, histories with one 12%, highest level 2 | own cash 158 / 474 -> 158 / 556 | first money day 60 -> 60
+      if the firm refuses every increase: profit a year 5,671 -> 6,032 (+6.4%), first year 4,966 -> 5,511 (+11.0%)
+   16-23 slow  full profit a year  5,135 ->  5,522 (+7.5% ±0.7%) | first year  4,299 ->  4,745 (+10.4%) | funded accounts that grow 0.8%, histories with one 10%, highest level 2 | own cash 176 / 711 -> 237 / 817 | first money day 72 -> 72
+      if the firm refuses every increase: profit a year 5,036 -> 5,459 (+8.4%), first year 4,172 -> 4,674 (+12.0%)
+   16-23 slow  bad  profit a year  4,562 ->  4,915 (+7.7% ±0.7%) | first year  3,753 ->  4,175 (+11.3%) | funded accounts that grow 0.7%, histories with one 10%, highest level 2 | own cash 237 / 768 -> 237 / 948 | first money day 73 -> 73
+      if the firm refuses every increase: profit a year 4,469 -> 4,853 (+8.6%), first year 3,626 -> 4,088 (+12.7%)
+   24-26 slow  full profit a year  6,315 ->  6,682 (+5.8% ±0.7%) | first year  5,512 ->  6,005 (+9.0%) | funded accounts that grow 1.7%, histories with one 21%, highest level 2 | own cash 158 / 474 -> 158 / 497 | first money day 64 -> 64
+      if the firm refuses every increase: profit a year 6,004 -> 6,496 (+8.2%), first year 5,104 -> 5,766 (+13.0%)
+   24-26 slow  bad  profit a year  5,281 ->  5,602 (+6.1% ±0.7%) | first year  4,554 ->  4,939 (+8.4%) | funded accounts that grow 1.5%, histories with one 19%, highest level 2 | own cash 158 / 474 -> 158 / 553 | first money day 66 -> 66
+      if the firm refuses every increase: profit a year 5,058 -> 5,477 (+8.3%), first year 4,213 -> 4,792 (+13.8%)
+RESULT|AIFO 2-Step 10K|FAIL: own cash|profit a year +6.5% (lowest +4.9%), first year +9.8% (lowest +8.6%), other edges lowest +5.8%
+Blueberry Prime 10K: Set(r0=1.25, r1=1.0, rel=True, req=0.02, pause=0.0, month=0.0)
+   16-23 slow  66   profit a year  3,718 ->  3,744 (+0.7% ±0.4%) | first year  3,039 ->  3,047 (+0.2%) | funded accounts that grow 7.2%, histories with one 59%, highest level 3 | own cash 342 / 1232 -> 406 / 1336 | first money day 92 -> 98
+      if the firm refuses every increase: profit a year 3,663 -> 3,688 (+0.7%), first year 3,007 -> 3,024 (+0.6%)
+   16-23 quick 66   profit a year  3,899 ->  3,898 (-0.0% ±0.3%) | first year  3,367 ->  3,367 (-0.0%) | funded accounts that grow 7.2%, histories with one 60%, highest level 3 | own cash 336 / 1297 -> 336 / 1344 | first money day 71 -> 77
+      if the firm refuses every increase: profit a year 3,820 -> 3,816 (-0.1%), first year 3,321 -> 3,316 (-0.1%)
+   24-26 slow  66   profit a year  3,648 ->  3,610 (-1.0% ±0.3%) | first year  2,894 ->  2,868 (-0.9%) | funded accounts that grow 13.7%, histories with one 76%, highest level 5 | own cash 336 / 1008 -> 336 / 1008 | first money day 93 -> 99
+      if the firm refuses every increase: profit a year 3,525 -> 3,493 (-0.9%), first year 2,871 -> 2,845 (-0.9%)
+   24-26 quick 66   profit a year  3,718 ->  3,688 (-0.8% ±0.2%) | first year  3,085 ->  3,067 (-0.6%) | funded accounts that grow 13.4%, histories with one 76%, highest level 4 | own cash 336 / 1008 -> 336 / 1008 | first money day 73 -> 81
+      if the firm refuses every increase: profit a year 3,572 -> 3,559 (-0.3%), first year 3,034 -> 3,005 (-1.0%)
+   16-23 slow  full profit a year  4,250 ->  4,271 (+0.5% ±0.3%) | first year  3,527 ->  3,544 (+0.5%) | funded accounts that grow 8.0%, histories with one 62%, highest level 3 | own cash 336 / 1120 -> 336 / 1120 | first money day 86 -> 92
+      if the firm refuses every increase: profit a year 4,170 -> 4,194 (+0.6%), first year 3,489 -> 3,509 (+0.6%)
+   16-23 slow  bad  profit a year  3,625 ->  3,631 (+0.2% ±0.3%) | first year  2,945 ->  2,948 (+0.1%) | funded accounts that grow 6.9%, histories with one 58%, highest level 3 | own cash 448 / 1324 -> 448 / 1344 | first money day 92 -> 98
+      if the firm refuses every increase: profit a year 3,572 -> 3,586 (+0.4%), first year 2,919 -> 2,933 (+0.5%)
+   24-26 slow  full profit a year  4,517 ->  4,499 (-0.4% ±0.2%) | first year  3,716 ->  3,701 (-0.4%) | funded accounts that grow 15.9%, histories with one 82%, highest level 5 | own cash 336 / 896 -> 336 / 896 | first money day 85 -> 88
+      if the firm refuses every increase: profit a year 4,359 -> 4,341 (-0.4%), first year 3,671 -> 3,654 (-0.5%)
+   24-26 slow  bad  profit a year  3,559 ->  3,537 (-0.6% ±0.3%) | first year  2,806 ->  2,783 (-0.8%) | funded accounts that grow 13.5%, histories with one 76%, highest level 5 | own cash 336 / 1016 -> 336 / 1016 | first money day 95 -> 100
+      if the firm refuses every increase: profit a year 3,449 -> 3,421 (-0.8%), first year 2,775 -> 2,749 (-0.9%)
+RESULT|Blueberry Prime 10K|FAIL: profit +5% on average, profit not lower in any cell, first year, own cash, full and bad edge|profit a year -0.3% (lowest -1.0%), first year -0.3% (lowest -0.9%), other edges lowest -0.6%

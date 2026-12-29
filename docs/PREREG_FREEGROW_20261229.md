@@ -65,3 +65,13 @@ Own cash and first money day unchanged. **All seven are counted from now on** (n
 3. **Audacity:** payouts from very big accounts are unproven, so the choice and the pass count at most three doublings ($80K, the same as AIFO's own maximum). 50 settings as registered.
 4. The other five: first size x grown 0.6 / 0.8 / 1 / 1.25 of today's risk, request as now / 1% more (32 settings each).
 
+
+## Result of part 2 (29 Dec; `docs/jx_runs/freegrow_grid_20261229.txt`, `docs/jx_runs/freegrow_part2_20261229.txt`)
+Choice on 2016-23: Blueberry Flex and BrightFunded: today's settings are already the best; Audacity: no setting allowed (first-year money lower everywhere).
+| Account | Picked setting | Profit a year on fresh histories | First year | Verdict |
+|---|---|---|---|---|
+| FTMO | all funded risk x1.25, request 0.5% | +3.0% (2024-26 -1.0 / -1.1%) | +5.6% | FAIL (cash, profit in two cells) |
+| WSFunded | x1.25, request 2% | -0.9% (lowest -4.4%) | -0.1% | FAIL |
+| AIFO | 2.25% always, pause 1% | +6.5% (lowest +4.9%) | +9.8% | FAIL: own cash in a bad case up (728 to 919, 474 to 553) |
+| Blueberry Prime | x1.25 before growth, request 2% | -0.3% | -0.3% | FAIL |
+**Part 2 FAIL everywhere: today's sizes stay; only the free growth itself (part 1) is counted.**
