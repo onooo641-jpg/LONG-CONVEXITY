@@ -1,0 +1,27 @@
+CLEAN MORNINGS, last day 2026-10-20
+2016 | 135 trades | 34 win 25.2% | after costs  +68.1 stops | longest losing run 16
+2017 | 129 trades | 21 win 16.3% | after costs  -27.4 stops | longest losing run 29
+2018 | 126 trades | 24 win 19.0% | after costs  +34.5 stops | longest losing run 15
+2019 | 133 trades | 34 win 25.6% | after costs  +77.0 stops | longest losing run 9
+2020 | 128 trades | 28 win 21.9% | after costs  +25.3 stops | longest losing run 13
+2021 | 131 trades | 33 win 25.2% | after costs  +65.4 stops | longest losing run 12
+2022 | 130 trades | 30 win 23.1% | after costs  +29.0 stops | longest losing run 14
+2023 | 125 trades | 21 win 16.8% | after costs   -1.4 stops | longest losing run 20
+2024 | 121 trades | 32 win 26.4% | after costs  +57.2 stops | longest losing run 11
+2025 | 124 trades | 31 win 25.0% | after costs  +55.5 stops | longest losing run 11
+2026 | 98 trades | 26 win 26.5% | after costs  +43.7 stops | longest losing run 11
+all | 1380 trades | 314 win 22.8% | after costs +426.8 stops | longest losing run 29
+THE PLAN, $154 at most, started in every week of the year, 12 months each
+2016 | 52 starts | payout 73.1% | typical day   66 | first payout  313 | after 12 months: average +1,543, middle +1,185, best +4,695, worst  -149, below zero  27%
+2017 | 52 starts | payout 26.9% | typical day   54 | first payout  671 | after 12 months: average +1,211, middle   -145, best +6,213, worst  -149, below zero  73%
+2018 | 53 starts | payout 66.0% | typical day   66 | first payout  322 | after 12 months: average +2,417, middle +2,637, best +8,429, worst  -149, below zero  36%
+2019 | 52 starts | payout 100.0% | typical day   60 | first payout  483 | after 12 months: average +6,494, middle +6,433, best +10,767, worst +2,049, below zero   0%
+2020 | 52 starts | payout 75.0% | typical day   58 | first payout  379 | after 12 months: average +2,839, middle +2,608, best +7,828, worst  -149, below zero  25%
+2021 | 52 starts | payout 80.8% | typical day   48 | first payout  579 | after 12 months: average +4,675, middle +5,662, best +8,514, worst  -149, below zero  19%
+2022 | 52 starts | payout 78.8% | typical day   67 | first payout  442 | after 12 months: average +2,464, middle +2,248, best +6,990, worst  -149, below zero  21%
+2023 | 52 starts | payout 51.9% | typical day   85 | first payout  361 | after 12 months: average   +992, middle   +436, best +4,048, worst  -149, below zero  48%
+2024 | 53 starts | payout 88.7% | typical day   65 | first payout  417 | after 12 months: average +3,414, middle +3,892, best +6,005, worst  -149, below zero  11%
+2025 | 43 starts | payout 97.7% | typical day   62 | first payout  563 | after 12 months: average +5,027, middle +5,232, best +7,229, worst  -145, below zero   2%
+2026 | 43 starts | payout 55.8% | typical day   64 | first payout  518 | after 12 months: average   +524, middle   +370, best +2,710, worst  -149, below zero  44%
+2026, starts January to June only, until 28 October | payout 46.2% | typical day   51 | first payout  414 | after 12 months: average   +674, middle   -145, best +2,710, worst  -149, below zero  54%
+2016-25 | payout 73.5% | typical day   63 | first payout  444 | after 12 months: average +3,073, middle +3,036, best +10,767, worst  -149, below zero  27%

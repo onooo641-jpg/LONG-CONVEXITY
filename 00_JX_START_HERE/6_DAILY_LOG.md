@@ -35,6 +35,24 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 **Can you see a bad year coming?** No. After a weak stretch (under 18% winners in the last 60 trades), the next 60 won 20.5%; after a normal stretch, 19.3%. The yearly swings from 16% to 22% are no bigger than plain luck around 19.6%. So a bad stretch is no reason to stop, and a good one no reason to risk more.
 
+**Your plan year by year ($154 at most, started in every week of that year, real weeks in their real order):**
+
+| Year | Clean mornings won | Win rate | Result, in stops | Chance of a payout | Typical day | First payout | Money after 12 months, average |
+|---|---|---|---|---|---|---|---|
+| 2016 | 34 / 135 | 25% | +68.1 | 73% | 66 | $313 | $1,543 |
+| 2017 | 21 / 129 | 16% | -27.4 | 27% | 54 | $671 | $1,211 |
+| 2018 | 24 / 126 | 19% | +34.5 | 66% | 66 | $322 | $2,417 |
+| 2019 | 34 / 133 | 26% | +77.0 | 100% | 60 | $483 | $6,494 |
+| 2020 | 28 / 128 | 22% | +25.3 | 75% | 58 | $379 | $2,839 |
+| 2021 | 33 / 131 | 25% | +65.4 | 81% | 48 | $579 | $4,675 |
+| 2022 | 30 / 130 | 23% | +29.0 | 79% | 67 | $442 | $2,464 |
+| 2023 | 21 / 125 | 17% | -1.4 | 52% | 85 | $361 | $992 |
+| 2024 | 32 / 121 | 26% | +57.2 | 89% | 65 | $417 | $3,414 |
+| 2025 | 31 / 124 | 25% | +55.5 | 98% | 62 | $563 | $5,027 |
+| 2026 | 26 / 98 | 26% | +43.7 | 46% so far | 51 | $414 | $674 so far |
+
+2026 counts starts from January to June, up to 28 October. All starts 2016 to 2025: 74% got a payout, first money on day 63, first payout $444, $3,073 after 12 months.
+
 **Win rate per year, trading every morning (one stop = one normal loss):**
 
 | Year | Wins / trades | Win rate | After costs, in stops | Longest losing run |
