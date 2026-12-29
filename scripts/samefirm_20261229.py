@@ -85,7 +85,16 @@ PZ1 = """        if funded and bal - F.buffer * K - kept >= (a.g2[2] if ahead el
             continue
 """
 s = sub(s, PZ0, "        if not eap:\n" + "".join("    " + x + "\n" for x in PZ0.splitlines()) + "        el" + PZ1.lstrip())
-s = sub(s, "rule=None):\n", "rule=None, eap=True):\n")
+s = sub(s, "rule=None):\n", "rule=None, eap=True, later=None, lv0=()):\n")
+s = sub(s, "(a.lv or F.lev)[funded] * K / PX[i])", "(lv0 if lv0 and not ever else a.lv or F.lev)[funded] * K / PX[i])")
+s = sub(s, "                isre = bool(F.off) and not isre\n", """                if later is not None and ever and F is not later:             # the next account is another programme of the firm
+                    F = later
+                    last, cyc, risk = len(F.evals), F.cyc if a.cyc < 0 else a.cyc > 0, (F.risk[0] * a.er, F.risk[1] * a.rf, F.risk[1] * a.rf0 * a.rf)
+                    wait, pwait, proc, arrive = ((v[e] if k in on else 0) for k, v in (("wait", F.wait), ("wait", F.pwait), ("proc", F.proc), ("arrive", F.arrive)))
+                    first, daybal = F.every if F.first < 0 else F.first, F.daybal and "daybal" in on
+                    frac = p["FRAC"] + (a.com + F.com) / 29919.25
+                isre = bool(F.off) and not isre
+""")
 exec(s, R.__dict__)
 
 RISK = {"Finotive": .0165, "Blueberry": .0125}
@@ -109,6 +118,8 @@ def setup():
         F, b = NOW[n]
         OLD_PAUSE.setdefault(n, NOW[n])
         NOW[n] = F, replace(b, cf2=.5)
+    F, b = NOW["Audacity Ability One 10K"]
+    NOW["Audacity Ability One 10K"] = replace(F, com=1. * 29919.25 / 27800), b   # $10 a lot at contract size 10 = 1 point at today's index, as in the tables (CFDSPECS)
     E1, now = R.E1, {n: F for n, (F, _) in NOW.items()}
     two = lambda t1, t2, d, m, days=0, pd=0: (E1(t1, d, m, days, pd), E1(t2, d, m, days, pd))
     ft, cm, au, ai, ws, fi, bb, fx = (now[k + " 10K"] for k in ("FTMO Swing", "CMC Direct", "Audacity Ability One", "AIFO 2-Step", "WSFunded Ultra", "Finotive 1-Phase", "Blueberry Prime", "FXIFY Pay Later 200K"))
@@ -206,7 +217,7 @@ fps = lambda o: (f"payout {o[:, 0].mean():5.1%} | day {np.nanmedian(o[:, 1]):3.0
 
 PRE = dict(c0=(.010, .014, .018, .024), m0=(0., .5, 1.), q0=(.7, 1.), f0=(.007, .010, .014, .018), k0=(0, 1))
 AFT = dict(c1=(.014, .018, .024), m1=(.5, 1.), f1=(.010, .014, .018, .024), g=((), (4, 1.25), (4, 1.5), (8, 1.5)))
-grid = lambda d: [dict(zip(d, v)) for v in itertools.product(*d.values())]
+grid = lambda d: [x for v in itertools.product(*d.values()) for x in [dict(zip(d, v))] if x.get("f1", 0.) * (x["g"][1] if x.get("g") else 1.) <= .0241]      # amendment 4: no trade above 2.4%
 
 
 def two_part(F, x, lv, top=1.):
@@ -216,6 +227,43 @@ def two_part(F, x, lv, top=1.):
     a = R.Arm(tab=tab, rf=r1(x["f1"]) / F.risk[1], rf0=1., cf=0., cf2=.5, pause=9., m=0., ask=True, st=1, nwait=F.news in ("5", "2"), lv=(lv, lv), g2=(*x["g"], 9.) if x["g"] else ())
     ch = [x["c0"] * (x["q0"] if j else 1.) for j in range(k)]
     return a, (lambda ph, b, clean, ev: r1(x["f0"]) * (clean or not x["k0"]) if ph == k else ch[ph] * (1. if clean else x["m0"]))
+
+
+def today(n):
+    """today's account as the first part: (rule until the first payout ever, size limits)"""
+    F, b = NOW[n]
+    last, r0 = len(F.evals), F.risk[1] * b.rf0 * b.rf
+    er = [F.risk[0] * b.er * (b.ph2 if j else 1.) for j in range(last)]
+
+    def rule(ph, bal, clean, ev):
+        if ph == last:
+            return r0 if clean or not b.cf else 0.
+        return b.tab[ph][N.band(bal, F.evals[ph][0], F.evals[ph][2]) + (0 if clean else 4)] if b.tab else er[ph]
+    return rule, b.lv or F.lev
+
+
+HYB = {"H1 FTMO": ("FTMO Swing 10K", "FTMO Standard"), "H2 CMC": ("CMC Direct 10K", "CMC Classic"), "H3 WSFunded": ("WSFunded Ultra 10K", "WSFunded 8+5"), "H4 FXIFY": ("FXIFY Pay Later 200K 10K", "FXIFY 1-Phase Static"),
+       "H5 Finotive": ("Finotive 1-Phase 10K", None)}
+
+
+def hybrid(h, x):
+    """(firm bought first, Arm after the first payout, keywords for run_s); x = "same": the second part is today's too (the check)"""
+    old, new = HYB[h]
+    P, b = NOW[old]
+    rule, lv0 = today(old)
+    F = P if new is None else CAND[new][1]
+    if x == "same":
+        return P, replace(b, ask=True), dict(rule=rule, lv0=lv0)
+    lv, top = 20. if new is None else max(CAND[new][2]), next((v for k, v in RISK.items() if old.startswith(k)), 1.)
+    one = replace(two_part(F, {**x, "c0": 0., "m0": 0., "q0": 1., "f0": 0., "k0": 1}, lv, top)[0], m=b.m)
+    return (F if h == "H1 FTMO" else P), one, dict(rule=rule, lv0=lv0, later=None if h in ("H1 FTMO", "H5 Finotive") else F)
+
+
+def job3(j):
+    k, h, x, e, q, sd, z, n = j
+    P, a = NOW[HYB[h][0]]
+    P, a, kw = (P, a, {}) if x is None else (P, replace(a, ask=True), {}) if x == "ref" else hybrid(h, x)
+    return k, np.array([N.stats(R.run_s(p, P, replace(a, end=1) if z else a, e, **kw)) for p in N.paths(q, sd, n)])
 
 
 def job2(j):
@@ -371,3 +419,49 @@ if __name__ == "__main__":
                 print(f"STAGE3|{n}|{'PASS' if ok else 'FAIL'}|profit {g[:, 0].mean():+.1%} (lowest {g[:, 0].min():+.1%}), own cash {g[:, 1].mean():+.1%}, {g[:, 2].mean():.0f} days sooner|worse in: {sorted(set(B_)) or 'nothing'}", flush=True)
             else:
                 print(f"EDGES|{n}|{'ok' if g[:, 0].min() >= -.01 else 'NOT ok'}|lowest {g[:, 0].min():+.1%}", flush=True)
+
+    if ARGS[0] in ("h2", "h3"):                                             # amendment 3: today's account until the first payout
+        for h in [list(HYB)[int(ARGS[1])]]:
+            old = HYB[h][0]
+            line = lambda o, x, w: f"   {show(w)} | {w[:, 0].mean() / o[:, 0].mean() - 1:+.1%} {X.worse(o, w) or 'not worse'} | {txt(x)}"
+            print(f"## {h} (now: {old}; afterwards {HYB[h][1] or 'the same at up to 20x'})", flush=True)
+            if ARGS[0] == "h2":
+                r = many([(w, h, w, "66", "16-23", 2210, z, 50) for w in ("ref", "same") for z in (False,)], job3)
+                print(f"check: second part = today's settings: {np.sum(~np.isclose(r['ref'], r['same'], equal_nan=True).all(1))} of 50 histories differ")
+
+                def test(xs, seeds, n=200):
+                    r = many([((None, sd), h, None, "66", "16-23", sd, False, n) for sd in seeds] + [((key(x), sd), h, x, "66", "16-23", sd, False, n) for x in xs for sd in seeds], job3)
+                    al = lambda k: np.concatenate([r[k, sd] for sd in seeds])
+                    return al(None), [(x, al(key(x))) for x in xs]
+                o, w = test(grid(AFT), (2214,))
+                ok = [v for v in sorted(w, key=lambda v: -v[1][:, 0].mean()) if not X.worse(o, v[1])]
+                w.sort(key=lambda v: -v[1][:, 0].mean())
+                xs = {key(x): x for x, _ in (ok[:4] + w[:6])}
+                o, w = test(list(xs.values())[:6], (2211, 2212, 2213, 2214))
+                w.sort(key=lambda v: -v[1][:, 0].mean())
+                print(f" four seeds\n now {show(o)}")
+                for x, v in w:
+                    print(line(o, x, v))
+                ok = [v for v in w if not X.worse(o, v[1])]
+                pick = (ok or w)[0][0]
+                pickle.dump(pick, open(f"{S_}/sfh_{h.split()[0]}.pkl", "wb"))
+                print(f"STAGE2|{h}|{'choice' if ok else 'nothing without a disadvantage; most profit'}|{txt(pick)}", flush=True)
+            else:
+                pick, edges, seeds = pickle.load(open(f"{S_}/sfh_{h.split()[0]}.pkl", "rb")), ("66",) if len(ARGS) < 3 else ("full", "bad"), range(2221, 2227)
+                r = many([((w, e, q, z, sd), h, pick if w else None, e, q, sd, z, 200) for w in (0, 1) for e in edges for q in N.POOLS for z in (False, True) for sd in seeds], job3)
+                al = lambda *k: np.concatenate([r[(*k, sd)] for sd in seeds])
+                G_, B_ = [], []
+                for e in edges:
+                    for q in N.POOLS:
+                        for z in (False, True):
+                            o, w = al(0, e, q, z), al(1, e, q, z)
+                            b = X.worse(o, w)
+                            G_.append((w[:, 0].mean() / o[:, 0].mean() - 1, w[:, 4].mean() / o[:, 4].mean() - 1))
+                            B_ += b
+                            c = f"{e:4s} {q} {'quick' if z else 'slow '}"
+                            print(f"{c} now {show(o)}\n{c} new {show(w)} | profit {G_[-1][0]:+.1%}, first year {G_[-1][1]:+.1%} | {b or 'nothing worse'}")
+                g = np.array(G_)
+                if edges == ("66",):
+                    print(f"STAGE3|{h}|{'PASS' if not B_ and g[:, 0].min() >= 0 and g[:, 0].mean() >= .05 else 'FAIL'}|profit {g[:, 0].mean():+.1%} (lowest {g[:, 0].min():+.1%}), first year {g[:, 1].mean():+.1%}|worse in: {sorted(set(B_)) or 'nothing'}|{txt(pick)}", flush=True)
+                else:
+                    print(f"EDGES|{h}|{'ok' if g[:, 0].min() >= -.01 else 'NOT ok'}|lowest {g[:, 0].min():+.1%}", flush=True)

@@ -74,3 +74,7 @@ Go on: FTMO Standard (+145%), CMC Classic (+88%), Audacity 2-Step (+21%, first m
 Known at each decision: whether a payout has been received; the programme is chosen when the next account is bought.
 **Search:** the second-part grid of amendment 2 (challenge 1.4 / 1.8 / 2.4%, messy mornings x0.5 / 1, funded 1.0 / 1.4 / 1.8 / 2.4% on clean mornings, x1.25 / 1.5 once 4 fees ahead or x1.5 once 8 fees ahead; Finotive funded at most 1.65%) on seed 2214, the best six on seeds 2211-2214, 2016-23, slow. Choice: most profit a year with nothing worse.
 **Decision:** stage 3 as registered: fresh seeds 2221-2226, both markets, slow and quick, nothing worse in all four cells, profit not lower anywhere and +5% on average; full and bad edge not below -1%. Check first: with the second part equal to today's settings the result equals today's account except for the Fed days.
+
+## Amendment 4 (29 Dec, before any stage 3)
+1. Audacity's commission ($10 a lot = 1 point) was missing in stages 1 and 2 on both sides; added, stage 2 repeated (+40%, first money day 141 -> 77, own cash 474 -> 237, nothing worse).
+2. The choice there risks 3.6% on a trade once 8 fees ahead. **No trade may risk more than 2.4%, steps included,** the biggest size in any file so far (discretionary bans on "excessive risk" at Audacity and "overleveraging" at FTMO). Stage 2 of Audacity is repeated with that limit; for the follow-up arms the limit applies to the choice as well. This only takes settings away.

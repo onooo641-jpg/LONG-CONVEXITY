@@ -1,0 +1,136 @@
+## Audacity 2-Step (now: Audacity Ability One 10K)
+ now  3,899 a year | first year  3,047 | first money day 144 | own cash  474 /  1606 | first payout 1560 | fees 1,310
+    4,380 a year | first year  3,977 | first money day  73 | own cash  237 /   948 | first payout  576 | fees   835 | +12.3% not worse | c0=0.024 m0=1 q0=1 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,363 a year | first year  3,929 | first money day  64 | own cash  237 /   890 | first payout  404 | fees   824 | +11.9% not worse | c0=0.024 m0=1 q0=1 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,348 a year | first year  3,924 | first money day  99 | own cash  395 /  1322 | first payout  876 | fees   859 | +11.5% not worse | c0=0.024 m0=1 q0=1 f0=0.018 k0=0 c1=0.024 m1=1 f1=0.018 g=()
+    4,335 a year | first year  3,875 | first money day 108 | own cash  395 /  1264 | first payout 1050 | fees   860 | +11.2% not worse | c0=0.024 m0=1 q0=0.7 f0=0.018 k0=0 c1=0.024 m1=1 f1=0.018 g=()
+ until the first payout, two more seeds
+ now  4,349 a year | first year  3,454 | first money day 127 | own cash  395 /  1524 | first payout 1559 | fees 1,328
+    4,727 a year | first year  4,521 | first money day  78 | own cash  237 /   915 | first payout  597 | fees   818 | +8.7% not worse | c0=0.024 m0=1 q0=0.7 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,704 a year | first year  4,433 | first money day  78 | own cash  237 /   869 | first payout  572 | fees   821 | +8.2% not worse | c0=0.024 m0=1 q0=1 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,670 a year | first year  4,361 | first money day  95 | own cash  316 /  1264 | first payout  896 | fees   836 | +7.4% not worse | c0=0.024 m0=1 q0=0.7 f0=0.018 k0=0 c1=0.024 m1=1 f1=0.018 g=()
+    4,661 a year | first year  4,312 | first money day  77 | own cash  237 /   869 | first payout  427 | fees   815 | +7.2% not worse | c0=0.024 m0=1 q0=1 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ all together, four seeds
+ now  4,123 a year | first year  3,256 | first money day 133 | own cash  395 /  1580 | first payout 1555 | fees 1,325
+    5,531 a year | first year  5,100 | first money day  77 | own cash  237 /  1027 | first payout  563 | fees 1,061 | +34.2% not worse | c0=0.024 m0=1 q0=0.7 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+    5,527 a year | first year  5,081 | first money day  74 | own cash  237 /   948 | first payout  561 | fees 1,063 | +34.1% not worse | c0=0.024 m0=1 q0=1 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+    5,527 a year | first year  5,073 | first money day  74 | own cash  237 /   948 | first payout  561 | fees 1,059 | +34.0% not worse | c0=0.024 m0=1 q0=1 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=(8, 1.5)
+    5,526 a year | first year  5,073 | first money day  77 | own cash  237 /  1027 | first payout  563 | fees 1,058 | +34.0% not worse | c0=0.024 m0=1 q0=0.7 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=(8, 1.5)
+  not worse:    5,531 a year | first year  5,100 | first money day  77 | own cash  237 /  1027 | first payout  563 | fees 1,061 | +34.2% not worse | c0=0.024 m0=1 q0=0.7 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+  not worse:    5,527 a year | first year  5,081 | first money day  74 | own cash  237 /   948 | first payout  561 | fees 1,063 | +34.1% not worse | c0=0.024 m0=1 q0=1 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+  not worse:    5,527 a year | first year  5,073 | first money day  74 | own cash  237 /   948 | first payout  561 | fees 1,059 | +34.0% not worse | c0=0.024 m0=1 q0=1 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=(8, 1.5)
+STAGE2|Audacity 2-Step|choice|c0=0.024 m0=1 q0=0.7 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+## FTMO Standard (now: FTMO Swing 10K)
+ now  2,058 a year | first year  1,724 | first money day 120 | own cash  196 /   784 | first payout  201 | fees   461
+    4,244 a year | first year  3,598 | first money day  58 | own cash  294 /  1274 | first payout  308 | fees 1,242 | +106.2% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,208 a year | first year  3,456 | first money day  84 | own cash  294 /  1275 | first payout  410 | fees 1,201 | +104.4% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.024 m0=0 q0=1 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,107 a year | first year  3,215 | first money day 102 | own cash  294 /  1272 | first payout  249 | fees 1,167 | +99.5% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.018 m0=0 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,192 a year | first year  3,456 | first money day  81 | own cash  294 /  1298 | first payout  271 | fees 1,192 | +103.7% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.024 m0=0 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ until the first payout, two more seeds
+ now  2,269 a year | first year  1,906 | first money day 112 | own cash  196 /   784 | first payout  238 | fees   459
+    4,439 a year | first year  3,624 | first money day 105 | own cash  197 /  1078 | first payout  209 | fees 1,113 | +95.7% ['bad-case cash', 'mean cash'] | c0=0.014 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,598 a year | first year  4,036 | first money day  84 | own cash  294 /  1156 | first payout  304 | fees 1,166 | +102.7% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.024 m0=0 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,570 a year | first year  3,970 | first money day  81 | own cash  294 /  1157 | first payout  207 | fees 1,158 | +101.4% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    4,514 a year | first year  3,788 | first money day  94 | own cash  294 /  1176 | first payout  288 | fees 1,148 | +99.0% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.018 m0=0 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ all together, four seeds
+ now  2,160 a year | first year  1,820 | first money day 115 | own cash  196 /   784 | first payout  225 | fees   459
+    5,468 a year | first year  4,815 | first money day  81 | own cash  294 /  1440 | first payout  294 | fees 1,514 | +153.2% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.024 m0=0 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+    5,436 a year | first year  4,765 | first money day  81 | own cash  294 /  1417 | first payout  294 | fees 1,511 | +151.7% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.024 m0=0 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.024 g=(8, 1.5)
+    5,423 a year | first year  4,683 | first money day  81 | own cash  294 /  1303 | first payout  207 | fees 1,504 | +151.1% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+    5,405 a year | first year  4,667 | first money day  81 | own cash  294 /  1307 | first payout  207 | fees 1,500 | +150.3% ['own cash', 'bad-case cash', 'mean cash'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.024 g=(8, 1.5)
+STAGE2|FTMO Standard|nothing without a disadvantage; nearest|c0=0.014 m0=0 q0=1 f0=0.007 k0=1 c1=0.018 m1=0.5 f1=0.01 g=(4, 1.5)
+## CMC Classic (now: CMC Direct 10K)
+ now  2,749 a year | first year  2,490 | first money day  39 | own cash  523 /  2126 | first payout  224 | fees 2,668
+    5,056 a year | first year  4,809 | first money day  39 | own cash  297 /  1287 | first payout  284 | fees 1,609 | +83.9% ['slow case'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=0 c1=0.024 m1=1 f1=0.018 g=()
+    5,038 a year | first year  4,757 | first money day  39 | own cash  297 /  1267 | first payout  193 | fees 1,599 | +83.2% ['slow case'] | c0=0.024 m0=1 q0=1 f0=0.007 k0=0 c1=0.024 m1=1 f1=0.018 g=()
+    5,068 a year | first year  4,845 | first money day  43 | own cash  297 /  1250 | first payout  396 | fees 1,622 | +84.4% ['days', 'slow case'] | c0=0.024 m0=1 q0=1 f0=0.014 k0=0 c1=0.024 m1=1 f1=0.018 g=()
+    5,065 a year | first year  4,834 | first money day  43 | own cash  297 /  1078 | first payout  279 | fees 1,594 | +84.2% ['days'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ until the first payout, two more seeds
+ now  3,091 a year | first year  2,993 | first money day  35 | own cash  447 /  1601 | first payout  254 | fees 2,617
+    5,352 a year | first year  5,116 | first money day  49 | own cash  297 /   988 | first payout  259 | fees 1,596 | +73.1% ['days', 'slow case'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=0 c1=0.024 m1=1 f1=0.018 g=()
+    5,322 a year | first year  5,032 | first money day  49 | own cash  297 /   990 | first payout  177 | fees 1,583 | +72.2% ['days', 'slow case'] | c0=0.024 m0=1 q0=1 f0=0.007 k0=0 c1=0.024 m1=1 f1=0.018 g=()
+    5,334 a year | first year  5,068 | first money day  50 | own cash  297 /  1082 | first payout  271 | fees 1,582 | +72.6% ['days', 'slow case'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    5,375 a year | first year  5,182 | first money day  51 | own cash  297 /   990 | first payout  403 | fees 1,589 | +73.9% ['days', 'slow case'] | c0=0.024 m0=1 q0=1 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ all together, four seeds
+ now  2,967 a year | first year  2,819 | first money day  38 | own cash  447 /  1714 | first payout  241 | fees 2,633
+    5,901 a year | first year  5,680 | first money day  46 | own cash  297 /  1188 | first payout  276 | fees 2,057 | +98.9% ['days', 'slow case'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=0 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+    5,889 a year | first year  5,652 | first money day  49 | own cash  297 /  1114 | first payout  279 | fees 2,042 | +98.5% ['days', 'slow case'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+    5,888 a year | first year  5,637 | first money day  46 | own cash  297 /  1188 | first payout  276 | fees 2,053 | +98.5% ['days', 'slow case'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=0 c1=0.024 m1=1 f1=0.024 g=(8, 1.5)
+    5,879 a year | first year  5,600 | first money day  46 | own cash  297 /  1239 | first payout  188 | fees 2,046 | +98.2% ['days', 'slow case'] | c0=0.024 m0=1 q0=1 f0=0.007 k0=0 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+STAGE2|CMC Classic|nothing without a disadvantage; nearest|c0=0.024 m0=1 q0=1 f0=0.01 k0=0 c1=0.024 m1=1 f1=0.024 g=(4, 1.5)
+## WSFunded 8+5 (now: WSFunded Ultra 10K)
+ now  2,450 a year | first year  2,146 | first money day 106 | own cash  237 /   948 | first payout  454 | fees   601
+    2,666 a year | first year  2,197 | first money day  95 | own cash  402 /  1499 | first payout  257 | fees 1,211 | +8.8% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.014 m0=1 q0=0.7 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,621 a year | first year  2,042 | first money day 108 | own cash  348 /  1678 | first payout  255 | fees 1,182 | +7.0% ['days', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,682 a year | first year  2,238 | first money day  79 | own cash  428 /  1612 | first payout  256 | fees 1,230 | +9.4% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=0.5 q0=0.7 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,696 a year | first year  2,280 | first money day  80 | own cash  435 /  1659 | first payout  392 | fees 1,249 | +10.0% ['own cash', 'bad-case cash', 'mean cash', 'year 1'] | c0=0.024 m0=0.5 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ until the first payout, two more seeds
+ now  2,734 a year | first year  2,457 | first money day 100 | own cash  254 /  1027 | first payout  455 | fees   586
+    3,045 a year | first year  2,518 | first money day  99 | own cash  348 /  1305 | first payout  252 | fees 1,176 | +11.4% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,071 a year | first year  2,607 | first money day  92 | own cash  348 /  1435 | first payout  230 | fees 1,203 | +12.3% ['own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.014 m0=1 q0=0.7 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,140 a year | first year  2,751 | first money day  78 | own cash  348 /  1532 | first payout  312 | fees 1,233 | +14.9% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0.5 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,089 a year | first year  2,656 | first money day  78 | own cash  348 /  1570 | first payout  234 | fees 1,221 | +13.0% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0.5 q0=0.7 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ all together, four seeds
+ now  2,617 a year | first year  2,376 | first money day  99 | own cash  237 /   950 | first payout  428 | fees   591
+    3,195 a year | first year  2,873 | first money day  77 | own cash  389 /  1584 | first payout  324 | fees 1,328 | +22.1% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0.5 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.024 g=()
+    3,181 a year | first year  2,826 | first money day  77 | own cash  348 /  1566 | first payout  324 | fees 1,343 | +21.6% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0.5 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=(8, 1.5)
+    3,158 a year | first year  2,778 | first money day  77 | own cash  348 /  1532 | first payout  324 | fees 1,296 | +20.6% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0.5 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=(4, 1.25)
+    3,133 a year | first year  2,697 | first money day  88 | own cash  364 /  1653 | first payout  239 | fees 1,296 | +19.7% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.014 m0=1 q0=0.7 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.024 g=()
+STAGE2|WSFunded 8+5|nothing without a disadvantage; nearest|c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.014 m1=0.5 f1=0.01 g=(4, 1.5)
+## Finotive 2-Step (now: Finotive 1-Phase 10K)
+ now  3,692 a year | first year  3,483 | first money day  50 | own cash  330 /  1226 | first payout  353 | fees 1,771
+    3,469 a year | first year  3,089 | first money day  52 | own cash  417 /  1626 | first payout  348 | fees 1,810 | -6.0% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.018 m0=1 q0=0.7 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,539 a year | first year  3,289 | first money day  50 | own cash  400 /  1682 | first payout  603 | fees 1,847 | -4.1% ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=0.7 f0=0.018 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,520 a year | first year  3,235 | first money day  50 | own cash  427 /  1769 | first payout  513 | fees 1,844 | -4.7% ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=0.7 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,521 a year | first year  3,239 | first money day  49 | own cash  476 /  1800 | first payout  447 | fees 1,849 | -4.6% ['slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=1 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ until the first payout, two more seeds
+ now  3,998 a year | first year  3,852 | first money day  43 | own cash  330 /  1310 | first payout  384 | fees 1,777
+    3,874 a year | first year  3,578 | first money day  51 | own cash  400 /  1504 | first payout  347 | fees 1,811 | -3.1% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,874 a year | first year  3,577 | first money day  51 | own cash  400 /  1514 | first payout  349 | fees 1,803 | -3.1% ['days', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=0.7 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,901 a year | first year  3,655 | first money day  52 | own cash  400 /  1560 | first payout  496 | fees 1,814 | -2.4% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=0.7 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,846 a year | first year  3,497 | first money day  52 | own cash  400 /  1500 | first payout  249 | fees 1,793 | -3.8% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ all together, four seeds
+ now  3,864 a year | first year  3,701 | first money day  46 | own cash  330 /  1241 | first payout  358 | fees 1,777
+    3,711 a year | first year  3,465 | first money day  51 | own cash  400 /  1600 | first payout  484 | fees 1,821 | -4.0% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=0.7 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,711 a year | first year  3,465 | first money day  51 | own cash  400 /  1600 | first payout  484 | fees 1,821 | -4.0% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=0.7 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.024 g=()
+    3,690 a year | first year  3,407 | first money day  50 | own cash  400 /  1600 | first payout  332 | fees 1,815 | -4.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    3,690 a year | first year  3,407 | first money day  50 | own cash  400 /  1600 | first payout  332 | fees 1,815 | -4.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.024 g=()
+STAGE2|Finotive 2-Step|nothing without a disadvantage; nearest|c0=0.024 m0=1 q0=0.7 f0=0.01 k0=1 c1=0.014 m1=0.5 f1=0.01 g=(4, 1.5)
+## FTMO 1-Step (now: FTMO Swing 10K)
+ now  2,058 a year | first year  1,724 | first money day 120 | own cash  196 /   784 | first payout  201 | fees   461
+    2,465 a year | first year  1,976 | first money day 144 | own cash  522 /  2123 | first payout 1094 | fees 1,239 | +19.8% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,368 a year | first year  1,721 | first money day 172 | own cash  435 /  1977 | first payout 1056 | fees 1,180 | +15.1% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.01 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,439 a year | first year  1,895 | first money day 168 | own cash  435 /  1978 | first payout 1084 | fees 1,200 | +18.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.014 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,523 a year | first year  2,138 | first money day 140 | own cash  609 /  2488 | first payout 1119 | fees 1,318 | +22.6% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=1 q0=1 f0=0.007 k0=0 c1=0.024 m1=1 f1=0.018 g=()
+ until the first payout, two more seeds
+ now  2,269 a year | first year  1,906 | first money day 112 | own cash  196 /   784 | first payout  238 | fees   459
+    2,863 a year | first year  2,407 | first money day 141 | own cash  435 /  2088 | first payout 1107 | fees 1,239 | +26.2% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.018 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,738 a year | first year  2,152 | first money day 170 | own cash  348 /  1822 | first payout 1090 | fees 1,178 | +20.7% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.01 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,884 a year | first year  2,445 | first money day 133 | own cash  435 /  2252 | first payout 1102 | fees 1,256 | +27.1% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,764 a year | first year  2,174 | first money day 165 | own cash  435 /  1914 | first payout 1085 | fees 1,191 | +21.8% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'year 1', 'red'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ all together, four seeds
+ now  2,160 a year | first year  1,820 | first money day 115 | own cash  196 /   784 | first payout  225 | fees   459
+    2,817 a year | first year  2,289 | first money day 137 | own cash  348 /  1227 | first payout 1096 | fees 1,026 | +30.5% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.01 g=(4, 1.5)
+    2,802 a year | first year  2,254 | first money day 137 | own cash  348 /  1227 | first payout 1096 | fees 1,005 | +29.7% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.01 g=(8, 1.5)
+    2,798 a year | first year  2,269 | first money day 143 | own cash  348 /  1227 | first payout 1096 | fees 1,014 | +29.6% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.018 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.01 g=(4, 1.5)
+    2,794 a year | first year  2,252 | first money day 143 | own cash  348 /  1218 | first payout 1096 | fees   991 | +29.4% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.018 m0=1 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.01 g=(8, 1.5)
+STAGE2|FTMO 1-Step|nothing without a disadvantage; nearest|c0=0.024 m0=1 q0=1 f0=0.007 k0=1 c1=0.014 m1=1 f1=0.01 g=()
+## FXIFY 1-Phase Static (now: FXIFY Pay Later 200K 10K)
+ now  1,490 a year | first year  1,119 | first money day 150 | own cash  126 /   435 | first payout  505 | fees   314
+    1,888 a year | first year  1,463 | first money day 120 | own cash  403 /  1427 | first payout  588 | fees 1,050 | +26.8% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.018 m0=0 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    1,897 a year | first year  1,472 | first money day 121 | own cash  436 /  1436 | first payout  588 | fees 1,054 | +27.3% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0 q0=1 f0=0.01 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    1,897 a year | first year  1,459 | first money day 128 | own cash  436 /  1526 | first payout  707 | fees 1,055 | +27.3% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.018 m0=0 q0=1 f0=0.014 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    1,883 a year | first year  1,418 | first money day 121 | own cash  381 /  1542 | first payout  380 | fees 1,049 | +26.4% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ until the first payout, two more seeds
+ now  1,661 a year | first year  1,277 | first money day 135 | own cash   99 /   420 | first payout  515 | fees   312
+    2,077 a year | first year  1,713 | first money day 116 | own cash  338 /  1544 | first payout  428 | fees 1,062 | +25.0% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,069 a year | first year  1,676 | first money day 120 | own cash  341 /  1544 | first payout  431 | fees 1,061 | +24.6% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.018 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,057 a year | first year  1,653 | first money day 129 | own cash  338 /  1544 | first payout  433 | fees 1,047 | +23.8% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.014 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+    2,033 a year | first year  1,625 | first money day 137 | own cash  327 /  1435 | first payout  399 | fees 1,017 | +22.4% ['days', 'slow case', 'own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.01 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=()
+ all together, four seeds
+ now  1,589 a year | first year  1,221 | first money day 136 | own cash   99 /   420 | first payout  515 | fees   314
+    2,014 a year | first year  1,652 | first money day 115 | own cash  327 /  1526 | first payout  397 | fees 1,084 | +26.8% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=(4, 1.25)
+    2,006 a year | first year  1,635 | first money day 115 | own cash  327 /  1544 | first payout  401 | fees 1,082 | +26.3% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.018 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=(4, 1.25)
+    2,000 a year | first year  1,615 | first money day 115 | own cash  327 /  1386 | first payout  397 | fees 1,062 | +25.9% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.014 g=(8, 1.5)
+    1,999 a year | first year  1,640 | first money day 115 | own cash  327 /  1526 | first payout  397 | fees 1,091 | +25.8% ['own cash', 'bad-case cash', 'mean cash', 'red'] | c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.018 g=(8, 1.5)
+STAGE2|FXIFY 1-Phase Static|nothing without a disadvantage; nearest|c0=0.024 m0=0 q0=1 f0=0.007 k0=1 c1=0.024 m1=1 f1=0.014 g=(8, 1.5)
