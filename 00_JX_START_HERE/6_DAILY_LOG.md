@@ -5,7 +5,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 29 Dec
 
-- **TradingView script:** draws the bot's trade by itself every evening ([`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt)). Same entry, direction and kind of ending as the backtest on 224 of 224 days; its stop can be a few points off. Rewritten once so a phone can paste it. No change to profit.
+- **TradingView script:** draws the bot's trade by itself every evening ([`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt)). Same entry, direction and kind of ending as the backtest on 224 of 224 days; its stop can be a few points off. Rewritten once so a phone can paste it. It runs on your phone.
+- **Trial trade 2 (by the market):** buy at 27,901, stopped at 27,842 at 1:01am, one normal loss. The same trade the backtest rule gives. Still to confirm in MT5's History tab. No change to profit.
 
 **All $10K accounts searched again (you asked for more profit, faster and with less money, nothing worse):**
 - **CMC: $2,924 / $3,132 -> $5,637 / $6,009 a year.** 2.4% a trade after the first payout, and later accounts are the cheaper Classic ($99). First money and first payout stay the same. The CMC bot can do it already.
