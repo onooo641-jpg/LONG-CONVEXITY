@@ -2,14 +2,14 @@
 import multiprocessing as mp
 import sys
 
-sys.argv = sys.argv[:1]
+ARGS, sys.argv = sys.argv[1:], sys.argv[:1]
 
 import numpy as np
 
 import scripts.fp93_20261229 as F
 
 C, N = F.C, F.N
-RATES = (None, .175, .15, .125, .10, 1 / 15)
+RATES = tuple(float(x) for x in ARGS) or (None, .175, .15, .125, .10, 1 / 15)
 
 
 def job(j):

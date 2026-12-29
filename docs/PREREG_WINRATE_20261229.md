@@ -7,3 +7,5 @@
 
 ## Result (29 Dec 2026)
 History: 2,780 trades, 19.6% win, every year 16 to 22%; worst 60 in a row 8.3%, worst 125 13.6%, worst 250 15.6%. Plan C on $154: payout chance 74 / 88% at the plan's table, 63 / 73% at 17.5%, 45 / 44% at 15%, 34 / 26% at 12.5%, 21 / 18% at 10%, 4 / 5% at 1 in 15. The average after a year reaches zero at about 10 to 12% wins. `docs/jx_runs/winrate_20261229.txt`.
+
+**Added on Jx's question (29 Dec), same method and seeds, information only:** 17% and 16%. `COSTLIM=1 uv run python -u -W ignore -m scripts.winrate_20261229 .17 .16`
