@@ -102,3 +102,8 @@ No third look. The two passes need an account at CMC, whose bot has not yet been
 
 ## Repeats
 FTMO stage 2 and the three last looks were run a second time: identical output, byte for byte.
+
+## Amendment 3 (29 Dec, written before the run): the passes on prices nobody tuned on, Nasdaq 2013-15
+As SAMEFIRM amendment 5: `scripts/extras1315_20261229.py`, builder of PLAN1015 (checked on 2016-23 first, at most 10% away), 57% edge, slow calendars, 800 histories, today's plan against the plan with the pass, at FTMO, CMC and Finotive.
+Fed days of 2013-15 for FTMO's Standard type: the Fed's published decision dates, minutes three weeks later. Blueberry Flex is left out: its news-day list does not go back that far.
+Reading: the passes stand or fall with their registered stages. If a changed plan loses money on 2013-15 it is shown only as a choice; if it earns less there than today's plan, the pages say so.
