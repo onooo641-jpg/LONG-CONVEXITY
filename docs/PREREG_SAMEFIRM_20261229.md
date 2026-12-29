@@ -105,3 +105,13 @@ Closed. No second grid.
 ## Amendment 5 (29 Dec, written before the run): prices nobody tuned on, Nasdaq 2013-15
 Why: on 22 December Audacity's 2-Step at $100K (1% risk rules of that time, every morning also when funded) lost money on NQ 2013-15. The rules above do not contain those years, so both passes and plan C are now run on them: `scripts/samefirm1315_20261229.py`, builder of PLAN1015 (checked on 2016-23 first, at most 10% away from the table), 57% edge, slow calendars, 800 histories.
 Reading: the pass stands or falls with stage 3 as registered. If a new plan **loses money** on 2013-15, it is shown only as a choice. If it earns less than the firm's old plan there, the pages say so.
+
+**Result (800 histories each, builder check -0.3% to +3.3%: ok; `docs/jx_runs/samefirm1315_20261229.txt`):** both new plans make money on 2013-15 and more than the old ones.
+
+| Nasdaq 2013-15 | Old plan, a year | New plan, a year | First money day | Own cash typical / bad | Below zero after a year |
+|---|---|---|---|---|---|
+| Audacity (Ability One -> 2-Step) | $2,688 | **$3,378 (+26%)** | 182 -> 107 | 711 / 2,518 -> 395 / 1,738 | 31% -> 19% |
+| CMC (Direct -> Direct, later Classic) | $1,903 | **$3,504 (+84%)** | 46 -> 46 | 596 / 2,304 -> 596 / 1,982 | 22% -> 18% |
+| FundingPips (every morning -> plan C) | $2,916 | $2,821 (-3%) | 73 -> 98 | 145 / 583 -> 145 / 511 | 5% -> 8%; with $154: payout 59% -> **66%** |
+
+The 2-Step's loss of 22 December came from the old rules (no clean mornings when funded, old size limits), not from the programme.

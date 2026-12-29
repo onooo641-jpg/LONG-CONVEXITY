@@ -67,7 +67,8 @@ if __name__ == "__main__":
         b, t = P.table(P.bars("NQ"), lo, hi, px0)
         P.install(b, t, ref, px0)
         gone = keep - set(N._P)
-        assert gone <= {"fedday"}, gone                                     # only FTMO's Standard type uses it
+        assert gone <= {"fedday", "fomc", "skip", "cal2", "NEW"}, gone      # used only at FTMO Standard, AIFO, Blueberry Flex and WSFunded; a missing one would stop the run
+        N._P["NEW"] = {"": np.zeros(len(t), bool)}                           # Audacity and CMC have no news rule; FundingPips' simulator uses PLAN1015's own
         N.POOLS["now"] = (lo, hi)
         o = show(f"\nNQ {lo[:4]}-{int(hi[2:4]) - 1}", "now", h)
         if lo[:4] == "2016":

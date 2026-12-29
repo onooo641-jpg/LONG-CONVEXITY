@@ -1,5 +1,5 @@
 """The $10K table after the checks of 29 December (docs/PREREG_SAMEFIRM_20261229.md, part "Table"): pause and later-account risk as in the settings files, FundingPips' news and
-pay-day fixes, the firms' free growth, the two new programmes. COSTLIM=1 uv run python -u -m scripts.firms10k_20261229 table | budget | extras | big"""
+pay-day fixes, the firms' free growth, the two new programmes. COSTLIM=1 uv run python -u -m scripts.firms10k_20261229 table [names] | costs | budget | audit | extras | aifo5"""
 import multiprocessing as mp
 import sys
 from dataclasses import replace
@@ -66,6 +66,17 @@ def extra(j):
     return (n, q, z, s), np.array([N.stats(R.run_s(p, F, replace(a, end=1) if z else a, "66", G=plan)) for p in N.paths(q, s)])
 
 
+def costs(j):
+    """profit a year with a 2.5% card fee on every purchase and $10 + 2% off every payout (as in CFDHIDDEN)"""
+    n, q, s, on = j
+    R.XFER = N.XFER = (10., .02) if on else ()
+    out = []
+    for p in N.paths(q, s):
+        e = run(n, p)
+        out.append(N.stats(([(t, v * (1.025 if on and v < 0 else 1.)) for t, v in e[0]], *e[1:])))
+    return j, np.array(out)
+
+
 def pay(j):
     """a fixed budget: (first payout came, its day, its size, first 365 days, long run) per history; a fee given back is no payout"""
     n, usd, q, z, s = j
@@ -93,12 +104,19 @@ if __name__ == "__main__":
                         k = [(n, q, z, s, w) for s in SEEDS(n)]
                         if k[0] in r:
                             print(line(n, q, z, w, np.concatenate([r[x] for x in k])), flush=True)
+    if ARGS[0] == "costs":
+        r = pool(costs, [(n, q, s, on) for n in V for q in N.POOLS for s in SEEDS(n) for on in (0, 1)])
+        for n in V:
+            for q in N.POOLS:
+                a, b = (np.concatenate([r[n, q, s, on] for s in SEEDS(n)]) for on in (0, 1))
+                print(f"{n:26s} {q} | before costs {a[:, 0].mean():6,.0f} a year | after {b[:, 0].mean():6,.0f} ({b[:, 0].mean() / a[:, 0].mean() - 1:+.1%}) | own cash {N.med(a[:, 3]):.0f} -> {N.med(b[:, 3]):.0f} | below zero after a year {np.mean(b[:, 4] < 0):.1%}", flush=True)
     if ARGS[0] == "budget":                                                 # what a limited budget buys: FundingPips two tries against the two new plans
         for n, usd in ((FP, 154), (AUD, 79), (AUD, 158), (CMC, 149), (CMC, 298)):
             for q in N.POOLS:
                 for z in (False, True):
                     x = np.concatenate([v for _, v in sorted(pool(pay, [(n, usd, q, z, s) for s in range(2231, 2235)]).items())])
-                    print(f"{n:22s} ${usd} {q} {('slow', 'quick')[z]:5s} | payout {x[:, 0].mean():5.1%} | day {np.nanmedian(x[:, 1]):3.0f} | first payout {np.nanmedian(x[:, 2]):5.0f} | first year {x[:, 3].mean():6,.0f} | below zero {np.mean(x[:, 3] < 0):5.1%}", flush=True)
+                    print(f"{n:22s} ${usd} {q} {('slow', 'quick')[z]:5s} | payout {x[:, 0].mean():5.1%} | day {np.nanmedian(x[:, 1]):3.0f} | first payout {np.nanmedian(x[:, 2]):5.0f} | first year {x[:, 3].mean():6,.0f} | below zero {np.mean(x[:, 3] < 0):5.1%} | "
+                          f"paid by day 30/45/60/90/120: {' / '.join(f'{np.mean(x[:, 1] <= v):.0%}' for v in (30, 45, 60, 90, 120))}", flush=True)
     if ARGS[0] == "audit":
         for n in (AUD, CMC):
             r = pool(audit, [(n, q, s) for q in N.POOLS for s in range(331, 335)])
@@ -107,6 +125,12 @@ if __name__ == "__main__":
                 y = x[x[:, 0] == f]
                 print(f"{n:22s} {lab:9s} {len(y):6d} trades | planned loss middle {np.median(y[:, 1]):.2%}, most {y[:, 1].max():.2%} | open loss 99% {np.quantile(y[:, 2], .99):.2%}, worst {y[:, 2].max():.2%} | "
                       f"position x account: middle {np.median(y[:, 3]):.1f}, 99% {np.quantile(y[:, 3], .99):.1f}, most {y[:, 3].max():.1f}")
+    if ARGS[0] == "aifo5":                                                  # AIFO's commission is not published: $5 a lot at $1 a point = 5 points a trade
+        F, a, _, pl = V[n := "AIFO 2-Step 10K"]
+        r = pool(extra, [(c, F, replace(a, com=c), pl, q, False, s) for c in (0., 5.) for q in N.POOLS for s in range(311, 315)])
+        for c in (0., 5.):
+            for q in N.POOLS:
+                print(line(n, q, False, f"${c:.0f} a lot", np.concatenate([r[c, q, False, s] for s in range(311, 315)])), flush=True)
     if ARGS[0] == "extras":
         fi, bf, ft = "Finotive 1-Phase 10K", "BrightFunded 10K", "FTMO Swing 10K"
         E1 = R.E1

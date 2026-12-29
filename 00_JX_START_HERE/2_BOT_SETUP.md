@@ -19,7 +19,7 @@ START installs MT5 if it isn't there (press **Finish**; press **Cancel** when MT
 
 | What happened | What the PC does alone | What only you can do |
 |---|---|---|
-| New account bought, or passed | Loads the right settings (bought account: clean mornings only until your first payout, then every morning) | Log in to it once in MT5, tick **Save password** |
+| New account bought, or passed | Loads the right settings (bought account: clean mornings only until your first payout, then every morning) | Log in to it once in MT5, tick **Save password**. After a pass also: FundingPips' ID check, and sign the agreement they email you **the same day** (the funded account opens only after both) |
 | Account reset | Back to challenge settings | Press Reset and pay |
 | Payout | Counts it, changes the risk | Press the payout button |
 | Failed, second try failed, one year over, new holiday calendar | Tells you what to do next | Decide and pay |
@@ -76,8 +76,47 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 - **File > Open Data Folder > MQL5 > Files > `opening_drive_journal.csv`** has a `start` line that says `challenge`, `risk 1.40` and `server offset 120 min` (180 in US summer time).
 - The **Experts** tab at the bottom shows no red errors.
 
+## Other $10K accounts: which file, when (29 Dec)
+Only if you buy there. **Download the files again from [`presets/`](presets/), several changed on 29 December.** Load the next file on a day with no open trade. Once an account at that firm has paid you, every later account there uses the "after the first payout" file from its first funded day.
+
+| Account | Challenge | Phase 2 | Funded, until the first payout | After the first payout |
+|---|---|---|---|---|
+| **Audacity Ability Challenge 2-Step** ($79, new) | `audacity2step10k_challenge` (2.4%) | `audacity2step10k_challenge_phase2` (2.4%) | `audacity2step10k_funded` (1.8%) | `audacity2step10k_funded_after_first_payout` (2.4%) |
+| **AIFO 2-Step** | `aifo10k_challenge` (up to 2.4%) | `aifo10k_challenge_phase2` | `aifo10k_funded` (1.125%) | `aifo10k_funded_after_first_payout` (1.5%); `aifo10k_funded_once_1264_ahead` (2.25%) while payouts are $1,264 or more above all fees |
+| **Finotive 1-Phase** | `finotive10k_challenge` (2.4%) | - | `finotive10k_funded` (1%) | `finotive10k_funded_after_first_payout` (1.5%) |
+| **Blueberry Prime** | `blueberry_prime10k_challenge` (2.4%) | `blueberry_prime10k_challenge_phase2` (2.4%) | `blueberry_prime10k_funded` (0.94%, every morning) | `blueberry_prime10k_funded_after_first_payout` (2.34%) |
+| **Blueberry Flex** | `blueberry_flex10k_challenge` (0.75%) | - | `blueberry_flex10k_funded` (0.75%, every morning) | same file |
+| **WSFunded Ultra** | `wsfunded10k_challenge` (2.4%) | `wsfunded10k_challenge_phase2` (2.4%) | `wsfunded10k_funded` (1.875%) | same file |
+| **FTMO 2-Step Swing** | `ftmo10k_challenge` (up to 2.4%) | `ftmo10k_challenge_phase2` | `ftmo10k_funded` (0.84%) | `ftmo10k_funded_after_first_payout` (0.9%); `ftmo10k_funded_once_392_ahead` (1.125%) while payouts are $392 or more above all fees |
+| **BrightFunded Bright** (its own $10K files, new) | `brightfunded10k_challenge` (1.95%) | `brightfunded10k_challenge_phase2` (1.95%) | `brightfunded10k_funded` (1.41%) | `brightfunded10k_funded_after_first_payout` (1.875%) |
+| **FXIFY Pay Later** | `fxify10k_challenge` (1.5%) | - | `fxify10k_funded` (0.5%) | `fxify10k_funded_after_first_payout` (0.75%) |
+| **CMC** | its own bot, [see below](#cmc-its-own-bot-27-dec) | | | |
+
+Funded files trade clean mornings only, except where the table says every morning.
+
+**What you do by hand:**
+- **Missing trading days.** If the target is reached early, the bot stops. Then open and close one tiny trade on each missing day: Audacity 2-Step, FTMO and WSFunded want 4 trading days per phase, AIFO 3. At WSFunded with a stop loss and longer than 60 seconds.
+- **Payouts:** ask on the first allowed day, also when the bot didn't trade that morning. Audacity from $110 of profit (then your $79 comes back with it), Finotive from $200, the others from the firm's smallest amount.
+- **Audacity:** buy the **2-Step**, not Ability One. Put the bot on **TECH100**. An ID check is required. Above $1,000 of profit in 30 days you keep 85% instead of 75%.
+- **AIFO:** check the commission first ([question 1](5_QUESTIONS_TO_CHECK.md)). One account only. When an account ends and your AIFO payouts are at least **$632 more than all AIFO fees**, tick **90% split** and **Fast Payout** for the next one (about $103 instead of $79). It allows a VPS with a fixed IP.
+- **FTMO:** choose type **Swing**. **BrightFunded:** choose **MT5**; it wants 3 profitable days per phase, the bot waits for them. **Blueberry Flex:** needs the news file (bottom of this page).
+- FTMO and FXIFY ban "overleveraging" and Audacity "lot size abuse", all without a number. At any warning, stop the bot and tell me.
+
+### If the firm raises your account (29 Dec)
+Some firms make a good funded account bigger for free. The bot must be told: on a day with no open trade click the chart, press **F7**, set `InpAccountSize` to the new size (for example 12500) and press OK. If you forget it, the bot just keeps trading the old, smaller size.
+
+| Firm | When | What you get |
+|---|---|---|
+| AIFO | 4 months in a row without a failure, at least 4 payouts in them | Double size, 90% split |
+| Audacity | At least 2.5% profit in each of three months in a row, and one payout | Double size. Don't trade until it is done |
+| FTMO | 4 months, 10% profit, 2 payouts | 25% more, 90% split |
+| Blueberry (both) | 3 months in a row, 10% profit, 4 payouts | 25% more |
+| WSFunded | 15% within 3 months, 3 payouts | 25% more |
+| BrightFunded | A fixed period of 4 months: 10%, 2 good months, 2 payouts. You have to ask for it | 30% more |
+| FundingPips, CMC, FXIFY | No such plan. Finotive's can't be reached with this bot | - |
+
 ## New in v1.37 (26 Dec): two accounts, one evening
-Only needed if you buy a second account. Which firm first: see the [dashboard table](1_DASHBOARD.md#two-10k-accounts-best-order-26-dec). With one account nothing changes, and v1.35 settings files still work.
+Only needed if you buy a second account. Which firm first: see the [dashboard table](7_OLDER_RESULTS.md#two-10k-accounts-best-order-26-dec). With one account nothing changes, and v1.35 settings files still work.
 
 **When to buy the second:** after the first payout, once payouts are at least $385 ahead of all fees ($308 left after paying $77).
 1. Install MT5 a second time in another folder, on the same PC, and log in the second account there. FundingPips doesn't allow a VPS.
@@ -95,33 +134,31 @@ Only needed if you buy a second account. Which firm first: see the [dashboard ta
 ## New in v1.35 (25 Dec): challenge size by balance, FTMO $10K. Download the bot and all settings files again
 
 - New inputs `InpChalClean` and `InpChalMessy`: four challenge risks for four balance bands: far below the start, a bit below it, above it, and past half of the target. The size never goes up after a loss.
-- **FTMO $10K:** `ftmo10k_challenge` uses 2.4% on clean mornings and 2.3% to 2.4% on messy ones; `ftmo10k_challenge_phase2` uses 2.3% to 2.4% on clean mornings and skips messy ones until half of the target is reached. The challenge keeps the 6x size limit, so the real loss at the stop is usually under 1%.
-- FTMO still wants 4 trading days per phase: open and close one tiny trade by hand on each missing day.
-- **AIFO $10K (files added 25 Dec), in this order:** `aifo10k_challenge`, `aifo10k_challenge_phase2`, `aifo10k_funded`, `aifo10k_funded_after_first_payout`, and `aifo10k_funded_once_1264_ahead` once payouts are $1,264 more than all fees. Go back one file if you drop below $1,264. **Before buying:** open their free trial and send the US100 Specification screenshot (commission, contract size). Up to $5 a lot at contract size 1 is fine.
-- **Finotive, FTMO and FXIFY $10K changed (25 Dec, bigger size limit). Download these files again:**
-  - **Finotive:** `finotive10k_challenge` (2.4%), `finotive10k_funded` (1%, clean mornings only), `finotive10k_funded_after_first_payout` (1.5%). Size limit 12 times the account; Finotive's own is 30 at $10K (12.5 at $100K). Ask for a payout only from $200 profit; the bot pauses at +5% until you're paid.
-  - **FTMO:** `ftmo10k_challenge`, `ftmo10k_challenge_phase2`, `ftmo10k_funded` (0.84%), `ftmo10k_funded_after_first_payout` (0.9%, new), `ftmo10k_funded_once_392_ahead` (1.125%, new) once payouts are $392 more than all fees. Funded size limit 10 times the account; no more pause at +3%.
-  - **FXIFY:** `fxify10k_challenge` (1.5%), `fxify10k_funded` (0.5%), `fxify10k_funded_after_first_payout` (0.75%). Size limit 6.67 times the account.
-  - FTMO and FXIFY ban "overleveraging" without a number. At any warning, stop the bot and tell me.
-- **AIFO upgrades (26 Dec):** when an account ends and your AIFO payouts are at least **$632 more than all AIFO fees**, tick **90% split** and **Fast Payout** when you buy the next one (about $103 instead of $79). Below $632 ahead, buy the plain one. Bot files stay the same. With Fast Payout you can ask every day after the first payout.
-- **Audacity $10K (files added 26 Dec), in this order:** `audacity10k_challenge`, `audacity10k_funded`, `audacity10k_funded_after_first_payout`, and `audacity10k_funded_once_632_ahead` once payouts are $632 more than all fees. Put the bot on **TECH100**. $100K: `audacity_challenge`, `audacity_funded`, `audacity_funded_after_first_payout`.
-- **Audacity $10K:** ask for a payout when the profit is at least 10% ($1,000) if you can: you then keep 85% instead of 75%. The bot files don't change.
-- AIFO wants 3 trading days per phase: open and close one tiny trade by hand on each missing day. Buy one AIFO account only. It allows a VPS with a fixed IP, so your PC wouldn't have to be on.
-- **CMC:** has its own bot, see [below](#cmc-its-own-bot-27-dec).
+- **FTMO $10K:** 2.4% on clean mornings and 2.3% to 2.4% on messy ones in phase 1; 2.3% to 2.4% on clean mornings in phase 2, messy ones only after half of the target. The challenge keeps the 6x size limit, so the real loss at the stop is usually under 1%.
+- Files for every $10K account: see the [table above](#other-10k-accounts-which-file-when-29-dec).
+- $100K at Audacity (Ability One): `audacity_challenge`, `audacity_funded`, `audacity_funded_after_first_payout`.
 - All other files behave as before.
 
 ## CMC: its own bot (27 Dec)
 Not MT5: CMC runs on Match-Trader. FundingPips goes first, so this can wait.
 
-1. Buy (or start a trial of) the **Direct $10K, one step**. Choose leverage **1:100**. CMC's site shows no free trial at the moment, only its terms mention one.
+1. Buy (or start a trial of) the **Direct $10K, one step**. Choose leverage **1:100**; it can't be changed later. CMC's site shows no free trial at the moment, only its terms mention one.
 2. In CMC's platform: menu, **API Access**, make a key with **full access**, 1 year. Copy it.
-3. Download [CmcBot.zip](CmcBot.zip), right-click, Extract All, double-click **START**.
-4. Answer the questions and paste the key into that window. **It stays on your PC. Never send it to anyone, also not to me.**
+3. Download [CmcBot.zip](CmcBot.zip) (new version, 29 Dec), right-click, Extract All, double-click **START**.
+4. Answer the questions (first account: Classic **N**, funded **N**) and paste the key into that window. **It stays on your PC. Never send it to anyone, also not to me.**
 5. Send me the file `CMC FOR CLAUDE` from your desktop (no key in it) **before the first evening**. I check lot size, spread and symbol.
 
 After that it runs by itself like the other bot: PC asleep and plugged in before 9:12pm. `CMC BOT STATUS` on the desktop says when to ask for a payout. Passed the challenge? CMC gives a new account: make a new key there and double-click START again. The change after your first payout happens by itself.
 
-Settings: challenge 2% on clean mornings, 1.5% on messy ones only above +5%, closes by itself at the target. Funded 0.75%, after the first payout 1.25% on clean mornings only. It can share the PC with the FundingPips bot.
+**Once CMC has paid you (new, 29 Dec): when an account ends, buy the cheaper Classic $10K ($99, two phases)** instead of Direct. START asks which one it is. After phase 1 the bot waits until CMC has opened phase 2 and goes on by itself. It also makes the 3 trading days per phase by itself.
+
+| | Direct, first account | Classic, later accounts |
+|---|---|---|
+| Challenge | 2% on clean mornings, 1.5% on messy ones only above +5% | 2.4% every morning, both phases |
+| Funded, until your first payout | 0.75% | - |
+| Funded, after your first payout | **2.4%, clean mornings only (was 1.25%)** | 2.4%, clean mornings only |
+
+It closes by itself at the target and can share the PC with the FundingPips bot.
 
 ## New in v1.34 (25 Dec): less waiting. Download the bot and all settings files again
 
@@ -158,8 +195,8 @@ Settings: challenge 2% on clean mornings, 1.5% on messy ones only above +5%, clo
 - New input **`InpNewsWait`**: on a funded account the bot doesn't take the target 09:39 to 09:50 and 09:54 to 10:05 New York time, because these firms deduct a profit closed close to big news. The stop loss always stays on. Right after the window the bot closes the trade if the target was reached, or puts the target back if it wasn't.
 - It is on in the funded files of **FundingPips, WSFunded and BrightFunded**, and off everywhere else.
 - **FundingPips challenge risk is now 1.7%** and the funded pause is **3%** on the $10K files.
-- **WSFunded:** challenge risk 2.4% (its limit is 2.5% per trade idea), funded pause 5%.
-- **BrightFunded:** challenge risk 1.95%, funded risk 1.41% until the first payout, then load `brightfunded_funded_after_first_payout` (1.875%).
+- **WSFunded:** challenge risk 2.4% (its limit is 2.5% per trade idea).
+- **BrightFunded:** challenge risk 1.95%, funded risk 1.41% until the first payout, then load `brightfunded_funded_after_first_payout` (1.875%). At $10K the files start with `brightfunded10k`.
 
 ## FundingPips $10K and $25K: which file, when (25 Dec)
 
@@ -187,7 +224,7 @@ Settings: challenge 2% on clean mornings, 1.5% on messy ones only above +5%, clo
 ## New in v1.30 (24 Dec): pauses once your first payout is safe
 
 - New input **`InpPausePct`**: on the funded account, no new trades while the profit is at or above this %. When the payout is taken, the balance drops back and the bot starts again by itself.
-- Set to **3** in the funded files of FundingPips $10K, $25K, $50K and FTMO $10K, **12** in the 3% daily-limit FundingPips $10K, **5** in FundingPips $5K and WSFunded, and 0 (off) everywhere else.
+- Set to **3** in the funded files of FundingPips $10K, $25K and $50K, **12** in the 3% daily-limit FundingPips $10K, **5** in FundingPips $5K, and 0 (off) at every other firm. **Fixed 29 Dec:** WSFunded, Audacity and Finotive had it on. WSFunded and Audacity want more trading days or more spread-out profit before a payout, and a paused bot makes no trades, so it could have waited forever. At Finotive it cost up to 5%.
 - **Request the payout on the pay day.** The bot stays paused until the money has left the account.
 - **Leave the pause on after the first payout.** It also helped in later payout periods.
 - **Two FundingPips accounts:** run the same file on each, in its own MetaTrader 5 window. No trade copier.
@@ -200,20 +237,20 @@ Settings: challenge 2% on clean mornings, 1.5% on messy ones only above +5%, clo
 - Values: FundingPips 12, FXIFY 5, Venus 8, Finotive 10, Blueberry Classic 10, Blueberry Flex 12, Blueberry Prime 8 (phase 2: 6), WSFunded 10 (phase 2: 5). All are already in the preset files. Challenge risk is now 1.5% at FXIFY and 2% at Finotive 1-Phase.
 - These rows replace the `InpEvalRiskPct` shown for those two firms in the table below.
 
-## WSFunded: three things
+## WSFunded: four things
+- **29 Dec:** download the funded file again. The old one paused at +5% and could have waited forever (see v1.30 above).
 - **27 Dec:** the wide emergency stop of the first minute is off (`InpCatStopMult` 0), because WSFunded reads the stop as your risk (2.5% at most). There is no stop for 60 seconds, so if the PC or MT5 dies in that minute, set one by hand within 2 minutes.
 - It wants 4 trading days per phase. If the bot reaches the target sooner, it stops: open one tiny trade by hand on each missing day, **with a stop loss, and hold it for more than 60 seconds** (shorter trades are banned).
 - Its Ultra rules page says 4 trading days, not profitable days (checked 25 Dec). Keep `InpMaxLev` at 8 unless you choose the bigger size: it earns more, but about 1 more first year in 100 loses.
 
 ## New firms (23 Dec): FTMO Swing and BrightFunded, three files each
 Both have two challenge phases, so load a new file each time you move up:
-1. phase 1: `ftmo_swing_challenge` / `brightfunded_challenge`
+1. phase 1: `ftmo_swing_challenge` / `brightfunded_challenge` (these are for $100K; at $10K use the [table above](#other-10k-accounts-which-file-when-29-dec))
 2. phase 2: `ftmo_swing_challenge_phase2` / `brightfunded_challenge_phase2`
 3. funded: `ftmo_swing_funded` / `brightfunded_funded`
 
 - FTMO: choose account type **Swing** at checkout. Risk 0.75% in the challenge ($10K files: by balance, see v1.35) and 1.125% funded, only on clean mornings; size limit 6x.
-- **FTMO $10K (new, 24 Dec):** use `ftmo10k_challenge`, `ftmo10k_challenge_phase2`, `ftmo10k_funded`. Settings changed on 25 Dec: see the top of this page.
-- **Buying a $10K account? Use a file with `10k` in its name:** `fundingpips10k`, `ftmo10k`, `wsfunded10k`, `blueberry_flex10k`, `fxify10k`. For a FundingPips $5K, use `fundingpips5k`. The files without a size are for $100K accounts and would trade 10 times too big. Always check that `InpAccountSize` matches your account.
+- **Buying a $10K account? Always use a file with `10k` in its name.** For a FundingPips $5K, use `fundingpips5k`. The files without a size are for $100K accounts and would trade 10 times too big. Always check that `InpAccountSize` matches your account.
 - FTMO wants 4 trading days per phase. If the bot reaches the target sooner, it stops; open and close one tiny trade by hand on each missing day.
 - BrightFunded: choose **MT5** (bots don't work on its DXtrade). Risk **1.95% in both challenge phases, 1.41% funded until the first payout, then 1.875%** (changed 25 Dec: download the files again), size limit 8x, 3 profitable days per phase (the bot waits for them).
 

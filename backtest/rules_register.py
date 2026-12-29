@@ -1104,7 +1104,7 @@ REGISTER["Finotive 1-Phase Pro 100K (CFD bot)"] = {**_FIN_COMMON,
         "100% split, salary and Pro perks. Model never counted them."),
 }
 REGISTER["Finotive 1-Phase 100K (CFD bot)"] = {**_FIN_COMMON,
-    "fees_price_reset_activation": ("modelled", "finotivefunding.com", "$650 list in sweeps; HOLIDAY65 $227.50."),
+    "fees_price_reset_activation": ("modelled", "finotivefunding.com", "$650 list in sweeps; HOLIDAY65 $227.50. Terms 8.5/14.2: fee back if the funded account is in profit 30 days after it was granted; not counted (+0.6-0.7%)."),
     "eval_target_drawdown": ("modelled", FT + " s8.2/7.5", "10% target, 7.5% static max DD."),
     "eval_consistency_min_days_time_limit": ("modelled", FT + " s7.21", "3 profitable days (>=0.5%); no time limit."),
     "payout_rules": ("modelled", FT + " s8.3/8.4/7.8.3", "First on demand, then 7 days; min 1%; 80% split (scaling to "
@@ -1173,7 +1173,7 @@ REGISTER["WSFunded Ultra 2-Phase 100K (CFD bot)"] = {
                      "until paid (close trades first). Model: first 15, every 10, 4 days per payout (CTX 'wsf')."),
     "scaling_plan_contract_caps": ("modelled", "intercom.help/wsfunded/en/articles/8717472 + " + WU, "Ultra indices "
         "1:20. At most 70 index lots per idea on $100K (funded; FAQ). Max risk per trading idea 50% of daily DD (2.5%): bot risk 2.0% challenge / 1.25% funded, measured on the "
-        "stop. SL required within 2 min of opening: bot places stop/target at the 60 s hold end."),
+        "stop. SL required within 2 min of opening: bot places stop/target at the 60 s hold end. Growth (+25% after 15% in 3 months and 3 withdrawals) counted at $10K since 29 Dec."),
     "move_to_live_or_callup": ("ok", WU, "None in the Ultra spec."),
     "activity_inactivity": ("ok", WU, "Inactivity period 30 days; bot trades every US day."),
     "trading_hours_flat": ("ok", WSF, "Bot is intraday, flat 15:55 NY."),
@@ -1212,7 +1212,7 @@ REGISTER["AIFO 2-Step 100K (CFD bot)"] = {
                      "80%; min $100; max $10,000 per request (not modelled; risk only in very big fortnights); trading "
                      "disabled during payout review; payout method = purchase method."),
     "scaling_plan_contract_caps": ("modelled", AF2, "Indices leverage up to 1:50 (2-Step page 'up to 1:100'); model sizes at "
-        "1:20 (40% of 1:50, margin headroom). Scaling plan (x2 after 4 months + 4 payouts) not modelled (upside)."),
+        "1:20 (40% of 1:50, margin headroom). Scaling plan (x2 after 4 months + 4 payouts) counted at $10K since 29 Dec (FREEGROW), not at $100K."),
     "move_to_live_or_callup": ("ok", AF + "what-is-the-aifo-evaluation-account/", "All accounts simulated; none found."),
     "activity_inactivity": ("ok", AF + "why-can-my-aifo-account-be-frozen/", "21 days idle frozen, 30 closed; bot trades daily."),
     "trading_hours_flat": ("risk", AF + "what-trading-behaviors-are-prohibited/", "No trading within 30 min before market "
@@ -1299,6 +1299,21 @@ REGISTER["CMC Funded Direct 100K (CFD bot)"] = {
     "device_ip_vps": ("ok", CMC, "'Running your own Trading Tools on a server or VPS you control is not a breach'; VPN "
                       "to hide the country is."),
     "stacking_gambling_rolling": ("ok", CMC, "Recovery sequences monitored; no martingale: 1% risk, challenges 2% only while payouts lead fees (CFDHOUSE), back to 1% after losses. Terms 7.4.2: the published position limits are the only size limits enforced."),
+}
+
+# SAMEFIRM (29 Dec): bought once a payout has come; the first account stays Direct
+REGISTER["CMC Funded Classic 10K (CFD bot)"] = {
+    **REGISTER["CMC Funded Direct 100K (CFD bot)"],
+    "account_caps": ("modelled", CMC, "One $10K account at a time; Terms 3.12-3.13: more than one allowed, no limit on number or total size at present."),
+    "purchase_limits_availability": ("ok", CMC, "On sale: Classic $10K $99 (Direct $10K $149)."),
+    "fees_price_reset_activation": ("modelled", "cmcmarketsfunded.com/payout-policy s.2", "$99; 'Your challenge fee is refunded automatically at the final pass' (modelled at the pass, not as a payout)."),
+    "eval_target_drawdown": ("modelled", "Programme Rules PDF (data/public/cmc_funded_pdfs.txt.gz)", "8% then 5% on the same account, 'measured ... from the starting balance of that phase'; "
+                             "maximum loss 10% 'set once from your starting balance'. Simulated with a fresh 10% in phase 2: careful."),
+    "eval_consistency_min_days_time_limit": ("modelled", "Programme Rules PDF s.2-3", "3 separate trading days per phase (at least one trade each, day starts 00:00 UTC); no time limit; no consistency."),
+    "daily_loss_limit": ("modelled", "Programme Rules PDF s.5", "5% of each day's starting equity, open positions count."),
+    "funded_drawdown_lock": ("modelled", "Programme Rules PDF s.7", "'The same daily and maximum loss limits apply in the Reward Stage': 5% daily, 10% fixed, never moves."),
+    "scaling_plan_contract_caps": ("modelled", CMC, "Leverage 1:10-1:500 at the same price, chosen at checkout and fixed: take 1:100. Positions at most 70% of capacity, 50% per market group; the bot's 20x is 20%."),
+    "stacking_gambling_rolling": ("ok", CMC, "Fixed 2.4% planned loss a trade, one trade a day, no size-up after losses. Terms 7.4.2: the published position limits are the only size limits enforced."),
 }
 
 
@@ -1388,7 +1403,7 @@ REGISTER["Blueberry Flex 1-Step 100K (CFD bot)"] = {**REGISTER["Blueberry 1-Step
     "funded_drawdown_lock": ("modelled", BBH + "16390472", "12% static."),
     "payout_rules": ("modelled", BBH + "16387798", "Every 14 days, 85%, minimum 1% of the account."),
     "scaling_plan_contract_caps": ("modelled", BBH + "16390472", "Indices 1:10, sizing 8. Live loss of 1% on one idea closes the trade (2nd time closes the account), "
-        "both stages: risk 0.75%, reached on 0.03% of trades."),
+        "both stages: risk 0.75%, reached on 0.03% of trades. Growth (+25% after 10% in 3 months and 4 payouts, article 9762548) counted at $10K since 29 Dec."),
     "trading_hours_flat": ("ok", BBH + "16390472", "No weekend holding; bot flat 15:55 daily."),
     "news_rules": ("modelled", BBH + "16390472", "No open/close within 5 min of red news or an unscheduled market-moving event, losers count too; three strikes for "
         "life close the account. The bot sits out red-news days; unscheduled events cannot be modelled."),
@@ -1403,7 +1418,7 @@ REGISTER["Blueberry Prime 2-Step 100K (CFD bot)"] = {**REGISTER["Blueberry Flex 
     "funded_drawdown_lock": ("modelled", BBH + "12136586", "10% static; does not rise with profit."),
     "payout_rules": ("modelled", BBH + "12136624/12136639", "Every 14 days, 80%, 3 days of at least 0.5% closed profit inside the cycle (days do not carry over). "
         "A 'risk limit adjustment' (1% per idea, 30% best day) may be applied to any funded account by email: not modelled."),
-    "scaling_plan_contract_caps": ("modelled", BBH + "12136509/9762548", "Indices 1:10, sizing 8. No risk-per-idea limit, no lot limit. Scaling +25% per 3 months not counted."),
+    "scaling_plan_contract_caps": ("modelled", BBH + "12136509/9762548", "Indices 1:10, sizing 8. No risk-per-idea limit, no lot limit. Scaling +25% per 3 months (10%, 4 payouts) counted at $10K since 29 Dec."),
     "news_rules": ("modelled", BBH + "12140938", "Only OPENING within 2 minutes of a scheduled high-impact release is banned; closing and stops always allowed. The bot opens at 09:35."),
 }
 TTP = "tentrade.com/wp-content/uploads/2026/06/funded-trader-2026.pdf"
@@ -1480,6 +1495,27 @@ REGISTER["Audacity Ability One 100K (CFD bot)"] = {
         "discretionary bans. Fixed risk, 0.4 x leverage, no size-up."),
 }
 
+# SAMEFIRM (29 Dec): the $10K plan at Audacity. Its page was read twice on 29 Dec
+AUD2 = "audacity.capital/two-step-prop-firm-ability-challenge/ (29 Dec)"
+REGISTER["Audacity Ability Challenge 2-Step 10K (CFD bot)"] = {
+    **REGISTER["Audacity Ability One 100K (CFD bot)"],
+    "bots_own_strategy": ("risk", AUD2 + " + " + AUD, "'Can I use Expert Advisors (EAs) or copy trading? Yes. Both are allowed'. T&C ban EAs 'that you did not personally build'. The EA is Jx's own build (written for him)."),
+    "account_caps": ("ok", AUD2, "Up to $200K on this programme; one $10K account."),
+    "purchase_limits_availability": ("ok", AUD2, "On sale: $10K $79 list ($68 with the 14% code shown on the page). ID check required."),
+    "fees_price_reset_activation": ("modelled", AUD2, "$79 one-time; back with the first payout if that payout is larger than the fee."),
+    "eval_target_drawdown": ("modelled", AUD2, "Phase 1: 10% target, 15% maximum loss. Phase 2: 5% target, 10% maximum loss. Static."),
+    "eval_consistency_min_days_time_limit": ("modelled", AUD2, "4 trading days in each phase, no time limit, no consistency rule."),
+    "daily_loss_limit": ("modelled", AUD2, "7.5% in phase 1, 5% in phase 2 and when funded, from the higher of balance and equity at server midnight."),
+    "funded_drawdown_lock": ("modelled", AUD2, "Funded 5% daily, 10% static."),
+    "payout_rules": ("modelled", AUD2, "First payout 14 days after the first trade on the live account, then every two weeks; 75%, 85% if more than 10% is withdrawn within 30 days. No consistency rule on this programme."),
+    "scaling_plan_contract_caps": ("modelled", AUDKC, "Indices 1:100 on both Ability programmes, challenge and funded (read by Jx, 22 Dec); the bot's 20x is 20% of the margin. At most 10 lots an order. "
+                                   "Growth counted: 2.5% in each of three months and one payout double the account (knowledge-center/general)."),
+    "activity_inactivity": ("ok", AUDKC, "Inactivity limit six months on all programmes (29 Dec)."),
+    "copy_trading_limits": ("ok", AUD2, "Allowed on this programme; the bot needs none."),
+    "device_ip_vps": ("ok", AUDKC, "VPS allowed for EAs (read 29 Dec)."),
+    "stacking_gambling_rolling": ("risk", AUD, "'Lot size abuse' (disproportionately large for the account) and 'excessive risk-taking' are discretionary bans. Fixed 2.4% planned loss, position usually 16-17x the account, never larger after a loss."),
+}
+
 # CFDKEEP2 (23 Dec): the $200K size has the same page, percentages and rules as the 100K; only the price differs.
 _FX1 = "FXIFY Pass Now Pay Later 1-Step 100K (CFD bot)"
 _FX2 = "FXIFY Pass Now Pay Later 1-Step 200K (CFD bot)"
@@ -1520,10 +1556,10 @@ REGISTER["FTMO 2-Step Swing 100K (CFD bot)"] = {
     "commission": ("modelled", _FT + "blog/zero-commissions-on-indices", "$0 on indices; +1 and +2 points of extra cost shown."),
     "eval_target_drawdown": ("modelled", _FT + "comparison-table", "10% then 5%; max loss 10%, static."),
     "eval_consistency_min_days_time_limit": ("modelled", _FT + "trading-objectives", "4 trading days a phase, no time limit; the best-day rule is for other products."),
-    "daily_loss_limit": ("modelled", _FT + "trading-objectives", "5% of the start size from the midnight balance (3% for Swing in selected countries from 17 Dec 2026: one 0.75% trade a day never reaches it)."),
+    "daily_loss_limit": ("modelled", _FT + "trading-objectives", "5% of the start size from the midnight balance (from 17 Dec 2026 in selected countries, not named: Swing has 3% and a 6% second target. Never reached at 0.75%; the $10K sizes of 2.3-2.4% lose 4-6% of the profit there, docs/jx_runs/firms10k_extras_20261229.txt)."),
     "funded_drawdown_lock": ("modelled", _FT + "comparison-table", "10% static."),
     "payout_rules": ("modelled", _FT + "faq/how-do-i-withdraw-my-profits", "14 days after the first trade, 80%."),
-    "scaling_plan_contract_caps": ("modelled", _FT + "blog/a-few-answers-to-your-questions", "Swing: indices 1:15; sizing capped at 6x. Scaling plan not counted."),
+    "scaling_plan_contract_caps": ("modelled", _FT + "blog/a-few-answers-to-your-questions", "Swing: indices 1:15; sizing capped at 6x. Scaling plan (+25% and 90% after 4 months, 10%, 2 rewards) counted at $10K since 29 Dec. Standard type: 1:50, but no US news trades once funded; a choice at $10K (docs/PREREG_SAMEFIRM_20261229.md)."),
     "move_to_live_or_callup": ("ok", _FT + "faq/ftmo-account", "Simulated accounts."),
     "activity_inactivity": ("ok", "FTMO Challenge T&C (12 Oct 2026)", "One trade every 30 days; bot trades daily."),
     "trading_hours_flat": ("ok", _FT + "faq/what-is-the-swing-account-type-and-how-does-it-work", "Holding allowed; bot flat 15:55 New York."),
@@ -1548,7 +1584,7 @@ REGISTER["BrightFunded 2-Step Bright 100K (CFD bot)"] = {
     "daily_loss_limit": ("modelled", _BF + "18450320", "4% of the start size below the higher of balance and equity at the daily reset."),
     "funded_drawdown_lock": ("modelled", _BF + "18450320", "8% static."),
     "payout_rules": ("modelled", _BF + "18450320", "14 days after the first funded trade, every 14 days, 80%, no buffer or minimum."),
-    "scaling_plan_contract_caps": ("modelled", _BF + "9268380", "Indices 1:20 in challenge and funded; sizing capped at 8x."),
+    "scaling_plan_contract_caps": ("modelled", _BF + "9268380", "Indices 1:20 in challenge and funded; sizing capped at 8x. Growth (+30% per fixed 4 months, article 9268774) counted at $10K since 29 Dec. Not counted: 15% of the challenge profit after 10% on the funded account (article 13367202, must be asked for): +8-10%."),
     "move_to_live_or_callup": ("ok", _BF + "18450320", "Simulated accounts."),
     "activity_inactivity": ("ok", _BF + "18450320", "One trade every 30 days."),
     "trading_hours_flat": ("ok", _BF + "18450320", "Bot flat 15:55 New York."),

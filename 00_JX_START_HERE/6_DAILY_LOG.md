@@ -5,6 +5,15 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 29 Dec
 
+**All $10K accounts searched again (you asked for more profit, faster and with less money, nothing worse):**
+- **CMC: $2,924 / $3,132 -> $5,637 / $6,009 a year.** 2.4% a trade after the first payout, and later accounts are the cheaper Classic ($99). First money and first payout stay the same. The CMC bot can do it already.
+- **Audacity: $3,656 / $4,157 -> $5,167 / $6,088 a year, first money 8 weeks sooner, about a third less own cash.** Its 2-Step programme instead of Ability One, same $79.
+- **AIFO, FTMO, WSFunded, Blueberry, BrightFunded: +0% to +16%,** mostly because the firms' free account growth is now counted.
+- **Your FundingPips plan:** its other programmes, other sizes and a special two-try rule were all worse. Its chance of a payout with $154 is now 71% / 88% (was 71% / 86%): I had not allowed news trades in the challenge, FundingPips does.
+- Both new plans also made more than the old ones on Nasdaq 2013-15, which nobody tuned on.
+
+**Four mistakes in the bot files found and fixed:** at WSFunded and Audacity the funded bot could have waited forever for a payout, at Finotive the same setting cost up to 5%, and BrightFunded had no $10K files. All ten accounts now trade exactly like the backtest (0 differences in 1,000 histories). FundingPips' files were right.
+
 **Can you see a bad year coming?** No. After a weak stretch (under 18% winners in the last 60 trades), the next 60 won 20.5%; after a normal stretch, 19.3%. The yearly swings from 16% to 22% are no bigger than plain luck around 19.6%. So a bad stretch is no reason to stop, and a good one no reason to risk more.
 
 **Win rate of the last 8 months (May to 28 December 2026):** 38 of 171 trades won, 22%. By month: 29, 14, 13, 24, 23, 14, 24, 42%. Three months lost money (June, July, October), five made money. Longest losing run: 13 trades. To 28 October from our data before costs, after that from FundingPips' own prices.

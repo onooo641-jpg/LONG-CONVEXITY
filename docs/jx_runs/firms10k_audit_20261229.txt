@@ -1,0 +1,4 @@
+Audacity 2-Step 10K    challenge 142323 trades | planned loss middle 2.40%, most 2.40% | open loss 99% 2.96%, worst 7.13% | position x account: middle 16.8, 99% 20.0, most 20.0
+Audacity 2-Step 10K    funded     76821 trades | planned loss middle 2.40%, most 2.40% | open loss 99% 2.95%, worst 3.37% | position x account: middle 16.4, 99% 20.0, most 20.0
+CMC Direct 10K         challenge 147180 trades | planned loss middle 2.40%, most 2.40% | open loss 99% 2.98%, worst 7.15% | position x account: middle 16.8, 99% 20.0, most 20.0
+CMC Direct 10K         funded     74898 trades | planned loss middle 2.40%, most 2.40% | open loss 99% 2.96%, worst 3.39% | position x account: middle 16.0, 99% 20.0, most 20.0

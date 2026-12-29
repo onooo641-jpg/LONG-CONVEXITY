@@ -1,0 +1,22 @@
+FundingPips Flex 10K       16-23 | before costs  4,989 a year | after  4,809 (-3.6%) | own cash 145 -> 148 | below zero after a year 4.0%
+FundingPips Flex 10K       24-26 | before costs  5,471 a year | after  5,289 (-3.3%) | own cash 77 -> 79 | below zero after a year 1.2%
+Finotive 1-Phase 10K       16-23 | before costs  3,852 a year | after  3,667 (-4.8%) | own cash 330 -> 338 | below zero after a year 7.4%
+Finotive 1-Phase 10K       24-26 | before costs  4,500 a year | after  4,319 (-4.0%) | own cash 220 -> 225 | below zero after a year 2.1%
+Blueberry Prime 10K        16-23 | before costs  3,685 a year | after  3,542 (-3.9%) | own cash 336 -> 344 | below zero after a year 9.9%
+Blueberry Prime 10K        24-26 | before costs  3,605 a year | after  3,476 (-3.6%) | own cash 336 -> 344 | below zero after a year 6.0%
+Blueberry Flex 10K         16-23 | before costs    807 a year | after    767 (-5.0%) | own cash 474 -> 508 | below zero after a year 44.4%
+Blueberry Flex 10K         24-26 | before costs  1,423 a year | after  1,378 (-3.1%) | own cash 333 -> 360 | below zero after a year 32.8%
+WSFunded Ultra 10K         16-23 | before costs  2,742 a year | after  2,654 (-3.2%) | own cash 237 -> 243 | below zero after a year 10.6%
+WSFunded Ultra 10K         24-26 | before costs  2,833 a year | after  2,753 (-2.8%) | own cash 237 -> 243 | below zero after a year 9.2%
+BrightFunded 10K           16-23 | before costs  1,981 a year | after  1,888 (-4.7%) | own cash 384 -> 394 | below zero after a year 24.4%
+BrightFunded 10K           24-26 | before costs  2,025 a year | after  1,944 (-4.0%) | own cash 384 -> 394 | below zero after a year 19.6%
+FXIFY Pay Later 200K 10K   16-23 | before costs  1,615 a year | after  1,555 (-3.7%) | own cash 94 -> 96 | below zero after a year 19.0%
+FXIFY Pay Later 200K 10K   24-26 | before costs  1,827 a year | after  1,763 (-3.5%) | own cash 89 -> 91 | below zero after a year 11.4%
+FTMO Swing 10K             16-23 | before costs  2,305 a year | after  2,240 (-2.8%) | own cash 196 -> 201 | below zero after a year 14.2%
+FTMO Swing 10K             24-26 | before costs  2,873 a year | after  2,801 (-2.5%) | own cash 196 -> 201 | below zero after a year 9.6%
+AIFO 2-Step 10K            16-23 | before costs  4,781 a year | after  4,603 (-3.7%) | own cash 206 -> 228 | below zero after a year 6.5%
+AIFO 2-Step 10K            24-26 | before costs  5,808 a year | after  5,604 (-3.5%) | own cash 158 -> 162 | below zero after a year 2.2%
+CMC Direct 10K             16-23 | before costs  5,637 a year | after  5,403 (-4.1%) | own cash 447 -> 458 | below zero after a year 6.1%
+CMC Direct 10K             24-26 | before costs  6,009 a year | after  5,777 (-3.9%) | own cash 383 -> 407 | below zero after a year 3.0%
+Audacity 2-Step 10K        16-23 | before costs  5,167 a year | after  4,995 (-3.3%) | own cash 237 -> 243 | below zero after a year 9.2%
+Audacity 2-Step 10K        24-26 | before costs  6,088 a year | after  5,893 (-3.2%) | own cash 237 -> 243 | below zero after a year 3.1%

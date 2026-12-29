@@ -3,6 +3,16 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Other $10K programmes of the same firms (29 Dec):** 15 programmes, 48 random settings each, then finer steps. Two passed (Audacity 2-Step, CMC Classic after the first payout, see the [dashboard](1_DASHBOARD.md)). Failed:
+- FundingPips 2 Step Standard, both versions: worse than your plan on chance and on money.
+- AIFO 1-Step, WSFunded 1-Step, WSFunded 6% + 6%, Blueberry 1-Step, Finotive 2-Step, FXIFY 1-Phase and 2-Step Trailing: less money (4% to 75% less).
+- FTMO 1-Step (30% more a year), WSFunded 8% + 5% (22% more) and FXIFY 1-Phase Static (27% more): all need more own cash, FTMO's is also slower.
+- FTMO's Standard type (26% more, but 2 to 4 days later and up to 6% more own cash) and Finotive with 20x trades after the first payout (11% more, up to 8% more own cash in a bad case): only as a choice.
+
+**Bigger or smaller trades to reach the firms' free growth sooner (29 Dec):** no gain at any of the seven firms. The free growth itself is now counted, with the sizes we already had.
+
+**A special rule for exactly two tries (29 Dec):** the best possible size for every balance was calculated at ten accounts. On fresh histories nothing was better without a cost elsewhere. BrightFunded gained 15% in the first year but lost a little later on.
+
 **FundingPips' two-phase $10K accounts as the replacement once you are ahead (27 Dec):** 2 Step Flex with the 95% or 80% split, 2 Step Standard and 2 Step Pro, 40 settings each. 10% to 38% less profit than the $111 account: the second challenge phase costs too many days.
 
 **Growing after one year (27 Dec):** passed at seven firms (see the dashboard), but not at FTMO, Audacity, FXIFY and Blueberry Flex: there only a few lucky histories earn more, the typical one doesn't.
@@ -15,7 +25,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 - A second trade a day, at any hour, day or night: 9,192 versions over 16 years. None was good enough.
 - Keeping a winning challenge trade open overnight: it gives back 0.1 to 0.3 of a stop on average, before overnight fees.
 - A model that learned good and bad mornings from four index markets: no better than the bot's present "clean morning" rule.
-- FundingPips' LABS 003 account ($25K, $78-99): first payout sooner, but a 42% chance of one instead of 68% (27 Dec). LABS 005, Zero and the free Pro account don't fit either ([why](1_DASHBOARD.md#christmas-gifts-27-dec)).
+- FundingPips' LABS 003 account ($25K, $78-99): first payout sooner, but a 42% chance of one instead of 68% (27 Dec). LABS 005, Zero and the free Pro account don't fit either ([why](7_OLDER_RESULTS.md#christmas-gifts-27-dec)).
 - FundingPips' 1 Step Lite account: no longer sold, and worth far less per dollar of fee than the $77 account.
 
 **FundingPips $10K, letting a challenge winner run on (26 Dec):** after a losing trade, one full win stops just short of the 12% target, so the trade was left open until the pass level. Best version: 2 days sooner and 0.3% more profit, but more losing first years. Challenge risk of 1.75% or 1.8%: 1 to 7 days sooner, but more cash needed and less profit.

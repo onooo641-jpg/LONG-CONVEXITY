@@ -1,4 +1,4 @@
-# Every passing firm, one account each (updated 26 December 2026)
+# Every passing firm, one account each (updated 29 December 2026)
 
 All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest official waiting and payout times, news deductions only where the firm has them. Two figures mean 2016-23 / 2024-26. Days count from the first purchase to money received, failed tries included. Same as a spreadsheet: [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
 
@@ -6,17 +6,17 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 <!-- table 10K -->
 | Account | Status | Price | Profit a year | Days to first money, typical | Slow case (1 in 10) | First payout | Own cash, typical | Own cash, bad case (1 in 20) | First year, typical | Down after year 1, % | All fees a year | Profit ÷ fees, % |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| FundingPips 1-Step Flex $10K | Ready | $77 | **$5,294 / $5,783** | 56 / 50 | 136 / 106 | $443 / $518 | $203 / $145 | $663 / $438 | $4,037 / $4,556 | 2.2 / 0.6 | $898 / $704 | 590 / 821 |
-| Audacity Ability One $10K | Ready | $79 | **$3,656 / $4,157** | 137 / 127 | 352 / 305 | $1,539 / $1,476 | $395 / $316 | $1,817 / $1,122 | $2,396 / $2,677 | 17.4 / 11.8 | $1,282 / $1,149 | 285 / 362 |
-| Blueberry Prime 2-Step $10K | Ready | $112 | **$3,644 / $3,491** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,862 / $2,685 | 9.5 / 5.9 | $919 / $647 | 397 / 540 |
-| FTMO 2-Step Swing $10K | Ready | $98 | **$2,137 / $2,485** | 113 / 116 | 290 / 266 | $229 / $244 | $196 / $196 | $882 / $588 | $1,531 / $1,835 | 13.8 / 9.6 | $464 / $327 | 461 / 760 |
-| BrightFunded Bright $10K | Ready | $96 | **$1,980 / $1,962** | 95 / 94 | 254 / 239 | $353 / $355 | $384 / $384 | $1,728 / $1,345 | $1,463 / $1,440 | 23.9 / 18.6 | $973 / $782 | 203 / 251 |
+| Audacity Ability Challenge 2-Step $10K | Ready | $79 | **$5,167 / $6,088** | 78 / 74 | 205 / 169 | $549 / $644 | $237 / $237 | $1,106 / $869 | $4,128 / $4,865 | 8.6 / 2.6 | $982 / $879 | 526 / 693 |
+| FundingPips 1-Step Flex $10K | Ready | $77 | **$4,989 / $5,471** | 86 / 70 | 217 / 168 | $446 / $466 | $145 / $77 | $374 / $226 | $3,417 / $4,114 | 3.9 / 1.1 | $798 / $639 | 625 / 856 |
+| Blueberry Prime 2-Step $10K | Ready | $112 | **$3,685 / $3,605** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,908 / $2,649 | 9.4 / 5.8 | $910 / $636 | 405 / 567 |
+| FTMO 2-Step Swing $10K | Ready | $98 | **$2,305 / $2,873** | 113 / 116 | 290 / 266 | $229 / $244 | $196 / $196 | $882 / $588 | $1,550 / $1,952 | 13.8 / 9.6 | $461 / $322 | 500 / 892 |
+| BrightFunded Bright $10K | Ready | $96 | **$1,981 / $2,025** | 94 / 93 | 245 / 234 | $343 / $350 | $384 / $384 | $1,748 / $1,384 | $1,421 / $1,505 | 23.2 / 19.2 | $1,005 / $798 | 197 / 254 |
 | FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,615 / $1,827** | 130 / 121 | 312 / 246 | $516 / $421 | $94 / $89 | $380 / $262 | $1,075 / $1,304 | 18.5 / 10.9 | $318 / $281 | 508 / 650 |
-| Blueberry Flex 1-Step $10K | Ready | $155 | **$783 / $1,350** | 186 / 168 | 491 / 429 | $290 / $247 | $471 / $333 | $1,454 / $1,085 | $227 / $734 | 43.6 / 31.9 | $677 / $559 | 116 / 242 |
-| AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,470 / $5,117** | 67 / 65 | 175 / 141 | $368 / $339 | $219 / $158 | $727 / $474 | $3,446 / $3,886 | 6.6 / 2.6 | $996 / $806 | 449 / 635 |
+| Blueberry Flex 1-Step $10K | Ready | $155 | **$807 / $1,423** | 186 / 168 | 491 / 429 | $290 / $247 | $474 / $333 | $1,463 / $1,085 | $239 / $705 | 43.6 / 31.9 | $653 / $528 | 124 / 270 |
+| CMC Direct, after the first payout Classic $10K | Passed (bot built, check it on a CMC login first) | $149, later $99 | **$5,637 / $6,009** | 37 / 42 | 108 / 105 | $260 / $196 | $447 / $383 | $1,464 / $1,192 | $4,852 / $5,159 | 5.6 / 2.5 | $1,943 / $1,774 | 290 / 339 |
+| AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,781 / $5,808** | 66 / 64 | 168 / 140 | $355 / $343 | $206 / $158 | $790 / $474 | $3,559 / $4,322 | 6.0 / 2.2 | $1,075 / $878 | 445 / 662 |
 | Finotive 1-Phase $10K | Ready (some payouts cut to 10%) | $110 | **$3,852 / $4,500** | 43 / 43 | 115 / 98 | $359 / $333 | $330 / $220 | $1,336 / $880 | $3,523 / $3,881 | 6.6 / 1.9 | $1,760 / $1,442 | 219 / 312 |
-| CMC Direct $10K | Passed (bot built, check it on a CMC login first) | $149 | **$2,924 / $3,132** | 37 / 42 | 108 / 105 | $260 / $196 | $447 / $341 | $1,843 / $1,192 | $2,719 / $2,772 | 9.9 / 5.4 | $2,650 / $2,128 | 110 / 147 |
-| WSFunded Ultra $10K | Ready (some payouts refused) | $79 | **$2,610 / $2,674** | 92 / 94 | 242 / 221 | $444 / $382 | $237 / $237 | $909 / $632 | $2,145 / $2,148 | 9.5 / 8.6 | $577 / $422 | 452 / 634 |
+| WSFunded Ultra $10K | Ready (some payouts refused) | $79 | **$2,742 / $2,833** | 91 / 94 | 240 / 224 | $409 / $382 | $237 / $237 | $936 / $632 | $2,116 / $2,215 | 10.5 / 9.0 | $586 / $426 | 468 / 665 |
 <!-- end table 10K -->
 
 ## $100K accounts (FXIFY $200K)
@@ -34,15 +34,34 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 | Finotive 1-Phase $100K | Ready (some payouts cut to 10%) | $650 | **$41,844 / $45,229** | 44 / 42 | 112 / 115 | $3,114 / $2,792 | $1,950 / $1,950 | $6,890 / $5,200 | $39,193 / $39,834 | 2.0 / 0.9 | $8,998 / $7,547 | 465 / 599 |
 | Finotive 1-Phase Pro $100K | Ready (some payouts cut to 10%) | $914 | **$37,947 / $41,662** | 43 / 44 | 122 / 119 | $3,664 / $3,346 | $2,742 / $2,742 | $9,140 / $7,329 | $34,995 / $37,123 | 3.8 / 1.2 | $10,262 / $8,617 | 370 / 483 |
 | CMC Direct $100K | Passed (bot built, check it on a CMC login first) | $549 | **$36,476 / $36,709** | 39 / 39 | 109 / 115 | $1,981 / $2,045 | $1,647 / $1,647 | $6,039 / $4,392 | $33,904 / $32,966 | 2.2 / 1.1 | $10,789 / $8,393 | 338 / 437 |
-| WSFunded Ultra $100K | Ready (some payouts refused) | $529 | **$28,464 / $28,513** | 91 / 93 | 235 / 214 | $4,234 / $3,819 | $1,587 / $1,587 | $5,819 / $4,232 | $24,169 / $23,003 | 5.9 / 6.4 | $3,843 / $2,808 | 741 / 1,015 |
+| WSFunded Ultra $100K | Ready (some payouts refused) | $529 | **$28,614 / $27,282** | 92 / 93 | 240 / 219 | $4,069 / $3,499 | $1,587 / $1,587 | $5,825 / $4,232 | $24,453 / $21,840 | 6.8 / 7.0 | $3,908 / $2,848 | 732 / 958 |
 | AIFO 2-Step $100K | Waiting: commission | $449 | **$35,483 / $37,984** | 78 / 78 | 196 / 165 | $3,677 / $3,656 | $1,347 / $898 | $4,939 / $3,143 | $29,632 / $32,758 | 4.6 / 2.0 | $3,744 / $2,843 | 948 / 1,336 |
 <!-- end table 100K -->
 
 - **FundingPips $100K uses two funded files.** The $10K does better for its price, because FundingPips gives small positions more leverage.
-- CMC includes its real commission since 26 Dec ($25 per $1 million each way). AIFO and Audacity assume none. AIFO $10K includes its two paid upgrades, bought once $632 ahead; at $5 a lot: $3,312 / $3,896. Audacity $10K at its $10 a lot: $3,945 / $4,450 if a lot is $10 a point, $4,072 / $4,605 at $20, only $1,566 / $1,678 at $1. Venus and Finotive have the ⚠ point shown. Finotive $10K if 1 payout in 4 is cut to 10%: $2,617 / $3,183.
+- **$10K, new on 29 Dec:** FundingPips is your 1.4% plan. Audacity is its 2-Step programme. CMC buys Direct first and the cheaper Classic after the first payout. AIFO, Blueberry, FTMO, BrightFunded and WSFunded include the free growth of good accounts (+2% to +12% a year). See [what changed](1_DASHBOARD.md).
+- Audacity and CMC include their real commission. **AIFO** assumes none; at $5 a lot its $10K makes $3,351 / $4,234. AIFO also includes its two paid upgrades, bought once $632 ahead.
+- **Finotive** $10K if 1 payout in 4 is cut to 10%: $2,617 / $3,183. **FTMO** $10K if Malaysia is one of the countries with the new 3% daily limit: $2,172 / $2,767. **BrightFunded** $10K with the 15% reward you must ask for: $2,179 / $2,218. **Venus** has no proof that it pays.
 - Payouts under $500 have $15 taken off (assumed transfer cost), larger ones nothing. Real costs are in the transfer table at the bottom of this page. At $10K the smallest payout is $100 ($50 at FXIFY, FTMO and CMC).
 - **26 Dec correction:** a trade's own cost now counts toward the loss limits, and the 1% limits at FXIFY and Blueberry Flex are in, at $10K and $100K. The older $10K variants mentioned in these notes were measured before that.
 - Some firms give no opening or processing time (Finotive, Blueberry, BrightFunded, FXIFY and Audacity in part). There I assumed 2 to 3 working days.
+
+## After card and payout fees (29 Dec)
+Same $10K accounts, with 2.5% card fee on every purchase and $10 plus 2% off every payout (my assumption for a typical card and bank).
+
+| $10K account | Before | **After card and payout fees** | Taken off | Own cash, typical, with the card fee |
+|---|---|---|---|---|
+| Audacity 2-Step | $5,167 / $6,088 | **$4,995 / $5,893** | 3.3% / 3.2% | $243 / $243 |
+| CMC Direct, later Classic | $5,637 / $6,009 | **$5,403 / $5,777** | 4.1% / 3.9% | $458 / $407 |
+| AIFO 2-Step (no commission) | $4,781 / $5,808 | **$4,603 / $5,604** | 3.7% / 3.5% | $228 / $162 |
+| FundingPips 1-Step Flex (your plan) | $4,989 / $5,471 | **$4,809 / $5,289** | 3.6% / 3.3% | $148 / $79 |
+| Finotive 1-Phase | $3,852 / $4,500 | **$3,667 / $4,319** | 4.8% / 4.0% | $338 / $225 |
+| Blueberry Prime | $3,685 / $3,605 | **$3,542 / $3,476** | 3.9% / 3.6% | $344 / $344 |
+| FTMO Swing | $2,305 / $2,873 | **$2,240 / $2,801** | 2.8% / 2.5% | $201 / $201 |
+| WSFunded Ultra | $2,742 / $2,833 | **$2,654 / $2,753** | 3.2% / 2.8% | $243 / $243 |
+| BrightFunded Bright | $1,981 / $2,025 | **$1,888 / $1,944** | 4.7% / 4.0% | $394 / $394 |
+| FXIFY Pay Later | $1,615 / $1,827 | **$1,555 / $1,763** | 3.7% / 3.5% | $96 / $91 |
+| Blueberry Flex | $807 / $1,423 | **$767 / $1,378** | 5.0% / 3.1% | $508 / $360 |
 
 ## The 4 futures accounts (strategy Z)
 - **Topstep changed its rules on 15 December (confirmed on its live page, 26 Dec):** new traders in Malaysia can only buy its small Challenges, not the 50K account below. If you already had an active Topstep account, nothing changes for you.
@@ -94,7 +113,7 @@ Money in dollars. Simulated averages for one account each, 2024-26; nothing has 
 ## All passing firms at a glance: 11 CFD, 4 futures (24 Dec)
 
 One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Average of simulated 2024-26 histories, all on paper.
-**Current figures (26 Dec): 57% of the edge, all rules and costs found so far, card and payout fees taken off. Use these.** The tables further down are the old 24 Dec ones at the full edge.
+**Current figures (26 Dec, WSFunded corrected 29 Dec): 57% of the edge, all rules and costs found so far, card and payout fees taken off. Use these.** The tables further down are the old 24 Dec ones at the full edge.
 
 | $100K CFD account (FXIFY $200K) | 24 Dec, full edge | Now, before card/payout fees | **Now, after them, 2024-26** | After them, 2016-23 | Typical own cash, 2024-26 / 2016-23 | Status |
 |---|---|---|---|---|---|---|
@@ -102,7 +121,7 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | Finotive 1-Phase 100K | $41,400 | $45,229 | **$43,872** | $40,502 | $1,999 / $1,999 | Ready, ⚠ |
 | Finotive 1-Phase Pro 100K | $58,600 | $41,662 | **$40,325** | $36,621 | $2,811 / $2,811 | Ready, ⚠ |
 | Blueberry Prime 100K | $40,400 | $36,807 | **$35,800** | $36,954 | $2,497 / $2,497 | Ready |
-| WSFunded Ultra 100K | $32,400 | $28,513 | **$27,744** | $27,659 | $1,627 / $1,627 | Ready, ⚠ |
+| WSFunded Ultra 100K | $32,400 | $27,282 | **$26,534** | $27,802 | $1,627 / $1,627 | Ready, ⚠ |
 | BrightFunded 100K | $28,500 | $23,600 | **$22,876** | $23,919 | $1,613 / $2,151 | Ready |
 | FundingPips Flex 100K | $28,600 | $21,522 | **$20,956** | $21,978 | $1,365 / $1,365 | Ready |
 | FXIFY Pay Later 200K | $25,700 | $17,746 | **$17,195** | $16,687 | $2,120 / $2,120 | Ready |
@@ -112,10 +131,10 @@ One account each, $100K at CFD firms (FXIFY $200K) and 50K at futures firms. Ave
 | CMC Direct 100K | $34,400 | $36,709 | **$35,559** | $35,240 | $1,688 / $1,688 | Passed, bot built |
 | Audacity Ability One 100K | $24,100 | $28,693 | **$27,936** | $21,217 | $2,814 / $3,939 | Waiting |
 | **6 ready without ⚠, all at once** | $169,500 | $133,550 | **$129,713** | $124,382 | $10,525 / $12,528 | |
-| **4 ready with ⚠, all at once** | $184,700 | $174,514 | **$169,731** | $159,298 | $6,898 / $6,898 | |
-| **All 10 ready, all at once** | $354,200 | $308,064 | **$299,444** | $283,680 | $17,423 / $19,426 | |
-| **9 that count (Finotive and WSFunded in, Venus out)** | | | **$241,654** | $229,164 | $16,962 / $18,965 | |
-| **10 that count, with CMC** | | | **$277,213** | $264,404 | $18,650 / $20,653 | |
+| **4 ready with ⚠, all at once** | $184,700 | $173,283 | **$168,521** | $159,441 | $6,898 / $6,898 | |
+| **All 10 ready, all at once** | $354,200 | $306,833 | **$298,234** | $283,823 | $17,423 / $19,426 | |
+| **9 that count (Finotive and WSFunded in, Venus out)** | | | **$240,444** | $229,307 | $16,962 / $18,965 | |
+| **10 that count, with CMC** | | | **$276,003** | $264,547 | $18,650 / $20,653 | |
 | **AIFO, CMC and Audacity, all at once** | $91,000 | $103,386 | **$100,521** | $91,001 | $5,422 / $7,008 | |
 
 - **FundingPips $10K, one account with all files (25 Dec):** about $4,810 to $4,860 a year with file 4 and the 3% re-buy, same own cash ($154 typical).

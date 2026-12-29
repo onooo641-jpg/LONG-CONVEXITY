@@ -2989,3 +2989,13 @@ Jx pasted `PAST_PRICES.txt` (raw file not committed; the paste lacks only the cl
 - 2026-12-29 setup.ps1: START with an open trade returned without checking that the bot runs; now `Resume-Open` brings it back (test in setup_mt5.ps1).
 
 - 2026-12-29 WINNEXT (docs/PREREG_WINNEXT_20261229.md, information): past win rate does not predict the next 60/125 trades; yearly 16-22% is within chance around 19.6%.
+
+- 2026-12-29 SAMEFIRM (docs/PREREG_SAMEFIRM_20261229.md; Jx: "improve profit, shorten payout time and reduce capital for plan C and all other 10K accounts"). 15 other programmes of the same firms at $10K. PASS: Audacity Ability Challenge 2-Step ($79, 2.4% every morning in both phases, funded 1.8% clean until the first payout, then 2.4%): +40%, 56 days sooner, own cash -33%. PASS: CMC Direct until the first payout, then 2.4% funded and Classic $99 for later accounts: +96%, nothing worse. Both also make money on Nasdaq 2013-15 (3,378 and 3,504 against 2,688 and 1,903). Plan C at FundingPips stays: every other programme there is worse.
+
+- 2026-12-29 mistakes found by replaying every $10K settings file through the simulator (`scripts/files_replay_20261229.py`, now a test): the pause (`InpPausePct`) was written the wrong way round in the simulator for the ten other accounts, and the files would have frozen the bot at WSFunded and Audacity (they want trading days or a best-day share first; a paused bot makes none). Pause removed there and at Finotive. BrightFunded had no $10K files. FundingPips' simulator cancelled news winners in the challenge (allowed there) and used 15.84x instead of the file's 15x: chance at $154 now 70.8 / 88.2%.
+
+- 2026-12-29 FREEGROW: the firms' free growth is counted in the $10K table (FTMO +12%, WSFunded +7%, others +2 to +4%). `InpAccountSize` must be raised by hand when a firm does it. Changing sizes to reach it sooner fails everywhere. TWOTRIES: calculated best sizes for exactly two tries fail at every account.
+
+- 2026-12-29 CMC bot: 2.4% after the first payout and the two-phase Classic account (phase kept by the bot, the Trader API shows none). 29 tests, 11-year replay with one explained difference, Windows run 52480505427 passed. Still open: a real CMC login.
+
+- 2026-12-29 dashboard shortened from 607 to 133 lines; the page of 27-28 December is at the top of `00_JX_START_HERE/7_OLDER_RESULTS.md`.

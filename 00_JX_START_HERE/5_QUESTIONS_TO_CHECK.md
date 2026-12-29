@@ -1,4 +1,4 @@
-# Questions only Jx can check (updated 26 Dec 2026)
+# Questions only Jx can check (updated 29 Dec 2026)
 
 A screenshot is enough for every item. **Free trials expire** (FundingPips: 14 days; AIFO: 30 days), so take the US100 Specification screenshot the day you open each trial, and open a trial only when you have 10 minutes for it. Each firm is priced the same day. No support emails needed.
 
@@ -7,10 +7,10 @@ Open one at a time: most expire. Only FundingPips is needed for the plan.
 
 | Firm | Free trial | Lasts | When |
 |---|---|---|---|
-| **FundingPips** | [fundingpips.com](https://fundingpips.com/), log in, Free Trial | 14 days (its own help page). Choose **2 Step Standard, $10K** (1 Step isn't offered). Not possible while you hold a paid account | **Mon 28 Dec** |
+| **FundingPips** | [fundingpips.com](https://fundingpips.com/), log in, Free Trial | 14 days (its own help page). Choose **2 Step Standard, $10K** (1 Step isn't offered). Not possible while you hold a paid account | **Running since 27 Dec** |
 | **AIFO** | [app.aifo.com](https://app.aifo.com/challenges?productType=free) | 30 days | Next: its commission decides |
 | **Audacity** | [free trial page](https://audacity.capital/prop-firm-free-trial/) | No limit | Not needed: lot size and spread checked 26 Dec |
-| **FTMO** | [trader.ftmo.com/free-trial](https://trader.ftmo.com/free-trial) | 14 days, repeatable | Only before buying there |
+| **FTMO** | [trader.ftmo.com/free-trial](https://trader.ftmo.com/free-trial) | 14 days, repeatable | Only before buying there. At its checkout look at **Swing**: 5% or 3% maximum daily loss? 3% means Malaysia is one of the countries with the new rule (about 5% less profit) |
 | **Finotive** | [log in](https://finotivefunding.com/login) (its FAQ lists free trials) | Not read | Only before buying there |
 | **Blueberry** | No trial for our account; [public account to see spreads](https://help.blueberryfunded.com/en/articles/17059938-do-you-offer-trial-accounts) | - | Only before buying there |
 | **BrightFunded** | No trial found; [one free $1K challenge](https://help.brightfunded.com/en/articles/15946298-brightfunded-free-1k-challenge-f1kc) with real payouts, bot not tested on it | - | Optional, one per person |
@@ -27,7 +27,7 @@ In each: open MT5, right-click **US100** (may be called TECH100, NAS100 or US100
 
 | # | Firm | How to get in | What I need | What it's worth |
 |---|---|---|---|---|
-| 1 | **AIFO** | Free trial (30 days): register, Dashboard, **+**, Free Trial | Phone is enough, no PC: log in to the trial in the MT5 app, buy the smallest US100 trade, close it. Screenshot 1: that trade in History (shows the commission). Screenshot 2: the symbol's details (contract size) | $10K account: $4,515 / $5,152 a year at $0, $3,312 / $3,896 at $5 a lot (contract size 1). Passes up to $5 |
+| 1 | **AIFO** | Free trial (30 days): register, Dashboard, **+**, Free Trial | Phone is enough, no PC: log in to the trial in the MT5 app, buy the smallest US100 trade, close it. Screenshot 1: that trade in History (shows the commission). Screenshot 2: the symbol's details (contract size) | $10K account: $4,781 / $5,808 a year at $0, $3,351 / $4,234 at $5 a lot (contract size 1). Passes up to $5 |
 
 **Audacity: answered (26 Dec).** Read from its own public test login: one TECH100 lot is $10 per point, so its $10 commission is 1 point. Its real spread at the bot's entry was 2.2 points on all 38 days since 3 November.
 
