@@ -82,7 +82,8 @@ BANDS = {"ftmo10k": (("2.4/2.4/2.4/2.4", "2.3/2.3/2.3/2.4"), ("2.3/2.3/2.4/2.4",
          "aifo10k": (("2.4/2.4/2.4/2.4", "0/0/1.25/1.25"), ("1.75/1.75/2.4/2.4", "0/0/1/1"))}
 RISKP2 = {"ftmo10k": 1.0}                                   # CFDDAYS: challenge risk in phase 2 where it differs from phase 1
 COMM = {"audacity10k": 10.0, "audacity": 10.0}             # $ per lot, round trip: the pass target is then set after commission
-PAUSE = {"audacity10k": 5.0, "wsfunded": 5.0, "fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
+# 29 Dec (SAMEFIRM amendment 1): no pause at Audacity, WSFunded and Finotive: with their day and best-day conditions a paused bot could wait forever
+PAUSE = {"fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips25k": 3.0, "fundingpips50k": 3.0}
 # CFDTIER B (24 Dec): after the first payout, 0.8% risk with the size FundingPips' lot tiers allow (contract 20; margin at most 2/3 of the account).
 # The pause stays on (Addendum C). 50K: +8% / +21%, under the 10% bar, so it keeps its one funded file.
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
@@ -115,9 +116,8 @@ def _small(src, key, label, magic, size=10000.0):
 
 _small("wsfunded", "wsfunded10k", "WSFunded Ultra 10K", 6020035)
 _small("finotive_1phase", "finotive10k", "Finotive 1-Phase 10K", 6020039)
-xf = FIRMS["finotive10k"]                                   # CFDEQUAL 25 Dec: size limit 12x (Finotive's own is 12.5x), challenge 2.4%, pause at 5%
+xf = FIRMS["finotive10k"]                                   # CFDEQUAL 25 Dec: size limit 12x (Finotive's own is 12.5x), challenge 2.4%
 FIRMS["finotive10k"] = (*xf[:3], 2.4, *xf[4:8], {**xf[8], "both": {**xf[8]["both"], "InpMaxLev": 12.0}}, xf[9])
-PAUSE["finotive10k"] = 5.0
 xx = FIRMS["fxify10k"]                                      # CFDEQUAL: size limit 6.67x (two-thirds of 1:10)
 FIRMS["fxify10k"] = (*xx[:8], {**xx[8], "both": {**xx[8].get("both", {}), "InpMaxLev": 6.6667}}, xx[9])
 _small("blueberry_prime", "blueberry_prime10k", "Blueberry Prime 2-Step 10K", 6020040)
@@ -128,6 +128,9 @@ x5 = FIRMS["fundingpips5k"]
 FIRMS["fundingpips5k"] = (*x5[:2], 0.9, 1.5, *x5[4:8], {**x5[8], "InpMaxLev": 5.0}, x5[9])      # the 5K was tested with 1.5% / 0.9% at 5x and a pause at 5% only
 PAUSE["fundingpips5k"] = 5.0
 _small("blueberry_flex", "blueberry_flex10k", "Blueberry Flex 1-Step 10K", 6020036)
+_small("brightfunded", "brightfunded10k", "BrightFunded 2-Step Bright 10K", 6020047)      # 29 Dec: only $100K files existed
+AFTER["brightfunded10k"] = AFTER["brightfunded"]
+CLEAN += ("brightfunded10k",)
 
 
 def fmt(v):

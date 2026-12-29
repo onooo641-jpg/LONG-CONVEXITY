@@ -117,7 +117,7 @@ def setup():
         "FTMO Standard": ("FTMO Swing 10K", replace(ft, fed=True), (10., 20.)),
         "FTMO 1-Step": ("FTMO Swing 10K", replace(ft, fee=87., evals=(E1(.10, .03, .10),), daily=.03, split=.9, refund=False, eod=True, capd=.05, cons=.5, fed=True), (10., 20.)),
         "CMC Classic": ("CMC Direct 10K", replace(cm, fee=99., evals=two(.08, .05, .05, .10, 3), daily=.05, dd=.10, pwait=(2, 1)), (13.3, 20.)),
-        "Audacity 2-Step": ("Audacity Ability One 10K", replace(au, evals=(E1(.10, .075, .15, 4), E1(.05, .05, .10, 4)), daily=.05, dd=.10, cons=0., refund=True, pwait=(2, 1)), (13.3, 20.)),
+        "Audacity 2-Step": ("Audacity Ability One 10K", replace(au, evals=(E1(.10, .075, .15, 4), E1(.05, .05, .10, 4)), daily=.05, dd=.10, cons=0., refund=True, minpay=.011, pwait=(2, 1)), (13.3, 20.)),
         "AIFO 1-Step": ("AIFO 2-Step 10K", replace(ai, fee=89., evals=(E1(.10, .03, .06, 2),), daily=.03, dd=.06, up=()), (6.7,)),
         "WSFunded 8+5": ("WSFunded Ultra 10K", replace(ws, fee=87., evals=two(.08, .05, .05, .08, 4), dd=.08), (8., 13.3)),
         "WSFunded 1-Step": ("WSFunded Ultra 10K", replace(ws, fee=95., evals=(E1(.10, .04, .06, 4),), daily=.04, dd=.06, first=30), (6.7,)),
@@ -343,3 +343,31 @@ if __name__ == "__main__":
             pick = ok[0][0] if ok else min(w, key=lambda v: bad(o, v[1]))[0]
             pickle.dump((pick, [x for x, _ in ok[:3]], [x for x, _ in w[:4]]), open(f"{S_}/sf2_{n.replace(' ', '_')}.pkl", "wb"))
             print(f"STAGE2|{n}|{'choice' if ok else 'nothing without a disadvantage; nearest'}|{txt(pick)}", flush=True)
+
+    if ARGS[0] == "s3":                                                     # s3 K [edges]: the choice on fresh histories
+        for n in [list(CAND)[int(ARGS[1])]]:
+            old, F, lvs = CAND[n]
+            lv, top = max(lvs), next((v for k, v in RISK.items() if n.startswith(k)), 1.)
+            pick = pickle.load(open(f"{S_}/sf2_{n.replace(' ', '_')}.pkl", "rb"))[0]
+            edges = ("66",) if len(ARGS) < 3 else ("full", "bad")
+            seeds = range(2221, 2227)
+            J = [((w, e, q, z, sd), old if w == "now" else F, None if w == "now" else pick, lv, top, e, q, sd, z, 200) for w in ("now", "new") for e in edges for q in N.POOLS for z in (False, True) for sd in seeds]
+            r = many(J, job2)
+            al = lambda *k: np.concatenate([r[(*k, sd)] for sd in seeds])
+            print(f"## {n} (now: {old}) | {txt(pick)}")
+            G_, B_ = [], []
+            for e in edges:
+                for q in N.POOLS:
+                    for z in (False, True):
+                        o, w = al("now", e, q, z), al("new", e, q, z)
+                        b = X.worse(o, w)
+                        G_.append((w[:, 0].mean() / o[:, 0].mean() - 1, N.med(w[:, 3]) / N.med(o[:, 3]) - 1, N.med(o[:, 2]) - N.med(w[:, 2])))
+                        B_ += b
+                        c = f"{e:4s} {q} {'quick' if z else 'slow '}"
+                        print(f"{c} now {show(o)}\n{c} new {show(w)} | profit {G_[-1][0]:+.1%}, own cash {G_[-1][1]:+.1%}, {G_[-1][2]:.0f} days sooner | {b or 'nothing worse'}")
+            g = np.array(G_)
+            if edges == ("66",):
+                ok = not B_ and g[:, 0].min() >= 0 and (g[:, 0].mean() >= .05 or g[:, 1].mean() <= -.10 or g[:, 2].mean() >= 5)
+                print(f"STAGE3|{n}|{'PASS' if ok else 'FAIL'}|profit {g[:, 0].mean():+.1%} (lowest {g[:, 0].min():+.1%}), own cash {g[:, 1].mean():+.1%}, {g[:, 2].mean():.0f} days sooner|worse in: {sorted(set(B_)) or 'nothing'}", flush=True)
+            else:
+                print(f"EDGES|{n}|{'ok' if g[:, 0].min() >= -.01 else 'NOT ok'}|lowest {g[:, 0].min():+.1%}", flush=True)

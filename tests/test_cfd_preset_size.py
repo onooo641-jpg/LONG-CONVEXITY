@@ -86,7 +86,7 @@ def test_firms_changed_by_cfdrules3():
     read = lambda f: dict(x.split("=", 1) for x in (OUT / f).read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     for k in ("wsfunded", "wsfunded10k"):
         assert read(f"{k}_challenge.set")["InpEvalRiskPct"] == read(f"{k}_challenge_phase2.set")["InpEvalRiskPct"] == "2.4"
-        assert read(f"{k}_funded.set")["InpPausePct"] == "5.0"
+        assert read(f"{k}_funded.set")["InpPausePct"] == "0.0"      # 29 Dec: 4 trading days a payout, a paused bot would never get them
     a, b = read("brightfunded_funded.set"), read("brightfunded_funded_after_first_payout.set")
     assert {x for x in a if a[x] != b[x]} == {"InpProgram", "InpRiskPct"}
     assert (a["InpRiskPct"], b["InpRiskPct"], read("brightfunded_challenge.set")["InpEvalRiskPct"]) == ("1.40625", "1.875", "1.95")
@@ -124,7 +124,7 @@ def test_clean_mornings_only():
     """CFDAGREE: the filter is on in the funded files that passed and nowhere else, with the funded risks tested; a 20% worse stop stays inside every daily limit."""
     from scripts.cfd_presets import AFTER, CLEAN
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
-    want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4),
+    want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4), "brightfunded10k": ("1.40625", 4),
             "ftmo_swing": ("1.125", 5), "ftmo10k": ("0.84375", 5), "aifo10k": ("1.125", 5), "finotive10k": ("1.0", 2), "fxify10k": ("0.5", 1), "audacity10k": ("1.05", 3)}
     assert set(want) == set(CLEAN)
     # CFDCLEAN2: filter and size only once a payout was made; limits: Finotive's 2% strike, Blueberry 4%, FXIFY 4%, FundingPips 3%
@@ -149,11 +149,18 @@ def test_clean_mornings_only():
     q = {k: [read(OUT / f"{k}_{x}.set") for x in v] for k, v in {"finotive10k": ("challenge", "funded", "funded_after_first_payout"), "fxify10k": ("challenge", "funded", "funded_after_first_payout"),
                                                                   "ftmo10k": ("challenge", "funded", "funded_after_first_payout", "funded_once_392_ahead")}.items()}      # CFDEQUAL
     assert [x["InpMaxLev"] for x in q["finotive10k"]] == ["12.0"] * 3 and [x["InpMaxLev"] for x in q["fxify10k"]] == ["6.6667"] * 3 and [x["InpMaxLev"] for x in q["ftmo10k"]] == ["6.0"] + ["10.0"] * 3
-    assert [x["InpRiskPct"] for x in q["finotive10k"][1:]] == ["1.0", "1.5"] and q["finotive10k"][0]["InpEvalRiskPct"] == "2.4" and [x["InpPausePct"] for x in q["finotive10k"]] == ["0.0", "5.0", "5.0"]
+    assert [x["InpRiskPct"] for x in q["finotive10k"][1:]] == ["1.0", "1.5"] and q["finotive10k"][0]["InpEvalRiskPct"] == "2.4" and {x["InpPausePct"] for x in q["finotive10k"]} == {"0.0"}
     assert [x["InpRiskPct"] for x in q["ftmo10k"][1:]] == ["0.84375", "0.9", "1.125"] and [x["InpRiskPct"] for x in q["fxify10k"][1:]] == ["0.5", "0.75"]
     p = [read(OUT / f"blueberry_prime10k_{x}.set") for x in ("challenge", "challenge_phase2", "funded", "funded_after_first_payout")]      # CFDFAIR; Blueberry's daily limit is 4%
     assert [float(p[i][k]) for i, k in enumerate(("InpEvalRiskPct", "InpEvalRiskPct", "InpRiskPct", "InpRiskPct"))] == [2.4, 2.4, .9375, 2.34375] and {x["InpMaxLev"] for x in p} == {"8.0"}
     u = [read(OUT / f"audacity10k_{x}.set") for x in ("challenge", "funded", "funded_after_first_payout", "funded_once_632_ahead")]      # CFDKEEP10 part S, CFDSPECS
-    assert [x["InpRiskPct"] for x in u[1:]] == ["1.05", "1.5", "2.25"] and u[0]["InpEvalRiskPct"] == "1.5" and {x["InpMaxLev"] for x in u} == {"20.0"} and [x["InpPausePct"] for x in u] == ["0.0", "5.0", "5.0", "5.0"]
+    assert [x["InpRiskPct"] for x in u[1:]] == ["1.05", "1.5", "2.25"] and u[0]["InpEvalRiskPct"] == "1.5" and {x["InpMaxLev"] for x in u} == {"20.0"} and {x["InpPausePct"] for x in u} == {"0.0"}
     b = read(OUT / "fundingpips5k_funded.set")
     assert (b["InpRiskPct"], b["InpMaxLev"], b["InpMinClean"]) == ("0.9", "5.0", "0.0")
+
+
+def test_pause_only_where_a_payout_needs_no_days():
+    """29 Dec: a paused bot makes no trade, so a firm that wants trading days, profitable days or a best-day share before a payout must not have a pause."""
+    for f in OUT.glob("*.set"):
+        t = dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+        assert t["InpPausePct"] == "0.0" or f.name.startswith("fundingpips"), f.name

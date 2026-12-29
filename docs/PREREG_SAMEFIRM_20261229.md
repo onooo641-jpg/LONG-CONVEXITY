@@ -60,3 +60,17 @@ Go on: FTMO Standard (+145%), CMC Classic (+88%), Audacity 2-Step (+21%, first m
 2. **Stage 2 is split at the first payout**, because own cash and days depend on what happens before it and the yearly profit on what comes after: until the first payout: challenge risk 1.0 / 1.4 / 1.8 / 2.4%, messy mornings x0 / 0.5 / 1, second phase x0.7 / 1, funded risk 0.7 / 1.0 / 1.4 / 1.8% on clean mornings only or on all; afterwards: challenge 1.4 / 1.8 / 2.4%, messy x0.5 / 1, funded 1.0 / 1.4 / 1.8 / 2.4% on clean mornings, once 4 fees ahead x1.25 / 1.5 or 8 fees ahead x1.5. Every one of these is a settings file the bot can already load. Balance bands and other size limits are not searched.
    Order: the first part on seed 2211, its best 12 on 2212-2213; the second part on 2214; the best of both together on all four. Sorted by how far own cash and days are above today's, then by money. Choice = most profit a year with nothing worse; if there is none, the candidate is reported but cannot pass.
    Stage 3 stays as registered (fresh seeds, nothing worse in all four cells).
+
+## Amendment 3 (29 Dec, after stage 2 of Audacity, FTMO Standard and CMC Classic, before any of the following is run)
+**Stage 2 so far (2016-23, 800 histories):** Audacity 2-Step has a choice with nothing worse (+34% a year, first money day 133 -> 77, own cash 395 -> 237) and goes to stage 3. FTMO Standard (+150%, day 115 -> 81) needs more own cash (196 / 784 -> 294 / 1,440); CMC Classic (+99%, own cash 447 / 1,714 -> 297 / 1,188) pays 8 days later. Under the registered rule both fail.
+**Their disadvantages arise before the first payout, their gain mostly after it.** One follow-up, the only one: **"today first": until the first payout exactly today's account, settings and size limits; the other programme or size only afterwards.**
+| Arm | Until the first payout | After it |
+|---|---|---|
+| H1 FTMO | Standard type bought from the start (same price and limits), today's settings files and size limits (6x / 10x), no trade on Fed decision and minutes days when funded | Standard type at up to 20x |
+| H2 CMC | Direct $149, today's settings | when that account fails, later accounts are Classic $99 |
+| H3 WSFunded | Ultra, today's settings | later accounts: 2-Step 8% + 5% at up to 13.3x |
+| H4 FXIFY | Pay Later, today's settings | later accounts: 1-Phase Static |
+| H5 Finotive | 1-Phase, today's settings (12x) | the same account at up to 20x |
+Known at each decision: whether a payout has been received; the programme is chosen when the next account is bought.
+**Search:** the second-part grid of amendment 2 (challenge 1.4 / 1.8 / 2.4%, messy mornings x0.5 / 1, funded 1.0 / 1.4 / 1.8 / 2.4% on clean mornings, x1.25 / 1.5 once 4 fees ahead or x1.5 once 8 fees ahead; Finotive funded at most 1.65%) on seed 2214, the best six on seeds 2211-2214, 2016-23, slow. Choice: most profit a year with nothing worse.
+**Decision:** stage 3 as registered: fresh seeds 2221-2226, both markets, slow and quick, nothing worse in all four cells, profit not lower anywhere and +5% on average; full and bad edge not below -1%. Check first: with the second part equal to today's settings the result equals today's account except for the Fed days.
