@@ -1,0 +1,52 @@
+
+## Finotive 1-Phase 10K
+   now first year  3,686 (typical  3,283) | first payout day  45, average  58.2, by day 45/60/90/120/180/365: 52%/67%/82%/91%/98%/100% | own cash  457 /  338 /  1184 | below zero  6.5% | two years   8,136
+   A   first year  3,574 (typical  3,275) | first payout day  67, average  95.1, by day 45/60/90/120/180/365: 38%/46%/60%/73%/86%/99% | own cash  228 /  192 /   488 | below zero  4.0% | two years   9,044 | -3% | KILLED: first-year money, days
+   B   first year  3,403 (typical  3,050) | first payout day  67, average  95.1, by day 45/60/90/120/180/365: 38%/46%/60%/73%/86%/99% | own cash  263 /  192 /   573 | below zero  5.7% | two years   8,544 | -8% | KILLED: first-year money, days
+
+## Blueberry Prime 10K
+   now first year  2,942 (typical  2,611) | first payout day  93, average 111.0, by day 45/60/90/120/180/365: 4%/21%/47%/69%/88%/99% | own cash  479 /  380 /  1148 | below zero 10.3% | two years   7,018
+   A   first year  3,312 (typical  2,892) | first payout day  92, average 120.4, by day 45/60/90/120/180/365: 8%/24%/49%/65%/81%/98% | own cash  243 /  194 /   490 | below zero  5.6% | two years   8,683 | +13% | KILLED: days
+   B   first year  3,125 (typical  2,762) | first payout day  92, average 120.4, by day 45/60/90/120/180/365: 8%/24%/49%/65%/81%/98% | own cash  258 /  194 /   494 | below zero  6.0% | two years   8,076 | +6% | KILLED: days
+
+## Blueberry Flex 10K
+   now first year    527 (typical    238) | first payout day 194, average 244.9, by day 45/60/90/120/180/365: 1%/7%/16%/27%/46%/80% | own cash  491 /  477 /   953 | below zero 42.8% | two years   1,912
+   A   first year  2,381 (typical  2,100) | first payout day 144, average 169.8, by day 45/60/90/120/180/365: 1%/8%/23%/39%/64%/95% | own cash  273 /  238 /   535 | below zero 10.4% | two years   7,618 | +352% | goes on
+   B   first year  1,984 (typical  1,627) | first payout day 144, average 169.8, by day 45/60/90/120/180/365: 1%/8%/23%/39%/64%/95% | own cash  291 /  238 /   539 | below zero 13.5% | two years   6,130 | +277% | goes on
+
+## WSFunded Ultra 10K
+   now first year  2,399 (typical  2,178) | first payout day  98, average 121.8, by day 45/60/90/120/180/365: 16%/28%/46%/62%/80%/98% | own cash  330 /  243 /   891 | below zero 13.5% | two years   5,269
+   A   first year  3,306 (typical  2,950) | first payout day  88, average 116.0, by day 45/60/90/120/180/365: 16%/30%/50%/65%/82%/98% | own cash  204 /  160 /   457 | below zero  4.9% | two years   8,695 | +38% | goes on
+   B   first year  2,959 (typical  2,694) | first payout day  88, average 116.0, by day 45/60/90/120/180/365: 16%/30%/50%/65%/82%/98% | own cash  211 /  160 /   461 | below zero  6.2% | two years   7,586 | +23% | goes on
+
+## BrightFunded 10K
+   now first year  1,611 (typical  1,303) | first payout day 100, average 127.5, by day 45/60/90/120/180/365: 14%/25%/45%/59%/79%/97% | own cash  556 /  488 /  1378 | below zero 24.8% | two years   3,740
+   A   first year  3,297 (typical  2,956) | first payout day  87, average 115.2, by day 45/60/90/120/180/365: 17%/31%/51%/64%/82%/98% | own cash  231 /  177 /   474 | below zero  5.1% | two years   8,698 | +105% | goes on
+   B   first year  2,855 (typical  2,537) | first payout day  87, average 115.2, by day 45/60/90/120/180/365: 17%/31%/51%/64%/82%/98% | own cash  254 /  177 /   544 | below zero  7.3% | two years   7,484 | +77% | goes on
+
+## FXIFY Pay Later 200K 10K
+   now first year  1,205 (typical    920) | first payout day 135, average 174.2, by day 45/60/90/120/180/365: 0%/3%/19%/43%/66%/94% | own cash  151 /  101 /   294 | below zero 19.5% | two years   2,955
+   A   first year  2,871 (typical  2,548) | first payout day 113, average 136.7, by day 45/60/90/120/180/365: 3%/10%/32%/56%/78%/98% | own cash  166 /  153 /   385 | below zero  5.7% | two years   8,266 | +138% | KILLED: own cash
+   B   first year  2,291 (typical  1,991) | first payout day 113, average 136.7, by day 45/60/90/120/180/365: 3%/10%/32%/56%/78%/98% | own cash  163 /  132 /   383 | below zero  8.3% | two years   6,261 | +90% | KILLED: own cash
+
+## FTMO Swing 10K
+   now first year  2,916 (typical  1,925) | first payout day 109, average 139.6, by day 45/60/90/120/180/365: 7%/20%/39%/55%/75%/96% | own cash  282 /  201 /   703 | below zero 13.9% | two years   8,934
+   A   first year  3,276 (typical  2,848) | first payout day  99, average 123.0, by day 45/60/90/120/180/365: 9%/23%/44%/62%/80%/98% | own cash  205 /  179 /   405 | below zero  4.7% | two years   8,707 | +12% | goes on
+   B   first year  3,207 (typical  2,645) | first payout day  99, average 123.0, by day 45/60/90/120/180/365: 9%/23%/44%/62%/80%/98% | own cash  207 /  179 /   476 | below zero  6.4% | two years   8,924 | +10% | goes on
+
+## AIFO 2-Step 10K
+   now first year  4,027 (typical  3,218) | first payout day  70, average  91.1, by day 45/60/90/120/180/365: 28%/43%/62%/75%/90%/100% | own cash  281 /  243 /   729 | below zero  7.0% | two years   9,341
+   A   first year  3,678 (typical  3,278) | first payout day  77, average 103.8, by day 45/60/90/120/180/365: 29%/41%/57%/70%/85%/99% | own cash  195 /  160 /   448 | below zero  4.2% | two years   9,144 | -9% | KILLED: first-year money, days
+   B   first year  3,633 (typical  3,103) | first payout day  77, average 103.8, by day 45/60/90/120/180/365: 29%/41%/57%/70%/85%/99% | own cash  201 /  160 /   457 | below zero  5.1% | two years   9,035 | -10% | KILLED: first-year money, days
+
+## CMC Direct 10K
+   now first year  5,140 (typical  4,763) | first payout day  38, average  50.9, by day 45/60/90/120/180/365: 59%/71%/85%/93%/99%/100% | own cash  563 /  458 /  1458 | below zero  4.8% | two years  11,584
+   A   first year  3,419 (typical  3,047) | first payout day  73, average  98.0, by day 45/60/90/120/180/365: 34%/42%/58%/69%/84%/99% | own cash  260 /  232 /   528 | below zero  4.4% | two years   8,805 | -33% | KILLED: first-year money, days
+   B   first year  3,785 (typical  3,202) | first payout day  73, average  98.0, by day 45/60/90/120/180/365: 34%/42%/58%/69%/84%/99% | own cash  279 /  232 /   532 | below zero  4.5% | two years   9,533 | -26% | KILLED: first-year money, days
+
+## Audacity 2-Step 10K
+   now first year  4,653 (typical  3,939) | first payout day  79, average 101.3, by day 45/60/90/120/180/365: 21%/38%/57%/72%/88%/99% | own cash  382 /  324 /  1053 | below zero  8.4% | two years  10,173
+   A   first year  3,653 (typical  3,355) | first payout day  80, average 109.2, by day 45/60/90/120/180/365: 24%/37%/55%/68%/83%/99% | own cash  208 /  160 /   457 | below zero  4.3% | two years   9,110 | -21% | KILLED: first-year money, days
+   B   first year  3,719 (typical  3,362) | first payout day  80, average 109.2, by day 45/60/90/120/180/365: 24%/37%/55%/68%/83%/99% | own cash  217 /  160 /   461 | below zero  4.9% | two years   9,241 | -20% | KILLED: first-year money, days
+
+GO|Blueberry Flex 10K:A|Blueberry Flex 10K:B|WSFunded Ultra 10K:A|WSFunded Ultra 10K:B|BrightFunded 10K:A|BrightFunded 10K:B|FTMO Swing 10K:A|FTMO Swing 10K:B

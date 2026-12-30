@@ -1,0 +1,26 @@
+never leaving = today                                FundingPips Flex 10K       16-23: 0 of 60 differ
+never leaving = today                                FundingPips Flex 10K       24-26: 0 of 60 differ
+never leaving = today                                Finotive 1-Phase 10K       16-23: 0 of 60 differ
+never leaving = today                                Finotive 1-Phase 10K       24-26: 0 of 60 differ
+never leaving = today                                Blueberry Prime 10K        16-23: 0 of 60 differ
+never leaving = today                                Blueberry Prime 10K        24-26: 0 of 60 differ
+never leaving = today                                Blueberry Flex 10K         16-23: 0 of 60 differ
+never leaving = today                                Blueberry Flex 10K         24-26: 0 of 60 differ
+never leaving = today                                WSFunded Ultra 10K         16-23: 0 of 60 differ
+never leaving = today                                WSFunded Ultra 10K         24-26: 0 of 60 differ
+never leaving = today                                BrightFunded 10K           16-23: 0 of 60 differ
+never leaving = today                                BrightFunded 10K           24-26: 0 of 60 differ
+never leaving = today                                FXIFY Pay Later 200K 10K   16-23: 0 of 60 differ
+never leaving = today                                FXIFY Pay Later 200K 10K   24-26: 0 of 60 differ
+never leaving = today                                FTMO Swing 10K             16-23: 0 of 60 differ
+never leaving = today                                FTMO Swing 10K             24-26: 0 of 60 differ
+never leaving = today                                AIFO 2-Step 10K            16-23: 0 of 60 differ
+never leaving = today                                AIFO 2-Step 10K            24-26: 0 of 60 differ
+never leaving = today                                CMC Direct 10K             16-23: 0 of 60 differ
+never leaving = today                                CMC Direct 10K             24-26: 0 of 60 differ
+never leaving = today                                Audacity 2-Step 10K        16-23: 0 of 60 differ
+never leaving = today                                Audacity 2-Step 10K        24-26: 0 of 60 differ
+FundingPips handed over to FundingPips = plan C      FundingPips Flex 10K       16-23: 0 of 240 differ
+FundingPips handed over to FundingPips = plan C      FundingPips Flex 10K       24-26: 0 of 240 differ
+the same with the payout flag dropped (must differ)  FundingPips Flex 10K       16-23: 172 of 240 differ
+the same with the payout flag dropped (must differ)  FundingPips Flex 10K       24-26: 163 of 240 differ

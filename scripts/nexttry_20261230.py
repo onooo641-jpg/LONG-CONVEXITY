@@ -27,12 +27,15 @@ def plan_c(p, t, before, e="66", z=False, flag=True, b=None):
             x += v
             big = min(big, w) if v > 0 and x >= b.n1 * N.FEE2 else big
     three = bool(b.v3) and x >= b.n3 * N.FEE2
-    w = C.World([(i, sh) for i, sh in p if ent[i] + sh * DAY > t], None, replace(b, first3=b.er3) if three else b, e, None)
-    w.first, w.rule, w.ea = True, None, None
-    w.acc, w.bought = {0: w.mk(False)}, {0: 0}
+    was = any(abs(v + N.FEE3) < 1e-6 for _, v in before) and paid(before)      # only in the check: plan C itself had a $111 account before
+    w = C.World([(i, sh) for i, sh in p if ent[i] + sh * DAY > t], None, replace(b, first3=b.er3) if three and not was else b, e, None)
+    w.first, w.rule, w.ea, w.pt = True, None, None, x
+    w.acc, w.bought = {0: w.mk(was)}, {0: 0}
     next(w.acc[0])
+    if was:
+        w.ev.append((t, -w.fee[0]))
     w.ev[0] = (t, w.ev[0][1])
-    w.pt, w.big, w.chain = x + w.ev[0][1], big, not three
+    w.pt, w.big, w.chain = x + w.ev[0][1], big, not three and not was
     w.paid = t if flag and paid(before) else np.inf
     w.coming = sorted((y for y in before if y[0] > t), key=lambda y: y[0])
     for i, sh in w.path:

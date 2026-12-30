@@ -1,0 +1,120 @@
+
+## Blueberry Flex 10K, arm A
+   16-23 slow  now first year    492 (typical    194) | first payout day 192, average 243.5, by day 45/60/90/120/180/365: 1%/6%/16%/26%/46%/79% | own cash  478 /  477 /   953 | below zero 44.7% | two years   1,842
+               A   first year  2,292 (typical  1,967) | first payout day 142, average 167.5, by day 45/60/90/120/180/365: 1%/8%/24%/39%/66%/95% | own cash  267 /  238 /   460 | below zero  9.2% | two years   7,559
+   16-23 quick now first year    584 (typical    253) | first payout day 176, average 225.1, by day 45/60/90/120/180/365: 6%/11%/22%/33%/51%/81% | own cash  474 /  477 /   953 | below zero 41.5% | two years   1,974
+               A   first year  2,706 (typical  2,374) | first payout day 133, average 155.6, by day 45/60/90/120/180/365: 7%/14%/29%/44%/70%/96% | own cash  266 /  238 /   460 | below zero  7.4% | two years   8,482
+   16-23 full edge: first year 753 -> 2,640, own cash 455 -> 260, average day 221 -> 159
+   16-23 bad  edge: first year 346 -> 2,260, own cash 552 -> 291, average day 246 -> 165
+   24-26 slow  now first year  1,002 (typical    766) | first payout day 168, average 208.7, by day 45/60/90/120/180/365: 1%/6%/17%/32%/55%/87% | own cash  387 /  318 /   794 | below zero 29.1% | two years   3,208
+               A   first year  2,575 (typical  2,361) | first payout day 137, average 158.4, by day 45/60/90/120/180/365: 1%/6%/21%/40%/69%/96% | own cash  233 /  238 /   386 | below zero  5.5% | two years   8,333
+   24-26 quick now first year  1,124 (typical    868) | first payout day 148, average 191.4, by day 45/60/90/120/180/365: 6%/13%/25%/39%/60%/88% | own cash  386 /  318 /   794 | below zero 26.5% | two years   3,362
+               A   first year  2,791 (typical  2,609) | first payout day 128, average 148.0, by day 45/60/90/120/180/365: 6%/13%/28%/45%/72%/97% | own cash  235 /  238 /   386 | below zero  5.7% | two years   8,862
+   24-26 full edge: first year 1,556 -> 3,213, own cash 356 -> 222, average day 177 -> 143
+   24-26 bad  edge: first year 512 -> 2,786, own cash 558 -> 263, average day 227 -> 144
+RESULT|Blueberry Flex 10K|A|PASS|worst cell: first year +148%, +43 days sooner, own cash -39%|
+
+## Blueberry Flex 10K, arm B
+   16-23 slow  now first year    492 (typical    194) | first payout day 192, average 243.5, by day 45/60/90/120/180/365: 1%/6%/16%/26%/46%/79% | own cash  478 /  477 /   953 | below zero 44.7% | two years   1,842
+               B   first year  1,922 (typical  1,488) | first payout day 142, average 167.5, by day 45/60/90/120/180/365: 1%/8%/24%/39%/66%/95% | own cash  284 /  238 /   535 | below zero 13.2% | two years   6,137
+   16-23 quick now first year    584 (typical    253) | first payout day 176, average 225.1, by day 45/60/90/120/180/365: 6%/11%/22%/33%/51%/81% | own cash  474 /  477 /   953 | below zero 41.5% | two years   1,974
+               B   first year  2,288 (typical  1,792) | first payout day 133, average 155.6, by day 45/60/90/120/180/365: 7%/14%/29%/44%/70%/96% | own cash  283 /  238 /   535 | below zero 10.8% | two years   6,910
+   16-23 full edge: first year 753 -> 2,193, own cash 455 -> 277, average day 221 -> 159
+   16-23 bad  edge: first year 346 -> 1,917, own cash 552 -> 311, average day 246 -> 165
+   24-26 slow  now first year  1,002 (typical    766) | first payout day 168, average 208.7, by day 45/60/90/120/180/365: 1%/6%/17%/32%/55%/87% | own cash  387 /  318 /   794 | below zero 29.1% | two years   3,208
+               B   first year  2,120 (typical  1,849) | first payout day 137, average 158.4, by day 45/60/90/120/180/365: 1%/6%/21%/40%/69%/96% | own cash  249 /  238 /   401 | below zero  8.3% | two years   6,448
+   24-26 quick now first year  1,124 (typical    868) | first payout day 148, average 191.4, by day 45/60/90/120/180/365: 6%/13%/25%/39%/60%/88% | own cash  386 /  318 /   794 | below zero 26.5% | two years   3,362
+               B   first year  2,332 (typical  2,083) | first payout day 128, average 148.0, by day 45/60/90/120/180/365: 6%/13%/28%/45%/72%/97% | own cash  248 /  238 /   390 | below zero  8.2% | two years   6,899
+   24-26 full edge: first year 1,556 -> 2,633, own cash 356 -> 237, average day 177 -> 143
+   24-26 bad  edge: first year 512 -> 2,351, own cash 558 -> 286, average day 227 -> 144
+RESULT|Blueberry Flex 10K|B|PASS|worst cell: first year +107%, +43 days sooner, own cash -36%|
+
+## WSFunded Ultra 10K, arm A
+   16-23 slow  now first year  2,335 (typical  1,990) | first payout day  92, average 121.0, by day 45/60/90/120/180/365: 14%/28%/49%/63%/81%/98% | own cash  324 /  243 /   810 | below zero 13.2% | two years   5,201
+               A   first year  3,329 (typical  3,088) | first payout day  91, average 114.0, by day 45/60/90/120/180/365: 15%/28%/50%/66%/85%/98% | own cash  196 /  160 /   457 | below zero  3.9% | two years   8,786
+   16-23 quick now first year  2,619 (typical  2,210) | first payout day  84, average 109.8, by day 45/60/90/120/180/365: 22%/35%/54%/68%/84%/98% | own cash  325 /  243 /   891 | below zero 11.5% | two years   5,696
+               A   first year  3,874 (typical  3,599) | first payout day  79, average 103.3, by day 45/60/90/120/180/365: 23%/37%/57%/71%/87%/99% | own cash  193 /  160 /   386 | below zero  2.7% | two years   9,853
+   16-23 full edge: first year 2,726 -> 3,779, own cash 302 -> 189, average day 115 -> 107
+   16-23 bad  edge: first year 2,267 -> 3,153, own cash 331 -> 211, average day 122 -> 117
+   24-26 slow  now first year  2,400 (typical  2,152) | first payout day  94, average 119.3, by day 45/60/90/120/180/365: 11%/26%/47%/64%/83%/98% | own cash  265 /  162 /   648 | below zero  8.2% | two years   5,519
+               A   first year  3,779 (typical  3,689) | first payout day  81, average 101.4, by day 45/60/90/120/180/365: 12%/30%/55%/72%/90%/99% | own cash  165 /  160 /   308 | below zero  1.2% | two years   9,738
+   24-26 quick now first year  2,462 (typical  2,204) | first payout day  88, average 112.8, by day 45/60/90/120/180/365: 17%/31%/50%/66%/84%/98% | own cash  272 /  215 /   729 | below zero  9.2% | two years   5,598
+               A   first year  4,088 (typical  3,973) | first payout day  77, average  97.0, by day 45/60/90/120/180/365: 18%/37%/59%/75%/90%/99% | own cash  168 /  160 /   312 | below zero  2.0% | two years  10,358
+   24-26 full edge: first year 3,039 -> 4,552, own cash 233 -> 157, average day 106 -> 93
+   24-26 bad  edge: first year 2,334 -> 3,674, own cash 275 -> 176, average day 123 -> 104
+RESULT|WSFunded Ultra 10K|A|PASS|worst cell: first year +43%, +6 days sooner, own cash -38%|
+
+## WSFunded Ultra 10K, arm B
+   16-23 slow  now first year  2,335 (typical  1,990) | first payout day  92, average 121.0, by day 45/60/90/120/180/365: 14%/28%/49%/63%/81%/98% | own cash  324 /  243 /   810 | below zero 13.2% | two years   5,201
+               B   first year  2,983 (typical  2,723) | first payout day  91, average 114.0, by day 45/60/90/120/180/365: 15%/28%/50%/66%/85%/98% | own cash  201 /  160 /   457 | below zero  4.9% | two years   7,758
+   16-23 quick now first year  2,619 (typical  2,210) | first payout day  84, average 109.8, by day 45/60/90/120/180/365: 22%/35%/54%/68%/84%/98% | own cash  325 /  243 /   891 | below zero 11.5% | two years   5,696
+               B   first year  3,402 (typical  3,108) | first payout day  79, average 103.3, by day 45/60/90/120/180/365: 23%/37%/57%/71%/87%/99% | own cash  199 /  160 /   457 | below zero  3.6% | two years   8,525
+   16-23 full edge: first year 2,726 -> 3,384, own cash 302 -> 194, average day 115 -> 107
+   16-23 bad  edge: first year 2,267 -> 2,838, own cash 331 -> 217, average day 122 -> 117
+   24-26 slow  now first year  2,400 (typical  2,152) | first payout day  94, average 119.3, by day 45/60/90/120/180/365: 11%/26%/47%/64%/83%/98% | own cash  265 /  162 /   648 | below zero  8.2% | two years   5,519
+               B   first year  3,377 (typical  3,277) | first payout day  81, average 101.4, by day 45/60/90/120/180/365: 12%/30%/55%/72%/90%/99% | own cash  167 /  160 /   310 | below zero  1.8% | two years   8,432
+   24-26 quick now first year  2,462 (typical  2,204) | first payout day  88, average 112.8, by day 45/60/90/120/180/365: 17%/31%/50%/66%/84%/98% | own cash  272 /  215 /   729 | below zero  9.2% | two years   5,598
+               B   first year  3,636 (typical  3,468) | first payout day  77, average  97.0, by day 45/60/90/120/180/365: 18%/37%/59%/75%/90%/99% | own cash  171 /  160 /   312 | below zero  2.7% | two years   8,981
+   24-26 full edge: first year 3,039 -> 4,015, own cash 233 -> 160, average day 106 -> 93
+   24-26 bad  edge: first year 2,334 -> 3,291, own cash 275 -> 178, average day 123 -> 104
+RESULT|WSFunded Ultra 10K|B|PASS|worst cell: first year +28%, +6 days sooner, own cash -37%|
+
+## BrightFunded 10K, arm A
+   16-23 slow  now first year  1,566 (typical  1,215) | first payout day  94, average 125.7, by day 45/60/90/120/180/365: 13%/26%/47%/61%/80%/97% | own cash  543 /  394 /  1393 | below zero 25.8% | two years   3,659
+               A   first year  3,291 (typical  3,041) | first payout day  88, average 113.4, by day 45/60/90/120/180/365: 15%/30%/51%/66%/84%/98% | own cash  223 /  177 /   474 | below zero  3.9% | two years   8,758
+   16-23 quick now first year  1,860 (typical  1,425) | first payout day  81, average 110.4, by day 45/60/90/120/180/365: 21%/35%/54%/67%/83%/98% | own cash  542 /  394 /  1378 | below zero 21.6% | two years   4,066
+               A   first year  3,804 (typical  3,529) | first payout day  78, average 103.3, by day 45/60/90/120/180/365: 23%/38%/58%/70%/86%/99% | own cash  221 /  177 /   474 | below zero  2.9% | two years   9,779
+   16-23 full edge: first year 1,880 -> 3,720, own cash 517 -> 214, average day 119 -> 105
+   16-23 bad  edge: first year 1,431 -> 3,106, own cash 584 -> 240, average day 129 -> 116
+   24-26 slow  now first year  1,705 (typical  1,456) | first payout day  95, average 121.9, by day 45/60/90/120/180/365: 12%/27%/47%/62%/82%/98% | own cash  451 /  394 /  1181 | below zero 18.3% | two years   3,989
+               A   first year  3,749 (typical  3,658) | first payout day  81, average  99.7, by day 45/60/90/120/180/365: 14%/33%/56%/73%/90%/99% | own cash  193 /  177 /   330 | below zero  1.5% | two years   9,702
+   24-26 quick now first year  1,876 (typical  1,572) | first payout day  85, average 109.5, by day 45/60/90/120/180/365: 20%/32%/52%/67%/84%/98% | own cash  451 /  388 /  1134 | below zero 17.6% | two years   4,322
+               A   first year  4,071 (typical  3,949) | first payout day  77, average  95.6, by day 45/60/90/120/180/365: 22%/38%/58%/74%/90%/99% | own cash  196 /  177 /   330 | below zero  1.8% | two years  10,316
+   24-26 full edge: first year 2,285 -> 4,525, own cash 408 -> 187, average day 111 -> 93
+   24-26 bad  edge: first year 1,639 -> 3,653, own cash 474 -> 204, average day 123 -> 101
+RESULT|BrightFunded 10K|A|PASS|worst cell: first year +104%, +7 days sooner, own cash -57%|
+
+## BrightFunded 10K, arm B
+   16-23 slow  now first year  1,566 (typical  1,215) | first payout day  94, average 125.7, by day 45/60/90/120/180/365: 13%/26%/47%/61%/80%/97% | own cash  543 /  394 /  1393 | below zero 25.8% | two years   3,659
+               B   first year  2,876 (typical  2,573) | first payout day  88, average 113.4, by day 45/60/90/120/180/365: 15%/30%/51%/66%/84%/98% | own cash  242 /  177 /   482 | below zero  6.3% | two years   7,647
+   16-23 quick now first year  1,860 (typical  1,425) | first payout day  81, average 110.4, by day 45/60/90/120/180/365: 21%/35%/54%/67%/83%/98% | own cash  542 /  394 /  1378 | below zero 21.6% | two years   4,066
+               B   first year  3,276 (typical  2,980) | first payout day  78, average 103.3, by day 45/60/90/120/180/365: 23%/38%/58%/70%/86%/99% | own cash  243 /  177 /   544 | below zero  5.1% | two years   8,381
+   16-23 full edge: first year 1,880 -> 3,225, own cash 517 -> 236, average day 119 -> 105
+   16-23 bad  edge: first year 1,431 -> 2,733, own cash 584 -> 260, average day 129 -> 116
+   24-26 slow  now first year  1,705 (typical  1,456) | first payout day  95, average 121.9, by day 45/60/90/120/180/365: 12%/27%/47%/62%/82%/98% | own cash  451 /  394 /  1181 | below zero 18.3% | two years   3,989
+               B   first year  3,301 (typical  3,202) | first payout day  81, average  99.7, by day 45/60/90/120/180/365: 14%/33%/56%/73%/90%/99% | own cash  203 /  177 /   330 | below zero  2.9% | two years   8,402
+   24-26 quick now first year  1,876 (typical  1,572) | first payout day  85, average 109.5, by day 45/60/90/120/180/365: 20%/32%/52%/67%/84%/98% | own cash  451 /  388 /  1134 | below zero 17.6% | two years   4,322
+               B   first year  3,594 (typical  3,418) | first payout day  77, average  95.6, by day 45/60/90/120/180/365: 22%/38%/58%/74%/90%/99% | own cash  207 /  177 /   395 | below zero  3.4% | two years   8,979
+   24-26 full edge: first year 2,285 -> 3,963, own cash 408 -> 197, average day 111 -> 93
+   24-26 bad  edge: first year 1,639 -> 3,234, own cash 474 -> 214, average day 123 -> 101
+RESULT|BrightFunded 10K|B|PASS|worst cell: first year +76%, +7 days sooner, own cash -54%|
+
+## FTMO Swing 10K, arm A
+   16-23 slow  now first year  2,803 (typical  1,926) | first payout day 107, average 139.8, by day 45/60/90/120/180/365: 6%/18%/38%/56%/76%/96% | own cash  278 /  201 /   703 | below zero 13.9% | two years   8,792
+               A   first year  3,209 (typical  2,895) | first payout day  95, average 123.4, by day 45/60/90/120/180/365: 7%/21%/44%/63%/82%/98% | own cash  199 /  179 /   405 | below zero  4.9% | two years   8,638
+   16-23 quick now first year  3,154 (typical  2,152) | first payout day  99, average 132.7, by day 45/60/90/120/180/365: 13%/24%/44%/60%/77%/96% | own cash  282 /  201 /   703 | below zero 14.1% | two years   9,686
+               A   first year  3,737 (typical  3,438) | first payout day  88, average 112.7, by day 45/60/90/120/180/365: 16%/29%/51%/67%/85%/98% | own cash  199 /  179 /   401 | below zero  3.4% | two years   9,693
+   16-23 full edge: first year 3,328 -> 3,669, own cash 258 -> 192, average day 128 -> 115
+   16-23 bad  edge: first year 2,685 -> 3,090, own cash 286 -> 214, average day 141 -> 126
+   24-26 slow  now first year  3,306 (typical  2,625) | first payout day 114, average 139.8, by day 45/60/90/120/180/365: 4%/15%/35%/54%/77%/96% | own cash  222 /  201 /   502 | below zero  8.2% | two years   9,884
+               A   first year  3,804 (typical  3,580) | first payout day  98, average 113.3, by day 45/60/90/120/180/365: 5%/20%/45%/65%/87%/99% | own cash  166 /  179 /   328 | below zero  1.3% | two years   9,837
+   24-26 quick now first year  3,611 (typical  3,014) | first payout day 107, average 133.3, by day 45/60/90/120/180/365: 10%/21%/40%/57%/78%/97% | own cash  224 /  201 /   502 | below zero  8.6% | two years  10,685
+               A   first year  4,083 (typical  3,892) | first payout day  91, average 106.1, by day 45/60/90/120/180/365: 12%/26%/50%/69%/88%/99% | own cash  168 /  179 /   328 | below zero  1.9% | two years  10,405
+   24-26 full edge: first year 4,239 -> 4,628, own cash 200 -> 158, average day 124 -> 103
+   24-26 bad  edge: first year 3,181 -> 3,708, own cash 228 -> 175, average day 143 -> 116
+RESULT|FTMO Swing 10K|A|FAIL|worst cell: first year +13%, +16 days sooner, own cash -25%|16-23 slow: two years; 24-26 slow: two years; 24-26 quick: two years
+
+## FTMO Swing 10K, arm B
+   16-23 slow  now first year  2,803 (typical  1,926) | first payout day 107, average 139.8, by day 45/60/90/120/180/365: 6%/18%/38%/56%/76%/96% | own cash  278 /  201 /   703 | below zero 13.9% | two years   8,792
+               B   first year  3,144 (typical  2,655) | first payout day  95, average 123.4, by day 45/60/90/120/180/365: 7%/21%/44%/63%/82%/98% | own cash  202 /  179 /   405 | below zero  6.0% | two years   8,874
+   16-23 quick now first year  3,154 (typical  2,152) | first payout day  99, average 132.7, by day 45/60/90/120/180/365: 13%/24%/44%/60%/77%/96% | own cash  282 /  201 /   703 | below zero 14.1% | two years   9,686
+               B   first year  3,649 (typical  3,199) | first payout day  88, average 112.7, by day 45/60/90/120/180/365: 16%/29%/51%/67%/85%/98% | own cash  202 /  179 /   405 | below zero  5.2% | two years   9,965
+   16-23 full edge: first year 3,328 -> 3,619, own cash 258 -> 195, average day 128 -> 115
+   16-23 bad  edge: first year 2,685 -> 3,018, own cash 286 -> 217, average day 141 -> 126
+   24-26 slow  now first year  3,306 (typical  2,625) | first payout day 114, average 139.8, by day 45/60/90/120/180/365: 4%/15%/35%/54%/77%/96% | own cash  222 /  201 /   502 | below zero  8.2% | two years   9,884
+               B   first year  3,681 (typical  3,403) | first payout day  98, average 113.3, by day 45/60/90/120/180/365: 5%/20%/45%/65%/87%/99% | own cash  167 /  179 /   328 | below zero  1.9% | two years  10,018
+   24-26 quick now first year  3,611 (typical  3,014) | first payout day 107, average 133.3, by day 45/60/90/120/180/365: 10%/21%/40%/57%/78%/97% | own cash  224 /  201 /   502 | below zero  8.6% | two years  10,685
+               B   first year  4,023 (typical  3,659) | first payout day  91, average 106.1, by day 45/60/90/120/180/365: 12%/26%/50%/69%/88%/99% | own cash  169 /  179 /   328 | below zero  2.8% | two years  10,729
+   24-26 full edge: first year 4,239 -> 4,525, own cash 200 -> 159, average day 124 -> 103
+   24-26 bad  edge: first year 3,181 -> 3,561, own cash 228 -> 176, average day 143 -> 116
+RESULT|FTMO Swing 10K|B|PASS|worst cell: first year +11%, +16 days sooner, own cash -25%|
