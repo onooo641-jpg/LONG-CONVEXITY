@@ -1,0 +1,79 @@
+
+## FundingPips Flex 10K: money there 5 working days after the request at the slowest, 2 at the quickest
+   as counted: $10 + 2%, slowest      first year 2,815 / 3,736 (+0.0% / +0.0%) | typical payout day 64 / 64 | within a year 73% / 87% | below zero 28% / 14%
+   $5 + 1%                            first year 2,893 / 3,828 (+2.8% / +2.5%) | typical payout day 64 / 64 | within a year 73% / 87% | below zero 28% / 14%
+   no cost                            first year 2,961 / 3,904 (+5.2% / +4.5%) | typical payout day 64 / 64 | within a year 73% / 87% | below zero 28% / 14%
+   quickest arrival                   first year 2,874 / 3,786 (+2.1% / +1.3%) | typical payout day 59 / 59 | within a year 73% / 87% | below zero 28% / 14%
+   $5 + 1% and quickest               first year 2,953 / 3,882 (+4.9% / +3.9%) | typical payout day 59 / 59 | within a year 73% / 87% | below zero 28% / 14%
+   the normal card at its slowest: 8  first year 2,755 / 3,675 (-2.1% / -1.6%) | typical payout day 67 / 67 | within a year 73% / 87% | below zero 28% / 14%
+
+## Finotive 1-Phase 10K: money there 5 working days after the request at the slowest, 1 at the quickest
+   as counted: $10 + 2%, slowest      first year 2,220 / 3,223 (+0.0% / +0.0%) | typical payout day 43 / 46 | within a year 64% / 78% | below zero 45% / 28%
+   $5 + 1%                            first year 2,295 / 3,307 (+3.4% / +2.6%) | typical payout day 43 / 46 | within a year 64% / 78% | below zero 44% / 28%
+   no cost                            first year 2,364 / 3,401 (+6.5% / +5.5%) | typical payout day 43 / 46 | within a year 64% / 78% | below zero 44% / 28%
+   quickest arrival                   first year 2,279 / 3,281 (+2.7% / +1.8%) | typical payout day 37 / 43 | within a year 64% / 78% | below zero 45% / 28%
+   $5 + 1% and quickest               first year 2,352 / 3,369 (+5.9% / +4.5%) | typical payout day 37 / 43 | within a year 64% / 78% | below zero 44% / 28%
+
+## Blueberry Prime 10K: money there 14 working days after the request at the slowest, 2 at the quickest
+   as counted: $10 + 2%, slowest      first year 2,025 / 2,753 (+0.0% / +0.0%) | typical payout day 70 / 73 | within a year 58% / 73% | below zero 45% / 29%
+   $5 + 1%                            first year 2,081 / 2,820 (+2.8% / +2.4%) | typical payout day 70 / 73 | within a year 58% / 73% | below zero 45% / 29%
+   no cost                            first year 2,132 / 2,889 (+5.3% / +4.9%) | typical payout day 70 / 73 | within a year 58% / 73% | below zero 45% / 29%
+   quickest arrival                   first year 2,220 / 2,858 (+9.6% / +3.8%) | typical payout day 59 / 65 | within a year 61% / 74% | below zero 42% / 28%
+   $5 + 1% and quickest               first year 2,277 / 2,928 (+12.5% / +6.4%) | typical payout day 59 / 65 | within a year 61% / 74% | below zero 42% / 28%
+
+## Blueberry Flex 10K: money there 14 working days after the request at the slowest, 2 at the quickest
+   as counted: $10 + 2%, slowest      first year 1,303 / 1,608 (+0.0% / +0.0%) | typical payout day 113 / 116 | within a year 64% / 75% | below zero 42% / 32%
+   $5 + 1%                            first year 1,341 / 1,657 (+2.9% / +3.1%) | typical payout day 113 / 116 | within a year 64% / 75% | below zero 42% / 31%
+   no cost                            first year 1,382 / 1,705 (+6.1% / +6.1%) | typical payout day 113 / 116 | within a year 64% / 75% | below zero 41% / 31%
+   quickest arrival                   first year 1,363 / 1,677 (+4.7% / +4.3%) | typical payout day 102 / 107 | within a year 65% / 76% | below zero 41% / 31%
+   $5 + 1% and quickest               first year 1,404 / 1,731 (+7.8% / +7.7%) | typical payout day 102 / 107 | within a year 65% / 76% | below zero 41% / 30%
+
+## WSFunded Ultra 10K: money there 2 working days after the request at the slowest, 1 at the quickest
+   as counted: $10 + 2%, slowest      first year 2,045 / 2,759 (+0.0% / +0.0%) | typical payout day 64 / 70 | within a year 62% / 76% | below zero 42% / 26%
+   $5 + 1%                            first year 2,103 / 2,829 (+2.8% / +2.5%) | typical payout day 64 / 70 | within a year 62% / 76% | below zero 41% / 26%
+   no cost                            first year 2,151 / 2,893 (+5.2% / +4.8%) | typical payout day 64 / 70 | within a year 62% / 76% | below zero 41% / 26%
+   quickest arrival                   first year 2,077 / 2,789 (+1.5% / +1.1%) | typical payout day 60 / 66 | within a year 62% / 76% | below zero 42% / 26%
+   $5 + 1% and quickest               first year 2,135 / 2,861 (+4.4% / +3.7%) | typical payout day 60 / 66 | within a year 62% / 76% | below zero 41% / 26%
+
+## BrightFunded 10K: money there 3 working days after the request at the slowest, 1 at the quickest
+   as counted: $10 + 2%, slowest      first year 1,814 / 2,535 (+0.0% / +0.0%) | typical payout day 63 / 66 | within a year 59% / 72% | below zero 46% / 32%
+   $5 + 1%                            first year 1,865 / 2,605 (+2.8% / +2.8%) | typical payout day 63 / 66 | within a year 59% / 72% | below zero 46% / 32%
+   no cost                            first year 1,919 / 2,670 (+5.8% / +5.3%) | typical payout day 63 / 66 | within a year 59% / 72% | below zero 46% / 31%
+   quickest arrival                   first year 1,850 / 2,572 (+2.0% / +1.5%) | typical payout day 58 / 63 | within a year 59% / 72% | below zero 46% / 32%
+   $5 + 1% and quickest               first year 1,902 / 2,643 (+4.9% / +4.3%) | typical payout day 58 / 63 | within a year 59% / 72% | below zero 46% / 32%
+
+## FXIFY Pay Later 200K 10K: money there 5 working days after the request at the slowest, 2 at the quickest
+   as counted: $10 + 2%, slowest      first year 1,832 / 2,255 (+0.0% / +0.0%) | typical payout day 99 / 101 | within a year 77% / 91% | below zero 28% / 14%
+   $5 + 1%                            first year 1,882 / 2,304 (+2.7% / +2.2%) | typical payout day 99 / 101 | within a year 77% / 91% | below zero 28% / 14%
+   no cost                            first year 1,925 / 2,354 (+5.1% / +4.4%) | typical payout day 99 / 101 | within a year 77% / 91% | below zero 28% / 14%
+   quickest arrival                   first year 1,861 / 2,296 (+1.6% / +1.8%) | typical payout day 94 / 98 | within a year 77% / 91% | below zero 28% / 14%
+   $5 + 1% and quickest               first year 1,903 / 2,345 (+3.9% / +4.0%) | typical payout day 94 / 98 | within a year 77% / 91% | below zero 28% / 14%
+
+## FTMO Swing 10K: money there 4 working days after the request at the slowest, 2 at the quickest
+   as counted: $10 + 2%, slowest      first year 2,431 / 3,233 (+0.0% / +0.0%) | typical payout day 74 / 84 | within a year 68% / 81% | below zero 36% / 20%
+   $5 + 1%                            first year 2,488 / 3,316 (+2.3% / +2.6%) | typical payout day 74 / 84 | within a year 68% / 81% | below zero 36% / 20%
+   no cost                            first year 2,550 / 3,397 (+4.9% / +5.1%) | typical payout day 74 / 84 | within a year 68% / 81% | below zero 35% / 20%
+   quickest arrival                   first year 2,482 / 3,274 (+2.1% / +1.3%) | typical payout day 71 / 80 | within a year 68% / 81% | below zero 36% / 20%
+   $5 + 1% and quickest               first year 2,540 / 3,359 (+4.5% / +3.9%) | typical payout day 71 / 80 | within a year 68% / 81% | below zero 35% / 20%
+
+## AIFO 2-Step 10K: money there 6 working days after the request at the slowest, 2 at the quickest
+   as counted: $10 + 2%, slowest      first year 2,731 / 3,796 (+0.0% / +0.0%) | typical payout day 50 / 56 | within a year 66% / 79% | below zero 39% / 23%
+   $5 + 1%                            first year 2,792 / 3,883 (+2.3% / +2.3%) | typical payout day 50 / 56 | within a year 66% / 79% | below zero 38% / 23%
+   no cost                            first year 2,861 / 3,966 (+4.8% / +4.5%) | typical payout day 50 / 56 | within a year 66% / 79% | below zero 38% / 23%
+   quickest arrival                   first year 2,799 / 3,882 (+2.5% / +2.3%) | typical payout day 45 / 50 | within a year 66% / 79% | below zero 39% / 23%
+   $5 + 1% and quickest               first year 2,866 / 3,974 (+5.0% / +4.7%) | typical payout day 45 / 50 | within a year 66% / 79% | below zero 38% / 23%
+   paid in crypto at its slowest: 3   first year 2,769 / 3,858 (+1.4% / +1.6%) | typical payout day 46 / 52 | within a year 66% / 79% | below zero 39% / 23%
+
+## CMC Direct 10K: money there 3 working days after the request at the slowest, 1 at the quickest
+   as counted: $10 + 2%, slowest      first year 2,750 / 3,549 (+0.0% / +0.0%) | typical payout day 46 / 53 | within a year 66% / 81% | below zero 39% / 26%
+   $5 + 1%                            first year 2,822 / 3,642 (+2.6% / +2.6%) | typical payout day 46 / 53 | within a year 66% / 81% | below zero 39% / 26%
+   no cost                            first year 2,895 / 3,735 (+5.3% / +5.3%) | typical payout day 46 / 53 | within a year 66% / 81% | below zero 39% / 26%
+   quickest arrival                   first year 2,810 / 3,596 (+2.2% / +1.3%) | typical payout day 43 / 50 | within a year 66% / 81% | below zero 39% / 26%
+   $5 + 1% and quickest               first year 2,881 / 3,689 (+4.8% / +3.9%) | typical payout day 43 / 50 | within a year 66% / 81% | below zero 39% / 26%
+
+## Audacity 2-Step 10K: money there 5 working days after the request at the slowest, 2 at the quickest
+   as counted: $10 + 2%, slowest      first year 2,576 / 3,709 (+0.0% / +0.0%) | typical payout day 52 / 56 | within a year 62% / 74% | below zero 42% / 28%
+   $5 + 1%                            first year 2,637 / 3,792 (+2.4% / +2.2%) | typical payout day 52 / 56 | within a year 62% / 74% | below zero 42% / 28%
+   no cost                            first year 2,698 / 3,863 (+4.7% / +4.2%) | typical payout day 52 / 56 | within a year 62% / 74% | below zero 41% / 28%
+   quickest arrival                   first year 2,619 / 3,770 (+1.7% / +1.7%) | typical payout day 49 / 51 | within a year 62% / 74% | below zero 42% / 29%
+   $5 + 1% and quickest               first year 2,680 / 3,857 (+4.1% / +4.0%) | typical payout day 49 / 51 | within a year 62% / 74% | below zero 42% / 28%

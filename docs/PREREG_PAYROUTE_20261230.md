@@ -2,6 +2,12 @@
 
 **Question (Jx: more profit, faster payout, less own cash in the first year).** The tables take $10 + 2% off every payout (Rise's price list) and let the money arrive at each firm's slowest official time. FundingPips sends crypto or card for payouts under $500; its page says processing 1 to 3 working days, then 1 to 2 more until the money shows in the wallet or bank. Which part is worth choosing for?
 **Description only, no pass or fail, no setting changes.** Same program, seeds (2791-2794), histories (2,000 per cell) and own money as the dashboard's first-year table (`nexttry_ten_20261230`): the ten others with FundingPips as the second try, plan C with $154. 57% edge, slow times except where stated.
-**Arms:** as counted; cost $5 + 1% (crypto to a licensed exchange, my estimate); no cost at all; money there at the firm's quickest official time (only the last step, approval stays slow); $5 + 1% and quickest together.
+**Arms:** as counted; cost $5 + 1% (crypto to a licensed exchange, my estimate); no cost at all; money there at the firm's quickest official time, counted from the request (trading still stops as long as the slowest processing takes); $5 + 1% and quickest together.
 **Check:** the first arm must equal the dashboard's table.
+**Correction after the first run (30 Dec):** the waiting days in the simulators count from the **request**, not from the approval as my first labels said. FundingPips' 5 days are 3 for processing + 2 until crypto or bank money shows, so they already are crypto's slowest official time; the normal card may take 3 + 5 = 8. Two arms added for choices that are really ours: FundingPips by normal card at its slowest (8), and AIFO paid in crypto at its slowest (3 instead of 6: its bank transfers take 2 to 3 days more, and the payout method must be the purchase method).
+
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.payroute_20261230` -> `docs/jx_runs/payroute_20261230.txt`
+
+## Part 2 (PLANLINE, 30 Dec): one fee basis for the first-year table
+Found while writing this up: on the dashboard's first-year table of 30 December the ten other accounts are after card and payout fees, but the plan's own line ($2,829 / $3,907) was copied from the main table, which is before them. Description only: the plan's line from the same program and random histories (2791-2794), and all eleven again with 8,000 new histories per market (seeds 2855-2862, 1,000 each), so that a small gap between two firms can be judged. The question it must answer: does starting at FundingPips still earn the most in the first year on one basis? No setting change.
+Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.planline_20261230` -> `docs/jx_runs/planline_20261230.txt`
