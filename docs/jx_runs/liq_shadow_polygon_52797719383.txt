@@ -1,0 +1,8 @@
+polygon: v2 start, head 99963458
+polygon: loaded 24276 cached positions
+polygon: recalibrated 556 cached positions
+polygon: positions ready: 24276 users, 6501 with debt
+polygon: reopened 24 recorded unhealthy episodes
+polygon: head 99963709 cycles 29 debtors 6501 cand 844 last_cycle 6605 ms rpc ok/err 312/None
+polygon: head 99963909 cycles 57 debtors 6501 cand 846 last_cycle 7178 ms rpc ok/err 566/None
+polygon: head 99964106 cycles 86 debtors 6501 cand 843 last_cycle 13094 ms rpc ok/err 824/None
