@@ -1,0 +1,164 @@
+
+## Blueberry Prime 10K: B target none
+   16-23 slow  now  paid in a year 36.7%, day  65, first $ 402, year 1  1,204 | paid by 17%/31%/36%/37% | paid in before  183 | long run  3,676, own cash  498
+               new  paid in a year 37.6%, day  63, first $ 395, year 1  1,262 | paid by 18%/33%/37%/38% | paid in before  179 | long run  3,783, own cash  484
+                    year 1 +4.8%, day -2, paid +0.9, long run +2.9% 
+   16-23 quick now  paid in a year 41.2%, day  44, first $ 414, year 1  1,394 | paid by 32%/39%/41%/41% | paid in before  182 | long run  3,799, own cash  501
+               new  paid in a year 40.8%, day  43, first $ 398, year 1  1,427 | paid by 34%/40%/41%/41% | paid in before  178 | long run  3,928, own cash  488
+                    year 1 +2.3%, day -1, paid -0.4, long run +3.4% 
+   16-23 full edge, slow: year 1 1,466 -> 1,528 (+4.2%)
+   16-23 bad edge, slow: year 1 1,124 -> 1,178 (+4.9%)
+   16-23 if the market turns after 8 stops: year 1 +0.1%; both together +2.5%
+   24-26 slow  now  paid in a year 45.1%, day  67, first $ 377, year 1  1,487 | paid by 16%/37%/44%/45% | paid in before  178 | long run  3,679, own cash  388
+               new  paid in a year 42.8%, day  65, first $ 380, year 1  1,407 | paid by 19%/37%/42%/43% | paid in before  179 | long run  3,718, own cash  396
+                    year 1 -5.4%, day -2, paid -2.4, long run +1.1% money by 180, money by 270, money by 365, paid by 120, paid by 180, paid by 270, paid by 365, year 1
+   24-26 quick now  paid in a year 44.2%, day  49, first $ 366, year 1  1,531 | paid by 32%/42%/44%/44% | paid in before  181 | long run  3,762, own cash  399
+               new  paid in a year 40.6%, day  44, first $ 369, year 1  1,381 | paid by 32%/39%/40%/41% | paid in before  182 | long run  3,781, own cash  422
+                    year 1 -9.8%, day -5, paid -3.6, long run +0.5% money by 90, money by 120, money by 180, money by 270, money by 365, paid by 90, paid by 120, paid by 180, paid by 270, paid by 365, year 1
+   24-26 full edge, slow: year 1 2,070 -> 2,057 (-0.6%)
+   24-26 bad edge, slow: year 1 1,380 -> 1,313 (-4.9%)
+   24-26 if the market turns after 8 stops: year 1 -0.8%; both together -3.1%
+RESULT|Blueberry Prime 10K|B target none|FAIL| average: year 1 -2.0%, day -2.5, paid -1.4, long run +2.0% | 24-26 slow: money by 180; 24-26 slow: money by 270; 24-26 slow: money by 365; 24-26 slow: paid by 120; 24-26 slow: paid by 180; 24-26 slow: paid by 270; 24-26 slow: paid by 365; 24-26 slow: year 1; 24-26 quick: money by 90; 24-26 quick: money by 120; 24-26 quick: money by 180; 24-26 quick: money by 270; 24-26 quick: money by 365; 24-26 quick: paid by 90; 24-26 quick: paid by 120; 24-26 quick: paid by 180; 24-26 quick: paid by 270; 24-26 quick: paid by 365; 24-26 quick: year 1; 24-26 bad edge; 24-26 mirrored
+
+## Blueberry Prime 10K: C 4% to 2.0%, then wait
+   16-23 slow  now  paid in a year 36.7%, day  65, first $ 402, year 1  1,204 | paid by 17%/31%/36%/37% | paid in before  183 | long run  3,676, own cash  498
+               new  paid in a year 38.0%, day  64, first $ 406, year 1  1,243 | paid by 17%/33%/37%/38% | paid in before  183 | long run  3,682, own cash  494
+                    year 1 +3.3%, day -1, paid +1.3, long run +0.2% 
+   16-23 quick now  paid in a year 41.2%, day  44, first $ 414, year 1  1,394 | paid by 32%/39%/41%/41% | paid in before  182 | long run  3,799, own cash  501
+               new  paid in a year 42.7%, day  44, first $ 451, year 1  1,461 | paid by 34%/41%/42%/43% | paid in before  182 | long run  3,809, own cash  482
+                    year 1 +4.8%, day +0, paid +1.5, long run +0.3% 
+   16-23 full edge, slow: year 1 1,466 -> 1,515 (+3.4%)
+   16-23 bad edge, slow: year 1 1,124 -> 1,165 (+3.6%)
+   24-26 slow  now  paid in a year 45.1%, day  67, first $ 377, year 1  1,487 | paid by 16%/37%/44%/45% | paid in before  178 | long run  3,679, own cash  388
+               new  paid in a year 46.2%, day  67, first $ 353, year 1  1,495 | paid by 16%/38%/45%/46% | paid in before  178 | long run  3,686, own cash  380
+                    year 1 +0.5%, day +0, paid +1.0, long run +0.2% 
+   24-26 quick now  paid in a year 44.2%, day  49, first $ 366, year 1  1,531 | paid by 32%/42%/44%/44% | paid in before  181 | long run  3,762, own cash  399
+               new  paid in a year 44.8%, day  49, first $ 358, year 1  1,554 | paid by 33%/43%/44%/45% | paid in before  181 | long run  3,760, own cash  399
+                    year 1 +1.5%, day +0, paid +0.6, long run -0.1% 
+   24-26 full edge, slow: year 1 2,070 -> 2,091 (+1.0%)
+   24-26 bad edge, slow: year 1 1,380 -> 1,398 (+1.3%)
+RESULT|Blueberry Prime 10K|C 4% to 2.0%, then wait|FAIL| average: year 1 +2.5%, day -0.2, paid +1.1, long run +0.1% | 
+
+## Blueberry Flex 10K: B target none
+   16-23 slow  now  paid in a year 45.6%, day 120, first $ 271, year 1    357 | paid by 6%/15%/23%/35% | paid in before  244 | long run  1,263, own cash  605
+               new  paid in a year 47.5%, day 113, first $ 285, year 1    418 | paid by 8%/18%/26%/38% | paid in before  238 | long run  1,398, own cash  589
+                    year 1 +17.0%, day -7, paid +1.8, long run +10.7% 
+   16-23 quick now  paid in a year 47.2%, day 102, first $ 270, year 1    409 | paid by 12%/20%/28%/38% | paid in before  244 | long run  1,331, own cash  605
+               new  paid in a year 48.1%, day  93, first $ 281, year 1    469 | paid by 14%/23%/32%/41% | paid in before  238 | long run  1,462, own cash  591
+                    year 1 +14.7%, day -9, paid +0.9, long run +9.8% 
+   16-23 full edge, slow: year 1 542 -> 588 (+8.6%)
+   16-23 bad edge, slow: year 1 241 -> 297 (+23.0%)
+   16-23 if the market turns after 8 stops: year 1 -0.0%; both together +8.5%
+   24-26 slow  now  paid in a year 58.5%, day 121, first $ 242, year 1    798 | paid by 6%/18%/29%/45% | paid in before  225 | long run  1,992, own cash  426
+               new  paid in a year 60.7%, day 105, first $ 232, year 1    873 | paid by 10%/24%/36%/51% | paid in before  226 | long run  2,202, own cash  436
+                    year 1 +9.4%, day -16, paid +2.2, long run +10.6% 
+   24-26 quick now  paid in a year 59.3%, day 102, first $ 230, year 1    884 | paid by 14%/25%/35%/48% | paid in before  225 | long run  2,044, own cash  421
+               new  paid in a year 61.0%, day  88, first $ 229, year 1    955 | paid by 19%/31%/41%/53% | paid in before  226 | long run  2,236, own cash  436
+                    year 1 +8.0%, day -14, paid +1.7, long run +9.4% 
+   24-26 full edge, slow: year 1 1,272 -> 1,331 (+4.7%)
+   24-26 bad edge, slow: year 1 333 -> 384 (+15.3%)
+   24-26 if the market turns after 8 stops: year 1 +2.6%; both together +6.0%
+RESULT|Blueberry Flex 10K|B target none|PASS| average: year 1 +12.3%, day -11.5, paid +1.7, long run +10.1% | 
+
+## WSFunded Ultra 10K: B target none
+   16-23 slow  now  paid in a year 44.0%, day  58, first $ 432, year 1  1,254 | paid by 24%/37%/42%/44% | paid in before  138 | long run  2,744, own cash  344
+               new  paid in a year 47.7%, day  56, first $ 413, year 1  1,401 | paid by 28%/42%/46%/48% | paid in before  136 | long run  2,891, own cash  325
+                    year 1 +11.7%, day -2, paid +3.7, long run +5.3% 
+   16-23 quick now  paid in a year 45.3%, day  50, first $ 401, year 1  1,392 | paid by 30%/40%/44%/45% | paid in before  137 | long run  2,949, own cash  344
+               new  paid in a year 46.5%, day  46, first $ 401, year 1  1,465 | paid by 33%/42%/46%/47% | paid in before  136 | long run  3,070, own cash  331
+                    year 1 +5.2%, day -4, paid +1.2, long run +4.1% 
+   16-23 full edge, slow: year 1 1,477 -> 1,642 (+11.2%)
+   16-23 bad edge, slow: year 1 1,204 -> 1,353 (+12.4%)
+   16-23 if the market turns after 8 stops: year 1 -4.4%; both together +3.6%
+   24-26 slow  now  paid in a year 53.7%, day  63, first $ 393, year 1  1,542 | paid by 26%/45%/51%/54% | paid in before  134 | long run  2,932, own cash  253
+               new  paid in a year 50.1%, day  58, first $ 400, year 1  1,442 | paid by 28%/44%/49%/50% | paid in before  135 | long run  2,959, own cash  277
+                    year 1 -6.5%, day -5, paid -3.6, long run +0.9% money by 180, money by 270, money by 365, paid by 120, paid by 180, paid by 270, paid by 365, year 1
+   24-26 quick now  paid in a year 52.6%, day  56, first $ 393, year 1  1,548 | paid by 31%/46%/51%/52% | paid in before  135 | long run  2,967, own cash  264
+               new  paid in a year 50.4%, day  51, first $ 383, year 1  1,496 | paid by 34%/46%/50%/50% | paid in before  137 | long run  3,006, own cash  278
+                    year 1 -3.3%, day -5, paid -2.2, long run +1.3% money by 180, money by 270, money by 365, paid by 120, paid by 180, paid by 270, paid by 365, year 1
+   24-26 full edge, slow: year 1 2,074 -> 2,045 (-1.4%)
+   24-26 bad edge, slow: year 1 1,447 -> 1,339 (-7.4%)
+   24-26 if the market turns after 8 stops: year 1 +2.6%; both together -2.0%
+RESULT|WSFunded Ultra 10K|B target none|FAIL| average: year 1 +1.8%, day -4.0, paid -0.2, long run +2.9% | 24-26 slow: money by 180; 24-26 slow: money by 270; 24-26 slow: money by 365; 24-26 slow: paid by 120; 24-26 slow: paid by 180; 24-26 slow: paid by 270; 24-26 slow: paid by 365; 24-26 slow: year 1; 24-26 quick: money by 180; 24-26 quick: money by 270; 24-26 quick: money by 365; 24-26 quick: paid by 120; 24-26 quick: paid by 180; 24-26 quick: paid by 270; 24-26 quick: paid by 365; 24-26 quick: year 1; 24-26 full edge; 24-26 bad edge; 24-26 mirrored
+
+## BrightFunded 10K: B target 12
+   16-23 slow  now  paid in a year 36.0%, day  52, first $ 352, year 1    679 | paid by 24%/33%/35%/36% | paid in before  173 | long run  1,944, own cash  626
+               new  paid in a year 37.9%, day  52, first $ 355, year 1    730 | paid by 26%/35%/37%/38% | paid in before  172 | long run  2,039, own cash  594
+                    year 1 +7.6%, day +0, paid +1.8, long run +4.9% 
+   16-23 quick now  paid in a year 36.9%, day  45, first $ 351, year 1    765 | paid by 28%/35%/37%/37% | paid in before  172 | long run  2,188, own cash  598
+               new  paid in a year 38.0%, day  44, first $ 346, year 1    807 | paid by 30%/36%/38%/38% | paid in before  171 | long run  2,266, own cash  578
+                    year 1 +5.5%, day -1, paid +1.1, long run +3.6% 
+   16-23 full edge, slow: year 1 816 -> 866 (+6.1%)
+   16-23 bad edge, slow: year 1 595 -> 656 (+10.3%)
+   16-23 if the market turns after 8 stops: year 1 -5.4%; both together +1.1%
+   24-26 slow  now  paid in a year 41.3%, day  57, first $ 380, year 1    870 | paid by 25%/38%/41%/41% | paid in before  171 | long run  2,141, own cash  477
+               new  paid in a year 40.0%, day  56, first $ 387, year 1    821 | paid by 25%/37%/40%/40% | paid in before  173 | long run  2,125, own cash  510
+                    year 1 -5.6%, day -1, paid -1.3, long run -0.7% money by 180, money by 270, money by 365, paid by 120, paid by 180, paid by 270, paid by 365, long run, year 1
+   24-26 quick now  paid in a year 41.8%, day  50, first $ 369, year 1    929 | paid by 30%/39%/42%/42% | paid in before  171 | long run  2,318, own cash  461
+               new  paid in a year 41.8%, day  49, first $ 355, year 1    932 | paid by 31%/40%/42%/42% | paid in before  171 | long run  2,287, own cash  489
+                    year 1 +0.3%, day -1, paid +0.1, long run -1.3% long run
+   24-26 full edge, slow: year 1 1,217 -> 1,192 (-2.0%)
+   24-26 bad edge, slow: year 1 811 -> 757 (-6.6%)
+   24-26 if the market turns after 8 stops: year 1 -9.9%; both together -7.8%
+RESULT|BrightFunded 10K|B target 12|FAIL| average: year 1 +2.0%, day -0.8, paid +0.4, long run +1.6% | 24-26 slow: money by 180; 24-26 slow: money by 270; 24-26 slow: money by 365; 24-26 slow: paid by 120; 24-26 slow: paid by 180; 24-26 slow: paid by 270; 24-26 slow: paid by 365; 24-26 slow: long run; 24-26 slow: year 1; 24-26 quick: long run; 24-26 full edge; 24-26 bad edge; 24-26 mirrored
+
+## BrightFunded 10K: D 67% to 33% of the target
+   16-23 slow  now  paid in a year 36.0%, day  52, first $ 352, year 1    679 | paid by 24%/33%/35%/36% | paid in before  173 | long run  1,944, own cash  626
+               new  paid in a year 37.8%, day  56, first $ 358, year 1    723 | paid by 24%/34%/37%/38% | paid in before  172 | long run  1,946, own cash  597
+                    year 1 +6.5%, day +4, paid +1.7, long run +0.1% 
+   16-23 quick now  paid in a year 36.9%, day  45, first $ 351, year 1    765 | paid by 28%/35%/37%/37% | paid in before  172 | long run  2,188, own cash  598
+               new  paid in a year 36.4%, day  49, first $ 351, year 1    694 | paid by 26%/34%/36%/36% | paid in before  173 | long run  1,955, own cash  633
+                    year 1 -9.3%, day +4, paid -0.5, long run -10.6% money by 60, money by 90, money by 120, money by 180, money by 270, money by 365, paid by 60, long run, year 1
+   16-23 full edge, slow: year 1 816 -> 866 (+6.1%)
+   16-23 bad edge, slow: year 1 595 -> 655 (+10.1%)
+   24-26 slow  now  paid in a year 41.3%, day  57, first $ 380, year 1    870 | paid by 25%/38%/41%/41% | paid in before  171 | long run  2,141, own cash  477
+               new  paid in a year 41.0%, day  58, first $ 393, year 1    877 | paid by 24%/37%/40%/41% | paid in before  172 | long run  2,179, own cash  460
+                    year 1 +0.8%, day +1, paid -0.4, long run +1.7% paid by 60, paid by 90
+   24-26 quick now  paid in a year 41.8%, day  50, first $ 369, year 1    929 | paid by 30%/39%/42%/42% | paid in before  171 | long run  2,318, own cash  461
+               new  paid in a year 42.1%, day  51, first $ 383, year 1    927 | paid by 29%/39%/42%/42% | paid in before  173 | long run  2,205, own cash  480
+                    year 1 -0.2%, day +1, paid +0.3, long run -4.9% paid by 60, long run, year 1
+   24-26 full edge, slow: year 1 1,217 -> 1,235 (+1.5%)
+   24-26 bad edge, slow: year 1 811 -> 816 (+0.6%)
+RESULT|BrightFunded 10K|D 67% to 33% of the target|FAIL| average: year 1 -0.6%, day +2.5, paid +0.3, long run -3.4% | 16-23 quick: money by 60; 16-23 quick: money by 90; 16-23 quick: money by 120; 16-23 quick: money by 180; 16-23 quick: money by 270; 16-23 quick: money by 365; 16-23 quick: paid by 60; 16-23 quick: long run; 16-23 quick: year 1; 24-26 slow: paid by 60; 24-26 slow: paid by 90; 24-26 quick: paid by 60; 24-26 quick: long run; 24-26 quick: year 1
+
+## FTMO Swing 10K: B target none
+   16-23 slow  now  paid in a year 55.1%, day  80, first $ 246, year 1  1,537 | paid by 16%/32%/43%/53% | paid in before  164 | long run  3,803, own cash  311
+               new  paid in a year 58.5%, day  77, first $ 246, year 1  1,696 | paid by 19%/37%/48%/57% | paid in before  161 | long run  3,976, own cash  295
+                    year 1 +10.3%, day -3, paid +3.4, long run +4.6% 
+   16-23 quick now  paid in a year 54.1%, day  72, first $ 240, year 1  1,688 | paid by 21%/35%/45%/52% | paid in before  164 | long run  4,160, own cash  325
+               new  paid in a year 57.5%, day  67, first $ 231, year 1  1,822 | paid by 24%/40%/49%/56% | paid in before  162 | long run  4,282, own cash  303
+                    year 1 +7.9%, day -5, paid +3.4, long run +2.9% 
+   16-23 full edge, slow: year 1 1,865 -> 2,024 (+8.5%)
+   16-23 bad edge, slow: year 1 1,459 -> 1,629 (+11.6%)
+   16-23 if the market turns after 8 stops: year 1 -2.6%; both together +3.9%
+   24-26 slow  now  paid in a year 70.0%, day  92, first $ 246, year 1  2,102 | paid by 14%/34%/49%/64% | paid in before  152 | long run  4,129, own cash  222
+               new  paid in a year 62.9%, day  85, first $ 241, year 1  1,920 | paid by 15%/34%/48%/59% | paid in before  156 | long run  4,074, own cash  264
+                    year 1 -8.7%, day -7, paid -7.1, long run -1.3% money by 120, money by 180, money by 270, money by 365, paid by 120, paid by 180, paid by 270, paid by 365, long run, year 1
+   24-26 quick now  paid in a year 69.5%, day  86, first $ 241, year 1  2,271 | paid by 19%/37%/51%/65% | paid in before  153 | long run  4,581, own cash  228
+               new  paid in a year 62.0%, day  79, first $ 234, year 1  2,066 | paid by 20%/36%/48%/59% | paid in before  158 | long run  4,475, own cash  270
+                    year 1 -9.0%, day -7, paid -7.5, long run -2.3% money by 90, money by 120, money by 180, money by 270, money by 365, paid by 120, paid by 180, paid by 270, paid by 365, long run, year 1
+   24-26 full edge, slow: year 1 2,848 -> 2,613 (-8.2%)
+   24-26 bad edge, slow: year 1 1,994 -> 1,859 (-6.8%)
+   24-26 if the market turns after 8 stops: year 1 +1.1%; both together -3.8%
+RESULT|FTMO Swing 10K|B target none|FAIL| average: year 1 +0.1%, day -5.5, paid -1.9, long run +1.0% | 24-26 slow: money by 120; 24-26 slow: money by 180; 24-26 slow: money by 270; 24-26 slow: money by 365; 24-26 slow: paid by 120; 24-26 slow: paid by 180; 24-26 slow: paid by 270; 24-26 slow: paid by 365; 24-26 slow: long run; 24-26 slow: year 1; 24-26 quick: money by 90; 24-26 quick: money by 120; 24-26 quick: money by 180; 24-26 quick: money by 270; 24-26 quick: money by 365; 24-26 quick: paid by 120; 24-26 quick: paid by 180; 24-26 quick: paid by 270; 24-26 quick: paid by 365; 24-26 quick: long run; 24-26 quick: year 1; 24-26 full edge; 24-26 bad edge; 24-26 mirrored
+
+## FundingPips Flex 10K: B target 12
+   16-23 slow  now  paid in a year 72.7%, day  65, first $ 503, year 1  2,940 | paid by 33%/52%/64%/72% | paid in before  114 | long run  4,905, own cash  160
+               new  paid in a year 72.5%, day  60, first $ 504, year 1  3,063 | paid by 36%/55%/66%/72% | paid in before  114 | long run  5,067, own cash  159
+                    year 1 +4.2%, day -5, paid -0.2, long run +3.3% 
+   16-23 quick now  paid in a year 72.4%, day  57, first $ 456, year 1  3,407 | paid by 40%/56%/66%/72% | paid in before  114 | long run  5,421, own cash  160
+               new  paid in a year 72.2%, day  53, first $ 458, year 1  3,574 | paid by 42%/59%/68%/72% | paid in before  114 | long run  5,730, own cash  162
+                    year 1 +4.9%, day -4, paid -0.3, long run +5.7% 
+   16-23 full edge, slow: year 1 3,349 -> 3,476 (+3.8%)
+   16-23 bad edge, slow: year 1 2,637 -> 2,796 (+6.0%)
+   16-23 if the market turns after 8 stops: year 1 +0.1%; both together +2.1%
+   24-26 slow  now  paid in a year 88.4%, day  65, first $ 448, year 1  3,906 | paid by 42%/62%/76%/86% | paid in before  101 | long run  5,496, own cash  115
+               new  paid in a year 84.0%, day  64, first $ 431, year 1  3,705 | paid by 40%/60%/74%/82% | paid in before  105 | long run  5,487, own cash  128
+                    year 1 -5.1%, day -1, paid -4.4, long run -0.2% money by 60, money by 90, money by 120, money by 180, money by 270, money by 365, paid by 60, paid by 90, paid by 120, paid by 180, paid by 270, paid by 365, year 1
+   24-26 quick now  paid in a year 87.2%, day  58, first $ 417, year 1  4,259 | paid by 46%/65%/76%/85% | paid in before  102 | long run  5,820, own cash  116
+               new  paid in a year 83.2%, day  57, first $ 420, year 1  4,088 | paid by 45%/63%/75%/82% | paid in before  105 | long run  5,826, own cash  129
+                    year 1 -4.0%, day -1, paid -4.0, long run +0.1% money by 90, money by 120, money by 180, money by 270, money by 365, paid by 60, paid by 90, paid by 120, paid by 180, paid by 270, paid by 365, year 1
+   24-26 full edge, slow: year 1 4,657 -> 4,433 (-4.8%)
+   24-26 bad edge, slow: year 1 3,638 -> 3,514 (-3.4%)
+   24-26 if the market turns after 8 stops: year 1 +0.2%; both together -2.5%
+RESULT|FundingPips Flex 10K|B target 12|FAIL| average: year 1 -0.0%, day -2.8, paid -2.2, long run +2.2% | 24-26 slow: money by 60; 24-26 slow: money by 90; 24-26 slow: money by 120; 24-26 slow: money by 180; 24-26 slow: money by 270; 24-26 slow: money by 365; 24-26 slow: paid by 60; 24-26 slow: paid by 90; 24-26 slow: paid by 120; 24-26 slow: paid by 180; 24-26 slow: paid by 270; 24-26 slow: paid by 365; 24-26 slow: year 1; 24-26 quick: money by 90; 24-26 quick: money by 120; 24-26 quick: money by 180; 24-26 quick: money by 270; 24-26 quick: money by 365; 24-26 quick: paid by 60; 24-26 quick: paid by 90; 24-26 quick: paid by 120; 24-26 quick: paid by 180; 24-26 quick: paid by 270; 24-26 quick: paid by 365; 24-26 quick: year 1; 24-26 full edge; 24-26 bad edge; 24-26 mirrored
