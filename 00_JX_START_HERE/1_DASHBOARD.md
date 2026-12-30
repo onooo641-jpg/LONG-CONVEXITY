@@ -34,8 +34,9 @@ First figure: a market like 2016-23, second: like 2024-26. "Below zero" means bo
 | When | What changes | Who does it |
 |---|---|---|
 | You buy the account | Challenge settings, 1.4% risk, clean mornings only until your first payout | PC, after you log in to it in MT5 |
-| You pass | Do FundingPips' ID check and sign the emailed agreement the same day | You |
-| Funded account is open | Funded settings, 1.4% risk, clean mornings only | PC, after you log in to the funded account |
+| You pass | On FundingPips' dashboard, the same day: ID check if still open, sign the emailed agreement, then at status **New** click **Set Reward Cycle: Bi-Weekly 80%**. Without that click the account can't trade | You. The PC tells you (new) |
+| Funded account is open | Funded settings, 1.4% risk, clean mornings only | PC, after you log in to the funded account in MT5. Do it the same day |
+| 14 days after the first funded trade, then 14 days after each payout | Ask for the payout if there is at least $100 of profit | You. The PC tells you the day (new) |
 | First payout is booked | 1.1% risk. New challenges trade every morning again | PC |
 | Payouts are $308 more than all fees | Back to 1.4% risk | PC |
 | Account fails while $616 or more ahead | The $111 account (3% daily limit) | PC tells you; ask Claude before you buy |
@@ -45,8 +46,41 @@ First figure: a market like 2016-23, second: like 2024-26. "Below zero" means bo
 
 Only you can buy, reset, log in and press the payout button. How FundingPips books a payout in MT5 is not confirmed yet: if the money has arrived and `BOT STATUS.txt` still says "before the first payout", double-click START once.
 
+## New on 30 December: your first year
+**Your plan stays as it is, and it still earns the most in the first year of all eleven accounts for the money you put in.** Nothing I tried on it today earned more, paid sooner or needed less than the $154 ([what failed](4_WHAT_FAILED.md)). What does count is clicking on time:
+
+| If you click late | Money in the first year |
+|---|---|
+| Every payout asked for 1 day late | about 2% less |
+| 3 days late | 5% to 6% less |
+| A week late | 9% to 13% less |
+
+**So the PC now tells you, on the day:** when to ask for a payout (from $100 of profit; before, it only spoke up at $300), and what to click after you pass. One click was missing on these pages: a new funded account can't trade until you press **Set Reward Cycle: Bi-Weekly 80%**. You get this with the ZIP you download again on the day you buy.
+
+**For the ten other accounts there is one good rule: if the first one fails, make the second one FundingPips.** Money for two tries with $10 to spare, all fees counted. Left: both tries there. Right: the second one at FundingPips.
+
+| First account at | Own money | Paid by day 90 | Paid within a year | Average after a year | Below zero |
+|---|---|---|---|---|---|
+| AIFO | $172 -> $170 | 51% / 60% -> 56% / 64% | 54% / 65% -> **66% / 79%** | $2,344 / $3,465 -> **$2,731 / $3,796** | 52% / 38% -> 39% / 23% |
+| CMC | $315 -> $242 | 53% / 60% -> 55% / 63% | 54% / 60% -> **66% / 81%** | $2,522 / $3,106 -> **$2,750 / $3,549** | 57% / 52% -> 39% / 26% |
+| Audacity | $172 -> $170 | 43% / 47% -> 52% / 61% | 43% / 47% -> **62% / 74%** | $2,103 / $2,845 -> **$2,576 / $3,709** | 62% / 56% -> 42% / 28% |
+| FTMO | $211 -> $189 | 37% / 35% -> 45% / 44% | 59% / 70% -> **68% / 81%** | $2,056 / $2,678 -> **$2,431 / $3,233** | 46% / 32% -> 36% / 20% |
+| Finotive | $235 -> $202 | 53% / 59% -> 57% / 66% | 53% / 60% -> **64% / 78%** | $1,701 / $2,393 -> **$2,220 / $3,223** | 60% / 50% -> 45% / 28% |
+| WSFunded | $172 -> $170 | 38% / 44% -> 48% / 55% | 45% / 54% -> **62% / 76%** | $1,216 / $1,542 -> **$2,045 / $2,759** | 60% / 49% -> 42% / 26% |
+| Blueberry Prime | $240 -> $204 | 31% / 37% -> 43% / 50% | 36% / 44% -> **58% / 73%** | $1,153 / $1,382 -> **$2,025 / $2,753** | 68% / 60% -> 45% / 29% |
+| BrightFunded | $207 -> $187 | 33% / 39% -> 48% / 54% | 35% / 42% -> **59% / 72%** | $599 / $843 -> **$1,814 / $2,535** | 74% / 65% -> 46% / 32% |
+| FXIFY | $182 -> $175 | 18% / 20% -> 30% / 34% | 83% / 94% -> 77% / 91% | $1,069 / $1,291 -> **$1,832 / $2,255** | 29% / 16% -> 28% / 14% |
+| Blueberry Flex | $328 -> $248 | 14% / 18% -> 22% / 22% | 46% / 59% -> **64% / 75%** | $344 / $737 -> **$1,303 / $1,608** | 66% / 52% -> 42% / 32% |
+| *Your plan, both tries at FundingPips* | *$154 at most* | *50% / 64%* | *71% / 88%* | *$2,829 / $3,907* | *31% / 12%* |
+
+- More money and less own cash at all ten, and a better chance at nine. Only **FXIFY** alone gets paid more often (its tries cost $5 each), but earns about 40% less.
+- Only at **CMC and Finotive** the first payout comes later: by day 45, 33% / 35% are paid at CMC instead of 47% / 49%, at Finotive 37% / 38% instead of 42% / 45%.
+- **Starting at FundingPips right away still earns the most,** so nothing changes for you. Only FXIFY first has a slightly better chance (77% / 91%), with 35% to 42% less money. (Your plan's line comes from the main table above, with other random histories.)
+- With no limit on the number of tries it passed at Blueberry Flex, WSFunded, BrightFunded and FTMO: in the worst of four checks 11% to 148% more in the first year, the first payout on average 6 to 43 days sooner, 25% to 57% less own cash. At the six others something got worse.
+- **A choice, not my advice:** three $5K accounts instead of two $10K, for the same $154. 86% / 96% get paid within a year instead of 74% / 88%, but the average first year is about a third lower ($1,955 / $2,350 instead of $2,843 / $3,703). It needs a $5K price of $52, which I only found on other websites.
+
 ## New on 30 December: a better second year
-**Your first year, first payout and own cash stay the same.** What gets better is the step after one year: when the account fails then, buy the bigger one at **Audacity** instead of FundingPips.
+What gets better here is the step after one year: when the account fails then, buy the bigger one at **Audacity** instead of FundingPips.
 
 | After one year, if the account fails and your payouts minus all fees are | Next account | Price |
 |---|---|---|
@@ -61,7 +95,6 @@ Only you can buy, reset, log in and press the payout button. How FundingPips boo
 - **Does it pay such amounts?** Its rules name no payout cap. Its homepage names 22 traders with $2,850 to $43,576 each. That is its own claim, and at least one of these is six payouts added up.
 - **CMC would be better still** ($74,436 / $109,418 by 2030), but only after its bot has run on a CMC login and we know it accepts Malaysia.
 - **Blueberry Flex improved:** a winning challenge trade now runs until the pass or the end of the day. First money about 20 days sooner and about 5% to 12% more a year. Own cash is the same: typically $465 / $310 before and after, on 1,200 histories each (the $394 in the big table comes from a smaller sample).
-- **For your first year nothing new was found today.** What I tried is on the page [What failed](4_WHAT_FAILED.md).
 
 **This step at all eleven $10K accounts** (two tries with your own cash, average total after three years, after all fees):
 
@@ -151,7 +184,9 @@ $154 for each, or $158 where that buys a second try.
 | BrightFunded | 1 | 20% / 21% | 44 / 46 | $391 / $385 | $389 / $482 |
 | Blueberry Flex | 1 | 28% / 40% | 87 / 85 | $309 / $228 | $258 / $604 |
 
-**FundingPips is first on both the chance and the money.** AIFO comes closest, but its commission isn't confirmed: at $5 a lot it drops to 45% / 52% and $1,366 / $2,168. CMC with $298 (2 tries): 55% / 58% and $2,637 / $2,816.
+**FundingPips is first on both the chance and the money.** AIFO comes closest, but its commission isn't confirmed: at $5 a lot it drops to 45% / 52% and $1,366 / $2,168. CMC with $315 (2 tries): 54% / 60% and $2,522 / $3,106.
+
+CMC gives its fee back after a pass, and the table uses it for one more try. One CMC try alone pays out in 24% to 30%.
 
 **CMC and Audacity only win if you can keep buying after failures** (next table).
 
@@ -196,7 +231,7 @@ In 2,822 trades since 2016, every year had 16% to 22% winners; 2018 and 2020 los
 ## Waiting on you
 1. **FundingPips free trial: running until its first win (your decision, 30 Dec).** Two trades so far, both stopped out (-$1,459 and -$1,412 of trial money) and both exactly right by the rule. Next: Wednesday 30 and Thursday 31 December at 10:36pm, then Monday 4 January (US market closed on Friday). About 2 in 10 trades win, so the first win usually takes about 4 evenings. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
 2. **After the first win** send Claude `FOR_CLAUDE.txt` from the desktop. I check fills, size and how the winner was closed. **The trial can also end without a win:** about 5 more losing trades in a row reach its 10% loss limit. That happens in 1 of 3 to 1 of 4 cases, costs nothing and doesn't mean the bot is broken. It also runs out after 14 days, about 10 January. In both cases send the file then.
-3. **Then buy:** 1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%. Code `XMAS22` (22% off and 90% of the first payout) if it still works, else `BRIDGE` or a friend's referral. Without any code it is $77 + $68 = $145, still inside your $154. The page must show the lower price before you pay. Download `OpeningDriveBot.zip` again on that day.
+3. **Then buy:** 1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%. Code `XMAS22` (22% off and 90% of the first payout) if it still works, else `BRIDGE` or a friend's referral. Without any code it is $77 + $68 = $145, still inside your $154. The page must show the lower price before you pay. Download `OpeningDriveBot.zip` again on that day, and do the ID check right after paying (**Settings > Account Verification**).
 4. **CMC (optional, later):** [five steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec).
 
 Tell me "paid $60", "passed", "failed" or "payout $250" each time. I keep the count and tell you the next step.
@@ -220,4 +255,4 @@ Firms tighten countries and payout methods when others commit fraud. We can't pr
 - **A second $10K account:** from payouts only ([best order](7_OLDER_RESULTS.md#two-10k-accounts-best-order-26-dec), older figures).
 
 ## Details
-Every figure and its command: [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md). Latest tests: [bigger account after a year](../docs/PREREG_GROWNEXT_20261230.md), [the same without the year's wait](../docs/PREREG_GROWSOON_20261230.md), [letting winners run](../docs/PREREG_RUNNER_20261230.md). Folder map: [`5_REPO_MAP.md`](5_REPO_MAP.md). Older sections that were here (hidden costs, faster payouts, paid upgrades, firm checks, Christmas gifts): [older results](7_OLDER_RESULTS.md).
+Every figure and its command: [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md). Latest tests: [next account at FundingPips](../docs/PREREG_NEXTTRY_20261230.md), [every other pair of firms](../docs/PREREG_NEXTTRY2_20261230.md), [$5K first](../docs/PREREG_SMALLFIRST_20261230.md), [late clicks](../docs/PREREG_REMIND_20261230.md), [bigger account after a year](../docs/PREREG_GROWNEXT_20261230.md), [the same without the year's wait](../docs/PREREG_GROWSOON_20261230.md), [letting winners run](../docs/PREREG_RUNNER_20261230.md). Folder map: [`5_REPO_MAP.md`](5_REPO_MAP.md). Older sections that were here (hidden costs, faster payouts, paid upgrades, firm checks, Christmas gifts): [older results](7_OLDER_RESULTS.md).

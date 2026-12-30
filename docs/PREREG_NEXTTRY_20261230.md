@@ -73,5 +73,5 @@ First-year money is also higher at the full and at the bad edge at all ten. Plan
 - **FXIFY:** both there **83 / 94%** and $1,069 / $1,291 (more of its $5 tries fit in); second at FundingPips 77 / 91% and $1,832 / $2,255. So at FXIFY the rule brings more money and a sooner first payout (by day 90: 30 / 34% against 18 / 20%), **not a better chance**. The PASS above was right by its limits but leaned on the tight budget.
 - The eight others: unchanged (at most 1 point).
 
-The older and today's program give the same numbers for CMC when the budget is the same ($149: 31.2 / 36.4%, $298: 54.6 / 58.1%).
+The older and today's program give the same numbers for CMC when the budget is the same ($149: 31.2 / 36.4%, $298: 54.6 / 58.1%); exactly one CMC try pays out in 26.5 / 29.6% on those draws (24.4% in `pertry`). The dashboard shows the table with $10 more, so that all rows are counted the same way.
 No further look at "which firm next".

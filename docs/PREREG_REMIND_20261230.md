@@ -24,3 +24,7 @@ First-year average, 2016-23 / 2024-26, against the plan (2,570 / 3,604 on these 
 | Funded account started 1 / 3 / 5 working days late | -2.1, -3.7, -6.0 / +2.0, +1.2, -1.0% | up to 6-7 days later |
 
 So waiting for +3% costs nothing by itself; clicking late does. Repeat identical.
+
+## Result of the fix (30 Dec): PASS
+GitHub run 52728566566 (`auto_pc`, Windows server with a real MT5): both jobs green, `setup_mt5.ps1` ends "ALL OK" with the new checks for passing, the payout day, a payout made safe before the day, a refused order while the payout is processed, and the cases that must stay silent. `past_check` 52728566583 and `cmc_pc` 52728566692 (the two other ZIPs were rebuilt too) green as well. The full local suite passes.
+The logins and bookings are simulated there. FundingPips' own dates and how it books a payout can only be seen on the real account.

@@ -5,6 +5,11 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 30 Dec
 
+- **Second search: only the first year (your plan and the ten other $10K accounts).** Result:
+  - **Your plan: no change, it still earns the most in the first year.** Five ideas for it failed ([what failed](4_WHAT_FAILED.md)).
+  - **The ten others: more money in the first year at all of them** if the second account is FundingPips instead of the same firm. For example WSFunded with money for two tries: paid within a year 45% / 54% before, **62% / 76%** now, average $1,216 / $1,542 before, **$2,045 / $2,759** now ([table](1_DASHBOARD.md#new-on-30-december-your-first-year)). At CMC and Finotive the first payout comes later.
+  - **Clicking on time matters:** asking for each payout one day late costs about 2% of the first year, a week late 9% to 13%.
+- **Found while checking: the PC would have reminded you too late.** It only spoke up from $300 of profit, not on the first allowed day from $100. (That alone costs almost nothing on average; forgetting the day costs 2% to 13%.) It also called an order refused during a payout a problem, though that is normal. And these pages didn't mention the **Set Reward Cycle** click, without which a funded account can't trade. All fixed and tested on a Windows server with a real MT5.
 - **Search for more profit, a faster payout and less own cash (your plan and the ten other $10K accounts).** Result:
   - **More profit from the second year on: passed.** After one year a failed account is replaced by a bigger one at Audacity instead of FundingPips, paid from payouts only. Your plan by 1 January 2030, average: $22,356 / $28,849 before, **$56,354 / $86,792** now. Year 1, first payout and own cash are exactly the same. Also passed for the accounts at Audacity, AIFO, CMC, Blueberry Prime and BrightFunded ([dashboard](1_DASHBOARD.md)).
   - **Blueberry Flex: passed.** No fixed target in the challenge any more: $1,327 / $1,980 a year became $1,484 / $2,077, first money about 20 days sooner, own cash the same. New challenge file.

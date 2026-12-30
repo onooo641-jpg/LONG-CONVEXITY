@@ -1,4 +1,4 @@
-# Every passing firm, one account each (updated 29 December 2026)
+# Every passing firm, one account each (updated 30 December 2026)
 
 All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest official waiting and payout times, news deductions only where the firm has them. Two figures mean 2016-23 / 2024-26. Days count from the first purchase to money received, failed tries included. Same as a spreadsheet: [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
 
@@ -38,6 +38,7 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 | AIFO 2-Step $100K | Waiting: commission | $449 | **$35,483 / $37,984** | 78 / 78 | 196 / 165 | $3,677 / $3,656 | $1,347 / $898 | $4,939 / $3,143 | $29,632 / $32,758 | 4.6 / 2.0 | $3,744 / $2,843 | 948 / 1,336 |
 <!-- end table 100K -->
 
+- **If a $10K account fails before its first payout, make the next one FundingPips (new, 30 Dec).** The tables here count every firm by itself. With money for two tries this earns more in the first year at all ten other firms ([table](1_DASHBOARD.md#new-on-30-december-your-first-year)).
 - **FundingPips $100K uses two funded files.** The $10K does better for its price, because FundingPips gives small positions more leverage.
 - **$10K, new on 29 Dec:** FundingPips is your 1.4% plan. Audacity is its 2-Step programme. CMC buys Direct first, the cheaper Classic after the first payout, and Classic with both extras ($134) from $1,203 ahead. FTMO is a £10,000 account for the same €89, closed at +3% until the first payout. FTMO (from $882 ahead), Finotive ($1,870) and Blueberry Flex ($1,904) buy a stronger version next, only from payouts ([how](2_BOT_SETUP.md#stronger-accounts-only-from-money-the-firm-already-paid-you-29-dec)). AIFO, Blueberry, FTMO, BrightFunded and WSFunded include the free growth of good accounts (+2% to +12% a year). See [what changed](1_DASHBOARD.md).
 - Audacity and CMC include their real commission. **AIFO** assumes none; at $5 a lot its $10K makes $3,351 / $4,234. AIFO also includes its two paid upgrades, bought once $632 ahead.

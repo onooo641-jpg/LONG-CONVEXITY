@@ -3,6 +3,15 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Second search of 30 December (only the first year, your plan and the ten other $10K accounts):**
+- **Second try of your plan at another firm:** no. After the first $77 no other account fits into the rest of your $154. And one try at FundingPips has the best chance of all eleven anyway (48% against 19% to 40%), and the second one costs only $68.
+- **Starting with a $5K account at FundingPips,** four versions inside the $154: 14% to 39% less money in the first year. Three $5K tries do raise the chance of a payout, so that is a choice on the [dashboard](1_DASHBOARD.md).
+- **Any other pair of firms** (110 pairs): only Blueberry Prime and then Audacity came close, 37% or more extra in the first year, but the first payout can come a week later.
+- **Next account at FundingPips with no limit on tries,** when you start at Finotive, FXIFY, AIFO, CMC, Audacity or Blueberry Prime: less money, more own cash or a later payout. With money for just two tries it earns more there too.
+- **BrightFunded's free $1K challenge** next to your plan: $13 to $20 in an average first year. Not worth a second MT5 window.
+- **Payout sent to a Tradin account for +30% credit:** the credit only comes free at $1 to $3 per traded lot, while a lot costs about $7 in commission, and the money is locked for a week (from broker review sites, not Tradin itself).
+- **FundingPips' free accounts** (Instant Account Giveaway): only in rounds, and I found no open one.
+
 **Search of 30 December (your plan and the ten other $10K accounts):**
 - **Closing at 4:00pm New York instead of 3:55pm:** no gain. 398 trades since 2010 were still open then; five more minutes gave +0.01 stops each, and less than nothing in 2024-26.
 - **Letting a winning challenge trade run past 8 stops:** passed at Blueberry Flex only. At your plan the chance of a payout within a year fell from 88% to 84% in 2024-26. Blueberry Prime, WSFunded, BrightFunded and FTMO changed by 2% or less. At the other five the challenge ends before 8 stops anyway.

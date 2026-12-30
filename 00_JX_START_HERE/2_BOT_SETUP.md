@@ -19,15 +19,18 @@ START installs MT5 if it isn't there (press **Finish**; press **Cancel** when MT
 
 | What happened | What the PC does alone | What only you can do |
 |---|---|---|
-| New account bought, or passed | Loads the right settings (bought account: clean mornings only until your first payout, then every morning) | Log in to it once in MT5, tick **Save password**. After a pass also: FundingPips' ID check, and sign the agreement they email you **the same day** (the funded account opens only after both) |
+| New account bought, or passed | Loads the right settings (bought account: clean mornings only until your first payout, then every morning) | Log in to it once in MT5, tick **Save password**. After a pass also, **the same day**: FundingPips' ID check, sign the agreement they email you, then click **Set Reward Cycle: Bi-Weekly 80%** (without that click the account can't trade) |
 | Account reset | Back to challenge settings | Press Reset and pay |
-| Payout | Counts it, changes the risk | Press the payout button |
+| Payout | Tells you the day to ask (new, 30 Dec), counts it, changes the risk | Press the payout button |
 | Failed, second try failed, one year over, new holiday calendar | Tells you what to do next | Decide and pay |
 
 If you forget something, nothing breaks: it keeps trading with the old settings, or waits, and keeps telling you. **If something looks wrong, double-click START.**
 
-**Three FundingPips steps that save days (29 Dec):**
+**FundingPips steps that save days (30 Dec):**
 - **Right after buying, do the ID check:** FundingPips dashboard > **Settings > Account Verification**, a few minutes. Then it's done before you pass.
+- **After you pass, the same day:** sign the agreement they email you. As soon as the account shows **New**, click **Set Reward Cycle** and take **Bi-Weekly 80%**. You can't change it later, and without this click the account can't trade.
+- **Log in to the funded account in MT5 the same day,** before 10pm if you can. The bot's first trade that evening starts the 14 days until your first payout.
+- **Ask for every payout on the day the PC tells you** (dashboard: **Rewards > Request Reward**, all of it). One day late each time costs about 2% of the first year, a week 9% to 13%.
 - **Payout under $500:** take **crypto** (USDT or USDC) or a card if it is offered. Bank transfer and Rise start at $500.
 - **Before you ask for a payout:** no open trade, and at least 15 minutes after the last one closed.
 
@@ -48,11 +51,11 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 **What you still do yourself:** buy, reset, verify your ID, log in to MT5, and press the payout button. Never type a password anywhere except in MT5 and on FundingPips' own site.
 
 **What happens at night:** the PC wakes at 10:12pm Malaysia time (9:12pm in US summer time), Monday to Friday, checks that the bot is running and restarts it if not. The bot trades at 10:36pm. The PC sleeps about 3 minutes after the trade closes: about 2 hours on an average night, until about 5am on about 1 night in 8. If you are using the PC, it stays on.
-- `BOT STATUS.txt` on the desktop says in one line what to do: nothing, target reached, payout ready, or a problem.
+- `BOT STATUS.txt` on the desktop says in one line what to do: nothing, target reached, payout day, or a problem.
 - `night_log.txt` in the bot's folder shows each night, with PROBLEM or WARNING if something was wrong.
 - If the PC or MT5 was restarted: log in to Windows. The bot comes back at the next wake-up, or right away if you double-click START (new, 29 Dec: also while a trade is open).
 - If the trial isn't $10K, START adjusts the size by itself.
-- **Tested (26 Dec)** on a Windows server with a real MT5: installing MT5, trial, bought account, reset, passed, two payouts, a restart. Always the right settings and exactly one bot. The logins were simulated. The same steps without anybody at the PC: tested 27 Dec. Clean mornings only until the first payout, and the switch back: tested 29 Dec, all checks passed. A real FundingPips trial login: worked on 27 Dec (in MT5 search for **FundingPips**, take **FundingPips Corp**, existing account, server **FundingPips-Trial**). **Not tested:** a real trade there, how FundingPips books a payout, a real phone message, and whether your PC wakes up (START offers that test the first time).
+- **Tested (26 Dec)** on a Windows server with a real MT5: installing MT5, trial, bought account, reset, passed, two payouts, a restart. Always the right settings and exactly one bot. The logins were simulated. The same steps without anybody at the PC: tested 27 Dec. The new messages (what to click after you pass, the day to ask for a payout): tested 30 Dec. Clean mornings only until the first payout, and the switch back: tested 29 Dec, all checks passed. A real FundingPips trial login: worked on 27 Dec (in MT5 search for **FundingPips**, take **FundingPips Corp**, existing account, server **FundingPips-Trial**). **Not tested:** a real trade there, how FundingPips books a payout, a real phone message, and whether your PC wakes up (START offers that test the first time).
 
 ## See the trade on TradingView (optional, 29 Dec)
 
@@ -92,7 +95,9 @@ Leave "Clean mornings only" off during the free trial. Turn it on for the paid a
 - The **Experts** tab at the bottom shows no red errors.
 
 ## Other $10K accounts: which file, when (29 Dec)
-Only if you buy there. **Download the files again from [`presets/`](presets/), several changed on 29 December.** Load the next file on a day with no open trade. Once an account at that firm has paid you, every later account there uses the "after the first payout" file from its first funded day.
+Only if you buy there. **If the first account there fails before a payout, make the next one FundingPips' $10K (new, 30 Dec),** set up as at the top of this page: more money and less own cash than a second try at the same firm at all ten, and a better chance at nine ([table](1_DASHBOARD.md#new-on-30-december-your-first-year)). Tell me before you buy it, so I count the lost fee.
+
+**Download the files again from [`presets/`](presets/), several changed on 29 December.** Load the next file on a day with no open trade. Once an account at that firm has paid you, every later account there uses the "after the first payout" file from its first funded day.
 
 | Account | Challenge | Phase 2 | Funded, until the first payout | After the first payout |
 |---|---|---|---|---|
