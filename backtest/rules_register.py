@@ -1516,6 +1516,19 @@ REGISTER["Audacity Ability Challenge 2-Step 10K (CFD bot)"] = {
     "stacking_gambling_rolling": ("risk", AUD, "'Lot size abuse' (disproportionately large for the account) and 'excessive risk-taking' are discretionary bans. Fixed 2.4% planned loss, position usually 16-17x the account, never larger after a loss."),
 }
 
+# GROWNEXT (30 Dec): the bigger sizes of the same programme, bought after one year from payouts. Same page, same percentages.
+REGISTER["Audacity Ability Challenge 2-Step 25K, 50K, 100K (CFD bot)"] = {
+    **REGISTER["Audacity Ability Challenge 2-Step 10K (CFD bot)"],
+    "account_caps": ("ok", AUD2, "Up to $200K on this programme; one account at a time, $100K at most."),
+    "purchase_limits_availability": ("ok", AUD2, "On sale: $25K $195, $50K $329, $100K $549. ID check required. To be read again before any purchase."),
+    "fees_price_reset_activation": ("modelled", AUD2, "$195 / $329 / $549 one-time; back with the first payout if that payout is larger than the fee."),
+    "payout_rules": ("modelled", AUD2, "First payout 14 days after the first trade on the live account, then every two weeks; 75%, 85% if more than 10% is withdrawn within 30 days. No payout cap in the terms, "
+                                       "prohibited practices or programme pages (saved pages, 30 Dec); its homepage names traders with $2,850 to $43,576 (own claim)."),
+    "scaling_plan_contract_caps": ("modelled", AUDKC, "Indices 1:100 at every size; at most 10 lots an order: the bot's $100K trade is 5.7 to 6.2 lots. Growth by scaling not counted at these sizes."),
+    "stacking_gambling_rolling": ("risk", AUD, "'Lot size abuse' (disproportionately large for the account) and 'excessive risk-taking' are discretionary bans and matter more here: payouts are typically $8,000 to $10,000. "
+                                                "Same 2.4% planned loss and 16-17x as at $10K. Half the size: docs/jx_runs/grownext_half_20261230.txt."),
+}
+
 # CFDKEEP2 (23 Dec): the $200K size has the same page, percentages and rules as the 100K; only the price differs.
 _FX1 = "FXIFY Pass Now Pay Later 1-Step 100K (CFD bot)"
 _FX2 = "FXIFY Pass Now Pay Later 1-Step 200K (CFD bot)"

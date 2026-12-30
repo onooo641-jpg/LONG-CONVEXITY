@@ -58,6 +58,7 @@ Only you can buy, reset, log in and press the payout button. How FundingPips boo
 - **Why Audacity:** FundingPips lets you trade less and less per dollar as the account grows. Audacity doesn't, so a $100K there earns about ten times a $10K.
 - **Checked:** two market periods, slow and quick payouts, a weaker and a stronger edge: better in all of them. If Audacity paid only 70% of every payout, the total after three years would still be about $39,000 / $59,000. A second program, written from Audacity's rules alone, gives the same money to the cent.
 - **The open risk:** firms look harder at big payouts, and Audacity bans trades that are "disproportionately large" without giving a number. With half the trade size there, the average after three years would be $26,395 / $37,458, close to growing at FundingPips ($23,574 / $28,016). Before you'd buy, I check rules and prices again.
+- **Does it pay such amounts?** Its rules name no payout cap. Its homepage names 22 traders with $2,850 to $43,576 each. That is its own claim, and at least one of these is six payouts added up.
 - **CMC would be better still** ($74,436 / $109,418 by 2030), but only after its bot has run on a CMC login and we know it accepts Malaysia.
 - **If you start at another firm:** the same step also passed for accounts at Audacity, AIFO, CMC, Blueberry Prime and BrightFunded.
 - **Blueberry Flex improved:** a winning challenge trade now runs until the pass or the end of the day. First money about 20 days sooner, about 5% to 12% more a year, average own cash about the same.
