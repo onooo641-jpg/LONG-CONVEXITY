@@ -1,0 +1,20 @@
+Finotive 1-Phase 10K       both tries there       own money  226 | chance of a payout in the first year 54% / 60% | first year average 1,750 / 2,409 | below zero 60% / 50%
+Finotive 1-Phase 10K       second at FundingPips  own money  192 | chance of a payout in the first year 65% / 79% | first year average 2,257 / 3,254 | below zero 44% / 27%
+Blueberry Prime 10K        both tries there       own money  230 | chance of a payout in the first year 37% / 45% | first year average 1,198 / 1,413 | below zero 68% / 58%
+Blueberry Prime 10K        second at FundingPips  own money  194 | chance of a payout in the first year 59% / 74% | first year average 2,030 / 2,736 | below zero 45% / 28%
+Blueberry Flex 10K         both tries there       own money  318 | chance of a payout in the first year 44% / 61% | first year average 314 / 799 | below zero 67% / 49%
+Blueberry Flex 10K         second at FundingPips  own money  238 | chance of a payout in the first year 64% / 75% | first year average 1,243 / 1,608 | below zero 42% / 30%
+WSFunded Ultra 10K         both tries there       own money  162 | chance of a payout in the first year 45% / 54% | first year average 1,288 / 1,521 | below zero 59% / 49%
+WSFunded Ultra 10K         second at FundingPips  own money  160 | chance of a payout in the first year 63% / 76% | first year average 2,017 / 2,666 | below zero 41% / 26%
+BrightFunded 10K           both tries there       own money  197 | chance of a payout in the first year 37% / 46% | first year average 729 / 901 | below zero 72% / 63%
+BrightFunded 10K           second at FundingPips  own money  178 | chance of a payout in the first year 59% / 73% | first year average 1,787 / 2,479 | below zero 46% / 32%
+FXIFY Pay Later 200K 10K   both tries there       own money  173 | chance of a payout in the first year 72% / 88% | first year average 995 / 1,307 | below zero 36% / 20%
+FXIFY Pay Later 200K 10K   second at FundingPips  own money  166 | chance of a payout in the first year 78% / 92% | first year average 1,801 / 2,225 | below zero 27% / 12%
+FTMO Swing 10K             both tries there       own money  201 | chance of a payout in the first year 57% / 70% | first year average 2,031 / 2,655 | below zero 46% / 32%
+FTMO Swing 10K             second at FundingPips  own money  180 | chance of a payout in the first year 68% / 80% | first year average 2,422 / 3,147 | below zero 36% / 21%
+AIFO 2-Step 10K            both tries there       own money  162 | chance of a payout in the first year 54% / 68% | first year average 2,379 / 3,559 | below zero 52% / 35%
+AIFO 2-Step 10K            second at FundingPips  own money  160 | chance of a payout in the first year 64% / 82% | first year average 2,672 / 3,909 | below zero 40% / 21%
+CMC Direct 10K             both tries there       own money  306 | chance of a payout in the first year 50% / 53% | first year average 2,494 / 2,814 | below zero 60% / 57%
+CMC Direct 10K             second at FundingPips  own money  232 | chance of a payout in the first year 68% / 82% | first year average 2,805 / 3,701 | below zero 39% / 24%
+Audacity 2-Step 10K        both tries there       own money  162 | chance of a payout in the first year 42% / 48% | first year average 1,970 / 2,837 | below zero 64% / 55%
+Audacity 2-Step 10K        second at FundingPips  own money  160 | chance of a payout in the first year 61% / 75% | first year average 2,511 / 3,643 | below zero 43% / 27%

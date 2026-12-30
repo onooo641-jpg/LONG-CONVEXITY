@@ -1,0 +1,156 @@
+
+## first FundingPips Flex 10K (inside $154)
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    2,875 |  245 |  115 |  28% |  74%
+   Finotive 1-Phase 10K        1,987 |  400 |   79 |  52% |  49% | out: money, days
+   Blueberry Prime 10K         1,987 |  400 |   79 |  52% |  49% | out: money, days
+   Blueberry Flex 10K          1,987 |  400 |   79 |  52% |  49% | out: money, days
+   WSFunded Ultra 10K          1,987 |  400 |   79 |  52% |  49% | out: money, days
+   BrightFunded 10K            1,987 |  400 |   79 |  52% |  49% | out: money, days
+   FXIFY Pay Later 200K 10K    1,983 |  400 |   83 |  52% |  49% | out: money, days
+   FTMO Swing 10K              1,987 |  400 |   79 |  52% |  49% | out: money, days
+   AIFO 2-Step 10K             1,987 |  400 |   79 |  52% |  49% | out: money, days
+   CMC Direct 10K              1,987 |  400 |   79 |  52% |  49% | out: money, days
+   Audacity 2-Step 10K         1,987 |  400 |   79 |  52% |  49% | out: money, days
+
+## first Finotive 1-Phase 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    3,670 |   59 |  459 |   6% | 100%
+   FundingPips Flex 10K        3,474 |   92 |  253 |   4% |  99% | out: money, days
+   Blueberry Prime 10K         3,226 |   91 |  464 |   9% | 100% | out: money, days
+   Blueberry Flex 10K          1,632 |  177 |  469 |  34% |  87% | out: money, days, own cash
+   WSFunded Ultra 10K          2,860 |  102 |  363 |  12% |  98% | out: money, days
+   BrightFunded 10K            2,412 |  100 |  506 |  20% |  99% | out: money, days, own cash
+   FXIFY Pay Later 200K 10K    2,101 |  133 |  243 |  19% |  95% | out: money, days
+   FTMO Swing 10K              3,177 |  117 |  335 |  12% |  96% | out: money, days
+   AIFO 2-Step 10K             3,956 |   80 |  332 |   6% | 100% | out: days
+   CMC Direct 10K              4,600 |   55 |  533 |   6% | 100% | out: own cash
+   Audacity 2-Step 10K         4,449 |   84 |  386 |   8% | 100% | out: days
+
+## first Blueberry Prime 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    2,919 |  110 |  484 |  12% | 100%
+   FundingPips Flex 10K        3,093 |  120 |  255 |   5% |  98% | out: days
+   Finotive 1-Phase 10K        3,392 |   80 |  502 |   8% | 100% | out: own cash
+   Blueberry Flex 10K          1,133 |  223 |  494 |  40% |  82% | out: money, days, own cash
+   WSFunded Ultra 10K          2,499 |  127 |  383 |  13% |  97% | out: money, days
+   BrightFunded 10K            1,980 |  128 |  553 |  22% |  98% | out: money, days, own cash
+   FXIFY Pay Later 200K 10K    1,641 |  165 |  245 |  21% |  94% | out: money, days
+   FTMO Swing 10K              2,779 |  138 |  339 |  15% |  96% | out: money, days
+   AIFO 2-Step 10K             3,672 |  103 |  339 |   8% |  99% | survives
+   CMC Direct 10K              4,353 |   74 |  572 |   6% | 100% | out: own cash
+   Audacity 2-Step 10K         4,144 |  109 |  406 |   8% |  99% | survives
+
+## first Blueberry Flex 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                      464 |  241 |  497 |  44% |  81%
+   FundingPips Flex 10K        1,929 |  170 |  287 |  13% |  95% | already passed
+   Finotive 1-Phase 10K        2,184 |  134 |  485 |  16% |  99% | out: own cash above FundingPips
+   Blueberry Prime 10K         1,683 |  171 |  497 |  22% |  95% | out: not 5% above FundingPips, own cash above FundingPips, days above FundingPips
+   WSFunded Ultra 10K          1,496 |  179 |  388 |  21% |  94% | out: not 5% above FundingPips, own cash above FundingPips, days above FundingPips
+   BrightFunded 10K            1,106 |  179 |  517 |  31% |  94% | out: own cash
+   FXIFY Pay Later 200K 10K      820 |  220 |  279 |  32% |  86% | out: not 5% above FundingPips, days above FundingPips
+   FTMO Swing 10K              1,509 |  196 |  366 |  26% |  89% | out: not 5% above FundingPips, own cash above FundingPips, days above FundingPips
+   AIFO 2-Step 10K             2,297 |  157 |  361 |  16% |  97% | out: own cash above FundingPips
+   CMC Direct 10K              2,900 |  130 |  564 |  14% |  99% | out: own cash
+   Audacity 2-Step 10K         2,682 |  163 |  423 |  17% |  96% | out: own cash above FundingPips
+
+## first WSFunded Ultra 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    2,361 |  124 |  325 |  13% |  97%
+   FundingPips Flex 10K        2,964 |  116 |  205 |   5% |  98% | already passed
+   Finotive 1-Phase 10K        3,213 |   77 |  435 |   8% | 100% | out: own cash
+   Blueberry Prime 10K         2,700 |  112 |  440 |  13% | 100% | out: own cash
+   Blueberry Flex 10K          1,046 |  214 |  433 |  38% |  83% | out: money, days, own cash
+   BrightFunded 10K            1,869 |  123 |  485 |  22% |  98% | out: money, own cash
+   FXIFY Pay Later 200K 10K    1,551 |  158 |  195 |  19% |  94% | out: money, days
+   FTMO Swing 10K              2,689 |  134 |  288 |  14% |  96% | out: days
+   AIFO 2-Step 10K             3,508 |  100 |  284 |   7% |  99% | out: own cash above FundingPips
+   CMC Direct 10K              4,135 |   73 |  508 |   6% | 100% | out: own cash
+   Audacity 2-Step 10K         3,952 |  104 |  344 |   8% | 100% | out: own cash
+
+## first BrightFunded 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    1,651 |  123 |  545 |  25% |  98%
+   FundingPips Flex 10K        2,856 |  114 |  248 |   7% |  99% | already passed
+   Finotive 1-Phase 10K        3,145 |   72 |  475 |  10% | 100% | out: own cash above FundingPips
+   Blueberry Prime 10K         2,598 |  110 |  492 |  14% | 100% | out: not 5% above FundingPips, own cash above FundingPips
+   Blueberry Flex 10K            784 |  216 |  498 |  41% |  83% | out: money, days
+   WSFunded Ultra 10K          2,198 |  123 |  374 |  16% |  97% | out: not 5% above FundingPips, own cash above FundingPips, days above FundingPips
+   FXIFY Pay Later 200K 10K    1,334 |  159 |  236 |  22% |  94% | out: money, days
+   FTMO Swing 10K              2,584 |  135 |  338 |  16% |  96% | out: days
+   AIFO 2-Step 10K             3,417 |   97 |  330 |   9% | 100% | out: own cash above FundingPips
+   CMC Direct 10K              4,133 |   70 |  579 |   8% | 100% | out: own cash
+   Audacity 2-Step 10K         4,020 |  102 |  397 |  11% |  99% | out: own cash above FundingPips
+
+## first FXIFY Pay Later 200K 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    1,201 |  169 |  148 |  20% |  94%
+   FundingPips Flex 10K        2,232 |  135 |  159 |   9% |  98% | out: own cash
+   Finotive 1-Phase 10K        2,465 |  105 |  336 |  11% | 100% | out: own cash
+   Blueberry Prime 10K         2,098 |  132 |  334 |  13% |  99% | out: own cash
+   Blueberry Flex 10K            846 |  212 |  335 |  33% |  85% | out: money, days, own cash
+   WSFunded Ultra 10K          1,839 |  140 |  247 |  14% |  97% | out: own cash
+   BrightFunded 10K            1,445 |  141 |  374 |  22% |  98% | out: own cash
+   FTMO Swing 10K              1,990 |  153 |  222 |  16% |  95% | out: own cash
+   AIFO 2-Step 10K             2,649 |  123 |  220 |  10% |  99% | out: own cash
+   CMC Direct 10K              3,164 |  102 |  392 |   9% | 100% | out: own cash
+   Audacity 2-Step 10K         3,105 |  127 |  264 |  10% |  99% | out: own cash
+
+## first FTMO Swing 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    2,909 |  138 |  276 |  14% |  96%
+   FundingPips Flex 10K        3,207 |  123 |  205 |   6% |  98% | already passed
+   Finotive 1-Phase 10K        3,426 |   89 |  398 |   9% | 100% | out: own cash
+   Blueberry Prime 10K         2,988 |  120 |  406 |  11% |  99% | out: own cash
+   Blueberry Flex 10K          1,598 |  208 |  408 |  35% |  84% | out: money, days, own cash
+   WSFunded Ultra 10K          2,755 |  125 |  304 |  12% |  98% | out: money, own cash
+   BrightFunded 10K            2,349 |  125 |  437 |  20% |  98% | out: money, own cash
+   FXIFY Pay Later 200K 10K    2,011 |  162 |  198 |  20% |  93% | out: money, days
+   AIFO 2-Step 10K             3,619 |  109 |  282 |   9% |  99% | out: own cash
+   CMC Direct 10K              4,287 |   84 |  468 |   7% | 100% | out: own cash
+   Audacity 2-Step 10K         4,155 |  114 |  335 |   9% |  99% | out: own cash
+
+## first AIFO 2-Step 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    4,090 |   89 |  272 |   6% |  99%
+   FundingPips Flex 10K        3,611 |  101 |  195 |   4% |  99% | out: money, days
+   Finotive 1-Phase 10K        3,868 |   67 |  388 |   7% | 100% | out: money, own cash
+   Blueberry Prime 10K         3,490 |   98 |  390 |   9% | 100% | out: money, days, own cash
+   Blueberry Flex 10K          1,995 |  182 |  395 |  31% |  86% | out: money, days, own cash
+   WSFunded Ultra 10K          3,118 |  110 |  301 |  12% |  98% | out: money, days, own cash
+   BrightFunded 10K            2,739 |  107 |  430 |  18% |  99% | out: money, days, own cash
+   FXIFY Pay Later 200K 10K    2,425 |  137 |  186 |  18% |  95% | out: money, days
+   FTMO Swing 10K              3,446 |  118 |  264 |  11% |  97% | out: money, days
+   CMC Direct 10K              4,690 |   66 |  477 |   5% | 100% | out: own cash
+   Audacity 2-Step 10K         4,535 |   91 |  318 |   8% | 100% | out: own cash
+
+## first CMC Direct 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    5,164 |   51 |  576 |   7% | 100%
+   FundingPips Flex 10K        3,842 |   96 |  282 |   4% |  99% | out: money, days
+   Finotive 1-Phase 10K        4,076 |   56 |  498 |   7% | 100% | out: money, days
+   Blueberry Prime 10K         3,607 |   92 |  499 |  10% | 100% | out: money, days
+   Blueberry Flex 10K          1,880 |  189 |  514 |  36% |  85% | out: money, days
+   WSFunded Ultra 10K          3,219 |  104 |  389 |  12% |  98% | out: money, days
+   BrightFunded 10K            2,728 |  102 |  546 |  20% |  99% | out: money, days
+   FXIFY Pay Later 200K 10K    2,368 |  138 |  270 |  19% |  96% | out: money, days
+   FTMO Swing 10K              3,553 |  116 |  356 |  13% |  97% | out: money, days
+   AIFO 2-Step 10K             4,413 |   83 |  368 |   7% |  99% | out: money, days
+   Audacity 2-Step 10K         4,818 |   86 |  430 |   7% |  99% | out: money, days
+
+## first Audacity 2-Step 10K
+   next                       first year | average day | own cash | below zero | paid within a year
+   as today                    4,861 |   95 |  352 |   8% | 100%
+   FundingPips Flex 10K        3,875 |  104 |  209 |   4% |  99% | out: money, days
+   Finotive 1-Phase 10K        4,019 |   68 |  442 |   8% | 100% | out: money, own cash
+   Blueberry Prime 10K         3,541 |  105 |  449 |  11% | 100% | out: money, days, own cash
+   Blueberry Flex 10K          1,809 |  205 |  460 |  36% |  84% | out: money, days, own cash
+   WSFunded Ultra 10K          3,112 |  116 |  331 |  12% |  97% | out: money, days
+   BrightFunded 10K            2,662 |  115 |  487 |  21% |  98% | out: money, days, own cash
+   FXIFY Pay Later 200K 10K    2,309 |  149 |  200 |  18% |  95% | out: money, days
+   FTMO Swing 10K              3,479 |  129 |  298 |  13% |  96% | out: money, days
+   AIFO 2-Step 10K             4,300 |   91 |  297 |   7% | 100% | out: money
+   CMC Direct 10K              5,044 |   63 |  514 |   6% | 100% | out: own cash
+
+GO|Blueberry Prime 10K>Audacity 2-Step 10K

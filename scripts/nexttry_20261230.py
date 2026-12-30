@@ -1,5 +1,5 @@
 """NEXTTRY (docs/PREREG_NEXTTRY_20261230.md): when a $10K account fails, the next one is bought at FundingPips with plan C's rules
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.nexttry_20261230 check | s1 | s2 ACCOUNT:ARM ... | two"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.nexttry_20261230 check | s1 | s2 ACCOUNT:ARM ... | two | two2"""
 import multiprocessing as mp
 import sys
 from dataclasses import replace
@@ -165,3 +165,23 @@ if __name__ == "__main__":
                 x = {q: np.concatenate([r[n, a, q, False, s, "66", 250, J[n, a][2]] for s in range(2761, 2765)]) for q in N.POOLS}
                 f = lambda g: " / ".join(g(x[q]) for q in N.POOLS)
                 print(f"{n:26s} {'both tries there' if a == 'now' else 'second at FundingPips':22s} own money {J[n, a][2]:4.0f} | chance of a payout in the first year {f(lambda y: f'{np.mean(y[:, 1] < 365):.0%}')} | first year average {f(lambda y: f'{y[:, 0].mean():,.0f}')} | below zero {f(lambda y: f'{np.mean(y[:, 0] < 0):.0%}')}")
+    if ARGS[0] == "two2":                                                    # amendment 1: money for exactly two tries
+        fee, sd = {n: 84. if "FXIFY" in n else G.W[n][0].fee for n in names}, range(2791, 2795)
+        own = {(n, a): 1.025 * (2 * fee[n] if a == "now" else fee[n] + N.FEE2) for n in names for a in ("now", "B")}
+        r = pool([(n, a, q, z, s, e, 500, own[n, a] + .5) for n in names for a in ("now", "B") for q in N.POOLS for z, e in ((False, "66"), (True, "66"), (False, "full"), (False, "bad")) for s in sd])
+        for n in names:
+            al = lambda a, q, z, e="66": np.concatenate([r[n, a, q, z, s, e, 500, own[n, a] + .5] for s in sd])
+            bad = [] if own[n, "B"] <= own[n, "now"] else ["own money"]
+            print(f"\n## {n}: own money ${own[n, 'now']:.0f} -> ${own[n, 'B']:.0f}")
+            for q in N.POOLS:
+                for z in (False, True):
+                    o, x, k = al("now", q, z), al("B", q, z), f"{q} {'quick' if z else 'slow'}"
+                    bad += [f"{k}: {w}" for w in worse(o, x) if w not in ("typical day", "own cash average", "own cash typical", "own cash bad case", "two years")]
+                    for w, y in (("both there", o), ("2nd FundingPips", x)):
+                        d = y[y[:, 1] < 730, 1]
+                        print(f"   {k:11s} {w:15s} first year {y[:, 0].mean():6,.0f} (typical {np.median(y[:, 0]):6,.0f}) | below zero {np.mean(y[:, 0] < 0):4.0%} | paid by day {'/'.join(map(str, MARKS))}: {'/'.join(f'{np.mean(y[:, 1] <= m):.0%}' for m in MARKS)} | if paid, typical day {np.median(d):.0f}")
+                for e in ("full", "bad"):
+                    o, x = al("now", q, False, e), al("B", q, False, e)
+                    bad += [f"{q} {e} edge: first-year average"] if x[:, 0].mean() < o[:, 0].mean() else []
+                    print(f"   {q} {e:4s} edge: first year {o[:, 0].mean():,.0f} -> {x[:, 0].mean():,.0f}, paid within a year {np.mean(o[:, 1] < 365):.0%} -> {np.mean(x[:, 1] < 365):.0%}")
+            print(f"RESULT|{n}|{'FAIL' if bad else 'PASS'}|{'; '.join(bad)}")

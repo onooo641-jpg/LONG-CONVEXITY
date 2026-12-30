@@ -1,0 +1,44 @@
+handed over to itself = today      FundingPips Flex 10K       16-23: 0 of 120 differ
+handed over to itself = today      FundingPips Flex 10K       24-26: 0 of 120 differ
+handed over to itself = today      Finotive 1-Phase 10K       16-23: 0 of 120 differ
+handed over to itself = today      Finotive 1-Phase 10K       24-26: 0 of 120 differ
+handed over to itself = today      Blueberry Prime 10K        16-23: 0 of 120 differ
+handed over to itself = today      Blueberry Prime 10K        24-26: 0 of 120 differ
+handed over to itself = today      Blueberry Flex 10K         16-23: 0 of 120 differ
+handed over to itself = today      Blueberry Flex 10K         24-26: 0 of 120 differ
+handed over to itself = today      WSFunded Ultra 10K         16-23: 0 of 120 differ
+handed over to itself = today      WSFunded Ultra 10K         24-26: 0 of 120 differ
+handed over to itself = today      BrightFunded 10K           16-23: 0 of 120 differ
+handed over to itself = today      BrightFunded 10K           24-26: 0 of 120 differ
+handed over to itself = today      FXIFY Pay Later 200K 10K   16-23: 0 of 120 differ
+handed over to itself = today      FXIFY Pay Later 200K 10K   24-26: 0 of 120 differ
+handed over to itself = today      FTMO Swing 10K             16-23: 0 of 120 differ
+handed over to itself = today      FTMO Swing 10K             24-26: 0 of 120 differ
+handed over to itself = today      AIFO 2-Step 10K            16-23: 0 of 120 differ
+handed over to itself = today      AIFO 2-Step 10K            24-26: 0 of 120 differ
+handed over to itself = today      CMC Direct 10K             16-23: 0 of 120 differ
+handed over to itself = today      CMC Direct 10K             24-26: 0 of 120 differ
+handed over to itself = today      Audacity 2-Step 10K        16-23: 0 of 120 differ
+handed over to itself = today      Audacity 2-Step 10K        24-26: 0 of 120 differ
+the same, earlier fees forgotten   FundingPips Flex 10K       16-23: 19 of 120 differ
+the same, earlier fees forgotten   FundingPips Flex 10K       24-26: 12 of 120 differ
+the same, earlier fees forgotten   Finotive 1-Phase 10K       16-23: 17 of 120 differ
+the same, earlier fees forgotten   Finotive 1-Phase 10K       24-26: 20 of 120 differ
+the same, earlier fees forgotten   Blueberry Prime 10K        16-23: 0 of 120 differ
+the same, earlier fees forgotten   Blueberry Prime 10K        24-26: 0 of 120 differ
+the same, earlier fees forgotten   Blueberry Flex 10K         16-23: 8 of 120 differ
+the same, earlier fees forgotten   Blueberry Flex 10K         24-26: 8 of 120 differ
+the same, earlier fees forgotten   WSFunded Ultra 10K         16-23: 0 of 120 differ
+the same, earlier fees forgotten   WSFunded Ultra 10K         24-26: 0 of 120 differ
+the same, earlier fees forgotten   BrightFunded 10K           16-23: 0 of 120 differ
+the same, earlier fees forgotten   BrightFunded 10K           24-26: 0 of 120 differ
+the same, earlier fees forgotten   FXIFY Pay Later 200K 10K   16-23: 0 of 120 differ
+the same, earlier fees forgotten   FXIFY Pay Later 200K 10K   24-26: 0 of 120 differ
+the same, earlier fees forgotten   FTMO Swing 10K             16-23: 28 of 120 differ
+the same, earlier fees forgotten   FTMO Swing 10K             24-26: 20 of 120 differ
+the same, earlier fees forgotten   AIFO 2-Step 10K            16-23: 28 of 120 differ
+the same, earlier fees forgotten   AIFO 2-Step 10K            24-26: 22 of 120 differ
+the same, earlier fees forgotten   CMC Direct 10K             16-23: 20 of 120 differ
+the same, earlier fees forgotten   CMC Direct 10K             24-26: 26 of 120 differ
+the same, earlier fees forgotten   Audacity 2-Step 10K        16-23: 0 of 120 differ
+the same, earlier fees forgotten   Audacity 2-Step 10K        24-26: 0 of 120 differ

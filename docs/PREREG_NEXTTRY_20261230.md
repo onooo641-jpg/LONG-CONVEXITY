@@ -40,3 +40,13 @@ If both arms pass at an account, the one with the higher first-year average in t
 Passes are repeated identically.
 
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.nexttry_20261230 check | s1 | s2` -> `docs/jx_runs/nexttry_*_20261230.txt`
+
+## Results (30 Dec 2026)
+- **Checks (`nexttry_check_20261230.txt`):** never leaving = today's plan, 0 differences at all eleven; FundingPips handed over to FundingPips = plan C, 0 of 480; with the payout flag dropped 335 of 480 differ, so the check can fail. (The first run of the hand-over check showed 4 of 240 differences, all from plan C's own $111 account before the hand-over; that state is now carried over too. No result had been looked at.)
+- **Stage 1 (`nexttry_s1_20261230.txt`):** both arms go on at Blueberry Flex, WSFunded, BrightFunded, FTMO. Killed: Finotive (money, days), Blueberry Prime (average day 9 later), FXIFY (own cash +8 to +10%), AIFO, CMC, Audacity (money, days).
+- **Stage 2 (`nexttry_s2_20261230.txt`):** arm A **PASS** at Blueberry Flex (worst cell: first year +148%, 43 days sooner, own cash -39%), WSFunded (+43%, 6 days, -38%), BrightFunded (+104%, 7 days, -57%); at FTMO arm A FAILS (less money after two years) and arm B **PASSES** (+11%, 16 days, -25%). Used: A at the first three, B at FTMO.
+
+## Amendment 1 (written after the results above and after a description run `two`, seeds 2761-2764; before anything below was run)
+The tests above put no limit on the number of tries. Jx sets a fixed amount aside ("I'll only prepare 154"), so the practical question is: **money for exactly two tries, the first at X; is the second better at FundingPips or at X again?** The description run says FundingPips at all ten accounts (more chance of a payout, more money, less own money). NEXTTRY2 said "no third registration"; this is no new search but one fixed rule confirmed on fresh histories, and that is stated here openly.
+**Rule:** first try X; if it fails before a payout has been asked for, the second try is FundingPips' $10K under plan C's rules; if that fails too, stop. After a payout at X nothing changes. Own money = X's fee + $77, with the card fee; compared with 2 x X's fee.
+**Limits, all ten accounts, seeds 2791-2794 (2,000 histories a cell), both markets, slow and quick:** own money not higher; first-year average and middle not lower; below zero after a year not more often; average day (730 if none) not later and share of ALL histories paid by day 45, 60, 90, 120, 180, 365 never more than 1 point lower. Full and bad edge (slow): first-year average not lower. An account that fails only on early marks is reported as "more money and chance, later first payout", not as a pass.

@@ -1,0 +1,15 @@
+
+## first Blueberry Prime 10K, next Audacity 2-Step 10K
+   16-23 slow  today first year  2,829 (typical  2,582) | first payout day  92, average 110.7, by day 45/60/90/120/180/365: 4%/19%/49%/68%/88%/99% | own cash  494 /  432 /  1174 | below zero 12.3% | two years   6,753
+               pair  first year  3,965 (typical  3,436) | first payout day  88, average 113.1, by day 45/60/90/120/180/365: 6%/24%/51%/67%/86%/98% | own cash  427 /  358 /  1087 | below zero 10.3% | two years   8,918
+   16-23 quick today first year  3,113 (typical  2,841) | first payout day  71, average  91.2, by day 45/60/90/120/180/365: 23%/40%/62%/77%/91%/99% | own cash  479 /  344 /  1248 | below zero 10.9% | two years   7,096
+               pair  first year  4,271 (typical  3,704) | first payout day  79, average  98.0, by day 45/60/90/120/180/365: 22%/37%/56%/73%/89%/99% | own cash  417 /  330 /  1087 | below zero  8.1% | two years   9,575
+   16-23 full edge: first year 3,281 -> 4,397, own cash 461 -> 404, average day 105 -> 108
+   16-23 bad  edge: first year 2,713 -> 3,879, own cash 519 -> 436, average day 113 -> 114
+   24-26 slow  today first year  2,872 (typical  2,676) | first payout day  93, average 109.7, by day 45/60/90/120/180/365: 1%/17%/48%/69%/89%/100% | own cash  392 /  344 /   918 | below zero  6.1% | two years   6,886
+               pair  first year  4,559 (typical  4,019) | first payout day  85, average 103.0, by day 45/60/90/120/180/365: 3%/25%/55%/73%/90%/100% | own cash  346 /  277 /   844 | below zero  4.5% | two years  10,489
+   24-26 quick today first year  3,059 (typical  2,872) | first payout day  72, average  89.7, by day 45/60/90/120/180/365: 22%/39%/62%/77%/92%/100% | own cash  407 /  344 /   932 | below zero  6.4% | two years   7,031
+               pair  first year  4,947 (typical  4,457) | first payout day  72, average  90.6, by day 45/60/90/120/180/365: 21%/40%/63%/77%/92%/100% | own cash  351 /  277 /   876 | below zero  4.5% | two years  11,086
+   24-26 full edge: first year 3,640 -> 5,532, own cash 356 -> 318, average day 102 -> 97
+   24-26 bad  edge: first year 2,788 -> 4,269, own cash 405 -> 366, average day 111 -> 105
+RESULT|Blueberry Prime 10K>Audacity 2-Step 10K|FAIL|worst cell: first year +37%, -7 days sooner, own cash -12%|16-23 slow: average day; 16-23 slow: paid by day 180; 16-23 quick: average day; 16-23 quick: typical day; 16-23 quick: paid by day 60; 16-23 quick: paid by day 90; 16-23 quick: paid by day 120; 16-23 quick: paid by day 180; 24-26 quick: average day
