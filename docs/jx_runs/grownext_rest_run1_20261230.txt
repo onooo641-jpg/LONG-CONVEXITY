@@ -1,0 +1,306 @@
+
+## Finotive 1-Phase 10K: Finotive F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   1,055   2,033   3,068 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good    -113, very good  14,187 | below zero 77.6%
+               Finotive F     after 1 / 2 / 3 years: average   1,055   7,792  17,830 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good    -113, very good  83,072 | below zero 77.6% | +481%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,124   2,159   3,277 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good    -113, very good  15,200 | below zero 77.0%
+               Finotive F     after 1 / 2 / 3 years: average   1,124   8,172  18,722 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good    -113, very good  85,402 | below zero 77.0% | +471%
+   16-23 full edge, slow, average after 3 years: 3,645 -> 22,023 (+504%)
+   16-23 bad edge, slow, average after 3 years: 2,914 -> 17,221 (+491%)
+   16-23 stress x0.7: average after 2 / 3 years 4,955 / 10,789, middle -113 / -113 (without growth abroad 2,033 / 3,068)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   1,526   3,173   4,803 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good  11,954, very good  17,395 | below zero 68.9%
+               Finotive F     after 1 / 2 / 3 years: average   1,526  12,205  27,266 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good  60,022, very good 101,980 | below zero 68.9% | +468%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   1,555   3,275   4,976 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good  12,511, very good  18,389 | below zero 68.9%
+               Finotive F     after 1 / 2 / 3 years: average   1,555  12,816  28,262 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good  64,532, very good 108,137 | below zero 68.9% | +468%
+   24-26 full edge, slow, average after 3 years: 6,369 -> 38,334 (+502%)
+   24-26 bad edge, slow, average after 3 years: 4,176 -> 22,954 (+450%)
+   24-26 stress x0.7: average after 2 / 3 years 8,044 / 17,416, middle -113 / -113 (without growth abroad 3,173 / 4,803)
+RESULT|Finotive 1-Phase 10K|Finotive F|PASS|+481%, +471%, +468%, +468%|
+
+## Finotive 1-Phase 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   1,055   2,033   3,068 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good    -113, very good  14,187 | below zero 77.6%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,055   9,255  21,212 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good    -113, very good 100,984 | below zero 77.6% | +591%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,124   2,159   3,277 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good    -113, very good  15,200 | below zero 77.0%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,124  10,619  23,561 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good    -113, very good 107,611 | below zero 77.0% | +619%
+   16-23 full edge, slow, average after 3 years: 3,645 -> 25,490 (+599%)
+   16-23 bad edge, slow, average after 3 years: 2,914 -> 20,551 (+605%)
+   16-23 stress x0.7: average after 2 / 3 years 6,413 / 14,267, middle -113 / -113 (without growth abroad 2,033 / 3,068)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   1,526   3,173   4,803 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good  11,954, very good  17,395 | below zero 68.9%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,526  15,504  33,550 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good  61,447, very good 129,943 | below zero 68.9% | +598%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   1,555   3,275   4,976 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good  12,511, very good  18,389 | below zero 68.9%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,555  16,586  36,160 | middle    -113    -113    -113 | 3 years, bad 10%    -113, weak    -113, good  74,288, very good 135,838 | below zero 68.9% | +627%
+   24-26 full edge, slow, average after 3 years: 6,369 -> 46,916 (+637%)
+   24-26 bad edge, slow, average after 3 years: 4,176 -> 28,486 (+582%)
+   24-26 stress x0.7: average after 2 / 3 years 10,896 / 22,935, middle -113 / -113 (without growth abroad 3,173 / 4,803)
+RESULT|Finotive 1-Phase 10K|Audacity 2-Step F|PASS|+591%, +619%, +598%, +627%|
+
+## Blueberry Prime 10K: Blueberry Prime F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average     648   1,373   2,052 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  11,210 | below zero 82.6%
+               Blueberry Prime F after 1 / 2 / 3 years: average     648   2,823   7,344 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  30,106 | below zero 82.6% | +258%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average     856   1,667   2,472 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  12,551 | below zero 80.5%
+               Blueberry Prime F after 1 / 2 / 3 years: average     856   3,816   8,767 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  37,429 | below zero 80.5% | +255%
+   16-23 full edge, slow, average after 3 years: 2,580 -> 10,191 (+295%)
+   16-23 bad edge, slow, average after 3 years: 1,839 -> 6,589 (+258%)
+   16-23 stress x0.7: average after 2 / 3 years 2,057 / 4,764, middle -115 / -115 (without growth abroad 1,373 / 2,052)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average     840   1,862   2,834 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good     -19, very good  12,306 | below zero 75.4%
+               Blueberry Prime F after 1 / 2 / 3 years: average     840   3,379   9,308 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good     -19, very good  41,825 | below zero 75.4% | +228%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average     858   1,811   2,796 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  12,304 | below zero 76.0%
+               Blueberry Prime F after 1 / 2 / 3 years: average     858   3,171   8,977 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  39,943 | below zero 76.0% | +221%
+   24-26 full edge, slow, average after 3 years: 4,066 -> 15,024 (+270%)
+   24-26 bad edge, slow, average after 3 years: 2,480 -> 8,006 (+223%)
+   24-26 stress x0.7: average after 2 / 3 years 2,572 / 6,250, middle -115 / -115 (without growth abroad 1,862 / 2,834)
+RESULT|Blueberry Prime 10K|Blueberry Prime F|PASS|+258%, +255%, +228%, +221%|
+
+## Blueberry Prime 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average     648   1,373   2,052 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  11,210 | below zero 82.6%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     648   5,687  14,376 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  68,397 | below zero 82.6% | +601%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average     856   1,667   2,472 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  12,551 | below zero 80.5%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     856   7,196  17,706 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  85,793 | below zero 80.5% | +616%
+   16-23 full edge, slow, average after 3 years: 2,580 -> 18,462 (+616%)
+   16-23 bad edge, slow, average after 3 years: 1,839 -> 13,237 (+620%)
+   16-23 stress x0.7: average after 2 / 3 years 4,022 / 9,522, middle -115 / -115 (without growth abroad 1,373 / 2,052)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average     840   1,862   2,834 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good     -19, very good  12,306 | below zero 75.4%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     840   8,485  23,532 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good     -19, very good 104,861 | below zero 75.4% | +730%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average     858   1,811   2,796 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good  12,304 | below zero 76.0%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     858   9,532  24,226 | middle    -115    -115    -115 | 3 years, bad 10%    -115, weak    -115, good    -115, very good 109,768 | below zero 76.0% | +767%
+   24-26 full edge, slow, average after 3 years: 4,066 -> 33,656 (+728%)
+   24-26 bad edge, slow, average after 3 years: 2,480 -> 19,101 (+670%)
+   24-26 stress x0.7: average after 2 / 3 years 6,034 / 16,088, middle -115 / -115 (without growth abroad 1,862 / 2,834)
+RESULT|Blueberry Prime 10K|Audacity 2-Step F|PASS|+601%, +616%, +730%, +767%|
+
+## Blueberry Flex 10K: Blueberry Prime F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average     219     666   1,260 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good    -159, very good   6,532 | below zero 78.9%
+               Blueberry Prime F after 1 / 2 / 3 years: average     219   1,128   4,032 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good    -159, very good   9,730 | below zero 78.9% | +220%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average     233     703   1,306 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good    -159, very good   6,760 | below zero 78.8%
+               Blueberry Prime F after 1 / 2 / 3 years: average     233   1,242   3,995 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good    -159, very good   8,776 | below zero 78.8% | +206%
+   16-23 full edge, slow, average after 3 years: 1,873 -> 6,759 (+261%)
+   16-23 bad edge, slow, average after 3 years: 876 -> 2,828 (+223%)
+   16-23 stress x0.7: average after 2 / 3 years 837 / 2,463, middle -159 / -159 (without growth abroad 666 / 1,260)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average     581   1,596   2,827 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good   6,059, very good  10,413 | below zero 62.1%
+               Blueberry Prime F after 1 / 2 / 3 years: average     581   2,268   7,795 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good   7,919, very good  29,888 | below zero 62.1% | +176%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average     636   1,638   2,900 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good   6,166, very good  10,621 | below zero 63.1%
+               Blueberry Prime F after 1 / 2 / 3 years: average     636   2,349   7,855 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good   7,397, very good  30,897 | below zero 63.2% | +171%
+   24-26 full edge, slow, average after 3 years: 4,542 -> 14,969 (+230%)
+   24-26 bad edge, slow, average after 3 years: 1,065 -> 3,157 (+196%)
+   24-26 stress x0.7: average after 2 / 3 years 1,829 / 5,102, middle -159 / -159 (without growth abroad 1,596 / 2,827)
+RESULT|Blueberry Flex 10K|Blueberry Prime F|FAIL|+220%, +206%, +176%, +171%|24-26 quick below zero ($10K only)
+
+## Blueberry Flex 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average     219     666   1,260 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good    -159, very good   6,532 | below zero 78.9%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     219   2,606   8,918 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good    -159, very good  29,769 | below zero 78.9% | +608%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average     233     703   1,306 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good    -159, very good   6,760 | below zero 78.8%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     233   2,657   9,951 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good    -159, very good  41,940 | below zero 78.8% | +662%
+   16-23 full edge, slow, average after 3 years: 1,873 -> 14,022 (+649%)
+   16-23 bad edge, slow, average after 3 years: 876 -> 6,951 (+693%)
+   16-23 stress x0.7: average after 2 / 3 years 1,834 / 5,704, middle -159 / -159 (without growth abroad 666 / 1,260)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average     581   1,596   2,827 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good   6,059, very good  10,413 | below zero 62.1%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     581   6,147  22,448 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good  30,140, very good  85,924 | below zero 62.1% | +694%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average     636   1,638   2,900 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good   6,166, very good  10,621 | below zero 63.1%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     636   7,177  24,509 | middle    -159    -159    -159 | 3 years, bad 10%    -159, weak    -159, good  33,878, very good  98,287 | below zero 63.1% | +745%
+   24-26 full edge, slow, average after 3 years: 4,542 -> 38,701 (+752%)
+   24-26 bad edge, slow, average after 3 years: 1,065 -> 9,646 (+806%)
+   24-26 stress x0.7: average after 2 / 3 years 4,339 / 14,918, middle -159 / -159 (without growth abroad 1,596 / 2,827)
+RESULT|Blueberry Flex 10K|Audacity 2-Step F|PASS|+608%, +662%, +694%, +745%|
+
+## WSFunded Ultra 10K: WSFunded F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average     705   1,382   2,039 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good   9,209 | below zero 77.7%
+               WSFunded F     after 1 / 2 / 3 years: average     705   3,550   9,011 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  40,495 | below zero 77.7% | +342%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average     859   1,663   2,408 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  10,794 | below zero 75.6%
+               WSFunded F     after 1 / 2 / 3 years: average     859   4,598  11,017 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  50,095 | below zero 75.6% | +357%
+   16-23 full edge, slow, average after 3 years: 2,379 -> 11,004 (+363%)
+   16-23 bad edge, slow, average after 3 years: 1,977 -> 8,653 (+338%)
+   16-23 stress x0.7: average after 2 / 3 years 2,601 / 6,046, middle -81 / -81 (without growth abroad 1,382 / 2,039)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average     876   1,787   2,711 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good   5,985, very good  10,115 | below zero 69.9%
+               WSFunded F     after 1 / 2 / 3 years: average     876   4,030  11,500 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  12,951, very good  46,341 | below zero 69.9% | +324%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average     859   1,783   2,675 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good   5,813, very good  10,536 | below zero 70.6%
+               WSFunded F     after 1 / 2 / 3 years: average     859   4,247  11,403 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  15,332, very good  47,698 | below zero 70.6% | +326%
+   24-26 full edge, slow, average after 3 years: 3,828 -> 17,962 (+369%)
+   24-26 bad edge, slow, average after 3 years: 2,584 -> 10,574 (+309%)
+   24-26 stress x0.7: average after 2 / 3 years 3,037 / 7,833, middle -81 / -81 (without growth abroad 1,787 / 2,711)
+RESULT|WSFunded Ultra 10K|WSFunded F|PASS|+342%, +357%, +324%, +326%|
+
+## WSFunded Ultra 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average     705   1,382   2,039 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good   9,209 | below zero 77.7%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     705   5,966  16,811 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  74,953 | below zero 77.9% | +724%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average     859   1,663   2,408 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  10,794 | below zero 75.6%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     859   7,582  20,496 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  90,279 | below zero 75.6% | +751%
+   16-23 full edge, slow, average after 3 years: 2,379 -> 20,074 (+744%)
+   16-23 bad edge, slow, average after 3 years: 1,977 -> 16,846 (+752%)
+   16-23 stress x0.7: average after 2 / 3 years 4,134 / 10,994, middle -81 / -81 (without growth abroad 1,382 / 2,039)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average     876   1,787   2,711 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good   5,985, very good  10,115 | below zero 69.9%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     876   8,420  25,605 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  37,433, very good 102,336 | below zero 69.9% | +844%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average     859   1,783   2,675 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good   5,813, very good  10,536 | below zero 70.6%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     859   9,784  26,432 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  35,127, very good 104,150 | below zero 70.6% | +888%
+   24-26 full edge, slow, average after 3 years: 3,828 -> 37,980 (+892%)
+   24-26 bad edge, slow, average after 3 years: 2,584 -> 22,686 (+778%)
+   24-26 stress x0.7: average after 2 / 3 years 5,867 / 17,222, middle -81 / -81 (without growth abroad 1,787 / 2,711)
+RESULT|WSFunded Ultra 10K|Audacity 2-Step F|FAIL|+724%, +751%, +844%, +888%|16-23 slow below zero ($10K only)
+
+## BrightFunded 10K: BrightFunded F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average     417     806   1,110 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good   6,195 | below zero 84.9%
+               BrightFunded F after 1 / 2 / 3 years: average     417   2,253   5,200 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good  17,216 | below zero 85.0% | +369%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average     464     843   1,179 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good   6,211 | below zero 84.4%
+               BrightFunded F after 1 / 2 / 3 years: average     464   2,438   5,550 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good  17,178 | below zero 84.6% | +371%
+   16-23 full edge, slow, average after 3 years: 1,376 -> 6,569 (+377%)
+   16-23 bad edge, slow, average after 3 years: 983 -> 4,554 (+363%)
+   16-23 stress x0.7: average after 2 / 3 years 1,587 / 3,367, middle -98 / -98 (without growth abroad 806 / 1,110)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average     364     745   1,132 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good   5,968 | below zero 82.3%
+               BrightFunded F after 1 / 2 / 3 years: average     364   1,686   4,506 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good  15,840 | below zero 82.3% | +298%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average     460     931   1,392 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good   7,501 | below zero 81.1%
+               BrightFunded F after 1 / 2 / 3 years: average     460   2,336   6,176 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good  27,579 | below zero 81.2% | +344%
+   24-26 full edge, slow, average after 3 years: 1,647 -> 7,709 (+368%)
+   24-26 bad edge, slow, average after 3 years: 1,038 -> 4,065 (+292%)
+   24-26 stress x0.7: average after 2 / 3 years 1,208 / 2,823, middle -98 / -98 (without growth abroad 745 / 1,132)
+RESULT|BrightFunded 10K|BrightFunded F|FAIL|+369%, +371%, +298%, +344%|16-23 slow below zero ($10K only); 16-23 quick below zero ($10K only); 24-26 quick below zero ($10K only)
+
+## BrightFunded 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average     417     806   1,110 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good   6,195 | below zero 84.9%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     417   4,654  11,746 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good  50,158 | below zero 84.9% | +959%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average     464     843   1,179 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good   6,211 | below zero 84.4%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     464   5,137  12,617 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good  54,800 | below zero 84.4% | +970%
+   16-23 full edge, slow, average after 3 years: 1,376 -> 14,933 (+985%)
+   16-23 bad edge, slow, average after 3 years: 983 -> 10,838 (+1003%)
+   16-23 stress x0.7: average after 2 / 3 years 3,153 / 7,784, middle -98 / -98 (without growth abroad 806 / 1,110)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average     364     745   1,132 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good   5,968 | below zero 82.3%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     364   5,094  14,001 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good  64,765 | below zero 82.3% | +1136%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average     460     931   1,392 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good   7,501 | below zero 81.1%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     460   6,684  17,908 | middle     -98     -98     -98 | 3 years, bad 10%     -98, weak     -98, good     -98, very good  86,981 | below zero 81.1% | +1186%
+   24-26 full edge, slow, average after 3 years: 1,647 -> 21,612 (+1212%)
+   24-26 bad edge, slow, average after 3 years: 1,038 -> 12,150 (+1071%)
+   24-26 stress x0.7: average after 2 / 3 years 3,481 / 9,129, middle -98 / -98 (without growth abroad 745 / 1,132)
+RESULT|BrightFunded 10K|Audacity 2-Step F|PASS|+959%, +970%, +1136%, +1186%|
+
+## FXIFY Pay Later 200K 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average     930   1,997   3,072 | middle     420   1,373   2,791 | 3 years, bad 10%    -101, weak     -96, good   5,691, very good   7,713 | below zero 43.5%
+               Audacity 2-Step F after 1 / 2 / 3 years: average     930   9,066  31,568 | middle     420   1,074   2,880 | 3 years, bad 10%    -101, weak     -96, good  54,516, very good 105,455 | below zero 43.8% | +928%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,049   2,156   3,265 | middle     413   1,639   2,921 | 3 years, bad 10%    -101, weak     -96, good   6,016, very good   8,091 | below zero 44.2%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,049  11,253  38,064 | middle     413   1,170   4,151 | 3 years, bad 10%    -101, weak     -96, good  68,624, very good 122,660 | below zero 44.5% | +1066%
+   16-23 full edge, slow, average after 3 years: 3,660 -> 40,242 (+1000%)
+   16-23 bad edge, slow, average after 3 years: 2,262 -> 25,398 (+1023%)
+   16-23 stress x0.7: average after 2 / 3 years 6,115 / 19,964, middle 1,049 / 1,993 (without growth abroad 1,997 / 3,072)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   1,185   2,723   4,233 | middle   1,093   2,865   4,694 | 3 years, bad 10%    -101, weak     882, good   6,393, very good   7,958 | below zero 24.9%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,185  14,806  51,959 | middle   1,093   3,995  42,981 | 3 years, bad 10%    -101, weak     392, good  86,869, very good 128,610 | below zero 24.9% | +1127%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   1,251   2,800   4,333 | middle   1,191   3,010   4,813 | 3 years, bad 10%    -101, weak     -91, good   6,708, very good   8,474 | below zero 26.2%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,251  16,813  56,893 | middle   1,191   4,322  50,884 | 3 years, bad 10%    -101, weak     -91, good  94,267, very good 135,779 | below zero 26.2% | +1213%
+   24-26 full edge, slow, average after 3 years: 5,650 -> 75,615 (+1238%)
+   24-26 bad edge, slow, average after 3 years: 3,142 -> 38,658 (+1130%)
+   24-26 stress x0.7: average after 2 / 3 years 9,975 / 33,741, middle 3,083 / 24,868 (without growth abroad 2,723 / 4,233)
+RESULT|FXIFY Pay Later 200K 10K|Audacity 2-Step F|FAIL|+928%, +1066%, +1127%, +1213%|16-23 slow middle 2 years ($10K only); 16-23 slow below zero ($10K only); 16-23 quick middle 2 years ($10K only); 16-23 quick below zero ($10K only)
+
+## FTMO Swing 10K: FTMO Standard F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   1,407   3,774   6,108 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  12,704, very good  22,394 | below zero 66.7%
+               FTMO Standard F after 1 / 2 / 3 years: average   1,407  11,185  26,811 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  34,461, very good 106,604 | below zero 66.9% | +339%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,448   3,715   6,215 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  11,815, very good  24,797 | below zero 68.1%
+               FTMO Standard F after 1 / 2 / 3 years: average   1,448  12,041  29,002 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  31,566, very good 124,031 | below zero 68.2% | +367%
+   16-23 full edge, slow, average after 3 years: 7,290 -> 34,501 (+373%)
+   16-23 bad edge, slow, average after 3 years: 5,768 -> 25,083 (+335%)
+   16-23 stress x0.7: average after 2 / 3 years 8,013 / 17,921, middle -100 / -100 (without growth abroad 3,774 / 6,108)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   1,856   4,982   8,073 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  16,694, very good  22,776 | below zero 54.4%
+               FTMO Standard F after 1 / 2 / 3 years: average   1,856  15,413  36,889 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  74,340, very good 119,128 | below zero 54.6% | +357%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   2,048   5,329   8,669 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  18,059, very good  24,979 | below zero 55.4%
+               FTMO Standard F after 1 / 2 / 3 years: average   2,048  17,690  41,389 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  83,761, very good 134,148 | below zero 55.4% | +377%
+   24-26 full edge, slow, average after 3 years: 10,947 -> 52,794 (+382%)
+   24-26 bad edge, slow, average after 3 years: 7,436 -> 33,355 (+349%)
+   24-26 stress x0.7: average after 2 / 3 years 10,950 / 24,626, middle -100 / -100 (without growth abroad 4,982 / 8,073)
+RESULT|FTMO Swing 10K|FTMO Standard F|FAIL|+339%, +367%, +357%, +377%|16-23 slow below zero ($10K only); 16-23 quick below zero ($10K only); 24-26 slow below zero ($10K only)
+
+## FTMO Swing 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   1,407   3,774   6,108 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  12,704, very good  22,394 | below zero 66.7%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,407  11,855  28,373 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  44,310, very good 111,852 | below zero 66.8% | +365%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,448   3,715   6,215 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  11,815, very good  24,797 | below zero 68.1%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,448  12,118  29,217 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  36,496, very good 118,240 | below zero 68.1% | +370%
+   16-23 full edge, slow, average after 3 years: 7,290 -> 35,173 (+383%)
+   16-23 bad edge, slow, average after 3 years: 5,768 -> 26,333 (+357%)
+   16-23 stress x0.7: average after 2 / 3 years 8,519 / 19,370, middle -100 / -100 (without growth abroad 3,774 / 6,108)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   1,856   4,982   8,073 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  16,694, very good  22,776 | below zero 54.4%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,856  18,095  44,298 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  89,749, very good 134,605 | below zero 54.4% | +449%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   2,048   5,329   8,669 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  18,059, very good  24,979 | below zero 55.4%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   2,048  20,834  48,365 | middle    -100    -100    -100 | 3 years, bad 10%    -100, weak    -100, good  96,070, very good 147,526 | below zero 55.4% | +458%
+   24-26 full edge, slow, average after 3 years: 10,947 -> 64,152 (+486%)
+   24-26 bad edge, slow, average after 3 years: 7,436 -> 40,101 (+439%)
+   24-26 stress x0.7: average after 2 / 3 years 12,803 / 30,195, middle -100 / -100 (without growth abroad 4,982 / 8,073)
+RESULT|FTMO Swing 10K|Audacity 2-Step F|FAIL|+365%, +370%, +449%, +458%|16-23 slow below zero ($10K only)
+
+## AIFO 2-Step 10K: AIFO at $5 a lot F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   1,574   3,115   4,806 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good   9,145, very good  18,904 | below zero 69.8%
+               AIFO at $5 a lot F after 1 / 2 / 3 years: average   1,574   7,831  17,345 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  21,381, very good  70,563 | below zero 69.8% | +261%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,629   3,213   4,871 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good   9,092, very good  19,692 | below zero 70.8%
+               AIFO at $5 a lot F after 1 / 2 / 3 years: average   1,629   8,102  17,268 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  18,308, very good  72,668 | below zero 70.8% | +254%
+   16-23 full edge, slow, average after 3 years: 5,411 -> 20,713 (+283%)
+   16-23 bad edge, slow, average after 3 years: 4,613 -> 16,519 (+258%)
+   16-23 stress x0.7: average after 2 / 3 years 5,636 / 11,681, middle -81 / -81 (without growth abroad 3,115 / 4,806)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   2,085   4,498   6,750 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  14,650, very good  21,882 | below zero 61.9%
+               AIFO at $5 a lot F after 1 / 2 / 3 years: average   2,085  11,918  25,610 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  51,919, very good  83,461 | below zero 61.9% | +279%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   2,310   4,742   7,138 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  15,657, very good  22,311 | below zero 61.5%
+               AIFO at $5 a lot F after 1 / 2 / 3 years: average   2,310  13,125  27,310 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  55,568, very good  93,301 | below zero 61.5% | +283%
+   24-26 full edge, slow, average after 3 years: 8,420 -> 33,808 (+302%)
+   24-26 bad edge, slow, average after 3 years: 6,654 -> 25,157 (+278%)
+   24-26 stress x0.7: average after 2 / 3 years 8,681 / 17,649, middle -81 / -81 (without growth abroad 4,498 / 6,750)
+RESULT|AIFO 2-Step 10K|AIFO at $5 a lot F|PASS|+261%, +254%, +279%, +283%|
+
+## AIFO 2-Step 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   1,574   3,115   4,806 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good   9,145, very good  18,904 | below zero 69.8%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,574  12,330  28,862 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  37,924, very good 119,510 | below zero 69.8% | +500%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,629   3,213   4,871 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good   9,092, very good  19,692 | below zero 70.8%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,629  12,958  29,740 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  38,715, very good 121,087 | below zero 70.7% | +511%
+   16-23 full edge, slow, average after 3 years: 5,411 -> 32,609 (+503%)
+   16-23 bad edge, slow, average after 3 years: 4,613 -> 26,810 (+481%)
+   16-23 stress x0.7: average after 2 / 3 years 8,662 / 19,535, middle -81 / -81 (without growth abroad 3,115 / 4,806)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   2,085   4,498   6,750 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  14,650, very good  21,882 | below zero 61.9%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   2,085  18,501  41,816 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  86,830, very good 140,550 | below zero 61.9% | +520%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   2,310   4,742   7,138 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  15,657, very good  22,311 | below zero 61.5%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   2,310  21,146  46,488 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  99,786, very good 150,931 | below zero 61.5% | +551%
+   24-26 full edge, slow, average after 3 years: 8,420 -> 55,007 (+553%)
+   24-26 bad edge, slow, average after 3 years: 6,654 -> 38,203 (+474%)
+   24-26 stress x0.7: average after 2 / 3 years 13,201 / 28,812, middle -81 / -81 (without growth abroad 4,498 / 6,750)
+RESULT|AIFO 2-Step 10K|Audacity 2-Step F|PASS|+500%, +511%, +520%, +551%|
+
+## CMC Direct 10K: CMC Classic F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   1,601   3,141   4,766 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good    -153, very good  21,197 | below zero 75.1%
+               CMC Classic F  after 1 / 2 / 3 years: average   1,601  14,260  30,145 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good    -153, very good 133,634 | below zero 75.1% | +533%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,679   3,320   5,050 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good    -153, very good  22,617 | below zero 75.5%
+               CMC Classic F  after 1 / 2 / 3 years: average   1,679  14,468  30,080 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good    -153, very good 130,263 | below zero 75.5% | +496%
+   16-23 full edge, slow, average after 3 years: 5,458 -> 34,165 (+526%)
+   16-23 bad edge, slow, average after 3 years: 4,696 -> 29,848 (+536%)
+   16-23 stress x0.7: average after 2 / 3 years 10,016 / 20,545, middle -153 / -153 (without growth abroad 3,141 / 4,766)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   1,684   3,662   5,660 | middle    -153    -153    -153 | 3 years, bad 10%    -160, weak    -153, good  13,500, very good  22,641 | below zero 72.5%
+               CMC Classic F  after 1 / 2 / 3 years: average   1,684  18,195  37,659 | middle    -153    -153    -153 | 3 years, bad 10%    -160, weak    -153, good  75,117, very good 154,813 | below zero 72.5% | +565%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   2,037   4,393   6,801 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good  17,581, very good  25,895 | below zero 71.0%
+               CMC Classic F  after 1 / 2 / 3 years: average   2,037  21,179  42,748 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good 102,240, very good 163,519 | below zero 71.0% | +529%
+   24-26 full edge, slow, average after 3 years: 7,702 -> 49,584 (+544%)
+   24-26 bad edge, slow, average after 3 years: 5,507 -> 37,380 (+579%)
+   24-26 stress x0.7: average after 2 / 3 years 12,804 / 25,958, middle -153 / -153 (without growth abroad 3,662 / 5,660)
+RESULT|CMC Direct 10K|CMC Classic F|PASS|+533%, +496%, +565%, +529%|
+
+## CMC Direct 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   1,601   3,141   4,766 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good    -153, very good  21,197 | below zero 75.1%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,601  11,435  24,309 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good    -153, very good 108,760 | below zero 75.2% | +410%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,679   3,320   5,050 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good    -153, very good  22,617 | below zero 75.5%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,679  11,800  25,620 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good    -153, very good 115,518 | below zero 75.5% | +407%
+   16-23 full edge, slow, average after 3 years: 5,458 -> 28,334 (+419%)
+   16-23 bad edge, slow, average after 3 years: 4,696 -> 23,226 (+395%)
+   16-23 stress x0.7: average after 2 / 3 years 8,051 / 16,421, middle -153 / -153 (without growth abroad 3,141 / 4,766)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   1,684   3,662   5,660 | middle    -153    -153    -153 | 3 years, bad 10%    -160, weak    -153, good  13,500, very good  22,641 | below zero 72.5%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,684  14,861  32,230 | middle    -153    -153    -153 | 3 years, bad 10%    -160, weak    -153, good  52,546, very good 135,814 | below zero 72.5% | +469%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   2,037   4,393   6,801 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good  17,581, very good  25,895 | below zero 71.0%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   2,037  17,861  37,017 | middle    -153    -153    -153 | 3 years, bad 10%    -156, weak    -153, good  71,738, very good 144,892 | below zero 71.0% | +444%
+   24-26 full edge, slow, average after 3 years: 7,702 -> 45,534 (+491%)
+   24-26 bad edge, slow, average after 3 years: 5,507 -> 29,661 (+439%)
+   24-26 stress x0.7: average after 2 / 3 years 10,547 / 22,201, middle -153 / -153 (without growth abroad 3,662 / 5,660)
+RESULT|CMC Direct 10K|Audacity 2-Step F|FAIL|+410%, +407%, +469%, +444%|16-23 slow below zero ($10K only)
+
+## Audacity 2-Step 10K: Audacity 2-Step F
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   1,283   2,406   3,515 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  16,695 | below zero 79.3%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,283   8,831  19,357 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  92,560 | below zero 79.3% | +451%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   1,323   2,474   3,648 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  17,274 | below zero 79.9%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,323   9,415  20,681 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     -81, very good  95,533 | below zero 79.9% | +467%
+   16-23 full edge, slow, average after 3 years: 3,841 -> 21,602 (+462%)
+   16-23 bad edge, slow, average after 3 years: 3,381 -> 18,765 (+455%)
+   16-23 stress x0.7: average after 2 / 3 years 6,300 / 13,166, middle -81 / -81 (without growth abroad 2,406 / 3,515)
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   1,728   3,527   5,259 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  10,018, very good  21,497 | below zero 72.6%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,728  14,046  30,918 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good  40,308, very good 130,882 | below zero 72.6% | +488%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   1,679   3,299   4,861 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     894, very good  20,299 | below zero 75.0%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   1,679  14,430  30,161 | middle     -81     -81     -81 | 3 years, bad 10%     -81, weak     -81, good     331, very good 131,300 | below zero 75.0% | +520%
+   24-26 full edge, slow, average after 3 years: 6,856 -> 41,155 (+500%)
+   24-26 bad edge, slow, average after 3 years: 4,516 -> 26,645 (+490%)
+   24-26 stress x0.7: average after 2 / 3 years 10,114 / 21,335, middle -81 / -81 (without growth abroad 3,527 / 5,259)
+RESULT|Audacity 2-Step 10K|Audacity 2-Step F|PASS|+451%, +467%, +488%, +520%|

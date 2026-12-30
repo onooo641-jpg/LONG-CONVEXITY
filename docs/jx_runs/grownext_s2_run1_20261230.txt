@@ -1,0 +1,22 @@
+## FundingPips Flex 10K: Audacity 2-Step F
+   16-23 slow  agreed growth  after 1 / 2 / 3 years: average   2,889  10,939  24,158 | middle   2,842   7,742  21,498 | 3 years, bad 10%    -148, weak    -148, good  39,811, very good  54,300 | below zero 29.4%
+   16-23 slow  $10K only      after 1 / 2 / 3 years: average   2,889   6,949  11,051 | middle   2,842   7,588  12,812 | 3 years, bad 10%    -148, weak    -148, good  17,352, very good  20,891 | below zero 29.4%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   2,889  24,154  60,321 | middle   2,842  11,125  50,147 | 3 years, bad 10%    -148, weak    -148, good 101,441, very good 146,486 | below zero 29.4% | +150%
+   16-23 quick agreed growth  after 1 / 2 / 3 years: average   3,269  13,146  28,829 | middle   3,157   9,898  26,323 | 3 years, bad 10%    -148, weak    -148, good  46,482, very good  64,447 | below zero 29.3%
+   16-23 quick $10K only      after 1 / 2 / 3 years: average   3,269   7,612  12,172 | middle   3,157   8,544  14,106 | 3 years, bad 10%    -148, weak    -148, good  19,153, very good  22,987 | below zero 29.3%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   3,269  28,373  68,385 | middle   3,157  13,891  62,183 | 3 years, bad 10%    -148, weak    -148, good 112,966, very good 162,139 | below zero 29.3% | +137%
+   16-23 full edge, slow, average after 3 years: 29,611 -> 70,714 (+139%)
+   16-23 bad edge, slow, average after 3 years: 21,808 -> 54,041 (+148%)
+   16-23 stress x0.7: average after 2 / 3 years 16,847 / 40,384, middle 7,441 / 31,091 (without growth abroad 10,939 / 24,158)
+   16-23 stress 1 in 4: average after 2 / 3 years 18,549 / 44,946, middle 7,028 / 30,413 (without growth abroad 10,939 / 24,158)
+   24-26 slow  agreed growth  after 1 / 2 / 3 years: average   3,737  13,131  28,292 | middle   3,846  11,897  27,786 | 3 years, bad 10%    -148, weak  15,920, good  40,610, very good  52,075 | below zero 13.4%
+   24-26 slow  $10K only      after 1 / 2 / 3 years: average   3,737   8,932  14,364 | middle   3,846   9,541  15,835 | 3 years, bad 10%    -148, weak  12,078, good  18,791, very good  21,690 | below zero 13.4%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   3,737  34,859  87,637 | middle   3,846  28,881  86,652 | 3 years, bad 10%    -148, weak  46,175, good 125,458, very good 167,991 | below zero 13.4% | +210%
+   24-26 quick agreed growth  after 1 / 2 / 3 years: average   4,059  14,282  29,630 | middle   4,151  13,159  30,031 | 3 years, bad 10%    -148, weak  15,553, good  43,322, very good  55,300 | below zero 13.9%
+   24-26 quick $10K only      after 1 / 2 / 3 years: average   4,059   9,517  15,164 | middle   4,151  10,275  16,427 | 3 years, bad 10%    -148, weak  12,370, good  20,121, very good  23,113 | below zero 13.9%
+               Audacity 2-Step F after 1 / 2 / 3 years: average   4,059  41,127  97,403 | middle   4,151  36,576 101,119 | 3 years, bad 10%    -148, weak  55,570, good 140,464, very good 176,936 | below zero 13.9% | +229%
+   24-26 full edge, slow, average after 3 years: 38,031 -> 113,662 (+199%)
+   24-26 bad edge, slow, average after 3 years: 25,380 -> 77,802 (+207%)
+   24-26 stress x0.7: average after 2 / 3 years 24,614 / 59,738, middle 19,915 / 58,397 (without growth abroad 13,131 / 28,292)
+   24-26 stress 1 in 4: average after 2 / 3 years 27,455 / 66,401, middle 19,942 / 64,201 (without growth abroad 13,131 / 28,292)
+RESULT|FundingPips Flex 10K|Audacity 2-Step F|PASS|+150%, +137%, +210%, +229%|
