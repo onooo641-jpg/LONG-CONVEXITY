@@ -41,3 +41,17 @@ Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.roisens
 **Rule:** direction = sign of (close of the 09:35 bar minus open of the 09:30 bar), New York; clean = that move is at least half of the high-low range of those six minutes (the bot's rule). Measured: the move from the 09:36 open to the 15:55 close in that direction, in hundredths of a percent, before costs, for clean and messy mornings, in 2010-15, 2016-23 and 2024-26. Known at 09:36: direction and clean. Also: the bot's trade with the direction turned around (same stop and target) on clean mornings, from the stored opposite trades.
 **Reading, fixed now:** the idea has its own root in the market if clean mornings continue on average in NQ in both later periods, by more than messy ones, and the turned-around trade loses.
 Command: `uv run python -W ignore -m scripts.roisense_root_20261230`
+
+### Result of part 3 (repeated identically, `docs/jx_runs/roisense_20261230.txt`)
+Move from 09:36 to 15:55 in the direction of the open, in hundredths of a percent, before costs, t in brackets:
+
+| Market | 2010-15 clean / messy | 2016-23 clean / messy | 2024-26 clean / messy |
+|---|---|---|---|
+| NQ | +4.6 (1.25) / +2.3 | **+8.4 (2.57)** / -0.3 | **+14.9 (2.48)** / -2.7 |
+| ES | +2.6 (0.95) / +3.2 | +4.8 (1.99) / +0.8 | +4.8 (0.95) / -2.1 |
+| YM | +3.3 (1.41) / -0.9 | +1.4 (0.58) / +3.3 | -2.6 (-0.59) / -1.3 |
+| RTY | - | +1.4 (0.33) / +2.5 | -4.2 (-0.73) / +0.4 |
+
+The bot's trade on clean mornings after the spread: +0.351 / +0.621 stops; the same trade turned around: -0.118 / -0.303.
+**The reading fixed before is met:** the Nasdaq itself goes on after a clean open in both later periods, more than after a messy one, and the turned-around trade loses. **What speaks against a general law:** the S&P 500 shows half to a third of it, the Dow and the Russell nothing, and 2010-15 can't be told from chance.
+**Outside evidence:** Gao, Han, Li, Zhou (J. Fin. Econ. 2018) and Baltussen, Da, Lammers, Martens (J. Fin. Econ. 2021, 60+ futures) find that the market's move so far predicts its last half hour and trace it to option market makers and leveraged ETFs that must trade with the move (search summary and prior knowledge, papers not opened today). www.mql5.com blog 776235 (read today): the first five-minute candle "carries a small, real directional edge against a random-direction benchmark, present in four of five indices and still there out of sample", about 0.1 stops, all of it eaten by a 2.5-point cost. **The deal:** audacity.capital, trading guide "Prop firm pass rate" (read today, updated 22 Dec 2026): FPFX data reported by Finance Magnates, about 14% of evaluations passed and roughly 7% of all traders received a payout; no audited industry figure exists.

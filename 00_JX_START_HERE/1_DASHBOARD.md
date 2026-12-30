@@ -287,6 +287,11 @@ Because you put in $154 and FundingPips puts up the $10,000. The dollars themsel
 - **The trades lean on clean mornings.** They beat messy ones in 9 of 11 years, and 20,000 random shuffles never did as well. If that still turned out to be luck, the plan would make $1,407 / $1,399.
 - **It doesn't grow with your money.** One $77 fee buys one $10K account, so $10,000 doesn't turn into $200,000.
 
+**Is there a real reason behind it?**
+- **The deal: yes.** $77 buys an account that may lose $1,200. FundingPips can sell that because most customers never get paid: in an industry count about 14% of challenges were passed and 7% of traders got a payout ([Audacity's guide](https://audacity.capital/trading-guides/prop-firm-pass-rate/)). Their fees pay the winners.
+- **The trade: yes, but it's the weaker half.** Without any stop or target, the Nasdaq went on after a clean open by 0.08% / 0.15% until the close, after a messy one not at all. Turned around, the trade loses. Research explains it with option dealers and leveraged funds that must buy into a rise and sell into a fall.
+- **Against it:** the S&P 500 shows only half to a third of this, the Dow and the Russell nothing. Someone else's test of a similar trade [found the same effect](https://www.mql5.com/en/blogs/post/776235), but costs ate all of it. Skipping the messy mornings is what makes ours pay, and it can fade.
+
 ## What a backtest can't prove
 - **Your real fills.** The free trial measures them. On FundingPips' own prices the spread at the entry minute was 1.0 points usually, 4.65 at worst, in 45 mornings; the backtest charges about 3.
 - **That FundingPips pays, and doesn't object to the trade size.** The first payout shows that.

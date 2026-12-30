@@ -15,3 +15,18 @@ labels shuffled within each year, 20,000 times: as good or better in 0, p 0.0000
 2024-2026: difference +0.597, t 2.88 | clean alone +0.456, t 2.78
 by year, clean / messy in stops a trade: 2016 +0.50 / -0.47, 2017 -0.21 / +0.32, 2018 +0.27 / -0.34, 2019 +0.58 / -0.29, 2020 +0.20 / -0.31, 2021 +0.50 / -0.07, 2022 +0.22 / +0.11, 2023 -0.01 / +0.03, 2024 +0.47 / +0.16, 2025 +0.45 / -0.22, 2026 +0.45 / -0.40
 years in which clean was better: 9 of 11
+
+# scripts.roisense_root_20261230 (before costs, 1 bp = 0.01%)
+NQ  2010-15: clean  424 mornings  +4.6 bp (t +1.25, went on 52%) | messy  396  +2.3 bp (t +0.61, went on 50%) | up / down clean opens +6.8 / +1.8
+NQ  2016-23: clean 1008 mornings  +8.4 bp (t +2.57, went on 56%) | messy  979  -0.3 bp (t -0.09, went on 48%) | up / down clean opens +10.4 / +6.1
+NQ  2024-26: clean  342 mornings +14.9 bp (t +2.48, went on 58%) | messy  381  -2.7 bp (t -0.54, went on 50%) | up / down clean opens +21.3 / +9.3
+ES  2010-15: clean  702 mornings  +2.6 bp (t +0.95, went on 51%) | messy  621  +3.2 bp (t +1.21, went on 51%) | up / down clean opens +4.9 / +0.3
+ES  2016-23: clean 1000 mornings  +4.8 bp (t +1.99, went on 53%) | messy  953  +0.8 bp (t +0.27, went on 49%) | up / down clean opens +8.6 / +0.6
+ES  2024-26: clean  321 mornings  +4.8 bp (t +0.95, went on 51%) | messy  371  -2.1 bp (t -0.64, went on 52%) | up / down clean opens +12.3 / -2.4
+YM  2010-15: clean  691 mornings  +3.3 bp (t +1.41, went on 51%) | messy  672  -0.9 bp (t -0.35, went on 52%) | up / down clean opens +7.3 / -0.8
+YM  2016-23: clean  991 mornings  +1.4 bp (t +0.58, went on 49%) | messy  988  +3.3 bp (t +1.26, went on 51%) | up / down clean opens +3.3 / -0.8
+YM  2024-26: clean  344 mornings  -2.6 bp (t -0.59, went on 48%) | messy  357  -1.3 bp (t -0.41, went on 51%) | up / down clean opens +5.9 / -11.6
+RTY 2016-23: clean  802 mornings  +1.4 bp (t +0.33, went on 53%) | messy  801  +2.5 bp (t +0.61, went on 52%) | up / down clean opens +2.2 / +0.5
+RTY 2024-26: clean  326 mornings  -4.2 bp (t -0.73, went on 47%) | messy  373  +0.4 bp (t +0.07, went on 50%) | up / down clean opens -8.1 / -0.8
+bot's direction  clean mornings, stop and target as in the bot: 2016-23 +0.351 stops (t +3.76, 1008), 2024-26 +0.621 stops (t +3.62, 328)
+turned around    clean mornings, stop and target as in the bot: 2016-23 -0.118 stops (t -1.53, 1008), 2024-26 -0.303 stops (t -2.48, 328)
