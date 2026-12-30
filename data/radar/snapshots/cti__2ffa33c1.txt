@@ -75,7 +75,7 @@ By Martin Najat
 ·
 March 17, 2026
 ·
-Updated September 22, 2026
+Updated December 29, 2026
 ·
 10 min read
 Reading mode
@@ -101,8 +101,8 @@ Drawdown represents how much your trading account drops from a peak to a low poi
 Different prop firms calculate drawdowns in entirely different ways, affecting whether you pass or fail your challenge.
 Balance-Based vs. Equity-Based: The Key Difference
 Balance-Based Drawdown (✅ Our Choice):
-Uses only closed trade results to measure drawdown.
-Ignores floating (unrealized) profits and losses in calculations.
+Sets your limit from closed trade results only.
+Floating (unrealized) profits never move your limit.
 Provides consistent, predictable risk parameters that don’t shift mid-trade.
 Equity-Based Drawdown (🚩 The Red Flag):
 Includes unrealized profit when setting drawdown thresholds.
@@ -168,13 +168,13 @@ Balance used for drawdown = Initial Balance + Net P&L from closed trades only
 Stop-out level = Initial Balance minus your drawdown limit
 This elegantly simple approach is what makes our system so trader-friendly. Your risk threshold is calculated using only the trades you’ve actually closed, not the temporary fluctuations of open positions that create psychological pressure.
 The Protection Mechanism
-Here’s where our approach shines: while your position might show a temporary $3,000 floating loss, our balance-based drawdown calculation doesn’t panic.
-It understands that unrealized losses are just that, unrealized . They haven’t actually cost you money yet.
-As it’s balance-based, you’re protected from being penalized for price movement against your open trade.
+Here’s where our approach shines: your limit stays in the same place while your trade is open, even when it shows a temporary $3,000 floating loss.
+As long as your equity stays above the limit, your trade has room to recover.
+As it’s balance-based, your limit never moves up with your open profits.
 Real-World Example: The $100K Challenge Account
 Account Setup:
 Starting balance: $100,000.
-Our 2-Step Challenge: 5% daily drawdown ($5,000).
+Our 2-Step Challenge : 5% daily drawdown ($5,000).
 Today’s daily stop-out level: $95,000 (start-of-day balance $100,000 minus $5,000). Fixed for the whole day.
 The Scenario: Earlier in the session your open trade showed +$2,000 unrealized (equity $102,000). It then reverses and moves against you by -$3,000 (equity $97,000). Competitors that use equity-based daily drawdown trail the day’s equity high: $102,000 minus $5,000 moves their stop-out up to $97,000, so this dip is a breach.
 With our balance-based approach, the daily stop-out level stays locked at $95,000 all day, giving your trade room to develop.
@@ -182,7 +182,7 @@ The Safety Net: Floating losses do count toward the stop-out check. If your equi
 The Result: Your trade has breathing room to work through temporary adverse movement without triggering premature violations.
 The example above uses the 2-Step numbers. Here is the full set for every program.
 The Numbers: Our Max & Daily Drawdown Rules Explained
-We offer transparent, static drawdown parameters across all programs. Here’s exactly how each works:
+We publish the drawdown numbers for every program. Here’s exactly how each works:
 2-Step Challenge: Maximum Flexibility
 Maximum Drawdown: 10% (Static)
 Formula: Starting Balance minus (Starting Balance × 0.10).
@@ -193,7 +193,7 @@ Example: Start day at $105K, daily stop-out = $100K.
 Why This Works: The 10% cushion gives you substantial room for strategy development, while the 5% daily limit prevents catastrophic single-day losses.
 1-Step Challenge: Faster but Tighter
 Maximum Drawdown: 5% (Trailing Balance-Based)
-Trails behind your closed balance highs, not equity spikes.
+The 1-Step Challenge limit trails behind your closed balance highs, not equity spikes.
 Locks in portions of realized profits as you grow.
 Daily Drawdown: None
 Pure swing trading freedom without daily constraints.
@@ -263,13 +263,13 @@ Not when it’s balance-based. Our 6% limit on Instant Funding accounts provides
 Does Balance Reset After Scaling?
 Yes. When your account scales, the drawdown limit is recalculated as the same percentage of the new starting balance. Scale from $100,000 to $150,000 on a 10% limit and your buffer grows from $10,000 to $15,000.
 What If I Hold Trades Overnight?
-Balance-based drawdown is perfect for overnight positions. Your stop-out level remains constant regardless of after-hours price action. However, your equity is still monitored to prevent catastrophic losses if floating losses become extreme.
+Balance-based drawdown is perfect for overnight positions. Your stop-out level remains constant regardless of after-hours price action. Floating losses still count, so your equity must stay above the limit overnight too.
 Can I Recover From a Brief Violation?
 No. We’re crystal clear: “All prop firms consider hitting the drawdown threshold a hard breach, even if your account later recovers. The violation usually results in disqualification the moment the limit is exceeded.”
 Benefits at a Glance
-Our balance-based drawdown protects you from being penalized for price movement against your open trade, giving swing traders the needed breathing room during temporary adverse moves.
+Your limit never trails your open profits, so swing traders keep the same breathing room while a trade is open.
 Static approach prevents moving goalposts: your maximum loss threshold stays constant, unlike equity-based systems that tighten when you show unrealized profits.
-No surprise stop-outs due to floating equity, enabling focused, disciplined trade planning without micromanaging every tick.
+Your limit doesn’t move while a trade is open, so you can plan each trade clearly.
 Pick the program whose limits fit your style, size every trade at 1%, and let the rules work for you rather than against you.
 Martin Najat
 Co-Founder & Chief Executive Officer
@@ -313,19 +313,19 @@ CTI Payout Proof: Real Trader Success Stories & Timeline
 “Show me the money.” That’s what skeptical traders ask on Reddit and Telegram when evaluating prop firms. Fair enough—you’ve seen the horror…
 8 min read
 Keep reading
+CTI vs Prop Firms
+CTI vs Vest Markets: Direct Funding Compared
+CTI Direct Funding and the Vest Markets Instant account both skip the challenge. Here is how they compare…
+4 min read
+Read More →
+Market News
+Weekly Market Sentiment – 27 December 2026
+A US-China trade truce lifted stocks into a quiet holiday week, while core PCE inflation hit a three-year…
+7 min read
+Read More →
 Market News
 Weekly Market Sentiment – 20 December 2026
 Gulf tanker attacks sent Brent crude up about 6% and US stocks rebounded from a midweek scare, while…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 13 December 2026
-The Fed hiked again and signaled more for 2027, driving the dollar to a seventh straight weekly gain.…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 6 December 2026
-US payrolls unexpectedly fell in November, yet the dollar booked a sixth straight weekly gain. Stocks ended flat…
 7 min read
 Read More →
 Exit reading mode
@@ -379,3 +379,6 @@ Beware of Impersonators: This is our only official website.
 © 2026 Copyright
 City Traders Imperium & City Traders Imperium Academy.
 All Rights Reserved.
+New Year at City Traders Imperium: start 2027 funded
+Select the code NYCTI2027 to copy it, then claim 30% off all 1-Step accounts.
+✕ Copy code NYCTI2027: All 1-Step accounts, 30% off Copy Claim My Discount Already have an account? Log in

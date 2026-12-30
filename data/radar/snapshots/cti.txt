@@ -1,4 +1,4 @@
-Leading Prop Firm | Funded Accounts Up To $4M | Funding Traders
+Prop Trading Firm Since 2018 | City Traders Imperium (CTI)
 Home
 Funding Programs
 1-Step Challenge
@@ -70,11 +70,11 @@ Funding traders since 2018
 The Prop Firm That's
 Paid Out Traders For
 8 Years
-We help you
-master your skills .
-Rules
+We are a prop trading firm with rules
 built for traders .
-Pass the Challenge and
+Choose a program, trade with
+no time limits
+and
 get rewarded .
 Excellent
 Highly Rated
@@ -160,8 +160,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $29
 Start Challenge
@@ -186,8 +186,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $49
 Start Challenge
@@ -212,8 +212,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $79
 Start Challenge
@@ -238,8 +238,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $159
 Start Challenge
@@ -264,8 +264,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $299
 Start Challenge
@@ -290,8 +290,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $449
 Start Challenge
@@ -329,8 +329,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $39
 Start Challenge
@@ -358,8 +358,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $59
 Start Challenge
@@ -387,8 +387,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $99
 Start Challenge
@@ -416,8 +416,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $199
 Start Challenge
@@ -445,8 +445,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $329
 Start Challenge
@@ -474,8 +474,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $549
 Start Challenge
@@ -510,8 +510,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $1,250
@@ -542,8 +542,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $2,500
@@ -574,8 +574,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $5,000
@@ -606,8 +606,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $10,000
@@ -638,8 +638,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $20,000
@@ -670,8 +670,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 i
 Starting Balance
 $40,000
@@ -711,8 +711,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 One-Time Payment
 $229
 Get Funded
@@ -737,8 +737,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 One-Time Payment
 $399
 Get Funded
@@ -763,8 +763,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 One-Time Payment
 $999
 Get Funded
@@ -789,8 +789,8 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 One-Time Payment
 $1,999
 Get Funded
@@ -815,16 +815,16 @@ i
 Min Profitable Days
 –
 i
-First Withdrawal
-5 days
+First Payout
+5 profitable days
 One-Time Payment
 $3,999
 Get Funded
 Learn More about the Direct Funding program
 Payment options available
 Funded, rewarded
-Built For Traders,
-Proven Worldwide
+Real Payouts
+to Funded Traders
 178+
 Countries reached
 8HR
@@ -1145,21 +1145,17 @@ Trader-friendly rules
 Trade your style within clear, trader-friendly rules.
 News trading is permitted with no time-window restrictions,
 and positions can be held over the weekend or overnight on
-every funding program. Algorithmic and EA trading are fully
-supported, giving traders the freedom to trade their own
-strategy without added limits.
+every funding program. You can use your own Expert Advisors on every program. The 1-Step Challenge also allows third-party EAs and Martingale.
 Balance-based drawdown
-No equity-based drawdown on any program.
-Drawdown is calculated from account balance, not equity,
-giving traders room to let a good trade play out instead of
-getting stopped out early.
+Your limit never trails open profits
+Your drawdown limit is set from your closed balance, so it never trails your open profits.
 Trustpilot
 Trusted by traders worldwide
-Funded Trader Testimonials
+City Traders Imperium Reviews
 Real payouts, verified reviews, all on Trustpilot.
 Trade on what you already know
 Trading Platforms
-Forex
+Currencies
 Commodities
 Indices
 Crypto
@@ -1168,7 +1164,7 @@ and an intuitive dashboard.
 MetaTrader 5
 Match-Trader
 Simple process
-How Getting Funded Works
+How Our Prop Firm Works
 1
 Pick your program
 Learn more
@@ -1264,6 +1260,8 @@ Support availability
 Avg. response time
 Read FAQs
 Get Support
+What is City Traders Imperium?
+City Traders Imperium (CTI) is a prop trading firm that has funded traders since 2018. You choose one of four programs: the 1-Step Challenge , the 2-Step Challenge , Instant Funding or Direct Funding . You trade on MetaTrader 5 or Match-Trader and keep up to 100% of the profit.
 Is City Traders Imperium legit?
 Yes. CTI has been funding traders since 2018, with 8 years
 of uninterrupted payouts across over 178 countries. We are
@@ -1274,20 +1272,12 @@ CTI has been paying funded traders since 2018, one of the
 longest track records in the industry. All our programs
 are made by traders, for traders, and they are the most
 trader-friendly in the industry. Every program includes
-balance-based drawdown, no time limits, payouts any day
-including weekends, scaling up to $4M, and CTI Academy.
+balance-based drawdown, no time limits, up to 100% profit share and CTI Academy. You can scale up to $4M with Instant Funding and Direct Funding.
 Will I actually get paid if I pass?
 Yes. CTI has been paying funded traders continuously since
 2018. Payouts are paid within 24 hours of approval. We pay via bank transfer or Direct
 Crypto. CTI has made 8 years of uninterrupted payouts to
 traders in over 178 countries.
-I've failed at other prop firms. Will I pass at CTI?
-Most traders fail because the rules force them to trade
-against their natural style, not because their strategy
-is bad. CTI is different. We use balance-based drawdown,
-not equity, so one bad trade won't wipe you out. There
-are no time limits and no hidden consistency rules. You
-can trade the news and hold trades over the weekend.
 What if I don't have a tested strategy yet?
 Yes. Every paid program includes the full CTI Academy
 library. It has hundreds of videos covering how prop

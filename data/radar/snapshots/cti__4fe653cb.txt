@@ -75,138 +75,74 @@ By Martin Najat
 ·
 March 24, 2026
 ·
-Updated December 22, 2026
+Updated December 30, 2026
 ·
-8 min read
+5 min read
 Reading mode
 Dark
 In this article
-How Our Payout Pipeline Works
-5 Days to Payout: How It Works
-Real Trader Case Studies
-Payout Proof From Our Funded Traders
-How Our Payout Speed Compares
-Security & Compliance Checklist
-FAQs
-Conclusion: Our Transparency Sets Us Apart
-“Show me the money.” That’s what skeptical traders ask on Reddit and Telegram when evaluating prop firms. Fair enough—you’ve seen the horror stories of firms that delay, deny, or disappear when withdrawal time comes. Traders want undeniable payout proof before risking their time and capital. At CTI, we don’t just talk about paying traders; we provide the verifiable payout proof you need, and we’ve built our entire reputation on it.
-How Our Payout Pipeline Works
-We operate a straightforward 4-step payout process: profit qualification, internal transfer to your Dashboard Wallet within two business days, withdrawal request processing within one business day, and final transfer to your bank or crypto wallet.
-We pay withdrawals within 24 hours of approval, faster than most prop firms. We offer multiple payout methods, including bank transfers and cryptocurrency wallets.
-Our Requirements:
-– Minimum 10 active trading days.
-– Minimum $100 profit (or 2% of account balance).
-– All withdrawals must be to accounts under your name (no third-party transfers).
-– KYC verification completed before your first payout.
-5 Days to Payout: How It Works
-Many say this is a bold claim, but it’s true: with our Instant Funding program , you can receive your first payout in as little as five days .
-There’s no evaluation phase, waiting period, or fixed monthly cycle.
-When you’re ready to trade, you’re ready to earn — and if you trade profitably from day one, you can request your first withdrawal just five days later.
-Here’s how it works, step by step:
-Your 5-Day Payout Timeline
-Day
-Action
-What’s Happening
-Day 0
-Instant Funding Activated
-Start trading immediately — no challenge needed.
-Day 1–5
-Profitable Trading Days Logged
-You trade consistently, close at least 0.5% profit per day, and reach a total profit of 2% (or $100 minimum).
-Day 5
-Payout Requested
-You submit your withdrawal through the dashboard wallet, choosing crypto for an instant transfer.
-Same Day or Next
-Funds Received
-We process approved payouts within 24 hours. Crypto and e-wallets are instant.
-Is 5 Days to Payout Really Possible?
-Yes — and it has been done.
-We’ve had traders use Instant Funding, log five profitable days in a row, and receive their payout within 24 hours of approval.
-But understand this is the fastest possible timeline. It requires immediate KYC completion, consistent profitable trading from day one, and selecting crypto as your withdrawal method .
-It’s not typical, but it is achievable.
-What’s a More Typical Timeline?
-Most traders don’t trade profitably five days in a row right out of the gate. Some skip days, take losses, or hit their 2% profit threshold a bit slower.
-In these more common cases, the first payout usually happens within 7 to 14 calendar days , still among the fastest in the industry.
-Also, keep in mind: weekends don’t count as trading days , and our team processes withdrawal approvals on business days.
-If your fifth profitable day falls on a Friday and you request your payout that evening, your transaction may not process until Monday.
-That’s why we always emphasize: 5 days is the earliest possible, but not the average.
-What About 1-Step and 2-Step Challenge Accounts?
-If you’re on one of our challenge models, the timeline is a little longer, but still faster than most firms.
-However, you’ll need at least 7 Profitable Trading Days to request your first payout. Like Instant Funding, payouts are typically processed within 24 hours once approved.
-Again, this is a great deal faster than many firms that enforce 30-day holding periods. We’re proud to offer one of the fastest and most flexible payout systems in prop trading, with real traders backing that up every week.
-Want to compare challenges? Read our Funding Challenges Comparison Guide
-Real Trader Case Studies
-The best way to prove our payout system works is to show you the traders who’ve actually used it. These aren’t fictional success stories or carefully crafted marketing case studies – they’re real CTI traders who’ve shared their complete journeys, including the challenges, setbacks, and ultimately, the results that made it all worthwhile.
-Case Study #1: Rees – From Warehouse Worker to Gold Scalper
-Background: Night shift supermarket warehouse worker balancing trading with family life
-Strategy: Gold scalping on 1-minute charts using support/resistance levels
-Timeline: Started with $10k account, hit the 10% profit target to scale to $40k
-Key Achievement: 12% profit in just 3 days through disciplined risk management
-Rees’s story stands out because of his complete transparency about both wins and losses.
-After a serious car accident in 2020 left him unemployed during recovery, he used the time to master scalping techniques.
-His approach focuses on 30-minute trades during high-volatility sessions, keeping losses below 2% per trade.
-→ Follow Rees’s complete trading journey
-Case Study #2: Xing – Automated Trading Success
-Background: Systematic trader using Expert Advisors (EAs) for hands-off trading
-Strategy: Fully automated EA on MT5 platform with strict risk management
-Risk Management: Maintains ultra-conservative <0.1% risk per trade
-Key Achievement: Successfully passed evaluation entirely through automated trading
-Xing’s case proves that our payout system works regardless of trading style – manual or automated.
-Xing openly discusses his automated approach and minimal risk-per-trade strategy.
-His ultra-conservative risk management (<0.1% per trade) showcases how systematic traders can build steady profits while staying well within our drawdown limits.
-For traders concerned about payout reliability with EAs, Xing’s journey provides concrete evidence that our system fairly evaluates automated strategies without bias, making payouts accessible to systematic traders who prefer hands-off approaches.
-→ Learn more about Xing’s automated trading profits
-Case Study #3: Emmanuel – The Comeback Portfolio Manager
-Background: Swing trader managing $200,000 across multiple CTI accounts as portfolio manager
-Strategy: Multi-day setups with 2-2.5R risk-to-reward ratio, strict entry criteria
-Key Achievement: Lost initial $50k account due to overtrading, then rebuilt with discipline.
-After losing his first $50k funded account to overtrading and forced trades, Emmanuel spent two months analyzing every failed trade, discovering that 60% didn’t meet his strict criteria.
-Rather than giving up, he purchased two direct-funded $50k accounts and passed both through disciplined execution.
-Now spending just 30-60 minutes daily on charts, he maintains a low 3.16% drawdown while managing six-figure capital.
-His business mindset treats losses as “cost of goods sold,” demonstrating the mental framework needed for sustainable payout success.
-→ Read Emmanuel’s complete comeback story
-Payout Proof From Our Funded Traders
-Real payout certificates from our funded trader community.
-Payout Proof From Our Funded Traders | Get Funded with CTI Today!
-How Our Payout Speed Compares
-Speed matters — especially when you’ve done the work, passed your funding requirements, and are ready to enjoy the rewards.
-While many prop firms enforce fixed cycles or monthly lock-ins, our model is built to allow traders to withdraw profits as soon as they’re eligible.
-Here’s how our payout system compares to some of the biggest names in the prop trading space:
-Firm
-Earliest First Payout
-Processing Time (After Approval
-City Traders Imperium (Instant Funding)
-5 days
-Within 24 hours
-FundedNext
-30 days (standard challenge)
-1–2 business days
-TopTier Trader
-10–14 days (after first trade)
-1–2 business days
-FTMO
-30 days (fixed payout cycle)
-1–2 business days
-Note: The figures above reflect each firm’s standard payout policies as of 2025. Some may offer faster timelines through add-ons or premium programs. Always check with each provider for their most up-to-date terms.
-Even with our 1-Step and 2-Step challenge models, we remain among the fastest . Once you complete 10 active trading days and hit 7 profitable days, you’re free to request your first payout, without being forced into a 30-day cycle.
-Security & Compliance Checklist
-We maintain strict compliance standards, including:
-✓ KYC/AML Verification: Required before any funded account or payout processing, typically completed in under 5 minutes
-✓ Trading Audit: All trades undergo our automated and manual review for rule compliance
-✓ Identity Verification: Government-issued ID and proof of address mandatory
-✓ EA Documentation: For algorithm traders, we may request proof of EA ownership per our terms and conditions
-City Traders Imperium Limited is registered in England & Wales (registration number 11463147), but we operate globally from Dubai, maintaining regulatory compliance across jurisdictions.
-FAQs
-How can I verify that CTI actually pays traders?
-Check our Discord’s ‘payout-proof’ section, where we showcase certificates for successful withdrawals. Watch our YouTube channel , which features real trader interviews discussing their payout experiences. We also have many detailed case studies on our website.
-How do I know you won’t change the rules when I request a payout?
-Our terms are clearly outlined here . Changing payout rules mid-contract would destroy our reputation and business model.
-What happens if my payout request is refused?
-Payout refusals are rare and always justified. They only occur for rule violations, which are clearly documented and communicated. Our support team provides detailed explanations for any declined requests.
-For detailed information about payout processing times, methods, and requirements, visit our complete funded account payouts guide .
-Conclusion: Our Transparency Sets Us Apart
-Our Trustpilot reviews and verified payouts are proof of real results.
-Our combination of 5-day qualification periods, 24-hour processing, and up to 100% profit splits creates an industry-leading proposition for serious traders.
+Payout And Withdrawal Are Two Steps
+How Long It Takes
+When You Can Ask For A Payout
+How CTI Compares
+Where We Send Your Money
+Eight Years Of Paying Traders
+Three Traders We Paid
+Can CTI Refuse A Payout?
+Check Us Yourself
+Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how long it takes, how we compare with other firms, and three traders who got paid.
+Payout And Withdrawal Are Two Steps
+Payout: your profit moves from your trading account to your Wallet in the dashboard. Before we approve it, we check that the account followed the rules.
+Withdrawal: the money moves from your Wallet to your bank account or crypto wallet. This is when you get paid.
+How Long It Takes
+Step Normal time
+We approve your payout Up to 24 hours on business days
+We send your withdrawal Up to 1 business day
+The money arrives by crypto Right after we send it
+The money arrives by bank transfer 2 to 5 business days, depending on your bank
+It is often faster. If you send your request before 15:00 GMT on a business day, we normally handle it that day. Later requests, and requests at the weekend, move to the next business day.
+When You Can Ask For A Payout
+Program First payout Later payouts
+1-Step Challenge After 7 profitable days Last 5 days of the month
+2-Step Challenge After 7 profitable days Last 5 days of the month
+Instant Funding , fully funded After 5 profitable days 14th or 15th, and the last 5 days of the month
+Direct Funding After 5 profitable days 14th or 15th, and the last 5 days of the month
+A day is profitable when you close at least 0.5% profit. Once you reach 10% profit, you don’t have to wait for these dates. VIP traders get paid more often: every week at Bronze, and any time at Silver. You can find all conditions in our Help Center .
+How CTI Compares
+This is when you can ask for your first payout on a funded account:
+Firm 1-Step 2-Step Instant account
+CTI 7 profitable days 7 profitable days 5 profitable days , once fully funded
+Aqua Funded 14 days, or 7 with an add-on 14 days, or 7 with an add-on 14 days, or on demand with an add-on
+Blue Guardian 14 days, or 7 with an add-on 14 days, or 7 with an add-on 5 profitable days
+FTMO 14 days 14 days 14 days
+FundedNext 5 business days 21 days 14 days, or at 5% growth
+FundingPips 14 days, or 7 profitable days with a consistency score 14 days, or 7 days with a 60% profit share 14 days
+The5ers 14 days 14 days 14 days (Hyper Growth)
+On most of these accounts, you wait 14 days. CTI counts your profitable days instead, so you can ask sooner when you trade well from the start. That makes CTI one of the fastest firms on this list, and we don’t ask for a consistency score or an add-on before your first payout.
+Fees matter too. Aqua Funded and Blue Guardian take 3% of every payout, and The5ers takes 3.5% of bank and crypto withdrawals. CTI takes no payout fee.
+We compared the standard accounts of each firm, using the firms’ own help pages on 30 December 2026. Rules can change.
+Where We Send Your Money
+You choose a bank transfer or crypto. The account must be in your own name, because we don’t pay third parties.
+One exception: if you paid by card and your reward is not higher than the fees you paid, we send it back to the same card.
+Eight Years Of Paying Traders
+CTI has paid funded traders since 2018. Many prop firms have opened and closed in that time. We are still here, with the same two founders, Daniel Martin and Martin Najat.
+In 2018, we had one program. We called it the Evaluation, and today you know it as Instant Funding. There was no challenge to pass first. Challenges became popular in the industry later, so we added the 1-Step and 2-Step. When an older trader story on our website says “CTI Evaluation”, it means Instant Funding.
+Today, more than 100,000 traders in over 178 countries have joined CTI. In 2025, we were named Most Trusted Prop Firm at the Funded Trading Awards. You can meet the team on our About Us page .
+Three Traders We Paid
+Vil: $8,400 in 2023
+Vil worked in hospitality and lost his job in the pandemic. He learned to day trade, got a $100,000 CTI account and made $10,000 in one week. His payout was $8,400. Read Vil’s story
+Emmanuel: $7,000 in 2022
+Emmanuel lost his first $50,000 account because he traded too much. He went through his old trades for two months and found that 60% of them didn’t fit his own rules. Then he came back and got a $7,000 payout. Read Emmanuel’s story
+Long: about $6,000 in 2022
+Long, from Vietnam, lost a lot of money in crypto in 2017. He taught himself to trade trends with tight stop losses, and his payout was about $6,000. Read Long’s story
+These are the results of three people, not a promise of what you will earn.
+Payout Certificates On Video
+Can CTI Refuse A Payout?
+Yes. We refuse a payout when the account broke a trading rule or doesn’t meet the payout conditions yet. If your program only allows your own EA, we can also ask you to prove that the EA is yours.
+We refuse a withdrawal when the bank or crypto account is not in your name, or when your payment details are missing. If you don’t understand a decision, ask our support team for the reason.
+Check Us Yourself
+Don’t only trust our own page. Read our newest reviews on Trustpilot , ask traders in our Discord , and watch the trader interviews on our YouTube channel .
+Our programs are provided by City Traders Imperium Limited (company number 15969, Comoros Union). Our academy courses are provided by CTI FZCO (company number DSO-FZCO-21340, Dubai).
 Martin Najat
 Co-Founder & Chief Executive Officer
 7+ years in prop-firm operations, MBA, BSc Banking and Finance
@@ -221,14 +157,15 @@ Next →
 The Real Reason Most Traders Fail: It’s Not the Markets.
 Share
 In this article
-How Our Payout Pipeline Works
-5 Days to Payout: How It Works
-Real Trader Case Studies
-Payout Proof From Our Funded Traders
-How Our Payout Speed Compares
-Security & Compliance Checklist
-FAQs
-Conclusion: Our Transparency Sets Us Apart
+Payout And Withdrawal Are Two Steps
+How Long It Takes
+When You Can Ask For A Payout
+How CTI Compares
+Where We Send Your Money
+Eight Years Of Paying Traders
+Three Traders We Paid
+Can CTI Refuse A Payout?
+Check Us Yourself
 Categories
 Market News
 Forex Education
@@ -248,19 +185,19 @@ Balance-Based Drawdown Explained: Why CTI’s Risk Model Gives You More Breathin
 Why Drawdown Rules Make or Break Your Challenge Many prop firm challenge failures aren’t because traders can’t hit profit targets. They’re because…
 10 min read
 Keep reading
+CTI vs Prop Firms
+CTI vs Vest Markets: Direct Funding Compared
+CTI Direct Funding and the Vest Markets Instant account both skip the challenge. Here is how they compare…
+4 min read
+Read More →
+Market News
+Weekly Market Sentiment – 27 December 2026
+A US-China trade truce lifted stocks into a quiet holiday week, while core PCE inflation hit a three-year…
+7 min read
+Read More →
 Market News
 Weekly Market Sentiment – 20 December 2026
 Gulf tanker attacks sent Brent crude up about 6% and US stocks rebounded from a midweek scare, while…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 13 December 2026
-The Fed hiked again and signaled more for 2027, driving the dollar to a seventh straight weekly gain.…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 6 December 2026
-US payrolls unexpectedly fell in November, yet the dollar booked a sixth straight weekly gain. Stocks ended flat…
 7 min read
 Read More →
 Exit reading mode
@@ -314,3 +251,6 @@ Beware of Impersonators: This is our only official website.
 © 2026 Copyright
 City Traders Imperium & City Traders Imperium Academy.
 All Rights Reserved.
+New Year at City Traders Imperium: start 2027 funded
+Select the code NYCTI2027 to copy it, then claim 30% off all 1-Step accounts.
+✕ Copy code NYCTI2027: All 1-Step accounts, 30% off Copy Claim My Discount Already have an account? Log in

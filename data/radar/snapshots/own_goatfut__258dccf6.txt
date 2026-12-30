@@ -92,10 +92,10 @@ None
 None
 None
 Reset Price
-95% of current price
-95% of current price
-95% of current price
-95% of current price
+95% of the price you paid
+95% of the price you paid
+95% of the price you paid
+95% of the price you paid
 The GOAT Daily 50K is the strongest starting point for most traders. A $3,000 profit target paired with a $2,000 drawdown provides enough room to trade with flexibility, while the $1,000 maximum reward per request makes the 24-hour reward cycle useful.
 Bundle Discounts and Plan Options
 The pricing page lets you shape your order before checkout. To buy several GOAT Daily accounts at once, use the Bundle & save panel. Pick an account size, then add accounts with the plus button, and the price of every account in the order drops. The table shows the 50K account at its current price.

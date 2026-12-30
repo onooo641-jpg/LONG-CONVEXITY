@@ -117,7 +117,7 @@ Di Finotive Funding, kami mengutamakan pengalaman pembayaran yang
 boleh dipercayai dan cekap untuk pedagang kami.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,685,385.77'
+$refs.odometer.textContent = '24,695,181.54'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24685385.77)
+odometer.update(24695181.54)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >
@@ -141,6 +141,18 @@ $
 jumlah pembayaran
 dikemas kini setiap hari
 Disahkan oleh
+$4,820.27
+Sandro A.
+🇮🇹
+100k Instant Funding
+$1,563.87
+Mykyta M.
+🇺🇦
+100k Challenge
+$1,076.38
+Zakaria C.
+🇮🇹
+100k Instant Funding
 $2,221.96
 SHOU GUI W.
 🇨🇳
@@ -240,18 +252,6 @@ Stefan Luis M.
 $1,036.50
 Jaffar A.
 🇮🇳
-50k Instant Funding
-$1,111.57
-Muhammad Zeeshan A.
-🇵🇰
-50k Instant Funding
-$1,164.80
-Kostiantyn T.
-🇺🇦
-25k Challenge
-$1,174.50
-Khawaja Faheem M.
-🇵🇰
 50k Instant Funding
 Berkembang Bersama Kami
 Proses Pembayaran

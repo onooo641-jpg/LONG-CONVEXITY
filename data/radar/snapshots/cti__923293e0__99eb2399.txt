@@ -75,13 +75,13 @@ Direct Funding
 Help Center › Getting Funded › How Do I Request a Payout?
 How Do I Request a Payout?
 What to do when requesting a Payout or Withdrawal.
-Created 19 November 2025 · Updated 23 December 2026
+Created 19 November 2025 · Updated 30 December 2026
 Quick answer
-Move your profits from your trading account to your Wallet first (up to 2 business days while our risk team reviews it), then withdraw from your Wallet to your bank or crypto: processed within 1 business day, minimum $100.
+Move your profits from your trading account to your Wallet first (up to 24 hours on business days while our risk team reviews it), then withdraw from your Wallet to your bank or crypto: processed within 1 business day, minimum $100.
 Your Dashboard Wallet is where you collect all your payouts, rewards, affiliate commissions, bonuses, and giveaways. It’s your personal payout hub!
 Each trader is provided with their own unique Wallet, ensuring that their transactions are neatly organized and easily accessible for withdrawal.
 Trading account
-Up to 2 business days Risk team review
+Up to 24 hours Risk team review
 Your Wallet
 1 business day Cut-off 15:00 GMT
 Bank or crypto
@@ -100,7 +100,7 @@ Before withdrawing your payout from your trading account, you need to move it in
 How to Request a Payout?
 1. Go to your Dashboard and select the trading account with profits.
 2. Request a Payout to your Wallet.
-The Internal Transfer Processing Time may take up to 2 business days, as our risk team will review each request to ensure compliance with our terms and conditions. If we need more info, we’ll email you.
+We approve payouts within 24 hours on business days . Our risk team checks each request against our terms and conditions first. If we need more info, we’ll email you.
 Once your payout is approved and available in your Wallet, you can request it be paid to your Bank Account or Crypto Wallet (Depending on your banking details uploaded).
 🔷 Step 2: Withdrawal Request
 Ask about this
@@ -148,7 +148,7 @@ Thanks, your feedback goes straight to our team.
 Related articles
 What Happens When I Pass? Completing Your KYC CTI VIP program – Rewarding Your Growth Adding Banking/Crypto Details
 Still need help?
-Support is online · usually replies in under 10 minutes
+Support is online · usually replies in under 15 minutes
 Chat with us
 On this page
 Overview
@@ -215,3 +215,6 @@ Beware of Impersonators: This is our only official website.
 © 2026 Copyright
 City Traders Imperium & City Traders Imperium Academy.
 All Rights Reserved.
+New Year at City Traders Imperium: start 2027 funded
+Select the code NYCTI2027 to copy it, then claim 30% off all 1-Step accounts.
+✕ Copy code NYCTI2027: All 1-Step accounts, 30% off Copy Claim My Discount Already have an account? Log in

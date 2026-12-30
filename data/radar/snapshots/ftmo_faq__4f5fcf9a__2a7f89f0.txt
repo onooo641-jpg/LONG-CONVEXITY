@@ -351,8 +351,8 @@ How do I withdraw my payout from a Sim-Funded Account?
 An FTMO Trader can request a payout from a Sim-Funded Account once the conditions outlined on the Trading Objectives and Rules page are met. Please familiarise yourself with those payout conditions to understand them all and prevent violating the Maximum Drawdown on a Pro Sim-Funded Account by requesting a full withdrawal.
 Upon confirming the withdrawal request in the Client Area, all open positions and pending orders are closed, and a calculator displays the available payout. After the trader completes the request, the requested amount is deducted from their Sim-Funded Account balance, and the payout is pending FTMO’s approval. At this point, the FTMO Trader can immediately resume trading on their Sim-Funded Account.
 Once the payout is approved, the FTMO Trader finalises the process in the Client Area by confirming the payout invoice.
-Payouts from a Sim-Funded Account are paid out in USD , and the minimum payout amount is $20 .
-Available payout methods are: Wise , Revolut bank wire , and instant withdrawal via Visa Direct and Mastercard Send  (Mastercard Send is not available for US clients) and withdrawal via cryptocurrencies .
+Payouts from a Sim-Funded Account are paid out in USD by default, and the minimum payout amount is $20 . For bank wire payouts, clients residing outside the United States can change the payout currency to EUR, GBP, CHF, CAD, AUD or CZK. The exchange rate is shown in the Client Area during the withdrawal process. Clients residing in the United States can receive bank wire payouts in USD only.
+Available payout methods are: Wise , Revolut bank wire , and instant withdrawal via Visa Direct and Mastercard Send (Mastercard Send is not available for US clients) and withdrawal via cryptocurrencies . FTMO does not charge any additional commissions for payouts. However, the payment provider, bank, or cryptocurrency network may charge a transaction fee, so the amount you receive may be lower.
 Available cryptocurrencies (and networks) for the withdrawals for non-US-residing clients are:
 Bitcoin (BTC)
 Ethereum (ETH)
@@ -362,7 +362,7 @@ Tether (USDT on TRC20 Network)
 Available cryptocurrencies (and networks) for the withdrawals for US residing clients are:
 USDC (ETH, Solana)
 USDG (ETH, Solana)
-Additionally, all US-based clients must submit the appropriate IRS Form (W-9) before the first Payout request (or if the form expired) and provide proof of ownership for the US bank account where they wish to receive their Reward.
+Additionally, all US-based clients must submit the appropriate IRS Form (W-9) before the first Payout request (or if the form has expired) and provide proof of ownership for the US bank account where they wish to receive their payout.
 Please bear in mind that you are solely responsible and liable for the payment of any and all taxes, levies, or fees that apply to you in relation to your FTMO Futures Sim-Funded Account Terms & Conditions under the applicable laws and regulations. FTMO is neither able nor authorised to provide any tax advice or instructions.
 How does the FTMO Refer & Save program work?
 Why should I join FTMO?

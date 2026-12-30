@@ -31,7 +31,7 @@ Is a funded trading account worth it?
 Funded account path example by account type
 Funded account FAQ
 What is a funded trading account?
-A funded trading account gives you access to a larger account under a firm's rules. In most modern prop firm programs , you first trade an evaluation or simulated funded account. You keep trading privileges only while you stay inside the account rules.
+A funded trading account gives you access to a larger account under a firm's rules. In most modern prop firm programs , you first trade an evaluation or simulated funded account. You keep trading privileges only while you stay inside the account rules. Our lesson covers how funded trading accounts work from purchase to payout.
 The benefit is controlled access to a larger notional account size or permitted exposure than many traders would use in a personal account. Whether trades stay simulated, are copied, or move into a live account depends on the firm and program. The tradeoff is that the firm can limit products, platforms, position size, drawdown, payout timing, and account behavior.
 Do not treat a funded account as free money. Your personal market loss may be limited to account, reset, or evaluation costs, but futures trading still carries risk and rule breaches can end the account.
 How to get a funded trading account step by step

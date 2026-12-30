@@ -19,7 +19,7 @@ FAQ
 Instant
 Instant rules at a glance
 Every Instant Elite number for 25K, 50K, 100K and 150K.
-Updated December 11, 2026
+Updated December 30, 2026
 Funded from day one, with no consistency rule. Every rule for each size:
 Rule
 25K
@@ -67,17 +67,22 @@ $1,500
 $4,000
 $7,500
 1st payout cap
-$1,250
+$800
+$1,200
 $2,500
-$5,000
-$7,500
-Cap from the 2nd payout
+$3,500
+2nd payout cap
+$1,600
+$2,000
+$4,000
+$6,000
+Cap from the 3rd payout
 $1,600
 $3,000
-$5,800
-$8,700
+$6,000
+$9,000
 Minimum payout request
-$250
+$500
 $500
 $1,000
 $1,500
@@ -86,7 +91,8 @@ Profit split
 90% (100% with checkout add-on)
 90% (100% with checkout add-on)
 90% (100% with checkout add-on)
-News trading is allowed. Close all positions by 4:55 PM ET every day. Place at least one trade every 30 days.
+These caps apply to accounts purchased from December 29, 2026. Accounts purchased earlier keep their previous payout caps. The same caps apply to the No DLL versions (Daily Loss Limit removed at checkout).
+News trading is allowed. Close all positions by 4:55 PM ET every day. Place at least one trade every 7 days.
 Contract scaling
 You start with a smaller contract allowance. More contracts unlock as the profit on the account grows:
 Size

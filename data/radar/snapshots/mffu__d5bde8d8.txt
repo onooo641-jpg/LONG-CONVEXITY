@@ -51,14 +51,14 @@ Start Builder Evaluation See full rules
 One account per user. Built for focus, not for stacking.
 Real Recent Payouts
 Builder Payout auto-approved
-346 ms
-$689.29
-Payout auto-approved
-944 ms
+427 ms
 $1,600.00
 Payout auto-approved
-308 ms
-$799.42
+326 ms
+$1,600.00
+Payout auto-approved
+331 ms
+$1,600.00
 Sample only. Not all payouts shown. Updates every 4 hours.
 BUILDER Plan
 Choose your account size

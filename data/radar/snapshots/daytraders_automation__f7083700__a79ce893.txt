@@ -75,9 +75,9 @@ Consider consulting with Rithmic support if you're unsure about your configurati
 By using these tools wisely, you can better manage risk and protect your trading capital.
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+Understanding Account Colors in rTrader Pro
 Handling Technical Issues and Managing Positions in rTrader Pro
 Connect WealthCharts to Rithmic
-rTrader Pro Copier
 Connecting ATAS to Rithmic
 How to Manage Risk with Rithmic's Auto Liquidate Criteria
 On this page

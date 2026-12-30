@@ -128,6 +128,7 @@ NinjaTrader
 TradingView
 Tradovate
 Payment Methods :
+Apple Pay
 Credit/Debit Card
 Crypto
 Payout Methods :
@@ -186,26 +187,26 @@ Prohibited Strategies
 Order Management, Execution Manipulation & Market Conduct, Gambling Behavior, Account Rolling & Reckless Risk Management
 Read more here
 Challenges
-AquaFunded Futures - Instant - Instant 150K $728.65
-$1,121.00
-AquaFunded Futures - Instant - Instant 25K $198.90
-$306.00
-AquaFunded Futures - Instant - Instant 100K $498.55
-$767.00
-AquaFunded Futures - Instant - Instant 50K $318.50
-$490.00
-AquaFunded Futures - Daily Intraday - 1-Step 150K $134.55
-$207.00
-AquaFunded Futures - Daily Intraday - 1-Step 100K $94.90
-$146.00
-AquaFunded Futures - Daily Intraday - 1-Step 50K $54.60
-$84.00
-AquaFunded Futures - Daily EOD - 1-Step 150K $174.85
-$269.00
-AquaFunded Futures - Daily EOD - 1-Step 100K $118.95
-$183.00
-AquaFunded Futures - Daily EOD - 1-Step 50K $74.75
-$115.00
+AquaFunded Futures - Instant - Instant 150K $676.65
+$1,041.00
+AquaFunded Futures - Instant - Instant 25K $184.60
+$284.00
+AquaFunded Futures - Instant - Instant 100K $462.80
+$712.00
+AquaFunded Futures - Instant - Instant 50K $295.75
+$455.00
+AquaFunded Futures - Daily Intraday - 1-Step 150K $124.80
+$192.00
+AquaFunded Futures - Daily Intraday - 1-Step 100K $87.75
+$135.00
+AquaFunded Futures - Daily Intraday - 1-Step 50K $50.70
+$78.00
+AquaFunded Futures - Daily EOD - 1-Step 150K $162.50
+$250.00
+AquaFunded Futures - Daily EOD - 1-Step 100K $110.50
+$170.00
+AquaFunded Futures - Daily EOD - 1-Step 50K $69.55
+$107.00
 Payout Policy
 Profit Split
 All accounts pay out at a 90% profit split
@@ -229,7 +230,7 @@ $50K: 50% of profits up to $2000
 $100K: 50% of profits up to $2500
 $150K: 50% of profits up to $3000
 Flex No DLL Accounts
-7 Winning Days with profit of minimum 0.5% of the starting balance
+5 Winning Days with profit of minimum 0.5% of the starting balance
 Max Reward per Request
 $25K: 50% of profits up to $1000
 $50K: 50% of profits up to $2000

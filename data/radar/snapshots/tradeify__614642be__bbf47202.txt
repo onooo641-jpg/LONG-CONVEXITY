@@ -1,0 +1,293 @@
+Passing a Prop Firm Evaluation: Rules, Risk and Mistakes
+Get 30% Off with code "DEC"
+35% off Select, Growth Gauntlet and Miami with code "FINAL"
+ENDS 31 DECEMBER, 11:59PM EST
+How it works
+Pricing
+Help Center
+Join Discord
+Sign in
+Sign in
+Get funded
+Education /
+Prop Trading and Funded Accounts Passing a Prop Firm Evaluation
+Last updated
+December 23, 2026
+Summarize and ask questions with AI
+ChatGPT
+Claude
+Perplexity
+Grok
+Google
+TL;DR: Passing a prop firm evaluation means hitting the profit target, such as $3,000 on $50,000, without touching the loss limit. Size risk to the drawdown: 1% of $50,000 is $500, a quarter of a $2,000 limit. Check the drawdown type, daily limit, consistency cap and news rule before trading. Funded accounts are simulated, and payouts carry their own rules.
+A prop firm evaluation is a test you pay for. You trade a simulated account, and you have to reach a profit target while staying inside a fixed set of loss and conduct rules.
+Finding trades is rarely the hard part. The hard part is that the loss allowance is small, and one oversized loss, one misread rule or one bad afternoon can use it up before your edge has time to show.
+This guide covers how evaluations are built, what each rule does to your trading decisions, how to size risk against a drawdown, and what happens after you pass or fail.
+What a Prop Firm Evaluation Is
+A prop firm evaluation (also called a challenge or combine) is a rules-based trading test run in a simulated account. The firm sets a profit target, a maximum loss and a handful of conduct rules. If you hit the target without breaking a rule, you move on to a funded account. If you touch the loss limit, the attempt ends.
+Funded accounts at evaluation-style prop firms are usually simulated too. One large forex and CFD firm states on its rules page that all the accounts it provides are demo accounts with fictitious funds. Payouts from those accounts are real money, but the trading capital isn't. That's why the rules carry so much weight. The firm is deciding whether to pay you based on how you trade inside them, not on how big your best day was.
+One-Step and Two-Step Evaluation Formats
+Evaluations come in two common shapes.
+One-step: one phase, one profit target. Pass it and you go to the funded stage. The futures firms checked for this guide use this format.
+Two-step: a first phase with a larger target, then a verification phase with a smaller one, each with the same loss rules. This format is more common at forex and CFD firms.
+Here is how two published structures compared as of November 30, 2026 (firms not named; rules change, so check the current rulebook before you buy).
+Rule
+Futures firm, 50K one-step
+Forex/CFD firm, 100K two-step
+Profit target
+$3,000
+10% in phase one, 5% in verification
+Maximum loss
+$2,000
+10% static
+Daily loss limit
+$1,000, optional
+5%
+Minimum trading days
+2
+4 in each phase
+Consistency rule
+Best day under 55% of the target
+Not part of the two-step objectives
+Account sizes at futures prop firms commonly run from $25,000 to $150,000 in simulated balance. The size mostly scales the target, the loss limit and the number of contracts you may hold.
+Prop Firm Evaluation Rules and Requirements
+Prop firm evaluation rules fall into two groups: the ones that end the attempt the moment you break them, and the ones that only delay a pass. Knowing which is which changes how you trade.
+Profit Target and Maximum Loss
+The profit target is the net profit you need above the starting balance. On a $50,000 futures evaluation with a $3,000 target, that is 6% of the account. Some firms only count it as met with all positions closed.
+The maximum loss (also called max drawdown or loss limit) is the number that actually defines the evaluation. On that same account it is $2,000. The target is 1.5 times the loss allowance, so you have to make more than you're allowed to lose.
+That ratio is why risk per trade matters more than entry technique. A good entry with the wrong size can still end the attempt.
+Static, End-of-Day and Intraday Trailing Drawdown
+The same $2,000 limit can give you very different room depending on how the floor moves. Take an illustrative $50,000 account with a $2,000 limit, where a trade runs to $900 of open profit and then closes at $300 profit.
+Drawdown type
+Starting floor
+Floor after the $900 open-profit peak
+Floor after closing at $50,300
+Static
+$48,000
+$48,000
+$48,000
+End-of-day trailing
+$48,000
+$48,000
+$48,300 after the session closes
+Intraday trailing
+$48,000
+$48,900
+$48,900
+One futures firm's help center uses exactly this kind of example for its intraday trailing drawdown: the threshold follows the peak balance including unrealized profit, so open profit to $50,900 moves the floor to $48,900, and it stays there even though the trade closed at $50,300. You gave back $600 of open profit and lost $600 of room without a single losing trade.
+End-of-day trailing only moves the floor on the closing balance, so intraday swings in open profit don't ratchet it. A static floor never moves. If you hold trades through big swings in open profit, the drawdown type matters more than the dollar amount.
+Daily Loss Limits, Consistency and Other Evaluation Rules
+Daily loss limit: caps how much you can lose in one session. Some firms treat it as a hard breach that fails the account. Others treat it as a soft breach that stops trading until the next session.
+Consistency rule: caps how much of your total profit can come from your best day. One futures firm uses 55% of the target, so on a $3,000 target the best day should stay under $1,650. Breaking a consistency rule usually doesn't fail the account; it just means you keep trading until the share drops.
+Minimum trading days: published minimums range from 1 day to 4 days at the firms checked for this guide.
+Position limits: a maximum number of contracts, such as 5 minis or 50 micros on one firm's 50K account.
+Time limits: some evaluations have none; others give a fixed window, such as 30 calendar days of access.
+Prohibited strategies: most rulebooks ban some combination of hedging across accounts, exploiting simulated fills and sharing strategies with other traders.
+News and Session Restrictions
+News rules vary more than any other rule. One futures firm allows news trading on all evaluations but bans placing orders from 2 minutes before to 2 minutes after high-impact releases on several of its funded account types, and voids profits from trades in that window. Other firms have no news restrictions at all. Session rules vary too: many futures firms require every position to be flat before a set afternoon time, and anything left open is closed for you.
+Read both rules before the first economic release of your evaluation, not after.
+Risk Management With a Fixed Drawdown
+Risk management in an evaluation starts from one fact: your real capital is the loss allowance, not the account balance. A $50,000 account with a $2,000 limit behaves more like a $2,000 account that's allowed to trade $50,000-sized positions.
+That is why the common 1% rule breaks down here. Investopedia describes the 1% rule as never risking more than 1% of your account on a single trade, with some traders going as high as 2%. One percent of $50,000 is $500, which is 25% of a $2,000 drawdown. Four straight losers at that size end the evaluation.
+Risk per trade
+Straight losses to use up $2,000
+Share of the drawdown
+Share of $50,000
+$500
+4
+25%
+1.0%
+$250
+8
+12.5%
+0.5%
+$200
+10
+10%
+0.4%
+$100
+20
+5%
+0.2%
+Sizing Futures Contracts to the Drawdown
+Futures make the sizing math concrete. The E-mini S&P 500 (ES) moves $50 per index point and the Micro E-mini (MES) moves $5 per point. With an illustrative 10-point stop:
+1 ES risks $500, a quarter of a $2,000 drawdown.
+4 MES risks $200, a tenth of it.
+2 MES risks $100.
+Micros let you scale risk in small steps, so you can size the trade to the stop your setup needs instead of tightening the stop to fit a full-size contract.
+Losing Streaks Are Normal
+Losing streaks are where evaluations end, and they are more common than most traders expect. Across 50 trades with a 50% win rate, the chance of at least one run of 4 straight losses is 82.7% (an exact probability calculated for this guide). At a 40% win rate it is 96.7%, and the chance of a run of 8 is 27.1%.
+So at $500 risk, a four-trade losing streak that ends the evaluation is close to a certainty somewhere in a 50-trade sample. At $200 risk, the same streak costs $800 and leaves room for the next setup. The streak is the same. The size decides whether you survive it.
+A personal daily stop adds a second layer. Quitting for the day after two losses, or after losing a set share of the drawdown, puts your own brake well before any firm limit. It keeps one bad session from becoming the whole evaluation.
+How Long an Evaluation Takes
+An evaluation takes as long as your edge needs to produce the target, with two outside limits: minimum trading days and any time limit.
+Minimum days set the floor. Published minimums at the firms checked for this guide run from 1 to 4 days, and a consistency rule adds its own floor: if no day can exceed 40% of total profit, you need at least 3 profitable days.
+Time limits set the ceiling, if there is one. Some firms have no time limit; one futures firm gives 30 consecutive calendar days of access, counting weekends and holidays.
+Expectancy gives a realistic pace. With an illustrative 40% win rate, winners twice the size of losers and $200 risk per trade, the average trade makes $40, so a $3,000 target takes about 75 trades. Raising risk to $500 cuts that to about 30 trades but leaves room for only four straight losers. A fast pass and a likely pass are usually different plans.
+Testing a Trading Strategy Against Evaluation Rules
+Testing a trading strategy for an evaluation means checking it against the rulebook, not just the chart. A strategy can be profitable and still fail an evaluation if its normal drawdown is bigger than the loss limit.
+Backtesting Against the Rulebook
+When you backtest or replay a strategy, apply the evaluation's rules to the results.
+Track the equity curve against the actual floor (static, end-of-day or intraday trailing), not just the final profit.
+Find the worst peak-to-trough drawdown and the longest losing streak in the sample. If either would have breached the limit, cut size.
+Check the best-day share against any consistency cap.
+Check daily losses against the daily limit.
+Count how many trades the target took and compare that with any time limit.
+Then forward-test in a simulator with the same size you plan to use. The CFTC warns that hypothetical results may overestimate or underestimate performance, may not reflect spreads, and assume stops fill at prices that may not happen. It also notes many traders can't survive several consecutive losses. A backtest is a sample, not a promise.
+Keeping an Evaluation Trading Journal
+A journal turns the evaluation into data. Record each trade's setup, entry, stop, size, result and the distance left to the floor after the trade. Add one line on your state of mind.
+After 20 or 30 trades, the journal answers questions memory can't: which setups pay, what time of day your losses cluster, and whether your size crept up after wins.
+Related lesson: How to keep a trading journal
+Common Mistakes That Fail Evaluations
+Most failed evaluations come from a short list of mistakes.
+Sizing to the balance. Risking 1% to 2% of a $50,000 balance uses 25% to 50% of a $2,000 drawdown per trade.
+Revenge trading after a loss. The next trade gets bigger to win it back. The fix is a fixed size that doesn't change after a loss.
+Forgetting open profit moves an intraday trailing floor. A trade that runs and reverses can cost room without ever showing a loss.
+Sprinting at the target. Size jumps near the finish line, and one loss undoes days of work.
+Ignoring the consistency rule. At a 40% cap, a $1,500 best day means you need $3,750 of total profit, not the original target.
+Treating the daily loss limit as a stop. Fast markets can slip through it, so the loss can land well past the number.
+Trading news without reading the news rule. Some funded accounts void profits from trades placed right around a release.
+Holding past a required close time. The firm closes the position for you, at whatever price the market gives.
+Using banned strategies, such as hedging across accounts or copying another trader.
+Trading Psychology During a Prop Firm Evaluation
+Evaluation pressure is different from normal trading pressure because there is a fee, a finish line and a floor. Each one pushes behavior in a predictable direction.
+The fee makes losses feel bigger. After a loss, the urge is to win it back today. That urge is the start of revenge trading, and the fix is a precommitted rule: a fixed size and a daily stop decided before the session.
+The finish line makes traders tight. Near the target, some traders stop taking valid setups; others size up to get it over with. Both are the same problem: the target is driving decisions instead of the setup.
+Passing brings its own pressure. Some traders who pass say they're too scared to trade the funded account, because a loss now feels like losing something real. The plan that passed the evaluation is still the plan. Nothing about the setup changed when the account type did.
+Write your rules down before you start: maximum size, daily stop, which setups qualify, and what you do after two losses. Rules made in advance are easier to follow than decisions made under pressure.
+Related lesson: Revenge trading
+Choosing an Evaluation That Fits Your Trading
+Choosing the right evaluation means matching the rules to how you already trade.
+Rule
+Good fit if you
+Watch out if you
+Intraday trailing drawdown
+Take quick trades and rarely let open profit run
+Hold winners through big pullbacks
+End-of-day trailing or static drawdown
+Hold trades through swings during the session
+Need a floor that never moves
+Daily loss limit
+Want a hard brake on bad days
+Trade volatile opens with wide stops
+Consistency rule
+Make steady, similar-sized daily gains
+Make most of your money on a few big days
+No time limit
+Trade selectively and prefer fewer setups
+Need a deadline to stay focused
+News restrictions
+Avoid trading releases
+Trade the release itself
+Also check the platforms supported, the instruments allowed, whether resets are offered, and the payout terms after passing, because those rules decide whether a pass turns into a payout.
+What an Evaluation Really Costs
+The sticker price is only part of the cost. One futures firm's 50K evaluation, as of November 30, 2026, came in two versions: $49 a month plus a $149 activation fee when you pass, or $95 a month with no activation fee.
+Months to pass
+$49 monthly plus $149 activation
+$95 monthly, no activation fee
+1
+$198
+$95
+2
+$247
+$190
+3
+$296
+$285
+4
+$345
+$380
+The no-activation-fee version is cheaper if you pass within three months; after that the cheaper monthly price wins. Add any market data you need (the same firm charged $38 a month for Level 2 depth data) and the cost of resets or repeat attempts. The CFTC notes that data subscriptions and commissions raise the break-even point, and that applies to evaluations too.
+Payout Terms After You Pass
+Passing gets you a simulated funded account, not a check. Payouts come from profit you make in that account, under a second set of rules.
+Common payout terms at futures prop firms, from rules read November 30, 2026:
+Profit split: one firm pays traders 80%; another pays 90%. On a $1,000 request that is $800 versus $900.
+Buffer: one firm requires the balance to clear a buffer equal to the drawdown first, so a 50K account must reach $52,000 before withdrawals start.
+Winning days: one firm allows a request every 5 winning days of $200 or more, up to 4 times a month.
+Withdrawal caps: the same firm lets you request up to 50% of account profit per request.
+Consistency: some funded accounts carry their own consistency rule for payouts.
+Passing is also only part of the story. One large futures prop firm's disclosure for 2025 says 16.8% of its evaluations were completed, 51.8% of participants passed at least one, and 33.3% of participants who reached the funded level received a payout. The firm notes those figures mix simulated and live accounts and are not indicative of future results.
+Related lesson: Funded account payouts
+Failing an Evaluation and Retake Options
+Failing an evaluation usually means a hard breach: the account touched the maximum loss, or broke a rule the firm treats as final. A soft breach, such as some daily loss limits, only stops trading until the next session.
+What happens next depends on the firm's pricing model.
+Resets: some firms sell a reset that restores the starting balance and drawdown. On one firm's no-activation-fee path, a reset costs the same as the monthly subscription.
+New purchase only: one futures firm offers no resets on its current evaluations; a failed account is closed and you buy a new evaluation.
+Subscriptions: a monthly evaluation keeps billing until you cancel, pass or reset.
+One large futures firm's 2025 disclosure shows 16.8% of evaluations completed but 51.8% of participants passing at least one, which suggests many traders pass only after more than one attempt. Before you retake, read the journal: if the failure came from size or a rule you misread, fix that first. Buying another attempt without changing anything is the same test with the same result.
+Related lesson: Account resets
+How to Pass a Prop Firm Evaluation Step by Step
+Read the full rulebook and write down the drawdown type, daily limit, consistency cap, minimum days, time limit, news rule and close time.
+Backtest or replay your strategy against those rules and check the worst drawdown and longest losing streak.
+Set risk per trade as a share of the drawdown (for example, 10% of it) and pick contracts that match it.
+Set a personal daily stop below any firm limit.
+Trade only setups that qualify under your plan; skip the session when none show up.
+Journal every trade, including the distance left to the floor.
+Keep the same size near the target. Don't sprint.
+After passing, read the payout rules before the first funded trade.
+On our accounts, Growth Gauntlet evaluations have a 1-day minimum and no consistency rule, while Select evaluations need at least 3 trading days at 40% consistency. Both use an end-of-day trailing drawdown enforced in real time, all positions must be closed by 4:45 PM ET, and neither evaluation has a time limit, though each needs at least one trade a week. Funded accounts are simulated, with a 90% profit split.
+Prop Firm Evaluation FAQ
+Can you pass a prop firm evaluation in one day?
+Only where the minimum is one trading day and there's no consistency rule. Rules with a 40% best-day cap need at least 3 profitable days. Even where one day is allowed, trying for the whole target in one session usually means oversized risk.
+How much do prop firms give you?
+Prop firms give you a simulated account, commonly $25,000 to $150,000 in balance at futures firms, but the real allowance is the loss limit, such as $2,000 on a $50,000 account. Payouts come from profit, split commonly at 80% or 90% to the trader.
+What is the 7% rule in trading?
+The 7% rule is a stock-investing sell rule from Investor's Business Daily: sell a stock if it falls 7% to 8% below your purchase price, so a stock bought at 100 is sold at 92 or 93. It's a loss-cutting rule for investors, not a prop firm rule. In an evaluation, the same idea becomes a fixed stop sized to the drawdown, decided before entry.
+How can I test my trading strategies?
+Backtest on historical data with the evaluation's rules applied, then forward-test in a simulator at real size. Track the worst drawdown and longest losing streak, not just total profit. Hypothetical results can overstate performance, so treat them as a starting point.
+How do you earn from futures trading in a prop account?
+In a prop account, you earn through payouts: a share of the profit made in the simulated funded account, paid once you meet the payout rules. In a personal account, gains and losses come straight from price moves, such as $50 per point on one ES contract. Either way, earnings depend on a strategy with positive expectancy and controlled size, and losing periods are part of it.
+Is it possible to make $1000 a day in forex?
+It's possible on some days in any market, but planning an evaluation around it is risky. In futures, $1,000 is 20 points on one ES contract and half of a $2,000 maximum loss, so a day sized to make it can also lose it.
+Futures, forex and other leveraged trading carries substantial risk, and losses can exceed what you expect. Evaluations and funded accounts are simulated, passing and payouts are never assured, and this guide is education, not financial advice.
+Making trading accessible to everyone
+Company
+Home
+Pricing
+PTL Leaderboard
+Become an affiliate
+Careers
+Merchandise
+Resources
+Help Center
+Blog
+Privacy Policy
+Terms of Use
+Funded Trader Agreement
+Contact
+Support
+Discord community
+Partners and media
+Trading education All education →
+Trading for Beginners
+Market Mechanics
+Technical Analysis
+Trading Strategies
+Risk Management
+Trading Psychology
+Futures Trading
+Options Trading
+Stock Market
+Forex Trading
+Commodities
+Fundamental Analysis
+Glossary
+© 2026 - Tradeify Holdings, Corp . All rights reserved. Tradeify is a registered trademark of Tradeify Holdings Corp.
+4910 Communication Ave, Suite 119, Boca Raton, FL 33431
+Important Disclaimers:
+The materials and content provided by Tradeify Holdings, Corp. (“Tradeify”), whether on our website, through distributed documents, TradeifyTV, or other communications, are intended solely for educational and general informational purposes (the “Information”).  This Information should not be viewed as an offer or solicitation to buy or sell futures, futures-related products/derivatives, or any futures products of any kind, or otherwise constitute any type of trading or investment advice, recommendation or strategy, or an endorsement of any financial instruments, companies, or funds. Users are encouraged to do their own research, should not interpret such Information as personalized financial advice, and should consult with a qualified financial adviser before making any financial decisions.  The Information presented herein does not consider your personal financial situation, risk tolerance, or investment goals. The Information provided is not targeted at any specific jurisdiction and should not be used in any manner that would contravene local laws or regulations.
+Hypothetical/Simulated Performance.  Hypothetical or simulated performance results have many inherent limitations, some of which are described below. Unlike an actual performance record, simulated results do not represent actual trading. Also, because the trades have not actually been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity.  No representation is being made that any account will or is likely to achieve profits or losses similar to those shown. In fact, there are frequently sharp differences between hypothetical performance results and the actual results subsequently achieved by any particular trading program. One of the limitations of hypothetical performance results is that they are generally prepared with the benefit of hindsight. In addition, hypothetical trading does not involve financial risk, and no hypothetical trading record can completely account for the impact of financial risk in actual trading. For example, the ability to withstand losses or to adhere to a particular trading program in spite of trading losses are material points which can also adversely affect actual trading results. There are numerous other factors related to the markets in general or to the implementation of any specific trading program which cannot be fully accounted for in the preparation of hypothetical performance results and all of which can adversely affect actual trading results.
+Trader Performance Statistics (August 2025 – July 2026, calculated as of 9 August 2026): Across Tradeify's Growth, Advanced and Select evaluation products, (a) 17.2% of evaluation accounts initiated were successfully completed and afforded the opportunity to advance to the Funded Level; (b) 40.3% of individual participants who initiated one or more evaluations advanced to the Funded Level in at least one of their evaluations - participants may purchase multiple evaluations and resets, and initiated a median of 3 each over the period; (c) 28.5% of individual participants at the Funded Level received a payout; and (d) 3.0% of individual participants trading in a Funded Account were called up to a Live Funded Account. The Funded Level includes both Funded Accounts and Live Funded Accounts.
+Trade examples presented for compensation purposes are hypothetical and should not be expected to reflect live trading results. Simulated results do not necessarily imply future profits. The risk of loss in trading forex or commodity contracts can be substantial. You should therefore, carefully consider whether such trading is suitable for you in light of your financial condition.
+Engaging in futures, forex, and other financial trading involves significant risk and is not appropriate for all investors. It is possible to lose the entire amount of your investment, or even more. Only use risk capital—money you can afford to lose without impacting your financial security or lifestyle. Trading should only be undertaken by individuals who have the necessary risk capital and fully understand the risks involved. Past trading results do not guarantee future performance. Tradeify Holdings, Corp. does not warrant the accuracy or completeness of the Information provided and is not responsible for any losses or damages resulting from reliance on this Information.  Certain investment products present heightened risks:
+Security Futures.   Securities futures products are not suitable for all investors.  Supporting documentation is available upon request for all comparisons, recommendations, statistics or other technical data presented.  Past performance regarding securities futures (as applicable) is subject the following Risk Disclosure Statement for Security Futures Products .
+Forex Futures.  The prices of forex futures contracts may be highly volatile and while generally liquid, there may be times (e.g., during market stress or outside of regular trading hours) when it is difficult to execute trades at desired prices.  Forex futures are traded on margin and present risks associated with the use of leverage – this enables an investor to control a large position with a relatively small amount of capital and may amplify gains, but may also magnify losses.
+Virtual Currency Derivatives/Products. Virtual currency derivatives may experience significant price volatility and the initial margin for virtual currency derivatives may be set as a percentage of the value of a particular contract, which means that margin requirements for long positions can increase if the price of the contract rises.  Certain restrictions may be imposed on customer trading activity in virtual currency derivatives, such as requiring additional margin, imposing position limits, prohibiting naked shorting or prohibiting give-in transactions.  The rules of certain designated contract markets impose trading halts that may restrict a market participant's ability to exit a position during a period of high volatility.  Given the material characteristics of these products, including the lack of a centralized pricing source and the opaque nature of the virtual currency market, there currently is no widely accepted practice to verify the ownership and control of a virtual currency or the valuation attributed to a virtual currency.
+Testimonials. Testimonials provided herein, as well as those presented via TrustPilot may not be representative of the experience of other Tradeify account holders and such testimonials are not indicative of, or a guarantee of, future performance or success.  No compensation has been provided in connection with such testimonials.
+Tradeify Brokerage Disclaimer: Tradeify Brokerage LLC d/b/a Slay Markets is an introducing broker registered with the Commodity Futures Trading Commission ("CFTC") and guaranteed by NinjaTrader Clearing, LLC d/b/a NinjaTrader, Kraken Derivatives US, and Tradovate ("NTC"), and is a National Futures Association Member (NFA ID: 0575972). Tradeify Brokerage LLC's principal place of business is 4910 Communication Ave, Suite 119, Boca Raton, FL 33431
+Novaflame LTD (Registration No. HE 480295 ), with its registered address at Archiepiskopou Makariou III, 228, Agios Pavlos Court, Block A, 1st Floor, Flat/Office 113, 3030 Limassol, Cyprus, acts as a payment agent processing funds on behalf of Tradeify Holdings, Corp.
+We use cookies
+We use cookies to ensure you get the best
+experience on our website. For more information on
+how we use cookies, please see our Privacy Policy .
+Decline Accept

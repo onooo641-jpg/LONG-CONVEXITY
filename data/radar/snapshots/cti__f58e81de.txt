@@ -1,4 +1,4 @@
-1-Step Challenge Prop Firm: 8% Target, One Phase | CTI
+1-Step Prop Firm Challenge: One Phase, 8% Target | CTI
 Home
 Funding Programs
 1-Step Challenge
@@ -68,8 +68,8 @@ Start a Prop Firm
 Skip to content
 Simple. Fast. Funded.
 Get Funded With the
-1-Step Challenge
-One phase. One target. One drawdown.
+1-Step Prop Firm Challenge
+One step. One target. No daily drawdown.
 Pass the challenge, get funded, and
 keep 80% of your rewards
 from your first payout.
@@ -77,43 +77,22 @@ Excellent
 Highly Rated
 8%
 Profit Target
-7
-Days to First Payout
+1
+Phase to Pass
 Start Challenge
 Start Free Trial
 *No card needed
-What Is the CTI 1-Step Challenge?
-The CTI 1-Step Challenge funds you after a single phase. Hit an 8% profit target while staying within a 5% drawdown, with no time limit, then trade a funded account on an 80% profit share that scales to 100% through the VIP program.
-1
-STEP
-One phase to funded
-The Essentials
-1-Step Challenge
-Rules at a glance
-Simple, transparent rules built around one goal:
-Getting you funded.
-Challenge Metrics
-Trading Perks
-Challenge Metrics
-Phases 1 phase to pass
-Profit Target 8% of starting balance
-Max Trailing Drawdown 5% of the starting balance
-Drawdown Type Balance Based
-Max Daily Drawdown None
-Min Profitable Trading Days 3
-Time Limit None
-Trading Perks
-News Trading Allowed
-Expert Advisors Allowed (inc. third-party)
-Martingale Allowed
-Weekend Holds Allowed
-Overnight Holds Allowed
-1st Payout 7 days
-Profit Share 80% to 100%
-Max Scaling per Account $200K
-Max Funding $400K
-Reset on Failure 15% Discount
-Platforms MetaTrader 5 & Match-Trader
+What Is a 1-Step Prop Firm Challenge?
+It’s a one-step challenge with a single 8% profit target. Hit it and you’re funded. There’s no second phase, no daily drawdown and no time limit.
+You start with 80% of the profit, and up to 100% as you grow.
+One phase
+Funded
+8% target No time limit
+80% share Up to 100%
+$2,500 to $100,000 account sizes
+No daily drawdown one 5% trailing limit
+All EAs allowed and Martingale too
+100% fee refund
 FUND YOUR EDGE
 1-Step Challenge Plans
 ALL Challenge PLANS INCLUDE access to CTI ACADEMY
@@ -145,8 +124,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $29
 Start Challenge
@@ -171,8 +150,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $49
 Start Challenge
@@ -197,8 +176,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $79
 Start Challenge
@@ -223,8 +202,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $159
 Start Challenge
@@ -249,8 +228,8 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $299
 Start Challenge
@@ -275,13 +254,43 @@ i
 Min Profitable Days
 3
 i
-First Withdrawal
-7 days
+First Payout
+7 profitable days
 One-Time Payment
 $449
 Start Challenge
 One-time challenge fee, no monthly subscription.
 Payment options available
+Want to skip the challenge?
+With Instant Funding, you start on a funded account from day one.
+See Instant Funding
+The Essentials
+1-Step Challenge
+Rules at a glance
+Simple, transparent rules built around one goal:
+Getting you funded.
+Challenge Metrics
+Trading Perks
+Challenge Metrics
+Phases 1 phase to pass
+Profit Target 8% of starting balance
+Max Trailing Drawdown 5% of the starting balance
+Drawdown Type Balance Based
+Max Daily Drawdown None
+Min Profitable Trading Days 3
+Time Limit None
+Trading Perks
+News Trading Allowed
+Expert Advisors Allowed (inc. third-party)
+Martingale Allowed
+Weekend Holds Allowed
+Overnight Holds Allowed
+1st Payout 7 profitable days
+Profit Share 80% to 100%
+Max Scaling per Account $200K
+Max Funding $400K
+Reset on Failure 15% Discount
+Platforms MetaTrader 5 & Match-Trader
 Simple process
 How 1-Step Challenge Works
 1
@@ -293,8 +302,7 @@ your own pace with no time limits and no pressure.
 Get Rewarded
 Learn more
 Once you’re funded, get rewarded with an 80%
-profit share as a starting point. Request your 1st
-payout in as little as 7 days.
+profit share as a starting point. Request your 1st payout after 7 profitable trading days.
 3
 Get More Rewards
 Learn more
@@ -324,10 +332,8 @@ Most 1-Step challenges ask for 10 to 12%. Ours is 8%, so
 you can reach your target faster without forcing risky
 trades just to get there.
 Balance-Based Drawdown
-No equity-based drawdown on any program.
-Drawdown is calculated from account balance, not equity,
-giving traders room to let a good trade play out instead
-of getting stopped out early.
+Your limit never trails open profits
+Your drawdown limit is set from your closed balance, so it never trails your open profits.
 80% Profit Share From Day One
 No waiting to earn your share
 Get funded and keep 80% of your profits immediately.
@@ -463,7 +469,7 @@ No second phase to slow you down. No rolling deadline
 to manage. News, Expert Advisors, Martingale, and
 weekend holds are all allowed.
 How does the 5% trailing drawdown work?
-Your drawdown floor is your highest balance minus a fixed 5% of your starting balance. As your balance makes new highs, the floor rises with it. When you take a payout, the floor drops by the amount you withdraw, so you keep exactly the same room you had before and never need to build a buffer before withdrawing your profits.
+Your drawdown limit is your highest closed balance minus a fixed 5% of your starting balance. As your closed balance makes new highs, the limit rises with it, but it never trails your open profits. Open losses count towards it, so your equity must stay above the limit. When you take a payout, the limit drops by the amount you withdraw, so you keep exactly the same room you had before and never need to build a buffer before withdrawing your profits.
 Can I trade news, use EAs, or hold over weekends?
 Yes to all three. No restrictions on news, Expert
 Advisors, Martingale, overnight holds, or weekend
@@ -471,6 +477,8 @@ holds.
 Can I try before I pay?
 Yes — free trial. Same platforms, same
 conditions. No card needed.
+How much does the 1-Step Challenge cost?
+You pay a one-time fee, with no monthly subscription. It starts at $29 for the $2,500 account and goes up to $449 for the $100,000 account.
 BLOG & INSIGHTS
 Latest From
 the Trading Desk
@@ -591,3 +599,6 @@ Beware of Impersonators: This is our only official website.
 © 2026 Copyright
 City Traders Imperium & City Traders Imperium Academy.
 All Rights Reserved.
+New Year at City Traders Imperium: start 2027 funded
+Select the code NYCTI2027 to copy it, then claim 30% off all 1-Step accounts.
+✕ Copy code NYCTI2027: All 1-Step accounts, 30% off Copy Claim My Discount Already have an account? Log in

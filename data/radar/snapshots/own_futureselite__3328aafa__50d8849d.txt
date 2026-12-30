@@ -22,8 +22,8 @@ Trading in the Evaluation and Elite Account stages is simulated. See “ Moving 
 Your dashboard shows each account’s remaining loss allowance, daily loss limit, distance from the target and consistency figure.
 If an outage or data feed problem occurs during your Evaluation, contact Support straight away.
 Related Articles
-Elite checkout options
 Scalping rules
+How we assess minimum trading days
 The Live Trading Program
 Live account rules and costs
 Credits and pack rules

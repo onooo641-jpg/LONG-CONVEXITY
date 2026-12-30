@@ -7,9 +7,10 @@ Evaluation
 What changes between Evaluation and SIM Funded?
 What changes between Evaluation and SIM Funded?
 A side by side comparison of the Evaluation and SIM Funded stages: rules, Max Loss Limit, payouts, breaches and what to expect after you pass.
-November 3, 2026
+Updated today
 Table of contents
 BrightFunded Futures has two stages you trade in: the Evaluation and the SIM Funded Account. In the Evaluation you work toward a profit target . In SIM Funded there is no profit target : you generate balance and request payouts . You keep the same account number , and your dashboard shows a new card for each stage . After SIM Funded, traders who reach the thresholds can be invited to a Live account with the Prime Program .
+Note: The 2x Payout Cap and 3 Day Payout Cycle addons are no longer sold for new purchases. Active accounts that already have the removed addons keep them, and can use the reset to continue with them. This change only affects new purchases.
 Evaluation vs SIM Funded: side by side
 Topic
 Evaluation
@@ -85,7 +86,6 @@ $150K
 $4,000
 $8,000
 Payouts: BrightPlus vs BrightCore
-​
 BrightPlus
 BrightCore
 What unlocks a payout
@@ -160,43 +160,30 @@ Read What is the Prime Program? for the full steps, and Your Live account and th
 Frequently asked questions
 Do I get a new account number in SIM Funded?
 No. You keep the same account number. Your dashboard shows a new card for each stage.
-​
 Is there a profit target in SIM Funded?
 No. In SIM Funded you generate balance and request payouts.
-​
 Does the Consistency Rule apply in SIM Funded?
 No. It applies in the Evaluation only: 50% on BrightPlus and 40% on BrightCore.
-​
 Does the Minimum Trade Duration still apply?
 Yes. In SIM Funded it blocks the payout request, and only trades closed since your last approved payout count. It never fails your account.
-​
 Does my Max Loss Limit still trail in SIM Funded?
 Yes, until it locks at your starting balance + $100.
-​
 What happens to my Evaluation profit?
 Your balance goes back to the starting balance and all metrics start from zero in SIM Funded.
-​
 What is the minimum payout request?
 $250. The payout cap and the $250 minimum apply to the amount you request.
-​
 Can I request my whole profit?
 No, on both plans. On BrightPlus you can request the balance above the buffer, up to the payout cap. On BrightCore you can request at most 50% of the current profit of your account (your balance minus your starting balance), up to the payout cap. The profit you do not withdraw stays in the account and can be requested in later payouts.
-​
 Is there a limit besides the payout cap?
 Yes, and it depends on the plan. On BrightPlus you can request only what is above the buffer. On BrightCore you can also request at most 50% of the current profit, and your balance must stay at or above your starting balance + $100. BrightPlus has no 50% limit. The maximum you can request is the lowest of the limits of your plan.
-​
 How do daily payouts work on BrightPlus?
 Daily payouts exist on BrightPlus only. You can have max one approved payout per trading day, and after each approved payout you need fresh profit of at least 1% of your starting balance before you can request again. It is measured on your balance (closed trades). BrightCore has no daily payouts: it uses winning days.
-​
 How long does a payout take to process?
 Payouts are paid in USDC (ERC-20) or by bank transfer. Payouts are processed instantly after you request them.
-​
 Can I reset a SIM Funded Account?
 Yes. Any breached account can be reset, whichever stage it was in. The account you get after a reset is always a Challenge, so you go through the Evaluation again. You have limited time to reset: check the time left on your dashboard.
-​
 Is inactivity stricter in SIM Funded?
 Yes. In the Evaluation you need at least 1 new trade every 30 calendar days. In SIM Funded you need at least 1 new trade every 7 trading days, and holidays do not count.
-​
 Can my SIM Funded Account become a Live account?
 You can become eligible. When you reach one threshold (5 payouts on one account, 10 payouts across all your accounts, or 20% profit on one account), our Risk team decides, and then you choose to Go Live or Cash out. A Live account starts at $0. Read How do I reach the Prime Program? for the details.
 Where to go next
@@ -211,7 +198,7 @@ Related Articles
 How do payouts work?
 BrightPlus vs BrightCore: which plan is right for me?
 I passed. What happens next?
-Why can't I request a payout?
-How to request a payout, step by step
+Futures glossary
+BrightPlus: account sizes, all the numbers
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

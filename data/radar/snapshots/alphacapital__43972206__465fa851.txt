@@ -6,7 +6,7 @@ All Collections
 Alpha Plans
 Alpha Direct
 Alpha Direct
-Updated over 2 weeks ago
+Updated today
 The Alpha Direct plan is Alpha Capital Group's Instant-Qualified account.
 Key Features:
 Profit Targets and Drawdown Limits:
@@ -23,6 +23,7 @@ Metals: 1:9
 Indices: 1:10
 Oil: 1:10
 Alongside leverage, the maximum lot exposure is adjusted based on account size, as follows:
+$1k = Max 0.5 lots
 $2.5k = Max 1.25 lots
 $5k = Max 2.5 lots
 $10k = Max 5 lots

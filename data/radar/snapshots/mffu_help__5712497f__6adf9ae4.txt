@@ -8,7 +8,7 @@ Core Rules
 Futures Instrument List
 Futures Instrument List
 Includes Contract Specifications, Commissions, and Trading Fees
-August 24, 2026
+Updated today
 NOTE: The below times specify general market hours. MyFundedFutures trading hours are between 6:00pm EST through 4:10pm EST.
 As of February 7th:
 Due to increased market volatility, MFFU is implementing temporary commodities trading restrictions to align with current industry standards. These adjustments are temporary and intended to promote more consistent trading conditions and reduce the impact of extreme volatility while markets remain elevated.
@@ -156,13 +156,6 @@ Daily Break: 16:00 - 17:00 CT
 0.00005
 $5.00
 $5.12
-Nikkei/USD
-NKD
-Sunday - Friday 17:00 - 16:00 CT
-Daily Break: 16:00 - 17:00 CT
-5.00
-$25.00
-$6.22
 Swiss Franc
 6S
 Sunday - Friday 17:00 - 16:00 CT

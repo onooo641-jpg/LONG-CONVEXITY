@@ -1,0 +1,76 @@
+Moving from Evaluation to Sim-Funded Account | My Funded Futures Help Center Skip to main content
+Go to website Discord YouTube English हिन्दी Español English
+Go to website Discord YouTube English हिन्दी Español English
+Search for articles...
+All Collections
+Funded Accounts
+Moving from Evaluation to Sim-Funded Account
+Moving from Evaluation to Sim-Funded Account
+Things to know as a trader transitions from evaluation to the sim funded stage.
+Updated today
+Table of contents
+The Transition Process
+Transitioning from the evaluation stage to a sim-funded account is an exciting step in your trading journey. It begins with reaching your profit target during the evaluation stage.
+Once your end-of-day balance reflects that you’ve passed, you’ll receive an email confirming your success. Barring an account needing to undergo a brief review (typically in less than 24 hours) you’ll be notified of the results via email and have the ability to insta-upgrade to a sim-funded account via your dashboard, provided a slot is available under both your plan limit and the overall limit (see Accounts Above the Limit below).
+Note: dxFeed accounts will receive sim funded credentials on same day of passing.
+Note:
+dxFeed accounts will receive sim funded credentials on same day of passing.
+Looking to Get Funded?
+What Changes and What Remains
+With your new sim-funded account, you’ll notice some changes and some things that remain the same. Your sim-funded account will have ‘SIM’ in the account name, but you’ll still use the same login credentials as before. Your maximum drawdown will now lock at +$100 after the drawdown % + $100 has been reached on all standard plans like Rapid and Builder.
+For our Signature and Studio plan traders have a Static Max Loss Limit
+Your MLL is set when the account starts and never moves. There is no trailing drawdown and no end-of-day reset of the floor during Evaluation or Sim Funded.
+Now, you’ll need to consider your strategy for withdrawing profits, taking into account the buffer zone (if applicable) and payout policy, which can be found in the payout policy overview on the Intercom Help Desk article. It’s important to understand these changes to make the most of your funded account.
+Managing Your New Account
+Managing your sim-funded account is a crucial part of your trading success. The dashboard is your go-to tool, providing a comprehensive view of your analytics once the end-of-day data is updated. You can keep track of your progress in your sim-funded account, ensuring you’re on the right path to meet your trading goals. Additionally, you can monitor your remaining drawdown through your trading platform, which empowers you to stay in control of your trading activities and risk management.
+This transition marks a significant step toward achieving your trading aspirations, and effectively managing your new sim-funded account is the key to long-term success in the world of trading.
+What Are the Sim-Funded Account Limits for Each Plan?
+Every plan has its own Sim-Funded account limit, and all of them sit inside one overall limit that applies across every plan combined. A Sim-Funded account can be active only when a slot is available under both its plan limit and the overall limit.
+Overall Limits (All Plans Combined)
+Evaluation accounts: up to 10 active at any given time.
+Sim-Funded accounts, all 25K and/or 50K: up to 5 active .
+Sim-Funded accounts, with any 100K or 150K included: up to 3 active in total , across all sizes and plans.
+Plan Limits
+Plan
+Sim-Funded limit
+Details
+Rapid
+Up to 3 in total
+Applies regardless of size (25K, 50K, 100K and 150K).
+Rapid DLL
+Up to 5 with 25K and/or 50K only
+Up to 3 if a 100K or 150K is included
+The limit of 3 is the total across all sizes.
+Rapid and Rapid DLL together
+Up to 5 with 25K and/or 50K only
+Up to 3 if a 100K or 150K is included in either plan
+The 5 is made up of up to 3 Rapid plus 2 Rapid DLL accounts.
+Example: a trader with one 100K Rapid account can hold 2 more Sim-Funded accounts of any size or plan.
+Rapid EOD
+Up to 3 per size (25K or 50K)
+Both sizes count toward the overall limit of 5.
+Example: 3 x 50K + 2 x 25K or 3 x 25K + 2 x 50K.
+Builder
+1 per user, or 2 on 25K
+A second account is allowed only when both are 25K.
+Pro
+1 per size at a time
+Up to 1 x 50K + 1 x 100K + 1 x 150K.
+Signature
+1 at a time
+Either an Evaluation or a Sim-Funded account. Counts within the overall limit of 5, or 3 if any 100K or 150K account is held, so a slot must be available.
+Studio Instant
+1 at a time
+Signature accounts are not counted toward this limit. Counts within the overall limit of 5, or 3 if any 100K or 150K account is held, so a slot must be available.
+Combining Plans
+Accounts from different plans can be mixed, as long as every plan limit and the overall limit are respected.
+Accounts Above the Limit
+If an Evaluation is passed while its plan limit or the overall limit is already full, the new Sim-Funded account stays dormant. Dormant accounts cannot be traded. When a slot opens, for example after an active account is breached, a dormant account becomes active automatically within 24 hours.
+Related Articles
+Understanding Rapid Live
+Payout Policy Overview, Best and Fastest Prop-Firm Payouts
+Comprehensive Look into Redesigned Pro Plan
+Rapid EOD with DLL - A Detailed Look
+Blue Row Desk - Comprehensive FAQ
+Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents

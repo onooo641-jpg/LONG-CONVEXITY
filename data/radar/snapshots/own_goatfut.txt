@@ -467,7 +467,7 @@ Futures prop firms give traders access to accounts under a defined set of tradin
 What funding plans does Goat Funded Futures offer?
 Goat Funded Futures offers GOAT Daily, Flex, EOD, Instant and GOAT Static plans. The evaluation plans require traders to meet the relevant targets before progressing to a funded account. The Instant plan skips the evaluation stage.
 How much does an evaluation cost?
-The evaluation fee depends on your plan and account size. For example, a $50K GOAT Daily evaluation is listed at $220 (pre-discount), with no activation fee after passing, and a reset costs 95% of the current price of the same account, including any active promotion. See the pricing table for current prices and discounts.
+The evaluation fee depends on your plan and account size. For example, a $50K GOAT Daily evaluation is listed at $220 (pre-discount), with no activation fee after passing. The exact reset fee is shown in your dashboard. See the pricing table for current prices and discounts.
 What does the evaluation involve?
 During an evaluation, you trade a simulated account and aim to reach the profit target while staying within the plan's trading rules. For GOAT Daily, during the evaluation, no single day can account for more than 40% or 50% of your total profit, depending on the option you choose at checkout. Once funded, there is no consistency rule. Once you meet the requirements, you can progress to a funded account.
 Rules vary between plans, so check the requirements for your chosen account before purchasing.

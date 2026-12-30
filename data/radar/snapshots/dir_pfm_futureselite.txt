@@ -54,7 +54,7 @@ Leave a Review
 Buy
 Fu
 FuturesElite
-827
+828
 CEO
 Christian Habibi
 Country
@@ -69,7 +69,7 @@ Part of
 FundedElite ( 3 years )
 Fu
 FuturesElite
-827
+828
 Italy
 Set as Favorite
 CEO
@@ -99,8 +99,7 @@ Overview Challenges 20 Reviews 29 Offers 0 Announcements 3 Payouts New Discussio
 FuturesElite - Futures Prop Firm Details
 Firm Overview Instruments and Assets Leverage Commissions Consistency Rules Firm Rules Challenges Payout Policy Restricted Countries AI Summary
 FuturesElite Firm AI Summary
-FuturesElite is a proprietary trading firm based in Italy, established in November 2024. It offers futures trading through two program types: Instant and 1 Step. Supported platforms include Quantower, Deepmap, Tradovate, Volumetrica Trading, WealthCharts, NinjaTrader, ATAS Orderflow Trading, and Deepcharts. The firm holds a review score of 3.7 out of 5 based on 29 reviews. Overall, FuturesElite is a futures-focused firm with Instant and 1 Step programs and access to a range of third-party...
-Show More
+FuturesElite is a prop firm based in Italy, established in November 2024. It offers futures trading through two program types: Instant and 1 Step. Supported platforms are Quantower, Deepmap, Tradovate, Volumetrica Trading, WealthCharts, NinjaTrader, ATAS Orderflow Trading, and Deepcharts. The firm has a review score of 3.7 out of 5 based on 29 reviews. Overall, FuturesElite is a futures-focused firm with Instant and 1 Step programs and a range of supported trading platforms.
 Firm Overview
 Broker :
 Dorman

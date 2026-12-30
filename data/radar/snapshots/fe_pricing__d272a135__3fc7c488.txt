@@ -19,7 +19,7 @@ FAQ
 Elite
 Elite drawdown, daily loss limit and contracts
 How the Max Loss Limit trails and locks, and how contract scaling works.
-Updated December 18, 2026
+Updated December 30, 2026
 End of Day trailing
 Balance
 Max Loss Limit (floor)
@@ -33,7 +33,7 @@ Daily loss limit
 You choose at checkout, on every size: no daily loss limit (the default), or a soft-lock daily loss limit of $600 (25K), $1,200 (50K), $1,800 (100K) or $2,700 (150K). Choosing it lowers the price.
 If you choose it, it applies in the evaluation and once funded. The level is measured from the higher of your balance and equity at the previous daily close.
 A soft lock is not a breach. If your equity reaches it, trading is locked for 24 hours from that moment; the account stays open.
-Daily loss limit: on Elite only if you chose it at checkout; always on for Prime, Ultra and Oracle; Nitro and Instant have none.
+Daily loss limit: on Elite only if you chose it at checkout; always on for Prime, Ultra and Oracle; on Instant unless you removed it at checkout; Nitro has none.
 Contracts
 In the evaluation you have the full allowance from day one: 2, 4, 8 or 12 contracts. Once funded, contracts scale with profit:
 Size

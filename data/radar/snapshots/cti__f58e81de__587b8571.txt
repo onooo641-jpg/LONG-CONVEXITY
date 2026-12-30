@@ -75,9 +75,9 @@ By Martin Najat
 ·
 July 3, 2025
 ·
-Updated December 22, 2026
+Updated December 29, 2026
 ·
-12 min read
+13 min read
 Reading mode
 Dark
 In this article
@@ -141,7 +141,7 @@ The Stop Out Level depends on how the Drawdown High Point is calculated.
 This is the point of no return. If your account reaches this level, it’s in breach and will be terminated. So, you must know your stop-out level  in relation to your drawdown type.
 Balance-Based Drawdown
 The balance represents the total funds in a funded account. It includes the initial balance and any profits or losses from closed trades. It is the net amount available for trading purposes.
-A Balance-Based drawdown is calculated using your account’s closed trade results only . It ignores any floating (unrealised) profits or losses . This gives you more flexibility, especially if your trades experience temporary drawdowns before moving into profit.
+A Balance-Based drawdown is calculated using your account’s closed trade results only . Floating (unrealised) profits never move your limit . Floating losses still count: if your equity reaches the limit, your account is closed.
 Balance Drawdown Formula
 Balance-Based Drawdown = Initial Balance + Net P&L resulting from closed trades.
 📌 Example of a Balance-Based Drawdown:
@@ -150,7 +150,7 @@ You close some trades, and your balance reaches $105,000.
 Later, you close losing trades and your balance drops to $101,000.
 Your Stop Out Level for that day remains $100,000 – $5,000 = $95,000.
 If your  equity  (including floating losses) drops below  $95,000 , your account will be closed —  even if you haven’t closed those losing trades .
-Because it’s balance-based, this method protects you from being penalised for price movement against your open trade. That’s why CTI is a prop firm with balance-based drawdown across all funding programs — it allows traders to hold trades longer and manage positions without fear of floating losses triggering a breach
+Because it’s balance-based, your limit never moves up with your open profits. That’s why CTI is a prop firm with balance-based drawdown across all funding programs — it allows traders to hold trades longer and manage positions without their floating profits raising the limit
 ⚠️ Common Misunderstanding
 Some traders think that because it’s “balance-based,” they can keep open trades running forever and only get stopped out if closed losses push the balance below the limit.
 ❌ That’s  not correct.
@@ -213,10 +213,10 @@ On the 2-Step Challenge : we use an Absolute Drawdown of 10% and a Daily Drawdow
 On the 1-Step Challenge : we use an Trailing Drawdown of 5% and a No Daily Drawdown.
 On the Instant Funding and Direct Funding : we use an Absolute Drawdown of 6% only. This ensures we keep offering simplicity and flexibility without the stress of Daily or Relative Drawdowns.
 Why does it matter?
-✔️ Trader-Friendly Simplicity : Your drawdown counts only realized losses on closed trades, ignoring floating positions and giving you more recovery room.
+✔️ Trader-Friendly Simplicity : Your limit is set from your closed balance, so floating profits never move it.
 ✔️ Clear Daily Limits : In the 2-Step Challenge, CTI caps daily losses at 5% — a straightforward safety net for each trading session.
 ✔️ Flexible and Scalable : With a lower 6% limit for Instant & Direct Funding and a 10% level in the 2-Step Challenge, CTI allows both quick-entry and longer-term growth paths.
-✔️ Stress Reduction & Discipline : No surprise stop-outs due to floating equity, enabling focused, disciplined trade planning.
+✔️ Stress Reduction & Discipline : Your limit doesn’t move while a trade is open, so you can plan each trade clearly.
 START CTI CHALLENGE NOW
 Strategies to Stay Within Your Drawdown Limit
 Even the best traders hit rough patches. However, the ones who stay funded know how to manage risk proactively . Here’s how to avoid breaching your drawdown limits and protect your capital.
@@ -249,7 +249,7 @@ Frequently Asked Questions
 What is a drawdown violation?
 A drawdown violation occurs when your trading account drops below the allowed limit set by your prop firm, either in percentage or dollar terms. It usually results in immediate loss of funding or disqualification from a challenge.
 Do prop firms reset your drawdown limit if you make a withdrawal?
-Some prop firms reset the drawdown limit based on your new, post-withdrawal balance or equity, while others keep it tied to your original funded amount. CTI’s drawdown is fixed and does not trail, so your limit remains constant.
+Some prop firms reset the drawdown limit based on your new, post-withdrawal balance or equity, while others keep it tied to your original funded amount. At CTI, the limit on the 2-Step, Instant Funding and Direct Funding is fixed and does not move. On the 1-Step, it moves down by the amount you withdraw.
 Can I pass a challenge if I briefly hit the drawdown limit but recover later?
 No. All Prop firms consider hitting the drawdown threshold a hard breach, even if your account later recovers. The violation usually results in disqualification the moment the limit is exceeded, not based on where you end the day.
 Martin Najat
@@ -301,21 +301,21 @@ Got your first prop firm payout and not sure how to pay tax on it? You’re not 
 6 min read
 How Funded Account Payouts Really Work?
 Have you ever sat at your screen, staring at different prop firms, and wondered: “How do funded account payouts actually work? Is…
-7 min read
+8 min read
 Keep reading
+CTI vs Prop Firms
+CTI vs Vest Markets: Direct Funding Compared
+CTI Direct Funding and the Vest Markets Instant account both skip the challenge. Here is how they compare…
+4 min read
+Read More →
+Market News
+Weekly Market Sentiment – 27 December 2026
+A US-China trade truce lifted stocks into a quiet holiday week, while core PCE inflation hit a three-year…
+7 min read
+Read More →
 Market News
 Weekly Market Sentiment – 20 December 2026
 Gulf tanker attacks sent Brent crude up about 6% and US stocks rebounded from a midweek scare, while…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 13 December 2026
-The Fed hiked again and signaled more for 2027, driving the dollar to a seventh straight weekly gain.…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 6 December 2026
-US payrolls unexpectedly fell in November, yet the dollar booked a sixth straight weekly gain. Stocks ended flat…
 7 min read
 Read More →
 Exit reading mode
@@ -369,3 +369,6 @@ Beware of Impersonators: This is our only official website.
 © 2026 Copyright
 City Traders Imperium & City Traders Imperium Academy.
 All Rights Reserved.
+New Year at City Traders Imperium: start 2027 funded
+Select the code NYCTI2027 to copy it, then claim 30% off all 1-Step accounts.
+✕ Copy code NYCTI2027: All 1-Step accounts, 30% off Copy Claim My Discount Already have an account? Log in

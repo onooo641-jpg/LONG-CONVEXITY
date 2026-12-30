@@ -1,0 +1,161 @@
+Futures Prop Firms With Static Drawdown: How It Works
+OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35
+Home
+About
+How It Works
+Trading
+Platforms
+AlphaTrader
+Learn More
+WealthCharts
+Learn More
+Quantower
+Learn More
+View All
+Leaderboard
+Lifetime Payouts
+Learn More
+Weekly Payouts
+Learn More
+Returns of the month
+Learn More
+View All
+Market
+Equity & Index
+Learn More
+Currency
+Learn More
+Metals
+Learn More
+Crypto
+Learn More
+View All
+AlphaTrader
+Launched AlphaTrader — the next evolution of the platform. Get Early Access
+Resources
+Contact Us
+Help Center
+Start Evaluation
+Sign In
+Home
+About
+How It Works
+Trading
+Platforms
+Leaderboard
+Market
+AlphaTrader
+Launched AlphaTrader — the next evolution of the platform. Get Early Access
+Resources
+Contact Us
+Help Center
+Start Evaluation
+Sign In
+Futures Prop Firms With Static Drawdown: What to Know Before You Choose
+By the Alpha Futures Team · Updated December 29, 2026
+Static drawdown means the loss limit is set once, from the starting balance, and never moves up as the account grows. Several futures prop firms offer it, usually on specific accounts rather than across the whole range. At Alpha Futures it is on the Static plan, a limited release.
+General information only, not financial advice. Futures trading involves risk.
+What is static drawdown?
+Every prop evaluation has a balance you can't fall to without losing the account. Traders often call it the floor, and drawdown is the distance an account falls toward it. With static drawdown, that floor stays exactly where it was on the first day.
+Take a 10K simulated account with a $400 limit. The floor is $9,600 before the first trade. If the balance climbs to $10,300, or to $11,000 a few weeks later, the floor is still $9,600. A run of good days doesn't pull it up behind you.
+What is the difference between static and trailing drawdown?
+A trailing limit starts in the same place but follows the account upward, so a good day raises the floor as well as the balance. The example below puts both on the same 10K simulated account with the same $400 limit. The trailing version moves at the end of each day and stops once it reaches the starting balance, which is how it works on the other Alpha Futures plans.
+The same balance over four days, with two different limits. Example on a simulated account.
+End of day Balance Static floor Static room Trailing floor Trailing room
+Start $10,000 $9,600 $400 $9,600 $400
+Day 1 $10,200 $9,600 $600 $9,800 $400
+Day 2 $10,500 $9,600 $900 $10,000 $500
+Day 3 $10,300 $9,600 $700 $10,000 $300
+Day 4 $10,700 $9,600 $1,100 $10,000 $700
+Day 3 is where the two really part. The trader gives back $200 and is still $300 ahead overall, yet the trailing account now has less room than it started with. The static account has $700, because the profit from the first two days is still sitting between the balance and the floor.
+Look at the trailing column again and you'll see it stops at $10,000. From then on that floor is fixed too, just $400 higher than the static one. Not every trailing limit stops like this. One that kept following the highest closing balance would be at $10,300 by day 4, with only $400 of room left. The timing matters as well, since some limits move while a trade is still open, and our guide to end-of-day and intraday drawdown covers that difference.
+Is static drawdown better than trailing drawdown?
+It is simpler, and it is kinder after a winning start. Early profit turns into a cushion, or buffer , that an ordinary red day can use up without putting the account in danger. You also have one number to remember, with no need to work out each evening where the floor has moved. If you've ever lost an account while it was still in profit, the appeal is obvious.
+The first few trades are a different story. Until you've made some money, a static limit gives you no more room than a trailing one of the same size, and static accounts are often small with tight limits. If you tend to start with a few losses, a fixed floor won't help you through them.
+There is also a cost to all that freedom later on. A trailing limit forces you to protect some of your progress, while a static one lets you hand back every dollar of profit and then keep losing down to the original floor. Some traders do better with a rule that stops them sooner.
+A larger trailing account can simply suit you better, too. A 50K simulated Zero account at Alpha Futures starts with a $2,000 limit, five times the one in our example, and it moves only at the end of the day. For someone who needs wider stops, that starting room may be worth more than a floor that never moves. You can see how the trailing plans differ in our Alpha Futures plan comparison .
+How much room does a static account really give you?
+Ignore the account name for a moment and look at the dollar limit, because that is what you can actually lose. The easiest way to judge it is to turn it into losing trades. One Micro E-mini Nasdaq-100 contract , or MNQ, moves $2 per point, so a 20-point stop loss puts $40 at risk before fees and slippage.
+The dollar limit decides how many losing trades end the account.
+On a $200 limit, the fifth full stop in a row ends the account. On $400 it is the tenth, and on $600 the fifteenth. Fees and slippage count against you as well, so in practice the limit arrives a little sooner.
+Those counts are for a single contract. Trade two and they roughly halve; widen the stop to 40 points as well and they halve again. Before you compare accounts, run the same sum with your usual stop and the tick value of the market you trade. If the answer is only three or four losing trades, the account is probably too small for the way you trade, however friendly the drawdown type sounds.
+Which futures prop firms offer static drawdown?
+The seven firms below, listed alphabetically, each have at least one static account. We checked each firm's own website on 29 December 2026. This guide is written by Alpha Futures, which is one of the seven, so treat the table as a starting point for your own comparison and not as a ranking.
+Firm Account Sizes Static loss limit in the evaluation Daily loss limit
+Alpha Futures Static 5K, 10K, 15K $200, $400, $600 None
+Elite Trader Funding Static 10K, 25K, 50K $500, $1,000, $2,000 None
+Goat Funded Futures Static 5K, 10K, 25K $250, $500, $1,000 Yes, pauses the account for the day (can be removed at checkout)
+MyFundedFutures Signature 5K, 10K, 20K $250, $500, $1,000 None
+Phidias Express to Live 25K, 50K, 100K, 150K $500, $650, $800, $1,000 None
+Topstep Best Trading Combine 5K, 10K, 20K, 25K, 50K $300, $600, $1,000, $1,500, $3,000 None
+Tradeify Miami 10K, 25K, 50K $500, $1,000, $1,500 None
+These are the evaluation limits, and the same account size does not mean the same room. On a 10K account, the limits run from $400 at Alpha Futures to $600 at Topstep. Some of the accounts are limited releases, so confirm what is on sale and read the current rules before you pay. If drawdown is only one of the things you're weighing, our guide to choosing a futures prop firm looks at the wider picture.
+What should you check before you buy a static account?
+The word "static" describes one rule. These questions cover the others that decide how the account feels to trade:
+Does the floor stay fixed at every stage? On some accounts it moves up after the first payout, the live stage switches to an end-of-day trailing limit, or a separate rule caps how much profit you can give back.
+Do open losses count? If they do, a trade that dips to the floor ends the account even if price would have come back.
+Is there a daily loss limit? It can stop your day long before the static floor comes into play, and our guide to accounts with no daily loss limit explains what changes without one.
+Is there a consistency rule ? One very large day can hold you back if there is.
+How does the contract limit compare with the dollar limit? Being allowed ten contracts doesn't mean the loss limit can support ten.
+Is the fee one-time or a subscription, and can you reset the account if you fail?
+How does static drawdown work at Alpha Futures?
+The Static plan comes in three simulated sizes. The loss limit is fixed in the evaluation and stays fixed in the Qualified Account, and in each size the profit target is twice the limit.
+5K 10K 15K
+Maximum Loss Limit $200 $400 $600
+Profit target $400 $800 $1,200
+Maximum position 5 micros 10 micros 15 micros
+There is no Daily Loss Guard, no consistency rule and no news trading restriction. That leaves the Maximum Loss Limit doing most of the work, and under the Alpha Futures loss limit rule both open and closed losses count toward it. Every trade also has to be closed before 4:20 PM ET, so nothing carries into the next trading day.
+The main rules of the Static plan at Alpha Futures.
+Position size deserves the most thought here. At the maximum on any of the three sizes, a single 20-point stop on MNQ would reach the whole loss limit: ten micros at $40 each is $400 on the 10K. Read the maximum as a ceiling and let your stop and the dollar limit set the size.
+You pay a one-time fee with no subscription, and there is no evaluation reset, so an account that hits its limit can't be restarted. The plan is an Alpha OPS limited release, which means it may not always be open. The Static plan guide has the current prices and the performance fee rules.
+Static drawdown FAQ
+What does a 10% static drawdown mean?
+It means the floor sits 10% below the starting balance and stays there. On a $100,000 simulated account that is $90,000, even if the balance later grows to $108,000.
+Can you still fail a static account in one day?
+Yes. A fixed floor doesn't slow your losses down, so a few oversized trades can reach it in one session.
+Does static drawdown mean there is no daily loss limit?
+No, they are separate rules, and an account can have both. Where there is no daily limit, the static floor still applies all day.
+Does the drawdown stay static after you pass?
+That depends on the firm and the account. On the Alpha Futures Static plan it does, because the Qualified Account keeps the same fixed limit as the evaluation.
+Keep reading
+End-of-day vs intraday drawdown
+Buffer vs drawdown
+Futures prop firms with no daily loss limit
+The Alpha Futures Static plan
+What is drawdown in trading?
+More Articles
+Sign Up for an
+Exclusive Welcome Offer
+Subscribe to Alpha Futures emails for an exclusive welcome offer, trader insights, product updates and discounts. Enter your email to stay one step ahead. You can unsubscribe at any time.
+Thank you for signing up to our newsletter
+Oops! Something went wrong while submitting the form.
+325,816
+Qualified Analysts
+1.1Million+
+Traders
+$120M
+Performance Fees Paid
+Quick Links
+Home About How it works
+Trading
+Platforms Market Leaderboard
+Other
+Resources Contact Us Promo Codes
+2026 © Alpha Futures - All rights reserved.
+Terms of Use
+Terms and Conditions
+General Service Agreement
+Privacy Policy
+Return Policy
+ALPHA FUTURES LIMITED
+Company number 15655643
+Registered office address
+1 Allied Business Centre, Coldharbour Lane, Harpenden, England, AL5 4UT
+"Any references to trading, analysts, revenue, and profit throughout the website are references to virtual trading, revenues, and profits, respectively."
+Alpha Futures Risk Disclosure:
+Futures trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing your financial security or lifestyle. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results.
+Hypothetical Performance Disclosure:
+Hypothetical performance results have many significant performance and other limitations, some of which are described below. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown on the website or any promotional material.
+CFTC Rule 4.41:
+Hypothetical or Simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, because the trades have not actually been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs, in general, are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown.
+English Deutsch Español Français Italiano

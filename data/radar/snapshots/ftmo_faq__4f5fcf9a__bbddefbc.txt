@@ -349,9 +349,9 @@ Futures
 How do I withdraw my payout from a Live Funded Account?
 How do I withdraw my payout from a Live Funded Account?
 An FTMO Live Funded Trader can request a payout from a Live Funded Account once the Safety Net is cleared and the conditions outlined on the Trading Objectives and Rules page are met. Please familiarise yourself with those payout conditions to understand them all and prevent violating the Maximum Drawdown by requesting a full withdrawal.
-When you are moved to a Live Funded Account, we will inform you how to submit your payout requests. Each payout request is subject to FTMO’s approval.
-Payouts from a Live Funded Account are paid out in USD , and the minimum payout amount is $20 .
-Available payout methods are: Wise , Revolut bank wire , and instant withdrawal via Visa Direct and Mastercard Send  (Mastercard Send is not available for US clients) and withdrawal via cryptocurrencies .
+When you are moved to a Live Funded Account, we will inform you how to submit your Payout requests. Each Payout request is subject to FTMO’s approval.
+Payouts from a Live Funded Account are paid out in USD by default, and the minimum payout amount is $20 . For bank wire payouts, clients residing outside the United States can change the payout currency to EUR, GBP, CHF, CAD, AUD or CZK. The exchange rate is shown in the Client Area during the withdrawal process. Clients residing in the United States can receive bank wire payouts in USD only.
+Available payout methods are: Wise , Revolut bank wire , and instant withdrawal via Visa Direct and Mastercard Send (Mastercard Send is not available for US clients) and withdrawal via cryptocurrencies . FTMO does not charge any additional commissions for payouts. However, the payment provider, bank, or cryptocurrency network may charge a transaction fee, so the amount you receive may be lower.
 Available cryptocurrencies (and networks) for the withdrawals for non-US-residing clients are:
 Bitcoin (BTC)
 Ethereum (ETH)

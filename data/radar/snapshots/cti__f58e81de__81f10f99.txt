@@ -75,7 +75,7 @@ By Martin Najat
 ·
 December 2, 2025
 ·
-Updated December 22, 2026
+Updated December 29, 2026
 ·
 9 min read
 Reading mode
@@ -92,7 +92,7 @@ Getting paid from a prop firm should be straightforward, but the details matter.
 These aren’t minor details when you’re managing cash flow and planning your trading career. This guide walks through CTI’s 1-Step Challenge payout system, from your first withdrawal to scaling up to $400k in total allocation.
 Why This Matters
 Predictable payouts improve cash-flow planning. When you know you can request your first payout after 7 profitable trading days, you can plan ahead instead of waiting indefinitely. Monthly payouts become weekly at the Bronze tier, then on-demand at the Silver tier in the CTI VIP Program.
-Balance-based trailing drawdown stays consistent. Your 5% MTD is calculated from your balance, not equity. This means intraday fluctuations won’t trigger violations. Withdrawals do not affect your stop-out level (SOL).
+Balance-based trailing drawdown stays consistent. Your 5% MTD is set from your highest closed balance, so open profits never move it. Open losses still count, so your equity must stay above your stop-out level (SOL). When you withdraw, your SOL moves down by the amount you take out.
 Strategy freedom reduces friction. News trading, weekend holds, overnight positions, and Expert Advisors (including martingale) are all permitted on the 1-Step Challenge. You trade your way without worrying about EA restrictions.
 How the 1-Step Challenge Works
 The 1-Step Challenge streamlines prop trading by removing the typical two-phase evaluation. You have one clear target to hit, then you’re funded.
@@ -167,7 +167,7 @@ SOL = (Highest Balance − Last Withdrawal) − MTD
 = ($105,000 − $4,000) − $5,000 = $96,000
 Your account can now drop to $96,000 before hitting the stop-out — a key figure to track once you start withdrawing profits.
 Why This Transparency Matters
-Many firms use equity-based trailing drawdowns that move with open positions, making payouts riskier over time. CTI’s balance-based trailing model only adjusts after closed profits , protecting you from temporary market swings.
+Many firms use equity-based trailing drawdowns that move with open positions, making payouts riskier over time. CTI’s balance-based trailing model only adjusts after closed profits , so open profits never move your limit.
 It’s a payout structure designed for consistent traders. One that rewards steady performance without penalising volatility.
 The Fine Print Made Simple: KYC, Stop-Losses & Device Rules
 This is the part many traders skim. The “boring fine print” that only seems important once something goes wrong. But knowing how we handle verification, stop-losses, and devices can save you hours of frustration (and possibly your account).
@@ -271,24 +271,24 @@ Got your first prop firm payout and not sure how to pay tax on it? You’re not 
 6 min read
 How Funded Account Payouts Really Work?
 Have you ever sat at your screen, staring at different prop firms, and wondered: “How do funded account payouts actually work? Is…
-7 min read
+8 min read
 What Is Drawdown In Prop Trading? | How Does it work?
 Introduction Drawdowns can make or break your journey with City Traders Imperium If you’re currently funded by a prop firm — or…
-12 min read
+13 min read
 Keep reading
+CTI vs Prop Firms
+CTI vs Vest Markets: Direct Funding Compared
+CTI Direct Funding and the Vest Markets Instant account both skip the challenge. Here is how they compare…
+4 min read
+Read More →
+Market News
+Weekly Market Sentiment – 27 December 2026
+A US-China trade truce lifted stocks into a quiet holiday week, while core PCE inflation hit a three-year…
+7 min read
+Read More →
 Market News
 Weekly Market Sentiment – 20 December 2026
 Gulf tanker attacks sent Brent crude up about 6% and US stocks rebounded from a midweek scare, while…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 13 December 2026
-The Fed hiked again and signaled more for 2027, driving the dollar to a seventh straight weekly gain.…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 6 December 2026
-US payrolls unexpectedly fell in November, yet the dollar booked a sixth straight weekly gain. Stocks ended flat…
 7 min read
 Read More →
 Exit reading mode
@@ -342,3 +342,6 @@ Beware of Impersonators: This is our only official website.
 © 2026 Copyright
 City Traders Imperium & City Traders Imperium Academy.
 All Rights Reserved.
+New Year at City Traders Imperium: start 2027 funded
+Select the code NYCTI2027 to copy it, then claim 30% off all 1-Step accounts.
+✕ Copy code NYCTI2027: All 1-Step accounts, 30% off Copy Claim My Discount Already have an account? Log in

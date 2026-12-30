@@ -19,7 +19,7 @@ FAQ
 Nitro
 Nitro rules at a glance
 Every Nitro number for 25K, 50K, 100K and 150K.
-Updated October 13, 2026
+Updated December 29, 2026
 Evaluation
 Rule
 25K
@@ -83,20 +83,20 @@ $2,100
 $3,100
 $4,600
 Balance for first payout
-$26,600
+$26,350
 $52,600
 $103,600
 $155,100
 Minimum request
-$500
+$250
 $500
 $500
 $500
 Cap per payout
+$500
 $1,000
-$2,000
-$2,500
-$2,800
+$1,300
+$1,500
 Maximum Daily Profit (go live)
 $4,000
 $6,000
@@ -107,6 +107,7 @@ Profit split
 90%
 90%
 90%
+These caps apply to accounts purchased from December 29, 2026. Accounts purchased earlier keep their previous payout caps.
 No scaling plan, no daily loss limit and no consistency rule on payouts. Tier-1 news trading is not permitted on Sim Funded.
 Previous Prime funded stage and payouts Next Nitro drawdown: End of Day, then intraday Still have a question? Our support team replies by live chat and at support@futureselite.com.
 Contact support

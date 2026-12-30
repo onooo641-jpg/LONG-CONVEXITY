@@ -7,9 +7,10 @@ Getting Started
 BrightPlus vs BrightCore: which plan is right for me?
 BrightPlus vs BrightCore: which plan is right for me?
 A side-by-side comparison of both plans, with prices, examples and a quick way to choose.
-Updated over 3 weeks ago
+Updated today
 Table of contents
 Both plans give you the same profit target, the same Max Loss Limit amount, the same contracts and the same payout caps. The difference is how the drawdown moves and how payouts are unlocked . BrightPlus is the faster plan, with daily payouts . BrightCore is the best value plan, with an end-of-day drawdown.
+Note: The 2x Payout Cap and 3 Day Payout Cycle addons are no longer sold for new purchases. Active accounts that already have the removed addons keep them, and can use the reset to continue with them. This change only affects new purchases.
 What is the same on both plans
 Profit target: 6% of the account
 Max Loss Limit (MLL) amount, contracts and payout cap for each size
@@ -18,7 +19,6 @@ Minimum Trade Duration rule
 News trading allowed, no hedging, no daily loss limit, auto close at 4:45 PM ET
 NinjaTrader, Tradovate and TradingView included
 What is different
-​
 BrightPlus ⚡ Faster
 BrightCore ★ Best value
 Best for
@@ -52,8 +52,8 @@ When the MLL locks (SIM Funded)
 When equity reaches the buffer
 When your first payout is approved
 Addons available
-100% Profit Split, 2x Payout Cap
-100% Profit Split, 2x Payout Cap, 3 Day Payout Cycle
+100% Profit Split. 2x Payout Cap is no longer sold for new purchases
+100% Profit Split. 2x Payout Cap and 3 Day Payout Cycle are no longer sold for new purchases
 👉 Daily payouts are available only on BrightPlus. BrightCore has no daily payouts: it unlocks payouts by winning days.
 Prices (one-time fee)
 Account size
@@ -77,7 +77,6 @@ The biggest difference is how the floor moves. Here is one example on a $50K acc
 Scenario: open profit during the day
 You open a trade and your equity reaches $51,500 with open profit.
 You then close the trade and the day ends with a balance of $50,800 .
-​
 BrightPlus
 BrightCore
 Highest point
@@ -124,9 +123,9 @@ BrightCore: prices and addons
 ​
 GET FUNDED!
 Related Articles
-How do payouts work?
+BrightPlus: complete guide
 BrightCore: complete guide
-Why can't I request a payout?
+Futures glossary
 What changes between Evaluation and SIM Funded?
 Futures vs CFD: which one is for me?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

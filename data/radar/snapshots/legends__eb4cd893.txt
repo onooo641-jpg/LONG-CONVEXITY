@@ -1,0 +1,88 @@
+Legend.trade Payouts: How Funded Account Withdrawals Work
+Skip to content Legends Trading Funded accounts How to start Review Referral code FAQ Get funded Funded accounts How to start Review Referral code FAQ
+Home / Legend.trade payouts and withdrawals Legend Capital payouts
+Legend.trade payouts and withdrawals
+You can withdraw your share of the profit from a funded Legend Capital account: 80% on Classic, 90% on Flex and 95% on Instant. Close your trades, request the payout, and once Legend approves it, the money arrives as USDC in your Legend wallet. The limits are different for each program, and Flex has the most.
+Independent guide by Legends Trading . Payout rules checked against Legend's documentation on December 29, 2026. Contains affiliate links .
+Payout rules side by side
+Rule Classic Flex Instant
+You keep 80 % 90 % 95 %
+Smallest request $10 2% of the starting balance $0.01
+Profitable days needed None 5 for each payout None
+Largest request All your profit Half your profit, up to 4% of the balance All your profit
+Number of payouts No limit 5, then the account closes No limit
+One cap covers all of them: $5,000 of gross profit in any rolling 24 hours, across all your accounts. It counts profit before the split, and it doesn't reset at midnight.
+How to withdraw from a funded account
+Close every open position on the account, and cancel open orders.
+Open Capital in Legend and pick the funded account.
+Enter the amount. Legend shows the gross amount and the share you'll receive.
+Wait for the check. You can't trade that account or request again until it's done.
+Get paid in USDC to your primary Legend wallet.
+Move it out with Withdraw in Legend. Legend says most withdrawals finish in a few minutes.
+What you'd receive on $1,000 of profit
+Program You receive Good to know
+Classic $800 You can request all of it at once
+Flex $900 You can only request half your profit at a time, so this takes $2,000 of profit on a $25,000 account or larger
+Instant $950 You can request all of it at once
+Try your own numbers in the payout calculator .
+Get funded up to $200K Keep 80% to 95% of the profit.
+Get funded on Legend
+Flex payout limits by account size
+A day counts as profitable when you make at least 0.4% of the starting balance. You need five of them, and a profit overall, since you were funded or last paid.
+Account Profitable day Smallest request Largest request Most you receive
+$5,000 $20 $100 $200 $180
+$10,000 $40 $200 $400 $360
+$25,000 $100 $500 $1,000 $900
+$50,000 $200 $1,000 $2,000 $1,800
+$100,000 $400 $2,000 $4,000 $3,600
+The fifth payout closes the account, and any profit left in it isn't paid. You can buy another account straight away.
+What can delay or stop a payout
+An open position. Legend won't take the request until everything is closed.
+A request already waiting. Each account can only have one at a time.
+A manual review. Legend's risk system checks every request and holds the ones it flags.
+Broken trading rules. Legend can cancel profit from exploits, wrong prices, or opposite trades across linked accounts. You can appeal through support in the app. See all the rules .
+Less room afterwards. A payout lowers your balance but not your loss limit, so leave a cushion before you trade again.
+Has Legend really paid traders?
+Yes. Legend's transparency page showed $16,744 paid out in total on December 21, 2026 , and it names the wallet it pays from, so you can look up the transfers yourself. That's a small total for a new program, and most evaluations fail. Here's how to check it .
+Questions
+How long does a Legend.trade payout take? + Legend checks every request before it pays. Its stated goal is near-instant payment after that check, but it doesn't guarantee a time. A flagged request goes to manual review, which takes longer.
+What is the minimum payout on Legend Capital? + On Classic it's $10 of gross profit, and on Instant it's $0.01. On Flex it's 2% of the starting balance, so $1,000 on a $50,000 account.
+Can I withdraw the account balance? + No. The balance is simulated. You can only withdraw your share of eligible profit above the starting balance, and only from a funded account. Profit made during an evaluation isn't paid out.
+Where does the money go? + Legend sends your share in USDC to your primary Legend wallet. From there you can select Withdraw in Legend and choose the chain and currency to send it to.
+Can I take money out more than once a day? + On Classic and Instant, yes: there's no fixed wait between finished payouts. All your accounts share one cap of $5,000 of gross profit in any 24 hours. Flex needs five new profitable days before each payout.
+Ready to try it?
+Funded accounts up to $200K. Keep 80% to 95% of the profit.
+Get funded on Legend Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
+Legend Capital
+Get funded up to $200K
+Keep 80% to 95% of the profit.
+Get funded on Legend
+Related guides
+Hyperliquid prop firms compared Legend Capital, Propr, Hypernova, E8 and four more, side by side.
+Hyperliquid funded accounts How to trade Hyperliquid markets with a funded account through Legend.
+Crypto prop firm with no evaluation How instant funding works, what it costs, and what to check first.
+How to get started From our link to your first payout, step by step.
+Legends Trading An independent guide to Legend Capital funded accounts .
+Site
+Compare funded accounts
+How to get started
+Legend referral code
+FAQ
+About this site
+Guides
+Legend.trade funded account review
+Is Legend.trade legit?
+Legend.trade app review
+Legend.trade funded account rules
+Legend.trade payouts and withdrawals
+Hyperliquid prop firms compared
+Hyperliquid funded accounts
+Crypto prop firm with no evaluation
+Legal
+Affiliate disclosure
+Risk disclosure
+Privacy
+Terms
+Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 22, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
+© Legends Trading LLC · Running legendstrading.com since 2020

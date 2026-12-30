@@ -1,0 +1,257 @@
+Funded Trading Accounts Explained
+Get 30% Off with code "DEC"
+35% off Select, Growth Gauntlet and Miami with code "FINAL"
+ENDS 31 DECEMBER, 11:59PM EST
+How it works
+Pricing
+Help Center
+Join Discord
+Sign in
+Sign in
+Get funded
+Education /
+Prop Trading and Funded Accounts Funded Trading Accounts Explained
+Last updated
+December 23, 2026
+Summarize and ask questions with AI
+ChatGPT
+Claude
+Perplexity
+Grok
+Google
+TL;DR: What is a funded trading account comes down to one deal, where you pay a fee, trade a firm's account under loss limits and split profits. Most retail funded accounts are simulated, while the payouts and the fees are real money. Read the drawdown type, daily loss limit and payout buffer before the account size, since they decide which trades end it. One firm's 2025 data shows 33.3% of funded-level traders received a payout, so treat it as a skill test, not income.
+The ads promise a $50,000 or $100,000 account for a fee that is a small fraction of that amount. Before you pay, it helps to know what is a funded trading account in plain terms, and what you are actually buying.
+A funded account is an account a proprietary trading firm lets you trade under its rules, in exchange for a share of the profits. You bring the strategy and the discipline. The firm sets the loss limits, decides which markets you can trade and pays you a percentage of the profit you make, once you meet its payout conditions.
+This guide explains the funded account as an object you can inspect: the numbers on its rule sheet, the capital behind it, what it costs, how money actually reaches you, and what ends it. Rule patterns come from prop firm help centers and pricing pages read on November 30, 2026. Firms are not named, and every worked example uses round, illustrative numbers.
+What Is a Funded Trading Account
+A funded trading account is a trading account supplied by a prop firm, sized in dollars, and governed by a written rule set that caps how much you can lose. When you trade it profitably within those rules, you can request a payout and keep an agreed share of the profit, commonly 80% or 90%.
+Three things separate a funded account from a regular brokerage account you open yourself:
+Whose money sits in it. In a personal account you deposit your own cash and keep every dollar of profit. In a funded account the firm supplies the balance, which at most retail prop firms is simulated capital.
+Who carries the loss. In a personal futures account a bad day can take more than you deposited. In a funded account your loss is capped by the rules; once you hit the maximum loss, the account closes and your cost is the fee you paid.
+Who sets the limits. A broker mostly cares about margin. A prop firm writes its own risk rules on top of the market, and breaking them ends the account even if the trade itself was reasonable.
+It also differs from an institutional prop desk, where a firm hires traders, pays salaries or a partnership share and trades its own real capital. Retail funded accounts are a product you buy. That shift explains most of the rules.
+The three numbers that define a funded account
+Every funded account can be reduced to three numbers: the headline size, the maximum loss and the profit split.
+Take an illustrative $50,000 account with a $2,000 maximum loss. The headline says $50,000, but the amount you can actually lose before the account ends is $2,000, which is 4% of the label. That $2,000 is your real trading budget. The $50,000 mostly decides how many contracts you may hold and how the firm markets the account.
+Read those three numbers before anything else, then read the conditions attached to each.
+Related lesson: How prop firms work
+How a Funded Trading Account Works From Purchase to Payout
+A funded trading account moves through the same stages at almost every firm, even when the names differ. In order:
+Choose a size and rule set. You pick an account size and a plan, which sets the profit target, maximum loss, daily loss limit and contract limit.
+Pay the fee. Depending on the firm this is a one-time purchase, a monthly subscription, or a subscription plus an activation fee charged after you pass.
+Trade the evaluation. You trade a simulated account until you reach the profit target without breaking a rule, often over a minimum number of trading days.
+Pass and activate. The firm confirms the pass. You sign the funded trader agreement, complete identity checks and activate the funded account.
+Trade the funded account. The balance resets to the starting size. The maximum loss applies again, and some rules change, such as consistency limits or contract scaling.
+Build the buffer. Many firms require the balance to clear a cushion, often equal to the maximum loss, before the first withdrawal.
+Request a payout. You meet the payout conditions (winning days, consistency, minimum amount) and request a withdrawal. The firm pays your share of the profit.
+Possible live review. Some firms review consistently paid traders for a move to a live-capital account. One published policy reviews traders after 3 consecutive payouts or a $20,000 profit milestone.
+The account can end at any step from three onward. Touching the maximum loss closes it, and a conduct violation can close it or deny a payout. Instant funded accounts skip steps three and four, which changes the price and the rules but not the rest of the sequence.
+Trading a funded account day to day
+How you trade a funded account day to day is less exotic than the marketing suggests. You open your platform, trade the products the firm allows, size each trade against the remaining loss room and stop for the day when your plan says stop. The rule sheet simply makes the consequences of ignoring your plan immediate.
+The Evaluation Before a Funded Account
+The evaluation, also called a challenge or combine, is the test you pay for before most funded accounts are issued. Its job is to show the firm that you can make money without breaking its loss rules. Its structure decides how hard that is.
+The core trade-off is the profit target against the maximum loss. A published futures evaluation for a 50K account asks for a $3,000 profit target before a $2,000 maximum loss. You need to make 1.5 times what you are allowed to lose, and you have to do it without the balance ever touching the floor.
+Most evaluations also include:
+A minimum number of trading days , from 2 to 4 days in the published rule sets checked for this guide. The point is to stop one lucky day from passing the test.
+A time limit, or none. Many futures evaluations now have no time limit. Others close the account after a set period.
+A consistency rule. One futures firm caps the best day at 55% of the profit target. A forex firm's 1-step account caps the best day at 50% of total profit.
+A daily loss limit. This is sometimes mandatory and sometimes optional, as covered in the rules section.
+A two-step evaluation adds a second, easier phase (often called verification) after the first. A one-step evaluation stops after one target.
+Futures and forex evaluation rules side by side
+The same idea looks different in futures and forex. The table compares two published rule sets for a $100,000-class account, read on November 30, 2026.
+Rule
+Futures 100K evaluation
+Forex 100K two-step evaluation
+Profit target
+$6,000
+10% then 5% ($10,000 then $5,000)
+Maximum loss
+$3,000
+10% static ($90,000 floor)
+Daily loss limit
+Optional
+5% of starting capital
+Minimum trading days
+2
+4 per phase
+Time limit
+None
+None
+Target after funding
+None
+None
+Read the percentages, not the dollar sizes, because they show how much room you really have. The futures account allows a 3% loss against a 6% target, while the forex account allows 10% against a 15% combined target. Neither is easier by default. The futures rule set is tighter on loss, and the forex rule set asks for more total profit across two phases.
+Instant funded accounts with no evaluation
+Some firms sell funded accounts with no evaluation at all. You pay more up front, and you trade the funded account from day one.
+The trade-off sits in the funded rules. Instant accounts often carry tighter consistency limits, smaller payout caps or no resets. That makes the funded rules carry more weight, so read the consistency, payout and reset terms closely. An instant account suits a trader whose problem is test pressure, not the strategy. If the strategy would fail an evaluation, it will usually fail the same loss limits on an instant account too, just at a higher price.
+Simulated or Live Capital in a Funded Account
+Most retail funded accounts are simulated. Your orders run against live market prices, but no real money is placed in the market. One forex firm states plainly that all accounts it provides are demo accounts with fictitious funds. Futures firms use similar wording.
+Three things are real:
+The fee you pay , which is the money you can actually lose.
+The payouts , which come from the firm's own funds, not from a market account in your name.
+The rules , which are enforced as strictly as if the money were real.
+What that means for you is mostly practical. Simulated fills can be kinder than live fills in fast markets, so a strategy that relies on getting filled at the exact price deserves extra caution. A simulated balance also means the firm is not legally lending you money, which is why your loss stops at the fee.
+How rare a live funded account is
+A move to live capital is the exception, not the default stage after funding. In the 2025 trader performance statistics that one large US futures prop firm publishes with its risk disclosures, only 0.71% of participants trading its simulated funded account were called up to a live funded account. Other firms move traders to live accounts after a run of payouts or a profit milestone, and some never do.
+So if a firm says "get funded", read whether that means a simulated funded account with real payouts or a live account. For most traders it means the first.
+Funded Account Rules on a Typical Spec Sheet
+Funded account rules usually fit on one page. Reading that page in the right order tells you how the account will end if it ends. Start with these lines:
+Maximum loss (drawdown). The total amount the balance may fall from its reference point. Hitting it closes the account.
+Drawdown type. Static, end-of-day trailing or intraday trailing. The type decides how fast the floor moves toward you.
+Daily loss limit. A cap on one day's loss. A soft limit pauses trading until the next session, while a hard limit fails the account.
+Contract limit. The most contracts you may hold. For example, 5 mini / 50 micro on one published 50K evaluation.
+Consistency rule. A cap on how much of your profit may come from one day, applied to passing, to payouts or to both.
+Time rules. When you must be flat, whether overnight or weekend holds are allowed and how news events are treated.
+Then size against the loss room, not the label. On an illustrative $2,000 drawdown, a 10-point stop on one ES contract costs $500, which is 25% of the entire budget. The same stop on one MES contract costs $50, which is 2.5%. Four full-size losers in a row would end the account, and four losers in a row is an ordinary week for many strategies. It would take forty micro losers to do the same damage.
+Static vs trailing drawdown on one funded account
+The drawdown type changes which sequence of trades ends a funded account. Here is one illustrative two-day sequence on a 50K account with a $2,000 drawdown.
+On day one, an open trade pushes the balance to a $51,800 peak, then gives some back. The day closes at $51,200. On day two, a $1,500 loss takes the balance to $49,700.
+Drawdown type
+Floor after day one
+Day two at $49,700
+Static
+$48,000
+Account survives
+End-of-day trailing
+$49,200
+Account survives
+Intraday trailing
+$49,800
+Account fails
+Static drawdown never moves. End-of-day trailing moves up only from closing balances, so the $51,800 intraday peak did not count. Intraday trailing follows the highest balance including open profit, so the floor jumped to $49,800 during the trade and the day-two loss crossed it.
+The lesson is not that one type is always better. Intraday trailing punishes letting open profit come back. End-of-day trailing is more forgiving during the day but still enforced in real time at many firms, so an open loss can touch the floor before the close. Some firms also stop trailing on funded accounts once the floor reaches the starting balance or slightly above it, which turns a trailing drawdown into a static one.
+Related lesson: Trailing drawdown
+Conduct rules that apply after funding
+Funded accounts usually add conduct rules that matter mostly at payout time. Expect some mix of these:
+Limits on very short holding times, so profit from trades held a few seconds may not count.
+Bans on hedging, meaning opposite positions in the same or closely related products, in one account or across accounts.
+Rules on copy trading and automated strategies, often allowed only between your own accounts or with strategies you own.
+Limits on how many funded accounts one person or household may hold.
+These rules rarely close an account on the spot. They are the usual reason a payout request is reviewed or denied, which makes them as important as the loss limits.
+What a Funded Trading Account Costs
+Funded trading account prices follow three models. The model often matters more than the headline price.
+Monthly subscription. You pay every month until you pass or cancel. Resets may cost another month.
+Subscription plus activation fee. A lower monthly price, then a one-time fee when you pass and activate the funded account.
+One-time purchase. One fee for the evaluation or the instant funded account, with a lower-priced reset if you fail, where offered.
+As of November 30, 2026, one futures firm's 50K evaluation costs $49/month with a $149 activation fee after passing, or $95/month with no activation fee. Its 100K evaluation costs $99/month or $149/month on the same two paths. Prices like these change often with promotions, so check the date on any number you read.
+The model changes the real price. Pass the 50K in two months and the first path costs $247 including activation, while the second costs $190. Pass the 100K in three months and the two paths cost $446 and $447. The cheaper sticker only wins if you take long enough to pass, so estimate your own time to pass before choosing.
+Cost per funded account, not cost per attempt
+The fee for one attempt is not the cost of a funded account, because most attempts fail. In the 2025 trader performance statistics that one large US futures prop firm publishes with its risk disclosures, 16.8% of all evaluations started were completed. Across that population, that is about 6 evaluations started for each one completed.
+At an illustrative $100 per attempt, that works out to about $595 in fees for each completed evaluation across the group. Your own number depends on your record, not the average. Still, budgeting for one attempt and treating a reset as a surprise is the usual mistake. Decide in advance how many attempts you will pay for and what result would make you stop.
+Receiving Your Funded Account After You Pass
+Passing the evaluation does not hand you a funded account instantly. A few steps sit in between, and they catch people off guard.
+Activation. Some firms activate automatically. Others require you to activate from a dashboard, sometimes within a deadline, and some charge an activation fee here.
+Agreements and identity checks. Expect a funded trader agreement, identity verification and, for payouts, tax and banking paperwork. One futures firm requires US residents to submit an IRS Form W-9 before the first payout.
+A fresh balance. The funded account starts at the headline size again. Evaluation profit is not carried over or paid out.
+Changed rules. Contract limits may start lower and scale up. Consistency rules may switch on or off. The drawdown may begin trailing again from the new starting balance.
+The first funded days deserve the most caution. The floor is at its closest, you have no buffer yet and the pressure to justify the fee is at its highest. That is exactly when traders size up to make the fee back quickly. A calmer rule is to trade smaller than your evaluation size until the account has some cushion, then step back up.
+Related lesson: Transitioning from evaluation to funded
+Who Can Open a Funded Trading Account
+Funded trading accounts are open to almost any adult individual, with no trading experience required. The limits come from age, location, identity checks and tax paperwork.
+The eligibility rules at one futures prop firm show the common pattern:
+Individuals only , not companies, at least at the start.
+No one under the age of 18.
+Residency decides eligibility , not nationality, and some countries and some US states are excluded.
+No sanctioned persons and no one previously banned for breaching the agreement.
+US residents need a US tax identification number , proof of bank account ownership and an IRS Form W-9 before the first payout.
+Other firms require identity verification before issuing a funded account for residents of certain countries, or before the first payout. Check the residency list and the payout requirements before you pay. A pass you cannot get paid on is an expensive lesson.
+Markets You Can Trade in a Funded Account
+The markets you can trade depend on the firm type. A funded account is not a general brokerage account.
+Futures funded accounts trade exchange-listed contracts such as equity index, energy, metals, currency and agricultural futures, from a published product list.
+Forex and CFD funded accounts trade currency pairs and often CFDs on indices, commodities and crypto, through the firm's chosen platform and liquidity provider.
+Crypto funded accounts trade perpetual futures on crypto pairs.
+A forex funded account works the same way as a futures one. You pass an evaluation, trade simulated capital under percentage-based loss limits and split the profits. Forex rule sets often use percentages, such as a 5% daily loss and a 10% maximum loss, where futures firms quote fixed dollar amounts.
+Check the product list for the exact symbols you trade, along with session rules and whether positions must be flat at the close. A strategy that holds overnight does not fit an account that requires you to be flat every afternoon.
+Funded Account Payouts and Profit Splits
+Funded account payouts are where simulated profit becomes real money. Firms control that step with a handful of conditions.
+Buffer. Many firms require the balance to clear a cushion before the first payout. One firm sets the buffer equal to the maximum drawdown, so a 50K account with a $2,000 buffer must reach $52,000 before it can withdraw.
+Winning days or waiting periods. Some plans pay daily, others after a set number of profitable days or every 14 calendar days.
+Consistency. A cap on how much of the profit one day may contribute, applied at payout time.
+Minimum and maximum amounts. Minimum withdrawals of $500 or $1,000 appear in published rules, along with per-request caps.
+Payment method. Payouts usually go through a payment platform or bank transfer after identity checks.
+The profit split decides your share. Splits of 80% and 90% to the trader are the common published levels. On an illustrative $1,500 payout request, a 90% split pays you $1,350 and an 80% split pays $1,200.
+A payout usually lowers the balance, which can bring the floor back into view. On an illustrative 50K account sitting at $53,000 with a $52,000 buffer, only $1,000 is above the cushion. The temptation after a good month is to withdraw everything you can. Where the rules allow it, that also pulls the balance back toward the floor and leaves less room for the next losing week. Decide your withdrawal rule before the payout window opens, not while you are looking at the number.
+Related lesson: Funded account payouts
+What Happens When You Break a Funded Account Rule
+Breaking a funded account rule has one of three outcomes, and the rule sheet tells you which.
+Hard breach. Touching the maximum loss, or a hard daily loss limit, fails the account immediately. Recovering before the close does not undo it at firms that enforce the floor in real time. Unpaid profit on that account is lost.
+Soft breach. A soft daily loss limit closes your positions and locks the account until the next trading day. The account survives.
+Payout review or denial. Conduct rules such as hedging, prohibited strategies or very short holds usually surface when you request a payout. The firm may deny that payout, remove profit from violating trades or close the account for serious or repeated violations.
+What you do not lose is money beyond the fee. Because the account is simulated, a blown funded account does not create a debt. That capped downside is the core advantage over a personal futures account. It is also the reason firms enforce the rules so strictly: the rules are the only thing standing between your trades and their payout bill.
+Are Funded Trading Accounts Worth It
+A funded trading account is worth it when your strategy already works at small size and your main constraint is capital, not skill. It is rarely worth it as a way to learn to trade.
+The published numbers explain why. In the 2025 trader performance statistics that one large US futures prop firm publishes with its risk disclosures, 51.8% of individual participants reached the funded level in at least one evaluation, and 33.3% of participants at the funded level received a payout. Those figures mix simulated and live trading and do not predict anyone's result. Still, they show that passing is common and getting paid is much less common.
+Run the break-even math before you buy. At a 90% split, an illustrative $150 fee needs about $167 of withdrawn profit to pay for itself. Add resets and the number rises fast. A funded account makes sense when:
+Your journal shows a positive record over a meaningful sample at the size you will trade.
+Your typical losing streak fits inside the maximum loss with room to spare.
+Your style fits the rules, including flat times, products and consistency limits.
+You have decided in advance how many attempts you will fund.
+If two or more of those are missing, practice on a free simulator first and keep the fee.
+Matching a funded account to your trading style
+Match the account to your habits, not the headline size. A trader who lets winners run and give back open profit should avoid intraday trailing drawdown. A trader with one big day a week should look closely at consistency rules. A trader who cannot stand evaluation pressure may prefer an instant account and accept its tighter funded rules.
+On our accounts, funded accounts are simulated, profits can lead to real payouts and the split is 90/10 in the trader's favor on most plans. Every plan is a one-time purchase with no activation fee, and our Lightning Funded accounts skip the evaluation entirely. Growth Gauntlet, Select and Lightning accounts use end-of-day trailing drawdown, which locks at $100 above the starting balance on funded accounts. We trade futures only, positions close by 4:45 PM ET, payouts go through Rise and one person or household can hold up to 5 funded accounts, plus up to 5 Growth Gauntlets.
+Funded Trading Account FAQ
+What is a funded account in forex?
+A forex funded account is a simulated trading account from a forex prop firm that you trade under percentage-based loss limits for a share of the profits. Typical published rules include a 10% profit target, a 5% daily loss limit and a 10% maximum loss. Payouts are real, while the trading capital is usually not.
+What is meant by trading account?
+A trading account is any account used to buy and sell financial instruments, such as a brokerage account funded with your own money. A funded trading account is a specific type supplied by a prop firm, where the firm sets the loss limits and shares the profits with you.
+Is it easy to become a funded trader?
+Passing is achievable, but getting paid is harder. The 2025 trader performance statistics one large US futures prop firm publishes with its risk disclosures show 16.8% of evaluations started were completed and 33.3% of funded-level traders received a payout. Expect several attempts and plan your budget around that.
+How to trade in a funded account?
+Trade it like a small account with a fixed loss budget. Size every trade against the remaining drawdown, stop for the day at a limit tighter than the firm's, and follow the flat-time and product rules. Build a buffer before your first payout.
+How much does a 100k funded account cost?
+At one subscription-based futures firm, a 100K funded account evaluation costs $99 to $149 a month as of November 30, 2026. The $99/month path adds a $149 activation fee after you pass, while the $149/month path has no activation fee. One-time-fee firms price differently, so compare the total cost to pass, not the sticker.
+Can I make $1000 per day from trading?
+Some days, possibly, but it is not a sound daily target on a funded account. On an account with a $2,000 maximum loss, $1,000 is 50% of the whole budget, so sizing for that goal can end the account in two bad days. Aim for a repeatable process and let daily results vary.
+This guide is for education only and is not financial advice. Futures, forex and crypto trading involve substantial risk, and leveraged positions can lose more than expected. Funded and evaluation accounts are usually simulated, payouts depend on each firm's rules, and passing an evaluation or receiving a payout is never assured.
+Making trading accessible to everyone
+Company
+Home
+Pricing
+PTL Leaderboard
+Become an affiliate
+Careers
+Merchandise
+Resources
+Help Center
+Blog
+Privacy Policy
+Terms of Use
+Funded Trader Agreement
+Contact
+Support
+Discord community
+Partners and media
+Trading education All education →
+Trading for Beginners
+Market Mechanics
+Technical Analysis
+Trading Strategies
+Risk Management
+Trading Psychology
+Futures Trading
+Options Trading
+Stock Market
+Forex Trading
+Commodities
+Fundamental Analysis
+Glossary
+© 2026 - Tradeify Holdings, Corp . All rights reserved. Tradeify is a registered trademark of Tradeify Holdings Corp.
+4910 Communication Ave, Suite 119, Boca Raton, FL 33431
+Important Disclaimers:
+The materials and content provided by Tradeify Holdings, Corp. (“Tradeify”), whether on our website, through distributed documents, TradeifyTV, or other communications, are intended solely for educational and general informational purposes (the “Information”).  This Information should not be viewed as an offer or solicitation to buy or sell futures, futures-related products/derivatives, or any futures products of any kind, or otherwise constitute any type of trading or investment advice, recommendation or strategy, or an endorsement of any financial instruments, companies, or funds. Users are encouraged to do their own research, should not interpret such Information as personalized financial advice, and should consult with a qualified financial adviser before making any financial decisions.  The Information presented herein does not consider your personal financial situation, risk tolerance, or investment goals. The Information provided is not targeted at any specific jurisdiction and should not be used in any manner that would contravene local laws or regulations.
+Hypothetical/Simulated Performance.  Hypothetical or simulated performance results have many inherent limitations, some of which are described below. Unlike an actual performance record, simulated results do not represent actual trading. Also, because the trades have not actually been executed, the results may have under-or-over compensated for the impact, if any, of certain market factors, such as lack of liquidity.  No representation is being made that any account will or is likely to achieve profits or losses similar to those shown. In fact, there are frequently sharp differences between hypothetical performance results and the actual results subsequently achieved by any particular trading program. One of the limitations of hypothetical performance results is that they are generally prepared with the benefit of hindsight. In addition, hypothetical trading does not involve financial risk, and no hypothetical trading record can completely account for the impact of financial risk in actual trading. For example, the ability to withstand losses or to adhere to a particular trading program in spite of trading losses are material points which can also adversely affect actual trading results. There are numerous other factors related to the markets in general or to the implementation of any specific trading program which cannot be fully accounted for in the preparation of hypothetical performance results and all of which can adversely affect actual trading results.
+Trader Performance Statistics (August 2025 – July 2026, calculated as of 9 August 2026): Across Tradeify's Growth, Advanced and Select evaluation products, (a) 17.2% of evaluation accounts initiated were successfully completed and afforded the opportunity to advance to the Funded Level; (b) 40.3% of individual participants who initiated one or more evaluations advanced to the Funded Level in at least one of their evaluations - participants may purchase multiple evaluations and resets, and initiated a median of 3 each over the period; (c) 28.5% of individual participants at the Funded Level received a payout; and (d) 3.0% of individual participants trading in a Funded Account were called up to a Live Funded Account. The Funded Level includes both Funded Accounts and Live Funded Accounts.
+Trade examples presented for compensation purposes are hypothetical and should not be expected to reflect live trading results. Simulated results do not necessarily imply future profits. The risk of loss in trading forex or commodity contracts can be substantial. You should therefore, carefully consider whether such trading is suitable for you in light of your financial condition.
+Engaging in futures, forex, and other financial trading involves significant risk and is not appropriate for all investors. It is possible to lose the entire amount of your investment, or even more. Only use risk capital—money you can afford to lose without impacting your financial security or lifestyle. Trading should only be undertaken by individuals who have the necessary risk capital and fully understand the risks involved. Past trading results do not guarantee future performance. Tradeify Holdings, Corp. does not warrant the accuracy or completeness of the Information provided and is not responsible for any losses or damages resulting from reliance on this Information.  Certain investment products present heightened risks:
+Security Futures.   Securities futures products are not suitable for all investors.  Supporting documentation is available upon request for all comparisons, recommendations, statistics or other technical data presented.  Past performance regarding securities futures (as applicable) is subject the following Risk Disclosure Statement for Security Futures Products .
+Forex Futures.  The prices of forex futures contracts may be highly volatile and while generally liquid, there may be times (e.g., during market stress or outside of regular trading hours) when it is difficult to execute trades at desired prices.  Forex futures are traded on margin and present risks associated with the use of leverage – this enables an investor to control a large position with a relatively small amount of capital and may amplify gains, but may also magnify losses.
+Virtual Currency Derivatives/Products. Virtual currency derivatives may experience significant price volatility and the initial margin for virtual currency derivatives may be set as a percentage of the value of a particular contract, which means that margin requirements for long positions can increase if the price of the contract rises.  Certain restrictions may be imposed on customer trading activity in virtual currency derivatives, such as requiring additional margin, imposing position limits, prohibiting naked shorting or prohibiting give-in transactions.  The rules of certain designated contract markets impose trading halts that may restrict a market participant's ability to exit a position during a period of high volatility.  Given the material characteristics of these products, including the lack of a centralized pricing source and the opaque nature of the virtual currency market, there currently is no widely accepted practice to verify the ownership and control of a virtual currency or the valuation attributed to a virtual currency.
+Testimonials. Testimonials provided herein, as well as those presented via TrustPilot may not be representative of the experience of other Tradeify account holders and such testimonials are not indicative of, or a guarantee of, future performance or success.  No compensation has been provided in connection with such testimonials.
+Tradeify Brokerage Disclaimer: Tradeify Brokerage LLC d/b/a Slay Markets is an introducing broker registered with the Commodity Futures Trading Commission ("CFTC") and guaranteed by NinjaTrader Clearing, LLC d/b/a NinjaTrader, Kraken Derivatives US, and Tradovate ("NTC"), and is a National Futures Association Member (NFA ID: 0575972). Tradeify Brokerage LLC's principal place of business is 4910 Communication Ave, Suite 119, Boca Raton, FL 33431
+Novaflame LTD (Registration No. HE 480295 ), with its registered address at Archiepiskopou Makariou III, 228, Agios Pavlos Court, Block A, 1st Floor, Flat/Office 113, 3030 Limassol, Cyprus, acts as a payment agent processing funds on behalf of Tradeify Holdings, Corp.
+We use cookies
+We use cookies to ensure you get the best
+experience on our website. For more information on
+how we use cookies, please see our Privacy Policy .
+Decline Accept

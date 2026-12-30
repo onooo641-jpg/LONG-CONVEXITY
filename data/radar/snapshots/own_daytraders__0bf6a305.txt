@@ -85,11 +85,23 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 29, 2026
+Nebojsa N***
+$1,450
+3 Hours
+50k Trail Rithmic
+NL-UT, Netherlands
 Dec 28, 2026
 Jonathan W***
 $550
 7 Mins
 Live Account
+CA, USA
+Dec 28, 2026
+THAO N***
+$2,000
+19 Hours
+50k Static ArcTrader
 CA, USA
 Dec 28, 2026
 Daniel W***
@@ -223,18 +235,6 @@ $3,000
 2 Hours
 150k Straight to Sim Funded EOD Rithmic
 IL-N, Israel
-Dec 28, 2026
-Luis G***
-$2,600
-3 Hours
-100k Static Rithmic
-MX-SON, Mexico
-Dec 24, 2026
-Xu S***
-$2,000
-4 Days
-50K EOD ArcTrader
-WA, USA
 1
 2
 3

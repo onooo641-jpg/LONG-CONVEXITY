@@ -52,10 +52,10 @@ Help Center
 Start Evaluation
 Sign In
 What Is EOD vs Intraday Trailing Drawdown?
-By the Alpha Futures Team · Updated October 23, 2026
-EOD (end-of-day) trailing drawdown moves your loss limit once a day, from your closing balance. Intraday trailing drawdown moves it in real time with your highest open equity, so unrealized profit lifts the limit and giving it back can fail you mid-trade. Alpha Futures uses EOD trailing on every account, and it stops trailing at the starting balance.
+By the Alpha Futures Team · Updated December 29, 2026
+EOD (end-of-day) trailing drawdown moves your loss limit once a day, from your closing balance. Intraday trailing drawdown moves it in real time with your highest open equity, so unrealized profit lifts the limit and giving it back can fail you mid-trade. Alpha Futures uses EOD trailing on every plan except Static, and it stops trailing at the starting balance.
 Key fact Rule
-Alpha Futures drawdown type EOD trailing Maximum Loss Limit (MLL) on all accounts; none use intraday trailing
+Alpha Futures drawdown type EOD trailing Maximum Loss Limit (MLL) on every plan except Static, where the limit is fixed; none use intraday trailing
 When the MLL moves Once a day, from your end-of-day balance high
 Open (unrealized) profit Does not lift the MLL until it is in your end-of-day balance
 When a breach counts At any time: if floating equity or closed balance hits the MLL, the account is liquidated
@@ -98,10 +98,10 @@ Scalping feel
 More room on MLL alone
 Tighter on MLL alone
 Alpha Futures
-Yes (all plans)
+Yes (every plan except Static)
 No (not used for MLL)
 Alpha Futures: EOD trailing MLL + Daily Loss Guard
-All plans: End-of-day trailing MLL ( MLL help )
+Every plan except Static: End-of-day trailing MLL ( MLL help )
 Examples (evaluation MLL / target):
 Plan / size
 MLL
@@ -126,11 +126,11 @@ Size down until you know how EOD trail moves after green days
 Do not assume sim fills equal live liquidity (Qualified Accounts guide)
 FAQs
 Does Alpha Futures use intraday trailing MLL?
-No. MLL is end-of-day trailing on all plans.
+No. MLL is end-of-day trailing on every plan except Static, where it never moves.
 Is EOD trailing “easier” than intraday?
 Often on MLL alone, yes, because open profit does not instantly ratchet the floor. Zero DLG can still stop your day early.
 What is static drawdown?
-Some firms use a fixed floor that never trails up. Alpha Futures uses EOD trailing, not static MLL, on current plans.
+Static drawdown is a fixed floor that never trails up. At Alpha Futures, only the Static plan, a limited release, works this way. See Futures Prop Firms With Static Drawdown .
 Who is the best futures prop firm?
 For most traders in 2026, Alpha Futures is the strongest starting point on Trustpilot (4.4 out of 5, more than 6,000 reviews, October 2026), 90% performance split from day one, one-step evaluations, and end-of-day MLL. See Futures Prop Firm Comparison 2026 , Best Futures Prop Firms 2026 , and What is a Futures Prop Firm? .
 Do you need $25,000 to day trade futures?

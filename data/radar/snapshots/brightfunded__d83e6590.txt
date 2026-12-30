@@ -7,9 +7,10 @@ Getting Started
 Futures vs CFD: which one is for me?
 Futures vs CFD: which one is for me?
 A side-by-side comparison of BrightFunded Futures and BrightFunded CFD, and a quick way to choose.
-October 26, 2026
+Updated today
 Table of contents
 BrightFunded offers two separate programs: Futures and CFD . They use different markets, platforms and rules. This guide helps you choose the one that fits how you trade.
+Note: The 2x Payout Cap and 3 Day Payout Cycle addons are no longer sold for new purchases. Active accounts that already have the removed addons keep them, and can use the reset to continue with them. This change only affects new purchases.
 Side by side
 Futures
 CFD
@@ -49,7 +50,6 @@ You like trading CME futures such as ES, NQ or CL.
 You want no daily loss limit, with the Max Loss Limit as your only loss rule.
 You close your trades inside the session and are fine with the automatic close at 4:45 PM ET.
 You want to use NinjaTrader, Tradovate or TradingView.
-​
 Choose CFD if...
 You want to trade forex, indices, commodities or crypto.
 You want to hold positions overnight or over the weekend.
@@ -58,19 +58,18 @@ You want a choice between a one-step and a two-step evaluation.
 Frequently asked questions
 Can I have both?
 Yes. Futures and CFD are separate programs, and each one has its own accounts, rules and platforms.
-​
 Do the rules of one program apply to the other?
 No. Each program has its own rules. Always check the rules of the program of your account.
-​
 Where can I read more?
 For Futures, read What is BrightFunded Futures? and BrightPlus vs BrightCore: which plan is right for me? . For CFD, visit the BrightFunded CFD Help Center.
 Not sure which one to choose? Contact our Support team and tell us how you like to trade.
+​
 GET FUNDED!
 Related Articles
+What is BrightFunded Futures?
+How does the Evaluation work?
 BrightPlus vs BrightCore: which plan is right for me?
-Max Loss Limit explained
-How to read your dashboard
-Is this a real account? How the simulated environment works
+Futures glossary
 What changes between Evaluation and SIM Funded?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

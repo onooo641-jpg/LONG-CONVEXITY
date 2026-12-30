@@ -13,8 +13,8 @@ BrightFunded is not a broker, nor connected to one.
 We’re connected to our data feed provider that’s connected to an aggregating market feed from their partner's top liquidity providers, hence you cannot open a trading account and trade live markets with us.
 GET FUNDED!
 Related Articles
+What is BrightFunded?
 Is BrightFunded a serious company?
 Which strategies are prohibited at BrightFunded?
 Where does BrightFunded's Data Feed come from?
-What is Market Depth?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

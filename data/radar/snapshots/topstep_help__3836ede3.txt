@@ -27,7 +27,7 @@ Live Funded Account®
 Live Funded Account Parameters
 Live Funded Account Parameters
 The XFA proved you belong here. Live is where it counts — real capital, real markets, no ceiling on what you can earn.
-Updated this week
+Updated today
 Table of contents
 The Basics
 Real capital. Real markets. The Live Funded Account® (LFA) is the big leagues — Topstep's money behind you, no Payout caps, and unlimited growth potential. When the call-up comes, Express Funded Accounts (XFA) close. This is what you've been working toward.
@@ -139,7 +139,7 @@ Live Funded Account FAQs
 Can I decline the invitation to move to Live and stay in my XFA?
 You can decline the call up to live, but your Express Funded Account will close regardless. Starting December 17, 2026, you choose how to take your Call Up. Instead of the Live Funded Account, you can choose Final Payout to Brokerage (US Traders only) or Final Payout to Cash Out. Learn more here .
 ​
-​ Please note: Call Up choice is not available for those who are called up to a Pro Account. You can learn more about Pro Accounts here .
+Please note: Starting December 28, 2026, Traders called up to a Pro Account choose between the Pro Account and a Final Payout to Cash Out. You can learn more about Pro Accounts here .
 How long does it take to create a Live Funded Account?
 7 to 10 business days. Topstep will notify you as soon as it's ready.
 How is my Live Funded Account size determined if I haven't received any Payouts yet?
@@ -176,7 +176,7 @@ Yes. You can have Trading Combines while actively trading a Live Funded Account.
 Can I change the email address tied to my profile while in a Live Funded Account?
 No, we're not able to update your email address once you're transferred to a Live Funded Account. If your Live Funded Account closes, we can update your email address at that time.
 Related Articles
-Trading Combine® Parameters
+What is the Maximum Loss Limit?
 Express Funded Account™ Parameters
 Topstep Payout Policy
 Live Funded Account Call Up and Call Down Process

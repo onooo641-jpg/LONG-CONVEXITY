@@ -171,8 +171,6 @@ Price
 Start Now
 $1,000 / Cycle
 Payout cap
-$2,000
-with add-on
 Profit Target
 $1,500
 Drawdown Type
@@ -201,8 +199,6 @@ Price
 Start Now
 $3,000 / Cycle
 Payout cap
-$6,000
-with add-on
 Profit Target
 $6,000
 Drawdown Type
@@ -231,8 +227,6 @@ Price
 Start Now
 $2,000 / Cycle
 Payout cap
-$4,000
-with add-on
 Profit Target
 $3,000
 Drawdown Type
@@ -260,8 +254,6 @@ Price
 Start Now
 $4,000 / Cycle
 Payout cap
-$8,000
-with add-on
 Profit Target
 $9,000
 Drawdown Type
@@ -288,10 +280,6 @@ No Consistency Rule When Funded
 CHALLENGE ADD-ONS
 100% Profit Split
 Keep every profit dollar instead of the default 80%.
-2× Payout Cap
-Doubles the most you can withdraw per day.
-3-Day Payout Cycle
-Get paid every 3 days instead of every 5, with 3 winning days instead of 5.
 CFDs
 Futures
 Perps
@@ -321,8 +309,6 @@ Price
 Start Now
 $1,000 / Cycle
 Payout cap
-$2,000
-with add-on
 $1,500
 End of Day
 $1,000
@@ -343,8 +329,6 @@ Start Now
 $3,000 / Cycle
 Payout cap
 $6,000
-with add-on
-$6,000
 End of Day
 $3,000
 40% (Evaluation Only)
@@ -363,8 +347,6 @@ Price
 Start Now
 $4,000 / Cycle
 Payout cap
-$8,000
-with add-on
 $9,000
 End of Day
 $4,500
@@ -385,8 +367,6 @@ Price
 Start Now
 $2,000 / Cycle
 Payout cap
-$4,000
-with add-on
 $3,000
 End of Day
 $2,000
@@ -405,10 +385,6 @@ No Consistency Rule When Funded
 CHALLENGE ADD-ONS
 100% Profit Split
 Keep every profit dollar instead of the default 80%.
-2× Payout Cap
-Doubles the most you can withdraw per day.
-3-Day Payout Cycle
-Get paid every 3 days instead of every 5, with 3 winning days instead of 5.
 Why BrightFunded
 Free $1K Challenge
 Start Your Trading Journey for Free
@@ -722,10 +698,10 @@ How does the Futures Max Loss Limit work?
 The Max Loss Limit (MLL) is $1,000 / $2,000 / $3,000 / $4,500 on 25K / 50K / 100K / 150K, and it is the only loss rule. Your floor is your highest point minus the MLL, starting at $24,000 / $48,000 / $97,000 / $145,500. If live equity, open trades included, touches the floor, the account is breached. BrightPlus trails in real time, BrightCore at end of day.
 Read the Max Loss Limit guide
 How do Futures payouts work?
-BrightPlus pays daily once your balance is above the buffer; BrightCore pays after every 5 winning days (3 with the add-on). The minimum request is $250 and the cap per request is $1,000 / $2,000 / $3,000 / $4,000 on 25K / 50K / 100K / 150K, doubled with the 2x Payout Cap add-on. You keep 80%, or 100% with the 100% Profit Split add-on, paid in USDC (ERC-20) or by bank transfer.
+BrightPlus pays daily once your balance is above the buffer; BrightCore pays after every 5 winning days. The minimum request is $250 and the cap per request is $1,000 / $2,000 / $3,000 / $4,000 on 25K / 50K / 100K / 150K. You keep 80%, or 100% with the 100% Profit Split add-on, paid in USDC (ERC-20) or by bank transfer.
 Read how Futures payouts work
 How do Futures payouts work?
-BrightPlus pays daily once your balance is above the buffer; BrightCore pays after every 5 winning days (3 with the add-on). The minimum request is $250 and the cap per request is $1,000 / $2,000 / $3,000 / $4,000 on 25K / 50K / 100K / 150K, doubled with the 2x Payout Cap add-on. You keep 80%, or 100% with the 100% Profit Split add-on, paid in USDC (ERC-20) or by bank transfer.
+BrightPlus pays daily once your balance is above the buffer; BrightCore pays after every 5 winning days. The minimum request is $250 and the cap per request is $1,000 / $2,000 / $3,000 / $4,000 on 25K / 50K / 100K / 150K. You keep 80%, or 100% with the 100% Profit Split add-on, paid in USDC (ERC-20) or by bank transfer.
 Read how Futures payouts work
 What is the Minimum Trade Duration?
 More than 50% of your winning profit must come from trades held longer than 15 seconds, counted net of commissions on winning trades only. Exactly 50% isn’t enough. It is never a breach: in the Evaluation it delays the pass, and on SIM Funded it blocks the payout request, counting only trades closed since your last approved payout. Example: $500 of $1,200 winning profit is 41.7%, not met yet.

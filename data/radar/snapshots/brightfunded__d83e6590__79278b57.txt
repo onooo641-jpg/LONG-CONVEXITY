@@ -1,5 +1,5 @@
-Futures glossary | BrightFunded-Futures Help Center Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
-This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( [email protected] ) with Reserved Font Name "Inter".
+Futures glossary | BrightFunded-Futures Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
 This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
 Search for articles...
 All Collections
@@ -7,9 +7,10 @@ Getting Started
 Futures glossary
 Futures glossary
 The key words used in BrightFunded Futures, explained in plain language: MLL, floor, highest point, equity, balance, Current, buffer, Prime Program, Live account and more.
-Updated yesterday
+Updated today
 Table of contents
 This glossary explains the words you will see in your BrightFunded Futures dashboard and in our articles. The most important ones are MLL , floor , highest point , equity , balance , Current and buffer .
+Note: The 2x Payout Cap and 3 Day Payout Cycle addons are no longer sold for new purchases. Active accounts that already have the removed addons keep them, and can use the reset to continue with them. This change only affects new purchases.
 Your account, its stages and contracts
 Term
 Meaning
@@ -33,7 +34,7 @@ The program that takes a SIM Funded trader to a Live account. You become eligibl
 Live account
 An account that trades real CME capital. It starts at $0 and uses the same contract size as your SIM Funded Account. The Max Loss Limit is end-of-day trailing, the split is 80/20 and payouts are daily, with a minimum of $250. There is no daily loss limit and no Consistency Rule.
 Go Live
-One of the two choices you get when you are invited to the Prime Program. You have 24 hours to choose, and if you do not answer, you go Live.
+One of the two choices you get when you are invited to the Prime Program. You have 7 business days to choose, and if you do not answer, you go Live.
 Cash out
 The other choice. You receive 50% of the MLL of each eligible account, paid in full with no profit split. Your SIM Funded Accounts and your open Evaluations close. An open Evaluation is refunded if more than 50% of its MLL is left, the same rule as a SIM Funded Account that does not move. After a 30-day cooldown, you can buy again.
 Prime Ladder
@@ -150,9 +151,9 @@ Your Live account and the Prime Ladder
 ​
 GET FUNDED!
 Related Articles
+BrightPlus vs BrightCore: which plan is right for me?
 Max Loss Limit explained
 How to read your dashboard
-What changes between Evaluation and SIM Funded?
 BrightPlus: Max Loss Limit explained
 BrightCore: Max Loss Limit explained
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
