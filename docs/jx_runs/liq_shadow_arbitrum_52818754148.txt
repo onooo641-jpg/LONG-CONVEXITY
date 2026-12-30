@@ -1,0 +1,8 @@
+arbitrum: v2 start, head 538135115
+arbitrum: loaded 49530 cached positions
+arbitrum: recalibrated 923 cached positions
+arbitrum: positions ready: 49530 users, 16280 with debt
+arbitrum: reopened 42 recorded unhealthy episodes
+arbitrum: head 538136205 cycles 413 debtors 16280 cand 1592 last_cycle 661 ms rpc ok/err 2646/None
+arbitrum: head 538137256 cycles 825 debtors 16280 cand 1591 last_cycle 651 ms rpc ok/err 5193/None
+arbitrum: head 538138282 cycles 1244 debtors 16280 cand 1593 last_cycle 670 ms rpc ok/err 7783/None
