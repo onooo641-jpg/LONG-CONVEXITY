@@ -34,13 +34,14 @@ First figure: a market like 2016-23, second: like 2024-26. "Below zero" means bo
 | When | What changes | Who does it |
 |---|---|---|
 | You buy the account | Challenge settings, 1.4% risk, clean mornings only until your first payout | PC, after you log in to it in MT5 |
+| While the challenge runs | Open Hata Malaysia, then Hata Global, and add your bank, so the first payout can reach you ([steps](2_BOT_SETUP.md#get-paid-prepare-this-before-the-first-payout-30-dec)) | You. Claude reminds you |
 | You pass | On FundingPips' dashboard, the same day: ID check if still open, sign the emailed agreement, then at status **New** click **Set Reward Cycle: Bi-Weekly 80%**. Without that click the account can't trade | You. The PC tells you (new) |
 | Funded account is open | Funded settings, 1.4% risk, clean mornings only | PC, after you log in to the funded account in MT5. Do it the same day |
 | 14 days after the first funded trade, then 14 days after each payout | Ask for the payout if there is at least $100 of profit | You. The PC tells you the day (new) |
 | First payout is booked | 1.1% risk. New challenges trade every morning again | PC |
 | Payouts are $308 more than all fees | Back to 1.4% risk | PC |
 | Account fails while $616 or more ahead | The $111 account (3% daily limit) | PC tells you; ask Claude before you buy |
-| Two tries fail without a payout | Stop, your $154 is used | PC tells you |
+| Two tries fail without a payout | Stop, your $154 is used. Then [decide about a third one](#if-both-tries-fail) | PC tells you |
 | One year after the first purchase, and the account fails | Buy the next one at **Audacity** (2-Step): $25K at $1,755 ahead, $50K at $2,961, $100K at $4,941 | PC tells you; ask Claude before you buy |
 | December 2027 | New half-day calendar for 2028 | PC tells you; Claude makes it |
 
