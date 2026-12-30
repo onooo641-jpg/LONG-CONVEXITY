@@ -1,0 +1,5 @@
+now own money $148 | first year  2,706 (typical  2,606) | below zero  31% | paid by day 45/60/90/120/180/365: 21%/32%/49%/61%/70%/71% | if paid, typical day 66 | two years  6,476
+S1  own money $154 | first year  1,859 (typical  1,553) | below zero  21% | paid by day 45/60/90/120/180/365: 19%/31%/49%/63%/79%/85% | if paid, typical day 80 | two years  5,918 | -31% | KILLED: money
+S2  own money $132 | first year  2,332 (typical  1,810) | below zero  32% | paid by day 45/60/90/120/180/365: 21%/32%/49%/60%/70%/71% | if paid, typical day 66 | two years  5,977 | -14% | KILLED: money
+S3  own money $132 | first year  2,008 (typical  1,613) | below zero  32% | paid by day 45/60/90/120/180/365: 19%/31%/48%/60%/69%/71% | if paid, typical day 67 | two years  5,569 | -26% | KILLED: money
+S4  own money $100 | first year  1,648 (typical  1,200) | below zero  33% | paid by day 45/60/90/120/180/365: 19%/31%/48%/60%/70%/72% | if paid, typical day 67 | two years  5,115 | -39% | KILLED: money

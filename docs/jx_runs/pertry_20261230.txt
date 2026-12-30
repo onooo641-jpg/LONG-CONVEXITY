@@ -1,0 +1,12 @@
+one try at                 | chance of a payout | days until lost | days to the first payout, typical | a lost try costs | first payout | first-year money if it works | chance x that, minus lost tries
+FundingPips Flex 10K       | 48.4% |  41.0 |   50 |   -79 |  438 |  4,319 |  2,048
+Finotive 1-Phase 10K       | 30.8% |  11.6 |   25 |  -113 |  330 |  4,045 |  1,166
+Blueberry Prime 10K        | 20.9% |  23.2 |   57 |  -115 |  387 |  3,637 |    668
+Blueberry Flex 10K         | 27.9% |  86.9 |   93 |  -159 |  292 |  1,132 |    201
+WSFunded Ultra 10K         | 23.2% |  25.2 |   50 |   -81 |  385 |  3,146 |    669
+BrightFunded 10K           | 18.8% |  19.4 |   44 |   -98 |  338 |  2,447 |    379
+FXIFY Pay Later 200K 10K   | 39.5% |  43.6 |   98 |   -37 |  468 |  1,662 |    634
+FTMO Swing 10K             | 34.5% |  38.9 |   65 |  -100 |   98 |  4,070 |  1,338
+AIFO 2-Step 10K            | 32.8% |  21.0 |   39 |   -81 |  343 |  4,806 |  1,519
+CMC Direct 10K             | 24.4% |  10.3 |   17 |  -124 |  247 |  6,052 |  1,382
+Audacity 2-Step 10K        | 21.2% |  16.4 |   38 |   -81 |   79 |  6,266 |  1,268

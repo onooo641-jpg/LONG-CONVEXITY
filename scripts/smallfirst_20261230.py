@@ -78,7 +78,8 @@ def life(arm, p, e="66", z=False):
 
 def job(j):
     arm, q, z, sd, e, m = j
-    return j, np.array([A.totals(*life(arm, p, e, z), 1.025 * OWN[arm] + .5) for p in T.paths_y(q, sd, m, A.WEEKS)], float)
+    cap = 154.5 if arm == "now" else 1.025 * OWN[arm] + .5                    # plan C keeps $154: a funded account that fails is reset for $71.61, not $67.76
+    return j, np.array([A.totals(*life(arm, p, e, z), cap) for p in T.paths_y(q, sd, m, A.WEEKS)], float)
 
 
 def pool(J):

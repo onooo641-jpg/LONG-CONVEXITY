@@ -20,3 +20,11 @@ In every arm: when an account that has paid fails, the next one is plan C's $10K
 **Stage 2 (seeds 2811-2814, 2,000 a cell, both markets, slow and quick, full and bad edge):** PASS if own money is not higher and in all four cells the first-year average and middle are not lower, below zero not more often, and the share paid by day 45, 60, 90, 120, 180, 365 never more than 1 point lower; full and bad edge: average not lower.
 An arm that fails only on money but lifts the chance of a payout by 5 points or more is shown to Jx once as a choice with its cost, not as a pass. For that arm the four cells are run too. No other sizes.
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.smallfirst_20261230 check | s1 | s2 ARM...`
+
+## Correction and result (30 Dec 2026)
+- **Check:** $10K at $77 in every try = plan C, 0 of 120 differ; the same with $5K: 120 of 120 differ.
+- **Correction after the first run of stage 1:** plan C's own money was capped at $148.88, which forbids its second try when a FUNDED account fails before a payout (reset 7% off = $71.61). Plan C keeps $154. Corrected and rerun; it only makes the baseline better, no arm gains from it.
+- **Stage 1 (`docs/jx_runs/smallfirst_s1_20261230.txt`): all four KILLED on first-year money:** S1 -31%, S2 -14%, S3 -26%, S4 -39%. Paid within a year: plan C 71%; S1 85%, S2 71%, S3 71%, S4 72%.
+- **S1 as a choice (four cells, `smallfirst_s2_20261230.txt`; 2016-23 / 2024-26, slow):** three $5K tries for $154. Paid within a year 74 -> 86% / 88 -> 96%; below zero after a year 28 -> 19% / 13 -> 6%; first-year average $2,843 -> 1,955 / 3,703 -> 2,350 (-31 / -37%), typical 2,749 -> 1,718 / 3,805 -> 2,231; typical first payout day 64 -> 74 / 64 -> 72. FAIL as an improvement.
+- **S2** ($10K first, $5K second) saves $16 of own money and keeps the same chance, for 14% less first-year money: also a trade, not an improvement.
+- **Not confirmed:** the $52 price comes from a third-party list, not from FundingPips' own page.

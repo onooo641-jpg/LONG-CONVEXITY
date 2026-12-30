@@ -1,0 +1,14 @@
+16-23 slow (all slowest)                         first year average  2,759 (   +0, +0.0%) middle  2,629 | first payout day  64, paid by day 60 / 90 / 365: 34.6% / 52.3% / 72.3% | below zero 30.0%
+16-23 opens in 2 days (not 4)                    first year average  2,907 ( +148, +5.3%) middle  2,780 | first payout day  60, paid by day 60 / 90 / 365: 37.6% / 54.9% / 73.6% | below zero 28.2%
+16-23 opens in 1 day                             first year average  3,032 ( +272, +9.9%) middle  3,007 | first payout day  59, paid by day 60 / 90 / 365: 39.5% / 56.5% / 73.9% | below zero 27.9%
+16-23 payout processed in 2 days (not 3)         first year average  2,917 ( +158, +5.7%) middle  2,756 | first payout day  64, paid by day 60 / 90 / 365: 34.6% / 52.3% / 72.3% | below zero 29.6%
+16-23 payout processed in 1 day                  first year average  3,100 ( +340, +12.3%) middle  2,938 | first payout day  64, paid by day 60 / 90 / 365: 34.6% / 52.3% / 72.3% | below zero 29.7%
+16-23 money there 3 days after asking (not 5)    first year average  2,794 (  +34, +1.2%) middle  2,661 | first payout day  60, paid by day 60 / 90 / 365: 36.8% / 53.6% / 72.3% | below zero 30.0%
+16-23 all quickest (2 / 1 / 2)                   first year average  3,274 ( +515, +18.7%) middle  3,192 | first payout day  57, paid by day 60 / 90 / 365: 40.9% / 56.8% / 73.6% | below zero 28.2%
+24-26 slow (all slowest)                         first year average  3,723 (   +0, +0.0%) middle  3,839 | first payout day  64, paid by day 60 / 90 / 365: 42.6% / 62.2% / 87.4% | below zero 13.6%
+24-26 opens in 2 days (not 4)                    first year average  3,727 (   +4, +0.1%) middle  3,863 | first payout day  60, paid by day 60 / 90 / 365: 43.6% / 62.2% / 86.7% | below zero 14.1%
+24-26 opens in 1 day                             first year average  3,637 (  -86, -2.3%) middle  3,762 | first payout day  60, paid by day 60 / 90 / 365: 44.6% / 63.0% / 86.9% | below zero 14.1%
+24-26 payout processed in 2 days (not 3)         first year average  3,842 ( +118, +3.2%) middle  3,950 | first payout day  64, paid by day 60 / 90 / 365: 42.6% / 62.2% / 87.4% | below zero 13.4%
+24-26 payout processed in 1 day                  first year average  3,933 ( +210, +5.6%) middle  4,030 | first payout day  64, paid by day 60 / 90 / 365: 42.6% / 62.2% / 87.4% | below zero 13.5%
+24-26 money there 3 days after asking (not 5)    first year average  3,774 (  +51, +1.4%) middle  3,885 | first payout day  60, paid by day 60 / 90 / 365: 45.1% / 63.8% / 87.4% | below zero 13.6%
+24-26 all quickest (2 / 1 / 2)                   first year average  4,059 ( +336, +9.0%) middle  4,216 | first payout day  57, paid by day 60 / 90 / 365: 46.0% / 63.8% / 86.7% | below zero 14.5%

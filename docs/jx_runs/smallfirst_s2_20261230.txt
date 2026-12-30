@@ -1,0 +1,15 @@
+
+## S1
+   16-23 slow  plan C first year  2,843 (typical  2,749) | below zero  28% | paid by day 45/60/90/120/180/365: 22%/35%/53%/64%/72%/74% | if paid, typical day 64 | two years  6,870
+               S1     first year  1,955 (typical  1,718) | below zero  19% | paid by day 45/60/90/120/180/365: 21%/34%/52%/66%/79%/86% | if paid, typical day 74 | two years  6,265
+   16-23 quick plan C first year  3,272 (typical  3,173) | below zero  28% | paid by day 45/60/90/120/180/365: 29%/41%/56%/66%/72%/73% | if paid, typical day 56 | two years  7,626
+               S1     first year  2,379 (typical  2,046) | below zero  18% | paid by day 45/60/90/120/180/365: 27%/39%/55%/68%/81%/87% | if paid, typical day 67 | two years  7,188
+   16-23 full edge: first year 3,231 -> 2,269, paid within a year 76% -> 88%
+   16-23 bad  edge: first year 2,609 -> 1,830, paid within a year 69% -> 81%
+   24-26 slow  plan C first year  3,703 (typical  3,805) | below zero  13% | paid by day 45/60/90/120/180/365: 22%/42%/63%/75%/85%/88% | if paid, typical day 64 | two years  8,811
+               S1     first year  2,350 (typical  2,231) | below zero   6% | paid by day 45/60/90/120/180/365: 20%/38%/61%/74%/90%/96% | if paid, typical day 72 | two years  7,577
+   24-26 quick plan C first year  4,039 (typical  4,119) | below zero  14% | paid by day 45/60/90/120/180/365: 32%/46%/65%/76%/85%/87% | if paid, typical day 58 | two years  9,435
+               S1     first year  2,671 (typical  2,506) | below zero   7% | paid by day 45/60/90/120/180/365: 30%/44%/64%/76%/90%/96% | if paid, typical day 66 | two years  8,258
+   24-26 full edge: first year 4,411 -> 2,862, paid within a year 90% -> 98%
+   24-26 bad  edge: first year 3,481 -> 2,244, paid within a year 84% -> 94%
+RESULT|S1|FAIL|own money $154 against $148; 16-23 slow: first-year average; 16-23 slow: first-year typical; 16-23 slow: paid by day 45; 16-23 slow: paid by day 60; 16-23 slow: paid by day 90; 16-23 quick: first-year average; 16-23 quick: first-year typical; 16-23 quick: paid by day 45; 16-23 quick: paid by day 60; 16-23 quick: paid by day 90; 16-23 full edge; 16-23 bad edge; 24-26 slow: first-year average; 24-26 slow: first-year typical; 24-26 slow: paid by day 45; 24-26 slow: paid by day 60; 24-26 slow: paid by day 90; 24-26 quick: first-year average; 24-26 quick: first-year typical; 24-26 quick: paid by day 45; 24-26 quick: paid by day 60; 24-26 quick: paid by day 90; 24-26 full edge; 24-26 bad edge
