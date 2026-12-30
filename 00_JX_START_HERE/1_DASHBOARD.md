@@ -158,7 +158,7 @@ Your plan, $154 at most:
 In 2,822 trades since 2016, every year had 16% to 22% winners; 2018 and 2020 lost money after costs. All of 2026: 54 of 255, 21%, longest losing run 19. The last 8 months: 38 of 171, 22%. Clean mornings only: 314 of 1,380 won, 23%. [Your plan year by year](6_DAILY_LOG.md).
 
 ## Waiting on you
-1. **FundingPips free trial: 3 clean trades.** Trade 1 was Monday 28 December (sold, stopped out, about -$1,400 of trial money; the entry, direction and stop looked right). Trades 2 and 3 are due Tuesday and Wednesday at 10:36pm. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
+1. **FundingPips free trial: 2 of 3 clean trades done.** Both were stopped out (-$1,459 and -$1,412 of trial money), and both were exactly right by the rule. Trade 3 is due Wednesday 30 December at 10:36pm. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
 2. **After the third trade** send Claude `FOR_CLAUDE.txt` from the desktop. I check fills, stop, size and closing.
 3. **Then buy, Thursday 31 December at the earliest:** 1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%. Code `XMAS22` (22% off and 90% of the first payout), else `BRIDGE` or a friend's referral. The page must show the lower price before you pay. Download `OpeningDriveBot.zip` again on that day.
 4. **CMC (optional, later):** [five steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec).

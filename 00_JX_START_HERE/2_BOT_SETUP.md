@@ -58,7 +58,7 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 
 The script draws the trade every evening at 10:36pm: a grey line at the entry, a red line at the stop, a label with the prices, and how far the stop is. The green target line appears once the trade is halfway there. It never places a trade.
 
-1. Open tradingview.com in a browser (on a phone: Chrome with **Desktop site** ticked), log in and open the US 100 Index chart (NDQ), 1 minute.
+1. Open tradingview.com in a browser (on a phone: Chrome with **Desktop site** ticked), log in and open the chart **OANDA:NAS100USD**, 1 minute. (Not NDQ: that index starts each day with old prices, so the first six minutes can look different from what the bot sees.)
 2. Tap the circle with 9 dots at the bottom right, then **Pine Editor**. Delete what is there and paste all of [`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt).
 3. Tap **Save**, then **Add to chart**. Never tap **Publish script**.
 

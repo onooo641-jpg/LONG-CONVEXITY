@@ -5,12 +5,19 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 30 Dec
 
+- **Trial trades 1 and 2 checked from your `FOR_CLAUDE.txt`: both correct.** Direction, size, stop, target, time and money all match the rule to the cent. No commission was taken. 2 of 3 clean trades done.
+  - 28 Dec: sold 1.17 lots at 27,745.32, stopped at 27,807.68, -$1,459.22.
+  - 29 Dec: bought 1.20 lots at 27,901.13, stopped at 27,842.29 at 1:01am, -$1,412.16. Balance $97,128.62.
+  - Trading costs were 2.6 and 0.9 points. My backtest counts 3.1, so real trading has been a little cheaper so far.
+- **Correction: 29 Dec was a clean morning, not a messy one.** I had used the index price on TradingView (score 0.48). FundingPips' price moves like the futures, and there the score was about 0.67. So the paid challenge would very likely have taken this trade too, and lost.
+- **TradingView script changed for the same reason:** use it on **OANDA:NAS100USD**, not on NDQ. That price moves like FundingPips'.
+
 - **Do clean mornings win more often every year?** In 9 of 11 years, yes. All years: clean 23% wins (314 of 1,380), messy 17% (232 of 1,400). Clean mornings made 427 stops after costs, messy ones lost 181. The exceptions were 2017 and 2023.
 
 ## 29 Dec
 
 - **TradingView script:** draws the bot's trade by itself every evening ([`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt)). Same entry, direction and kind of ending as the backtest on 224 of 224 days; its stop can be a few points off. Rewritten once so a phone can paste it. It runs on your phone.
-- **Trial trade 2 (by the market):** buy at 27,901, stopped at 27,842 at 1:01am, one normal loss. The same trade the backtest rule gives. Still to confirm in MT5's History tab. No change to profit.
+- **Trial trade 2 (by the market):** buy at 27,901, stopped at 27,842 at 1:01am, one normal loss. The same trade the backtest rule gives. Confirmed on 30 Dec. No change to profit.
 
 **All $10K accounts searched again (you asked for more profit, faster and with less money, nothing worse):**
 - **CMC: $2,924 / $3,132 -> $5,637 / $6,009 a year.** 2.4% a trade after the first payout, and later accounts are the cheaper Classic ($99). First money and first payout stay the same. The CMC bot can do it already.

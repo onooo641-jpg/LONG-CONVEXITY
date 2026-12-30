@@ -52,13 +52,14 @@ def program():
         if k == "Expr":
             each.append(py(s.value))
         elif s.target.id == "med":                                     # the daily request is done from the day table below
-            assert SRC.count('med = request.security(syminfo.tickerid, "D", ta.median(high - low, 20)[1], lookahead = barmerge.lookahead_on)') == 1
+            assert SRC.count('med = request.security("TVC:NDQ", "D", ta.median(high - low, 20)[1], lookahead = barmerge.lookahead_on)') == 1
         else:
             (once if getattr(s, "mode", None) is not None else each).append(f"v_{s.target.id} = {py(s.value)}")
     return "\n".join(once), "\n".join(each)
 
 
-def test_same_trade_as_backtest():
+@pytest.mark.parametrize("whole_day", [False, True])
+def test_same_trade_as_backtest(whole_day):
     f, old = ROOT / "data/raw/NQ_v_0_1m_2026-10-29_2026-11-29.parquet", ROOT / "data/raw/NQ_v_0_1m_2023_2026.parquet"
     if not (f.exists() and old.exists()):
         pytest.skip("no price files here")
@@ -70,9 +71,11 @@ def test_same_trade_as_backtest():
     _, want = table(b, "2025-11-15", "2027-01-01", float(b.close.iloc[-1]))
     t = b.ts.dt.tz_convert("America/New_York")
     b["m"], b["day"] = t.dt.hour * 60 + t.dt.minute, t.dt.date
-    b = b[(b.m >= 570) & (b.m < 960)]
-    r = b.groupby("day").agg(h=("high", "max"), l=("low", "min"))
+    r = b[(b.m >= 570) & (b.m < 960)].groupby("day").agg(h=("high", "max"), l=("low", "min"))
+    n_bars = b[(b.m >= 570) & (b.m < 960)].groupby("day").size()
     med = (r.h - r.l).rolling(20).median().shift(1)
+    b = b[b.ts >= "2025-10-20"] if whole_day else b[(b.m >= 570) & (b.m < 960)]          # a CFD chart runs day and night
+    med = med.to_dict()
     labels, alerts, box = [], [], {}
     keep = lambda *a, **k: "x"
     any_ = type("A", (), {"__getattr__": lambda s, n: "x"})()
@@ -85,12 +88,12 @@ def test_same_trade_as_backtest():
     exec(once, g)
     got = {}
     for day, mi, o, h, lo, c in zip(b.day, b.m, b.open, b.high, b.low, b.close):
-        g.update(day=day, v_minutes=mi, v_open=o, v_high=h, v_low=lo, v_close=c, v_med=med[day], v_bar_index=0)
+        g.update(day=day, v_minutes=mi, v_open=o, v_high=h, v_low=lo, v_close=c, v_med=med.get(day, np.nan), v_bar_index=0)
         exec(each, g)
         if g["v_take"]:
             got[day] = [g["v_entry"], g["v_stopSize"], g["v_dir"], g["v_clean"], np.nan]
         if g["v_ended"]:
-            got[day][4] = -1. if g["v_lost"] else 8. if g["v_won"] else g["v_points"] / g["v_stopSize"]
+            got[max(got)][4] = -1. if g["v_lost"] else 8. if g["v_won"] else g["v_points"] / g["v_stopSize"]
     j = want.set_index("day").join(pd.DataFrame(got, index=["e", "s", "d", "cl", "res"]).T, how="left")
     x, y, k = j.pts / j.S, j.res, j.res.notna()
     print(f"\n{len(j)} days: entry same {np.isclose(j.px, j.e).sum()}, clean number same {np.isclose(j.eff, j.cl).sum()}, stop size within 2% {(abs(j.s / j.S - 1) < .02).sum()} (largest gap {abs(j.s / j.S - 1).max():.1%}); "
@@ -98,5 +101,8 @@ def test_same_trade_as_backtest():
     print(labels[-2:], box[max(box)], len(alerts))
     assert len(j) > 200 and np.allclose(j.px, j.e) and np.allclose(j.eff, j.cl)
     assert abs(j.s / j.S - 1).max() < .06                                 # the script's daily range includes the last five minutes, the bot's doesn't
-    assert not ((x == -1) != (y == -1)).any() and not ((x == 8) != (y == 8)).any()      # stopped or target: the same days
-    assert (~k).sum() <= 5 and (abs(x - y)[k] < .5).mean() > .95 and len(alerts) == 2 * len(got) - (~k).sum()
+    odd = [d for d in j.index[((x == -1) != (y == -1)) | ((x == 8) != (y == 8))]]            # stopped or target: the same days
+    short = set(n_bars.index[n_bars < 300])                                # on a half day a CFD chart goes on after the bot has closed
+    print("ends differently:", odd, "| half days:", len(short & set(j.index)))
+    assert not odd or whole_day and set(odd) <= short and len(odd) <= 1
+    assert (~k).sum() <= (0 if whole_day else 5) and (abs(x - y)[k] < .5).mean() > .95 and len(alerts) == 2 * len(got) - (~k).sum()

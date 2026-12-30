@@ -3,7 +3,7 @@ indicator("Bot trade", overlay = true, max_labels_count = 200)
 onlyClean = input.bool(false, "Clean mornings only (paid account until the first payout)")
 ok = timeframe.period == "1"
 m = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
-med = request.security(syminfo.tickerid, "D", ta.median(high - low, 20)[1], lookahead = barmerge.lookahead_on)
+med = request.security("TVC:NDQ", "D", ta.median(high - low, 20)[1], lookahead = barmerge.lookahead_on)
 var float first = na
 var float top = na
 var float bottom = na
