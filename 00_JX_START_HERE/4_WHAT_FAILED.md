@@ -3,6 +3,11 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Fourth search of 30 December (first year, all three goals, your plan and the ten others):**
+- **The trade in three parts (10:35, 10:36 and 10:37pm):** same profit per trade with 20% smaller swings. In your plan 76 instead of 71 in 100 accounts got paid, but the first year brought 7% less money and the first payout came 11 days later. A funded account needs the big swings: its losses are capped, and you keep 80% of the gains.
+- **Three parts only in the challenge:** about 2.5% more money and one day sooner, but just 1 to 2 in 100 more accounts paid, and slightly more own cash. Too little for three orders a day.
+- **Oil or currencies on the messy evenings:** not worth testing. With our small stop, costs would take about 0.15 to 0.3 stops of every trade (oil's spread is my estimate), against 0.05 on the US100. The nine other markets I tested before never earned enough to pay that.
+
 **Third search of 30 December (only the first year, your plan and the ten other $10K accounts):**
 - **The mirror (the other side of every trade):** wins 81% of the evenings and still loses, because each loss is 8 times a win. One try passes 0% to 1% of the challenges, and only 6% to 9% if the bot's edge were completely gone. Your bot passes 63% / 77%. Only on messy mornings, where the bot doesn't trade: 9% / 13% pass, but only 1% to 2% get paid within a year. Eight other versions with other stops and targets lost money in 2016-23 too. Having one account take the opposite side of another is banned.
 - **FundingPips first, another firm second:** less money and more own cash than FundingPips twice at all ten ($2,071 to $2,676 / $3,057 to $3,595 against $2,877 / $3,748 in the first year).

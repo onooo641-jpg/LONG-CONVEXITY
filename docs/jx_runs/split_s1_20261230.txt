@@ -4,5 +4,5 @@ E3        first year  2,489 (typical  2,357) | paid 75.8% | day  98, by 45/90 17
 E3=       first year  2,446 (typical  2,305) | paid 75.7% | day  99, by 45/90 17%/46% | own cash 113.7 | below zero 26% | -
 W3        first year  2,521 (typical  2,348) | paid 71.9% | day  88, by 45/90 21%/51% | own cash 117.0 | below zero 30% | -
 W3=       first year  2,721 (typical  2,558) | paid 73.0% | day  85, by 45/90 22%/52% | own cash 116.1 | below zero 29% | ok
-E3@.016   first year  2,568 (typical  2,483) | paid 74.6% | day  85, by 45/90 22%/53% | own cash 114.6 | below zero 27% | -
-E3=@.016  first year  2,510 (typical  2,434) | paid 74.4% | day  85, by 45/90 21%/52% | own cash 115.0 | below zero 28% | -
+E3@.016   first year  2,550 (typical  2,415) | paid 74.6% | day  85, by 45/90 22%/53% | own cash 114.5 | below zero 27% | -
+E3=@.016  first year  2,497 (typical  2,371) | paid 74.4% | day  85, by 45/90 21%/52% | own cash 114.9 | below zero 27% | -

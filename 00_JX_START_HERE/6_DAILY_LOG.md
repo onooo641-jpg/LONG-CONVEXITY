@@ -5,6 +5,9 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 30 Dec
 
+- **Fourth search: the first year again, all three goals.** Result: nothing passed, your plan and the ten others stay as they are.
+  - **Splitting the trade into three parts** makes more accounts reach a payout (76 instead of 71 in 100) but costs 7% of the money and 11 days. Used only in the challenge, it gains too little ([details](4_WHAT_FAILED.md)).
+  - **A second market for the messy evenings** (oil, currencies): costs would be about 3 to 6 times higher than on the US100. Not worth buying prices for.
 - **Third search: again only the first year, and the mirror you asked about.** Result:
   - **The mirror fails.** Taking the other side of every trade wins 81% of the evenings but loses money, and passes 0% to 1% of the challenges. FundingPips first and another firm second is worse too, at all ten.
   - **Trade sizes at the ten others:** one small gain at Audacity (+0.8% in the first year), a choice at CMC (4% more money, first payout 2 to 3 days later in 2016-23) and at AIFO (3 in 100 more accounts paid), seven unchanged.
