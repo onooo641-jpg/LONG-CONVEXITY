@@ -43,7 +43,7 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 
 **When you buy (new, 29 Dec): download [OpeningDriveBot.zip](OpeningDriveBot.zip) again**, extract it, and double-click START in the new folder. It holds the new challenge settings. Leave the trial as it is.
 
-**After the first winning trade** (your decision, 30 Dec): send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
+**After the first winning trade** (your decision, 30 Dec), or when the trial ends without one: send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
 
 **What you still do yourself:** buy, reset, verify your ID, log in to MT5, and press the payout button. Never type a password anywhere except in MT5 and on FundingPips' own site.
 

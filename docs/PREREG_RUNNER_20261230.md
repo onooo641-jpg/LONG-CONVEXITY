@@ -57,3 +57,10 @@ The gain of B should come from the firm's pass line, not from days that happened
 - The stage 2 block of Blueberry Flex was repeated: identical to the last digit.
 - In stage 1 and 2 the later account after a payout (Blueberry Prime, EXTRAS) also ran without a target. B failed at Prime on its own, so as adopted **only the Flex challenge changes**; Prime keeps its files. This narrower version (`s2first`) must meet the same stage 2 limits on the fresh seeds 2671-2676, otherwise nothing is adopted.
 - Settings file: `InpK` 50 in the Blueberry Flex $10K challenge file. Must equal "no target" in the simulator (0 differences, `tests/test_runner_files.py`).
+
+## Result of Amendment 2 (30 Dec 2026, `docs/jx_runs/runner_s2first_20261230.txt`, `runner_file_20261230.txt`, `runner_table_20261230.txt`)
+- **PASS, adopted.** Average of the four cells on fresh seeds: year 1 +13.9%, first money 14 days sooner, 0.7 points more paid within a year, long run +9.7%. Own cash on average $617 -> $592 (2016-23) and $419 -> $422 (2024-26). Full edge +14.1 / +5.0%, bad stops +31.8 / +25.4%, mirrored path +13.1 / +5.2%.
+- Settings file: 0 of 120 histories differ between `InpK` 50 and "no target"; `InpK` 8 against "no target" differs in 119 (so the check can fail).
+- New row on Jx's pages (seeds 311-314): $1,484 / $2,077 a year (was 1,327 / 1,980), first money day 164 / 149 (186 / 168), first payout $297 / $234. Typical own cash $465 / $394 (474 / 333): on that draw 2024-26 is $61 higher, on the test's own draws the average is level.
+- With one try only ($158): paid 27.6 / 39.6%, first year $258 / $604 (before 26 / 44%, $238 / $672): with a single try 2024-26 is a little worse.
+- Repeats: `s2first` and `table` identical.
