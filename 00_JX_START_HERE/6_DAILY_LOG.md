@@ -5,7 +5,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 30 Dec
 
-- **Fourth search: the first year again, all three goals.** Result: nothing passed, your plan and the ten others stay as they are.
+- **Fourth search: the first year again, all three goals.** Result: one sure gain, a cheaper way to get paid. No trading idea passed, so the bot's settings stay as they are.
+  - **Payout in USDT through Hata to your bank: confirmed.** Your plan +$40 to +$116 in the first year, and no more waiting for $500 (8 to 13 days). The ten others +1.0% to +4.4% where the firm pays in a coin Hata takes. Own money stays the same ([steps](2_BOT_SETUP.md#get-paid-prepare-this-before-the-first-payout-30-dec)).
   - **Splitting the trade into three parts** makes more accounts reach a payout (76 instead of 71 in 100) but costs 7% of the money and 11 days. Used only in the challenge, it gains too little ([details](4_WHAT_FAILED.md)).
   - **A second market for the messy evenings** (oil, currencies): costs would be about 3 to 6 times higher than on the US100. Not worth buying prices for.
 - **Third search: again only the first year, and the mirror you asked about.** Result:

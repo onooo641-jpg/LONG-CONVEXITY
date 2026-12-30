@@ -1,0 +1,77 @@
+
+## FundingPips Flex 10K
+   as counted: $10 + 2%             first year 2,815 / 3,736 (+0.0% / +0.0%) | typical 2,685 / 3,835 | payout day 64 / 64 | within a year 73% / 87% | own cash 116.4 / 104.3 | below zero 28% / 14%
+   Hata, order book: $1 + 1.1%      first year 2,915 / 3,852 (+3.6% / +3.1%) | typical 2,804 / 3,965 | payout day 64 / 64 | within a year 73% / 87% | own cash 116.4 / 104.2 | below zero 28% / 14%
+   Hata, both buttons: $1 + 1.8%    first year 2,888 / 3,826 (+2.6% / +2.4%) | typical 2,772 / 3,932 | payout day 64 / 64 | within a year 73% / 87% | own cash 116.5 / 104.2 | below zero 28% / 14%
+   order book, firm takes $5        first year 2,884 / 3,816 (+2.4% / +2.2%) | typical 2,761 / 3,920 | payout day 64 / 64 | within a year 73% / 87% | own cash 116.5 / 104.3 | below zero 28% / 14%
+   both buttons, firm takes $5      first year 2,855 / 3,785 (+1.4% / +1.3%) | typical 2,722 / 3,888 | payout day 64 / 64 | within a year 73% / 87% | own cash 116.5 / 104.3 | below zero 28% / 14%
+
+## Finotive 1-Phase 10K
+   as counted: $10 + 2%             first year 2,220 / 3,223 (+0.0% / +0.0%) | typical 1,229 / 3,243 | payout day 43 / 46 | within a year 64% / 78% | own cash 169.3 / 165.7 | below zero 45% / 28%
+   Hata, order book: $1 + 1.1%      first year 2,318 / 3,339 (+4.4% / +3.6%) | typical 1,337 / 3,368 | payout day 43 / 46 | within a year 64% / 78% | own cash 168.7 / 165.5 | below zero 44% / 28%
+   Hata, both buttons: $1 + 1.8%    first year 2,294 / 3,305 (+3.3% / +2.5%) | typical 1,314 / 3,337 | payout day 43 / 46 | within a year 64% / 78% | own cash 168.8 / 165.5 | below zero 44% / 28%
+   order book, firm takes $5        first year 2,286 / 3,295 (+3.0% / +2.2%) | typical 1,296 / 3,321 | payout day 43 / 46 | within a year 64% / 78% | own cash 169.0 / 165.7 | below zero 44% / 28%
+   both buttons, firm takes $5      first year 2,255 / 3,264 (+1.6% / +1.3%) | typical 1,266 / 3,285 | payout day 43 / 46 | within a year 64% / 78% | own cash 169.1 / 165.6 | below zero 45% / 28%
+
+## Blueberry Prime 10K
+   as counted: $10 + 2%             first year 2,025 / 2,753 (+0.0% / +0.0%) | typical 802 / 2,761 | payout day 70 / 73 | within a year 58% / 73% | own cash 175.8 / 174.8 | below zero 45% / 29%
+   Hata, order book: $1 + 1.1%      first year 2,099 / 2,845 (+3.6% / +3.3%) | typical 932 / 2,890 | payout day 70 / 73 | within a year 58% / 73% | own cash 176.2 / 175.0 | below zero 45% / 29%
+   Hata, both buttons: $1 + 1.8%    first year 2,080 / 2,821 (+2.7% / +2.5%) | typical 907 / 2,866 | payout day 70 / 73 | within a year 58% / 73% | own cash 176.2 / 174.9 | below zero 45% / 29%
+   order book, firm takes $5        first year 2,071 / 2,810 (+2.3% / +2.0%) | typical 844 / 2,842 | payout day 70 / 73 | within a year 58% / 73% | own cash 176.1 / 174.8 | below zero 45% / 29%
+   both buttons, firm takes $5      first year 2,049 / 2,783 (+1.2% / +1.1%) | typical 849 / 2,799 | payout day 70 / 73 | within a year 58% / 73% | own cash 176.1 / 174.8 | below zero 45% / 29%
+
+## Blueberry Flex 10K
+   as counted: $10 + 2%             first year 1,303 / 1,608 (+0.0% / +0.0%) | typical 473 / 1,162 | payout day 113 / 116 | within a year 64% / 75% | own cash 215.7 / 206.2 | below zero 42% / 32%
+   Hata, order book: $1 + 1.1%      first year 1,355 / 1,677 (+4.0% / +4.3%) | typical 517 / 1,237 | payout day 113 / 116 | within a year 64% / 75% | own cash 215.7 / 206.4 | below zero 42% / 31%
+   Hata, both buttons: $1 + 1.8%    first year 1,340 / 1,660 (+2.9% / +3.3%) | typical 509 / 1,220 | payout day 113 / 116 | within a year 64% / 75% | own cash 215.8 / 206.2 | below zero 42% / 31%
+   order book, firm takes $5        first year 1,335 / 1,652 (+2.5% / +2.7%) | typical 499 / 1,201 | payout day 113 / 116 | within a year 64% / 75% | own cash 215.7 / 206.1 | below zero 42% / 31%
+   both buttons, firm takes $5      first year 1,322 / 1,636 (+1.5% / +1.8%) | typical 491 / 1,187 | payout day 113 / 116 | within a year 64% / 75% | own cash 215.7 / 206.2 | below zero 42% / 31%
+
+## WSFunded Ultra 10K
+   as counted: $10 + 2%             first year 2,045 / 2,759 (+0.0% / +0.0%) | typical 1,278 / 2,768 | payout day 64 / 70 | within a year 62% / 76% | own cash 141.3 / 137.1 | below zero 42% / 26%
+   Hata, order book: $1 + 1.1%      first year 2,120 / 2,850 (+3.7% / +3.3%) | typical 1,393 / 2,871 | payout day 64 / 70 | within a year 62% / 76% | own cash 141.1 / 137.2 | below zero 41% / 26%
+   Hata, both buttons: $1 + 1.8%    first year 2,099 / 2,827 (+2.6% / +2.5%) | typical 1,358 / 2,848 | payout day 64 / 70 | within a year 62% / 76% | own cash 141.2 / 137.2 | below zero 41% / 26%
+   order book, firm takes $5        first year 2,096 / 2,819 (+2.5% / +2.2%) | typical 1,354 / 2,836 | payout day 64 / 70 | within a year 62% / 76% | own cash 141.2 / 137.2 | below zero 41% / 26%
+   both buttons, firm takes $5      first year 2,071 / 2,794 (+1.2% / +1.3%) | typical 1,310 / 2,814 | payout day 64 / 70 | within a year 62% / 76% | own cash 141.2 / 137.2 | below zero 41% / 26%
+
+## BrightFunded 10K
+   as counted: $10 + 2%             first year 1,814 / 2,535 (+0.0% / +0.0%) | typical 621 / 2,289 | payout day 63 / 66 | within a year 59% / 72% | own cash 164.1 / 162.3 | below zero 46% / 32%
+   Hata, order book: $1 + 1.1%      first year 1,880 / 2,629 (+3.7% / +3.7%) | typical 695 / 2,403 | payout day 63 / 66 | within a year 59% / 72% | own cash 164.1 / 162.1 | below zero 46% / 31%
+   Hata, both buttons: $1 + 1.8%    first year 1,862 / 2,605 (+2.7% / +2.8%) | typical 684 / 2,369 | payout day 63 / 66 | within a year 59% / 72% | own cash 164.1 / 162.0 | below zero 46% / 32%
+   order book, firm takes $5        first year 1,858 / 2,595 (+2.5% / +2.4%) | typical 669 / 2,348 | payout day 63 / 66 | within a year 59% / 72% | own cash 164.2 / 162.0 | below zero 46% / 32%
+   both buttons, firm takes $5      first year 1,838 / 2,572 (+1.3% / +1.5%) | typical 658 / 2,323 | payout day 63 / 66 | within a year 59% / 72% | own cash 164.2 / 162.1 | below zero 46% / 32%
+
+## FXIFY Pay Later 200K 10K
+   as counted: $10 + 2%             first year 1,832 / 2,255 (+0.0% / +0.0%) | typical 1,307 / 1,859 | payout day 99 / 101 | within a year 77% / 91% | own cash 119.8 / 107.9 | below zero 28% / 14%
+   Hata, order book: $1 + 1.1%      first year 1,895 / 2,322 (+3.4% / +3.0%) | typical 1,359 / 1,914 | payout day 99 / 101 | within a year 77% / 91% | own cash 119.6 / 107.3 | below zero 28% / 14%
+   Hata, both buttons: $1 + 1.8%    first year 1,879 / 2,300 (+2.5% / +2.0%) | typical 1,346 / 1,892 | payout day 99 / 101 | within a year 77% / 91% | own cash 119.6 / 107.4 | below zero 28% / 14%
+   order book, firm takes $5        first year 1,875 / 2,297 (+2.4% / +1.9%) | typical 1,337 / 1,891 | payout day 99 / 101 | within a year 77% / 91% | own cash 119.7 / 107.5 | below zero 28% / 14%
+   both buttons, firm takes $5      first year 1,854 / 2,278 (+1.2% / +1.0%) | typical 1,324 / 1,872 | payout day 99 / 101 | within a year 77% / 91% | own cash 119.7 / 107.6 | below zero 28% / 14%
+
+## FTMO Swing 10K
+   as counted: $10 + 2%             first year 2,431 / 3,233 (+0.0% / +0.0%) | typical 1,510 / 2,997 | payout day 74 / 84 | within a year 68% / 81% | own cash 152.0 / 144.5 | below zero 36% / 20%
+   Hata, order book: $1 + 1.1%      first year 2,511 / 3,347 (+3.3% / +3.5%) | typical 1,601 / 3,127 | payout day 74 / 84 | within a year 68% / 81% | own cash 151.8 / 144.5 | below zero 35% / 20%
+   Hata, both buttons: $1 + 1.8%    first year 2,486 / 3,313 (+2.2% / +2.5%) | typical 1,581 / 3,090 | payout day 74 / 84 | within a year 68% / 81% | own cash 151.8 / 144.5 | below zero 36% / 20%
+   order book, firm takes $5        first year 2,481 / 3,306 (+2.0% / +2.3%) | typical 1,573 / 3,075 | payout day 74 / 84 | within a year 68% / 81% | own cash 151.9 / 144.6 | below zero 36% / 20%
+   both buttons, firm takes $5      first year 2,458 / 3,279 (+1.1% / +1.4%) | typical 1,545 / 3,050 | payout day 74 / 84 | within a year 68% / 81% | own cash 151.9 / 144.5 | below zero 36% / 20%
+
+## AIFO 2-Step 10K
+   as counted: $10 + 2%             first year 2,731 / 3,796 (+0.0% / +0.0%) | typical 1,812 / 3,478 | payout day 50 / 56 | within a year 66% / 79% | own cash 134.4 / 129.1 | below zero 39% / 23%
+   Hata, order book: $1 + 1.1%      first year 2,811 / 3,907 (+2.9% / +2.9%) | typical 1,909 / 3,596 | payout day 50 / 56 | within a year 66% / 79% | own cash 134.1 / 128.7 | below zero 38% / 23%
+   Hata, both buttons: $1 + 1.8%    first year 2,782 / 3,873 (+1.9% / +2.0%) | typical 1,884 / 3,566 | payout day 50 / 56 | within a year 66% / 79% | own cash 134.2 / 128.8 | below zero 38% / 23%
+   order book, firm takes $5        first year 2,786 / 3,869 (+2.0% / +1.9%) | typical 1,880 / 3,548 | payout day 50 / 56 | within a year 66% / 79% | own cash 134.3 / 128.9 | below zero 38% / 23%
+   both buttons, firm takes $5      first year 2,758 / 3,835 (+1.0% / +1.0%) | typical 1,848 / 3,525 | payout day 50 / 56 | within a year 66% / 79% | own cash 134.4 / 128.9 | below zero 38% / 23%
+
+## CMC Direct 10K
+   as counted: $10 + 2%             first year 2,750 / 3,549 (+0.0% / +0.0%) | typical 1,778 / 3,377 | payout day 46 / 53 | within a year 66% / 81% | own cash 205.3 / 198.3 | below zero 39% / 26%
+   Hata, order book: $1 + 1.1%      first year 2,838 / 3,666 (+3.2% / +3.3%) | typical 1,858 / 3,499 | payout day 46 / 53 | within a year 66% / 81% | own cash 205.2 / 198.1 | below zero 39% / 26%
+   Hata, both buttons: $1 + 1.8%    first year 2,813 / 3,635 (+2.3% / +2.4%) | typical 1,838 / 3,453 | payout day 46 / 53 | within a year 66% / 81% | own cash 205.3 / 198.1 | below zero 39% / 26%
+   order book, firm takes $5        first year 2,813 / 3,630 (+2.3% / +2.3%) | typical 1,838 / 3,432 | payout day 46 / 53 | within a year 66% / 81% | own cash 205.4 / 198.3 | below zero 39% / 26%
+   both buttons, firm takes $5      first year 2,786 / 3,594 (+1.3% / +1.3%) | typical 1,818 / 3,417 | payout day 46 / 53 | within a year 66% / 81% | own cash 205.5 / 198.1 | below zero 39% / 26%
+
+## Audacity 2-Step 10K
+   as counted: $10 + 2%             first year 2,576 / 3,709 (+0.0% / +0.0%) | typical 1,712 / 3,480 | payout day 52 / 56 | within a year 62% / 74% | own cash 143.9 / 138.6 | below zero 42% / 28%
+   Hata, order book: $1 + 1.1%      first year 2,659 / 3,810 (+3.2% / +2.7%) | typical 1,829 / 3,584 | payout day 52 / 56 | within a year 62% / 74% | own cash 143.9 / 138.6 | below zero 41% / 28%
+   Hata, both buttons: $1 + 1.8%    first year 2,630 / 3,781 (+2.1% / +1.9%) | typical 1,781 / 3,556 | payout day 52 / 56 | within a year 62% / 74% | own cash 143.8 / 138.6 | below zero 42% / 28%
+   order book, firm takes $5        first year 2,630 / 3,781 (+2.1% / +1.9%) | typical 1,769 / 3,558 | payout day 52 / 56 | within a year 62% / 74% | own cash 143.9 / 138.7 | below zero 42% / 28%
+   both buttons, firm takes $5      first year 2,606 / 3,747 (+1.2% / +1.0%) | typical 1,749 / 3,529 | payout day 52 / 56 | within a year 62% / 74% | own cash 143.9 / 138.7 | below zero 42% / 28%

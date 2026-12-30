@@ -57,18 +57,20 @@ Only you can buy, reset, log in and press the payout button. How FundingPips boo
 
 **So the PC now tells you, on the day:** when to ask for a payout (from $100 of profit; before, it only spoke up at $300), and what to click after you pass. One click was missing on these pages: a new funded account can't trade until you press **Set Reward Cycle: Bi-Weekly 80%**. You get this with the ZIP you download again on the day you buy.
 
-**And how the payout reaches you.** My figures take $10 + 2% off every payout and let it arrive after 5 working days, FundingPips' slowest time for crypto or bank. Your plan, first year:
+**And how the payout reaches you: a cheaper way is now confirmed.** My figures take $10 + 2% off every payout and let it arrive after 5 working days, FundingPips' slowest time. Your plan, first year:
 
 | Payout route | Money in the first year | Typical day of the first payout |
 |---|---|---|
 | As counted | $2,815 / $3,736 | 64 |
-| Half the cost | +2.8% / +2.5% | 64 |
-| Nothing taken off | +5.2% / +4.5% | 64 |
-| There after 2 working days | +2.1% / +1.3% | 59 |
+| **USDT to Hata, then your bank** | **+$40 to +$116 (+1.3% to +3.6%)** | 64 |
 | Normal card, slowest case (8 working days) | -2.1% / -1.6% | 67 |
 | Only by bank: wait until the payout is $500 | +0.6% / +1.1% | 72 / 77 |
 
-So take the cheapest route the request page offers. About half of the first payouts are under $500, and then only crypto or card is possible. If neither works for you, waiting for $500 costs no money on average, but the first payout comes 8 to 13 days later and 4 to 6 in 100 fewer accounts get paid within a year. From the second payout on you can wait for $500 and use the bank at no cost ([how to prepare](2_BOT_SETUP.md#get-paid-prepare-this-before-the-first-payout-30-dec)).
+Any route: if the money is there after 2 working days instead of 5, another +2.1% / +1.3% and day 59.
+
+**What to do:** open Hata Malaysia and Hata Global while the challenge runs ([steps](2_BOT_SETUP.md#get-paid-prepare-this-before-the-first-payout-30-dec)). About half of the first payouts are under $500, and those can't go to a bank. With Hata you don't have to wait for $500. FundingPips doesn't publish what it takes off a crypto payout; the lower end assumes $5.
+
+**The ten others gain the same way,** +1.0% to +4.4% in the first year, where the firm pays in a coin Hata takes. Confirmed on the firms' own pages: BrightFunded and Blueberry (both accounts). WSFunded, FTMO and AIFO pay in crypto too, the network shows at the request; AIFO only if you bought in crypto. Audacity and Finotive don't name the coin. CMC pays the sending cost itself on at least one route. FXIFY pays Malaysia through Rise.
 
 **The mirror (the other side of every trade): no.** It wins 81% of the evenings but still loses money, because each loss is 8 times a win. One try passes 0% to 1% of the challenges, and only 6% to 9% if the bot's edge were completely gone. Your bot passes 63% / 77%.
 

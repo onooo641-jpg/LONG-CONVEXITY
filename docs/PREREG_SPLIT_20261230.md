@@ -18,7 +18,7 @@ Known at each decision: closed 1-minute bars before the entry minute, the 20 ear
 **If nothing passes stage 1:** closed, no other split.
 
 ## Result stage 1 (30 Dec 2026): FAIL, all three arms (`docs/jx_runs/split_s1_20261230.txt`)
-Single trade: first year $2,668, paid within a year 71.4%, day 87, own cash $118. E3: $2,489, 75.8%, day 98, $114. E3 at 1.6%: $2,568, 74.6%, day 85, $115. W3: $2,521, 71.9%, day 88, $117 (only its equal-average version passes: +2.0%, +1.6 points). Equal averages give the same picture. Closed as registered.
+Single trade: first year $2,668, paid within a year 71.4%, day 87, own cash $118. E3: $2,489, 75.8%, day 98, $114. E3 at 1.6%: $2,550, 74.6%, day 85, $115 (corrected: the first output said $2,568, because it also used 1.6% in the challenges after the first payout; the other arms came out identical in the repeat). W3: $2,521, 71.9%, day 88, $117 (only its equal-average version passes: +2.0%, +1.6 points). Equal averages give the same picture. Closed as registered.
 **What it showed:** the split lifts the chance of a payout by 3 to 4 points but costs money. The likely reason is the funded account: its losses are capped and 80% of its gains are paid, so swings help there, while in the challenge steadiness helps.
 
 # SPLIT2 (30 Dec 2026): three entries only in the challenge
