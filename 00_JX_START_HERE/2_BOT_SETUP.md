@@ -31,7 +31,7 @@ If you forget something, nothing breaks: it keeps trading with the old settings,
 - **After you pass, the same day:** sign the agreement they email you. As soon as the account shows **New**, click **Set Reward Cycle** and take **Bi-Weekly 80%**. You can't change it later, and without this click the account can't trade.
 - **Log in to the funded account in MT5 the same day,** before 10pm if you can. The bot's first trade that evening starts the 14 days until your first payout.
 - **Ask for every payout on the day the PC tells you** (dashboard: **Rewards > Request Reward**, all of it). One day late each time costs about 2% of the first year, a week 9% to 13%.
-- **Payout under $500:** take **crypto** (USDT or USDC) or a card if it is offered. Bank transfer and Rise start at $500.
+- **How to get paid:** from $500 by bank transfer or Rise. Under $500 only by **crypto** or **card**. Take the cheapest one the page offers; a request can't be changed afterwards. Prepare it [before the first payout](#get-paid-prepare-this-before-the-first-payout-30-dec).
 - **Before you ask for a payout:** no open trade, and at least 15 minutes after the last one closed.
 
 **Get the messages on your phone (once, 2 minutes, recommended):**
@@ -56,6 +56,15 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 - If the PC or MT5 was restarted: log in to Windows. The bot comes back at the next wake-up, or right away if you double-click START (new, 29 Dec: also while a trade is open).
 - If the trial isn't $10K, START adjusts the size by itself.
 - **Tested (26 Dec)** on a Windows server with a real MT5: installing MT5, trial, bought account, reset, passed, two payouts, a restart. Always the right settings and exactly one bot. The logins were simulated. The same steps without anybody at the PC: tested 27 Dec. The new messages (what to click after you pass, the day to ask for a payout): tested 30 Dec. Clean mornings only until the first payout, and the switch back: tested 29 Dec, all checks passed. A real FundingPips trial login: worked on 27 Dec (in MT5 search for **FundingPips**, take **FundingPips Corp**, existing account, server **FundingPips-Trial**). **Not tested:** a real trade there, how FundingPips books a payout, a real phone message, and whether your PC wakes up (START offers that test the first time).
+
+## Get paid: prepare this before the first payout (30 Dec)
+About half of the first payouts are under $500, and those can't go to a bank. You have about two months, so sort this out while the challenge runs.
+
+1. **Card:** the easiest, if it's offered to you. Only Visa or Mastercard in your own name, and only in some countries; I couldn't confirm Malaysia. You see it on the request page. After approval it takes 1 to 5 working days.
+2. **Crypto:** FundingPips sends only **USDT or USDC on the ERC20 (Ethereum) network**. **On any other network the money is lost.** You need your own account at an exchange registered in Malaysia (Hata, Luno, MX Global, SINEGY or Kinetic). Before you use it, check two things there: the **Receive** screen shows USDT or USDC **on ERC20**, and you can sell it for ringgit. Hata looks the most likely, but I found no source that confirms both for any of them.
+3. **Neither works? Wait for $500 and use your bank.** Tell me, and I make a settings file that keeps trading until $625 of profit (your 80% is $500). The first year brings the same money on average, but the first payout comes 8 to 13 days later, and 4 to 6 in 100 fewer accounts reach one within a year.
+
+**From the second payout on you can wait for $500 and use the bank at no cost.** That needs the same kind of file, because today's one stops trading at +3% until you are paid. FundingPips doesn't publish what crypto or card costs, so look at the amount before you confirm.
 
 ## See the trade on TradingView (optional, 29 Dec)
 
@@ -95,7 +104,7 @@ Leave "Clean mornings only" off during the free trial. Turn it on for the paid a
 - The **Experts** tab at the bottom shows no red errors.
 
 ## Other $10K accounts: which file, when (29 Dec)
-Only if you buy there. **If the first account there fails before a payout, make the next one FundingPips' $10K (new, 30 Dec),** set up as at the top of this page: more money and less own cash than a second try at the same firm at all ten, and a better chance at nine ([table](1_DASHBOARD.md#new-on-30-december-your-first-year)). Tell me before you buy it, so I count the lost fee.
+Only if you buy there. **If the first account there fails before a payout, make the next one FundingPips' $10K (new, 30 Dec),** set up as at the top of this page: more money and less own cash than a second try at the same firm at all ten, and a better chance at nine ([table](1_DASHBOARD.md#new-on-30-december-your-first-year)). Tell me before you buy it, so I count the lost fee. **Audacity (30 Dec):** 1.4% instead of 1.8% on the funded account until the first payout is a little better (+0.8% in the first year). CMC and AIFO have a [choice](1_DASHBOARD.md#new-on-30-december-your-first-year). I make those files when you start there.
 
 **Download the files again from [`presets/`](presets/), several changed on 29 December.** Load the next file on a day with no open trade. Once an account at that firm has paid you, every later account there uses the "after the first payout" file from its first funded day.
 

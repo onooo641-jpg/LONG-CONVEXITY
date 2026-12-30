@@ -11,11 +11,11 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 |---|---|---|
 | Chance of a payout before the $154 is gone | **71%** | **88%** |
 | If it comes, typical day after buying | 67 (59 if FundingPips is quick) | 63 (57) |
-| If it comes, typical amount | $515 ($459) | $460 ($420) |
+| If it comes, typical amount (the transfer takes about $20 of it) | $515 ($459) | $460 ($420) |
 | Paid by day 45 / 60 / 90 / 120 | 21 / 32 / 50 / 61% | 23 / 43 / 64 / 76% |
-| Money after a year, average (years without a payout count as a loss) | **$2,829** | **$3,907** |
+| Money after a year, average, after card and payout fees (years without a payout count as a loss) | **$2,804** | **$3,742** |
 | Below zero after a year | 31% | 12% |
-| Later years, failed accounts bought again | $4,989 a year | $5,471 a year |
+| Later years, failed accounts bought again, before card and payout fees | $4,989 a year | $5,471 a year |
 
 **You need $128 to $145:** $60 for the first try with `XMAS22` (or $77), and $68 only if it fails and you reset within 7 days. If both tries fail, stop.
 
@@ -47,7 +47,7 @@ First figure: a market like 2016-23, second: like 2024-26. "Below zero" means bo
 Only you can buy, reset, log in and press the payout button. How FundingPips books a payout in MT5 is not confirmed yet: if the money has arrived and `BOT STATUS.txt` still says "before the first payout", double-click START once.
 
 ## New on 30 December: your first year
-**Your plan stays as it is, and it still earns the most in the first year of all eleven accounts for the money you put in.** Nothing I tried on it today earned more, paid sooner or needed less than the $154 ([what failed](4_WHAT_FAILED.md)). What does count is clicking on time:
+**Your plan stays as it is, and it still earns the most in the first year of all eleven accounts for the money you put in.** Nothing I tried on it in three searches today earned more, paid sooner or needed less than the $154 ([what failed](4_WHAT_FAILED.md)). What does count is clicking on time:
 
 | If you click late | Money in the first year |
 |---|---|
@@ -56,6 +56,21 @@ Only you can buy, reset, log in and press the payout button. How FundingPips boo
 | A week late | 9% to 13% less |
 
 **So the PC now tells you, on the day:** when to ask for a payout (from $100 of profit; before, it only spoke up at $300), and what to click after you pass. One click was missing on these pages: a new funded account can't trade until you press **Set Reward Cycle: Bi-Weekly 80%**. You get this with the ZIP you download again on the day you buy.
+
+**And how the payout reaches you.** My figures take $10 + 2% off every payout and let it arrive after 5 working days, FundingPips' slowest time for crypto or bank. Your plan, first year:
+
+| Payout route | Money in the first year | Typical day of the first payout |
+|---|---|---|
+| As counted | $2,815 / $3,736 | 64 |
+| Half the cost | +2.8% / +2.5% | 64 |
+| Nothing taken off | +5.2% / +4.5% | 64 |
+| There after 2 working days | +2.1% / +1.3% | 59 |
+| Normal card, slowest case (8 working days) | -2.1% / -1.6% | 67 |
+| Only by bank: wait until the payout is $500 | +0.6% / +1.1% | 72 / 77 |
+
+So take the cheapest route the request page offers. About half of the first payouts are under $500, and then only crypto or card is possible. If neither works for you, waiting for $500 costs no money on average, but the first payout comes 8 to 13 days later and 4 to 6 in 100 fewer accounts get paid within a year. From the second payout on you can wait for $500 and use the bank at no cost ([how to prepare](2_BOT_SETUP.md#get-paid-prepare-this-before-the-first-payout-30-dec)).
+
+**The mirror (the other side of every trade): no.** It wins 81% of the evenings but still loses money, because each loss is 8 times a win. One try passes 0% to 1% of the challenges, and only 6% to 9% if the bot's edge were completely gone. Your bot passes 63% / 77%.
 
 **For the ten other accounts there is one good rule: if the first one fails, make the second one FundingPips.** Money for two tries with $10 to spare, all fees counted. Left: both tries there. Right: the second one at FundingPips.
 
@@ -71,11 +86,13 @@ Only you can buy, reset, log in and press the payout button. How FundingPips boo
 | BrightFunded | $207 -> $187 | 33% / 39% -> 48% / 54% | 35% / 42% -> **59% / 72%** | $599 / $843 -> **$1,814 / $2,535** | 74% / 65% -> 46% / 32% |
 | FXIFY | $182 -> $175 | 18% / 20% -> 30% / 34% | 83% / 94% -> 77% / 91% | $1,069 / $1,291 -> **$1,832 / $2,255** | 29% / 16% -> 28% / 14% |
 | Blueberry Flex | $328 -> $248 | 14% / 18% -> 22% / 22% | 46% / 59% -> **64% / 75%** | $344 / $737 -> **$1,303 / $1,608** | 66% / 52% -> 42% / 32% |
-| *Your plan, both tries at FundingPips* | *$154 at most* | *50% / 64%* | *71% / 88%* | *$2,829 / $3,907* | *31% / 12%* |
+| *Your plan, both tries at FundingPips* | *$154 at most* | *53% / 62%* | *73% / 87%* | *$2,815 / $3,736* | *28% / 14%* |
 
 - More money and less own cash at all ten, and a better chance at nine. Only **FXIFY** alone gets paid more often (its tries cost $5 each), but earns about 40% less.
 - Only at **CMC and Finotive** the first payout comes later: by day 45, 33% / 35% are paid at CMC instead of 47% / 49%, at Finotive 37% / 38% instead of 42% / 45%.
-- **Starting at FundingPips right away still earns the most,** so nothing changes for you. Only FXIFY first has a slightly better chance (77% / 91%), with 35% to 42% less money. (Your plan's line comes from the main table above, with other random histories.)
+- **Starting at FundingPips right away is still the best start,** so nothing changes for you. Only AIFO first comes close: 1% to 2% more in 2024-26, 3% to 4% less in 2016-23, but 7 to 8 points less chance and $16 more own money, and its commission isn't confirmed. FXIFY first has a slightly better chance (77% / 91%), with 35% to 40% less money.
+- **Corrected (30 Dec, evening):** your plan's line said $2,829 / $3,907. That was before card and payout fees, while the ten others were after them. Now all lines count them. (Small differences to the table at the top are chance: other random histories.)
+- **New trade sizes for the first account, now that the second one is FundingPips:** seven stay as they are. Audacity gets a little better with 1.4% instead of 1.8% on the funded account until the first payout (+0.8%). Two choices: CMC with 1.0% on clean mornings earns 4% more, but in 2016-23 the first payout came 2 to 3 days later. AIFO with 0.7% gets 3 in 100 more accounts paid for the same money. I make the file if you start there.
 - With no limit on the number of tries it passed at Blueberry Flex, WSFunded, BrightFunded and FTMO: in the worst of four checks 11% to 148% more in the first year, the first payout on average 6 to 43 days sooner, 25% to 57% less own cash. At the six others something got worse.
 - **A choice, not my advice:** three $5K accounts instead of two $10K, for the same $154. 86% / 96% get paid within a year instead of 74% / 88%, but the average first year is about a third lower ($1,955 / $2,350 instead of $2,843 / $3,703). It needs a $5K price of $52, which I only found on other websites.
 
@@ -168,7 +185,7 @@ Once your payouts are **$668 more than all fees** and an account ends, the next 
 It needs two things first: that CMC accepts Malaysia, and one check of its bot on a CMC login. Nothing to decide now.
 
 ### With $154, which account is best? All 11, same money
-$154 for each, or $158 where that buys a second try.
+$154 for each, or $158 where that buys a second try. Before card and payout fees, at all eleven.
 
 | $10K account | Tries it buys | Chance of a payout | Typical day | First payout | Average after a year |
 |---|---|---|---|---|---|

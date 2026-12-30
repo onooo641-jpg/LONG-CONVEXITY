@@ -5,6 +5,11 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 30 Dec
 
+- **Third search: again only the first year, and the mirror you asked about.** Result:
+  - **The mirror fails.** Taking the other side of every trade wins 81% of the evenings but loses money, and passes 0% to 1% of the challenges. FundingPips first and another firm second is worse too, at all ten.
+  - **Trade sizes at the ten others:** one small gain at Audacity (+0.8% in the first year), a choice at CMC (4% more money, first payout 2 to 3 days later in 2016-23) and at AIFO (3 in 100 more accounts paid), seven unchanged.
+  - **How the payout reaches you is worth 1% to 5% of the first year** ([table](1_DASHBOARD.md#new-on-30-december-your-first-year)). About half of the first payouts are under $500 and need crypto or a card. If neither works for you, waiting for $500 costs no money on average, but 8 to 13 days.
+  - **Mistake of mine, corrected:** in the first-year table your plan's line was before card and payout fees, the ten others after them. Now $2,815 / $3,736 instead of $2,829 / $3,907. FundingPips stays the best start, but AIFO first comes closer than I had said. The plan's table now also shows the first year after those fees: $2,804 / $3,742.
 - **Second search: only the first year (your plan and the ten other $10K accounts).** Result:
   - **Your plan: no change, it still earns the most in the first year.** Five ideas for it failed ([what failed](4_WHAT_FAILED.md)).
   - **The ten others: more money in the first year at all of them** if the second account is FundingPips instead of the same firm. For example WSFunded with money for two tries: paid within a year 45% / 54% before, **62% / 76%** now, average $1,216 / $1,542 before, **$2,045 / $2,759** now ([table](1_DASHBOARD.md#new-on-30-december-your-first-year)). At CMC and Finotive the first payout comes later.

@@ -3,6 +3,13 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Third search of 30 December (only the first year, your plan and the ten other $10K accounts):**
+- **The mirror (the other side of every trade):** wins 81% of the evenings and still loses, because each loss is 8 times a win. One try passes 0% to 1% of the challenges, and only 6% to 9% if the bot's edge were completely gone. Your bot passes 63% / 77%. Only on messy mornings, where the bot doesn't trade: 9% / 13% pass, but only 1% to 2% get paid within a year. Eight other versions with other stops and targets lost money in 2016-23 too. Having one account take the opposite side of another is banned.
+- **FundingPips first, another firm second:** less money and more own cash than FundingPips twice at all ten ($2,071 to $2,676 / $3,057 to $3,595 against $2,877 / $3,748 in the first year).
+- **New trade sizes for the first account at the ten others:** no gain worth having at Finotive, FTMO, FXIFY, WSFunded, BrightFunded and both Blueberrys. FXIFY could earn 11% more with bigger funded trades, but 6 in 100 fewer accounts would get paid. CMC and AIFO each trade one goal against another ([dashboard](1_DASHBOARD.md#new-on-30-december-your-first-year)).
+- **Holding the challenge trade overnight, and gold, Bitcoin or Ether as a second trade:** looked up again, both already failed earlier in December.
+- **Unused extras in the firms' own pages** (points, cashback, free retries): nothing that isn't counted already.
+
 **Second search of 30 December (only the first year, your plan and the ten other $10K accounts):**
 - **Second try of your plan at another firm:** no. After the first $77 no other account fits into the rest of your $154. And one try at FundingPips has the best chance of all eleven anyway (48% against 19% to 40%), and the second one costs only $68.
 - **Starting with a $5K account at FundingPips,** four versions inside the $154: 14% to 39% less money in the first year. Three $5K tries do raise the chance of a payout, so that is a choice on the [dashboard](1_DASHBOARD.md).
