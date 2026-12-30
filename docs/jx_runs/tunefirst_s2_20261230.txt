@@ -1,0 +1,45 @@
+
+## AIFO 2-Step 10K, own money $170: challenge as today | funded 0.70%, messy x0
+   16-23 slow 57%   today first year  2,728 (typical  1,805) | below zero  40% | first payout average day  300, paid by day 45/60/90/120/180/365: 29%/43%/55%/61%/64%/64% | two years  5,915
+                    new   first year  2,717 (typical  1,802) | below zero  39% | first payout average day  280, paid by day 45/60/90/120/180/365: 29%/43%/56%/63%/67%/67% | two years  5,978 | -0.4%, +20 days, +3.3%
+   16-23 quick 57%  today first year  2,987 (typical  2,016) | below zero  41% | first payout average day  299, paid by day 45/60/90/120/180/365: 35%/46%/57%/61%/63%/64% | two years  6,282
+                    new   first year  2,990 (typical  2,010) | below zero  40% | first payout average day  282, paid by day 45/60/90/120/180/365: 35%/46%/57%/63%/66%/66% | two years  6,356 | +0.1%, +18 days, +3.0%
+   16-23 slow full  first year 3,114 -> 3,055, paid within a year 66% -> 69%
+   16-23 slow bad   first year 2,544 -> 2,544, paid within a year 61% -> 65%
+   24-26 slow 57%   today first year  3,775 (typical  3,631) | below zero  21% | first payout average day  192, paid by day 45/60/90/120/180/365: 28%/47%/66%/75%/80%/81% | two years  8,525
+                    new   first year  3,764 (typical  3,529) | below zero  21% | first payout average day  180, paid by day 45/60/90/120/180/365: 27%/47%/67%/76%/82%/83% | two years  8,565 | -0.3%, +13 days, +2.1%
+   24-26 quick 57%  today first year  3,960 (typical  3,724) | below zero  24% | first payout average day  202, paid by day 45/60/90/120/180/365: 36%/51%/67%/74%/78%/79% | two years  8,740
+                    new   first year  4,006 (typical  3,754) | below zero  22% | first payout average day  184, paid by day 45/60/90/120/180/365: 36%/51%/68%/76%/80%/82% | two years  8,885 | +1.2%, +18 days, +2.9%
+   24-26 slow full  first year 4,570 -> 4,572, paid within a year 83% -> 85%
+   24-26 slow bad   first year 3,518 -> 3,524, paid within a year 76% -> 79%
+RESULT|AIFO 2-Step 10K|FAIL|challenge as today | funded 0.70%, messy x0|average of four cells: first year +0.1%, +17 days, paid within a year +2.8 points, two years +1.1%|16-23 slow 57%: first-year average; 16-23 slow 57%: typical first year; 16-23 quick 57%: typical first year; 16-23 slow full: first-year average; 16-23 slow bad: first-year average; 24-26 slow 57%: first-year average; 24-26 slow 57%: typical first year
+
+## Audacity 2-Step 10K, own money $170: challenge 2.40%, messy x1, phase 2 x1 | funded 1.40%, messy x0
+   16-23 slow 57%   today first year  2,574 (typical  1,524) | below zero  44% | first payout average day  338, paid by day 45/60/90/120/180/365: 24%/37%/51%/57%/58%/59% | two years  5,616
+                    new   first year  2,599 (typical  1,557) | below zero  44% | first payout average day  329, paid by day 45/60/90/120/180/365: 25%/39%/52%/58%/60%/60% | two years  5,693 | +1.0%, +9 days, +1.3%
+   16-23 quick 57%  today first year  3,000 (typical  1,924) | below zero  43% | first payout average day  318, paid by day 45/60/90/120/180/365: 32%/44%/55%/59%/61%/61% | two years  6,325
+                    new   first year  3,003 (typical  1,955) | below zero  43% | first payout average day  310, paid by day 45/60/90/120/180/365: 33%/45%/57%/60%/62%/62% | two years  6,354 | +0.1%, +8 days, +1.2%
+   16-23 slow full  first year 2,976 -> 2,990, paid within a year 60% -> 62%
+   16-23 slow bad   first year 2,441 -> 2,457, paid within a year 56% -> 57%
+   24-26 slow 57%   today first year  3,576 (typical  3,486) | below zero  27% | first payout average day  233, paid by day 45/60/90/120/180/365: 25%/42%/60%/70%/74%/75% | two years  7,885
+                    new   first year  3,638 (typical  3,530) | below zero  26% | first payout average day  223, paid by day 45/60/90/120/180/365: 27%/45%/62%/72%/76%/76% | two years  8,006 | +1.7%, +11 days, +1.4%
+   24-26 quick 57%  today first year  3,870 (typical  3,730) | below zero  28% | first payout average day  234, paid by day 45/60/90/120/180/365: 29%/45%/62%/70%/74%/74% | two years  8,404
+                    new   first year  3,886 (typical  3,734) | below zero  28% | first payout average day  225, paid by day 45/60/90/120/180/365: 31%/48%/63%/72%/75%/75% | two years  8,468 | +0.4%, +10 days, +1.3%
+   24-26 slow full  first year 4,509 -> 4,579, paid within a year 78% -> 80%
+   24-26 slow bad   first year 3,202 -> 3,263, paid within a year 70% -> 72%
+RESULT|Audacity 2-Step 10K|PASS|challenge 2.40%, messy x1, phase 2 x1 | funded 1.40%, messy x0|average of four cells: first year +0.8%, +9 days, paid within a year +1.3 points, two years +1.0%|
+
+## CMC Direct 10K, own money $242: challenge as today | funded 1.00%, messy x0
+   16-23 slow 57%   today first year  2,841 (typical  1,855) | below zero  40% | first payout average day  274, paid by day 45/60/90/120/180/365: 35%/45%/58%/63%/66%/67% | two years  6,373
+                    new   first year  2,897 (typical  1,915) | below zero  40% | first payout average day  277, paid by day 45/60/90/120/180/365: 34%/44%/57%/62%/66%/67% | two years  6,424 | +2.0%, -3 days, -0.2%
+   16-23 quick 57%  today first year  3,232 (typical  2,523) | below zero  39% | first payout average day  264, paid by day 45/60/90/120/180/365: 40%/50%/60%/64%/68%/68% | two years  7,030
+                    new   first year  3,274 (typical  2,529) | below zero  39% | first payout average day  266, paid by day 45/60/90/120/180/365: 39%/48%/59%/64%/67%/68% | two years  7,113 | +1.3%, -2 days, -0.1%
+   16-23 slow full  first year 3,195 -> 3,282, paid within a year 69% -> 69%
+   16-23 slow bad   first year 2,641 -> 2,688, paid within a year 64% -> 64%
+   24-26 slow 57%   today first year  3,563 (typical  3,482) | below zero  25% | first payout average day  189, paid by day 45/60/90/120/180/365: 33%/45%/62%/71%/78%/81% | two years  8,271
+                    new   first year  3,787 (typical  3,681) | below zero  24% | first payout average day  183, paid by day 45/60/90/120/180/365: 39%/49%/65%/74%/79%/82% | two years  8,702 | +6.3%, +6 days, +0.3%
+   24-26 quick 57%  today first year  3,955 (typical  3,831) | below zero  25% | first payout average day  186, paid by day 45/60/90/120/180/365: 36%/49%/64%/72%/79%/81% | two years  9,062
+                    new   first year  4,217 (typical  4,147) | below zero  24% | first payout average day  181, paid by day 45/60/90/120/180/365: 42%/53%/67%/74%/79%/81% | two years  9,580 | +6.6%, +6 days, +0.2%
+   24-26 slow full  first year 4,453 -> 4,727, paid within a year 84% -> 84%
+   24-26 slow bad   first year 3,261 -> 3,533, paid within a year 76% -> 77%
+RESULT|CMC Direct 10K|FAIL|challenge as today | funded 1.00%, messy x0|average of four cells: first year +4.0%, +2 days, paid within a year +0.1 points, two years +3.2%|16-23 slow 57%: average day; 16-23 slow 57%: paid by day 60; 16-23 quick 57%: average day; 16-23 quick 57%: paid by day 60
