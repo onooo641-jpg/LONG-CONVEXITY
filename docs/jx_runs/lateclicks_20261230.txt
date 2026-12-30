@@ -1,0 +1,16 @@
+16-23 the plan                                                   first year  2,570 (+0.0%), typical  2,331 | first payout day  64, $458 | paid by day 60 / 90 / 365: 36% / 52% / 73.2% | below zero 28%
+16-23 payouts asked only from +3% (what the PC said until today) first year  2,567 (-0.1%), typical  2,319 | first payout day  65, $536 | paid by day 60 / 90 / 365: 34% / 50% / 71.7% | below zero 29%
+16-23 every payout asked 1 day late                              first year  2,510 (-2.3%), typical  2,265 | first payout day  64, $465 | paid by day 60 / 90 / 365: 35% / 52% / 73.2% | below zero 28%
+16-23 3 days late                                                first year  2,429 (-5.5%), typical  2,170 | first payout day  66, $465 | paid by day 60 / 90 / 365: 33% / 51% / 73.2% | below zero 29%
+16-23 7 days late                                                first year  2,244 (-12.7%), typical  2,027 | first payout day  67, $495 | paid by day 60 / 90 / 365: 31% / 49% / 72.8% | below zero 29%
+16-23 funded account started 1 working day late                  first year  2,516 (-2.1%), typical  2,218 | first payout day  64, $493 | paid by day 60 / 90 / 365: 35% / 51% / 73.5% | below zero 28%
+16-23 3 working days late                                        first year  2,475 (-3.7%), typical  2,189 | first payout day  66, $461 | paid by day 60 / 90 / 365: 33% / 50% / 73.4% | below zero 28%
+16-23 5 working days late                                        first year  2,416 (-6.0%), typical  2,211 | first payout day  70, $455 | paid by day 60 / 90 / 365: 30% / 48% / 73.4% | below zero 28%
+24-26 the plan                                                   first year  3,604 (+0.0%), typical  3,684 | first payout day  64, $498 | paid by day 60 / 90 / 365: 42% / 63% / 87.2% | below zero 13%
+24-26 payouts asked only from +3% (what the PC said until today) first year  3,669 (+1.8%), typical  3,807 | first payout day  64, $516 | paid by day 60 / 90 / 365: 40% / 61% / 86.4% | below zero 14%
+24-26 every payout asked 1 day late                              first year  3,514 (-2.5%), typical  3,670 | first payout day  64, $498 | paid by day 60 / 90 / 365: 42% / 62% / 87.1% | below zero 14%
+24-26 3 days late                                                first year  3,403 (-5.6%), typical  3,484 | first payout day  65, $502 | paid by day 60 / 90 / 365: 40% / 61% / 87.1% | below zero 13%
+24-26 7 days late                                                first year  3,267 (-9.3%), typical  3,384 | first payout day  67, $502 | paid by day 60 / 90 / 365: 37% / 60% / 86.9% | below zero 13%
+24-26 funded account started 1 working day late                  first year  3,676 (+2.0%), typical  3,771 | first payout day  64, $497 | paid by day 60 / 90 / 365: 42% / 63% / 89.2% | below zero 11%
+24-26 3 working days late                                        first year  3,646 (+1.2%), typical  3,715 | first payout day  67, $489 | paid by day 60 / 90 / 365: 39% / 60% / 88.2% | below zero 12%
+24-26 5 working days late                                        first year  3,568 (-1.0%), typical  3,634 | first payout day  71, $498 | paid by day 60 / 90 / 365: 37% / 59% / 88.9% | below zero 11%

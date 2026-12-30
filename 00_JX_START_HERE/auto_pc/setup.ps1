@@ -14,6 +14,8 @@ $Sets = @{
     '4' = @{ Name = 'funded, payouts well above the fees';        Set = 'fundingpips10k_funded_once_300_ahead.set' }
 }
 $Inv = [Globalization.CultureInfo]::InvariantCulture
+# a message for the phone may have 245 characters
+$Reached = 'TARGET REACHED. FundingPips dashboard: ID check if still open, sign the agreement they email you, then at status New click Set Reward Cycle: Bi-Weekly 80%. Without that click it cannot trade. Log in to the new account in MT5 the same day.'
 # the settings of a stage. A bought challenge trades clean mornings only until the first payout has come (the owner's choice, 29 Dec 2026).
 function Get-Set([string]$Key, [int]$Challenges, [double]$Paid) { if ($Key -eq '1' -and $Challenges -ge 2 -and $Paid -le 0) { return $Sets['1c'] }; return $Sets[$Key] }
 
@@ -76,7 +78,7 @@ function Install-Files($T) {
 
 # what the log says about the account, in plain words
 function Get-Status([string[]]$Lines, [double]$Size) {
-    $n = 0; $sum = 0.0; $bal = 0.0; $last = ''; $say = 'Nothing to do. Leave MT5 open.'
+    $n = 0; $sum = 0.0; $bal = 0.0; $last = ''; $no = ''; $say = 'Nothing to do. Leave MT5 open.'
     foreach ($l in $Lines) {
         $f = $l.Split(',')
         if ($f.Count -lt 8 -or $f[1] -notmatch '^\d{4}\.') { continue }
@@ -86,17 +88,17 @@ function Get-Status([string[]]$Lines, [double]$Size) {
             $sum += $p; $bal = $b; $last = "$($f[1].Substring(0,10)) $($f[4]) $($p.ToString('+0.00;-0.00', $inv))"
             $say = 'Nothing to do. Leave MT5 open.'
         }
-        if ($f[3] -eq 'skip' -and $f[4] -like 'challenge target reached*') { $say = 'TARGET REACHED. Check the FundingPips dashboard. When you have the funded login: log in to it in MT5. The bot changes its settings by itself that evening.' }
+        if ($f[3] -eq 'skip' -and $f[4] -like 'challenge target reached*') { $say = $Reached }
         if ($f[3] -eq 'skip' -and $f[4] -like 'messy opening move*') {
             # on such a morning the bot stops before it looks at the target
-            if ($f[4] -like '*(challenge)*' -and $Size -gt 0 -and $bal -ge $Size * 1.12 - 0.005) { $say = 'TARGET REACHED. Check the FundingPips dashboard. When you have the funded login: log in to it in MT5. The bot changes its settings by itself that evening.' }
+            if ($f[4] -like '*(challenge)*' -and $Size -gt 0 -and $bal -ge $Size * 1.12 - 0.005) { $say = $Reached }
             elseif ($say -like 'Nothing*') { $say = 'Nothing to do. The last morning was messy, so the bot did not trade. That is normal. Leave MT5 open.' }
         }
         if ($f[3] -eq 'skip' -and $f[4] -like 'payout secured*') { $say = 'PAYOUT READY. Request it on the FundingPips dashboard as soon as it lets you. The bot notices by itself when it is paid.' }
-        if ($f[3] -eq 'entry' -and $f[4] -eq 'FAILED') { $say = 'PROBLEM: an order was refused. Send Claude FOR_CLAUDE.txt from the desktop.' }
+        if ($f[3] -eq 'entry' -and $f[4] -eq 'FAILED') { $no = $f[1]; $say = 'PROBLEM: an order was refused. Send Claude FOR_CLAUDE.txt from the desktop.' }
     }
     if ($bal -gt 0 -and $Size -gt 0 -and $bal -le $Size * 0.905) { $say = 'The account has probably FAILED. Check the FundingPips dashboard and tell Claude before you pay again.' }
-    return [pscustomobject]@{ Trades = $n; Sum = $sum; Balance = $bal; Last = $last; Say = $say }
+    return [pscustomobject]@{ Trades = $n; Sum = $sum; Balance = $bal; Last = $last; Say = $say; Refused = $no }
 }
 function Get-AllLines { @(foreach ($j in Find-Journals) { foreach ($o in @(Get-ChildItem (Join-Path $j.DirectoryName 'opening_drive_journal_*.csv') -ErrorAction SilentlyContinue)) { Get-Content $o.FullName } }) + @(Read-Journals) }
 
@@ -139,6 +141,24 @@ function Get-NewPayouts($Ops, [double]$Size, [string[]]$Have) {
         }
         if (-not $known) { "$($day.ToString('yyyy-MM-dd')),$((-0.8 * $o.Usd).ToString('0.00', $Inv)),auto $($o.When)" }
     }
+}
+# the balance now, and the day from which a payout can be asked for: 14 days after the first trade, later 14 days after the last payout was booked.
+# Times are New York times (the server is 7 hours ahead). $null = not known. The date on the FundingPips dashboard is what counts.
+function Get-PayInfo($A, $Old, [string[]]$Lines) {
+    if ($null -eq $A -or -not $Old['size'] -or $A['account'] -ne $Old['account'] -or -not @($A.ops).Count) { return $null }
+    $size = [double]::Parse($Old['size'], $Inv); $paid = @(Get-NewPayouts $A.ops $size @()); $fmt = 'yyyy.MM.dd HH:mm:ss'
+    $when = if ($paid.Count) { ($paid[-1] -split ',auto ')[1] } else { @($A.ops)[0].When }
+    $since = [DateTime]::ParseExact($when, $fmt, $Inv).AddHours(-7); $day = $null
+    if ($paid.Count) { $day = $since.Date.AddDays(14) } else {
+        foreach ($l in $Lines) {
+            $f = $l.Split(',')
+            if ($f.Count -lt 5 -or $f[1] -notmatch '^\d{4}\.\d\d\.\d\d \d\d:\d\d:\d\d$') { continue }
+            if (-not (($f[3] -eq 'entry' -and $f[4] -eq 'ok') -or ($f[3] -eq 'limit' -and $f[4] -like 'filled*'))) { continue }
+            $x = [DateTime]::ParseExact($f[1], $fmt, $Inv)
+            if ($x -ge $since -and ($null -eq $day -or $x.Date.AddDays(14) -lt $day)) { $day = $x.Date.AddDays(14) }
+        }
+    }
+    return @{ Balance = [double]::Parse($A['balance'], $Inv); Day = $day; Paid = [bool]$paid.Count; Since = $since.ToString($fmt, $Inv) }
 }
 # which settings the account needs now, without asking. note = it cannot know.
 function Get-Auto($Old, $A, $St, [double]$Paid) {
@@ -183,7 +203,7 @@ function Invoke-Auto($T, [DateTime]$SinceUtc, [bool]$MayRestart) {
     return $did + "Settings changed by itself: $((Get-Set $r.key $r.n (Get-Payouts $T)).Name)." + $(if ($r.guess -eq '1' -and $r.new) { ' If that is wrong, double-click START.' })
 }
 # the one line for the owner: what to do now
-function Get-Todo($St, $Old, [double]$Paid, [DateTime]$Today, [DateTime]$CalendarEnd) {
+function Get-Todo($St, $Old, [double]$Paid, [DateTime]$Today, [DateTime]$CalendarEnd, $Pay = $null) {
     $n = [int]$(if ($Old['challenges']) { $Old['challenges'] } else { 1 }); $net = $Paid - 77 * [Math]::Max(0, $n - 1); $usd = "`$$($net.ToString('N0', $Inv))"
     $year = $Old['bought'] -and ($Today - [DateTime]::ParseExact($Old['bought'], 'yyyy-MM-dd', $Inv)).TotalDays -ge 365
     if ($St.Say -like '*FAILED. Check*') {
@@ -193,9 +213,22 @@ function Get-Todo($St, $Old, [double]$Paid, [DateTime]$Today, [DateTime]$Calenda
         if ($net -ge 616) { return "The account has probably FAILED. You are $usd ahead: next comes the `$111 version with the 3% daily limit. Ask Claude before you buy." }
         return 'The account has probably FAILED. Check the FundingPips dashboard. If so: press Reset there within 7 days and log in to MT5 again if it asks. The bot does the rest.'
     }
-    if ($n -le 1 -and $St.Say -like 'TARGET REACHED*') { return 'The free trial reached its target. Send Claude FOR_CLAUDE.txt.' }
-    if ($St.Say -like 'Nothing*' -and ($CalendarEnd - $Today).TotalDays -lt 24) { return 'The holiday calendar of the bot is running out. Ask Claude for the new ZIP, then double-click START in it.' }
-    return $St.Say
+    $say = $St.Say; $bal = $St.Balance; $size = 0.0; $refused = $say -like 'PROBLEM: an order was refused*'
+    if ($Old['size']) { $size = [double]::Parse($Old['size'], $Inv) }
+    if ($null -ne $Pay) {
+        $bal = $Pay.Balance
+        if ($refused -and $Pay.Paid -and [string]::CompareOrdinal($St.Refused, $Pay.Since) -lt 0) { $say = 'Nothing to do. Leave MT5 open.' }      # FundingPips allows no trades while it processes a payout
+    }
+    if ($size -gt 0 -and $Old['stage'] -eq '1' -and $bal -ge $size * 1.12 - 0.005) { $say = $Reached }                                              # right after the winning trade
+    if ($size -gt 0 -and $Old['stage'] -in '2', '3', '4' -and $null -ne $Pay -and $null -ne $Pay.Day) {
+        if ($bal -ge $size * 1.01 -and $Today.Date -ge $Pay.Day) {
+            return "PAYOUT DAY. FundingPips dashboard > Rewards > Request Reward, all of it (about `$$(($bal - $size).ToString('N0', $Inv))). No open trade, 15 minutes after the last one. A later date is shown? Then ask on that day. Already asked? Nothing to do." + $(if ($refused) { ' A refused order is normal then.' })
+        }
+        if ($say -like 'PAYOUT READY*' -and $Today.Date -lt $Pay.Day) { return "PAYOUT SAFE, the bot waits. Ask for it on $($Pay.Day.ToString('d MMMM', $Inv)): FundingPips dashboard > Rewards > Request Reward." }
+    }
+    if ($n -le 1 -and $say -like 'TARGET REACHED*') { return 'The free trial reached its target. Send Claude FOR_CLAUDE.txt.' }
+    if ($say -like 'Nothing*' -and ($CalendarEnd - $Today).TotalDays -lt 24) { return 'The holiday calendar of the bot is running out. Ask Claude for the new ZIP, then double-click START in it.' }
+    return $say
 }
 
 function Get-CalendarEnd($T) {
@@ -331,7 +364,7 @@ function Invoke-Start {
     Write-Host ''
     Write-Host "DONE. The bot is running ($((Get-Set $key $n (Get-Payouts $t)).Name), $($size.ToString('N0', $Inv)) dollar account)." -ForegroundColor Green
     if ($st.Trades) { Write-Host "Trades so far: $($st.Trades)   Result: $($st.Sum.ToString('+0.00;-0.00;0.00', $Inv))" }
-    Write-Host (Get-Todo $st (Get-Stage $t) (Get-Payouts $t) (Get-Date) (Get-CalendarEnd $t)) -ForegroundColor Cyan
+    Write-Host (Get-Todo $st (Get-Stage $t) (Get-Payouts $t) (Get-Date) (Get-CalendarEnd $t) (Get-PayInfo (Read-Account $t) (Get-Stage $t) @(Get-AllLines))) -ForegroundColor Cyan
     Write-Host 'Leave MT5 open. In the evening put the PC to SLEEP, not shut down, and keep it plugged in.'
     if ($first -and (Ask-Yes 'Test now that the PC wakes up by itself? It sleeps for about 4 minutes')) { & (Join-Path $PSScriptRoot 'install.ps1') -Test }
 }

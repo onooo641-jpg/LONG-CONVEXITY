@@ -69,6 +69,34 @@ Check 'todo: year 2, largest' ((Td $dead 2 5019 '2026-05-01') -like '*$4,942 ahe
 Check 'todo: calendar' ((Td $calm 2 0 '2027-01-08' ([DateTime]'2027-12-05')) -like '*calendar*') 'True'
 Check 'todo: nothing' (Td $calm 2 0 '2027-01-08') 'Nothing to do. Leave MT5 open.'
 
+# what to click after passing, and the day to ask for a payout
+$quiet = 'Nothing to do. Leave MT5 open.'
+function Pt($stage, $n, $bal, $ops, $lines, $day, $acct = 'X') {
+    $old = @{ account = 'X'; stage = $stage; challenges = $n; size = '10000'; bought = '2027-01-08' }
+    $m = Get-Todo (Get-Status $lines 10000) $old 0 ([DateTime]$day) $far (Get-PayInfo @{ account = $acct; balance = "$bal"; ops = @($ops) } $old $lines)
+    if ($m.Length -gt 245) { Write-Host "FAIL message too long ($($m.Length)): $m"; $script:fail++ }
+    $m
+}
+$won = L '2027.04.30' 'exit' 'target' '1' '900' '11205'; $in0 = L '2027.04.30' 'entry' 'ok' '10009'                          # the challenge before
+$in = L '2027.05.04' 'entry' 'ok' '10009'; $up = L '2027.05.04' 'exit' 'time' '1' '250' '10250'; $no = L '2027.05.18' 'entry' 'FAILED' '10017'
+$wait = L '2027.05.12' 'skip' 'payout secured: paused until it is paid'; $dep = Op '2027.05.03 10:00:00' 10000 10000; $out = Op '2027.05.20 10:00:00' -250 10000
+Check 'passed: said right after the trade' ((Pt '1' 2 11205 @((Op '2027.02.01 08:00:00' 10000 10000)) @($in0, $won) '2027-05-01') -like 'TARGET REACHED*Set Reward Cycle: Bi-Weekly 80%*') 'True'
+Check 'passed: the free trial' ((Pt '1' 1 11205 @((Op '2027.02.01 08:00:00' 10000 10000)) @($in0, $won) '2027-05-01') -like 'The free trial reached*') 'True'
+Check 'not passed yet' (Pt '1' 2 11190 @((Op '2027.02.01 08:00:00' 10000 10000)) @($in0, (L '2027.04.30' 'exit' 'target' '1' '900' '11190')) '2027-05-01') $quiet
+Check 'payout: day 13' (Pt '2' 2 10250 @($dep) @($in0, $in, $up) '2027-05-17') $quiet
+Check 'payout: day 14' ((Pt '2' 2 10250 @($dep) @($in0, $in, $up) '2027-05-18') -like 'PAYOUT DAY*Request Reward*about $250)*Already asked?*') 'True'
+Check 'payout: less than 1%' (Pt '2' 2 10099 @($dep) @($in0, $in, $up) '2027-05-18') $quiet
+Check 'payout: the bot waits' ((Pt '2' 2 11340 @($dep) @($in0, $in, $up, $wait) '2027-05-12') -like 'PAYOUT SAFE*18 May*') 'True'
+Check 'payout: the bot waits, day 14' ((Pt '2' 2 11340 @($dep) @($in0, $in, $up, $wait) '2027-05-18') -like 'PAYOUT DAY*about $1,340)*') 'True'
+Check 'payout: first trade not known' ((Pt '2' 2 11340 @($dep) @($wait) '2027-05-18') -like 'PAYOUT READY*') 'True'
+Check 'payout: other account in MT5' ((Pt '2' 2 11340 @($dep) @($in, $wait) '2027-05-18' 'Y') -like 'PAYOUT READY*') 'True'
+Check 'payout: the second one, day 13' (Pt '3' 2 10250 @($dep, $out) @($in, $up) '2027-06-02') $quiet
+Check 'payout: the second one, day 14' ((Pt '3' 2 10250 @($dep, $out) @($in, $up) '2027-06-03') -like 'PAYOUT DAY*about $250)*') 'True'
+Check 'refused while it is processed' ((Pt '2' 2 10250 @($dep) @($in, $up, $no) '2027-05-19') -like 'PAYOUT DAY*refused order is normal then.') 'True'
+Check 'refused before it was paid' (Pt '3' 2 10000 @($dep, $out) @($in, $up, $no) '2027-05-21') $quiet
+Check 'refused, no payout asked' ((Pt '2' 2 9860 @($dep) @($in, $up, $no) '2027-05-19') -like 'PROBLEM*') 'True'
+Check 'refused after it was paid' ((Pt '3' 2 10000 @($dep, $out) @($in, $up, (L '2027.05.24' 'entry' 'FAILED' '10019')) '2027-05-25') -like 'PROBLEM*') 'True'
+
 # no MT5 on the PC: START installs it
 $Offline = $true
 $t = Select-Terminal

@@ -1,0 +1,5 @@
+best of 192 on 2016-23, first-year money per history: $15.5 (0.01, 0.02, 1, 1, 0.06) | $14.8 (0.01, 0.02, 1, 1, 0.03) | $13.6 (0.01, 0.014, 1, 1, 0.06) | $12.7 (0.01, 0.02, 1, 1, 0.0) | worst $1.0
+16-23 edge 66  : passes 33% | any payout 5%, first one day 55, $162 | first-year money on average $13.1
+16-23 edge full: passes 35% | any payout 7%, first one day 55, $175 | first-year money on average $17.2
+24-26 edge 66  : passes 43% | any payout 8%, first one day 64, $116 | first-year money on average $19.7
+24-26 edge full: passes 45% | any payout 10%, first one day 62, $125 | first-year money on average $25.5

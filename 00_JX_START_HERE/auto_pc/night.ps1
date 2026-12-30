@@ -147,10 +147,10 @@ function Enter-Sleep([double]$NeedIdle = 10) {
 function Write-Status([string]$News = '') {
     try {
         . (Join-Path $PSScriptRoot 'setup.ps1')
-        $z = 10000.0; $g = @{}; $paid = 0.0; $end = (Get-Date).AddYears(1); $mine = $null
-        foreach ($t in @(Get-Terminals)) { $x = Get-Stage $t; if ($x['size']) { $g = $x; $mine = $t; $z = [double]::Parse($g['size'], $Inv); $paid = Get-Payouts $t; $end = Get-CalendarEnd $t } }
+        $z = 10000.0; $g = @{}; $paid = 0.0; $end = (Get-Date).AddYears(1); $mine = $null; $pay = $null
+        foreach ($t in @(Get-Terminals)) { $x = Get-Stage $t; if ($x['size']) { $g = $x; $mine = $t; $z = [double]::Parse($g['size'], $Inv); $paid = Get-Payouts $t; $end = Get-CalendarEnd $t; $pay = Get-PayInfo (Read-Account $t) $x @(Get-AllLines) } }
         $s = Get-Status @(Read-Journals) $z
-        $todo = if ($News -like 'NEW ACCOUNT*' -or $News -like 'MT5 IS NOT*') { $News } else { Get-Todo $s $g $paid (Get-Date) $end }
+        $todo = if ($News -like 'NEW ACCOUNT*' -or $News -like 'MT5 IS NOT*') { $News } else { Get-Todo $s $g $paid (Get-Date) $end $pay }
         New-Report
         $l = @($todo, '')
         if ($News -and $News -ne $todo) { $l += $News, '' }
