@@ -177,7 +177,7 @@ In 2,822 trades since 2016, every year had 16% to 22% winners; 2018 and 2020 los
 
 ## Waiting on you
 1. **FundingPips free trial: running until its first win (your decision, 30 Dec).** Two trades so far, both stopped out (-$1,459 and -$1,412 of trial money) and both exactly right by the rule. Next: Wednesday 30 and Thursday 31 December at 10:36pm, then Monday 4 January (US market closed on Friday). About 2 in 10 trades win, so the first win usually takes about 4 evenings, and more than 10 in 1 case of 8. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
-2. **After the first win** send Claude `FOR_CLAUDE.txt` from the desktop. I check fills, size and how the winner was closed. If there is no win after 10 more trades, send it anyway. Look up the trial's end date on the FundingPips dashboard once, so it doesn't run out before that.
+2. **After the first win** send Claude `FOR_CLAUDE.txt` from the desktop. I check fills, size and how the winner was closed. **The trial account can also fail first:** 6 to 7 more losing trades in a row reach its 12% loss limit. That happens in about 1 of 5 cases, costs nothing and doesn't mean the bot is broken. Send the file then too. Look up the trial's end date on the FundingPips dashboard once.
 3. **Then buy:** 1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%. Code `XMAS22` (22% off and 90% of the first payout) if it still works, else `BRIDGE` or a friend's referral. Without any code it is $77 + $68 = $145, still inside your $154. The page must show the lower price before you pay. Download `OpeningDriveBot.zip` again on that day.
 4. **CMC (optional, later):** [five steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec).
 
