@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 29 December 2026)
+# DASHBOARD: start here (updated 30 December 2026)
 
 **Status:** nothing trades real money yet. The FundingPips free trial is running. Every number is from a backtest on real prices with 57% of the measured edge, fills 1 point worse, and the slowest payout times the firm states. Two figures mean 2016-23 / 2024-26.
 
@@ -20,13 +20,13 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 **You need $128 to $145:** $60 for the first try with `XMAS22` (or $77), and $68 only if it fails and you reset within 7 days. If both tries fail, stop.
 
 ### Projection from 1 January 2027 ($154 at most, after card and payout fees)
-| Total by | Average, $10K only | Average, bigger account after one year | Chance of ending below zero |
-|---|---|---|---|
-| 1 January 2028 | $2,804 / $3,742 | $2,804 / $3,742 | 31% / 12% |
-| 1 January 2029 | $6,619 / $9,072 | $10,098 / $13,279 | 31% / 12% |
-| 1 January 2030 | $10,660 / $14,534 | $22,356 / $28,849 | 31% / 12% |
+| Total by | $10K only, average | **After one year bigger at Audacity (new)**, average | The same, typical | Chance of ending below zero |
+|---|---|---|---|---|
+| 1 January 2028 | $2,804 / $3,742 | $2,804 / $3,742 | $2,592 / $3,920 | 31% / 12% |
+| 1 January 2029 | $6,619 / $9,072 | **$23,082 / $34,172** | $8,927 / $27,278 | 31% / 12% |
+| 1 January 2030 | $10,660 / $14,534 | **$56,354 / $86,792** | $46,299 / $85,244 | 31% / 12% |
 
-First figure: a market like 2016-23, second: like 2024-26. "Below zero" means both tries failed: you lose about $148 and stop. Backtest, 57% of the edge.
+First figure: a market like 2016-23, second: like 2024-26. "Below zero" means both tries failed: you lose about $148 and stop. Backtest, 57% of the edge. The 2029 and 2030 figures count on Audacity paying a $100K account 5 to 6 times a year, typically $8,000 to $10,000 each time and now and then over $20,000. Nobody can promise that.
 
 ### What changes later, and when
 **The PC does this by itself.** It shows what to do in `BOT STATUS.txt` and, if you switch it on, on your phone ([how](2_BOT_SETUP.md)).
@@ -40,10 +40,28 @@ First figure: a market like 2016-23, second: like 2024-26. "Below zero" means bo
 | Payouts are $308 more than all fees | Back to 1.4% risk | PC |
 | Account fails while $616 or more ahead | The $111 account (3% daily limit) | PC tells you; ask Claude before you buy |
 | Two tries fail without a payout | Stop, your $154 is used | PC tells you |
-| One year after the first purchase, and the account fails | $25K at $2,295 ahead, $50K at $3,177, $100K at $5,994 | PC tells you; ask Claude before you buy |
+| One year after the first purchase, and the account fails | Buy the next one at **Audacity** (2-Step): $25K at $1,755 ahead, $50K at $2,961, $100K at $4,941 | PC tells you; ask Claude before you buy |
 | December 2027 | New half-day calendar for 2028 | PC tells you; Claude makes it |
 
 Only you can buy, reset, log in and press the payout button. How FundingPips books a payout in MT5 is not confirmed yet: if the money has arrived and `BOT STATUS.txt` still says "before the first payout", double-click START once.
+
+## New on 30 December: a better second year
+**Your first year, first payout and own cash stay the same.** What gets better is the step after one year: when the account fails then, buy the bigger one at **Audacity** instead of FundingPips.
+
+| After one year, if the account fails and your payouts minus all fees are | Next account | Price |
+|---|---|---|
+| under $1,755 | as now | $77 or $111 |
+| $1,755 or more | Audacity 2-Step $25K | $195 |
+| $2,961 or more | Audacity 2-Step $50K | $329 |
+| $4,941 or more | Audacity 2-Step $100K | $549 |
+
+- **Why Audacity:** FundingPips lets you trade less and less per dollar as the account grows. Audacity doesn't, so a $100K there earns about ten times a $10K.
+- **Checked:** two market periods, slow and quick payouts, a weaker and a stronger edge: better in all of them. If Audacity paid only 70% of every payout, the total after three years would still be about $39,000 / $59,000. A second program, written from Audacity's rules alone, gives the same money to the cent.
+- **The open risk:** firms look harder at big payouts, and Audacity bans trades that are "disproportionately large" without giving a number. With half the trade size there it would be $26,395 / $37,458 after three years, still a little more than growing at FundingPips ($23,574 / $28,016). Before you'd buy, I check rules and prices again.
+- **CMC would be better still** ($74,436 / $109,418 by 2030), but only after its bot has run on a CMC login and we know it accepts Malaysia.
+- **If you start at another firm:** the same step also passed for accounts at Audacity, AIFO, CMC, Blueberry Prime and BrightFunded.
+- **Blueberry Flex improved:** a winning challenge trade now runs until the pass or the end of the day. First money about 20 days sooner, about 5% to 12% more a year, average own cash about the same.
+- **For your first year nothing new was found today.** What I tried is on the page [What failed](4_WHAT_FAILED.md).
 
 ## New on 29 December: all $10K accounts searched three times
 Same firm, one account, same bot. Own cash and days to the first money are the same as before, or better. The full figures are in the [big table](#all-cfd-firms-at-10k-no-limit-on-tries) below.
@@ -60,7 +78,7 @@ Same firm, one account, same bot. Own cash and days to the first money are the s
 | WSFunded | $2,610 / $2,674 | $2,742 / $2,833 | Free growth counted |
 | BrightFunded | $1,980 / $1,962 | $1,981 / $2,025 | Free growth counted |
 | FXIFY | $1,615 / $1,827 | same | Nothing passed |
-| **Blueberry Flex** | $783 / $1,350 | **$1,327 / $1,980** | From $1,904 ahead, buy Prime instead. Better still: start with Prime |
+| **Blueberry Flex** | $783 / $1,350 | **$1,484 / $2,077** | From $1,904 ahead, buy Prime instead. Since 30 Dec a winning challenge trade runs until the pass or the end of the day. Better still: start with Prime |
 
 "Ahead" means: payouts received minus all fees paid at that firm. The stronger version is bought **only with money the firm already paid you**, so it can't cost you more of your own. [How to do it](2_BOT_SETUP.md#stronger-accounts-only-from-money-the-firm-already-paid-you-29-dec).
 
@@ -84,7 +102,7 @@ Same firm, one account, same bot. Own cash and days to the first money are the s
 
 - None of these eight is switched on, because each makes something a little worse. At CMC the close would come at the smallest payout: first money about 14 days sooner and 1% more a year, but only $51 as the first payout and up to 5% more own cash in a bad case.
 - **Your plan stays as it is:** it has no minimum trading days to save, its accounts are only in dollars, and closing early costs 7% of the first year.
-- FXIFY needs 7 profitable days, so closing early doesn't work there.
+- FXIFY needs 7 profitable days, so closing early doesn't work there. Blueberry Flex was measured before its change of 30 December.
 
 ### Your choice for later: next account at CMC
 Once your payouts are **$668 more than all fees** and an account ends, the next one could be CMC's Classic with both extras ($134) instead of the same firm. Same own cash and same first payout, because it's bought from payouts.
@@ -113,7 +131,7 @@ $154 for each, or $158 where that buys a second try.
 | FXIFY Pay Later | $5 each, $79 at the pass | 60% / 79% | 107 / 106 | $455 / $450 | $846 / $1,299 |
 | Blueberry Prime | 1 | 20% / 24% | 56 / 58 | $415 / $447 | $634 / $816 |
 | BrightFunded | 1 | 20% / 21% | 44 / 46 | $391 / $385 | $389 / $482 |
-| Blueberry Flex | 1 | 26% / 44% | 95 / 106 | $307 / $255 | $238 / $672 |
+| Blueberry Flex | 1 | 28% / 40% | 87 / 85 | $309 / $228 | $258 / $604 |
 
 **FundingPips is first on both the chance and the money.** AIFO comes closest, but its commission isn't confirmed: at $5 a lot it drops to 45% / 52% and $1,366 / $2,168. CMC with $298 (2 tries): 55% / 58% and $2,637 / $2,816.
 
@@ -128,8 +146,8 @@ $154 for each, or $158 where that buys a second try.
 | FundingPips 1-Step Flex $10K | Ready | $77 | **$4,989 / $5,471** | 86 / 70 | 217 / 168 | $446 / $466 | $145 / $77 | $374 / $226 | $3,417 / $4,114 | 3.9 / 1.1 | $798 / $639 | 625 / 856 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$3,685 / $3,605** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,908 / $2,649 | 9.4 / 5.8 | $910 / $636 | 405 / 567 |
 | BrightFunded Bright $10K | Ready | $96 | **$1,981 / $2,025** | 94 / 93 | 245 / 234 | $343 / $350 | $384 / $384 | $1,748 / $1,384 | $1,421 / $1,505 | 23.2 / 19.2 | $1,005 / $798 | 197 / 254 |
+| Blueberry Flex 1-Step, later Prime $10K | Ready | $155, later $112 | **$1,484 / $2,077** | 164 / 149 | 429 / 365 | $297 / $234 | $465 / $394 | $1,396 / $1,085 | $358 / $834 | 37.4 / 27.5 | $731 / $582 | 203 / 357 |
 | FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,615 / $1,827** | 130 / 121 | 312 / 246 | $516 / $421 | $94 / $89 | $380 / $262 | $1,075 / $1,304 | 18.5 / 10.9 | $318 / $281 | 508 / 650 |
-| Blueberry Flex 1-Step, later Prime $10K | Ready | $155, later $112 | **$1,327 / $1,980** | 186 / 168 | 491 / 429 | $290 / $247 | $474 / $333 | $1,463 / $1,085 | $239 / $705 | 43.6 / 31.9 | $697 / $554 | 190 / 357 |
 | CMC Direct, after the first payout Classic $10K | Passed (bot built, check it on a CMC login first) | $149, later $99, then $134 | **$6,278 / $6,761** | 37 / 42 | 108 / 105 | $260 / $196 | $447 / $383 | $1,464 / $1,192 | $5,235 / $5,322 | 5.5 / 2.5 | $2,637 / $2,436 | 238 / 278 |
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,781 / $5,808** | 66 / 64 | 168 / 140 | $355 / $343 | $206 / $158 | $790 / $474 | $3,559 / $4,322 | 6.0 / 2.2 | $1,075 / $878 | 445 / 662 |
 | Finotive 1-Phase, later at 20x $10K | Ready (some payouts cut to 10%) | $110 | **$4,274 / $5,169** | 43 / 43 | 115 / 98 | $359 / $333 | $330 / $220 | $1,336 / $880 | $3,562 / $4,208 | 6.6 / 1.9 | $2,138 / $1,777 | 200 / 291 |
@@ -158,9 +176,9 @@ Your plan, $154 at most:
 In 2,822 trades since 2016, every year had 16% to 22% winners; 2018 and 2020 lost money after costs. All of 2026: 54 of 255, 21%, longest losing run 19. The last 8 months: 38 of 171, 22%. Clean mornings only: 314 of 1,380 won, 23%. [Your plan year by year](6_DAILY_LOG.md).
 
 ## Waiting on you
-1. **FundingPips free trial: 2 of 3 clean trades done.** Both were stopped out (-$1,459 and -$1,412 of trial money), and both were exactly right by the rule. Trade 3 is due Wednesday 30 December at 10:36pm. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
-2. **After the third trade** send Claude `FOR_CLAUDE.txt` from the desktop. I check fills, stop, size and closing.
-3. **Then buy, Thursday 31 December at the earliest:** 1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%. Code `XMAS22` (22% off and 90% of the first payout), else `BRIDGE` or a friend's referral. The page must show the lower price before you pay. Download `OpeningDriveBot.zip` again on that day.
+1. **FundingPips free trial: running until its first win (your decision, 30 Dec).** Two trades so far, both stopped out (-$1,459 and -$1,412 of trial money) and both exactly right by the rule. Next: Wednesday 30 and Thursday 31 December at 10:36pm, then Monday 4 January (US market closed on Friday). About 2 in 10 trades win, so the first win usually takes about 4 evenings, and more than 10 in 1 case of 8. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
+2. **After the first win** send Claude `FOR_CLAUDE.txt` from the desktop. I check fills, size and how the winner was closed. If there is no win after 10 more trades, send it anyway. Look up the trial's end date on the FundingPips dashboard once, so it doesn't run out before that.
+3. **Then buy:** 1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%. Code `XMAS22` (22% off and 90% of the first payout) if it still works, else `BRIDGE` or a friend's referral. Without any code it is $77 + $68 = $145, still inside your $154. The page must show the lower price before you pay. Download `OpeningDriveBot.zip` again on that day.
 4. **CMC (optional, later):** [five steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec).
 
 Tell me "paid $60", "passed", "failed" or "payout $250" each time. I keep the count and tell you the next step.
@@ -180,7 +198,7 @@ Firms tighten countries and payout methods when others commit fraud. We can't pr
 - The profit isn't a calculation bug as far as I can test: two separate programs agree on the trades (all 2,804 days) and on the account money.
 
 ## Later, once payouts come in
-- **After one year:** if the account fails and you are $2,295 or more ahead, buy a bigger one. On paper that doubles the yearly average ([details](7_OLDER_RESULTS.md#one-account-only-grow-after-one-year-27-dec-passed-at-seven-firms)).
+- **After one year:** if the account fails and you are $1,755 or more ahead, buy a bigger one at Audacity ([table](#new-on-30-december-a-better-second-year)). If Audacity isn't possible by then, FundingPips' own bigger accounts from $2,295 ahead ([details](7_OLDER_RESULTS.md#one-account-only-grow-after-one-year-27-dec-passed-at-seven-firms)).
 - **A second $10K account:** from payouts only ([best order](7_OLDER_RESULTS.md#two-10k-accounts-best-order-26-dec), older figures).
 
 ## Details

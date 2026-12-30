@@ -330,6 +330,8 @@ Figures are 2016-23 / 2024-26, slow payouts, before card and payout fees, AIFO c
 - **Before buying at AIFO:** the free-trial screenshot (commission, contract size, leverage), and settings files for its $25K, $50K and $100K, which I still have to build.
 
 ### One account only: grow after one year (27 Dec, passed at seven firms)
+**Newer (30 Dec):** the bigger account is bought at Audacity instead, from $1,755 ahead. See the [dashboard](1_DASHBOARD.md).
+
 Still one account at a time. **Year 1 is exactly your $10K plan.** From the second year on, when the account fails (it has to be bought again anyway), buy the next size of the same firm if payouts have built up. The money comes only from payouts.
 
 **The rule at FundingPips, from one year after your first purchase:** look at payouts minus all fees.

@@ -10,3 +10,9 @@
 **Then** the same arm at the five other accounts where GROWNEXT passed (Audacity, AIFO, CMC, Blueberry Prime, BrightFunded), same limits, seeds 2701-2704.
 A pass is repeated identically. A failure is closed: no other D or M.
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.grownext_20261230 soon1 | soon2 ARM | soonrest ARM`
+
+## Result (30 Dec 2026, `docs/jx_runs/growsoon_s1_20261230.txt`): FAIL at stage 1, the wait of a year stays
+Plan C, 2016-23, slow, 1,000 histories. Adopted version (day 365, M 8): average after 1 / 2 / 3 years 2,818 / 23,087 / 59,729, middle 2,702 / 10,246 / 52,138.
+- **No wait, M 8:** average 4,520 / 27,859 / 63,963 (+60% / +21% / +7%), but the **middle first year falls to 2,084 (-23%)**. Day 120 the same, day 240: 3,938 / 27,460 / 64,059, middle first year 2,160.
+- **M 16:** lower after 2 and 3 years at every start day.
+- So the effect found in CFDSTEP at the same firm is there at Audacity too: part of the first payouts goes into a bigger account that hasn't paid back by the end of the first year. Share below zero unchanged (27.4%). Closed: no other D or M.

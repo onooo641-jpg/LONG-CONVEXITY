@@ -189,7 +189,7 @@ function Get-Todo($St, $Old, [double]$Paid, [DateTime]$Today, [DateTime]$Calenda
     if ($St.Say -like '*FAILED. Check*') {
         if ($n -le 1) { return 'The free trial account has probably failed. That costs nothing. Send Claude FOR_CLAUDE.txt.' }
         if ($Paid -le 0 -and $n -ge 3) { return 'The second try has probably FAILED. STOP: do not pay again. Send Claude FOR_CLAUDE.txt.' }
-        if ($year -and $net -ge 2295) { return "The account has probably FAILED. Year 1 is over and you are $usd ahead: the next one can be a $(if ($net -ge 5994) { '$100K' } elseif ($net -ge 3177) { '$50K' } else { '$25K' }). Ask Claude before you buy." }
+        if ($year -and $net -ge 1755) { return "The account has probably FAILED. Year 1 is over and you are $usd ahead: the next one can be a bigger account at Audacity, a $(if ($net -ge 4941) { '$100K' } elseif ($net -ge 2961) { '$50K' } else { '$25K' }) 2-Step. Ask Claude before you buy." }
         if ($net -ge 616) { return "The account has probably FAILED. You are $usd ahead: next comes the `$111 version with the 3% daily limit. Ask Claude before you buy." }
         return 'The account has probably FAILED. Check the FundingPips dashboard. If so: press Reset there within 7 days and log in to MT5 again if it asks. The bot does the rest.'
     }

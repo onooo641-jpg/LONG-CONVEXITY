@@ -1,7 +1,17 @@
-# What failed, and why (updated 2026-12-29)
+# What failed, and why (updated 2026-12-30)
 
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
+
+**Search of 30 December (your plan and the ten other $10K accounts):**
+- **Closing at 4:00pm New York instead of 3:55pm:** no gain. 398 trades since 2010 were still open then; five more minutes gave +0.01 stops each, and less than nothing in 2024-26.
+- **Letting a winning challenge trade run past 8 stops:** passed at Blueberry Flex only. At your plan the chance of a payout within a year fell from 88% to 84% in 2024-26. Blueberry Prime, WSFunded, BrightFunded and FTMO changed by 2% or less. At the other five the challenge ends before 8 stops anyway.
+- **Moving the stop into profit until the first payout is safe:** worse almost everywhere (your plan: 2% to 8% less in the first year). The few big winners pay for everything, and this cuts them off. In the challenge: worse too.
+- **Trading messy mornings when the challenge is nearly passed:** no gain at any account.
+- **Growing to a bigger account at Audacity without waiting a year:** 60% more in an average first year, but the typical first year falls from $2,702 to $2,084. So the year's wait stays.
+- **Growing at Audacity when you start at Finotive, FTMO, WSFunded, FXIFY or Blueberry Flex:** the average after three years is 4 to 13 times higher, but the typical second or third year was lower in at least one check. A choice there, not a pass.
+- **Bigger FundingPips accounts with bigger trades after one year:** 30% to 36% more than before, but worse than before if FundingPips paid only 70% of big payouts. Audacity earns far more anyway.
+- **Not tested:** the option dealers' position as a morning filter. I couldn't get the data.
 
 **Third search of 29 December (faster first payout, less own cash, all $10K accounts):**
 - **Filling missing trading days at weekends** (a tiny crypto trade counts as a trading day at FTMO, probably also at WSFunded, AIFO, Audacity and CMC): on average 0 to 3.5 days sooner and 1% to 4% more profit, but not better in every check. Nothing against doing it if you're at the PC; it isn't counted.
@@ -30,7 +40,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 **FundingPips' two-phase $10K accounts as the replacement once you are ahead (27 Dec):** 2 Step Flex with the 95% or 80% split, 2 Step Standard and 2 Step Pro, 40 settings each. 10% to 38% less profit than the $111 account: the second challenge phase costs too many days.
 
-**Growing after one year (27 Dec):** passed at seven firms (see the dashboard), but not at FTMO, Audacity, FXIFY and Blueberry Flex: there only a few lucky histories earn more, the typical one doesn't.
+**Growing after one year at the same firm (27 Dec):** passed at seven firms, but not at FTMO, Audacity's old programme, FXIFY and Blueberry Flex: there only a few lucky histories earn more, the typical one doesn't. With Audacity's 2-Step it passed on 30 Dec, and is now the best place to grow (see the [dashboard](1_DASHBOARD.md)).
 
 **The best possible rules at the ten other $10K accounts (27 Dec):** size, target and skipping calculated for every balance, six versions per account. Eight never beat today's settings without more own cash, more days or less profit. Blueberry Flex and BrightFunded reached the final test and failed it: Blueberry Flex pays 12 days later in 2024-26; BrightFunded loses up to 6% profit when the firm pays quickly. Table on the [dashboard](1_DASHBOARD.md).
 

@@ -142,6 +142,11 @@ AFTER["brightfunded10k"] = AFTER["brightfunded"]
 CLEAN += ("brightfunded10k",)
 
 
+# RUNNER (30 Dec): in this challenge the winner runs on to the pass price or the close (no 8-stop target). 50 stops = never reached before the pass price;
+# not 100: a sell's target could then fall to zero on a very wide day. Funded files keep 8.
+RUNON = {"blueberry_flex10k": 50.0}
+
+
 def fmt(v):
     if isinstance(v, float):
         return f"{v:.1f}" if v == int(v) else f"{v:g}"
@@ -162,6 +167,9 @@ def preset(key, funded, phase2=False, stage2=False, ahead=False, after=False):
         a, b = BANDS[key][phase2]
         p.update(InpChalClean=a, InpChalMessy=b)
     p.update(extra.get("both", {}))
+    if key in RUNON and not funded:
+        assert p["InpPassPct"] > 0
+        p.update(InpK=RUNON[key])
     if funded:
         p.update({k: v for k, v in extra.items() if k != "both"})
     if funded and key in PAUSE:

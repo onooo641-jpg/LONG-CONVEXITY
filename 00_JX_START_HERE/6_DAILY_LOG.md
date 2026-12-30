@@ -5,7 +5,12 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 30 Dec
 
-- **Wait for a win in the trial before buying? Not needed.** Since 2016 the next clean trade won 22% of the time after a win and 23% after two or three losing nights. The same. 3 clean trades stay enough.
+- **Search for more profit, a faster payout and less own cash (your plan and the ten other $10K accounts).** Result:
+  - **More profit from the second year on: passed.** After one year a failed account is replaced by a bigger one at Audacity instead of FundingPips, paid from payouts only. Your plan by 1 January 2030, average: $22,356 / $28,849 before, **$56,354 / $86,792** now. Year 1, first payout and own cash are exactly the same. Also passed for the accounts at Audacity, AIFO, CMC, Blueberry Prime and BrightFunded ([dashboard](1_DASHBOARD.md)).
+  - **Blueberry Flex: passed.** No fixed target in the challenge any more: $1,327 / $1,980 a year became $1,484 / $2,077, first money about 20 days sooner. New challenge file.
+  - **Your first year: nothing new found.** Six ideas failed ([what failed](4_WHAT_FAILED.md)).
+- **Two mistakes of mine found by my own checks before anything was used:** the ten other accounts had money for only one try instead of two (the card fee was missing from the budget), and the money ahead was counted without the card fee. Both fixed, everything run again.
+- **You decided to wait for the first win in the trial before buying, for peace of mind.** For the money it makes no difference: since 2016 the next clean trade won 22% of the time after a win and 23% after two or three losing nights. It lets me check how a winner is closed, which no trade has shown yet.
 - **An entry time that adapts (your idea): 19 versions tested, none is clearly better.** Good news from it: on clean mornings, entering a third each at 10:35, 10:36 and 10:37pm made the same as 10:36pm alone (+263 against +262 stops in 2016-23), so the exact minute matters less than I feared.
 - **Why 10:36pm, and one trade a day:** of 16 entry times, 10:36pm made the most since 2016 (+260 stops after costs). 10:35pm made +215, 10:50pm +219, but 10:37pm only +23, so part of its lead is luck. From 1am on, every time lost. One more trade after a win: possible on 8 days in 100, and +27 stops in 11 years, with nothing left in 2024-26. Not worth adding.
 - **2026 by start month, status on 28 December:** January 100% paid out ($6,060 average), February 25% ($1,241), March 40% ($2,356), April and May 0% (-$149), June 100% ($1,693), July 100% ($1,594), August 100% ($1,622), September 75% ($1,162), October 50% ($201). November and December starts had no payout yet: too early, the first one usually takes about 63 days.

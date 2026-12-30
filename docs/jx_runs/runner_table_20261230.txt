@@ -1,0 +1,8 @@
+Blueberry Flex 10K | 16-23 | slow | now | 1,484/yr | first money day 164 (10/25/75/90%: 60/100/273/429) | first payout 297 | own cash 465 / 1396 | year 1 358 / 730 | red 37.4% | fees/yr 731
+Blueberry Flex 10K | 24-26 | slow | now | 2,077/yr | first money day 149 (10/25/75/90%: 65/92/247/365) | first payout 234 | own cash 394 / 1085 | year 1 834 / 1,083 | red 27.5% | fees/yr 582
+Blueberry Flex 10K | 16-23 | quick | now | 1,569/yr | first money day 147 (10/25/75/90%: 44/84/255/429) | first payout 288 | own cash 465 / 1504 | year 1 436 / 831 | red 35.4% | fees/yr 741
+Blueberry Flex 10K | 24-26 | quick | now | 2,147/yr | first money day 130 (10/25/75/90%: 46/74/233/352) | first payout 229 | own cash 402 / 1085 | year 1 916 / 1,183 | red 26.8% | fees/yr 598
+after card and payout costs 16-23: 1,484 -> 1,409 a year (-5.1%), own cash 465 -> 477
+with $158 16-23: payout 27.6%, day 87, first payout 309, first year 258
+after card and payout costs 24-26: 2,077 -> 2,002 a year (-3.6%), own cash 394 -> 417
+with $158 24-26: payout 39.6%, day 85, first payout 228, first year 604

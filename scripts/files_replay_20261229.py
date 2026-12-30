@@ -61,7 +61,8 @@ def decide(f, funded, b, clean, first):
             return "pause", 0., 0.
         what, risk, lev = decide(f, False, b, clean, False)
         return ("tiny", .001, g("InpMaxLev")) if what == "none" and first else (what, risk, lev)      # the page: the first messy morning's smallest trade is placed by hand
-    assert (f["InpIsFunded"] == "true") == funded and g("InpK") == 8 and g("InpAccountSize") == 1e4, f["InpProgram"]
+    k = 50 if f["InpProgram"].startswith("Blueberry Flex 1-Step 10K") and not funded else 8                 # RUNNER (30 Dec): 50 = no target before the pass price (tests/test_runner_files.py)
+    assert (f["InpIsFunded"] == "true") == funded and g("InpK") == k and g("InpAccountSize") == 1e4, f["InpProgram"]
     risk = g("InpRiskPct") if funded or g("InpEvalRiskPct") <= 0 else g("InpEvalRiskPct")
     if not funded and f["InpChalClean"]:
         v = [float(x) for x in (f["InpChalClean"] if clean >= .5 else f["InpChalMessy"]).split("/")]

@@ -1,0 +1,2 @@
+16-23: $100K Audacity from day 0, average after 1 / 2 years: separate program 50,936 / 106,001 | simulator 50,936 / 106,001 | identical to the cent in 300 of 300 histories | accounts bought in 3 years 37.7 / 37.7
+24-26: $100K Audacity from day 0, average after 1 / 2 years: separate program 57,071 / 122,767 | simulator 57,071 / 122,767 | identical to the cent in 300 of 300 histories | accounts bought in 3 years 33.4 / 33.4

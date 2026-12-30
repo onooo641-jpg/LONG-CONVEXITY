@@ -11,8 +11,8 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 | FundingPips 1-Step Flex $10K | Ready | $77 | **$4,989 / $5,471** | 86 / 70 | 217 / 168 | $446 / $466 | $145 / $77 | $374 / $226 | $3,417 / $4,114 | 3.9 / 1.1 | $798 / $639 | 625 / 856 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$3,685 / $3,605** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,908 / $2,649 | 9.4 / 5.8 | $910 / $636 | 405 / 567 |
 | BrightFunded Bright $10K | Ready | $96 | **$1,981 / $2,025** | 94 / 93 | 245 / 234 | $343 / $350 | $384 / $384 | $1,748 / $1,384 | $1,421 / $1,505 | 23.2 / 19.2 | $1,005 / $798 | 197 / 254 |
+| Blueberry Flex 1-Step, later Prime $10K | Ready | $155, later $112 | **$1,484 / $2,077** | 164 / 149 | 429 / 365 | $297 / $234 | $465 / $394 | $1,396 / $1,085 | $358 / $834 | 37.4 / 27.5 | $731 / $582 | 203 / 357 |
 | FXIFY Pay Later $10K | Ready | $5 + $79 at the pass | **$1,615 / $1,827** | 130 / 121 | 312 / 246 | $516 / $421 | $94 / $89 | $380 / $262 | $1,075 / $1,304 | 18.5 / 10.9 | $318 / $281 | 508 / 650 |
-| Blueberry Flex 1-Step, later Prime $10K | Ready | $155, later $112 | **$1,327 / $1,980** | 186 / 168 | 491 / 429 | $290 / $247 | $474 / $333 | $1,463 / $1,085 | $239 / $705 | 43.6 / 31.9 | $697 / $554 | 190 / 357 |
 | CMC Direct, after the first payout Classic $10K | Passed (bot built, check it on a CMC login first) | $149, later $99, then $134 | **$6,278 / $6,761** | 37 / 42 | 108 / 105 | $260 / $196 | $447 / $383 | $1,464 / $1,192 | $5,235 / $5,322 | 5.5 / 2.5 | $2,637 / $2,436 | 238 / 278 |
 | AIFO 2-Step $10K | ⚠ check the commission first: up to $5 a lot is fine | $79 | **$4,781 / $5,808** | 66 / 64 | 168 / 140 | $355 / $343 | $206 / $158 | $790 / $474 | $3,559 / $4,322 | 6.0 / 2.2 | $1,075 / $878 | 445 / 662 |
 | Finotive 1-Phase, later at 20x $10K | Ready (some payouts cut to 10%) | $110 | **$4,274 / $5,169** | 43 / 43 | 115 / 98 | $359 / $333 | $330 / $220 | $1,336 / $880 | $3,562 / $4,208 | 6.6 / 1.9 | $2,138 / $1,777 | 200 / 291 |
@@ -61,7 +61,7 @@ Same $10K accounts, with 2.5% card fee on every purchase and $10 plus 2% off eve
 | WSFunded Ultra | $2,742 / $2,833 | **$2,654 / $2,753** | 3.2% / 2.8% | $243 / $243 |
 | BrightFunded Bright | $1,981 / $2,025 | **$1,888 / $1,944** | 4.7% / 4.0% | $394 / $394 |
 | FXIFY Pay Later | $1,615 / $1,827 | **$1,555 / $1,763** | 3.7% / 3.5% | $96 / $91 |
-| Blueberry Flex, later Prime | $1,327 / $1,980 | **$1,257 / $1,901** | 5.3% / 4.0% | $508 / $360 |
+| Blueberry Flex, later Prime (changed 30 Dec) | $1,484 / $2,077 | **$1,409 / $2,002** | 5.1% / 3.6% | $477 / $417 |
 
 ## The 4 futures accounts (strategy Z)
 - **Topstep changed its rules on 15 December (confirmed on its live page, 26 Dec):** new traders in Malaysia can only buy its small Challenges, not the 50K account below. If you already had an active Topstep account, nothing changes for you.

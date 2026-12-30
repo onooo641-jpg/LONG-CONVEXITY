@@ -44,7 +44,7 @@ def rows():
         if x[2:4] == ["slow", "now"]:
             assert (x[0], x[1]) in o, x[:2]
             o[(x[0], x[1])] = PAT.search(x[4]).groups()
-    for f in ("wsfunded100k_nopause_20261229.txt", "firms10k_20261229.txt", "extras_table_20261229.txt", "sparedays_table_20261229.txt", "ftmo100k_open_20261229.txt"):    # 29 Dec: no pause at WSFunded; every $10K account as in its settings files, free growth, Audacity 2-Step, CMC Direct then Classic, plan C; EXTRAS: stronger later accounts at FTMO, CMC, Finotive, Blueberry Flex, and FTMO's real opening time
+    for f in ("wsfunded100k_nopause_20261229.txt", "firms10k_20261229.txt", "extras_table_20261229.txt", "sparedays_table_20261229.txt", "ftmo100k_open_20261229.txt", "runner_table_20261230.txt"):    # 29 Dec: no pause at WSFunded; every $10K account as in its settings files, free growth, Audacity 2-Step, CMC Direct then Classic, plan C; EXTRAS: stronger later accounts at FTMO, CMC, Finotive, Blueberry Flex, and FTMO's real opening time
         for l in (RUN / f).read_text().splitlines():
             x = [y.strip() for y in l.split("|", 4)]
             if x[2:4] == ["slow", "now"]:

@@ -62,7 +62,10 @@ Check 'todo: first try failed' ((Td $dead 2 0 '2027-01-08') -like '*press Reset*
 Check 'todo: second try failed' ((Td $dead 3 0 '2027-01-08') -like '*STOP*') 'True'
 Check 'todo: far ahead' ((Td $dead 2 700 '2027-01-08') -like '*$623 ahead*$111*') 'True'
 Check 'todo: rich, but year 1' ((Td $dead 2 4000 '2027-01-08') -like '*$111*') 'True'
-Check 'todo: year 2' ((Td $dead 2 4000 '2026-05-01') -like '*$3,923 ahead*$50K*') 'True'
+Check 'todo: year 2' ((Td $dead 2 4000 '2026-05-01') -like '*$3,923 ahead*Audacity*$50K*') 'True'
+Check 'todo: year 2, smallest' ((Td $dead 2 1833 '2026-05-01') -like '*$1,756 ahead*$25K*') 'True'
+Check 'todo: year 2, not enough' ((Td $dead 2 1831 '2026-05-01') -like '*$1,754 ahead*$111*') 'True'
+Check 'todo: year 2, largest' ((Td $dead 2 5019 '2026-05-01') -like '*$4,942 ahead*$100K*') 'True'
 Check 'todo: calendar' ((Td $calm 2 0 '2027-01-08' ([DateTime]'2027-12-05')) -like '*calendar*') 'True'
 Check 'todo: nothing' (Td $calm 2 0 '2027-01-08') 'Nothing to do. Leave MT5 open.'
 

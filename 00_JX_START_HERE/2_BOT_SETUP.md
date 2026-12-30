@@ -43,7 +43,7 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 
 **When you buy (new, 29 Dec): download [OpeningDriveBot.zip](OpeningDriveBot.zip) again**, extract it, and double-click START in the new folder. It holds the new challenge settings. Leave the trial as it is.
 
-**After 3 clean trades:** send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
+**After the first winning trade** (your decision, 30 Dec): send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
 
 **What you still do yourself:** buy, reset, verify your ID, log in to MT5, and press the payout button. Never type a password anywhere except in MT5 and on FundingPips' own site.
 
@@ -100,7 +100,7 @@ Only if you buy there. **Download the files again from [`presets/`](presets/), s
 | **AIFO 2-Step** | `aifo10k_challenge` (up to 2.4%) | `aifo10k_challenge_phase2` | `aifo10k_funded` (1.125%) | `aifo10k_funded_after_first_payout` (1.5%); `aifo10k_funded_once_1264_ahead` (2.25%) while payouts are $1,264 or more above all fees |
 | **Finotive 1-Phase** | `finotive10k_challenge` (2.4%) | - | `finotive10k_funded` (1%) | `finotive10k_funded_after_first_payout` (1.5%) |
 | **Blueberry Prime** | `blueberry_prime10k_challenge` (2.4%) | `blueberry_prime10k_challenge_phase2` (2.4%) | `blueberry_prime10k_funded` (0.94%, every morning) | `blueberry_prime10k_funded_after_first_payout` (2.34%) |
-| **Blueberry Flex** | `blueberry_flex10k_challenge` (0.75%) | - | `blueberry_flex10k_funded` (0.75%, every morning) | same file |
+| **Blueberry Flex** | `blueberry_flex10k_challenge` (0.75%; **changed 30 Dec, download it again:** a winner now runs until the challenge is passed or the day ends) | - | `blueberry_flex10k_funded` (0.75%, every morning) | same file |
 | **WSFunded Ultra** | `wsfunded10k_challenge` (2.4%) | `wsfunded10k_challenge_phase2` (2.4%) | `wsfunded10k_funded` (1.875%) | same file |
 | **FTMO 2-Step Swing** (buy **£10,000**, not $10,000) | `ftmo10k_challenge` (up to 2.4%) | `ftmo10k_challenge_phase2` | `ftmo10k_funded_until_first_payout` (0.84%, closes at +3%, then waits) | `ftmo10k_funded_after_first_payout` (0.9%); `ftmo10k_funded_once_392_ahead` (1.125%) while payouts are $392 or more above all fees |
 | **BrightFunded Bright** (its own $10K files, new) | `brightfunded10k_challenge` (1.95%) | `brightfunded10k_challenge_phase2` (1.95%) | `brightfunded10k_funded` (1.41%) | `brightfunded10k_funded_after_first_payout` (1.875%) |
@@ -243,7 +243,7 @@ It closes by itself at the target and can share the PC with the FundingPips bot.
 - **Tell me the same day if FundingPips ever shows a warning or strike for a loss above 1%.** All funded files now risk 1.1% to 1.4% a trade ($110 to $140 on a $10K), above that line. Until I give you a smaller file, set `InpRiskPct` to 0.8. FundingPips' page lists the strike rule only under the "On Demand" payout option.
 - **Choose Bi-Weekly 80%, never On Demand,** when the funded account opens.
 - **When to buy the next $10K (optional):** when FundingPips has paid you **$693 more than all fees you paid it**, and fewer than four accounts are open. Claude tells you when you report your payouts.
-- **One account only, after one year (27 Dec):** if it fails and you are $2,295 ahead buy a $25K, at $3,177 a $50K, at $5,994 a $100K. Claude tells you and makes the files for that size first. Nothing to do in year 1.
+- **One account only, after one year (new, 30 Dec):** if it fails and you are $1,755 ahead, buy **Audacity's 2-Step $25K** ($195), at $2,961 the $50K ($329), at $4,941 the $100K ($549). If Audacity isn't possible by then: FundingPips' own $25K at $2,295, $50K at $3,177, $100K at $5,994. Claude tells you, checks the rules and prices again, and makes the files for that size first. Nothing to do in year 1.
 - **Growing later: buy more $10K accounts, not a $100K** (this is the "more accounts" way; for one account only, use steps 1 to 6). Each account gets its own MetaTrader 5 window and its own file, and each one counts its own $308. Same direction on all of them, always.
 - For a $25K, use the files with `25k`; it has no file 4. The $5K, $50K and $100K keep their one funded file.
 - Between files 2 and 3 the $10K differs only in `InpRiskPct` (1.4, then 1.1). The $25K goes from 0.9 to 0.8, with `InpMaxLev` 10 (was 5).
@@ -426,7 +426,7 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
    in dry-run), mainly to check timing, restarts and the link on a live clock.
 
 ## Before any purchase (in order)
-1. Free trial at FundingPips with trading on. Send Claude the US100 Specification screenshot and the journal after 3 clean trades (the past-prices check passed on 28 Dec).
+1. Free trial at FundingPips with trading on. Send Claude `FOR_CLAUDE.txt` after the first winning trade (the past-prices check passed on 28 Dec, trades 1 and 2 were checked on 30 Dec).
 2. Compare the demo fills with the backtest: average slippage at entry and at the stop (the model assumes 1.5 points round trip).
 3. Keep it on your own PC (no VPS at FundingPips or Goat). The PC must be on from 09:30 to 16:00 New York
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).

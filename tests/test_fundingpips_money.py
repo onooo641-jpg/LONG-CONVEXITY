@@ -21,8 +21,10 @@ def test_grow_only_after_a_year():
     import datetime as dt
     r = [{"type": "fee", "usd": "77", "date": "2027-01-08"}, {"type": "payout", "usd": "3300", "date": "2027-06-01"}]
     assert "GROW" not in status(r, dt.date(2028, 1, 7))
-    assert "$50K" in status(r, dt.date(2028, 1, 8))
-    r[1]["usd"] = "2371"
+    assert "Audacity's 2-Step $50K" in status(r, dt.date(2028, 1, 8))
+    r[1]["usd"] = "1832"
+    assert "Audacity's 2-Step $25K" in status(r, dt.date(2028, 2, 1))
+    r[1]["usd"] = "1831"
     assert "GROW" not in status(r, dt.date(2028, 2, 1))
 
 

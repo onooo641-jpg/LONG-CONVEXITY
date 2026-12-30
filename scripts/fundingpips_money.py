@@ -2,7 +2,7 @@
 Rule: docs/PREREG_CFDFRISK_20261225.md, Addendum B: payouts minus fees at least four challenge fees ($308 at $77).
 Extra $10K accounts (docs/PREREG_CFDLADDER_20261225.md, Addendum B): buy one when eight fees stay in the pot after paying for it, up to four open.
 Re-buys (docs/PREREG_CFDONE_20261225.md): the 3% version while at least eight $77 fees ($616) ahead.
-Growing (docs/PREREG_CFDSTEP3_20261227.md): a year after the first fee, a failed account is replaced by the largest size that costs at most a ninth of the money ahead.
+Growing (docs/PREREG_GROWNEXT_20261230.md, before: PREREG_CFDSTEP3_20261227.md): a year after the first fee, a failed account is replaced by the largest Audacity 2-Step account that costs at most a ninth of the money ahead.
 uv run python -m scripts.fundingpips_money"""
 import csv
 import datetime as dt
@@ -16,8 +16,8 @@ def grow(rows, net, today):
     first = min((r["date"] for r in rows if r["type"] == "fee" and r.get("date")), default="")
     if not first or (today - dt.date.fromisoformat(first)).days < 365:
         return ""
-    size = [f"${k}K (${p})" for k, p in ((25, 255), (50, 353), (100, 666)) if net >= 9 * p]
-    return f". GROW: if the account fails, buy the {size[-1]} instead (check the price and rules first; Claude makes its files)" if size else ""
+    size = [f"${k}K (${p})" for k, p in ((25, 195), (50, 329), (100, 549)) if net >= 9 * p]
+    return f". GROW: if the account fails, buy Audacity's 2-Step {size[-1]} instead (check the price and rules first; Claude makes its files)" if size else ""
 
 
 def status(rows, today=None):
