@@ -44,7 +44,7 @@ def auction_id(rec, raw):
 
 def get(url):
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "long-convexity-research/1.0", "Accept": "application/json"})
+        req = urllib.request.Request(url, headers={"User-Agent": "market-data-research/1.0", "Accept": "application/json"})
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.status, json.loads(r.read().decode())
     except urllib.error.HTTPError as e:

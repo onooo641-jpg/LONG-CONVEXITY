@@ -20,7 +20,7 @@ import numpy as np
 import pandas as pd
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "public"
-UA = {"User-Agent": "Mozilla/5.0 (compatible; long-convexity-research/1.0)", "Accept": "application/json"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; market-data-research/1.0)", "Accept": "application/json"}
 T0_2021 = int(pd.Timestamp("2021-01-01", tz="UTC").timestamp())
 T0_2024 = int(pd.Timestamp("2024-01-01", tz="UTC").timestamp())
 
@@ -4024,7 +4024,7 @@ def job_ubatchd8():
     """Batch D8: Wikipedia daily pageviews (canonical + all redirects) for coin articles, 2015-07-01..2026-11-27."""
     W = "https://en.wikipedia.org/w/api.php"
     PV = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{}/daily/20150701/20261127"
-    H = {"User-Agent": "long-convexity-research/1.0 (public research script)", "Accept": "application/json"}
+    H = {"User-Agent": "market-data-research/1.0 (public research script)", "Accept": "application/json"}
     import urllib.parse as up
     rows, titles = [], {}
     for tk, title in D8_TITLES.items():
@@ -4254,7 +4254,7 @@ def job_ubatchnf41():
 def job_ubatchd8w():
     """Batch D8 addendum 1: universe from Wikidata (P249 ticker + enwiki article, cryptocurrency/token), pageviews canonical+redirects."""
     import urllib.parse as up
-    H = {"User-Agent": "long-convexity-research/1.0 (public research script)", "Accept": "application/sparql-results+json"}
+    H = {"User-Agent": "market-data-research/1.0 (public research script)", "Accept": "application/sparql-results+json"}
     q = """SELECT ?item ?ticker ?article WHERE {
       ?item wdt:P249 ?ticker .
       ?item wdt:P31/wdt:P279* ?cls . VALUES ?cls { wd:Q13479982 wd:Q105604035 wd:Q115461224 }
@@ -5937,7 +5937,7 @@ def job_ulucidpay():
 
 
 # ---- NF58 #804 odd-lot tender offers (docs/PREREG_BATCH_NF58_20261201.md) ------------------------------------------
-SEC_UA = {"User-Agent": "LongConvexityResearch admin@example.org", "Accept": "application/json, text/html"}  # generic, no personal data
+SEC_UA = {"User-Agent": "MarketDataResearch admin@example.org", "Accept": "application/json, text/html"}  # generic, no personal data
 
 
 def _sec(url, timeout=60):

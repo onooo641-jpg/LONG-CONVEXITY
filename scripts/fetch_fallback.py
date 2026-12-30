@@ -15,7 +15,7 @@ from pathlib import Path
 import pandas as pd
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "public"
-UA = {"User-Agent": "long-convexity-research/1.0", "Accept": "application/json"}
+UA = {"User-Agent": "market-data-research/1.0", "Accept": "application/json"}
 
 
 def get(url, body=None, tries=4):  # noqa: D103
@@ -1844,7 +1844,7 @@ def _page_snips(url, needles, width=300):
     """Fetch a page (HTML) and return text snippets around each needle (case-insensitive)."""
     import html as _html
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) long-convexity-research"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) market-data-research"})
         with urllib.request.urlopen(req, timeout=60) as r:
             raw = r.read().decode("utf-8", "replace")
     except Exception as e:  # noqa: BLE001
@@ -2162,7 +2162,7 @@ def job_radarprobe():
     out = []
     for u in cands:
         try:
-            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; long-convexity-research/1.0)", "Accept": "*/*"})
+            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; market-data-research/1.0)", "Accept": "*/*"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 raw = r.read(5_000_000).decode("utf-8", "replace")
                 st = r.status
@@ -2282,7 +2282,7 @@ def job_cow367():
               "https://cms.cow.fi/api/solvers?pagination[pageSize]=200"):
         st, raw = None, ""
         try:
-            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; long-convexity-research/1.0)"})
+            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; market-data-research/1.0)"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 raw, st = r.read(8_000_000).decode("utf-8", "replace"), r.status
         except urllib.error.HTTPError as e:

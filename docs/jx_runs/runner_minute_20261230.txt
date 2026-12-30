@@ -1,0 +1,34 @@
+
+NQ: 3511 trades, 398 still open at 15:55 (11.3%), now +0.204 stops a trade before costs
+  close 16:00: extra per open trade +0.013 stops, t +0.54 | 2010-15 +0.089 (91) | 2016-23 +0.011 (219) | 2024-26 -0.061 (88) | clean +0.038, messy -0.020 | winners at 15:55 +0.017 | per trade of all +0.0015
+  close 15:58: extra per open trade +0.028 stops, t +1.99 | 2010-15 +0.067 (91) | 2016-23 +0.021 (219) | 2024-26 +0.005 (88) | clean +0.041, messy +0.009 | winners at 15:55 +0.030 | per trade of all +0.0031
+  close 16:05: extra per open trade -0.032 stops, t -0.74 | 2010-15 +0.333 (23) | 2016-23 -0.043 (219) | 2024-26 -0.099 (88) | clean -0.066, messy +0.013 | winners at 15:55 -0.025 | per trade of all -0.0030
+  close 16:10: extra per open trade -0.016 stops, t -0.32 | 2010-15 +0.366 (23) | 2016-23 -0.039 (219) | 2024-26 -0.057 (88) | clean -0.073, messy +0.060 | winners at 15:55 -0.020 | per trade of all -0.0015
+  close 16:15: extra per open trade +0.000 stops, t +0.00 | 2010-15 +0.258 (23) | 2016-23 -0.027 (219) | 2024-26 +0.000 (88) | clean -0.051, messy +0.067 | winners at 15:55 -0.009 | per trade of all +0.0000
+  close 16:30: extra per open trade -0.039 stops, t -0.69 | 2010-15 -0.106 (3) | 2016-23 -0.045 (219) | 2024-26 -0.022 (88) | clean -0.076, messy +0.010 | winners at 15:55 -0.053 | per trade of all -0.0034
+  close 16:45: extra per open trade -0.013 stops, t -0.20 | 2010-15 -0.505 (3) | 2016-23 +0.009 (219) | 2024-26 -0.050 (88) | clean -0.068, messy +0.059 | winners at 15:55 -0.028 | per trade of all -0.0011
+     2011:   +3.0 stops on 11 trades
+     2012:   +3.6 stops on 11 trades
+     2013:   -4.0 stops on 21 trades
+     2014:   +1.5 stops on 28 trades
+     2015:   +4.1 stops on 20 trades
+     2016:   +0.8 stops on 30 trades
+     2017:   +0.8 stops on 25 trades
+     2018:   +3.2 stops on 20 trades
+     2019:   +1.8 stops on 28 trades
+     2020:   -1.4 stops on 24 trades
+     2021:   -1.9 stops on 36 trades
+     2022:   +1.7 stops on 33 trades
+     2023:   -2.6 stops on 23 trades
+     2024:   -4.1 stops on 26 trades
+     2025:   -0.7 stops on 35 trades
+     2026:   -0.6 stops on 27 trades
+
+ES: 3948 trades, 418 still open at 15:55 (10.6%), now +0.063 stops a trade before costs
+  close 16:00: extra per open trade -0.012 stops, t -0.38 | 2010-15 +0.024 (127) | 2016-23 -0.001 (208) | 2024-26 -0.097 (83) | clean -0.027, messy +0.004 | winners at 15:55 -0.008 | per trade of all -0.0013
+
+YM: 4024 trades, 394 still open at 15:55 (9.8%), now +0.062 stops a trade before costs
+  close 16:00: extra per open trade +0.068 stops, t +2.21 | 2010-15 +0.116 (144) | 2016-23 +0.068 (189) | 2024-26 -0.043 (61) | clean +0.038, messy +0.100 | winners at 15:55 +0.059 | per trade of all +0.0067
+
+RTY: 2283 trades, 280 still open at 15:55 (12.3%), now +0.163 stops a trade before costs
+  close 16:00: extra per open trade -0.023 stops, t -0.71 | 2010-15 +nan (0) | 2016-23 -0.015 (204) | 2024-26 -0.043 (76) | clean -0.029, messy -0.017 | winners at 15:55 -0.026 | per trade of all -0.0028

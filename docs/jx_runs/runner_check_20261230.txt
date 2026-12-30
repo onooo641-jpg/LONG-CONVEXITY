@@ -1,0 +1,32 @@
+Finotive 1-Phase 10K       off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '27/27/27', 'C': '32/32/36/36/17/17/17/17', 'D': '50/50/50', 'E': ''}
+Blueberry Prime 10K        off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '44/45/46', 'C': '45/48/37/43/43/45/19/36/27/37', 'D': '50/49/46', 'E': ''}
+Blueberry Flex 10K         off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '50/50/50', 'C': '39/45/20/38/26/38/9/36/11/34', 'D': '31/28/27', 'E': ''}
+WSFunded Ultra 10K         off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '48/48/48', 'C': '41/45/30/43/31/43/18/38/23/38', 'D': '50/50/48', 'E': ''}
+BrightFunded 10K           off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '48/49/49', 'C': '37/46/18/44/30/44/9/43/19/42', 'D': '50/50/50', 'E': ''}
+FXIFY Pay Later 200K 10K   off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '48/48/49', 'C': '31/45/14/44/28/44/1/43/6/42', 'D': '48/47/48', 'E': ''}
+FTMO Swing 10K             off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '45/45/45', 'C': '29/38/13/26/17/26/8/25/10/25', 'D': '50/50/48', 'E': '0/8/22'}
+AIFO 2-Step 10K            off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '22/22/22', 'C': '38/45/24/41/33/44/15/39/23/40', 'D': '50/50/50', 'E': '9/14/26'}
+CMC Direct 10K             off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '24/24/23', 'C': '28/28/7/7/10/10/2/2/5/5', 'D': '50/50/50', 'E': ''}
+Audacity 2-Step 10K        off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '48/49/49', 'C': '39/49/44/49/29/45/33/45', 'D': '50/50/50', 'E': ''}
+FundingPips Flex 10K       off 0, never reached 0, new stop below the old one 0 of 50 histories differ | switched on, histories that change: {'B': '50/50/50', 'C': '39/39/26/26/34/34/15/18/20/22', 'D': '49/48/39', 'E': '7/11/17'}
+
+B at FundingPips: pass 148, ran on 193
+   2019-07-19 pass: balance before -326, today's result +1052 -> +1531 (best 8.2 stops, table result +8.0)
+   2023-05-18 pass: balance before -828, today's result +1438 -> +2033 (best 8.0 stops, table result +8.0)
+   2017-07-03 pass: balance before -182, today's result +1164 -> +1387 (best 8.0 stops, table result +8.0)
+   2021-03-05 pass: balance before +59, today's result +1059 -> +1146 (best 8.4 stops, table result +8.0)
+   2018-06-21 ran on: balance before -1003, today's result +1051 -> +1273 (best 8.4 stops, table result +8.0)
+   2017-05-01 ran on: balance before -640, today's result +699 -> +613 (best 8.2 stops, table result +8.0)
+   2017-05-18 ran on: balance before -964, today's result +537 -> +995 (best 9.4 stops, table result +8.0)
+   2017-05-19 ran on: balance before +30, today's result +527 -> +52 (best 8.1 stops, table result +8.0)
+
+C at FundingPips: floor 39
+   2019-07-30 floor: balance before -1, today's result +91 -> +103 at 10:11 (best 5.8 stops, table result +0.8)
+   2016-11-16 floor: balance before -1, today's result +714 -> +0 at 9:59 (best 6.4 stops, table result +5.4)
+   2016-11-21 floor: balance before -1, today's result +633 -> +100 at 10:26 (best 5.0 stops, table result +4.8)
+   2017-10-30 floor: balance before -328, today's result -118 -> +424 at 10:42 (best 7.9 stops, table result -1.0)
+
+D at FundingPips: floor 322
+   2018-06-22 floor: balance before +48, today's result +255 -> +334 at 11:00 (best 6.0 stops, table result +2.0)
+   2020-04-07 floor: balance before +0, today's result +895 -> +395 at 11:32 (best 4.7 stops, table result +3.9)
+   2023-05-22 fl

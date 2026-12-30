@@ -21,7 +21,7 @@ from pathlib import Path
 import pandas as pd
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "public"
-UA = {"User-Agent": "long-convexity-research/1.0", "Accept": "application/json"}
+UA = {"User-Agent": "market-data-research/1.0", "Accept": "application/json"}
 STATS = {"ok": 0, "fail": 0}
 
 
@@ -2966,7 +2966,7 @@ def job_ufillbar(sample=None, out="fillbar_b_ticks.parquet"):
         raw, st = b"", None
         for attempt in range(4):
             try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "long-convexity-research/1.0"}),
+                with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "market-data-research/1.0"}),
                                             timeout=40) as r:
                     st, raw = r.status, r.read()
                 break

@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "shadow"
-UA = {"User-Agent": "long-convexity-research/1.0", "Content-Type": "application/json"}
+UA = {"User-Agent": "market-data-research/1.0", "Content-Type": "application/json"}
 MULTICALL3 = "0xca11bde05977b3631167028862be2a173976ca11"
 T_LIQ = "0xe413a321e8681d831f4dbccbca790d2952b56f977908e45be37335533e005286"
 T_BORROW = "0xb3d084820fb1a9decffb176436bd02558d15fac9b0ddfed8c465bc7359d7dce0"
