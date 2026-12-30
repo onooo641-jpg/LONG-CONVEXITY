@@ -1,0 +1,5 @@
+every morning 19.4% win; clean 22.7%, +0.329 a trade
+the night before won: next clean trade 61 of 276 = 22.1%, +0.299 stops (error 0.178); next 10 clean trades +3.28 stops
+the last two nights lost: next clean trade 211 of 916 = 23.0%, +0.330 stops (error 0.099); next 10 clean trades +3.82 stops
+the last three nights lost: next clean trade 165 of 725 = 22.8%, +0.324 stops (error 0.111); next 10 clean trades +3.86 stops
+nights until the next win: middle 4 average 5.1 | more than 10 nights 12%
