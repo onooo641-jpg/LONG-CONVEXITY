@@ -22,3 +22,20 @@ NEXTTRY2 found that inside $154 no other firm's account can be paid for after th
 **Would count as better only if** first-year average, share paid by day 45, 90 and within a year (-1 point allowed) and own money are all at least as good.
 
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.mirror_20261230 trade` / `account` / `order` -> `docs/jx_runs/mirror_20261230.txt`
+
+## Results (30 Dec 2026, repeated with identical output, `docs/jx_runs/mirror_20261230.txt`)
+**A: FAIL, all ten arms.** 3,511 mornings 2010 to Nov 2026, result per trade in stops after full cost, 2016-23 / 2024-26:
+| | wins | 2016-23 | 2024-26 |
+|---|---|---|---|
+| the bot, clean mornings | 23% | +0.335 (t 3.6) | +0.590 (t 3.5) |
+| the bot, every morning | 19% | +0.130 | +0.220 |
+| 1 exact mirror, every morning | 81% | -0.291 (t -4.7) | -0.371 |
+| exact mirror, clean mornings | 77% | -0.497 | -0.742 |
+| 2 exact mirror, messy mornings | 84% | -0.079 (+0.011 before costs, all years) | -0.038 |
+| 3 other side with the bot's own shape, messy | 15% | -0.078 | -0.172 |
+| 4 seven other shapes, messy | 33 to 67% | -0.112 to -0.025 | -0.124 to +0.097 |
+
+The mirror wins four evenings of five, but each win is one stop and each loss eight. No arm is above 0 in 2016-23.
+**Account picture, one $77 try:** the bot passes 73.6 / 86.0% and is paid within a year in 58.6 / 75.7%; the exact mirror passes 0.5 / 0.0% (paid 0.3 / 0.0%), on messy mornings only 8.8 / 12.7% (paid within a year 1.1 / 1.7%). Even if the bot's edge were completely gone, the mirror would pass 8.7 / 5.5%.
+**B: worse at all ten.** FundingPips twice: first-year average $2,877 / $3,748, paid within a year 74 / 89%, own money $158. FundingPips first and another firm second: $2,071 to $2,676 / $3,057 to $3,595, own money $170 to $248 ($2,676 is CMC, $3,595 AIFO). FXIFY second has more histories paid within a year (79 / 93%), but 17 / 13% less money and later first payouts. FundingPips stays both the first and the second try.
+**Third reading, copying the same trade to several own accounts:** not tested again; Jx wants one account for now. Opposite trades in two own accounts at the same time are banned by the firms and never planned.

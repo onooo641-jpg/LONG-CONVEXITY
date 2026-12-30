@@ -1,0 +1,50 @@
+# trade
+3511 mornings; result in S per trade after full cost (0.011% of the price), t value; then the same after the spread only
+the bot, every morning                               wins  19% | before costs +0.233 | 2010-15 +0.015 (t +0.2) / +0.044 | 2016-19 +0.107 (t +1.2) / +0.139 | 2020-23 +0.153 (t +1.8) / +0.172 | 2016-23 +0.130 (t +2.1) / +0.156 | 2024-26 +0.220 (t +2.1) / +0.244
+the bot, clean mornings                              wins  23% | before costs +0.480 | 2010-15 +0.213 (t +1.5) / +0.243 | 2016-19 +0.353 (t +2.6) / +0.384 | 2020-23 +0.318 (t +2.5) / +0.337 | 2016-23 +0.335 (t +3.6) / +0.361 | 2024-26 +0.590 (t +3.5) / +0.615
+the bot, messy mornings                              wins  16% | before costs -0.011 | 2010-15 -0.202 (t -1.7) / -0.173 | 2016-19 -0.154 (t -1.4) / -0.122 | 2020-23 -0.012 (t -0.1) / +0.007 | 2016-23 -0.081 (t -1.0) / -0.056 | 2024-26 -0.113 (t -0.9) / -0.089
+1 exact mirror (target 1, stop 8), every morning     wins  81% | before costs -0.233 | 2010-15 -0.198 (t -2.1) / -0.169 | 2016-19 -0.308 (t -3.5) / -0.276 | 2020-23 -0.275 (t -3.2) / -0.255 | 2016-23 -0.291 (t -4.7) / -0.266 | 2024-26 -0.371 (t -3.5) / -0.347
+RESULT|1 exact mirror (target 1, stop 8), every morning|FAIL
+2 exact mirror, messy mornings                       wins  84% | before costs +0.011 | 2010-15 +0.021 (t +0.2) / +0.050 | 2016-19 -0.048 (t -0.4) / -0.016 | 2020-23 -0.109 (t -0.9) / -0.090 | 2016-23 -0.079 (t -1.0) / -0.054 | 2024-26 -0.038 (t -0.3) / -0.014
+RESULT|2 exact mirror, messy mornings|FAIL
+  exact mirror, clean mornings (for the picture)     wins  77% | before costs -0.480 | 2010-15 -0.398 (t -2.9) / -0.369 | 2016-19 -0.553 (t -4.1) / -0.521 | 2020-23 -0.440 (t -3.4) / -0.421 | 2016-23 -0.497 (t -5.3) / -0.472 | 2024-26 -0.742 (t -4.4) / -0.718
+3 other side, stop 1 target 8, messy                 wins  15% | before costs -0.026 | 2010-15 -0.021 (t -0.2) / +0.007 | 2016-19 -0.103 (t -0.9) / -0.071 | 2020-23 -0.054 (t -0.5) / -0.035 | 2016-23 -0.078 (t -1.0) / -0.053 | 2024-26 -0.172 (t -1.4) / -0.148
+RESULT|3 other side, stop 1 target 8, messy|FAIL
+4 other side, stop 1 target 1, messy                 wins  51% | before costs +0.021 | 2010-15 -0.059 (t -1.1) / -0.030 | 2016-19 -0.051 (t -1.1) / -0.019 | 2020-23 -0.035 (t -0.8) / -0.015 | 2016-23 -0.042 (t -1.3) / -0.017 | 2024-26 -0.099 (t -1.9) / -0.075
+RESULT|4 other side, stop 1 target 1, messy|FAIL
+4 other side, stop 1 target 2, messy                 wins  33% | before costs -0.014 | 2010-15 -0.079 (t -1.1) / -0.051 | 2016-19 -0.086 (t -1.3) / -0.054 | 2020-23 -0.076 (t -1.2) / -0.057 | 2016-23 -0.081 (t -1.8) / -0.055 | 2024-26 -0.124 (t -1.7) / -0.100
+RESULT|4 other side, stop 1 target 2, messy|FAIL
+4 other side, stop 2 target 1, messy                 wins  67% | before costs +0.014 | 2010-15 +0.004 (t +0.1) / +0.032 | 2016-19 -0.101 (t -1.6) / -0.069 | 2020-23 -0.059 (t -0.9) / -0.039 | 2016-23 -0.079 (t -1.8) / -0.054 | 2024-26 -0.028 (t -0.4) / -0.004
+RESULT|4 other side, stop 2 target 1, messy|FAIL
+4 other side, stop 2 target 2, messy                 wins  51% | before costs +0.048 | 2010-15 -0.049 (t -0.5) / -0.020 | 2016-19 -0.022 (t -0.2) / +0.010 | 2020-23 -0.062 (t -0.7) / -0.043 | 2016-23 -0.042 (t -0.7) / -0.017 | 2024-26 -0.001 (t -0.0) / +0.023
+RESULT|4 other side, stop 2 target 2, messy|FAIL
+4 other side, stop 2 target 4, messy                 wins  37% | before costs +0.078 | 2010-15 +0.009 (t +0.1) / +0.038 | 2016-19 -0.091 (t -0.7) / -0.059 | 2020-23 +0.011 (t +0.1) / +0.030 | 2016-23 -0.039 (t -0.4) / -0.013 | 2024-26 +0.097 (t +0.7) / +0.121
+RESULT|4 other side, stop 2 target 4, messy|FAIL
+4 other side, stop 4 target 2, messy                 wins  65% | before costs +0.033 | 2010-15 +0.049 (t +0.4) / +0.077 | 2016-19 +0.008 (t +0.1) / +0.040 | 2020-23 -0.056 (t -0.5) / -0.037 | 2016-23 -0.025 (t -0.3) / +0.001 | 2024-26 -0.101 (t -0.7) / -0.077
+RESULT|4 other side, stop 4 target 2, messy|FAIL
+4 other side, stop 4 target 4, messy                 wins  50% | before costs -0.027 | 2010-15 +0.054 (t +0.3) / +0.083 | 2016-19 -0.134 (t -0.8) / -0.102 | 2020-23 -0.090 (t -0.6) / -0.071 | 2016-23 -0.112 (t -1.0) / -0.086 | 2024-26 -0.092 (t -0.5) / -0.068
+RESULT|4 other side, stop 4 target 4, messy|FAIL
+
+# account
+one $77 try at FundingPips $10K: +12% to pass, -12% is the end, first payout from +1% on day 14 after the first funded trade
+16-23 the bot, clean mornings, 1.4%                  wins  22% of its evenings | passes 73.6% | paid within a year 58.6%, within two 58.6% | typical payout day   43 | lost 41.4%
+16-23 exact mirror, every morning                    wins  81% of its evenings | passes  0.5% | paid within a year  0.3%, within two  0.4% | typical payout day  271 | lost 97.2%
+16-23 exact mirror, every morning, bot's edge gone   wins  81% of its evenings | passes  8.7% | paid within a year  1.8%, within two  6.2% | typical payout day  431 | lost 58.3%
+16-23 exact mirror, messy mornings                   wins  84% of its evenings | passes  8.8% | paid within a year  1.1%, within two  6.3% | typical payout day  513 | lost 34.0%
+24-26 the bot, clean mornings, 1.4%                  wins  26% of its evenings | passes 86.0% | paid within a year 75.7%, within two 75.7% | typical payout day   49 | lost 24.3%
+24-26 exact mirror, every morning                    wins  80% of its evenings | passes  0.0% | paid within a year  0.0%, within two  0.0% | typical payout day  nan | lost 99.7%
+24-26 exact mirror, every morning, bot's edge gone   wins  80% of its evenings | passes  5.5% | paid within a year  0.9%, within two  4.0% | typical payout day  500 | lost 52.5%
+24-26 exact mirror, messy mornings                   wins  85% of its evenings | passes 12.7% | paid within a year  1.7%, within two  8.9% | typical payout day  519 | lost 26.4%
+
+# order
+FundingPips, then FundingPips (your plan)    own money $158 | first year  2,877 /  3,748 | paid by day 45 20% / 21% | by day 90 53% / 63% | within a year 74% / 89% | below zero 28% / 12%
+FundingPips, then Finotive 1-Phase 10K       own money $202 | first year  2,480 /  3,448 | paid by day 45 24% / 22% | by day 90 56% / 66% | within a year 65% / 81% | below zero 40% / 22% | worse: money, day 364, own money
+FundingPips, then Blueberry Prime 10K        own money $204 | first year  2,274 /  3,135 | paid by day 45 20% / 21% | by day 90 46% / 58% | within a year 59% / 74% | below zero 44% / 27% | worse: money, day 90, day 364, own money
+FundingPips, then Blueberry Flex 10K         own money $248 | first year  2,071 /  3,057 | paid by day 45 20% / 21% | by day 90 44% / 57% | within a year 62% / 79% | below zero 43% / 23% | worse: money, day 90, day 364, own money
+FundingPips, then WSFunded Ultra 10K         own money $170 | first year  2,331 /  3,172 | paid by day 45 20% / 21% | by day 90 49% / 59% | within a year 62% / 77% | below zero 41% / 25% | worse: money, day 90, day 364, own money
+FundingPips, then BrightFunded 10K           own money $187 | first year  2,171 /  3,059 | paid by day 45 20% / 21% | by day 90 49% / 59% | within a year 60% / 74% | below zero 44% / 28% | worse: money, day 90, day 364, own money
+FundingPips, then FXIFY Pay Later 200K 10K   own money $175 | first year  2,382 /  3,274 | paid by day 45 20% / 21% | by day 90 44% / 56% | within a year 79% / 93% | below zero 27% / 11% | worse: money, day 90, own money
+FundingPips, then FTMO Swing 10K             own money $189 | first year  2,558 /  3,446 | paid by day 45 20% / 21% | by day 90 47% / 59% | within a year 67% / 82% | below zero 36% / 20% | worse: money, day 90, day 364, own money
+FundingPips, then AIFO 2-Step 10K            own money $170 | first year  2,640 /  3,595 | paid by day 45 20% / 21% | by day 90 53% / 63% | within a year 65% / 80% | below zero 38% / 21% | worse: money, day 364, own money
+FundingPips, then CMC Direct 10K             own money $242 | first year  2,676 /  3,500 | paid by day 45 25% / 22% | by day 90 56% / 65% | within a year 65% / 79% | below zero 40% / 24% | worse: money, day 364, own money
+FundingPips, then Audacity 2-Step 10K        own money $170 | first year  2,617 /  3,410 | paid by day 45 20% / 21% | by day 90 51% / 61% | within a year 61% / 75% | below zero 42% / 26% | worse: money, day 90, day 364, own money
