@@ -1,5 +1,5 @@
 """LASTTRY (docs/PREREG_LASTTRY_20261230.md, description only): both FundingPips tries failed, what then? FXIFY's $5 challenge or a third FundingPips try
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lasttry_20261230 [s2 | ten]"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lasttry_20261230 [s2 | ten | fp3]"""
 import multiprocessing as mp
 import sys
 
@@ -81,6 +81,16 @@ def job2(j):
     return j, np.array(out, float)
 
 
+def job3(j):
+    """plan C stopped after two tries, and with a third FundingPips try at the full price"""
+    q, z, e, s = j
+    out = []
+    for p in B.T.paths_y(q, s, 500, B.A.WEEKS):
+        ev, lo = B.life(B.FP, None, p, e, z)
+        out.append((*B.A.totals(ev, lo, 154.5), *B.A.totals(ev, lo, ARMS["3 third FundingPips try"][1]), 0, 0, 0))
+    return j, np.array(out, float)
+
+
 def second(p, t, before, e, z):
     """FundingPips by plan C from minute t on, stopped at its first failure if nothing was ever paid -> all events, the minute it was left"""
     ev = B.A.plan_c(p, t, before, e, z)
@@ -113,6 +123,11 @@ def more(what):
                 g, p = show(f"{'quick' if z else 'slow'}, {dict([('66', '57% of the edge'), ('full', 'whole edge'), ('bad', 'bad stops')])[e]}", {q: np.concatenate([r[B.FP, q, z, e, s, 500] for s in range(2921, 2929)]) for q in N.POOLS})
                 bad += [f"{z} {e}"] if (min(g) < .01 or min(p) < 5 if e == "66" else e == "bad" and min(g) < -.01) else []
             print("RESULT|" + ("FAIL: " + ", ".join(bad) if bad else "ADVICE for both tries failed"))
+        elif what == "fp3":
+            cells = [(z, e) for z, e in ((False, "66"), (True, "66"), (False, "full"), (False, "bad"))]
+            r = dict(P.imap_unordered(job3, [(q, z, e, s) for q in N.POOLS for z, e in cells for s in range(2921, 2929)], chunksize=1))
+            for z, e in cells:
+                show(f"{'quick' if z else 'slow'}, {dict([('66', '57% of the edge'), ('full', 'whole edge'), ('bad', 'bad stops')])[e]}", {q: np.concatenate([r[q, z, e, s] for s in range(2921, 2929)]) for q in N.POOLS})
         else:
             names = [n for n in B.G.W if n != B.FP]
             r = dict(P.imap_unordered(job2, [(n, q, False, "66", s, 500) for n in names for q in N.POOLS for s in range(2931, 2935)], chunksize=1))

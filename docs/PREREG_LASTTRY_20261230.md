@@ -19,3 +19,17 @@ Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lasttry
 **Stage 2, arm 2 (up to three $5 tries), plan C:** seeds 2921-2928, 4,000 histories per cell, 2016-23 and 2024-26, slow and quick. It becomes the advice for "both tries failed" if in all four cells first-year average is at least +1% and share paid within a year at least +5 points above "stop"; with bad stops the first-year average must not be lower by more than 1%. Full edge is shown. More than $16 on top of the two tries may only be needed after a pass (true by construction, printed).
 **The ten others:** first try there, second at FundingPips (the present advice), then the same three $5 tries; seeds 2931-2934, 2,000 histories, both markets, slow. Same two limits. FXIFY itself first: the third step is FXIFY again.
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lasttry_20261230` (corrected), `... scripts.lasttry_20261230 s2`, `... scripts.lasttry_20261230 ten`
+
+## Results (30 Dec 2026; first part, FXIFY and third try on fresh histories repeated with identical output; `docs/jx_runs/lasttry_20261230.txt`)
+Arm 0 equals plan C from the old code in 4,000 of 4,000 histories; without the $154 limit 826 differ, so the check can fail.
+**Plan C, fresh histories (seeds 2921-2928, 4,000 per cell), slow, 57% edge, 2016-23 / 2024-26:**
+| After two failed tries (29.5 / 12.3% of the cases) | First year | Paid within a year | Below zero | Own cash, average / most |
+|---|---|---|---|---|
+| stop | 2,738 / 3,696 | 70.5 / 87.7% | 31 / 13% | 117 / 105, $154 |
+| up to three $5 tries at FXIFY | 2,918 / 3,791 (+6.6 / +2.5%) | 88.3 / 97.0% | 17 / 5% | 144 / 116, $250 |
+| a third FundingPips try, $77 | 3,137 / 3,931 (+14.6 / +6.4%) | 84.5 / 95.7% | 17 / 5% | 141 / 115, $232 |
+
+Quick payouts, whole edge and bad stops give the same picture (FXIFY +2.5 to +7.1%, third try +5.8 to +16.8%). FXIFY meets its limits in all four cells. **But the third FundingPips try is the better one:** twice the extra money for the same own cash, because up to three $5 tries end with the $79 due in 96 of 100 cases. FXIFY keeps 2 to 4 points more chance and asks for the big fee only after a pass.
+**The ten others** (first there, second at FundingPips, then FXIFY's $5 tries; 2,000 histories, one run): first year +4.6 to +14.6%, paid within a year +12 to +23 points, all above the limits. The line for FXIFY first is not on the table's basis: $175 already pays for a third try there when the first cost only $5.
+**Correction to FP93 (29 Dec):** its third try was cut at $222 and showed 82.1 / 93.5%; with the full $232 it is 84.5 / 95.7%.
+**Use:** the plan stays at two tries and $154. If both fail, Jx decides; the third FundingPips try is my advice then. No settings change.

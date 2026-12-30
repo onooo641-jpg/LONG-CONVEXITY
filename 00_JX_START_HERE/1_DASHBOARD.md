@@ -17,7 +17,7 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 | Below zero after a year | 31% | 12% |
 | Later years, failed accounts bought again, before card and payout fees | $4,989 a year | $5,471 a year |
 
-**You need $128 to $145:** $60 for the first try with `XMAS22` (or $77), and $68 only if it fails and you reset within 7 days. If both tries fail, stop.
+**You need $128 to $145:** $60 for the first try with `XMAS22` (or $77), and $68 only if it fails and you reset within 7 days. If both tries fail, stop and [decide about a third one](#if-both-tries-fail).
 
 ### Projection from 1 January 2027 ($154 at most, after card and payout fees)
 | Total by | $10K only, average | **After one year bigger at Audacity (new)**, average | The same, typical | Chance of ending below zero |
@@ -97,6 +97,17 @@ Any route: if the money is there after 2 working days instead of 5, another +2.1
 - **New trade sizes for the first account, now that the second one is FundingPips:** seven stay as they are. Audacity gets a little better with 1.4% instead of 1.8% on the funded account until the first payout (+0.8%). Two choices: CMC with 1.0% on clean mornings earns 4% more, but in 2016-23 the first payout came 2 to 3 days later. AIFO with 0.7% gets 3 in 100 more accounts paid for the same money. I make the file if you start there.
 - With no limit on the number of tries it passed at Blueberry Flex, WSFunded, BrightFunded and FTMO: in the worst of four checks 11% to 148% more in the first year, the first payout on average 6 to 43 days sooner, 25% to 57% less own cash. At the six others something got worse.
 - **A choice, not my advice:** three $5K accounts instead of two $10K, for the same $154. 86% / 96% get paid within a year instead of 74% / 88%, but the average first year is about a third lower ($1,955 / $2,350 instead of $2,843 / $3,703). It needs a $5K price of $52, which I only found on other websites.
+
+### If both tries fail
+That happens in about 29% / 12% of the cases. Your plan then stops, at $154 or less. By the backtest a third try is worth it, but it takes more of your own money, so decide only if it happens:
+
+| After two failed tries | Your money at most | Paid within a year | Average first year |
+|---|---|---|---|
+| Stop (your plan) | $154 | 71% / 88% | $2,738 / $3,696 |
+| **Third try at FundingPips, $77** (a reset can't be reset again) | $232 | 85% / 96% | **$3,137 / $3,931** |
+| FXIFY's $5 challenge, up to three times, and $79 once you pass | $250 | **88% / 97%** | $2,918 / $3,791 |
+
+All cases are counted, also those where the first two tries were enough. FXIFY's $5 tries also help after two failed tries at each of the ten others (+5% to +15% money).
 
 ## New on 30 December: a better second year
 What gets better here is the step after one year: when the account fails then, buy the bigger one at **Audacity** instead of FundingPips.

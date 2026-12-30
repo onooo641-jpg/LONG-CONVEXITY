@@ -1,0 +1,53 @@
+# first part: scripts.lasttry_20261230
+check: arm 0 against plan C from the old code: 0 of 4000 histories differ (the same comparison without the $154 limit, must differ: 826)
+
+## 0 plan C, stop after two tries
+   first year 2,931 / 3,783 (+0.0% / +0.0%) | middle 2,953 / 3,876 | paid by day 90 53.6% / 61.1%, by day 180 71.5% / 85.4%, within a year 73.2% / 87.9% (+0.0 / +0.0 points) | below zero 28.3% / 13.2%
+   own cash: average 115.0 / 105.6, middle 148 / 79, at most 153.6 / 153.9, above $154 in 0.0% / 0.0% | both tries failed in 26.8% / 12.0%, $79 due in 0.0% / 0.0%
+
+## 1 FXIFY for $5, one try
+   first year 3,018 / 3,844 (+2.9% / +1.6%) | middle 3,016 / 3,878 | paid by day 90 53.6% / 61.1%, by day 180 75.0% / 87.1%, within a year 80.7% / 92.5% (+7.5 / +4.5 points) | below zero 21.9% / 9.0%
+   own cash: average 127.5 / 111.1, middle 148 / 79, at most 234.5 / 234.5, above $154 in 21.9% / 10.5% | both tries failed in 26.8% / 12.0%, $79 due in 17.8% / 7.6%
+
+## 2 FXIFY for $5, up to three tries
+   first year 3,096 / 3,883 (+5.6% / +2.6%) | middle 3,055 / 3,885 | paid by day 90 53.6% / 61.1%, by day 180 77.3% / 87.7%, within a year 87.9% / 97.2% (+14.7 / +9.3 points) | below zero 16.1% / 5.5%
+   own cash: average 138.4 / 116.2, middle 148 / 79, at most 244.7 / 244.7, above $154 in 28.1% / 13.1% | both tries failed in 26.8% / 12.0%, $79 due in 25.4% / 11.7%
+
+## 3 third FundingPips try
+   first year 3,290 / 4,009 (+12.2% / +6.0%) | middle 3,284 / 4,009 | paid by day 90 54.2% / 61.4%, by day 180 81.4% / 89.8%, within a year 86.3% / 95.4% (+13.1 / +7.5 points) | below zero 15.3% / 5.3%
+   own cash: average 136.9 / 115.6, middle 148 / 79, at most 231.7 / 231.3, above $154 in 28.1% / 13.1% | both tries failed in 0.0% / 0.0%, $79 due in 0.0% / 0.0%
+
+# fresh histories, up to three $5 tries at FXIFY: scripts.lasttry_20261230 s2
+slow, 57% of the edge              first year 2,738 / 3,696 -> 2,918 / 3,791 (+6.6% / +2.5%) | paid within a year 70.5% / 87.7% -> 88.3% / 97.0% (+17.8 / +9.4) | below zero 31% / 13% -> 17% / 5% | own cash average 117 / 105 -> 144 / 116, at most 250 / 250 | both failed 29.5% / 12.3%, $79 due 28.3% / 12.0%, over $16 extra without a pass 0 / 0
+quick, 57% of the edge             first year 3,218 / 4,046 -> 3,422 / 4,154 (+6.3% / +2.7%) | paid within a year 70.8% / 86.9% -> 88.6% / 96.8% (+17.8 / +9.9) | below zero 31% / 14% -> 16% / 6% | own cash average 117 / 105 -> 144 / 117, at most 250 / 249 | both failed 29.2% / 13.1%, $79 due 27.8% / 12.8%, over $16 extra without a pass 0 / 0
+slow, whole edge                   first year 3,109 / 4,419 -> 3,321 / 4,528 (+6.8% / +2.5%) | paid within a year 71.9% / 89.2% -> 89.6% / 97.7% (+17.7 / +8.5) | below zero 29% / 11% -> 14% / 4% | own cash average 116 / 103 -> 141 / 112, at most 250 / 250 | both failed 28.1% / 10.8%, $79 due 27.0% / 10.7%, over $16 extra without a pass 0 / 0
+slow, bad stops                    first year 2,473 / 3,446 -> 2,649 / 3,559 (+7.1% / +3.3%) | paid within a year 65.7% / 82.4% -> 82.7% / 94.2% (+17.1 / +11.9) | below zero 36% / 19% -> 23% / 9% | own cash average 120 / 108 -> 152 / 124, at most 251 / 250 | both failed 34.2% / 17.5%, $79 due 32.6% / 17.3%, over $16 extra without a pass 0 / 0
+RESULT|ADVICE for both tries failed
+
+# fresh histories, third FundingPips try: scripts.lasttry_20261230 fp3
+slow, 57% of the edge              first year 2,738 / 3,696 -> 3,137 / 3,931 (+14.6% / +6.4%) | paid within a year 70.5% / 87.7% -> 84.5% / 95.7% (+14.0 / +8.0) | below zero 31% / 13% -> 17% / 5% | own cash average 117 / 105 -> 141 / 115, at most 232 / 231 | both failed 0.0% / 0.0%, $79 due 0.0% / 0.0%, over $16 extra without a pass 0 / 0
+quick, 57% of the edge             first year 3,218 / 4,046 -> 3,708 / 4,319 (+15.2% / +6.7%) | paid within a year 70.8% / 86.9% -> 85.4% / 95.4% (+14.5 / +8.5) | below zero 31% / 14% -> 16% / 5% | own cash average 117 / 105 -> 141 / 116, at most 232 / 231 | both failed 0.0% / 0.0%, $79 due 0.0% / 0.0%, over $16 extra without a pass 0 / 0
+slow, whole edge                   first year 3,109 / 4,419 -> 3,563 / 4,677 (+14.6% / +5.8%) | paid within a year 71.9% / 89.2% -> 85.9% / 96.5% (+14.0 / +7.4) | below zero 29% / 11% -> 15% / 4% | own cash average 116 / 103 -> 139 / 111, at most 231 / 231 | both failed 0.0% / 0.0%, $79 due 0.0% / 0.0%, over $16 extra without a pass 0 / 0
+slow, bad stops                    first year 2,473 / 3,446 -> 2,889 / 3,755 (+16.8% / +8.9%) | paid within a year 65.7% / 82.4% -> 80.2% / 92.5% (+14.5 / +10.2) | below zero 36% / 19% -> 22% / 8% | own cash average 120 / 108 -> 148 / 123, at most 232 / 231 | both failed 0.0% / 0.0%, $79 due 0.0% / 0.0%, over $16 extra without a pass 0 / 0
+
+# the ten others: scripts.lasttry_20261230 ten
+Finotive 1-Phase 10K               first year 2,334 / 3,256 -> 2,618 / 3,491 (+12.2% / +7.2%) | paid within a year 65.3% / 77.4% -> 85.0% / 95.3% (+19.7 / +17.9) | below zero 43% / 27% -> 25% / 12% | own cash average 170 / 166 -> 208 / 190, at most 298 / 298 | both failed 34.7% / 22.6%, $79 due 33.4% / 21.8%, over $16 extra without a pass 0 / 0
+RESULT|Finotive 1-Phase 10K|ADVICE for both tries failed
+Blueberry Prime 10K                first year 1,955 / 2,666 -> 2,230 / 2,922 (+14.1% / +9.6%) | paid within a year 57.2% / 72.4% -> 79.3% / 93.5% (+22.2 / +21.1) | below zero 47% / 30% -> 29% / 12% | own cash average 176 / 175 -> 215 / 201, at most 300 / 299 | both failed 39.6% / 27.0%, $79 due 37.7% / 26.1%, over $16 extra without a pass 0 / 0
+RESULT|Blueberry Prime 10K|ADVICE for both tries failed
+Blueberry Flex 10K                 first year 1,274 / 1,539 -> 1,442 / 1,689 (+13.2% / +9.7%) | paid within a year 62.9% / 74.9% -> 82.0% / 90.9% (+19.1 / +16.0) | below zero 43% / 31% -> 30% / 20% | own cash average 217 / 204 -> 252 / 228, at most 344 / 344 | both failed 35.4% / 23.1%, $79 due 33.6% / 22.4%, over $16 extra without a pass 0 / 0
+RESULT|Blueberry Flex 10K|ADVICE for both tries failed
+WSFunded Ultra 10K                 first year 2,007 / 2,657 -> 2,253 / 2,872 (+12.3% / +8.1%) | paid within a year 62.4% / 75.0% -> 83.3% / 94.3% (+20.9 / +19.3) | below zero 41% / 27% -> 24% / 10% | own cash average 140 / 137 -> 176 / 160, at most 266 / 265 | both failed 37.6% / 24.9%, $79 due 35.9% / 24.1%, over $16 extra without a pass 0 / 0
+RESULT|WSFunded Ultra 10K|ADVICE for both tries failed
+BrightFunded 10K                   first year 1,788 / 2,462 -> 2,046 / 2,733 (+14.4% / +11.0%) | paid within a year 59.6% / 71.5% -> 81.5% / 94.0% (+21.9 / +22.6) | below zero 47% / 33% -> 28% / 13% | own cash average 163 / 162 -> 203 / 190, at most 284 / 284 | both failed 40.5% / 28.5%, $79 due 38.5% / 27.7%, over $16 extra without a pass 0 / 0
+RESULT|BrightFunded 10K|ADVICE for both tries failed
+FXIFY Pay Later 200K 10K           first year 1,565 / 1,951 -> 1,793 / 2,090 (+14.6% / +7.1%) | paid within a year 67.9% / 85.2% -> 88.9% / 97.3% (+21.0 / +12.1) | below zero 37% / 20% -> 19% / 9% | own cash average 108 / 99 -> 142 / 115, at most 269 / 271 | both failed 32.1% / 14.8%, $79 due 29.9% / 14.3%, over $16 extra without a pass 0 / 0
+RESULT|FXIFY Pay Later 200K 10K|ADVICE for both tries failed
+FTMO Swing 10K                     first year 2,381 / 3,170 -> 2,590 / 3,316 (+8.8% / +4.6%) | paid within a year 65.5% / 82.1% -> 84.9% / 95.9% (+19.4 / +13.8) | below zero 37% / 19% -> 21% / 8% | own cash average 153 / 143 -> 184 / 159, at most 285 / 281 | both failed 34.4% / 17.8%, $79 due 32.4% / 17.4%, over $16 extra without a pass 0 / 0
+RESULT|FTMO Swing 10K|ADVICE for both tries failed
+AIFO 2-Step 10K                    first year 2,640 / 3,759 -> 2,907 / 3,951 (+10.1% / +5.1%) | paid within a year 64.6% / 80.1% -> 84.5% / 96.4% (+19.8 / +16.3) | below zero 40% / 22% -> 23% / 8% | own cash average 133 / 128 -> 168 / 147, at most 267 / 266 | both failed 35.4% / 19.9%, $79 due 33.8% / 19.4%, over $16 extra without a pass 0 / 0
+RESULT|AIFO 2-Step 10K|ADVICE for both tries failed
+CMC Direct 10K                     first year 2,616 / 3,342 -> 2,943 / 3,657 (+12.5% / +9.4%) | paid within a year 61.2% / 73.2% -> 84.2% / 95.0% (+23.0 / +21.8) | below zero 45% / 33% -> 26% / 14% | own cash average 202 / 196 -> 238 / 220, at most 338 / 338 | both failed 38.9% / 26.8%, $79 due 37.2% / 25.9%, over $16 extra without a pass 0 / 0
+RESULT|CMC Direct 10K|ADVICE for both tries failed
+Audacity 2-Step 10K                first year 2,620 / 3,621 -> 2,893 / 3,889 (+10.4% / +7.4%) | paid within a year 60.4% / 73.8% -> 83.0% / 94.2% (+22.6 / +20.4) | below zero 43% / 28% -> 25% / 11% | own cash average 143 / 139 -> 181 / 164, at most 266 / 266 | both failed 39.6% / 26.2%, $79 due 37.9% / 25.6%, over $16 extra without a pass 0 / 0
+RESULT|Audacity 2-Step 10K|ADVICE for both tries failed
