@@ -18,3 +18,10 @@ Tested before and not repeated: waiting until the move is clean (CFDAGREE W), ra
 **Stage 2 (at most the two best):** 2024-26 not below 09:36, and still better than 09:36 when everything is one minute later (both). Honest note: 2024-26 of the fixed minutes was seen today (entrytimes_20261230), the versions' was not. 2024-26 totals are printed only for versions that pass stage 1.
 **Stage 3:** the plan's account simulator ($10K FundingPips, 57% edge): profit +5%, days and own cash not worse, slow and quick; then bot code and an MT5 replay. No PASS before that.
 **If nothing passes stage 1:** closed, the bot keeps 09:36. No second round with other numbers.
+
+## Result (30 Dec 2026): FAIL at stage 1, closed
+0 of 38 cells pass (`docs/jx_runs/cfdadapt_20261230.txt`, repeated identically). 2024-26 was not looked at for any version.
+- **Clean only (the plan's book):** now +261.9 stops in 2016-23. Best: A1000 +337.3 (t +1.1, worse in 2020-23), A500 +303.7 (t +0.6). E, D, L and spreading over later minutes are at or below today. A better price by limit order loses 219 to 368 stops (t -3.0 to -4.1): the big winners never come back to the limit.
+- **Every morning:** now +112.4. Best L.20 +227.1 and D.35 +224.8 (t +1.2 and +1.0), both still below the clean-only book the plan already uses.
+- **Reassuring:** a third each at 09:35, 09:36 and 09:37 on clean mornings gives +263.4 against +261.9, so there the result does not hang on the exact minute.
+Check note: "L with no distance" differs from the base only on days without any move at 09:36, where L may still enter later.
