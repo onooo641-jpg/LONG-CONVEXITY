@@ -1,0 +1,4 @@
+CL.v.0 2016-2026: whole day $14.05 | only 09:00-14:30 America/New_York: about $3.41 (137 days asked, 2868 days)
+CL.v.0 2010-2015: whole day $6.76 | only 09:00-14:30 America/New_York: about $1.71 (68 days asked, 1436 days)
+6E.v.0 2016-2026: whole day $13.91 | only 08:00-16:30 Europe/London: about $5.29 (137 days asked, 2868 days)
+6E.v.0 2010-2015: whole day $6.78 | only 08:00-16:30 Europe/London: about $2.66 (68 days asked, 1436 days)
