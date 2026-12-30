@@ -7,3 +7,6 @@
 **Known at each decision:** balance, limit, day count, the 9:30-9:36 move.
 **Rule:** best average first-year money on 2016-23 (seeds 2821-2822) is shown on fresh histories (2823-2824) in both markets. **Not worth adding if it brings under $60 on average in the first year** (about 2% of plan C) in either market. It would be a second MT5 window every evening, and Jx wants one account.
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.free1k_20261230` -> `docs/jx_runs/free1k_20261230.txt`
+
+## Result (`free1k_20261230.txt`, repeat identical)
+**Not worth adding.** The best of the 192 settings (challenge 1%, funded 2%, clean mornings only, 6% left in the account) brings $13.1 / $19.7 on average in the first year (full edge $17.2 / $25.5) on fresh histories, against the line of $60. It passes in 33 / 43% of the histories, but only 5 / 8% ever get a payout: the 6% limit that follows the highest equity ends most accounts before the 30 days are over.

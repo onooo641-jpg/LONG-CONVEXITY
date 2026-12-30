@@ -15,3 +15,8 @@
 Passes are repeated identically. No third registration on this question.
 
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.nexttry2_20261230 check | s1 | s2 X>Y ...` -> `docs/jx_runs/nexttry2_*_20261230.txt`
+
+## Results (30 Dec 2026)
+- **Checks (`nexttry2_check_20261230.txt`):** X handed over to X = today's plan, 0 of 120 differ at all eleven; with the earlier events left out up to 28 of 120 differ, so the check can fail.
+- **Stage 1 (`nexttry2_s1_20261230.txt`):** plan C inside $154: after the first $77 plus card fee, $75.6 is left, and no other firm's account can be paid with that (the cheapest are $79, $81 with the card fee; FXIFY's $5 fits, its $79 at the pass doesn't). So the ten lines are identical: they show one try only ($1,987 on average, 49% paid within a year, against $2,875 and 74% as today). This is no test of the other firms as a second try. That question is answered by the one-try table (`pertry_20261230.txt`): FundingPips' own second try has the best chance (48% against 19 to 40%), the best first-year money x chance, and costs $68 after a failed challenge. Of all other pairs only Blueberry Prime -> Audacity goes on.
+- **Stage 2 (`nexttry2_s2_20261230.txt`, repeat identical):** Blueberry Prime -> Audacity **FAILS**: first year +37% or more and own cash 12% lower in the worst cell, but the first payout comes later in the quick 2016-23 cell (average day 7 later) and fewer are paid by day 60 and 90.

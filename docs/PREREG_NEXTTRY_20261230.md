@@ -50,3 +50,28 @@ Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.nexttry
 The tests above put no limit on the number of tries. Jx sets a fixed amount aside ("I'll only prepare 154"), so the practical question is: **money for exactly two tries, the first at X; is the second better at FundingPips or at X again?** The description run says FundingPips at all ten accounts (more chance of a payout, more money, less own money). NEXTTRY2 said "no third registration"; this is no new search but one fixed rule confirmed on fresh histories, and that is stated here openly.
 **Rule:** first try X; if it fails before a payout has been asked for, the second try is FundingPips' $10K under plan C's rules; if that fails too, stop. After a payout at X nothing changes. Own money = X's fee + $77, with the card fee; compared with 2 x X's fee.
 **Limits, all ten accounts, seeds 2791-2794 (2,000 histories a cell), both markets, slow and quick:** own money not higher; first-year average and middle not lower; below zero after a year not more often; average day (730 if none) not later and share of ALL histories paid by day 45, 60, 90, 120, 180, 365 never more than 1 point lower. Full and bad edge (slow): first-year average not lower. An account that fails only on early marks is reported as "more money and chance, later first payout", not as a pass.
+
+### Result of amendment 1 (`nexttry_two2_20261230.txt`, repeat identical)
+Money for exactly two tries, slow, 2016-23 / 2024-26, both tries there -> second one at FundingPips:
+
+| First account | Own money | Paid by day 90 | Paid within a year | First-year average | Below zero | Verdict |
+|---|---|---|---|---|---|---|
+| AIFO | $162 -> $160 | 51 / 60 -> 56 / 64% | 54 / 65 -> 66 / 79% | 2,338 / 3,460 -> 2,724 / 3,792 | 52 / 38 -> 39 / 23% | PASS |
+| FTMO | $201 -> $179 | 37 / 35 -> 45 / 44% | 59 / 70 -> 68 / 81% | 2,054 / 2,677 -> 2,431 / 3,233 | 46 / 32 -> 36 / 20% | PASS |
+| WSFunded | $162 -> $160 | 38 / 44 -> 48 / 55% | 45 / 54 -> 62 / 76% | 1,216 / 1,539 -> 2,046 / 2,758 | 60 / 49 -> 42 / 26% | PASS |
+| BrightFunded | $197 -> $177 | 33 / 39 -> 48 / 54% | 35 / 42 -> 59 / 72% | 595 / 839 -> 1,812 / 2,532 | 74 / 66 -> 46 / 32% | PASS |
+| FXIFY | $172 -> $165 | 18 / 20 -> 30 / 34% | 72 / 87 -> 77 / 91% | 975 / 1,236 -> 1,832 / 2,254 | 38 / 22 -> 28 / 14% | PASS |
+| Blueberry Flex | $318 -> $238 | 14 / 18 -> 22 / 22% | 46 / 59 -> 64 / 75% | 344 / 736 -> 1,303 / 1,608 | 66 / 52 -> 42 / 31% | PASS |
+| CMC | $305 -> $232 | 48 / 52 -> 55 / 63% | 48 / 52 -> 66 / 81% | 2,266 / 2,767 -> 2,729 / 3,516 | 62 / 58 -> 40 / 27% | more money and chance, later first payout (by day 45: 45 / 48 -> 33 / 35%) |
+| Finotive | $225 -> $192 | 53 / 59 -> 57 / 66% | 53 / 60 -> 64 / 78% | 1,694 / 2,388 -> 2,210 / 3,223 | 60 / 50 -> 45 / 28% | the same (by day 45: 42 / 45 -> 37 / 38%) |
+| Audacity | $162 -> $160 | 43 / 47 -> 52 / 61% | 43 / 47 -> 62 / 74% | 2,090 / 2,835 -> 2,568 / 3,704 | 62 / 56 -> 42 / 29% | the same (one cell: by day 45, 2024-26 quick, 32 -> 29%) |
+| Blueberry Prime | $230 -> $194 | 31 / 37 -> 43 / 50% | 36 / 44 -> 58 / 73% | 1,146 / 1,376 -> 2,022 / 2,753 | 68 / 60 -> 45 / 29% | the same (one cell: by day 45, 2024-26 quick, 21 -> 20%) |
+
+First-year money is also higher at the full and at the bad edge at all ten. Plan C (both tries at FundingPips, $154 at most, 71 / 88% paid within a year, $2,829 / $3,907 on other histories) still has the highest first-year average of all of them; only FXIFY first has a slightly higher chance (77 / 91%).
+**How much does the exact budget matter? (description, `nexttry_ten_20261230.txt`, the same histories with $10 more own money on both sides, repeat identical.)** Found while comparing with the older $154 table: CMC gives its fee back after a pass, and with the 2.5% card fee the budget above was a few dollars too small to use it for another try. With $10 more:
+- **CMC:** both there 54 / 60% paid within a year and $2,522 / $3,106; second at FundingPips 66 / 81% and $2,750 / $3,549. Still clearly better, by less.
+- **FXIFY:** both there **83 / 94%** and $1,069 / $1,291 (more of its $5 tries fit in); second at FundingPips 77 / 91% and $1,832 / $2,255. So at FXIFY the rule brings more money and a sooner first payout (by day 90: 30 / 34% against 18 / 20%), **not a better chance**. The PASS above was right by its limits but leaned on the tight budget.
+- The eight others: unchanged (at most 1 point).
+
+The older and today's program give the same numbers for CMC when the budget is the same ($149: 31.2 / 36.4%, $298: 54.6 / 58.1%).
+No further look at "which firm next".
