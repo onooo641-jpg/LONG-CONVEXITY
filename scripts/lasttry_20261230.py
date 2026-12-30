@@ -1,6 +1,9 @@
 """LASTTRY (docs/PREREG_LASTTRY_20261230.md, description only): both FundingPips tries failed, what then? FXIFY's $5 challenge or a third FundingPips try
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lasttry_20261230"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lasttry_20261230 [s2 | ten]"""
 import multiprocessing as mp
+import sys
+
+ARGS = sys.argv[1:]
 
 import numpy as np
 
@@ -9,7 +12,7 @@ import scripts.nexttry2_20261230 as B
 FX = "FXIFY Pay Later 200K 10K"
 TWO, ACT = 1.025 * (77 + 67.76), 1.025 * 79
 ARMS = {"0 plan C, stop after two tries": (None, 154.5), "1 FXIFY for $5, one try": (1, TWO + 1.025 * 5 + ACT + .5), "2 FXIFY for $5, up to three tries": (3, TWO + 3 * 1.025 * 5 + ACT + .5),
-        "3 third FundingPips try": ("FP", 1.025 * (77 + 2 * 67.76) + .5)}
+        "3 third FundingPips try": ("FP", 1.025 * (77 + 71.61 + 77) + .5)}
 
 
 def tries(k):
@@ -54,7 +57,71 @@ def check(j):
     return int((np.abs(new - old).max(axis=1) > 1e-6).sum()), int((np.abs(free - old).max(axis=1) > 1e-6).sum())
 
 
-if __name__ == "__main__":
+def job2(j):
+    """stop after two tries, and the same history with up to three $5 tries at FXIFY after them; first try at n, second one at FundingPips"""
+    n, q, z, e, s, m = j
+    lo, out = int(np.datetime64(B.N._P["LO"], "m").astype("int64")), []
+    fee = 77. if n == B.FP else 84. if n == FX else B.G.W[n][0].fee
+    two = 1.025 * (fee + (71.61 if n == B.FP else 77))
+    for p in B.T.paths_y(q, s, m, B.A.WEEKS):
+        if n == B.FP:
+            ev, gone = B.begin(n, p, e, z, tries(2))
+        else:
+            ev, gone = B.begin(n, p, e, z, tries(1))
+            if gone:                                                         # second try: FundingPips by plan C, left at its first failure without a payout
+                ev, gone = second(p, gone[0], list(ev), e, z)
+        a = B.A.totals(sorted(ev, key=lambda v: v[0]), lo, two + .5)
+        n0 = len(ev)
+        if gone:
+            ev, _ = B.begin(FX, p, e, z, tries(3), list(ev), gone[0])
+        due = any(abs(float(v) + 79) < 1e-6 for _, v in ev[n0:] if v < 0)
+        b = B.A.totals(sorted(ev, key=lambda v: v[0]), lo, two + 15.375 + ACT + .5)
+        out.append((*a, *b, bool(gone), due, b[2] > two + 15.875 and not due))
+    return j, np.array(out, float)
+
+
+def second(p, t, before, e, z):
+    """FundingPips by plan C from minute t on, stopped at its first failure if nothing was ever paid -> all events, the minute it was left"""
+    ev = B.A.plan_c(p, t, before, e, z)
+    ev.sort(key=lambda v: v[0])
+    k = next((i for i, (_, v) in enumerate(ev) if i and v < 0 and not B.A.paid(before + ev[:i])), None)
+    return (before + ev, None) if k is None else (before + ev[:k], (ev[k][0], True))
+
+
+def show(n, x):
+    q = list(x)
+    f = lambda g: " / ".join(g(x[k]) for k in q)
+    gain = [x[k][:, 4].mean() / x[k][:, 0].mean() - 1 for k in q]
+    pts = [100 * (np.mean(x[k][:, 5] < 365) - np.mean(x[k][:, 1] < 365)) for k in q]
+    print(f"{n:34s} first year {f(lambda y: f'{y[:, 0].mean():,.0f}')} -> {f(lambda y: f'{y[:, 4].mean():,.0f}')} ({' / '.join(f'{g:+.1%}' for g in gain)}) | paid within a year {f(lambda y: f'{np.mean(y[:, 1] < 365):.1%}')} -> "
+          f"{f(lambda y: f'{np.mean(y[:, 5] < 365):.1%}')} ({' / '.join(f'{v:+.1f}' for v in pts)}) | below zero {f(lambda y: f'{np.mean(y[:, 0] < 0):.0%}')} -> {f(lambda y: f'{np.mean(y[:, 4] < 0):.0%}')} | own cash average "
+          f"{f(lambda y: f'{y[:, 2].mean():.0f}')} -> {f(lambda y: f'{y[:, 6].mean():.0f}')}, at most {f(lambda y: f'{y[:, 6].max():.0f}')} | both failed {f(lambda y: f'{y[:, 8].mean():.1%}')}, $79 due {f(lambda y: f'{y[:, 9].mean():.1%}')}, over $16 extra without a pass {f(lambda y: f'{y[:, 10].sum():.0f}')}")
+    return gain, pts
+
+
+def more(what):
+    B.ready()
+    N = B.N
+    with mp.get_context("fork").Pool(4) as P:
+        if what == "s2":
+            cells = [(z, e) for z, e in ((False, "66"), (True, "66"), (False, "full"), (False, "bad"))]
+            r = dict(P.imap_unordered(job2, [(B.FP, q, z, e, s, 500) for q in N.POOLS for z, e in cells for s in range(2921, 2929)], chunksize=1))
+            bad = []
+            for z, e in cells:
+                g, p = show(f"{'quick' if z else 'slow'}, {dict([('66', '57% of the edge'), ('full', 'whole edge'), ('bad', 'bad stops')])[e]}", {q: np.concatenate([r[B.FP, q, z, e, s, 500] for s in range(2921, 2929)]) for q in N.POOLS})
+                bad += [f"{z} {e}"] if (min(g) < .01 or min(p) < 5 if e == "66" else e == "bad" and min(g) < -.01) else []
+            print("RESULT|" + ("FAIL: " + ", ".join(bad) if bad else "ADVICE for both tries failed"))
+        else:
+            names = [n for n in B.G.W if n != B.FP]
+            r = dict(P.imap_unordered(job2, [(n, q, False, "66", s, 500) for n in names for q in N.POOLS for s in range(2931, 2935)], chunksize=1))
+            for n in names:
+                g, p = show(n, {q: np.concatenate([r[n, q, False, "66", s, 500] for s in range(2931, 2935)]) for q in N.POOLS})
+                print(f"RESULT|{n}|{'FAIL' if min(g) < .01 or min(p) < 5 else 'ADVICE for both tries failed'}")
+
+
+if __name__ == "__main__" and ARGS:
+    more(ARGS[0])
+elif __name__ == "__main__":
     B.ready()
     N, sd = B.N, range(2911, 2915)
     with mp.get_context("fork").Pool(4) as P:

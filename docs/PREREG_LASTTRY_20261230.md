@@ -12,3 +12,10 @@
 **Reading rule, set now:** arm 1 becomes the advice for "both failed" if in both markets first-year average and share paid within a year are at least 1% / 2 points above arm 0. It is compared with arm 3 per dollar of own cash. It stays Jx's choice.
 
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lasttry_20261230` -> `docs/jx_runs/lasttry_20261230.txt`
+
+## First run and amendment (30 Dec, written before the second run)
+**Mistake of mine in arm 3:** a reset account can't be reset again, so the third FundingPips try costs the full $77 and up to $231.3 is needed, not $218. With my limit the third try was almost never bought, which showed as an odd +0.2%. Corrected and run again on the same histories. Also corrected: if one of the two tries failed after passing (reset $72 instead of $68), the $5 try brings the total to $157, not $154.
+**Arms 1 and 2 are not touched by this.** Arm 1 meets the reading rule (+2.9 / +1.6% money, +7.5 / +4.5 points). Arm 2 is clearly better in the share paid (+14.7 / +9.3 points, +5.6 / +2.6% money), but the reading rule didn't cover it, so it gets its own check on fresh histories:
+**Stage 2, arm 2 (up to three $5 tries), plan C:** seeds 2921-2928, 4,000 histories per cell, 2016-23 and 2024-26, slow and quick. It becomes the advice for "both tries failed" if in all four cells first-year average is at least +1% and share paid within a year at least +5 points above "stop"; with bad stops the first-year average must not be lower by more than 1%. Full edge is shown. More than $16 on top of the two tries may only be needed after a pass (true by construction, printed).
+**The ten others:** first try there, second at FundingPips (the present advice), then the same three $5 tries; seeds 2931-2934, 2,000 histories, both markets, slow. Same two limits. FXIFY itself first: the third step is FXIFY again.
+Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lasttry_20261230` (corrected), `... scripts.lasttry_20261230 s2`, `... scripts.lasttry_20261230 ten`
