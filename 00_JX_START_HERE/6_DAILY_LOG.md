@@ -3,6 +3,10 @@
 Newest day first. Days are UTC, so late work can be the next morning in Malaysia.
 Every figure is from a backtest. **Don't add the days together:** each day used the settings and checks of that day, and some older figures were corrected later. The current numbers are on the [dashboard](1_DASHBOARD.md).
 
+## 30 Dec
+
+- **Do clean mornings win more often every year?** In 9 of 11 years, yes. All years: clean 23% wins (314 of 1,380), messy 17% (232 of 1,400). Clean mornings made 427 stops after costs, messy ones lost 181. The exceptions were 2017 and 2023.
+
 ## 29 Dec
 
 - **TradingView script:** draws the bot's trade by itself every evening ([`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt)). Same entry, direction and kind of ending as the backtest on 224 of 224 days; its stop can be a few points off. Rewritten once so a phone can paste it. It runs on your phone.

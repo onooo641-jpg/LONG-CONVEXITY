@@ -1,0 +1,14 @@
+last day in the price file 2026-10-28 | extra days file: ['day', 'eff', 'mae', 'mfe'] 49
+2016 | clean  34 of  135 25.2%   +68.1 | messy  15 of  119 12.6%   -55.9 | clean won more often True | clean earned more True
+2017 | clean  21 of  129 16.3%   -27.4 | messy  29 of  127 22.8%   +40.3 | clean won more often False | clean earned more False
+2018 | clean  24 of  126 19.0%   +34.5 | messy  17 of  130 13.1%   -44.2 | clean won more often True | clean earned more True
+2019 | clean  34 of  133 25.6%   +77.0 | messy  18 of  123 14.6%   -35.8 | clean won more often True | clean earned more True
+2020 | clean  28 of  128 21.9%   +25.3 | messy  18 of  131 13.7%   -40.1 | clean won more often True | clean earned more True
+2021 | clean  33 of  131 25.2%   +65.4 | messy  23 of  126 18.3%    -9.1 | clean won more often True | clean earned more True
+2022 | clean  30 of  130 23.1%   +29.0 | messy  25 of  128 19.5%   +13.9 | clean won more often True | clean earned more True
+2023 | clean  21 of  125 16.8%    -1.4 | messy  25 of  132 18.9%    +4.1 | clean won more often False | clean earned more False
+2024 | clean  32 of  121 26.4%   +57.2 | messy  24 of  136 17.6%   +21.4 | clean won more often True | clean earned more True
+2025 | clean  31 of  124 25.0%   +55.5 | messy  23 of  133 17.3%   -29.6 | clean won more often True | clean earned more True
+2026 | clean  26 of   98 26.5%   +43.7 | messy  15 of  115 13.0%   -45.8 | clean won more often True | clean earned more True
+all  | clean 314 of 1380 22.8%  +426.8 | messy 232 of 1400 16.6%  -180.8 | clean won more often True | clean earned more True
+win-rate gap 6.2% (standard error 1.5%); random labels give a gap this big 0.00% | stops per trade gap 0.438; random 0.00%
