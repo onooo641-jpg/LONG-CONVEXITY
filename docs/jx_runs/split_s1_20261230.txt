@@ -1,0 +1,8 @@
+own       first year  2,709 (typical  2,600) | paid 71.5% | day  85, by 45/90 22%/53% | own cash 116.8 | below zero 30% | 
+now       first year  2,668 (typical  2,540) | paid 71.4% | day  87, by 45/90 21%/52% | own cash 117.6 | below zero 31% | 
+E3        first year  2,489 (typical  2,357) | paid 75.8% | day  98, by 45/90 17%/47% | own cash 113.6 | below zero 26% | -
+E3=       first year  2,446 (typical  2,305) | paid 75.7% | day  99, by 45/90 17%/46% | own cash 113.7 | below zero 26% | -
+W3        first year  2,521 (typical  2,348) | paid 71.9% | day  88, by 45/90 21%/51% | own cash 117.0 | below zero 30% | -
+W3=       first year  2,721 (typical  2,558) | paid 73.0% | day  85, by 45/90 22%/52% | own cash 116.1 | below zero 29% | ok
+E3@.016   first year  2,568 (typical  2,483) | paid 74.6% | day  85, by 45/90 22%/53% | own cash 114.6 | below zero 27% | -
+E3=@.016  first year  2,510 (typical  2,434) | paid 74.4% | day  85, by 45/90 21%/52% | own cash 115.0 | below zero 28% | -

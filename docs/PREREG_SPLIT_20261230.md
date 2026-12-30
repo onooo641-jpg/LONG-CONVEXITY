@@ -16,3 +16,17 @@ Known at each decision: closed 1-minute bars before the entry minute, the 20 ear
 **Stage 3.** The ten other accounts, today's sizes, same rule per account.
 **Stage 4, before any use.** Bot code, settings file, MT5 replay against the simulator, rules of the firm on several entries. No PASS is told to Jx before that.
 **If nothing passes stage 1:** closed, no other split.
+
+## Result stage 1 (30 Dec 2026): FAIL, all three arms (`docs/jx_runs/split_s1_20261230.txt`)
+Single trade: first year $2,668, paid within a year 71.4%, day 87, own cash $118. E3: $2,489, 75.8%, day 98, $114. E3 at 1.6%: $2,568, 74.6%, day 85, $115. W3: $2,521, 71.9%, day 88, $117 (only its equal-average version passes: +2.0%, +1.6 points). Equal averages give the same picture. Closed as registered.
+**What it showed:** the split lifts the chance of a payout by 3 to 4 points but costs money. The likely reason is the funded account: its losses are capped and 80% of its gains are paid, so swings help there, while in the challenge steadiness helps.
+
+# SPLIT2 (30 Dec 2026): three entries only in the challenge
+I wrote "no other split" above. This one arm is still run, because it is not another way to split but a rule for WHERE to use it, and it follows from the reason above and not from picking the best of many. In return the bar is higher and one arm is all there is.
+- **Arm:** E3 as above at 1.6% in every challenge until the first payout has been asked for (the money at risk is Jx's own). Funded accounts, and challenges after the first payout, exactly as today (single trade, 1.4% / 1.1%).
+- **Judged twice** (as it came out, and with equal averages), as above.
+- **Stage 1, kill only:** plan C, 2016-23, slow, fresh seeds 2887-2890, 2,000 histories. Goes on if in both versions: paid within a year at least +1.5 points, first-year average at least +2%, day not later, own cash not higher.
+- **Stage 2:** fresh seeds 2891-2898, 4,000 histories, 2016-23 and 2024-26 (never looked at for any split), slow and quick. PASS if in all eight cells first-year average, share paid and day are not worse and own cash is at most $1 higher, and with equal averages the four cells gain on average at least 2% of money AND 1.5 points of chance. Full edge and bad stops: money not more than 1% lower.
+- **Stage 3:** the ten other accounts at today's challenge sizes (messy mornings: today's single trade where they trade them), same rule per account, seeds 2899-2902 then 2903-2910.
+- **Stage 4, before any use:** real ticks 2024-26, bot code, settings file, MT5 replay against the simulator, firm rules on several entries.
+- **If stage 1 or 2 fails:** closed for good, also for other shares, minutes and sizes.
