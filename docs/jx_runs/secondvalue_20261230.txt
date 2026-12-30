@@ -1,0 +1,90 @@
+16-23: clean mornings +0.213 stops a trade after costs and haircut, messy -0.159, messy share 49%
+24-26: clean mornings +0.367 stops a trade after costs and haircut, messy -0.195, messy share 53%
+
+## FundingPips Flex 10K
+  as today           first year  2,788 /  3,653 (typical  2,575 /  3,731) | first payout day  87 /  72 | by day 45 20% / 23%, 90 51% / 62%, a year 72% / 87% | own cash 117 / 104 | below zero 29% / 13%
+  second trade +0.00 first year  2,977 /  3,569 (typical  2,413 /  3,484) | first payout day  65 /  57 | by day 45 33% / 36%, 90 60% / 66%, a year 62% / 69% | own cash 123 / 119 | below zero 39% / 32%
+  second trade +0.05 first year  3,252 /  3,908 (typical  2,876 /  3,938) | first payout day  63 /  56 | by day 45 35% / 38%, 90 62% / 69%, a year 64% / 72% | own cash 121 / 118 | below zero 37% / 29%
+  second trade +0.10 first year  3,524 /  4,235 (typical  3,305 /  4,384) | first payout day  60 /  53 | by day 45 36% / 40%, 90 63% / 71%, a year 66% / 74% | own cash 120 / 116 | below zero 35% / 27%
+  second trade +0.15 first year  3,830 /  4,528 (typical  3,722 /  4,821) | first payout day  58 /  51 | by day 45 38% / 42%, 90 65% / 73%, a year 68% / 76% | own cash 119 / 115 | below zero 33% / 24%
+  second trade +0.20 first year  4,126 /  4,830 (typical  4,186 /  5,277) | first payout day  57 /  50 | by day 45 39% / 43%, 90 67% / 75%, a year 70% / 78% | own cash 118 / 113 | below zero 32% / 22%
+
+## Finotive 1-Phase 10K
+  as today           first year  2,253 /  3,215 (typical  1,389 /  3,361) | first payout day  74 /  60 | by day 45 35% / 39%, 90 55% / 64%, a year 63% / 78% | own cash 170 / 166 | below zero 44% / 27%
+  second trade +0.00 first year  2,495 /  2,916 (typical   -103 /  2,082) | first payout day  56 /  49 | by day 45 42% / 47%, 90 56% / 65%, a year 57% / 66% | own cash 170 / 168 | below zero 51% / 44%
+  second trade +0.05 first year  2,758 /  3,253 (typical    619 /  2,604) | first payout day  53 /  46 | by day 45 44% / 49%, 90 59% / 67%, a year 59% / 68% | own cash 170 / 167 | below zero 49% / 41%
+  second trade +0.10 first year  3,080 /  3,602 (typical  1,825 /  3,175) | first payout day  51 /  44 | by day 45 45% / 51%, 90 60% / 68%, a year 61% / 70% | own cash 168 / 166 | below zero 46% / 38%
+  second trade +0.15 first year  3,348 /  3,916 (typical  2,462 /  3,721) | first payout day  50 /  44 | by day 45 47% / 52%, 90 62% / 70%, a year 63% / 71% | own cash 168 / 165 | below zero 45% / 37%
+  second trade +0.20 first year  3,674 /  4,361 (typical  3,081 /  4,368) | first payout day  49 /  43 | by day 45 48% / 53%, 90 64% / 71%, a year 64% / 73% | own cash 167 / 164 | below zero 42% / 34%
+
+## Blueberry Prime 10K
+  as today           first year  1,971 /  2,675 (typical    844 /  2,775) | first payout day 107 /  88 | by day 45 7% / 4%, 90 42% / 51%, a year 58% / 74% | own cash 175 / 174 | below zero 46% / 27%
+  second trade +0.00 first year  2,141 /  2,211 (typical   -115 /   -102) | first payout day 730 / 106 | by day 45 9% / 7%, 90 44% / 46%, a year 49% / 52% | own cash 172 / 172 | below zero 55% / 51%
+  second trade +0.05 first year  2,343 /  2,468 (typical   -115 /    848) | first payout day 730 /  94 | by day 45 9% / 8%, 90 46% / 48%, a year 49% / 55% | own cash 171 / 170 | below zero 55% / 48%
+  second trade +0.10 first year  2,641 /  2,791 (typical   -115 /  1,807) | first payout day 106 /  86 | by day 45 10% / 8%, 90 48% / 51%, a year 51% / 57% | own cash 169 / 168 | below zero 52% / 45%
+  second trade +0.15 first year  2,981 /  3,068 (typical    635 /  2,533) | first payout day  86 /  82 | by day 45 10% / 9%, 90 51% / 53%, a year 54% / 60% | own cash 168 / 166 | below zero 49% / 43%
+  second trade +0.20 first year  3,231 /  3,371 (typical  1,154 /  3,087) | first payout day  85 /  78 | by day 45 11% / 10%, 90 52% / 55%, a year 55% / 62% | own cash 166 / 165 | below zero 48% / 40%
+
+## Blueberry Flex 10K
+  as today           first year  1,258 /  1,614 (typical    362 /  1,298) | first payout day 158 / 144 | by day 45 1% / 1%, 90 23% / 22%, a year 63% / 75% | own cash 216 / 205 | below zero 45% / 29%
+  second trade +0.00 first year  1,524 /  1,480 (typical    661 /    689) | first payout day 155 / 150 | by day 45 2% / 2%, 90 25% / 25%, a year 62% / 67% | own cash 209 / 204 | below zero 42% / 39%
+  second trade +0.05 first year  1,636 /  1,616 (typical    921 /    912) | first payout day 148 / 143 | by day 45 2% / 2%, 90 25% / 27%, a year 64% / 70% | own cash 207 / 201 | below zero 40% / 36%
+  second trade +0.10 first year  1,787 /  1,703 (typical  1,145 /  1,127) | first payout day 141 / 140 | by day 45 2% / 2%, 90 26% / 28%, a year 67% / 73% | own cash 204 / 199 | below zero 38% / 34%
+  second trade +0.15 first year  1,953 /  1,869 (typical  1,276 /  1,342) | first payout day 136 / 134 | by day 45 2% / 2%, 90 27% / 29%, a year 69% / 75% | own cash 202 / 197 | below zero 36% / 31%
+  second trade +0.20 first year  2,075 /  1,985 (typical  1,446 /  1,491) | first payout day 130 / 128 | by day 45 2% / 2%, 90 28% / 30%, a year 70% / 77% | own cash 201 / 195 | below zero 34% / 29%
+
+## WSFunded Ultra 10K
+  as today           first year  1,920 /  2,651 (typical  1,185 /  2,600) | first payout day  99 /  84 | by day 45 16% / 14%, 90 46% / 54%, a year 62% / 77% | own cash 141 / 137 | below zero 43% / 24%
+  second trade +0.00 first year  2,096 /  2,279 (typical    -92 /  1,376) | first payout day  92 /  82 | by day 45 20% / 16%, 90 50% / 52%, a year 53% / 59% | own cash 141 / 141 | below zero 50% / 44%
+  second trade +0.05 first year  2,365 /  2,523 (typical    887 /  1,886) | first payout day  84 /  78 | by day 45 20% / 18%, 90 52% / 55%, a year 56% / 62% | own cash 140 / 139 | below zero 47% / 41%
+  second trade +0.10 first year  2,584 /  2,826 (typical  1,338 /  2,536) | first payout day  80 /  74 | by day 45 22% / 19%, 90 54% / 57%, a year 57% / 66% | own cash 139 / 137 | below zero 45% / 36%
+  second trade +0.15 first year  2,878 /  3,055 (typical  2,059 /  2,830) | first payout day  74 /  73 | by day 45 22% / 20%, 90 56% / 59%, a year 59% / 68% | own cash 138 / 135 | below zero 43% / 34%
+  second trade +0.20 first year  3,096 /  3,267 (typical  2,337 /  3,191) | first payout day  72 /  71 | by day 45 24% / 22%, 90 57% / 60%, a year 60% / 69% | own cash 136 / 134 | below zero 42% / 33%
+
+## BrightFunded 10K
+  as today           first year  1,751 /  2,425 (typical    442 /  2,301) | first payout day  99 /  86 | by day 45 16% / 13%, 90 47% / 52%, a year 58% / 72% | own cash 162 / 164 | below zero 48% / 31%
+  second trade +0.00 first year  1,834 /  2,016 (typical   -177 /   -104) | first payout day 106 /  84 | by day 45 24% / 20%, 90 48% / 52%, a year 51% / 54% | own cash 164 / 163 | below zero 55% / 51%
+  second trade +0.05 first year  2,055 /  2,276 (typical   -143 /    763) | first payout day  87 /  77 | by day 45 24% / 22%, 90 50% / 55%, a year 53% / 58% | own cash 162 / 162 | below zero 53% / 47%
+  second trade +0.10 first year  2,235 /  2,571 (typical   -107 /  1,563) | first payout day  77 /  72 | by day 45 26% / 23%, 90 53% / 57%, a year 55% / 61% | own cash 161 / 161 | below zero 51% / 44%
+  second trade +0.15 first year  2,456 /  2,779 (typical    590 /  2,064) | first payout day  73 /  68 | by day 45 26% / 24%, 90 55% / 59%, a year 57% / 63% | own cash 161 / 160 | below zero 49% / 42%
+  second trade +0.20 first year  2,746 /  3,020 (typical  1,635 /  2,675) | first payout day  70 /  66 | by day 45 27% / 25%, 90 57% / 61%, a year 60% / 65% | own cash 159 / 158 | below zero 45% / 38%
+
+## FXIFY Pay Later 200K 10K
+  as today           first year  1,846 /  2,140 (typical  1,377 /  1,808) | first payout day 109 / 107 | by day 45 3% / 3%, 90 33% / 30%, a year 78% / 92% | own cash 120 / 106 | below zero 26% / 13%
+  second trade +0.00 first year  2,196 /  2,439 (typical  1,548 /  1,856) | first payout day  74 /  71 | by day 45 11% / 10%, 90 59% / 64%, a year 67% / 75% | own cash 128 / 125 | below zero 38% / 30%
+  second trade +0.05 first year  2,384 /  2,643 (typical  1,822 /  2,218) | first payout day  72 /  70 | by day 45 11% / 11%, 90 61% / 65%, a year 70% / 78% | own cash 126 / 123 | below zero 34% / 28%
+  second trade +0.10 first year  2,584 /  2,816 (typical  2,061 /  2,491) | first payout day  72 /  66 | by day 45 12% / 12%, 90 62% / 68%, a year 72% / 80% | own cash 125 / 121 | below zero 32% / 26%
+  second trade +0.15 first year  2,825 /  3,042 (typical  2,408 /  2,818) | first payout day  70 /  65 | by day 45 12% / 14%, 90 64% / 70%, a year 74% / 82% | own cash 123 / 118 | below zero 30% / 22%
+  second trade +0.20 first year  2,982 /  3,288 (typical  2,644 /  3,091) | first payout day  67 /  64 | by day 45 13% / 15%, 90 66% / 72%, a year 74% / 84% | own cash 121 / 115 | below zero 29% / 20%
+
+## FTMO Swing 10K
+  as today           first year  2,292 /  3,166 (typical  1,433 /  2,943) | first payout day 107 /  95 | by day 45 8% / 7%, 90 42% / 46%, a year 67% / 82% | own cash 152 / 143 | below zero 36% / 19%
+  second trade +0.00 first year  2,720 /  2,810 (typical    793 /  1,639) | first payout day  86 /  91 | by day 45 13% / 10%, 90 52% / 50%, a year 60% / 67% | own cash 153 / 150 | below zero 45% / 36%
+  second trade +0.05 first year  2,992 /  3,213 (typical  1,314 /  2,188) | first payout day  84 /  85 | by day 45 14% / 10%, 90 54% / 52%, a year 61% / 69% | own cash 151 / 148 | below zero 43% / 33%
+  second trade +0.10 first year  3,291 /  3,518 (typical  1,766 /  2,678) | first payout day  80 /  81 | by day 45 14% / 10%, 90 55% / 55%, a year 63% / 71% | own cash 151 / 145 | below zero 41% / 30%
+  second trade +0.15 first year  3,736 /  3,952 (typical  2,623 /  3,337) | first payout day  78 /  79 | by day 45 14% / 11%, 90 57% / 58%, a year 65% / 74% | own cash 149 / 144 | below zero 38% / 28%
+  second trade +0.20 first year  4,124 /  4,416 (typical  3,304 /  3,945) | first payout day  74 /  77 | by day 45 16% / 12%, 90 59% / 59%, a year 67% / 76% | own cash 147 / 142 | below zero 36% / 25%
+
+## AIFO 2-Step 10K
+  as today           first year  2,782 /  3,781 (typical  2,027 /  3,449) | first payout day  70 /  66 | by day 45 29% / 29%, 90 57% / 64%, a year 66% / 79% | own cash 131 / 128 | below zero 39% / 23%
+  second trade +0.00 first year  2,772 /  3,288 (typical    131 /  1,932) | first payout day  66 /  57 | by day 45 37% / 39%, 90 54% / 59%, a year 54% / 60% | own cash 142 / 142 | below zero 50% / 44%
+  second trade +0.05 first year  3,065 /  3,611 (typical    756 /  2,758) | first payout day  62 /  56 | by day 45 38% / 41%, 90 55% / 61%, a year 56% / 62% | own cash 141 / 141 | below zero 48% / 41%
+  second trade +0.10 first year  3,405 /  4,004 (typical  1,447 /  3,456) | first payout day  59 /  52 | by day 45 39% / 42%, 90 57% / 63%, a year 57% / 65% | own cash 140 / 140 | below zero 46% / 38%
+  second trade +0.15 first year  3,769 /  4,398 (typical  2,366 /  4,199) | first payout day  57 /  50 | by day 45 41% / 44%, 90 59% / 66%, a year 60% / 67% | own cash 140 / 138 | below zero 44% / 36%
+  second trade +0.20 first year  4,115 /  4,788 (typical  3,214 /  4,654) | first payout day  56 /  50 | by day 45 42% / 46%, 90 61% / 68%, a year 62% / 69% | own cash 139 / 138 | below zero 42% / 34%
+
+## CMC Direct 10K
+  as today           first year  2,894 /  3,454 (typical  1,949 /  3,362) | first payout day  73 /  66 | by day 45 33% / 36%, 90 56% / 61%, a year 67% / 80% | own cash 205 / 199 | below zero 39% / 27%
+  second trade +0.00 first year  2,950 /  3,564 (typical    396 /  2,673) | first payout day  56 /  49 | by day 45 44% / 47%, 90 58% / 64%, a year 59% / 67% | own cash 209 / 204 | below zero 49% / 41%
+  second trade +0.05 first year  3,248 /  3,936 (typical  1,302 /  3,231) | first payout day  52 /  46 | by day 45 46% / 49%, 90 60% / 66%, a year 62% / 69% | own cash 208 / 203 | below zero 46% / 38%
+  second trade +0.10 first year  3,574 /  4,261 (typical  2,029 /  3,717) | first payout day  51 /  45 | by day 45 46% / 50%, 90 61% / 67%, a year 63% / 70% | own cash 207 / 203 | below zero 45% / 37%
+  second trade +0.15 first year  3,971 /  4,570 (typical  2,854 /  4,366) | first payout day  49 /  44 | by day 45 48% / 52%, 90 63% / 69%, a year 65% / 72% | own cash 207 / 201 | below zero 42% / 35%
+  second trade +0.20 first year  4,313 /  4,996 (typical  3,551 /  5,023) | first payout day  46 /  43 | by day 45 50% / 54%, 90 64% / 71%, a year 66% / 74% | own cash 206 / 201 | below zero 40% / 33%
+
+## Audacity 2-Step 10K
+  as today           first year  2,488 /  3,453 (typical  1,222 /  3,319) | first payout day  87 /  74 | by day 45 25% / 26%, 90 51% / 58%, a year 60% / 73% | own cash 142 / 140 | below zero 45% / 29%
+  second trade +0.00 first year  2,462 /  3,000 (typical   -150 /  1,653) | first payout day  98 /  68 | by day 45 26% / 28%, 90 49% / 56%, a year 51% / 57% | own cash 146 / 144 | below zero 53% / 45%
+  second trade +0.05 first year  2,754 /  3,336 (typical   -114 /  2,362) | first payout day  88 /  64 | by day 45 27% / 30%, 90 50% / 58%, a year 52% / 60% | own cash 145 / 143 | below zero 51% / 42%
+  second trade +0.10 first year  3,008 /  3,789 (typical    456 /  3,136) | first payout day  79 /  63 | by day 45 28% / 31%, 90 52% / 61%, a year 54% / 63% | own cash 145 / 143 | below zero 49% / 39%
+  second trade +0.15 first year  3,338 /  4,136 (typical  1,242 /  3,644) | first payout day  73 /  60 | by day 45 28% / 32%, 90 53% / 62%, a year 55% / 64% | own cash 145 / 142 | below zero 47% / 38%
+  second trade +0.20 first year  3,684 /  4,616 (typical  2,074 /  4,413) | first payout day  71 /  58 | by day 45 29% / 34%, 90 55% / 64%, a year 57% / 67% | own cash 143 / 140 | below zero 46% / 35%

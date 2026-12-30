@@ -47,6 +47,12 @@ jobs:
           Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
           Start-Sleep -Seconds 5
           "terminal: $($term.Directory.Name)" | Tee-Object -FilePath $out -Append
+          Get-ChildItem "$env:APPDATA\MetaQuotes\Terminal\*\config\common.ini", "$($term.Directory.FullName)\config\common.ini" -ErrorAction SilentlyContinue | ForEach-Object {
+            $t = Get-Content $_.FullName -Raw -Encoding Unicode
+            $had = [regex]::Match($t, 'MaxBars=\d+').Value
+            if ($had) { $t = $t -replace 'MaxBars=\d+', 'MaxBars=100000000' } else { $t = $t + "`r`n[Charts]`r`nMaxBars=100000000`r`n" }
+            Set-Content -Path $_.FullName -Value $t -Encoding Unicode
+            "chart limit was: $had, now 100000000" | Tee-Object -FilePath $out -Append }
           $env:PYTHONIOENCODING = "utf-8"
           python scripts/mt5_depth_20261230.py ${{ matrix.firm }} "$($term.FullName)" 2>&1 | Tee-Object -FilePath $out -Append
           "-- terminal log, network lines (account numbers removed)" | Tee-Object -FilePath $out -Append

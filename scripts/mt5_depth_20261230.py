@@ -44,7 +44,7 @@ def main(firm, exe):
         print(f"{n} | {s.description} | contract {s.trade_contract_size} point {s.point} spread now {s.spread} | bid {s.bid} ask {s.ask}")
         got, bad = [], 0
         for i, z in enumerate(WEEKS):
-            k = week(n, z, 8 if i < 2 else 4)
+            k = week(n, z, 10 if i < 2 else 5)
             got.append(f"{z:%Y-%m}:{k}")
             bad = bad + 1 if k < 500 else 0
             if bad >= 3:
