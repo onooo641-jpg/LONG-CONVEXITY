@@ -1,0 +1,150 @@
+
+## Finotive 1-Phase 10K: own money $225 -> $192
+   16-23 slow  both there      first year  1,694 (typical   -195) | below zero  60% | paid by day 45/60/90/120/180/365: 42%/49%/53%/53%/53%/53% | if paid, typical day 30
+   16-23 slow  2nd FundingPips first year  2,210 (typical  1,190) | below zero  45% | paid by day 45/60/90/120/180/365: 37%/46%/57%/62%/64%/64% | if paid, typical day 43
+   16-23 quick both there      first year  1,727 (typical   -196) | below zero  61% | paid by day 45/60/90/120/180/365: 45%/50%/52%/52%/52%/52% | if paid, typical day 22
+   16-23 quick 2nd FundingPips first year  2,494 (typical  1,371) | below zero  46% | paid by day 45/60/90/120/180/365: 41%/49%/59%/62%/64%/64% | if paid, typical day 36
+   16-23 full edge: first year 2,005 -> 2,582, paid within a year 54% -> 66%
+   16-23 bad  edge: first year 1,576 -> 2,053, paid within a year 52% -> 62%
+   24-26 slow  both there      first year  2,388 (typical   -118) | below zero  50% | paid by day 45/60/90/120/180/365: 45%/53%/59%/60%/60%/60% | if paid, typical day 32
+   24-26 slow  2nd FundingPips first year  3,223 (typical  3,243) | below zero  28% | paid by day 45/60/90/120/180/365: 38%/50%/66%/73%/77%/78% | if paid, typical day 46
+   24-26 quick both there      first year  2,435 (typical   -124) | below zero  52% | paid by day 45/60/90/120/180/365: 48%/54%/57%/58%/58%/58% | if paid, typical day 25
+   24-26 quick 2nd FundingPips first year  3,405 (typical  3,376) | below zero  30% | paid by day 45/60/90/120/180/365: 41%/52%/67%/72%/76%/76% | if paid, typical day 42
+   24-26 full edge: first year 3,077 -> 3,964, paid within a year 64% -> 80%
+   24-26 bad  edge: first year 1,981 -> 2,811, paid within a year 56% -> 73%
+RESULT|Finotive 1-Phase 10K|FAIL|16-23 slow: paid by day 45; 16-23 slow: paid by day 60; 16-23 quick: paid by day 45; 24-26 slow: paid by day 45; 24-26 slow: paid by day 60; 24-26 quick: paid by day 45; 24-26 quick: paid by day 60
+
+## Blueberry Prime 10K: own money $230 -> $194
+   16-23 slow  both there      first year  1,146 (typical   -128) | below zero  68% | paid by day 45/60/90/120/180/365: 3%/16%/31%/35%/36%/36% | if paid, typical day 65
+   16-23 slow  2nd FundingPips first year  2,022 (typical    767) | below zero  45% | paid by day 45/60/90/120/180/365: 7%/21%/43%/53%/57%/58% | if paid, typical day 70
+   16-23 quick both there      first year  1,383 (typical   -115) | below zero  65% | paid by day 45/60/90/120/180/365: 22%/32%/40%/41%/42%/42% | if paid, typical day 44
+   16-23 quick 2nd FundingPips first year  2,394 (typical  1,455) | below zero  43% | paid by day 45/60/90/120/180/365: 23%/34%/51%/58%/61%/61% | if paid, typical day 57
+   16-23 full edge: first year 1,370 -> 2,342, paid within a year 38% -> 60%
+   16-23 bad  edge: first year 1,092 -> 1,857, paid within a year 36% -> 55%
+   24-26 slow  both there      first year  1,376 (typical   -115) | below zero  60% | paid by day 45/60/90/120/180/365: 1%/16%/37%/43%/44%/44% | if paid, typical day 70
+   24-26 slow  2nd FundingPips first year  2,753 (typical  2,761) | below zero  29% | paid by day 45/60/90/120/180/365: 3%/24%/50%/64%/71%/73% | if paid, typical day 73
+   24-26 quick both there      first year  1,494 (typical   -115) | below zero  60% | paid by day 45/60/90/120/180/365: 21%/33%/42%/44%/44%/44% | if paid, typical day 46
+   24-26 quick 2nd FundingPips first year  2,873 (typical  2,830) | below zero  31% | paid by day 45/60/90/120/180/365: 20%/34%/54%/64%/70%/71% | if paid, typical day 64
+   24-26 full edge: first year 1,943 -> 3,391, paid within a year 50% -> 76%
+   24-26 bad  edge: first year 1,300 -> 2,470, paid within a year 43% -> 67%
+RESULT|Blueberry Prime 10K|FAIL|24-26 quick: paid by day 45
+
+## Blueberry Flex 10K: own money $318 -> $238
+   16-23 slow  both there      first year    344 (typical   -159) | below zero  66% | paid by day 45/60/90/120/180/365: 1%/6%/14%/22%/35%/46% | if paid, typical day 126
+   16-23 slow  2nd FundingPips first year  1,303 (typical    473) | below zero  42% | paid by day 45/60/90/120/180/365: 1%/8%/22%/36%/54%/64% | if paid, typical day 113
+   16-23 quick both there      first year    387 (typical   -159) | below zero  65% | paid by day 45/60/90/120/180/365: 7%/11%/19%/27%/38%/47% | if paid, typical day 106
+   16-23 quick 2nd FundingPips first year  1,489 (typical    549) | below zero  41% | paid by day 45/60/90/120/180/365: 8%/13%/27%/41%/56%/65% | if paid, typical day 100
+   16-23 full edge: first year 509 -> 1,528, paid within a year 50% -> 67%
+   16-23 bad  edge: first year 229 -> 1,115, paid within a year 38% -> 57%
+   24-26 slow  both there      first year    736 (typical    -36) | below zero  52% | paid by day 45/60/90/120/180/365: 2%/5%/18%/29%/43%/59% | if paid, typical day 123
+   24-26 slow  2nd FundingPips first year  1,608 (typical  1,162) | below zero  31% | paid by day 45/60/90/120/180/365: 2%/6%/22%/40%/59%/75% | if paid, typical day 116
+   24-26 quick both there      first year    818 (typical     -6) | below zero  50% | paid by day 45/60/90/120/180/365: 6%/12%/24%/34%/46%/59% | if paid, typical day 108
+   24-26 quick 2nd FundingPips first year  1,750 (typical  1,286) | below zero  31% | paid by day 45/60/90/120/180/365: 6%/13%/29%/43%/61%/75% | if paid, typical day 106
+   24-26 full edge: first year 1,171 -> 2,096, paid within a year 65% -> 80%
+   24-26 bad  edge: first year 235 -> 1,544, paid within a year 38% -> 65%
+RESULT|Blueberry Flex 10K|PASS|
+
+## WSFunded Ultra 10K: own money $162 -> $160
+   16-23 slow  both there      first year  1,216 (typical   -162) | below zero  60% | paid by day 45/60/90/120/180/365: 13%/25%/38%/43%/45%/45% | if paid, typical day 58
+   16-23 slow  2nd FundingPips first year  2,046 (typical  1,278) | below zero  42% | paid by day 45/60/90/120/180/365: 14%/28%/48%/56%/61%/62% | if paid, typical day 64
+   16-23 quick both there      first year  1,344 (typical   -162) | below zero  59% | paid by day 45/60/90/120/180/365: 21%/30%/40%/44%/45%/45% | if paid, typical day 49
+   16-23 quick 2nd FundingPips first year  2,362 (typical  1,675) | below zero  40% | paid by day 45/60/90/120/180/365: 23%/35%/52%/59%/63%/64% | if paid, typical day 57
+   16-23 full edge: first year 1,447 -> 2,368, paid within a year 47% -> 65%
+   16-23 bad  edge: first year 1,199 -> 1,870, paid within a year 45% -> 59%
+   24-26 slow  both there      first year  1,539 (typical    124) | below zero  49% | paid by day 45/60/90/120/180/365: 12%/26%/44%/51%/54%/54% | if paid, typical day 63
+   24-26 slow  2nd FundingPips first year  2,758 (typical  2,768) | below zero  26% | paid by day 45/60/90/120/180/365: 12%/31%/55%/68%/75%/76% | if paid, typical day 70
+   24-26 quick both there      first year  1,489 (typical   -108) | below zero  51% | paid by day 45/60/90/120/180/365: 18%/32%/44%/50%/52%/52% | if paid, typical day 53
+   24-26 quick 2nd FundingPips first year  2,857 (typical  2,739) | below zero  28% | paid by day 45/60/90/120/180/365: 19%/37%/57%/67%/73%/74% | if paid, typical day 60
+   24-26 full edge: first year 2,061 -> 3,355, paid within a year 59% -> 79%
+   24-26 bad  edge: first year 1,426 -> 2,494, paid within a year 52% -> 71%
+RESULT|WSFunded Ultra 10K|PASS|
+
+## BrightFunded 10K: own money $197 -> $177
+   16-23 slow  both there      first year    595 (typical   -197) | below zero  74% | paid by day 45/60/90/120/180/365: 13%/23%/33%/35%/35%/35% | if paid, typical day 53
+   16-23 slow  2nd FundingPips first year  1,812 (typical    616) | below zero  46% | paid by day 45/60/90/120/180/365: 15%/29%/48%/56%/59%/59% | if paid, typical day 63
+   16-23 quick both there      first year    741 (typical   -197) | below zero  73% | paid by day 45/60/90/120/180/365: 20%/29%/35%/37%/37%/37% | if paid, typical day 44
+   16-23 quick 2nd FundingPips first year  2,134 (typical    901) | below zero  46% | paid by day 45/60/90/120/180/365: 23%/36%/51%/57%/60%/60% | if paid, typical day 53
+   16-23 full edge: first year 740 -> 2,098, paid within a year 37% -> 62%
+   16-23 bad  edge: first year 537 -> 1,634, paid within a year 34% -> 56%
+   24-26 slow  both there      first year    839 (typical   -197) | below zero  66% | paid by day 45/60/90/120/180/365: 11%/25%/39%/42%/42%/42% | if paid, typical day 56
+   24-26 slow  2nd FundingPips first year  2,532 (typical  2,288) | below zero  32% | paid by day 45/60/90/120/180/365: 13%/32%/54%/65%/71%/72% | if paid, typical day 66
+   24-26 quick both there      first year    903 (typical   -197) | below zero  66% | paid by day 45/60/90/120/180/365: 19%/29%/38%/41%/41%/41% | if paid, typical day 49
+   24-26 quick 2nd FundingPips first year  2,638 (typical  2,371) | below zero  35% | paid by day 45/60/90/120/180/365: 21%/37%/55%/64%/68%/69% | if paid, typical day 59
+   24-26 full edge: first year 1,184 -> 3,090, paid within a year 45% -> 74%
+   24-26 bad  edge: first year 775 -> 2,346, paid within a year 40% -> 68%
+RESULT|BrightFunded 10K|PASS|
+
+## FXIFY Pay Later 200K 10K: own money $172 -> $165
+   16-23 slow  both there      first year    975 (typical    592) | below zero  38% | paid by day 45/60/90/120/180/365: 0%/2%/18%/44%/63%/72% | if paid, typical day 112
+   16-23 slow  2nd FundingPips first year  1,832 (typical  1,307) | below zero  28% | paid by day 45/60/90/120/180/365: 3%/10%/30%/55%/73%/77% | if paid, typical day 99
+   16-23 quick both there      first year  1,067 (typical    656) | below zero  38% | paid by day 45/60/90/120/180/365: 0%/5%/25%/47%/65%/72% | if paid, typical day 102
+   16-23 quick 2nd FundingPips first year  2,090 (typical  1,512) | below zero  28% | paid by day 45/60/90/120/180/365: 6%/14%/37%/59%/74%/77% | if paid, typical day 92
+   16-23 full edge: first year 1,155 -> 2,106, paid within a year 73% -> 79%
+   16-23 bad  edge: first year 754 -> 1,657, paid within a year 60% -> 70%
+   24-26 slow  both there      first year  1,236 (typical  1,105) | below zero  22% | paid by day 45/60/90/120/180/365: 0%/2%/20%/50%/76%/87% | if paid, typical day 113
+   24-26 slow  2nd FundingPips first year  2,254 (typical  1,859) | below zero  14% | paid by day 45/60/90/120/180/365: 2%/10%/34%/61%/84%/91% | if paid, typical day 101
+   24-26 quick both there      first year  1,316 (typical  1,172) | below zero  22% | paid by day 45/60/90/120/180/365: 0%/4%/28%/56%/78%/87% | if paid, typical day 106
+   24-26 quick 2nd FundingPips first year  2,402 (typical  2,001) | below zero  14% | paid by day 45/60/90/120/180/365: 5%/14%/41%/66%/85%/91% | if paid, typical day 94
+   24-26 full edge: first year 1,628 -> 2,698, paid within a year 90% -> 93%
+   24-26 bad  edge: first year 968 -> 2,063, paid within a year 79% -> 85%
+RESULT|FXIFY Pay Later 200K 10K|PASS|
+
+## FTMO Swing 10K: own money $201 -> $179
+   16-23 slow  both there      first year  2,054 (typical    424) | below zero  46% | paid by day 45/60/90/120/180/365: 7%/19%/37%/48%/56%/59% | if paid, typical day 74
+   16-23 slow  2nd FundingPips first year  2,431 (typical  1,510) | below zero  36% | paid by day 45/60/90/120/180/365: 8%/23%/45%/57%/65%/68% | if paid, typical day 74
+   16-23 quick both there      first year  2,251 (typical    343) | below zero  47% | paid by day 45/60/90/120/180/365: 12%/23%/39%/49%/56%/57% | if paid, typical day 71
+   16-23 quick 2nd FundingPips first year  2,739 (typical  1,627) | below zero  37% | paid by day 45/60/90/120/180/365: 16%/28%/48%/58%/65%/67% | if paid, typical day 67
+   16-23 full edge: first year 2,494 -> 2,823, paid within a year 62% -> 70%
+   16-23 bad  edge: first year 1,971 -> 2,279, paid within a year 57% -> 65%
+   24-26 slow  both there      first year  2,677 (typical  1,777) | below zero  32% | paid by day 45/60/90/120/180/365: 4%/16%/35%/50%/65%/70% | if paid, typical day 91
+   24-26 slow  2nd FundingPips first year  3,233 (typical  2,997) | below zero  20% | paid by day 45/60/90/120/180/365: 5%/22%/44%/62%/77%/81% | if paid, typical day 84
+   24-26 quick both there      first year  2,935 (typical  2,031) | below zero  32% | paid by day 45/60/90/120/180/365: 11%/22%/40%/53%/66%/70% | if paid, typical day 80
+   24-26 quick 2nd FundingPips first year  3,487 (typical  3,217) | below zero  21% | paid by day 45/60/90/120/180/365: 13%/28%/50%/65%/77%/80% | if paid, typical day 77
+   24-26 full edge: first year 3,564 -> 4,087, paid within a year 75% -> 84%
+   24-26 bad  edge: first year 2,527 -> 2,961, paid within a year 69% -> 77%
+RESULT|FTMO Swing 10K|PASS|
+
+## AIFO 2-Step 10K: own money $162 -> $160
+   16-23 slow  both there      first year  2,338 (typical   -107) | below zero  52% | paid by day 45/60/90/120/180/365: 27%/41%/51%/53%/54%/54% | if paid, typical day 45
+   16-23 slow  2nd FundingPips first year  2,724 (typical  1,811) | below zero  39% | paid by day 45/60/90/120/180/365: 28%/41%/56%/62%/65%/66% | if paid, typical day 50
+   16-23 quick both there      first year  2,437 (typical   -135) | below zero  54% | paid by day 45/60/90/120/180/365: 34%/43%/50%/52%/52%/52% | if paid, typical day 38
+   16-23 quick 2nd FundingPips first year  2,995 (typical  1,983) | below zero  39% | paid by day 45/60/90/120/180/365: 34%/45%/57%/63%/65%/65% | if paid, typical day 44
+   16-23 full edge: first year 2,645 -> 3,085, paid within a year 55% -> 67%
+   16-23 bad  edge: first year 2,216 -> 2,542, paid within a year 52% -> 63%
+   24-26 slow  both there      first year  3,460 (typical  2,524) | below zero  38% | paid by day 45/60/90/120/180/365: 27%/46%/60%/64%/65%/65% | if paid, typical day 51
+   24-26 slow  2nd FundingPips first year  3,792 (typical  3,477) | below zero  23% | paid by day 45/60/90/120/180/365: 27%/47%/64%/73%/78%/79% | if paid, typical day 56
+   24-26 quick both there      first year  3,592 (typical  2,557) | below zero  39% | paid by day 45/60/90/120/180/365: 35%/51%/61%/64%/65%/65% | if paid, typical day 44
+   24-26 quick 2nd FundingPips first year  4,001 (typical  3,735) | below zero  24% | paid by day 45/60/90/120/180/365: 35%/50%/66%/73%/78%/78% | if paid, typical day 50
+   24-26 full edge: first year 4,177 -> 4,565, paid within a year 67% -> 81%
+   24-26 bad  edge: first year 3,404 -> 3,544, paid within a year 65% -> 74%
+RESULT|AIFO 2-Step 10K|PASS|
+
+## CMC Direct 10K: own money $305 -> $232
+   16-23 slow  both there      first year  2,266 (typical   -156) | below zero  62% | paid by day 45/60/90/120/180/365: 45%/47%/48%/48%/48%/48% | if paid, typical day 22
+   16-23 slow  2nd FundingPips first year  2,729 (typical  1,699) | below zero  40% | paid by day 45/60/90/120/180/365: 33%/43%/55%/61%/65%/66% | if paid, typical day 46
+   16-23 quick both there      first year  2,379 (typical   -156) | below zero  62% | paid by day 45/60/90/120/180/365: 46%/47%/48%/48%/48%/48% | if paid, typical day 18
+   16-23 quick 2nd FundingPips first year  3,111 (typical  2,326) | below zero  39% | paid by day 45/60/90/120/180/365: 37%/47%/58%/63%/66%/67% | if paid, typical day 39
+   16-23 full edge: first year 2,553 -> 3,126, paid within a year 48% -> 68%
+   16-23 bad  edge: first year 2,231 -> 2,547, paid within a year 47% -> 63%
+   24-26 slow  both there      first year  2,767 (typical   -156) | below zero  58% | paid by day 45/60/90/120/180/365: 48%/51%/52%/52%/52%/52% | if paid, typical day 24
+   24-26 slow  2nd FundingPips first year  3,516 (typical  3,334) | below zero  27% | paid by day 45/60/90/120/180/365: 35%/47%/63%/72%/78%/81% | if paid, typical day 53
+   24-26 quick both there      first year  3,119 (typical   -156) | below zero  57% | paid by day 45/60/90/120/180/365: 49%/51%/52%/52%/52%/52% | if paid, typical day 22
+   24-26 quick 2nd FundingPips first year  3,883 (typical  3,682) | below zero  27% | paid by day 45/60/90/120/180/365: 39%/50%/65%/73%/78%/80% | if paid, typical day 46
+   24-26 full edge: first year 3,666 -> 4,387, paid within a year 57% -> 83%
+   24-26 bad  edge: first year 2,687 -> 3,222, paid within a year 52% -> 76%
+RESULT|CMC Direct 10K|FAIL|16-23 slow: paid by day 45; 16-23 slow: paid by day 60; 16-23 quick: paid by day 45; 24-26 slow: paid by day 45; 24-26 slow: paid by day 60; 24-26 quick: paid by day 45; 24-26 quick: paid by day 60
+
+## Audacity 2-Step 10K: own money $162 -> $160
+   16-23 slow  both there      first year  2,090 (typical   -162) | below zero  62% | paid by day 45/60/90/120/180/365: 20%/35%/43%/43%/43%/43% | if paid, typical day 46
+   16-23 slow  2nd FundingPips first year  2,568 (typical  1,707) | below zero  42% | paid by day 45/60/90/120/180/365: 24%/37%/52%/59%/61%/62% | if paid, typical day 52
+   16-23 quick both there      first year  2,247 (typical   -162) | below zero  63% | paid by day 45/60/90/120/180/365: 30%/38%/41%/42%/42%/42% | if paid, typical day 38
+   16-23 quick 2nd FundingPips first year  2,902 (typical  1,921) | below zero  42% | paid by day 45/60/90/120/180/365: 33%/43%/54%/59%/61%/61% | if paid, typical day 43
+   16-23 full edge: first year 2,346 -> 2,939, paid within a year 43% -> 64%
+   16-23 bad  edge: first year 2,070 -> 2,379, paid within a year 43% -> 58%
+   24-26 slow  both there      first year  2,835 (typical   -162) | below zero  56% | paid by day 45/60/90/120/180/365: 25%/41%/47%/47%/47%/47% | if paid, typical day 45
+   24-26 slow  2nd FundingPips first year  3,704 (typical  3,479) | below zero  29% | paid by day 45/60/90/120/180/365: 26%/44%/61%/69%/73%/74% | if paid, typical day 56
+   24-26 quick both there      first year  2,938 (typical   -162) | below zero  57% | paid by day 45/60/90/120/180/365: 32%/42%/46%/46%/46%/46% | if paid, typical day 39
+   24-26 quick 2nd FundingPips first year  3,731 (typical  3,488) | below zero  30% | paid by day 45/60/90/120/180/365: 29%/45%/61%/67%/71%/71% | if paid, typical day 51
+   24-26 full edge: first year 3,755 -> 4,601, paid within a year 52% -> 77%
+   24-26 bad  edge: first year 2,517 -> 3,269, paid within a year 46% -> 68%
+RESULT|Audacity 2-Step 10K|FAIL|24-26 quick: paid by day 45
