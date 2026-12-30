@@ -51,8 +51,11 @@ def program():
         k = type(s).__name__
         if k == "Expr":
             each.append(py(s.value))
-        elif s.target.id == "med":                                     # the daily request is done from the day table below
-            assert SRC.count('med = request.security("TVC:NDQ", "D", ta.median(high - low, 20)[1], lookahead = barmerge.lookahead_on)') == 1
+        elif s.target.id in ("marketOpen", "daytime", "count", "span", "dayBefore", "spans", "middle"):    # half-hour bars: each day from 09:30 to its last bar before 16:00, half days included, median of the last 20 days
+            continue
+        elif s.target.id == "med":                                     # done from half-hour bars below
+            assert SRC.count('med = request.security(syminfo.tickerid, "30", middle, lookahead = barmerge.lookahead_on)') == 1 and "marketOpen = m == 570" in SRC and "daytime = m >= 570 and m < 960" in SRC
+            assert "dayBefore = ta.valuewhen(daytime, span, 1)" in SRC and all(f"ta.valuewhen(marketOpen, dayBefore, {i})" in SRC for i in range(20))
         else:
             (once if getattr(s, "mode", None) is not None else each).append(f"v_{s.target.id} = {py(s.value)}")
     return "\n".join(once), "\n".join(each)

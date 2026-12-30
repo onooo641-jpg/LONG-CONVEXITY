@@ -3,7 +3,14 @@ indicator("Bot trade", overlay = true, max_labels_count = 200)
 onlyClean = input.bool(false, "Clean mornings only (paid account until the first payout)")
 ok = timeframe.period == "1"
 m = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
-med = request.security("TVC:NDQ", "D", ta.median(high - low, 20)[1], lookahead = barmerge.lookahead_on)
+marketOpen = m == 570
+daytime = m >= 570 and m < 960
+count = math.min(nz(ta.barssince(marketOpen)), 20) + 1
+span = ta.highest(high, count) - ta.lowest(low, count)
+dayBefore = ta.valuewhen(daytime, span, 1)
+spans = array.from(ta.valuewhen(marketOpen, dayBefore, 0), ta.valuewhen(marketOpen, dayBefore, 1), ta.valuewhen(marketOpen, dayBefore, 2), ta.valuewhen(marketOpen, dayBefore, 3), ta.valuewhen(marketOpen, dayBefore, 4), ta.valuewhen(marketOpen, dayBefore, 5), ta.valuewhen(marketOpen, dayBefore, 6), ta.valuewhen(marketOpen, dayBefore, 7), ta.valuewhen(marketOpen, dayBefore, 8), ta.valuewhen(marketOpen, dayBefore, 9), ta.valuewhen(marketOpen, dayBefore, 10), ta.valuewhen(marketOpen, dayBefore, 11), ta.valuewhen(marketOpen, dayBefore, 12), ta.valuewhen(marketOpen, dayBefore, 13), ta.valuewhen(marketOpen, dayBefore, 14), ta.valuewhen(marketOpen, dayBefore, 15), ta.valuewhen(marketOpen, dayBefore, 16), ta.valuewhen(marketOpen, dayBefore, 17), ta.valuewhen(marketOpen, dayBefore, 18), ta.valuewhen(marketOpen, dayBefore, 19))
+middle = na(ta.valuewhen(marketOpen, dayBefore, 19)) ? na : array.median(spans)
+med = request.security(syminfo.tickerid, "30", middle, lookahead = barmerge.lookahead_on)
 var float first = na
 var float top = na
 var float bottom = na
@@ -36,7 +43,7 @@ ended = lost or won or timeUp
 state := decide and not take ? 2 : ended ? 2 : inTrade ? 1 : before
 result := decide and not take ? "No trade today" : lost ? "Stopped: -1 stop" : won ? "Target: +8 stops" : timeUp ? "Closed: " + str.tostring(points / stopSize, "0.0") + " stops" : result
 side = dir > 0 ? "BUY " : "SELL "
-plan = side + str.tostring(entry, "0") + "  stop " + str.tostring(entry - dir * stopSize, "0") + "  target " + str.tostring(entry + dir * 8 * stopSize, "0")
+plan = side + str.tostring(entry, "0") + "  stop " + str.tostring(entry - dir * stopSize, "0") + " (" + str.tostring(stopSize, "0") + " points)  target " + str.tostring(entry + dir * 8 * stopSize, "0")
 live = side + str.tostring(entry, "0") + ": now " + str.tostring(points, "0") + " points, stop is " + str.tostring(points + stopSize, "0") + " away"
 status = not ok ? "Set the chart to 1 minute" : state == 1 ? live : state == 2 ? result : "Waiting for 9:36 New York"
 entryLine = plot(inTrade ? entry : na, "Entry", color.gray, 1, plot.style_linebr)
