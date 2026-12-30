@@ -79,6 +79,8 @@ Do steps 3 to 5 in one go, because XRP's price moves. Hata may email you a form 
 - **None of them works?** Tell me. I make a settings file that waits for $625 of profit (your 80% is $500). It brings the same money on average, but the first payout comes 8 to 13 days later, and 4 to 6 in 100 fewer accounts reach one within a year.
 
 ## See the trade on TradingView (optional, 29 Dec)
+**Careful (30 Dec): its stop can be wrong.** That evening it drew the stop 87 points away, the bot's was about 58 to 60. So it still showed an open trade when the bot was most likely already stopped out. The cause isn't found yet. Only MT5 shows the real trade.
+
 
 The script draws the trade every evening at 10:36pm: a grey line at the entry, a red line at the stop, a label with the prices, and how far the stop is. The green target line appears once the trade is halfway there. It never places a trade.
 

@@ -41,7 +41,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 29 Dec
 
-- **TradingView script:** draws the bot's trade by itself every evening ([`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt)). Same entry, direction and kind of ending as the backtest on 224 of 224 days; its stop can be a few points off. Rewritten once so a phone can paste it. It runs on your phone.
+- **TradingView script:** draws the bot's trade by itself every evening ([`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt)). Same entry, direction and kind of ending as the backtest on 224 of 224 days; its stop can be off (30 Dec: 87 points instead of about 58 to 60, cause open), so trust MT5. Rewritten once so a phone can paste it. It runs on your phone.
 - **Trial trade 2 (by the market):** buy at 27,901, stopped at 27,842 at 1:01am, one normal loss. The same trade the backtest rule gives. Confirmed on 30 Dec. No change to profit.
 
 **All $10K accounts searched again (you asked for more profit, faster and with less money, nothing worse):**
