@@ -74,7 +74,7 @@ class Hook:
     chal = (trigger, floor) as shares of the challenge target; near = messy challenge mornings count as clean when at most this share is missing; pz = pause until the first payout"""
 
     def __init__(s, cap=0, up=(), chal=(), near=0., pz=0.):
-        s.cap, s.up, s.chal, s.near, s.pz, s.log = cap, up, chal, near, pz, None
+        s.cap, s.up, s.chal, s.near, s.pz, s.log, s.flip = cap, up, chal, near, pz, None, False
 
     def __call__(s, i, edge, u, cost, net, mae, need, bal, K, funded, ever, tg, news):
         if funded:
@@ -86,9 +86,7 @@ class Hook:
                 return net, mae
             tr, fl = (s.chal[0] * tg * K - bal, s.chal[1] * tg * K - bal) if s.chal else (0., 0.)
             goal, cap = need, s.cap
-        P = PATH[i]
-        if P is None:
-            return net, mae
+        P = (MIRROR if s.flip else PATH)[i]
         k = P.sc[edge][funded]
         if k <= 0:
             return net, mae
@@ -126,7 +124,7 @@ class Hook:
 class Path:
     """one trade minute by minute, in points in its direction from the entry; k = the minute it ended in"""
 
-    def __init__(s, i, p, b, fed):
+    def __init__(s, i, p, b, fed, flip=False):
         r = p["real"]
         a, z = b["at"](p["ent"][i] + 1), b["at"](p["ex"][i] + 1)
         z = max(z, a + 1)
@@ -139,11 +137,17 @@ class Path:
         f = (lambda x, y: ((x - o), (y - o))) if d > 0 else (lambda x, y: ((o - y), (o - x)))
         h, l = f(hi[a:q], lo[a:q])
         s.op, s.fc = d * (op[a:q] - o), d * (cl[a:q] - o)
-        s.lo, s.nm, s.k, s.S = l, nm[a:q].tolist(), z - a - 1, float(r.S.iloc[i])
-        s.wl, s.cm = np.minimum.accumulate(l), np.maximum.accumulate(h).clip(0).tolist()
+        s.nm, s.k, s.S = nm[a:q].tolist(), z - a - 1, float(r.S.iloc[i])
         full = p["TR"]["full"]
         s.hit = full.pts.iloc[i] > 7 * s.S and s.nm[s.k] < 955
-        top = s.cm[s.k] or 0.
+        top = max(float(h[:s.k + 1].max()), 0.)
+        if flip and s.hit:                                                  # after the 8-stop minute every gain becomes the same loss
+            j, m = s.k + 1, 16 * s.S
+            h, l, s.op, s.fc = h.copy(), l.copy(), s.op.copy(), s.fc.copy()
+            h[j:], l[j:], s.op[j:], s.fc[j:] = m - l[j:], m - h[j:], m - s.op[j:], m - s.fc[j:]
+            h[s.k] = min(h[s.k], 8 * s.S)
+            s.fc[s.k] = min(s.fc[s.k], 8 * s.S)
+        s.lo, s.wl, s.cm = l, np.minimum.accumulate(l), np.maximum.accumulate(h).clip(0).tolist()
         s.sc, s.pts = {}, {}
         for e, t in p["TR"].items():
             m, loser = t.mfe.iloc[i], t.pts.iloc[i] <= 0
@@ -173,7 +177,7 @@ class Path:
         return 580 <= n <= 590 or 595 <= n <= 605 or s.fed and (835 <= n <= 845 or 865 <= n <= 935)
 
 
-PATH = []
+PATH, MIRROR = [], []
 
 
 def prepare():
@@ -194,6 +198,7 @@ def prepare():
     bars = dict(at=lambda v: int(np.searchsorted(ts, v)), nm=(ny.dt.hour * 60 + ny.dt.minute).to_numpy(), op=b.open.to_numpy(float), hi=b.high.to_numpy(float), lo=b.low.to_numpy(float), cl=b.close.to_numpy(float))
     fomc = N._fomc()
     PATH[:] = [Path(i, p, bars, d in fomc) for i, d in enumerate(p["real"].day)]
+    MIRROR[:] = [Path(i, p, bars, d in fomc, True) if x.hit else x for i, (d, x) in enumerate(zip(p["real"].day, PATH))]
     # FundingPips
     x = E.sub(T.x, "        limit = (.03 if three else .02) * (K + bal if a.daybal else K)\n",
               "        if W.hk:\n            net, mae = W.hk(i, edge, u, cost, net, mae, .1205 * K - bal if not funded else 0., bal, K, funded, W.paid < np.inf, .12, True)\n        limit = (.03 if three else .02) * (K + bal if a.daybal else K)\n")
@@ -329,6 +334,53 @@ def checkone(n):
     return n, f"{n:26s} off {off}, never reached {nil}, new stop below the old one {here} of {len(ps)} histories differ | switched on, histories that change: {res}"
 
 
+def mirrored(h):
+    x = Hook(h.cap, h.up, h.chal, h.near, h.pz)
+    x.flip = True
+    return x
+
+
+def judge(n, a, sd, ry, rl, flip=None):
+    """stage 2 for one arm against today: all four 57% cells, full and bad edge; prints and returns the verdict"""
+    al = lambda r, x, q, z, e="66": np.concatenate([r[n, x, q, z, y, e] for y in sd])
+    G, bad = [], []
+    for q in N.POOLS:
+        for z in (False, True):
+            y0, l0, y, l = (al(r, x, q, z) for x in ("now", a) for r in (ry, rl))
+            g, w = gains(y0, l0, y, l), worse(y0, l0, y, l, True)
+            G.append(g)
+            bad += [f"{q} {'quick' if z else 'slow'}: {k}" for k in w]
+            print(f"   {q} {'quick' if z else 'slow '} now  {show(y0, l0)}\n   {'':11s} new  {show(y, l)}\n   {'':16s} year 1 {g[0]:+.1%}, day {g[1]:+.0f}, paid {100 * g[2]:+.1f}, long run {g[3]:+.1%} {', '.join(w)}")
+        for e in ("full", "bad"):
+            u, v = al(ry, "now", q, False, e)[:, 7].mean(), al(ry, a, q, False, e)[:, 7].mean()
+            print(f"   {q} {e} edge, slow: year 1 {u:,.0f} -> {v:,.0f} ({v / u - 1:+.1%})")
+            bad += [f"{q} {e} edge"] if v < u - .01 * abs(u) else []
+        if flip:
+            u, v, m = (al(ry, x, q, False)[:, 7].mean() for x in ("now", a, flip))
+            print(f"   {q} if the market turns after 8 stops: year 1 {m / u - 1:+.1%}; both together {(v + m) / 2 / u - 1:+.1%}")
+            bad += [f"{q} mirrored"] if (v + m) / 2 < u else []
+    g = np.mean(G, 0)
+    ok = not bad and (g[0] >= .04 or g[1] <= -5 or g[2] >= .04)
+    print(f"RESULT|{n}|{a}|{'PASS' if ok else 'FAIL'}| average: year 1 {g[0]:+.1%}, day {g[1]:+.1f}, paid {100 * g[2]:+.1f}, long run {g[3]:+.1%} | {'; '.join(bad)}", flush=True)
+    return ok
+
+
+def stage2(P, sd):
+    """P = [(account, arm)]"""
+    for n, a in P:
+        if ARM[n][a].cap and "+" not in a:
+            ARM[n][a + " mirrored"] = mirrored(ARM[n][a])
+    X_ = [(n, x) for n in dict.fromkeys(n for n, _ in P) for x in ("now", *(a for m, a in P if m == n))]
+    cells = [(q, z) for q in N.POOLS for z in (False, True)]
+    J = [(n, x, q, z, y, "66") for n, x in X_ for q, z in cells for y in sd]
+    M = [(n, a + " mirrored", q, False, y, "66") for n, a in P if a + " mirrored" in ARM[n] for q in N.POOLS for y in sd]
+    ry = pool(year, J + M + [(n, x, q, False, y, e) for n, x in X_ for q in N.POOLS for y in sd for e in ("full", "bad")])
+    rl = pool(long, J)
+    for n, a in P:
+        print(f"\n## {n}: {a}")
+        judge(n, a, sd, ry, rl, a + " mirrored" if a + " mirrored" in ARM[n] else None)
+
+
 def check():
     """off = today's figures; a level that is never reached, or below the stop there is = no change; switches change something; examples by hand"""
     with mp.get_context("fork").Pool(4) as P:
@@ -365,3 +417,6 @@ if __name__ == "__main__":
         check()
     if ARGS[0] == "s1":
         stage1(pick(ARGS[2:]), ARGS[1])
+    if ARGS[0] == "s2":
+        P = [x.strip().split("|")[1:] for x in open("docs/jx_runs/runner_s1_20261230.txt") if x.startswith("PICK|") and not x.strip().endswith("|none")]
+        stage2([(n, a) for n, _, a in P if n in pick(ARGS[1:])], range(2611, 2617))

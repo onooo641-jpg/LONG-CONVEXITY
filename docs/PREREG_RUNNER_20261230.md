@@ -37,3 +37,11 @@ Two tries (budget two fees, FXIFY two times $5 + $79): average money after 60, 9
 - A failure is closed. No other levels.
 
 Commands: `uv run python -W ignore -m scripts.runner_20261230 minute`; `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.runner_20261230 check | s1 | s2 | both` -> `docs/jx_runs/runner_*_20261230.txt`
+
+## Result, part A and stage 1 (30 Dec 2026)
+- **A: FAIL.** 398 of 3,511 trades are open at 15:55; holding them to 16:00 gives +0.013 stops each (t 0.5), and -0.061 in 2024-26. No minute up to 16:45 is better by more than noise. Closed (`docs/jx_runs/runner_minute_20261230.txt`).
+- **Engine checks:** all switches off = today's figures at all eleven accounts, 0 of 50 histories differ; levels never reached and a stop below the present one: 0 differ. Two mistakes in the new hook found by them and fixed before stage 1 (pass level at firms with profitable days; FXIFY's buffer in the challenge) (`runner_check_20261230.txt`).
+- **Stage 1 (`runner_s1_20261230.txt`), go on:** B at Blueberry Prime (no target), Blueberry Flex (none), WSFunded (none), BrightFunded (12), FTMO (none), FundingPips (12); C at Blueberry Prime (4% to 2%, then wait); D at BrightFunded (2/3 to 1/3). Out: everything else, C and E at all other accounts, B at Finotive, FXIFY, AIFO, CMC, Audacity (their target lies below 8 stops: nothing to gain).
+
+## Amendment 1 (30 Dec, after stage 1, before stage 2; only takes passes away)
+The gain of B should come from the firm's pass line, not from days that happened to run on after 8 stops (about 240 of 2,990 trades reach them). So B is also run with the path after the 8-stop minute **mirrored** around the 8-stop level (every further gain becomes the same loss). Real and mirrored together have no drift. B passes only if the average of both gives a year 1 not below today's in each period (slow times, 57%, stage 2 seeds).
