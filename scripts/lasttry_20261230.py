@@ -62,6 +62,7 @@ def job2(j):
     n, q, z, e, s, m = j
     lo, out = int(np.datetime64(B.N._P["LO"], "m").astype("int64")), []
     fee = 77. if n == B.FP else 84. if n == FX else B.G.W[n][0].fee
+    own = 154.5 if n == B.FP else 1.025 * (fee + 77) + 10.5                  # the own money of the dashboard's first-year table
     two = 1.025 * (fee + (71.61 if n == B.FP else 77))
     for p in B.T.paths_y(q, s, m, B.A.WEEKS):
         if n == B.FP:
@@ -70,13 +71,13 @@ def job2(j):
             ev, gone = B.begin(n, p, e, z, tries(1))
             if gone:                                                         # second try: FundingPips by plan C, left at its first failure without a payout
                 ev, gone = second(p, gone[0], list(ev), e, z)
-        a = B.A.totals(sorted(ev, key=lambda v: v[0]), lo, two + .5)
+        a = B.A.totals(sorted(ev, key=lambda v: v[0]), lo, own)
         n0 = len(ev)
         if gone:
             ev, _ = B.begin(FX, p, e, z, tries(3), list(ev), gone[0])
         due = any(abs(float(v) + 79) < 1e-6 for _, v in ev[n0:] if v < 0)
-        b = B.A.totals(sorted(ev, key=lambda v: v[0]), lo, two + 15.375 + ACT + .5)
-        out.append((*a, *b, bool(gone), due, b[2] > two + 15.875 and not due))
+        b = B.A.totals(sorted(ev, key=lambda v: v[0]), lo, own + 15.375 + ACT)
+        out.append((*a, *b, bool(gone), due, b[2] > two + 15.875 and not due and bool(gone)))
     return j, np.array(out, float)
 
 
@@ -84,7 +85,8 @@ def second(p, t, before, e, z):
     """FundingPips by plan C from minute t on, stopped at its first failure if nothing was ever paid -> all events, the minute it was left"""
     ev = B.A.plan_c(p, t, before, e, z)
     ev.sort(key=lambda v: v[0])
-    k = next((i for i, (_, v) in enumerate(ev) if i and v < 0 and not B.A.paid(before + ev[:i])), None)
+    soon = lambda i: [y for y in ev if y[0] <= ev[i][0] + 8 * 1440]          # a payout asked for before the failure may still be on its way (a new account can't pay within 8 days)
+    k = next((i for i, (_, v) in enumerate(ev) if i and v < 0 and not B.A.paid(before + soon(i))), None)
     return (before + ev, None) if k is None else (before + ev[:k], (ev[k][0], True))
 
 
