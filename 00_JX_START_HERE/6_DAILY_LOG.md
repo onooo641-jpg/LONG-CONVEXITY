@@ -5,6 +5,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 30 Dec
 
+- **Why 10:36pm, and one trade a day:** of 16 entry times, 10:36pm made the most since 2016 (+260 stops after costs). 10:35pm made +215, 10:50pm +219, but 10:37pm only +23, so part of its lead is luck. From 1am on, every time lost. One more trade after a win: possible on 8 days in 100, and +27 stops in 11 years, with nothing left in 2024-26. Not worth adding.
 - **2026 by start month, status on 28 December:** January 100% paid out ($6,060 average), February 25% ($1,241), March 40% ($2,356), April and May 0% (-$149), June 100% ($1,693), July 100% ($1,594), August 100% ($1,622), September 75% ($1,162), October 50% ($201). November and December starts had no payout yet: too early, the first one usually takes about 63 days.
 - **Trial trades 1 and 2 checked from your `FOR_CLAUDE.txt`: both correct.** Direction, size, stop, target, time and money all match the rule to the cent. No commission was taken. 2 of 3 clean trades done.
   - 28 Dec: sold 1.17 lots at 27,745.32, stopped at 27,807.68, -$1,459.22.
