@@ -1,0 +1,26 @@
+== audacity run 52748950621 2026-12-30T12:23:08.7862309+00:00
+terminal: AudaCity Global MT5 Terminal
+published login found: True | server AudaCityGlobal-Live
+connected: True (1, 'Success')
+45 symbols: ADAUSD, AUDCAD, AUDCHF, AUDJPY, AUDNZD, AUDUSD, BCHUSD, BNBUSD, BRENT, BTCUSD, CADCHF, CADJPY, CHFJPY, DJ30, DOGEUSD, ETHUSD, EURAUD, EURCAD, EURCHF, EURGBP, EURJPY, EURNZD, EURUSD, GBPAUD, GBPCAD, GBPCHF, GBPJPY, GBPNZD, GBPUSD, GER30, LTCUSD, NZDCAD, NZDCHF, NZDJPY, NZDUSD, SOLUSD, SPX500, TECH100, USDCAD, USDCHF, USDJPY, WTI, XAGUSD, XAUUSD, XRPUSD
+most bars in a chart: 100000
+EURUSD | Euro vs US Dollar | contract 100000.0 point 1e-05 spread now 2 | bid 1.06074 ask 1.06076
+   bars in one week: 2026-11:7156 2026-06:1 2026-02:1 2025-11:1
+GBPUSD | Great Britain Pound vs US Dollar | contract 100000.0 point 1e-05 spread now 3 | bid 1.27127 ask 1.2713
+   bars in one week: 2026-11:7133 2026-06:1 2026-02:1 2025-11:1
+USDJPY | US Dollar vs Japanese Yen | contract 100000.0 point 0.001 spread now 3 | bid 162.505 ask 162.508
+   bars in one week: 2026-11:7195 2026-06:1 2026-02:1 2025-11:1
+TECH100 | US Tech 100 | contract 10.0 point 0.1 spread now 0 | bid 0.0 ask 0.0
+   bars in one week: 2026-11:6935 2026-06:1 2026-02:1 2025-11:1
+BRENT | Brent Crude Oil vs US Dollar- Spot | contract 1000.0 point 0.001 spread now 0 | bid 0.0 ask 0.0
+   bars in one week: 2026-11:6292 2026-06:1 2026-02:1 2025-11:1
+WTI | Crude Oil (WTI) vs US Dollar - Spot | contract 1000.0 point 0.001 spread now 0 | bid 0.0 ask 0.0
+   bars in one week: 2026-11:6891 2026-06:1 2026-02:1 2025-11:1
+-- terminal log, network lines (account numbers removed)
+  OI	0	12:24:07.384	Terminal	Windows Server 2025 build 26100, 4 x Intel Xeon 6973P-C, AVX2, 12 / 15 Gb memory, 24 / 149 Gb disk, UAC, admin, GMT+0
+  RD	0	12:24:08.667	Network	'***': authorized on AudaCityGlobal-Live through Access Point 1
+  RS	0	12:24:09.019	Network	'***': terminal synchronized with AudaCity Global Limited: 0 positions, 0 orders, 45 symbols, 0 spreads
+  ER	0	12:24:09.019	Network	'***': trading has been disabled - investor mode
+  CO	0	12:24:09.019	Network	'***': balance management has been disabled - investor mode
+  RE	0	12:24:09.393	Network	'***': scanning network for access points
+  MM	0	12:24:10.576	Network	'***': scanning network finished
