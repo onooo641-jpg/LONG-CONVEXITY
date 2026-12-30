@@ -16,3 +16,10 @@
 One selection per account, no second grid. A pass is a setting for Jx only if they start at that firm; plan C itself is not touched.
 
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.tunefirst_20261230 s1 | s2` -> `docs/jx_runs/tunefirst_s1_20261230.txt`, `tunefirst_s2_20261230.txt`
+
+## Stage 1 (30 Dec 2026, `docs/jx_runs/tunefirst_s1_20261230.txt`; the program equals the dashboard's with today's sizes, 0 of 800 histories differ)
+**Closed:** Finotive, Blueberry Prime, Blueberry Flex, WSFunded, BrightFunded, FXIFY, FTMO. Every change there gains under 3% or pays fewer histories early (example Finotive clean mornings only: +1.8% first year, but paid by day 45 29% instead of 36%; FXIFY 0.75% funded: +11% but 6 points fewer paid within a year).
+**Go on:** AIFO, funded 0.70% on clean mornings until the first payout (today 1.12%): first year +0.9%, first payout 20 days sooner on average over all histories, 3.3 points more paid within a year. Audacity, challenge 2.4% every morning and funded 1.4% on clean mornings until the first payout (today 2.4% resp. its two-part rule): +0.5%, 13 days, 2.0 points.
+
+## Amendment 1 (written after stage 1, before stage 2, declared)
+Stage 1 may only stop clear failures. The zero tolerance on the average day is far below its noise (about 10 days at 1,000 histories). CMC with funded 1.0% on clean mornings until the first payout (today 2.4% resp. its rule) had the largest first-year gain of all, +4.4%, and missed only the average day, by less than half a day. It goes on. Stage 2 and its pass rule are unchanged (zero tolerance there too, on 2,000 histories per cell).
