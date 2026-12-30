@@ -1,0 +1,2 @@
+16-23 1200 own cash average 603, middle 465, 1 in 20 1492 -> average 576, middle 465, 1 in 20 1418 | difference -26.6 +- 7.9 | profit 1,340 -> 1,450, day 184 -> 164
+24-26 1200 own cash average 433, middle 312, 1 in 20 1081 -> average 433, middle 310, 1 in 20 1085 | difference -0.5 +- 6.7 | profit 2,021 -> 2,172, day 164 -> 142

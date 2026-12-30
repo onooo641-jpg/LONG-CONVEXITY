@@ -63,4 +63,5 @@ The gain of B should come from the firm's pass line, not from days that happened
 - Settings file: 0 of 120 histories differ between `InpK` 50 and "no target"; `InpK` 8 against "no target" differs in 119 (so the check can fail).
 - New row on Jx's pages (seeds 311-314): $1,484 / $2,077 a year (was 1,327 / 1,980), first money day 164 / 149 (186 / 168), first payout $297 / $234. Typical own cash $465 / $394 (474 / 333): on that draw 2024-26 is $61 higher, on the test's own draws the average is level.
 - With one try only ($158): paid 27.6 / 39.6%, first year $258 / $604 (before 26 / 44%, $238 / $672): with a single try 2024-26 is a little worse.
+- Own cash on 1,200 histories per period (seeds 2681-2686, `runner_flexcash_20261230.txt`, description only): average $603 -> $576 (-27 +- 8) and $433 -> $433 (-0.5 +- 7), middle $465 -> $465 and $312 -> $310, 1 in 20 $1,492 -> $1,418 and $1,081 -> $1,085. The $61 above is chance.
 - Repeats: `s2first` and `table` identical.

@@ -60,9 +60,26 @@ Only you can buy, reset, log in and press the payout button. How FundingPips boo
 - **The open risk:** firms look harder at big payouts, and Audacity bans trades that are "disproportionately large" without giving a number. With half the trade size there, the average after three years would be $26,395 / $37,458, close to growing at FundingPips ($23,574 / $28,016). Before you'd buy, I check rules and prices again.
 - **Does it pay such amounts?** Its rules name no payout cap. Its homepage names 22 traders with $2,850 to $43,576 each. That is its own claim, and at least one of these is six payouts added up.
 - **CMC would be better still** ($74,436 / $109,418 by 2030), but only after its bot has run on a CMC login and we know it accepts Malaysia.
-- **If you start at another firm:** the same step also passed for accounts at Audacity, AIFO, CMC, Blueberry Prime and BrightFunded.
-- **Blueberry Flex improved:** a winning challenge trade now runs until the pass or the end of the day. First money about 20 days sooner, about 5% to 12% more a year, average own cash about the same.
+- **Blueberry Flex improved:** a winning challenge trade now runs until the pass or the end of the day. First money about 20 days sooner and about 5% to 12% more a year. Own cash is the same: typically $465 / $310 before and after, on 1,200 histories each (the $394 in the big table comes from a smaller sample).
 - **For your first year nothing new was found today.** What I tried is on the page [What failed](4_WHAT_FAILED.md).
+
+**This step at all eleven $10K accounts** (two tries with your own cash, average total after three years, after all fees):
+
+| You start at | $10K only | After one year bigger at Audacity | Ends below zero | Result |
+|---|---|---|---|---|
+| **FundingPips (your plan)** | $10,891 / $14,605 | **$58,959 / $87,240** | 28% / 11% | Passed |
+| AIFO | $7,435 / $11,142 | **$42,984 / $67,185** | 51% / 37% | Passed |
+| FTMO | $9,526 / $11,924 | $42,439 / $63,418 | 45% / 32% | Not passed |
+| Finotive | $5,490 / $8,225 | $36,451 / $55,493 | 58% / 48% | Not passed |
+| Audacity | $6,423 / $8,417 | **$35,914 / $49,990** | 61% / 55% | Passed |
+| CMC | $7,620 / $8,112 | **$38,910 / $44,822** | 60% / 61% | Passed |
+| FXIFY | $3,285 / $4,553 | $31,560 / $51,790 | 37% / 19% | Not passed |
+| WSFunded | $3,679 / $4,612 | $29,875 / $42,468 | 57% / 49% | Not passed |
+| Blueberry Prime | $3,646 / $4,498 | **$25,429 / $35,145** | 68% / 60% | Passed |
+| BrightFunded | $1,911 / $2,416 | **$19,970 / $27,532** | 72% / 66% | Passed |
+| Blueberry Flex | $1,947 / $3,904 | $14,287 / $29,160 | 67% / 49% | Not passed |
+
+"Not passed": the average is far higher there too, but the typical second or third year was lower in at least one check. FundingPips stays the best start: it ends below zero least often. (Its figures differ a little from the projection above because these are other random histories.)
 
 ## New on 29 December: all $10K accounts searched three times
 Same firm, one account, same bot. Own cash and days to the first money are the same as before, or better. The full figures are in the [big table](#all-cfd-firms-at-10k-no-limit-on-tries) below.
