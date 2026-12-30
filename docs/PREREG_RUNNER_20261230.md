@@ -45,3 +45,15 @@ Commands: `uv run python -W ignore -m scripts.runner_20261230 minute`; `COSTLIM=
 
 ## Amendment 1 (30 Dec, after stage 1, before stage 2; only takes passes away)
 The gain of B should come from the firm's pass line, not from days that happened to run on after 8 stops (about 240 of 2,990 trades reach them). So B is also run with the path after the 8-stop minute **mirrored** around the 8-stop level (every further gain becomes the same loss). Real and mirrored together have no drift. B passes only if the average of both gives a year 1 not below today's in each period (slow times, 57%, stage 2 seeds).
+
+## Result, stage 2 (30 Dec 2026, `docs/jx_runs/runner_s2_20261230.txt`)
+- **B at Blueberry Flex (no 8-stop target in the challenge, the trade closes at the pass price or 15:55): PASS.** Average of the four cells: year 1 +12.3%, first money 11.5 days sooner, 1.7 points more paid within a year, long run +10.1%. Now -> new, slow times: typical day 120 -> 113 / 121 -> 105, year 1 $357 -> $418 / $798 -> $873, long run $1,263 -> $1,398 / $1,992 -> $2,202, own cash $605 -> $589 / $426 -> $436, first payout $271 -> $285 / $242 -> $232. Full edge +8.6 / +4.7%, bad stops +23.0 / +15.3%, mirrored path +8.5 / +6.0%.
+- **B elsewhere: FAIL.** FundingPips plan C (12 stops): year 1 +-0%, 2016-23 better, but 2024-26 paid within a year 88.4 -> 84.0% and year 1 $3,906 -> $3,705. Blueberry Prime -2.0%, WSFunded +1.8%, BrightFunded +2.0%, FTMO +0.1%: each worse in 2024-26.
+- **C (Blueberry Prime) FAIL:** nothing worse, but only +2.5%. **D (BrightFunded) FAIL:** -0.6%, long run -3.4%.
+- After the 8-stop minute the 233 trades ended at 8.2 stops on average (8.4 in 2015-23, 7.6 in 2024-26, mirrored 7.8, closed at the target 8.0): days do not run on in any useful way.
+- A failure is closed; no other levels.
+
+## Repeat and Amendment 2 (30 Dec, before use; can only take the pass away)
+- The stage 2 block of Blueberry Flex was repeated: identical to the last digit.
+- In stage 1 and 2 the later account after a payout (Blueberry Prime, EXTRAS) also ran without a target. B failed at Prime on its own, so as adopted **only the Flex challenge changes**; Prime keeps its files. This narrower version (`s2first`) must meet the same stage 2 limits on the fresh seeds 2671-2676, otherwise nothing is adopted.
+- Settings file: `InpK` 50 in the Blueberry Flex $10K challenge file. Must equal "no target" in the simulator (0 differences, `tests/test_runner_files.py`).

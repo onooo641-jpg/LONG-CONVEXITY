@@ -178,6 +178,7 @@ class Path:
 
 
 PATH, MIRROR = [], []
+FIRST = False                                                               # True: only the first programme gets the change, the later one (Blueberry Flex -> Prime) keeps its files
 
 
 def prepare():
@@ -235,7 +236,7 @@ def run(n, p, hk=None, e="66", z=False, log=None):
     F, a, kw, plan, mid = W[n]
     l, c = E.PASS.get(n, (None, 0.))
     q = (lambda x: replace(x, end=1)) if z else (lambda x: x)
-    t = lambda v: v and (firm(v[0], hk), q(v[1]), v[2])
+    t = lambda v: v and (firm(v[0], None if FIRST else hk), q(v[1]), v[2])
     return R.run_r(p, firm(F, hk), q(a), e, G=plan, log=log, later=t(L[n][l]) if l else None, cushion=c, mid=t(mid), **kw)
 
 
@@ -417,6 +418,43 @@ if __name__ == "__main__":
         check()
     if ARGS[0] == "s1":
         stage1(pick(ARGS[2:]), ARGS[1])
-    if ARGS[0] == "s2":
+    if ARGS[0] == "file":                                                   # the settings file has a target of 50 stops
+        BF, f = E.BF, lambda x, y: x[1] == y[1] and x[0] == y[0]
+        ps = [p for q in N.POOLS for p in N.paths(q, 2680, 60)]
+        a, b, c = ([run(BF, p, h) for p in ps] for h in (Hook(cap=99), Hook(cap=50), None))
+        print(f"target 50 against none: {sum(not f(x, y) for x, y in zip(a, b))} of {len(ps)} histories differ; target 8 against none: {sum(not f(x, y) for x, y in zip(a, c))} differ")
+    if ARGS[0] in ("s2first", "table"):                                     # as adopted: Blueberry Flex's own challenge has no 8-stop target, the later Prime account keeps its files
+        FIRST = True
+    if ARGS[0] == "table":                                                  # the rows on the owner's pages, draws and cost lines as in extras_20261229
+        BF, h = E.BF, ARM[E.BF]["B target none"]
+
+        def tab(j):
+            q, z, sd, on = j
+            R.XFER = N.XFER = (10., .02) if on else ()
+            out = []
+            for p in N.paths(q, sd):
+                e = run(BF, p, h, z=z)
+                out.append(N.stats(([(t, v * (1.025 if on and v < 0 else 1.)) for t, v in e[0]], *e[1:])))
+            return j, np.array(out)
+
+        def same(j):
+            q, sd = j
+            out = []
+            for p in N.paths(q, sd):
+                v, d, k = T.money(run(BF, p, h), 158.5)
+                out.append((len(k) > 0, d[k[0]] if len(k) else np.nan, v[k[0]] if len(k) else np.nan, v[d <= 365].sum()))
+            return j, np.array(out, float)
+
+        r = pool(tab, [(q, z, sd, on) for q in N.POOLS for z, on in ((False, 0), (True, 0), (False, 1)) for sd in range(311, 315)])
+        r2 = pool(same, [(q, sd) for q in N.POOLS for sd in range(2231, 2235)])
+        al = lambda *k: np.concatenate([r[(*k[:2], sd, k[2])] for sd in range(311, 315)])
+        for z in (False, True):
+            for q in N.POOLS:
+                print(E.K10.line(BF, q, z, "now", al(q, z, 0)))
+        for q in N.POOLS:
+            a, b, x = al(q, False, 0), al(q, False, 1), np.concatenate([r2[q, sd] for sd in range(2231, 2235)])
+            print(f"after card and payout costs {q}: {a[:, 0].mean():,.0f} -> {b[:, 0].mean():,.0f} a year ({b[:, 0].mean() / a[:, 0].mean() - 1:+.1%}), own cash {N.med(a[:, 3]):.0f} -> {N.med(b[:, 3]):.0f}")
+            print(f"with $158 {q}: payout {x[:, 0].mean():.1%}, day {np.nanmedian(x[:, 1]):.0f}, first payout {np.nanmedian(x[:, 2]):.0f}, first year {x[:, 3].mean():,.0f}")
+    if ARGS[0] in ("s2", "s2first"):
         P = [x.strip().split("|")[1:] for x in open("docs/jx_runs/runner_s1_20261230.txt") if x.startswith("PICK|") and not x.strip().endswith("|none")]
-        stage2([(n, a) for n, _, a in P if n in pick(ARGS[1:])], range(2611, 2617))
+        stage2([(n, a) for n, _, a in P if n in pick(ARGS[1:])], range(2671, 2677) if FIRST else range(2611, 2617))

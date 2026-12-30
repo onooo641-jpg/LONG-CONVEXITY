@@ -143,10 +143,12 @@ def totals(e, budget):
 def job(j):
     """(account, arm, period, quick, seed, edge, stress) -> totals after one, two and three years"""
     n, arm, q, z, sd, e, st = j
+    arm, _, t = arm.partition("@")                                          # GROWSOON: "Audacity 2-Step F@0x8" = from day 0, 8 x the price left
+    day, M = map(int, t.split("x")) if t else (365, 8)
     m, soon = (None, False) if arm in ("10K", "own") else (arm[:-2], arm[-1] == "S")
     kw = {"x0.7": dict(cut=.7), "1 in 4": dict(luck=(.25, .1))}.get(st, {})
     b = 154.5 if n == FP else 2.05 * (84. if "FXIFY" in n else W[n][0].fee) + .5
-    return j, np.array([totals(grow(p, z, e) if arm == "own" else plan(n, p, e, z, m, soon, **kw), b) for p in paths(q, sd)], float)
+    return j, np.array([totals(grow(p, z, e) if arm == "own" else plan(n, p, e, z, m, soon, M=M, day=day, **kw), b) for p in paths(q, sd, 200 if sd < 2300 else 250)], float)
 
 
 def pool(f, J):
@@ -222,9 +224,9 @@ if __name__ == "__main__":
     W, L = E.setup()
     E.W, E.L = W, L
     X.W, X.L = W, L
-    SPEC = specs()
     G3.T.V = G3.C.arms()
     G3.T.B = G3.T.big()
+    SPEC = specs()
     BIG0 = G3.T.V[C.FP]
     C.World.first = True
     p0 = N.load()
@@ -279,10 +281,11 @@ if __name__ == "__main__":
 
     SD = range(2661, 2665)
     if ARGS[0] == "s2":
-        arm = " ".join(ARGS[1:])
-        r = pool(job, cells(FP, "own", arm, SD, ("x0.7", "1 in 4")))
-        print(f"## {FP}: {arm}")
-        verdict(FP, "own", arm, SD, r)
+        arms = " ".join(ARGS[1:]).split(", ")
+        r = pool(job, list(dict.fromkeys(c for a in arms for c in cells(FP, "own", a, SD, ("x0.7", "1 in 4")))))
+        for a in arms:
+            print(f"\n## {FP}: {a}")
+            verdict(FP, "own", a, SD, r)
     if ARGS[0] == "rest":
         arm = " ".join(ARGS[1:])
         P_ = [(n, a) for n in W if n != FP for a in dict.fromkeys(([OWN[n] + arm[-2:]] if n in OWN else []) + [arm])]
@@ -290,3 +293,56 @@ if __name__ == "__main__":
         for n, a in P_:
             print(f"\n## {n}: {a}")
             verdict(n, "10K", a, SD, r)
+    if ARGS[0] in ("table", "half"):                                        # description only: the owner's projection (draws of project_20261229) | Audacity with half the trade size
+        SPEC["Audacity half size"] = [(F, replace(a, tab=((.012,) * 8,) * 2, rf=1.2)) for F, a in SPEC["Audacity 2-Step"]]
+        A, sd = (("10K", "own", "Audacity 2-Step F", "CMC Classic S"), range(2241, 2245)) if ARGS[0] == "table" else (("own", "Audacity 2-Step F", "Audacity half size F"), SD)
+        r = pool(job, [(FP, a, q, False, y, "66", "") for a in A for q in N.POOLS for y in sd])
+        for q in N.POOLS:
+            for a in A:
+                x = np.concatenate([r[FP, a, q, False, y, "66", ""] for y in sd])
+                print(f"{q} {'FundingPips growth' if a == 'own' else a:22s} {show(x)} | 3 years, with a payout: average {x[np.isfinite(x[:, 3]), 2].mean():,.0f}")
+    if ARGS[0].startswith("soon"):                                          # docs/PREREG_GROWSOON_20261230.md
+        AF = "Audacity 2-Step F"
+
+        def lower(o, x, base=True):
+            bad = [f"average {k + 1}y" for k in range(3) if x[:, k].mean() < o[:, k].mean()]
+            if base:
+                bad += [f"middle {k + 1}y" for k in range(3) if np.median(x[:, k]) < np.median(o[:, k])]
+                bad += [f"below zero {k + 1}y" for k in (0, 2) if np.mean(x[:, k] < 0) > np.mean(o[:, k] < 0) + 1e-9]
+            return bad
+        if ARGS[0] == "soon1":
+            sd, A = range(2691, 2695), ["10K", AF] + [f"{AF}@{d}x{m}" for d in (0, 120, 240) for m in (8, 16)]
+            r = pool(job, [(FP, a, "16-23", False, y, "66", "") for a in A for y in sd])
+            x, best = {a: np.concatenate([r[FP, a, "16-23", False, y, "66", ""] for y in sd]) for a in A}, None
+            for a in A:
+                bad, g = lower(x[AF], x[a]), x[a][:, 1].mean() / x[AF][:, 1].mean() - 1
+                print(f"{a:26s} {show(x[a])}" + (f" | after 2 years {g:+.0%} {', '.join(bad) or 'not worse'}" if "@" in a else ""))
+                if "@" in a and not bad and g >= .05 and (best is None or g > best[0]):
+                    best = g, a
+            print("PICK|" + (best[1] if best else "none"))
+        else:
+            sd, arm = range(2701, 2705), " ".join(ARGS[1:])
+            names = [FP] if ARGS[0] == "soon2" else [n for n in W if n in (AUD, AI, CMC, BP, BR)]
+            r = pool(job, [(n, a, q, z, y, e, st) for n in names for a in ("10K", AF, arm) for q in N.POOLS for y in sd
+                           for z, e, st in [(False, "66", ""), (True, "66", ""), (False, "full", ""), (False, "bad", "")] + ([(False, "66", "x0.7")] if a == arm else [])])
+            for n in names:
+                al = lambda a, q, z, e="66", st="": np.concatenate([r[n, a, q, z, y, e, st] for y in sd])
+                bad, G = [], []
+                print(f"\n## {n}: {arm}")
+                for q in N.POOLS:
+                    for z in (False, True):
+                        o, x = al(AF, q, z), al(arm, q, z)
+                        w = lower(o, x) + [f"{k} ($10K only)" for k in lower(al("10K", q, z), x)] + (["gain after 2 years under 5%"] if x[:, 1].mean() < 1.05 * o[:, 1].mean() else [])
+                        bad += [f"{q} {'quick' if z else 'slow'} {k}" for k in w]
+                        G.append([x[:, k].mean() / o[:, k].mean() - 1 for k in range(3)])
+                        for lab, v in (("$10K only", al("10K", q, z)), ("from day 365", o), ("new", x)):
+                            print(f"   {q} {'quick' if z else 'slow '} {lab:13s} {show(v)}, after 1 year {np.mean(v[:, 0] < 0):.1%}")
+                    for e in ("full", "bad"):
+                        o, x = al(AF, q, False, e), al(arm, q, False, e)
+                        bad += [f"{q} {e} edge {k}" for k in lower(o, x, False)]
+                        print(f"   {q} {e} edge, slow, average after 1 / 2 / 3 years: " + ", ".join(f"{o[:, k].mean():,.0f} -> {x[:, k].mean():,.0f}" for k in range(3)))
+                    o, x = al("10K", q, False), al(arm, q, False, "66", "x0.7")
+                    bad += [f"{q} payouts x0.7 {k}" for k in lower(o, x, False)]
+                    print(f"   {q} payouts of bigger accounts x0.7, average after 1 / 2 / 3 years: " + ", ".join(f"{o[:, k].mean():,.0f} -> {x[:, k].mean():,.0f}" for k in range(3)))
+                g = np.mean(G, 0)
+                print(f"RESULT|{n}|{arm}|{'FAIL' if bad else 'PASS'}| average after 1 / 2 / 3 years {g[0]:+.1%} / {g[1]:+.1%} / {g[2]:+.1%} | {'; '.join(bad)}", flush=True)
