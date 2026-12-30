@@ -275,6 +275,18 @@ Firms tighten countries and payout methods when others commit fraud. We can't pr
 - **Check that Malaysia is still accepted right before every purchase,** including a re-buy after a failure.
 - **I check the firms' country lists and payout methods weekly.** FundingPips blocks automatic reading, so that one needs your look at checkout.
 
+## Why is the return so high? (30 Dec)
+Because you put in $154 and FundingPips puts up the $10,000. The dollars themselves are normal for a $10,000 account. First year, average, 2016-23 / 2024-26:
+
+| | Your own $10,000, same trades | Your plan, $154 at most |
+|---|---|---|
+| As planned (57% of the edge) | +$3,009 / +$4,937, or 30% / 49% | +$2,780 / +$3,822, or 1,800% / 2,500% |
+| Random trades | -$1,161 / -$990 | +$749 / +$526, but more than half of the cases lose money |
+
+- **From the deal alone: 14% to 27% of the money.** A failed account costs you the fee, FundingPips carries the rest. The other 73% to 86% must come from the trades.
+- **The trades lean on clean mornings.** They beat messy ones in 9 of 11 years, and 20,000 random shuffles never did as well. If that still turned out to be luck, the plan would make $1,407 / $1,399.
+- **It doesn't grow with your money.** One $77 fee buys one $10K account, so $10,000 doesn't turn into $200,000.
+
 ## What a backtest can't prove
 - **Your real fills.** The free trial measures them. On FundingPips' own prices the spread at the entry minute was 1.0 points usually, 4.65 at worst, in 45 mornings; the backtest charges about 3.
 - **That FundingPips pays, and doesn't object to the trade size.** The first payout shows that.

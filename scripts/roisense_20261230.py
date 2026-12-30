@@ -6,6 +6,7 @@ import numpy as np
 
 import scripts.nexttry2_20261230 as B
 
+B.ready()
 N, ARMS = B.N, {"66": "1 as planned (57% of the edge)", "flat": "2 clean filter adds nothing", "none": "3 no edge after costs", "rand": "4 random trades, lose their costs"}
 SEEDS, RISK, LEV = range(2941, 2949), 110., 15.84
 
@@ -55,7 +56,6 @@ def job(j):
 
 
 if __name__ == "__main__":
-    B.ready()
     print("average clean-morning trade after costs, in stops (share of the winners kept, average):", tables())
     with mp.get_context("fork").Pool(4) as pool:
         r = dict(pool.imap_unordered(job, [(e, q, s) for e in ARMS for q in N.POOLS for s in SEEDS], chunksize=1))

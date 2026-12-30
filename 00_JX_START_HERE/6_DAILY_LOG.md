@@ -7,6 +7,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 - **Fourth search: the first year again, all three goals.** Result: one sure gain, a cheaper way to get paid. No trading idea passed, so the bot's settings stay as they are.
   - **Payout in USDT through Hata to your bank: confirmed.** Your plan +$40 to +$116 in the first year, and no more waiting for $500 (8 to 13 days). The ten others +1.0% to +4.4% where the firm pays in a coin Hata takes. Own money stays the same ([steps](2_BOT_SETUP.md#get-paid-prepare-this-before-the-first-payout-30-dec)).
+  - **Does this much return make sense?** Yes: the dollars are those of a $10,000 account, but you put in only $154. With random trades the plan would make $749 / $526 instead of $2,780 / $3,822 ([table](1_DASHBOARD.md#why-is-the-return-so-high-30-dec)).
   - **If both FundingPips tries fail** (29% / 12% of the cases): a third $77 try there is worth it, average first year +15% / +6%, 85% / 96% paid within a year instead of 71% / 88%. It needs up to $232 of your money, so your plan stays at $154 and you decide only then ([table](1_DASHBOARD.md#if-both-tries-fail)).
   - **Splitting the trade into three parts** makes more accounts reach a payout (76 instead of 71 in 100) but costs 7% of the money and 11 days. Used only in the challenge, it gains too little ([details](4_WHAT_FAILED.md)).
   - **A second market for the messy evenings** (oil, currencies): costs would be about 3 to 6 times higher than on the US100. Not worth buying prices for.
