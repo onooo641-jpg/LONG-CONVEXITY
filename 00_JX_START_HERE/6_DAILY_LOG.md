@@ -5,6 +5,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 30 Dec
 
+- **2026 by start month, status on 28 December:** January 100% paid out ($6,060 average), February 25% ($1,241), March 40% ($2,356), April and May 0% (-$149), June 100% ($1,693), July 100% ($1,594), August 100% ($1,622), September 75% ($1,162), October 50% ($201). November and December starts had no payout yet: too early, the first one usually takes about 63 days.
 - **Trial trades 1 and 2 checked from your `FOR_CLAUDE.txt`: both correct.** Direction, size, stop, target, time and money all match the rule to the cent. No commission was taken. 2 of 3 clean trades done.
   - 28 Dec: sold 1.17 lots at 27,745.32, stopped at 27,807.68, -$1,459.22.
   - 29 Dec: bought 1.20 lots at 27,901.13, stopped at 27,842.29 at 1:01am, -$1,412.16. Balance $97,128.62.
