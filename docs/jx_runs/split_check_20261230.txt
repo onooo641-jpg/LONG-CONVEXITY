@@ -1,0 +1,8 @@
+FundingPips Flex 10K 16-23: histories of 60 that differ from today's simulator: single trade [0, 0, 0], three entries in the challenge 33
+FundingPips Flex 10K 24-26: histories of 60 that differ from today's simulator: single trade [0, 0, 0], three entries in the challenge 40
+Audacity 2-Step 10K 16-23: histories of 60 that differ from today's simulator: single trade [0, 0, 0], three entries in the challenge 28
+Audacity 2-Step 10K 24-26: histories of 60 that differ from today's simulator: single trade [0, 0, 0], three entries in the challenge 28
+CMC Direct 10K 16-23: histories of 60 that differ from today's simulator: single trade [0, 0, 0], three entries in the challenge 24
+CMC Direct 10K 24-26: histories of 60 that differ from today's simulator: single trade [0, 0, 0], three entries in the challenge 37
+Finotive 1-Phase 10K 16-23: histories of 60 that differ from today's simulator: single trade [0, 0, 0], three entries in the challenge 20
+Finotive 1-Phase 10K 24-26: histories of 60 that differ from today's simulator: single trade [0, 0, 0], three entries in the challenge 33

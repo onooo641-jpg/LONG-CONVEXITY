@@ -30,3 +30,6 @@ I wrote "no other split" above. This one arm is still run, because it is not ano
 - **Stage 3:** the ten other accounts at today's challenge sizes (messy mornings: today's single trade where they trade them), same rule per account, seeds 2899-2902 then 2903-2910.
 - **Stage 4, before any use:** real ticks 2024-26, bot code, settings file, MT5 replay against the simulator, firm rules on several entries.
 - **If stage 1 or 2 fails:** closed for good, also for other shares, minutes and sizes.
+
+## Result SPLIT2 stage 1 (30 Dec 2026): KILL, closed for good (`docs/jx_runs/split2_s1_20261230.txt`)
+Today $2,788, paid 71.2%, day 87, own cash $117.1. Three entries in the challenge: $2,866 (+2.8%), 72.8% (+1.6 points), day 86, $117.7; with equal averages $2,856 (+2.4%), 72.5% (+1.3 points), day 86, $117.8. Asked for were +2% and +1.5 points in both versions and own cash not higher. Small gain, not worth three orders a day. 2024-26 was not looked at.

@@ -128,42 +128,32 @@ def use(t, flag):
 
 
 def hook():
-    """SPLIT2: until the first payout has been asked for, challenges read the trades and clean flags of p["ch"]"""
+    """the simulators read the trades and clean flags from p["ch"] (challenges until the first payout has been asked for) and p["fu"] (all else); ER = FundingPips' challenge risk in that first phase"""
     E = G.E
     line = "        day = t0 // DAY\n"
-    x = E.sub(A.T.x, line, line + "        S, PX, PTS, MAE, MFE, eff = p['ch'] if p.get('ch') and not funded and W.paid == np.inf else p['fu']\n")
+    x = E.sub(A.T.x, line, line + "        first = not funded and W.paid == np.inf\n        S, PX, PTS, MAE, MFE, eff = p['ch'] if first and p.get('ch') else p['fu']\n        er = ER if ER and first and not three else er\n")
     exec(x.replace('p["eff"][i]', "eff[i]"), N.__dict__)
-    s = G.s
-    line = next(v for v in s.split("\n") if v.strip().startswith("day = t0 // DAY")) + "\n"
-    s = E.sub(s, line, line + "        S, PX, PTS, MAE, MFE, eff = p['ch'] if p.get('ch') and not (ph == last) and not ever else p['fu']\n")
-    exec(s.replace('p["eff"][i]', "eff[i]"), G.R.__dict__)
+    s = E.sub(G.s, line, line + "        S, PX, PTS, MAE, MFE, eff = p['ch'] if p.get('ch') and not (ph == last) and not ever else p['fu']\n")
+    assert "eff2" not in N._P
+    exec(s.replace('p.get("eff2", p["eff"])[i]', "eff[i]").replace('p["eff"][i]', "eff[i]"), G.R.__dict__)
 
 
-def put(name):
-    """trades of the challenge until the first payout; everything else stays the rebuilt single trade"""
-    N._P["fu"] = [*(TAB["now"][0][c] for c in COLS), [*np.where(TAB["now"][1] > 0, 1., 0.), *EXTRA]]
-    N._P["ch"] = [*(TAB[name][0][c] for c in COLS), [*np.where(TAB[name][1] > 0, 1., 0.), *EXTRA]] if name != "now" else None
+def six(name):
+    t, f = TAB[name]
+    return [*(t[c] for c in COLS), [*np.where(f > 0, 1., 0.), *EXTRA]]
 
 
 def job(j):
     n, arm, q, z, s, k = j
     only = arm.startswith("c:")
     name, er = arm[2 * only:].split("@") if "@" in arm else (arm[2 * only:], None)
-    use(*TAB["now" if only else name])
-    if only:
+    use(*TAB["now" if only or name == "plain" else name])
+    if name != "plain":
         hook()
-        put(name)
-    f = G.replace
-    if er:
-        G.replace = lambda b, **kw: f(b, **({**kw, "er": float(er)} if "er" in kw else kw))
-        EA = A.C.World.ea
-        A.C.World.ea = .014 if only else EA                                 # challenges bought after the first payout stay at 1.4%
-    if n == G.FP:
-        out = [A.totals(*G.first(n, p, "66", z, A.never)[::2], BUDGET[n]) for p in A.T.paths_y(q, s, k, A.WEEKS)]
-    else:
-        out = [A.totals(*A.life(n, "B", p, "66", z), BUDGET[n]) for p in A.T.paths_y(q, s, k, A.WEEKS)]
-    G.replace = f
-    return j, np.array(out, float)
+        N.ER = float(er) if er else None
+        N._P["fu"], N._P["ch"] = six("now" if only else name), six(name) if only else None
+    f = (lambda p: G.first(n, p, "66", z, A.never)[::2]) if n == G.FP else (lambda p: A.life(n, "B", p, "66", z))
+    return j, np.array([A.totals(*f(p), BUDGET[n]) for p in A.T.paths_y(q, s, k, A.WEEKS)], float)
 
 
 def many(J):
@@ -219,19 +209,18 @@ if __name__ == "__main__":
             k = key(r[a, "16-23", False])
             ok = k[1] >= b[1] + .01 and k[0] >= 1.01 * b[0] and k[2] <= b[2] and k[3] <= b[3] + 1
             print(f"{a:9s} {show(r[a, '16-23', False])} | {'' if a in ('own', 'now') else 'ok' if ok else '-'}")
-    if ARGS[0] in ("s2", "s3"):
-        names = [G.FP] if ARGS[0] == "s2" else [n for n in G.W if n != G.FP and any(x in n for x in ARGS[2:])]
-        arms = ["now"] + [x for a in ([ARGS[1]] if ARGS[0] == "s3" else ARGS[1:]) for x in ((a, a + "=") if "@" not in a else (a, a.replace("@", "=@")))]
-        cells = [(q, z) for q in N.POOLS for z in (False, True)]
-        for n in names:
-            r = compare(n, arms, cells, range(2875, 2883) if ARGS[0] == "s2" else range(2883, 2887), 500 if ARGS[0] == "s2" else 250)
-            print(f"## {n}")
-            for a in arms:
-                g = []
-                for q, z in cells:
-                    k, b = key(r[a, q, z]), key(r["now", q, z])
-                    bad = [w for w, x in (("money", k[0] < b[0]), ("paid", k[1] < b[1]), ("day", k[2] > b[2]), ("cash", k[3] > b[3] + 1)) if x]
-                    g.append((k[0] / b[0] - 1, k[1] - b[1]))
-                    print(f"{a:9s} {q} {('slow', 'quick')[z]:5s} {show(r[a, q, z])}" + ("" if a == "now" else f" | {k[0] / b[0] - 1:+.1%} {k[1] - b[1]:+.1%} {bad or 'ok'}"))
-                if a != "now":
-                    print(f"          average of the four cells: money {np.mean([x for x, _ in g]):+.1%}, paid {np.mean([x for _, x in g]):+.1%}")
+    if ARGS[0] == "c0":                                                     # the changed simulators give today's figures when nothing is split, and only the first phase differs otherwise
+        for n in (G.FP, "Audacity 2-Step 10K", "CMC Direct 10K", "Finotive 1-Phase 10K"):
+            r = many([(n, x, q, False, 2886, 60) for q in N.POOLS for x in ("plain", "now", "c:now", "c:now@.014", "c:E3@.016")])
+            for q in N.POOLS:
+                v = [r[n, x, q, False, 2886, 60] for x in ("plain", "now", "c:now", "c:now@.014", "c:E3@.016")]
+                print(f"{n} {q}: histories of 60 that differ from today's simulator: single trade {[int((v[0] != y).any(1).sum()) for y in v[1:4]]}, three entries in the challenge {int((v[0] != v[4]).any(1).sum())}")
+    if ARGS[0] == "c1":
+        arms = ["now", "c:E3@.016", "c:E3=@.016"]
+        r = compare(G.FP, arms, [("16-23", False)], range(2887, 2891), 500)
+        b, good = key(r["now", "16-23", False]), []
+        for a in arms:
+            k = key(r[a, "16-23", False])
+            good.append(k[1] >= b[1] + .015 and k[0] >= 1.02 * b[0] and k[2] <= b[2] and k[3] <= b[3])
+            print(f"{a:11s} {show(r[a, '16-23', False])}" + ("" if a == "now" else f" | {k[0] / b[0] - 1:+.1%} {k[1] - b[1]:+.1%} {'ok' if good[-1] else 'no'}"))
+        print("STAGE 1", "goes on" if all(good[1:]) else "KILL")
