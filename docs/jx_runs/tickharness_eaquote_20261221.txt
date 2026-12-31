@@ -1,4 +1,4 @@
-TICKHARNESS Addendum B1: harness run 52949572594 EA outputs vs the Python replay with the EA quote rule
+TICKHARNESS Addendum B1: harness run 52951503828 EA outputs vs the Python replay with the EA quote rule
 == a1 (Python A1, h2=0): days 100, EA trades 100, shared 100
   1 coverage 100.0% | side 100.0% | median |S_EA/S_py-1| 0.0072%  -> ok
   2 fill type same 0.0% (EA limit 0.0%, Python 100.0%)  -> ok
@@ -306,7 +306,7 @@ VERDICT (original criteria, 7 runs): PASS
   A2 lb60h2f vs lb60h2: same days and side True, mean R diff -0.0081 (|diff| mean 0.0129), magic/one-a-day True -> ok
   A2 lb30c15f vs lb30c15: same days and side True, mean R diff -0.0129 (|diff| mean 0.0433), magic/one-a-day True -> ok
   A2 lb60h2r vs lb60h2: same days and side True, mean R diff +0.0000 (|diff| mean 0.0000), magic/one-a-day True -> ok
-  A3 positions left open at any window end, all runs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] -> ok
+  A3 positions left open at any window end, all runs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] -> ok
   report, timing sensitivity (EA timer at +0 s minus at +1 s, mean R per trade):
     a1       +0.2151 vs +0.2140: +0.0011
     lb60     +0.2340 vs +0.2413: -0.0073
@@ -314,5 +314,7 @@ VERDICT (original criteria, 7 runs): PASS
     lb60h2   +0.3080 vs +0.3095: -0.0015
   report: limit gain at +1 s, lb60p - a1p: EA +0.0272 R, Python +0.0189 R
 VERDICT (Addendum A): FAIL
-v1.39 size guard (wrongsize): 100 of 100 days refused, orders sent 0 -> PASS
-run 52949572594
+v1.39 guard (wrongsize): 100 of 100 days refused, orders sent 0 -> PASS
+v1.39 guard (handopen): 100 of 100 days refused, orders sent 0 -> PASS
+v1.39 guard (handclosed): 100 of 100 days refused, orders sent 0 -> PASS
+run 52951503828
