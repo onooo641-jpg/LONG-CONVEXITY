@@ -11662,3 +11662,5 @@
 {"block_seen": 77595815, "chain": "base", "healed": true, "user": "0x8392c88fc1fd9a8c585095c2072de5d66a353a6d", "ver": 2, "wall": 1798709542.9126766}
 {"block_seen": 77597493, "chain": "base", "healed": true, "user": "0x8cea4a580b1a06db2a2953e1c9681ea72fe59d7c", "ver": 2, "wall": 1798709887.6917934}
 {"block_seen": 77597493, "chain": "base", "healed": true, "user": "0x0547941c6250fb3c7c1370f36d67b886d449a58c", "ver": 2, "wall": 1798709887.691962}
+{"block_seen": 77605242, "chain": "base", "detect_ms": 64738, "hf": 0.9992286288452621, "n_ready": 77605565, "sim": {"coll": "0x4200000000000000000000000000000000000006", "debt": "0x6bb7a212910682dcfdbd5bcbb3e28fb4e8da10ee", "ok": false, "reason": "no_quote", "user": "0x8cea4a580b1a06db2a2953e1c9681ea72fe59d7c"}, "user": "0x8cea4a580b1a06db2a2953e1c9681ea72fe59d7c", "ver": 2, "wall": 1798711488.9402187}
+{"block_seen": 77608426, "chain": "base", "healed": true, "user": "0x8cea4a580b1a06db2a2953e1c9681ea72fe59d7c", "ver": 2, "wall": 1798712064.9748979}
