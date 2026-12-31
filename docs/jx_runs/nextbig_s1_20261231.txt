@@ -1,0 +1,141 @@
+1182 rule sets read, 138 get through the first reading
+plan C  2,708 (typical  2,630) | paid 67.5% | average day 288 | own cash  117 | below zero 33.5% | two years  6,196
+124 get through both, at 65 firms
+GOES ON +552% typical +262% below zero  32% | $100K $99 T none D 50 L 50 | 1.00% 1.40% | swissfirmup Firmup Real/Funded Direct $100K
+GOES ON +525% typical +466% below zero  34% | $100K $259 T none D 4 L 8 trail | 1.00% 1.12% | pumpkinvine Perpetuals Instant With Consistency
+GOES ON +384% typical +175% below zero  34% | $100K $150 T 12 D 4 L 10 | 2.00% 1.40% | flagshipfunded Haul
+GOES ON +336% typical +288% below zero  34% | $100K $176 T none D 4 L 5 trail | 1.00% 0.70% | pumpkinvine etuals Instant With Consistency, 5% Loss
+GOES ON +255% typical +261% below zero  33% | $50K $150 T none D 4 L 8 trail | 1.00% 1.12% | pumpkinvine Perpetuals Instant With Consistency
+GOES ON +250% typical +173% below zero  32% | $50K $99 T none D 50 L 50 | 1.00% 1.40% | swissfirmup  from $99 Firmup Real/Funded Direct $50K
+GOES ON +249% typical +215% below zero  35% | $100K $166 T 2 D 3 L 6 trail | 1.20% 0.84% | pumpkinvine tuals 1-Step With Consistency, 2% Target
+GOES ON +232% typical +209% below zero  34% | $100K $107 + 96 T none D 100 L 3 | 1.00% 0.42% | legendstrading 100K Apprentice
+GOES ON +227% typical +255% below zero  32% | $50K $49 T none D 100 L 6 trail | 1.00% 0.84% | futureselite 9 $150K from $129 Starter Evaluation 50K
+GOES ON +223% typical +162% below zero  36% | $50K $250 T 6 D 3 L 10 | 2.00% 1.40% | hexfunded 1 Step Pro $50K
+GOES ON +221% typical +216% below zero  33% | $50K $139 T none D 2 L 6 | 1.00% 0.84% | ftmo FTMO Futures Pro $50K
+GOES ON +221% typical +183% below zero  34% | $100K $169 T none D 2 L 3 | 1.00% 0.42% | ftmo FTMO Futures Growth $100K
+GOES ON +218% typical +214% below zero  34% | $100K $99 T none D 100 L 3 trail | 1.00% 0.42% | futureselite Starter Evaluation 100K
+GOES ON +177% typical  +61% below zero  34% | $50K $127 T 8/5 D 3/3 L 10/10 | 2.00% 1.40% | blueguardian 2 Step Nano
+GOES ON +174% typical +136% below zero  33% | $50K $80 T 12 D 4 L 10 | 2.00% 1.40% | flagshipfunded Haul
+GOES ON +171% typical +143% below zero  34% | $100K $104 T 5 D 3 L 6 trail | 1.20% 0.84% | pumpkinvine Perpetuals 1-Step With Consistency
+GOES ON +152% typical +177% below zero  34% | $25K $245 T none D 5 L 10 | 1.00% 1.40% | wemastertrade 51010
+GOES ON +152% typical +175% below zero  34% | $50K $98 T none D 3 L 4 | 1.00% 0.56% | nextlevelfunded Instant Funding Flex
+GOES ON +149% typical +173% below zero  34% | $25K $275 T none D 5 L 10 | 1.00% 1.40% | wemastertrade 510Zero
+GOES ON +148% typical  +49% below zero  36% | $50K $300 T 10 D 3 L 12 | 2.40% 1.40% | aquafunded 1 Step Flex (10% Target)
+GOES ON +144% typical +175% below zero  33% | $50K $104 T none D 4 L 5 trail | 1.00% 0.70% | pumpkinvine etuals Instant With Consistency, 5% Loss
+GOES ON +144% typical +160% below zero  34% | $40K $206 T none D 3 L 6 | 1.00% 0.84% | sfxfunded Instant Plan
+GOES ON +139% typical +100% below zero  34% | $50K $7 + 275 T 5 D 100 L 6 | 1.20% 0.84% | toponetrader Nova (No Challenge) $50K
+GOES ON +138% typical +166% below zero  32% | $50K $59 + 74 T none D 100 L 4 | 1.00% 0.56% | legendstrading 50K Apprentice
+GOES ON +138% typical +162% below zero  34% | $50K $229 T none D 4 L 5 | 1.00% 0.70% | firewoodfunded FirewoodFunded Instant
+GOES ON +132% typical  +58% below zero  33% | $50K $79 T 8/6 D 5/5 L 10/10 | 2.00% 1.40% | funded7 PAYG
+GOES ON +131% typical  +48% below zero  34% | $50K $119 T 8/5 D 3/3 L 10/10 | 2.00% 1.40% | the5ers Summer 8/5
+GOES ON +129% typical +173% below zero  34% | $25K $199 T none D 6 L 12 | 1.00% 1.40% | urfx 999 All 1 step 2 steps Instant Two Phase
+GOES ON +129% typical +161% below zero  34% | $50K $119 T none D 2 L 4 | 1.00% 0.56% | ftmo FTMO Futures Growth $50K
+GOES ON +126% typical  +46% below zero  34% | $50K $99 T 10/5 D 3/3 L 10/10 | 2.00% 1.40% | the5ers Summer 10/5
+GOES ON +124% typical +152% below zero  34% | $50K $175 T none D 2 L 4 | 1.00% 0.56% | wemastertrade Customize
+GOES ON +120% typical +147% below zero  34% | $50K $218 T none D 2 L 4 | 1.00% 0.56% | toponefutures Elite Daily $50K
+GOES ON +111% typical +138% below zero  34% | $50K $229 T none D 3 L 6 trail | 1.00% 0.84% | fundedtrade Instant Funded
+GOES ON +107% typical +133% below zero  33% | $50K $92 T 2 D 3 L 6 trail | 1.20% 0.84% | pumpkinvine tuals 1-Step With Consistency, 2% Target
+GOES ON +100% typical +142% below zero  33% | $25K $104 T none D 4 L 8 trail | 1.00% 1.12% | pumpkinvine Perpetuals Instant With Consistency
+GOES ON  +96% typical +128% below zero  34% | $50K $128 T none D 100 L 4 trail | 1.00% 0.56% | phoenixtraderfunding Classic Growth
+GOES ON  +94% typical +113% below zero  34% | $50K $148 T none D 100 L 4 trail | 1.00% 0.56% | phoenixtraderfunding Classic Growth
+GOES ON  +91% typical +102% below zero  35% | $25K $250 T 1 D 100 L 10 | 2.00% 1.40% | fundyourfx 1 Step
+GOES ON  +91% typical +109% below zero  34% | $50K $161 T none D 3 L 4 trail | 1.00% 0.56% | pumpkinvine etuals Instant No Consistency, Profile B
+GOES ON  +90% typical  +88% below zero  35% | $25K $180 T 6 D 3 L 10 | 2.00% 1.40% | hexfunded 1 Step Pro $25K
+GOES ON  +90% typical +102% below zero  34% | $25K $299 T none D 4 L 8 | 1.00% 1.12% | 100xclub Instant Access (Instant Funding)
+GOES ON  +90% typical  +59% below zero  34% | $100K $114 T 4/4 D 4/4 L 6/6 trail | 1.20% 0.84% | pumpkinvine Perpetuals 2-Step With Consistency
+GOES ON  +88% typical  +99% below zero  34% | $25K $306 T none D 4 L 8 | 1.00% 1.12% | fundeddaily Instant Funding
+GOES ON  +88% typical  +99% below zero  34% | $25K $307 T none D 3 L 8 | 1.00% 1.12% | capitalmintmarkets Mint Vault (Instant Funding)
+GOES ON  +88% typical  +35% below zero  35% | $100K $110 T 5 D 1 L 3 | 0.60% 0.42% | wallstreetfunded Wall Street PRIME $100K
+GOES ON  +80% typical +115% below zero  34% | $25K $169 T none D 100 L 6 | 1.00% 0.84% | phoenixtraderfunding Daily Starter
+GOES ON  +67% typical  +48% below zero  33% | $25K $67 T 8/5 D 3/3 L 10/10 | 2.00% 1.40% | blueguardian 2 Step Nano
+GOES ON  +66% typical +101% below zero  33% | $25K $150 + 59 T none D 100 L 6 | 1.00% 0.84% | ylostrading from $747.50 All 1 step Instant Standard
+GOES ON  +66% typical +101% below zero  33% | $25K $153 T none D 4 L 6 | 1.00% 0.84% | fundedfuturesnetwork  $198.90 All 1 step Instant Standard MAX
+GOES ON  +65% typical  +91% below zero  34% | $25K $7 + 209 T 2 D 4 L 8 | 1.60% 1.12% | orionfunded Orion Nova
+GOES ON  +65% typical  +84% below zero  34% | $50K $170 T none D 2 L 3 | 1.00% 0.42% | maventrading Instant $50K
+GOES ON  +65% typical  +89% below zero  32% | $50K $58 T 5 D 3 L 6 trail | 1.20% 0.84% | pumpkinvine Perpetuals 1-Step With Consistency
+GOES ON  +65% typical +102% below zero  33% | $25K $89 T none D 100 L 6 trail | 1.00% 0.84% | phoenixtraderfunding Classic Starter
+GOES ON  +63% typical  +98% below zero  33% | $25K $109 T none D 100 L 6 trail | 1.00% 0.84% | phoenixtraderfunding Classic Starter
+GOES ON  +62% typical  +81% below zero  34% | $25K $249 T none D 3 L 5 | 1.00% 0.70% | fundedprofit $25K Instant Funding
+GOES ON  +62% typical  +77% below zero  34% | $20K $269 T none D 4 L 8 | 1.00% 1.12% | spacefunded 20K Instant Funding
+GOES ON  +61% typical  +48% below zero  33% | $25K $45 T 12 D 4 L 10 | 2.00% 1.40% | flagshipfunded Haul
+GOES ON  +59% typical  +86% below zero  34% | $25K $215 T none D 3 L 6 | 1.00% 0.84% | prophelix Instant Funding  Not documented
+GOES ON  +59% typical  +55% below zero  33% | $25K $105 T 10 D 5 L 10 | 2.00% 1.40% | fundedfxc
+GOES ON  +59% typical  +35% below zero  35% | $50K $120 T 5/5 D 3/3 L 10/10 trail | 2.00% 1.40% | hexfunded 2 Step Pro $50K
+GOES ON  +59% typical  +85% below zero  34% | $25K $216 T none D 3 L 6 | 1.00% 0.84% | evercrestfunding Instant Standard 25K
+GOES ON  +59% typical  +32% below zero  35% | $50K $98 T 10 D 2.5 L 5 | 1.00% 0.70% | nextlevelfunded 1-Step Flex
+GOES ON  +58% typical  +80% below zero  34% | $25K $274 T none D 3 L 8 trail | 1.00% 1.12% | pinexcapital Instant Funding
+GOES ON  +57% typical  +78% below zero  34% | $25K $249 T none D 3 L 6 | 1.00% 0.84% | onefunded Instant = propxp Instant Funding $25K
+GOES ON  +57% typical  +52% below zero  34% | $25K $129 T 10 D 5 L 10 | 2.00% 1.40% | forgeoftraders 1 Phase Challenge
+GOES ON  +55% typical  +80% below zero  34% | $50K $161 T none D 2 L 3 trail | 1.00% 0.42% | pumpkinvine Perpetuals Instant No Consistency
+GOES ON  +54% typical  +40% below zero  34% | $25K $111 T 8/5 D 4/4 L 12/12 | 2.40% 1.40% | aquafunded 2 Steps Elite (8% Target)
+GOES ON  +51% typical  +27% below zero  36% | $50K $151 T 5.4 D 100 L 4.4 | 0.88% 0.62% | legendstrading 50K Elite
+GOES ON  +49% typical  +22% below zero  34% | $25K $71 T 10/5 D 5/5 L 10/10 | 2.00% 1.40% | aquafunded 2 Step Pro
+GOES ON  +49% typical  +22% below zero  36% | $25K $249 T 12 D 5 L 12 | 2.40% 1.40% | larkfunding 1-Step Max
+GOES ON  +48% typical  +83% below zero  33% | $20K $137 T none D 3 L 6 | 1.00% 0.84% | sfxfunded Instant Plan
+GOES ON  +48% typical  +77% below zero  33% | $50K $150 T none D 2 L 5 trail | 1.00% 0.70% | tx3funding Instant Pro $50K
+GOES ON  +48% typical  +19% below zero  35% | $25K $255 T 12 D 3 L 12 | 2.40% 1.40% | fundingpips Flex
+GOES ON  +47% typical  +62% below zero  34% | $50K $220 T none D 2 L 3 | 1.00% 0.42% | maventrading Instant Mini $50K
+GOES ON  +46% typical  +84% below zero  32% | $25K $69 T none D 4 L 5 trail | 1.00% 0.70% | pumpkinvine etuals Instant With Consistency, 5% Loss
+GOES ON  +45% typical  +46% below zero  33% | $25K $7 + 165 T 5 D 100 L 6 | 1.20% 0.84% | toponetrader Nova (No Challenge) $25K
+GOES ON  +45% typical  +71% below zero  33% | $25K $147 T none D 3 L 5 | 1.00% 0.70% | pipstonecapital Instant
+GOES ON  +44% typical  +14% below zero  34% | $25K $139 T 8/5 D 5/5 L 10/10 | 2.00% 1.40% | onefunded Core
+GOES ON  +44% typical  +45% below zero  34% | $25K $5 + 189 T 5 D 3 L 6 | 1.20% 0.84% | fundedbit Fast Track $25K
+GOES ON  +44% typical  +67% below zero  34% | $25K $172 T none D 3 L 5 | 1.00% 0.70% | aquafunded Instant Standard
+GOES ON  +43% typical   +2% below zero  36% | $25K $330 T 12 D 3 L 12 | 2.40% 1.40% | blueberryfunded Flex 1-Step
+GOES ON  +42% typical  +28% below zero  34% | $50K $79 T 6 D 2.4 L 4 | 0.80% 0.56% | aquafunded Futures Daily 30% Intraday
+GOES ON  +42% typical  +27% below zero  34% | $50K $85 T 6 D 2 L 4 | 0.80% 0.56% | topstep rom $129 $150K from $199 Trading Combine
+GOES ON  +40% typical  +71% below zero  32% | $25K $77 T none D 2.4 L 4 | 1.00% 0.56% | lucidtrading rom $297.44 All 1 step Instant LucidFlex
+GOES ON  +40% typical  +21% below zero  35% | $50K $95 T 6 D 100 L 4 | 0.80% 0.56% | topstep Trading Combine
+GOES ON  +40% typical  +21% below zero  35% | $50K $96 T 6 D 2.4 L 4 | 0.80% 0.56% | aquafunded Futures Daily 40% Intraday
+GOES ON  +39% typical  +67% below zero  32% | $25K $88 T none D 2 L 4 | 1.00% 0.56% | wemastertrade Customize
+GOES ON  +39% typical  +67% below zero  32% | $25K $89 T none D 2 L 4 | 1.00% 0.56% | alphafutures rom $174.50 All 1 step Instant Zero Eval
+GOES ON  +38% typical  +19% below zero  36% | $50K $107 T 6 D 2.4 L 4 | 0.80% 0.56% | aquafunded Futures Daily 30% EOD
+GOES ON  +38% typical  +16% below zero  34% | $25K $99 T 8/5 D 5/5 L 10/10 | 2.00% 1.40% | fundedtrade 2-Step Classic
+GOES ON  +36% typical  +30% below zero  34% | $50K $39 + 99 T 5 D 100 L 4 | 0.80% 0.56% | goatfundedfutures GOAT Access 50K
+GOES ON  +35% typical  +55% below zero  34% | $25K $208 T none D 3 L 6 trail | 1.00% 0.84% | blueguardian Instant Standard
+GOES ON  +35% typical  +46% below zero  34% | $20K $10 + 189 T 4 D 100 L 8 | 1.60% 1.12% | wencrypto Buy Now Pay Later
+GOES ON  +35% typical  +15% below zero  34% | $25K $149 T 8/5 D 6/6 L 12/12 | 2.40% 1.40% | tradersedgefx 2 Step Evaluation 25K
+GOES ON  +32% typical   +9% below zero  36% | $50K $155 T 6 D 2.4 L 4 | 0.80% 0.56% | atlasfunded Atlas Apex
+GOES ON  +32% typical   +9% below zero  36% | $50K $156 T 6 D 2.5 L 4 | 0.80% 0.56% | aquafunded Futures Bolt
+GOES ON  +31% typical   +7% below zero  36% | $25K $110 T 6/4 D 4/4 L 8/8 | 1.60% 1.12% | hexfunded 2 Step Standard $25K
+GOES ON  +31% typical  +41% below zero  34% | $50K $29 + 129 T 8 D 100 L 6 trail | 1.20% 0.84% | iqcapital CFD + Crypto Core Advanced $50K
+GOES ON  +30% typical  +15% below zero  34% | $50K $115 T 5 D 3 L 4 | 0.80% 0.56% | wallstreetfunded Wall Street Futures Simulation $50K
+GOES ON  +29% typical  +25% below zero  34% | $25K $85 T 10 D 2.5 L 7.5 | 1.50% 1.05% | t4tcapitalfm 1-Step
+GOES ON  +29% typical  +59% below zero  32% | $25K $40 + 5 T none D 100 L 3 | 1.00% 0.42% | daytraders  from $140 All 1 step Instant 25K Static
+GOES ON  +28% typical  +12% below zero  35% | $50K $97 T 6 D 100 L 4 | 0.80% 0.56% | the5ers Day Trade
+GOES ON  +28% typical  +12% below zero  35% | $50K $99 T 6 D 2 L 4 | 0.80% 0.56% | thetradingpit Futures Prime
+GOES ON  +28% typical  +12% below zero  35% | $50K $99 T 6 D 100 L 4 | 0.80% 0.56% | instantfunding IF Evolve
+GOES ON  +26% typical  +41% below zero  34% | $25K $249 T none D 2 L 5 | 1.00% 0.70% | dolvero Instant Funding $25K
+GOES ON  +26% typical  +14% below zero  36% | $25K $99 T 12 D 100 L 8 | 1.60% 1.12% | alturafunded Elite
+GOES ON  +25% typical  +47% below zero  33% | $25K $73 T 2 D 3 L 6 trail | 1.20% 0.84% | pumpkinvine tuals 1-Step With Consistency, 2% Target
+GOES ON  +23% typical  +46% below zero  33% | $25K $74 + 29 T none D 100 L 4 trail | 1.00% 0.56% | phoenixtraderfunding Spark Starter
+GOES ON  +22% typical  +44% below zero  33% | $25K $79 T none D 100 L 4 trail | 1.00% 0.56% | redlinefuturesfunding 238 All 1 step Instant 25K Electric Eval
+GOES ON  +22% typical  +44% below zero  33% | $25K $80 T none D 2.4 L 4 trail | 1.00% 0.56% | kairosfunded , with daily loss limit, 40% consistency
+GOES ON  +21% typical  +43% below zero  33% | $25K $89 T none D 100 L 4 trail | 1.00% 0.56% | fundedfuturesfamily tep Instant Premier+ (Intraday Drawdown)
+GOES ON  +18% typical  +24% below zero  33% | $25K $2 + 179 T 6 D 3 L 6 | 1.20% 0.84% | pipster Pipster Entry
+GOES ON  +17% typical  +22% below zero  34% | $25K $10 + 180 T 6 D 3 L 6 | 1.20% 0.84% | wallstreetfunded Wall Street POWER $25K
+GOES ON  +17% typical  +35% below zero  34% | $25K $115 T none D 3 L 4 trail | 1.00% 0.56% | pumpkinvine etuals Instant No Consistency, Profile B
+GOES ON  +17% typical  +19% below zero  34% | $25K $89 T 9 D 4 L 6 | 1.20% 0.84% | aquafunded 1 Step Turbo
+GOES ON  +17% typical  +10% below zero  34% | $50K $75 T 5 D 1 L 3 | 0.60% 0.42% | wallstreetfunded Wall Street PRIME $50K
+GOES ON  +15% typical  +11% below zero  34% | $50K $115 T 6 D 100 L 5 trail | 1.00% 0.70% | oneuptrader Pro Evaluation
+GOES ON  +14% typical  +35% below zero  34% | $25K $99 T none D 100 L 4 trail | 1.00% 0.56% | taurusarena $229 All 1 step Instant FREES SAFETY 25K
+GOES ON  +14% typical  +14% below zero  34% | $30K $119 T 3 D 3 L 4 | 0.80% 0.56% | sfxfunded Rapid Challenge
+GOES ON  +14% typical  +29% below zero  34% | $25K $139 + 181 T none D 100 L 4 trail | 1.00% 0.56% | toponefutures Elite Access No DLL $25K
+GOES ON  +14% typical  +29% below zero  34% | $25K $139 + 139 T none D 100 L 4 trail | 1.00% 0.56% | toponefutures Elite Access $25K
+GOES ON  +14% typical   +8% below zero  35% | $50K $115 T 9 D 3 L 6 trail | 1.20% 0.84% | pumpkinvine Perpetuals 1-Step No Consistency
+GOES ON  +13% typical  +30% below zero  35% | $25K $249 T none D 3 L 4 | 1.00% 0.56% | hydrafunding Instant Prime Crypto $25K = hydrafunding Instant Prime Forex $25K = hydrafunding Instant Prime Futures $25K
+GOES ON  +12% typical  +24% below zero  34% | $25K $161 T none D 100 L 4 trail | 1.00% 0.56% | pumpkinvine Futures Instant With Consistency
+closed  +112% typical  +29% below zero  36% | $50K $100 + 200 T 6/5 D 3/3 L 8/8 | 1.60% 1.12% | clickfunded 2-Step Pro Track Evaluation
+closed   +82% typical  +62% below zero  36% | $60K $169 T 3 D 3 L 4 | 0.80% 0.56% | sfxfunded Rapid Challenge
+closed   +66% typical  +17% below zero  36% | $100K $160 T 6 D 1.8 L 3 | 0.60% 0.42% | aquafunded Futures Daily 40% Intraday
+closed   +57% typical  +44% below zero  36% | $25K $206 T 10 D 3 L 12 | 2.40% 1.40% | aquafunded 1 Step Flex (10% Target)
+closed   +37% typical   +2% below zero  36% | $30K $99 T 8/5 D 4/4 L 8/8 | 1.60% 1.12% | sfxfunded 2-Step Challenge
+closed   +33% typical  +11% below zero  36% | $50K $141 T 6 D 2.4 L 4 | 0.80% 0.56% | aquafunded Futures Flex DLL 50%
+closed   +32% typical   -2% below zero  36% | $25K $135 T 8/5 D 5/5 L 9/9 | 1.80% 1.26% | forgeoftraders 2 Phase Challenge
+closed   +31% typical   +6% below zero  36% | $50K $159 T 6 D 100 L 4 | 0.80% 0.56% | holaprime 1 Step
+closed   +24% typical  -10% below zero  36% | $25K $249 T 10 D 4 L 8 | 1.60% 1.12% | bidsasksfunded One-Step
+closed   +21% typical  -12% below zero  36% | $25K $229 T 10 D 4 L 8 | 1.60% 1.12% | fundedacademy 1-Step $25K
+closed   +16% typical   +9% below zero  36% | $25K $169 T 5 D 3 L 6 | 1.20% 0.84% | prophelix Steady
+closed   +16% typical  -12% below zero  36% | $25K $229 T 10 D 4 L 8 | 1.60% 1.12% | spacefunded 25K One Phase Classic
+closed   +14% typical  -14% below zero  36% | $25K $249 T 10 D 4 L 8 | 1.60% 1.12% | kudofunded Apex
+closed    +5% typical  -17% below zero  36% | $20K $249 T 8 D 4 L 8 | 1.60% 1.12% | carrotfunding 1-Phase Challenge

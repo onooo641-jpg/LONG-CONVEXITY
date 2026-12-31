@@ -1,0 +1,314 @@
+"""NEXTBIG (docs/PREREG_NEXTBIG_20261231.md): plan C until an account fails after a payout, then a bigger account whenever the money received covers it
+python3 -I scripts/nextbig_20261231.py list ; SOCKET=.. python3 -I scripts/simrun.py scripts.nextbig_20261231 check | s1 PART | s1b"""
+import json
+import sys
+
+ARGS = sys.argv[1:]
+LIST, PICK = "docs/jx_runs/nextbig_list_20261231.json", "/tmp/claude-0/s/310140017339/scratchpad/nextbig_{}.json"
+DAY, BUDGET, CARD = 1440, 154.5, 1.025
+
+if __name__ == "__main__" and ARGS[0] == "list":                            # accounts above $12.5K were read by scripts/size154_20261231.py's method (its a.json / l.json)
+    s = "/tmp/claude-0/s/310140017339/scratchpad/size/"
+    u = {}
+    for d in json.load(open(s + "l.json")) + json.load(open(s + "a.json")):
+        if 12500 < d["size"] <= 100000 and d["fee"] + d["act"] <= 330 and d["mx"] and min(d["mx"]) > 0 and max(d["mx"]) <= .5:
+            k = json.dumps([d["size"], round(d["fee"]), round(d["act"]), d["tg"], d["day"], d["mx"], d["trail"], d["split"], d.get("fday"), d.get("fdd")])
+            u.setdefault(k, dict(d, names=[]))["names"].append(f"{d['firm']} {d['plan'][-40:]}".strip())
+    json.dump(list(u.values()), open(LIST, "w"), indent=0)
+    n = [x for v in u.values() for x in v["names"]]
+    print(len(n), "accounts,", len(u), "different rule sets,", len({x.split()[0] for x in n}), "firms")
+    raise SystemExit
+
+import multiprocessing as mp
+
+import numpy as np
+
+import scripts.nexttry2_20261230 as Y
+import scripts.nexttry_20261230 as A
+
+replace = Y.replace
+
+
+def setup():
+    global G, N, T, C, R
+    Y.ready()
+    G, N, T, C, R = Y.G, Y.N, Y.T, Y.C, Y.R
+
+
+def lo():
+    return int(np.datetime64(N._P["LO"], "m").astype("int64"))
+
+
+def have(ev, t):
+    return sum(v * (CARD if v < 0 else 1.) for w, v in ev if w <= t)
+
+
+def ten(p, t, before, e, z, quit):
+    """plan C's $10K account bought at minute t, until it fails (scripts/nexttry_20261230.plan_c with an end) -> events, (minute, True) or None"""
+    b = replace(T.V[C.FP][1], er=.014, rf00=.014, cc=.5, **(N.QUICK if z else {}))
+    ent, hi = N._P["ent"], int(np.datetime64(N._P["HI"], "m").astype("int64"))
+    x, big = 0., np.inf
+    for w, v in sorted(before, key=lambda y: y[0]):
+        if w <= t:
+            x += v
+            big = min(big, w) if v > 0 and x >= b.n1 * N.FEE2 else big
+    three = bool(b.v3) and x >= b.n3 * N.FEE2
+    was = any(abs(v + N.FEE3) < 1e-6 for _, v in before) and A.paid(before)
+    w = G.Leave([(i, sh) for i, sh in p if ent[i] + sh * DAY > t], None, replace(b, first3=b.er3) if three and not was else b, e, None)
+    w.first, w.rule, w.ea, w.pt, w.quit = True, None, None, x, quit
+    w.acc, w.bought = {0: w.mk(was)}, {0: 0}
+    next(w.acc[0])
+    if was:
+        w.ev.append((t, -w.fee[0]))
+    w.ev[0] = (t, w.ev[0][1])
+    w.pt, w.big, w.chain = x + w.ev[0][1], big, not three and not was
+    w.paid = t if A.paid(before) else np.inf
+    w.coming = sorted((y for y in before if y[0] > t), key=lambda y: y[0])
+    for i, sh in w.path:
+        w.t = ent[i] + sh * DAY
+        if w.gone or w.t >= hi:
+            break
+        w.acc[0].send((i, sh, True))
+    return list(before) + w.ev, w.gone
+
+
+fails = lambda t, ev, fail: fail
+
+
+def big(p, t, ev, o, e, z, com=0.):
+    """the candidate o = (Firm, Arm) bought at minute t, until it fails"""
+    F, a = o
+    ent = N._P["ent"]
+    return R.run_h([(i, sh) for i, sh in p if ent[i] + sh * DAY > t], F, replace(a, com=a.com + com, end=int(z)), e, quit=fails, ev0=ev, at0=t, ever0=A.paid(ev))[:2]
+
+
+def plan(p, o, start, e="66", z=False, com=0., res=0., log=None):
+    """start = plan C until its first failure after a payout (events, that moment); o = one candidate or several, the largest first; res = what must stay after the purchase"""
+    ev, gone = list(start[0]), start[1]
+    o = o if isinstance(o, list) else [o]
+    while gone:
+        t = gone[0]
+        x = have(ev, t)
+        c = next((c for c in o if x >= c[0].fee * CARD + res), None)
+        if log is not None:
+            log.append((round((t - lo()) / DAY), round(x), c[0].size if c else 1e4))
+        ev, gone = big(p, t, ev, c, e, z, com) if c else ten(p, t, ev, e, z, fails)
+        ev = list(ev)
+    return ev
+
+
+def money(ev):
+    return A.totals(sorted(ev, key=lambda y: y[0]), lo(), BUDGET)
+
+
+def begin(p, e, z):
+    ev, gone, _ = G.first(G.FP, p, e, z, lambda t, ev, fail: fail and A.paid(ev))
+    return ev, gone
+
+
+def option(d, c, f, w=.03):
+    k = len(d["tg"])
+    F = G.X.Firm(float(d["fee"]), tuple(R.E1(d["tg"][i], d["day"][i], d["mx"][i], 0, 0) for i in range(k)), d.get("fday", d["day"][-1]), d.get("fdd", d["mx"][-1]), d["split"], (.01, .01), (15., 15.), size=float(d["size"]), trail=bool(d["trail"]),
+                 act=float(d["act"]), refund=True, wait=(2, 1), pwait=(1, 0), proc=(1, 0), arrive=(5, 2), news="", minpay=.01, lo=.002, every=14, first=-1, days=0)
+    return F, R.Arm(tab=((c,) * 4 + (0.,) * 4,) * max(k, 1), rf=f / .01, rf0=1., cf=.5, cf2=.5, pause=w, ask=True, st=1, lv=(15., 15.))
+
+
+def cells(d):
+    L, D, fL, fD = min(d["mx"]), min(d["day"]), d.get("fdd", d["mx"][-1]), d.get("fday", d["day"][-1])
+    c = sorted({round(min(k * L, .024, D / 1.2), 5) for k in (.12, .20)}) if d["tg"] else [.01]
+    f = sorted({round(min(k * fL, .014, fD / 1.2), 5) for k in (.10, .14)})
+    return [(x, y) for x in c for y in f]
+
+
+def job(j):
+    """one block of histories: rows plan C + every option"""
+    q, z, sd, n, e, com = j
+    out = []
+    for p in T.paths_y(q, sd, n, A.WEEKS)[PART[0]::PART[1]]:
+        s = begin(p, e, z)
+        b = money(G.first(G.FP, p, e, z, A.never)[0])
+        out.append([b] + [money(plan(p, o["o"], s, e, z, com, o.get("res", 0.)) if isinstance(o, dict) else plan(p, o, s, e, z, com)) if s[1] else b for o in OPT])
+    return np.array(out, float)
+
+
+def part(g):
+    """a quarter of the 100 histories of stage 1"""
+    global PART
+    PART = (g, 4)
+    return job(("16-23", False, 3005, 100, "66", 0.))
+
+
+def again(g):
+    """a quarter of the 200 histories of the second reading"""
+    global PART
+    PART = (g, 4)
+    return job(("16-23", False, 3006, 200, "66", 0.))
+
+
+def pool(J):
+    with mp.get_context("fork").Pool(4) as w:
+        return np.concatenate(w.map(job, J, chunksize=1))
+
+
+def flex(size, fee, daily, c, f, wait=.03):
+    """FundingPips' 1-Step Flex at another size: official rules of scripts/grownext_20261230.specs(), official lot tiers, clean mornings only"""
+    F, _ = G.SPEC["FundingPips"][{1e4: 0, 25e3: 1, 5e4: 2, 1e5: 3}[size]]
+    F = G.X.firm(F, fee=float(fee), daily=daily, evals=((.12, daily, .12, 0, 0),), risk=(.01, .01))
+    return F, R.Arm(tab=((c,) * 4 + (0.,) * 4,), rf=f / .01, rf0=1., cf=.5, cf2=.5, pause=wait, ask=True, st=1)
+
+
+def fpopts():
+    """amendment 1, part 1: name -> option"""
+    o = {"own $10K in this simulator 1.40% 1.10%": dict(o=flex(1e4, 77, .02, .014, .011)), "own $10K in this simulator 1.40% 1.40%": dict(o=flex(1e4, 77, .02, .014, .014))}
+    for v, price in ((.02, (192, 269)), (.03, (255, 353))):
+        for c in (.010, .014, .0167) + ((.020,) if v == .03 else ()):
+            for f in (.011, .014):
+                k25, k50 = (flex(z, q, v, c, f) for z, q in zip((25e3, 5e4), price))
+                for n, w in (("$25K", [k25]), ("$50K or $25K", [k50, k25])):
+                    for r in (0, 77, 154, 308):
+                        o[f"{v:.0%} a day, {n}, {c:.2%} {f:.2%}, ${r} stays"] = dict(o=w, res=r)
+    return o
+
+
+PRICE = {.02: {25e3: 192, 5e4: 269, 1e5: 529}, .03: {25e3: 255, 5e4: 353, 1e5: 666}}
+STAY = (154, 308, 462, 616)
+
+
+def grid1():
+    """amendment 2, FundingPips"""
+    o = {}
+    for v, C1, F1 in ((.02, (.014, .0167), (.014, .0167)), (.03, (.020, .024), (.014, .020, .024))):
+        for c in C1:
+            for f in F1:
+                for w in (.03, .06, 9.):
+                    k = {z: flex(z, q, v, c, f, w) for z, q in PRICE[v].items()}
+                    for top in (5e4, 1e5):
+                        for r in STAY:
+                            o[f"{v:.0%} a day, to ${top / 1000:.0f}K, {c:.2%} {f:.2%} {f'wait {w:.0%}' if w < 1 else 'no wait'}, ${r} stays"] = dict(o=[k[z] for z in (1e5, 5e4, 25e3) if z <= top], res=r)
+    return o
+
+
+def grid2():
+    """amendment 2, the other firms with their adopted settings"""
+    o = {}
+    for m, s in G.SPEC.items():
+        if m != "FundingPips":
+            for top in (2, 3):
+                for r in STAY:
+                    o[f"{m}, to ${(0, 25, 50, 100)[top]}K, ${r} stays"] = dict(o=[s[k] for k in range(top, 0, -1)], res=r)
+    return o
+
+
+def nano(size, fee, c, f, wait=.03, **k):
+    """Blue Guardian 2 Step Nano as listed; k = an unread rule in its bad version"""
+    e = k.pop("evals", ((.08, .03, .10, 0, 0), (.05, .03, .10, 0, 0)))
+    b = dict(first=14, every=14, refund=False, wait=(4, 2), pwait=(1, 0), proc=(2, 1), arrive=(5, 2), news="5", minpay=.004)
+    F = G.X.Firm(float(fee), e, .03, .10, .97, (.01, .01), (15., 15.), size=float(size), lo=.002, **{**b, **k})
+    return F, R.Arm(tab=((c,) * 4 + (0.,) * 4,) * 2, rf=f / .01, rf0=1., cf=.5, cf2=.5, pause=wait, ask=True, st=1, lv=(15., 15.), nwait=True)
+
+
+def nanoopts():
+    o = {}
+    for size, fee in ((25e3, 66.66), (5e4, 127.)):
+        for c in (.012, .014, .0175, .020, .024):
+            for f in (.010, .012, .014):
+                for w in (.03, 9.):
+                    o[f"${size / 1000:.0f}K {c:.2%} {f:.2%}{' wait' if w < 1 else ''}"] = dict(o=nano(size, fee, c, f, w))
+    return o
+
+
+line = lambda v: f"{v[:, 0].mean():6,.0f} (typical {np.median(v[:, 0]):6,.0f}) | paid {np.mean(v[:, 1] < 365):5.1%} | average day {v[:, 1].mean():3.0f} | own cash {v[:, 2].mean():4.0f} | below zero {np.mean(v[:, 0] < 0):5.1%} | two years {v[:, 3].mean():6,.0f}"
+PART = (0, 1)
+
+if __name__ == "__main__":
+    setup()
+    U = json.load(open(LIST))
+    if ARGS[0] == "check":                                                  # plan C handed over to its own $10K account at every failure = plan C without the reset discounts
+        old = T.V[C.FP]
+        T.V[C.FP] = (old[0], replace(old[1], rs=0))
+        bad = n = 0
+        for q in N.POOLS:
+            for p in T.paths_y(q, 3004, 150, A.WEEKS):
+                ev, gone = begin(p, "66", False)
+                ev = list(ev)
+                while gone:
+                    ev, gone = ten(p, gone[0], ev, "66", False, fails)
+                k = lambda v: sorted((t, round(float(x), 6)) for t, x in v)
+                n += 1
+                bad += k(ev) != k(G.first(G.FP, p, "66", False, A.never)[0])
+        T.V[C.FP] = old
+        print("handed over to its own $10K account at every failure:", bad, "of", n, "histories differ")
+    if ARGS[0] == "s1":                                                     # part i of k: a share of the rule sets, all on the same histories
+        i, k = map(int, ARGS[1:3])
+        I = [j for j in range(len(U)) if j % k == i]
+        K = [(j, x) for j in I for x in cells(U[j])]
+        OPT = [option(U[j], *x) for j, x in K]
+        with mp.get_context("fork").Pool(4) as w:
+            r = np.concatenate(w.map(part, range(4), chunksize=1))
+        b = r[:, 0]
+        best = {}
+        for m, (j, x) in enumerate(K):
+            a = r[:, 1 + m, 0].mean()
+            if j not in best or a > best[j][0]:
+                best[j] = (a, x, np.median(r[:, 1 + m, 0]), np.mean(r[:, 1 + m, 0] < 0))
+        json.dump(dict(base=[b[:, 0].mean(), np.median(b[:, 0]), np.mean(b[:, 0] < 0)], best={str(j): [v[0], list(v[1]), v[2], v[3]] for j, v in best.items()}), open(PICK.format(i), "w"))
+        print("part", i, "of", k, ":", len(I), "rule sets,", len(K), "options; plan C", line(b))
+    if ARGS[0] == "s1b":                                                    # the best cell of each rule set that got through, read again on seed 3006
+        go = []
+        for i in range(4):
+            d = json.load(open(PICK.format(i)))
+            b = d["base"]
+            go += [(v[0] / b[0], int(j), tuple(v[1])) for j, v in d["best"].items() if v[0] >= 1.10 * b[0] and v[2] >= b[1] and v[3] <= b[2] + .02]
+        go.sort(reverse=True)
+        n = len({j for i in range(4) for j in json.load(open(PICK.format(i)))["best"]})
+        print(n, "rule sets read,", len(go), "get through the first reading")
+        OPT = [option(U[j], *x) for _, j, x in go]
+        with mp.get_context("fork").Pool(4) as w:
+            r = np.concatenate(w.map(again, range(4), chunksize=1))
+        b = r[:, 0]
+        print("plan C", line(b))
+        pc = lambda v: "/".join(f"{100 * x:.3g}" for x in v)
+        out = []
+        for m, (_, j, x) in enumerate(go):
+            y, d = r[:, 1 + m], U[j]
+            ok = y[:, 0].mean() >= 1.10 * b[:, 0].mean() and np.median(y[:, 0]) >= np.median(b[:, 0]) and np.mean(y[:, 0] < 0) <= np.mean(b[:, 0] < 0) + .02
+            out.append((ok, y[:, 0].mean() / b[:, 0].mean() - 1, np.median(y[:, 0]) / np.median(b[:, 0]) - 1, np.mean(y[:, 0] < 0), d, x))
+        out.sort(key=lambda v: (not v[0], -v[1]))
+        print(sum(v[0] for v in out), "get through both, at", len({n.split()[0] for v in out if v[0] for n in v[4]["names"]}), "firms")
+        for ok, a, m, z, d, x in out:
+            print(f"{("GOES ON" if ok else "closed"):7s} {a:+5.0%} typical {m:+5.0%} below zero {z:4.0%} | ${d['size'] / 1000:.0f}K ${d['fee']:.0f}{f' + {d['act']:.0f}' if d['act'] else ''} T {pc(d['tg']) or 'none'} D {pc(d['day'])} L {pc(d['mx'])}{' trail' if d['trail'] else ''} | {x[0]:.2%} {x[1]:.2%} | {' = '.join(d['names'])[:170]}")
+    if ARGS[0] in ("fp", "nano"):                                           # the choice on 2016-23, slow, seeds 2993-2996
+        O = fpopts() if ARGS[0] == "fp" else nanoopts()
+        OPT, names = list(O.values()), list(O)
+        r = pool([("16-23", False, s, int(ARGS[1]), "66", 0.) for s in range(2993, 2997)])
+        b = r[:, 0]
+        print(len(b), "histories,", len(OPT), "options\n   plan C", line(b))
+        show = lambda m: f"{names[m]:46s} {r[:, 1 + m, 0].mean() / b[:, 0].mean() - 1:+5.0%} typical {np.median(r[:, 1 + m, 0]) / np.median(b[:, 0]) - 1:+5.0%} below zero {100 * (np.mean(r[:, 1 + m, 0] < 0) - np.mean(b[:, 0] < 0)):+4.1f} points, own cash {r[:, 1 + m, 2].mean() - b[:, 2].mean():+5.1f}, two years {r[:, 1 + m, 3].mean() / b[:, 3].mean() - 1:+5.0%}"
+        for m in range(2 if ARGS[0] == "fp" else 0):
+            print("  ", show(m))
+        if ARGS[0] == "fp":
+            for w in ("2% a day, $25K", "2% a day, $50K", "3% a day, $25K", "3% a day, $50K"):
+                for x in (0, 77, 154, 308):
+                    I = [m for m, k in enumerate(names) if k.startswith(w) and k.endswith(f" ${x} stays")]
+                    print("  ", show(max(I, key=lambda m: r[:, 1 + m, 0].mean())))
+        else:
+            for m in range(len(names)):
+                print("  ", show(m))
+    if ARGS[0] in ("g1", "g2"):
+        O = grid1() if ARGS[0] == "g1" else grid2()
+        OPT, names = list(O.values()), list(O)
+        r = pool([("16-23", False, s, int(ARGS[1]), "66", 0.) for s in range(2993, 2997)])
+        b = r[:, 0]
+        a = lambda m: r[:, 1 + m, 0].mean() / b[:, 0].mean() - 1
+        ty = lambda m: np.median(r[:, 1 + m, 0]) / np.median(b[:, 0]) - 1
+        z = lambda m: 100 * (np.mean(r[:, 1 + m, 0] < 0) - np.mean(b[:, 0] < 0))
+        show = lambda m: f"{names[m]:62s} {a(m):+5.0%} typical {ty(m):+5.0%} below zero {z(m):+4.1f} points, own cash {r[:, 1 + m, 2].mean() - b[:, 2].mean():+5.1f}, two years {r[:, 1 + m, 3].mean() / b[:, 3].mean() - 1:+5.0%}"
+        print(len(b), "histories,", len(OPT), "options\n   plan C", line(b))
+        ok = sorted((m for m in range(len(names)) if ty(m) >= .03 and z(m) <= .3), key=a, reverse=True)
+        print("\nwithin the limits:", len(ok))
+        for m in ok[:14]:
+            print("  ", show(m))
+        print("\nhighest average for each group, limits or not")
+        key = (lambda k: (k[:8], k.split(", ")[1], k.split(", ")[-1])) if ARGS[0] == "g1" else (lambda k: k)
+        for g in dict.fromkeys(map(key, names)):
+            print("  ", show(max((m for m, k in enumerate(names) if key(k) == g), key=a)))
