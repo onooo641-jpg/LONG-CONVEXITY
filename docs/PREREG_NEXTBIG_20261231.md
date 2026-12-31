@@ -66,3 +66,9 @@ The day rules do what they should. Example "3% a day, $50K only, $77 stays, bigg
 
 ## Amendment 6 (31 Dec, before its runs; the last grid)
 Same rule as amendment 5. **Grid:** versions 2% a day 1.67% / 1.4% and 3% a day 2.4% / 2.4%; "$50K or $25K", "$50K only", "$25K only"; R = $77 / 154 / 231 / 308; DB = 240 / 300; DO = 210 / 240 / 270. **Choice** on new seeds 3019-3022, 200 histories each, four cases, all bars, highest average on 2016-23. **Judgement** seeds 3011-3018 as registered. One pick, one judgement. If the pick fails there, the search for a bigger next account in the first year is closed and the amendment-3 version is only described.
+
+## Judgement of amendment 6's pick (31 Dec, seeds 3011-3018, 4,000 histories a case, `nextbig_s3_20261231.txt`): FAIL on the added bar, by a little
+"3% a day, $25K ($255) instead of the next $10K when at least $231 of payout money stays, until day 300; own cash until day 270":
+- Main cases (2016-23 slow, quick, 2024-26 slow, quick): average +30 / +35 / +25 / +26%, typical +7 / +14 / +20 / +20%, losing years +0.2 / +0.3 / +0.1 / 0.0 points, two years +42 to +48%, first payout day and own cash the same; bigger accounts' payouts x 0.7: +3 to +6%. **All bars of stage 2 met.**
+- Added bar: typical year with winners 10% smaller on 2016-23 1,343 against 1,430 (-6%); years with at least $500 with fills 1 point worse on 2016-23 -2.1 points (limit -2).
+**So nothing is adopted automatically.** Both versions stay as a described choice for the time after the first payout: the small step (above) and the big step of amendment 3 (average +57 to +88%, typical +15 to +46%, but 76 instead of 1,399 in that weak case). The search for a bigger next account in the first year is closed.
