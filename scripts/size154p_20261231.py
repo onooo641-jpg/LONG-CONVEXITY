@@ -10,7 +10,7 @@ import scripts.nexttry2_20261230 as Y
 import scripts.nexttry_20261230 as A
 
 ARGS = sys.argv[1:]
-DAY, BUDGET = 1440, 154.5
+DAY, BUDGET = 1440, float(ARGS[1]) if len(ARGS) > 1 else 154.5                  # fitB 156.5: PRIME $50K as second try costs $155.80 with the first one, card costs included
 # c, f = risk of a challenge / funded trade (share of the account); mc, mf = the same on messy mornings (0 = no trade); top = close the funded trade when the balance reaches it (9 = the usual target)
 # keep = room to the loss limit that must be left after a withdrawal; lock = the trailing limit stops at the start (not the firm's wording)
 Pol = namedtuple("Pol", "K fee c f mc mf top keep lock", defaults=(0., 0., 9., .005, False))

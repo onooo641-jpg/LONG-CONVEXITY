@@ -1,0 +1,2 @@
+16-23: no step 0, small step 219 of 300 differ from the agreed plan with its growth (reset discounts off)
+24-26: no step 0, small step 209 of 300 differ from the agreed plan with its growth (reset discounts off)

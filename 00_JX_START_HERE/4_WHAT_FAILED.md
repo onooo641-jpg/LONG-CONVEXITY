@@ -3,6 +3,14 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Fourth search of 31 December: outside the box on everything.** One thing worked, for the time after your first payout: [the $25K step](1_DASHBOARD.md#new-on-31-december-a-choice-once-youve-been-paid). The rest failed:
+- **A bigger account than $10K for the same $154:** I read 3,154 accounts at 269 firms, 321 of them cost $154 or less. 11 looked better than your plan at first, but none is with its real rules: own platform with no way in for the bot (Swiss Firmup, PumpkinVine, Flagship), no bots (FuturesElite, Maven), not for Malaysia (Legends), or too hard to get paid (DayTraders $25K: 16% to 22% paid within a year, your plan 72%).
+- **WSFunded's PRIME $50K and $100K ($75 and $110):** $689 and $1,128 in the first year, your plan $3,141 on the same histories. The loss limit follows the balance, so a small dip after a win ends the account.
+- **Blue Guardian's Nano ($67 and $127) as the next account after a payout:** looked like +164% on average. But its own pages name a best-day limit of 50% and an 80% share, a review site a payout cap of 2%, and several payouts were refused.
+- **A $50K instead of the $25K after a payout:** more money in the first year, nothing extra after three years, and a bad typical year if the bot's wins are 10% smaller.
+- **A trade at 8:36 New York time after big news at 8:30:** none of 192 versions works. After such news the price swings through both stops.
+- **Money back or insurance for a failed challenge, or a firm with a free second try at $10K:** I found nothing usable.
+
 **Third search of 31 December: every other firm again, this time as a $10K account.** In December I had judged most firms as $100K accounts. So I read all 321 firms on a comparison site again and ran the 624 different $10K accounts that $154 can buy through your bot. None is usable instead of your plan, or as a better second try for the ten others.
 - **FXC Funded, One Phase, $42, beats your plan on paper on all three goals:** first year +18% / +10%, first payout 39 / 29 days sooner, $34 / $35 less own cash.
 - **Why I don't use it:** it allows at most 40% of the account in one trade, and the bot's trades are big. If it counts index trades at 1:20 instead of 1:100, it earns 10% / 23% less than your plan. One trader reports a refused payout under exactly this rule, two more report refusals without a reason, and I found no independent proof that it pays.

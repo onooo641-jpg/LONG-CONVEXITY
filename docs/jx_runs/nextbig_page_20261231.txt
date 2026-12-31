@@ -1,0 +1,67 @@
+
+## 16-23 slow (4000 histories)
+   plan C                                        2,809 (typical  2,635) | paid 72.8% | average day 253 | own cash  117 | below zero 28.8% | two years  6,828
+   3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270  3,657 (typical  2,830) | paid 72.8% | average day 253 | own cash  117 | below zero 29.0% | two years  9,724
+                                                average +30%, typical +7%, below zero +0.2 points, at least $500 -1.9 points, two years +42%; bigger accounts' payouts x 0.7: +4% | ok
+                                                10 / 25 / 50 / 75 / 90% of the years: plan C -148 / -148 / 2,635 / 4,772 / 6,477 | new -148 / -148 / 2,830 / 6,022 / 9,285
+                                                better in 39%, the same in 32%, worse in 29% of the years; when worse, by 336 typically
+   3% a day, $50K or $25K, 2.40% wait, $0 stays  5,013 (typical  3,051) | paid 72.8% | average day 253 | own cash  116 | below zero 27.5% | two years 14,269
+                                                average +78%, typical +16%, below zero -1.3 points, at least $500 -9.8 points, two years +109%; bigger accounts' payouts x 0.7: +32% | NOT OK
+                                                10 / 25 / 50 / 75 / 90% of the years: plan C -148 / -148 / 2,635 / 4,772 / 6,477 | new -148 / -148 / 3,051 / 8,565 / 13,914
+                                                better in 46%, the same in 30%, worse in 23% of the years; when worse, by 1,145 typically
+
+## 16-23 quick (4000 histories)
+   plan C                                        3,292 (typical  3,175) | paid 73.2% | average day 245 | own cash  117 | below zero 28.4% | two years  7,697
+   3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270  4,436 (typical  3,609) | paid 73.2% | average day 245 | own cash  117 | below zero 28.7% | two years 11,385
+                                                average +35%, typical +14%, below zero +0.3 points, at least $500 -1.1 points, two years +48%; bigger accounts' payouts x 0.7: +6% | ok
+   3% a day, $50K or $25K, 2.40% wait, $0 stays  6,171 (typical  4,063) | paid 73.2% | average day 245 | own cash  116 | below zero 27.3% | two years 16,716
+                                                average +87%, typical +28%, below zero -1.1 points, at least $500 -9.4 points, two years +117%; bigger accounts' payouts x 0.7: +37% | NOT OK
+
+## 16-23 winners 10% smaller (4000 histories)
+   plan C                                        1,930 (typical  1,430) | paid 66.8% | average day 295 | own cash  121 | below zero 36.5% | two years  4,666
+   3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270  2,423 (typical  1,343) | paid 66.8% | average day 295 | own cash  121 | below zero 36.2% | two years  6,478
+                                                average +26%, typical -6%, below zero -0.3 points, at least $500 -1.9 points, two years +39%; bigger accounts' payouts x 0.7: +1% | NOT OK
+   3% a day, $50K or $25K, 2.40% wait, $0 stays  3,293 (typical    207) | paid 66.8% | average day 295 | own cash  120 | below zero 33.7% | two years  9,373
+                                                average +71%, typical -86%, below zero -2.9 points, at least $500 -10.8 points, two years +101%; bigger accounts' payouts x 0.7: +26% | NOT OK
+
+## 16-23 1 point worse (4000 histories)
+   plan C                                        2,809 (typical  2,635) | paid 72.8% | average day 253 | own cash  117 | below zero 28.8% | two years  6,828
+   3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270  3,569 (typical  2,791) | paid 72.8% | average day 253 | own cash  117 | below zero 29.1% | two years  9,374
+                                                average +27%, typical +6%, below zero +0.3 points, at least $500 -2.1 points, two years +37%; bigger accounts' payouts x 0.7: +1% | NOT OK
+   3% a day, $50K or $25K, 2.40% wait, $0 stays  4,848 (typical  2,885) | paid 72.8% | average day 253 | own cash  116 | below zero 27.5% | two years 13,721
+                                                average +73%, typical +9%, below zero -1.3 points, at least $500 -10.5 points, two years +101%; bigger accounts' payouts x 0.7: +28% | NOT OK
+
+## 24-26 slow (4000 histories)
+   plan C                                        3,754 (typical  3,808) | paid 87.9% | average day 155 | own cash  104 | below zero 12.9% | two years  8,950
+   3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270  4,706 (typical  4,554) | paid 87.9% | average day 155 | own cash  104 | below zero 13.0% | two years 12,689
+                                                average +25%, typical +20%, below zero +0.1 points, at least $500 -0.5 points, two years +42%; bigger accounts' payouts x 0.7: +4% | ok
+                                                10 / 25 / 50 / 75 / 90% of the years: plan C -148 / 2,074 / 3,808 / 5,448 / 6,803 | new -148 / 2,222 / 4,554 / 6,668 / 9,193
+                                                better in 44%, the same in 28%, worse in 27% of the years; when worse, by 198 typically
+   3% a day, $50K or $25K, 2.40% wait, $0 stays  5,951 (typical  5,336) | paid 87.9% | average day 155 | own cash  104 | below zero 12.3% | two years 17,560
+                                                average +59%, typical +40%, below zero -0.6 points, at least $500 -5.5 points, two years +96%; bigger accounts' payouts x 0.7: +24% | NOT OK
+                                                10 / 25 / 50 / 75 / 90% of the years: plan C -148 / 2,074 / 3,808 / 5,448 / 6,803 | new -148 / 1,988 / 5,336 / 8,749 / 12,909
+                                                better in 54%, the same in 24%, worse in 23% of the years; when worse, by 652 typically
+
+## 24-26 quick (4000 histories)
+   plan C                                        4,084 (typical  4,169) | paid 86.9% | average day 156 | own cash  105 | below zero 14.0% | two years  9,519
+   3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270  5,147 (typical  4,983) | paid 86.9% | average day 156 | own cash  105 | below zero 14.0% | two years 13,579
+                                                average +26%, typical +20%, below zero +0.0 points, at least $500 -0.7 points, two years +43%; bigger accounts' payouts x 0.7: +3% | ok
+   3% a day, $50K or $25K, 2.40% wait, $0 stays  6,565 (typical  5,926) | paid 86.9% | average day 156 | own cash  105 | below zero 13.5% | two years 18,621
+                                                average +61%, typical +42%, below zero -0.5 points, at least $500 -6.2 points, two years +96%; bigger accounts' payouts x 0.7: +24% | NOT OK
+
+## 24-26 winners 10% smaller (4000 histories)
+   plan C                                        2,692 (typical  2,696) | paid 83.5% | average day 189 | own cash  108 | below zero 18.2% | two years  6,440
+   3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270  3,391 (typical  3,126) | paid 83.5% | average day 189 | own cash  108 | below zero 18.3% | two years  9,282
+                                                average +26%, typical +16%, below zero +0.1 points, at least $500 -1.2 points, two years +44%; bigger accounts' payouts x 0.7: +5% | ok
+   3% a day, $50K or $25K, 2.40% wait, $0 stays  4,208 (typical  3,616) | paid 83.5% | average day 189 | own cash  108 | below zero 17.0% | two years 12,365
+                                                average +56%, typical +34%, below zero -1.2 points, at least $500 -6.3 points, two years +92%; bigger accounts' payouts x 0.7: +22% | NOT OK
+
+## 24-26 1 point worse (4000 histories)
+   plan C                                        3,754 (typical  3,808) | paid 87.9% | average day 155 | own cash  104 | below zero 12.9% | two years  8,950
+   3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270  4,629 (typical  4,478) | paid 87.9% | average day 155 | own cash  104 | below zero 13.1% | two years 12,401
+                                                average +23%, typical +18%, below zero +0.1 points, at least $500 -0.8 points, two years +39%; bigger accounts' payouts x 0.7: +3% | ok
+   3% a day, $50K or $25K, 2.40% wait, $0 stays  5,807 (typical  5,194) | paid 87.9% | average day 155 | own cash  104 | below zero 12.3% | two years 17,016
+                                                average +55%, typical +36%, below zero -0.6 points, at least $500 -5.7 points, two years +90%; bigger accounts' payouts x 0.7: +21% | NOT OK
+
+3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270: FAIL
+3% a day, $50K or $25K, 2.40% wait, $0 stays: FAIL

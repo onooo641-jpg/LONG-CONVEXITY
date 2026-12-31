@@ -1,0 +1,8 @@
+800 histories 2016-23, slow
+plan C                                2,795 (typical  2,677) | paid 72.0% | day  86 | own cash  116 | below zero  30% | two years  6,726
+as listed: 1.50% / 1.00%                                    1,514 (typical   -123) | paid 16.4% | day 730 | own cash  121 | below zero  84% | two years  2,567
+as listed: 0.75% / 1.00%                                    1,498 (typical   -123) | paid 18.2% | day 730 | own cash  120 | below zero  82% | two years  2,366
+as listed: 1.00% / 0.75%                                    1,494 (typical   -123) | paid 21.8% | day 730 | own cash  118 | below zero  78% | two years  2,588
+without the 8 days and the best-day rule: 1.50% / 1.00%     2,900 (typical   -123) | paid 34.4% | day 730 | own cash  112 | below zero  66% | two years  5,336
+without the 8 days and the best-day rule: 1.50% / 0.75%     2,728 (typical   -123) | paid 38.4% | day 730 | own cash  110 | below zero  62% | two years  5,007
+without the 8 days and the best-day rule: 1.50% / 0.60%     2,578 (typical   -123) | paid 40.2% | day 730 | own cash  108 | below zero  60% | two years  4,804

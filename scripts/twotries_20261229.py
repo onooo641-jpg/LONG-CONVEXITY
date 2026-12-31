@@ -549,6 +549,8 @@ def paths_y(q, seed, n=1000, weeks=53):
     import datetime as dt
     p = N.load()
     lo = dt.date.fromisoformat(p["LO"])
+    if (weeks - 1) * 7 > (dt.date.fromisoformat(str(p["HI"])[:10]) - lo).days:
+        raise ValueError(f"{weeks} weeks run past the end date {p['HI']}: set HI later first, otherwise the last months are cut off without a word")
     w0 = lo - dt.timedelta(lo.weekday())
     slot = [w0 + dt.timedelta(7 * k) for k in range(weeks)]
     a, b = N.POOLS[q]

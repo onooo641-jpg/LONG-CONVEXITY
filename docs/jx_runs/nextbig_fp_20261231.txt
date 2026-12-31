@@ -1,0 +1,20 @@
+800 histories, 114 options
+   plan C  3,000 (typical  2,907) | paid 74.8% | average day 239 | own cash  116 | below zero 26.8% | two years  7,120
+   own $10K in this simulator 1.40% 1.10%          -29% typical  -25% below zero -0.3 points, own cash  -0.2, two years  -43%
+   own $10K in this simulator 1.40% 1.40%          -24% typical  -21% below zero -0.3 points, own cash  -0.2, two years  -36%
+   2% a day, $25K, 1.67% 1.40%, $0 stays           +21% typical  +16% below zero +2.2 points, own cash  +0.7, two years  +27%
+   2% a day, $25K, 1.67% 1.40%, $77 stays          +19% typical  +12% below zero +1.7 points, own cash  +0.4, two years  +27%
+   2% a day, $25K, 1.67% 1.40%, $154 stays         +17% typical   +9% below zero +1.1 points, own cash  +0.3, two years  +26%
+   2% a day, $25K, 1.67% 1.40%, $308 stays         +13% typical   +3% below zero +0.6 points, own cash  +0.0, two years  +24%
+   2% a day, $50K or $25K, 1.67% 1.40%, $0 stays   +67% typical  +31% below zero +3.1 points, own cash  +1.3, two years +101%
+   2% a day, $50K or $25K, 1.67% 1.40%, $77 stays  +64% typical  +24% below zero +2.7 points, own cash  +0.9, two years  +99%
+   2% a day, $50K or $25K, 1.67% 1.40%, $154 stays  +58% typical  +20% below zero +2.0 points, own cash  +0.6, two years  +98%
+   2% a day, $50K or $25K, 1.67% 1.40%, $308 stays  +51% typical   +7% below zero +0.9 points, own cash  +0.1, two years  +94%
+   3% a day, $25K, 2.00% 1.40%, $0 stays           +19% typical  +11% below zero +2.4 points, own cash  +0.8, two years  +28%
+   3% a day, $25K, 2.00% 1.40%, $77 stays          +18% typical   +8% below zero +1.5 points, own cash  +0.5, two years  +27%
+   3% a day, $25K, 2.00% 1.40%, $154 stays         +16% typical   +7% below zero +1.0 points, own cash  +0.1, two years  +27%
+   3% a day, $25K, 2.00% 1.40%, $308 stays         +12% typical   +0% below zero +0.5 points, own cash  +0.0, two years  +25%
+   3% a day, $50K or $25K, 2.00% 1.40%, $0 stays   +65% typical  +28% below zero +3.5 points, own cash  +1.2, two years +100%
+   3% a day, $50K or $25K, 2.00% 1.40%, $77 stays  +61% typical  +22% below zero +2.2 points, own cash  +0.6, two years +100%
+   3% a day, $50K or $25K, 2.00% 1.40%, $154 stays  +58% typical  +16% below zero +1.6 points, own cash  +0.3, two years  +99%
+   3% a day, $50K or $25K, 2.00% 1.40%, $308 stays  +49% typical   +6% below zero +0.6 points, own cash  +0.0, two years  +94%

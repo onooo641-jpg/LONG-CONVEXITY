@@ -1,0 +1,17 @@
+use C, 360 histories, 592 options
+plan C:  2,981 (typical  3,021) | paid 74.2% | day  80 | own cash  115 | below zero  27% | two years  7,041
+PRIME $50K 0.80% 0.65% close at +5%           -30% (error 3%) typical  -39% |  2,094 (typical  1,856) | paid 74.2% | day  80 | own cash  116 | below zero  33% | two years  3,471
+PRIME $50K 0.80% 0.65% close at +5% every morning  -30% (error 3%) typical  -40% |  2,093 (typical  1,827) | paid 74.2% | day  80 | own cash  117 | below zero  38% | two years  3,543
+PRIME $50K 0.80% 0.80% close at +5% every morning  -30% (error 3%) typical  -46% |  2,090 (typical  1,619) | paid 74.2% | day  80 | own cash  117 | below zero  39% | two years  3,779
+PRIME $100K 0.80% 0.80% close at +5% every morning   +9% (error 5%) typical  -27% |  3,258 (typical  2,207) | paid 74.2% | day  80 | own cash  117 | below zero  43% | two years  7,195
+PRIME $100K 0.80% 0.65% close at +5%           +6% (error 4%) typical  -17% |  3,162 (typical  2,515) | paid 74.2% | day  80 | own cash  116 | below zero  36% | two years  6,212
+PRIME $100K 0.80% 0.65% close at +5% every morning   +6% (error 5%) typical  -26% |  3,146 (typical  2,234) | paid 74.2% | day  80 | own cash  117 | below zero  44% | two years  6,455
+Nano 2-step $25K 2.00% 1.40%                  +88% (error 7%) typical  +42% |  5,604 (typical  4,298) | paid 74.2% | day  80 | own cash  116 | below zero  28% | two years 14,372
+Nano 2-step $25K 1.75% 1.40%                  +82% (error 8%) typical  +32% |  5,416 (typical  3,981) | paid 74.2% | day  80 | own cash  116 | below zero  27% | two years 13,800
+Nano 2-step $25K 2.00% 1.40% wait             +80% (error 6%) typical  +57% |  5,359 (typical  4,731) | paid 74.2% | day  80 | own cash  116 | below zero  27% | two years 13,540
+Nano 2-step $50K 2.00% 1.40%                 +225% (error 17%) typical  +86% |  9,687 (typical  5,606) | paid 74.2% | day  80 | own cash  116 | below zero  31% | two years 26,258
+Nano 2-step $50K 1.75% 1.40%                 +212% (error 17%) typical  +65% |  9,287 (typical  4,994) | paid 74.2% | day  80 | own cash  116 | below zero  31% | two years 25,242
+Nano 2-step $50K 2.00% 1.40% wait            +209% (error 14%) typical +115% |  9,208 (typical  6,501) | paid 74.2% | day  80 | own cash  116 | below zero  30% | two years 24,756
+Nano 1-step $25K 1.40% 1.00% wait             -11% (error 3%) typical  -14% |  2,653 (typical  2,585) | paid 74.2% | day  80 | own cash  117 | below zero  32% | two years  5,185
+Nano 1-step $25K 1.40% 1.00%                  -14% (error 3%) typical  -19% |  2,556 (typical  2,444) | paid 74.2% | day  80 | own cash  117 | below zero  32% | two years  4,991
+Nano 1-step $25K 1.20% 1.00% wait             -20% (error 3%) typical  -21% |  2,396 (typical  2,377) | paid 74.2% | day  80 | own cash  116 | below zero  29% | two years  4,681

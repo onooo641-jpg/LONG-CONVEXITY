@@ -11,6 +11,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 - **Every other firm again, as a $10K account:** all 321 firms on a comparison site, 624 accounts that $154 can buy. One, FXC Funded for $42, beats your plan on paper on all three goals, but one of its rules can hit the bot and there are reports of refused payouts. So nothing changes ([details](4_WHAT_FAILED.md)).
 - **Trial trade 3 (Wednesday, 10:36pm):** a sell, stopped out at 10:47pm, about -$1,400 of trial money. Exact figure once I have MT5's.
 - **Small saving when you pay:** I count 2.5% extra for paying in dollars by card. A card with a lower dollar fee saves $1 to $2 on each $77 ([steps](2_BOT_SETUP.md#get-paid-prepare-this-before-the-first-payout-30-dec)).
+- **Outside the box on everything: one find, for after your first payout.** If an account fails then and $500 of your payouts is left, FundingPips' $25K can replace it. Average first year +25% to +35%, first payout and own cash the same. Your choice later, nothing to do now ([figures](1_DASHBOARD.md#new-on-31-december-a-choice-once-youve-been-paid)). No bigger first account for $154, no news trade and no refund offer that works ([what failed](4_WHAT_FAILED.md)).
+- **PC message changed:** if an account fails while $500 of your payouts is left, it now says not to press Reset and to ask me first. You get it with the ZIP on the day you buy.
 - **How long until RM10,000 a month?** Not in the first year. Growing at Audacity after that, the middle case is about 22 to 27 months ([table](1_DASHBOARD.md#how-long-until-rm10000-a-month-31-dec)).
 
 ## 30 Dec

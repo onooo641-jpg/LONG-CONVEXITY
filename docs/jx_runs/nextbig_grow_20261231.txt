@@ -1,0 +1,6 @@
+16-23 agreed plan  (4000 histories) after 1 / 2 / 3 years: average   2,800  23,891  58,483 | middle   2,655  10,299  49,181 | 3 years, bad 10%    -148, weak    -148, good  97,988, very good 139,569 | below zero 29.1%
+16-23 small step   (4000 histories) after 1 / 2 / 3 years: average   3,580  25,761  60,511 | middle   2,782  11,767  53,089 | 3 years, bad 10%    -148, weak    -148, good 101,032, very good 144,722 | below zero 29.6%
+16-23 big step     (4000 histories) after 1 / 2 / 3 years: average   4,939  26,446  58,076 | middle   3,042  14,292  48,933 | 3 years, bad 10%    -148, weak    -148, good 102,587, very good 143,058 | below zero 28.1%
+24-26 agreed plan  (4000 histories) after 1 / 2 / 3 years: average   3,658  34,964  88,188 | middle   3,751  27,706  89,441 | 3 years, bad 10%    -148, weak  45,479, good 128,480, very good 165,697 | below zero 13.5%
+24-26 small step   (4000 histories) after 1 / 2 / 3 years: average   4,526  36,898  89,983 | middle   4,405  30,369  91,987 | 3 years, bad 10%    -148, weak  46,370, good 131,522, very good 168,402 | below zero 13.7%
+24-26 big step     (4000 histories) after 1 / 2 / 3 years: average   5,751  34,502  83,819 | middle   5,274  28,698  84,081 | 3 years, bad 10%    -148, weak  38,127, good 125,753, very good 163,564 | below zero 13.0%

@@ -1,0 +1,12 @@
+history 0 [(0, -75), (45, -75), (67, -75), (88, -75), (143, -75), (172, 431), (177, 431), (183, 431), (186, 431), (190, -75), (228, 431), (234, -75), (276, -75), (302, -75)] 
+    [('passed', 24), ('lost', 45), ('failed', 67), ('failed', 88), ('passed', 95), ('lost', 143), ('passed', 149), ('pay', 170, '5.88%'), ('pay', 175, '4.88%'), ('pay', 179, '8.81%'), ('pay', 184, '7.81%'), ('lost', 190), ('passed', 217), ('pay', 226, '4.96%'), ('lost', 234), ('passed', 246)]
+history 1 [(0, -75), (29, 431), (37, 431), (42, 431), (51, 431), (56, 431), (60, -75), (70, -75), (93, -75), (116, -75), (144, 431), (149, -75), (169, -75), (182, -75)] 
+    [('passed', 14), ('pay', 25, '4.93%'), ('pay', 35, '5.04%'), ('pay', 38, '4.04%'), ('pay', 49, '7.20%'), ('pay', 52, '6.20%'), ('lost', 60), ('failed', 70), ('passed', 71), ('lost', 93), ('failed', 116), ('passed', 126), ('pay', 142, '4.96%'), ('lost', 149), ('failed', 169), ('failed', 182)]
+history 2 [(0, -75), (7, -75), (25, -75), (56, -75), (72, 431), (78, 431), (81, 431), (92, 431), (95, 431), (100, -75), (127, -75), (150, -75), (165, -75), (234, 431)] 
+    [('failed', 7), ('failed', 25), ('passed', 38), ('lost', 56), ('passed', 58), ('pay', 70, '4.14%'), ('pay', 74, '6.41%'), ('pay', 79, '5.41%'), ('pay', 88, '9.38%'), ('pay', 93, '8.38%'), ('lost', 100), ('passed', 107), ('lost', 127), ('failed', 150), ('failed', 165), ('passed', 214)]
+base                    362 (typical   -154) | paid 28.2% | day 730 | own cash  142 | below zero  77% | two years    527
+fee $150                 -8 (typical   -154) | paid 17.2% | day 730 | own cash  154 | below zero  92% | two years    -32
++3 points a trade       182 (typical   -154) | paid 23.5% | day 730 | own cash  144 | below zero  82% | two years    263
+locks at the start    1,573 (typical   -154) | paid 29.8% | day 730 | own cash  140 | below zero  74% | two years  2,632
+messy mornings too      128 (typical   -154) | paid 24.5% | day 730 | own cash  146 | below zero  86% | two years    238
+plan C                2,969 (typical  3,115) | paid 74.5% | day  86 | own cash  115 | below zero  28% | two years  6,926

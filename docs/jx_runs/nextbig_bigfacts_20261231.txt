@@ -1,0 +1,36 @@
+## 16-23 66
+  $10K 2% 1.67/1.4 $77                   paid 43%, first payout after  48 days, payouts if paid 3.6, returned    775 on average = 10.1x the price; if paid typically  1,250; a failed one is gone after  23 days
+  $50K 2% 1.67/1.4 $269                  paid 47%, first payout after  50 days, payouts if paid 4.8, returned  4,312 on average = 16.0x the price; if paid typically  6,499; a failed one is gone after  21 days
+  $50K 3% 2.4/1.4 $353                   paid 51%, first payout after  46 days, payouts if paid 4.9, returned  4,792 on average = 13.6x the price; if paid typically  6,744; a failed one is gone after  21 days
+  $50K 3% 2.4/2.4 $353                   paid 49%, first payout after  44 days, payouts if paid 4.4, returned  4,709 on average = 13.3x the price; if paid typically  7,017; a failed one is gone after  22 days
+  $25K 3% 2.4/2.4 $255                   paid 45%, first payout after  42 days, payouts if paid 3.6, returned  2,259 on average = 8.9x the price; if paid typically  3,715; a failed one is gone after  22 days
+  $50K 2% 1.67/1.4 $269 monthly 100%     paid 46%, first payout after  64 days, payouts if paid 4.1, returned  5,065 on average = 18.8x the price; if paid typically  8,017; a failed one is gone after  21 days
+  $50K 3% 2.4/1.4 $353 monthly 100%      paid 50%, first payout after  62 days, payouts if paid 4.2, returned  5,639 on average = 16.0x the price; if paid typically  8,415; a failed one is gone after  21 days
+  $50K 3% 2.4/2.4 $353 monthly 100%      paid 48%, first payout after  58 days, payouts if paid 3.9, returned  5,547 on average = 15.7x the price; if paid typically  9,050; a failed one is gone after  22 days
+## 16-23 weak
+  $10K 2% 1.67/1.4 $77                   paid 37%, first payout after  48 days, payouts if paid 3.4, returned    549 on average = 7.1x the price; if paid typically  1,019; a failed one is gone after  24 days
+  $50K 2% 1.67/1.4 $269                  paid 41%, first payout after  48 days, payouts if paid 4.3, returned  3,023 on average = 11.2x the price; if paid typically  5,130; a failed one is gone after  23 days
+  $50K 3% 2.4/1.4 $353                   paid 47%, first payout after  48 days, payouts if paid 4.4, returned  3,534 on average = 10.0x the price; if paid typically  5,375; a failed one is gone after  22 days
+  $50K 3% 2.4/2.4 $353                   paid 45%, first payout after  48 days, payouts if paid 4.0, returned  3,516 on average = 10.0x the price; if paid typically  5,971; a failed one is gone after  23 days
+  $25K 3% 2.4/2.4 $255                   paid 43%, first payout after  44 days, payouts if paid 3.3, returned  1,785 on average = 7.0x the price; if paid typically  3,282; a failed one is gone after  23 days
+  $50K 2% 1.67/1.4 $269 monthly 100%     paid 39%, first payout after  64 days, payouts if paid 3.8, returned  3,554 on average = 13.2x the price; if paid typically  6,617; a failed one is gone after  24 days
+  $50K 3% 2.4/1.4 $353 monthly 100%      paid 45%, first payout after  62 days, payouts if paid 3.8, returned  4,082 on average = 11.6x the price; if paid typically  6,618; a failed one is gone after  23 days
+  $50K 3% 2.4/2.4 $353 monthly 100%      paid 43%, first payout after  62 days, payouts if paid 3.6, returned  4,192 on average = 11.9x the price; if paid typically  7,302; a failed one is gone after  23 days
+## 24-26 66
+  $10K 2% 1.67/1.4 $77                   paid 53%, first payout after  44 days, payouts if paid 5.1, returned  1,266 on average = 16.4x the price; if paid typically  1,714; a failed one is gone after  23 days
+  $50K 2% 1.67/1.4 $269                  paid 57%, first payout after  48 days, payouts if paid 6.6, returned  6,540 on average = 24.3x the price; if paid typically  9,219; a failed one is gone after  21 days
+  $50K 3% 2.4/1.4 $353                   paid 63%, first payout after  44 days, payouts if paid 6.7, returned  7,190 on average = 20.4x the price; if paid typically  9,016; a failed one is gone after  23 days
+  $50K 3% 2.4/2.4 $353                   paid 62%, first payout after  44 days, payouts if paid 6.3, returned  6,823 on average = 19.3x the price; if paid typically  8,312; a failed one is gone after  24 days
+  $25K 3% 2.4/2.4 $255                   paid 57%, first payout after  42 days, payouts if paid 4.3, returned  3,035 on average = 11.9x the price; if paid typically  3,945; a failed one is gone after  27 days
+  $50K 2% 1.67/1.4 $269 monthly 100%     paid 56%, first payout after  62 days, payouts if paid 6.6, returned  8,885 on average = 33.0x the price; if paid typically 12,800; a failed one is gone after  21 days
+  $50K 3% 2.4/1.4 $353 monthly 100%      paid 62%, first payout after  58 days, payouts if paid 6.4, returned  9,558 on average = 27.1x the price; if paid typically 12,343; a failed one is gone after  24 days
+  $50K 3% 2.4/2.4 $353 monthly 100%      paid 61%, first payout after  58 days, payouts if paid 6.2, returned  9,273 on average = 26.3x the price; if paid typically 12,236; a failed one is gone after  24 days
+## 24-26 weak
+  $10K 2% 1.67/1.4 $77                   paid 48%, first payout after  44 days, payouts if paid 4.7, returned    933 on average = 12.1x the price; if paid typically  1,370; a failed one is gone after  23 days
+  $50K 2% 1.67/1.4 $269                  paid 52%, first payout after  48 days, payouts if paid 5.7, returned  4,528 on average = 16.8x the price; if paid typically  6,968; a failed one is gone after  22 days
+  $50K 3% 2.4/1.4 $353                   paid 58%, first payout after  44 days, payouts if paid 5.6, returned  4,979 on average = 14.1x the price; if paid typically  6,489; a failed one is gone after  27 days
+  $50K 3% 2.4/2.4 $353                   paid 57%, first payout after  44 days, payouts if paid 5.4, returned  4,876 on average = 13.8x the price; if paid typically  6,244; a failed one is gone after  28 days
+  $25K 3% 2.4/2.4 $255                   paid 52%, first payout after  42 days, payouts if paid 4.2, returned  2,440 on average = 9.6x the price; if paid typically  3,238; a failed one is gone after  29 days
+  $50K 2% 1.67/1.4 $269 monthly 100%     paid 51%, first payout after  64 days, payouts if paid 5.6, returned  6,294 on average = 23.4x the price; if paid typically 10,327; a failed one is gone after  23 days
+  $50K 3% 2.4/1.4 $353 monthly 100%      paid 57%, first payout after  58 days, payouts if paid 5.4, returned  6,693 on average = 19.0x the price; if paid typically  9,623; a failed one is gone after  28 days
+  $50K 3% 2.4/2.4 $353 monthly 100%      paid 57%, first payout after  58 days, payouts if paid 5.2, returned  6,552 on average = 18.6x the price; if paid typically  9,425; a failed one is gone after  28 days

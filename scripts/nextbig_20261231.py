@@ -82,17 +82,18 @@ def big(p, t, ev, o, e, z, com=0.):
     return R.run_h([(i, sh) for i, sh in p if ent[i] + sh * DAY > t], F, replace(a, com=a.com + com, end=int(z)), e, quit=fails, ev0=ev, at0=t, ever0=A.paid(ev))[:2]
 
 
-def plan(p, o, start, e="66", z=False, com=0., res=0., log=None, own=True, db=np.inf, do=None):
+def plan(p, o, start, e="66", z=False, com=0., res=0., log=None, own=True, db=np.inf, do=None, nxt=None, fee0=None):
     """start = plan C until its first failure after a payout (events, that moment); o = one candidate or several, the largest first; res = what must stay after the purchase; own = False: only money received buys accounts (amendment 3);
     db = last day of the first year for a bigger account, do = last day for own cash after a payout (amendment 5)"""
     ev, gone = list(start[0]), start[1]
     o = o if isinstance(o, list) else [o]
+    nxt, fee0 = nxt or ten, fee0 or N.FEE2                                  # the next account when it is not a bigger one
     while gone:
         t = gone[0]
         x = have(ev, t)
         day = (t - lo()) / DAY
         c = next((c for c in o if x >= c[0].fee * CARD + res), None) if day <= db or day >= 365 else None
-        if not c and not (own if do is None else day <= do) and x < N.FEE2 * CARD:                         # not even the $10K account: wait for a payout on the way, else stop
+        if not c and not (own if do is None else day <= do) and x < fee0 * CARD:                            # not even the $10K account: wait for a payout on the way, else stop
             t = min((w for w, v in ev if w > t and v > 0), default=None)
             if t is None:
                 break
@@ -100,7 +101,7 @@ def plan(p, o, start, e="66", z=False, com=0., res=0., log=None, own=True, db=np
             continue
         if log is not None:
             log.append((round((t - lo()) / DAY), round(x), c[0].size if c else 1e4))
-        ev, gone = big(p, t, ev, c, e, z, com) if c else ten(p, t, ev, e, z, fails)
+        ev, gone = big(p, t, ev, c, e, z, com) if c else nxt(p, t, ev, e, z, fails)
         ev = list(ev)
     return ev
 
@@ -112,6 +113,51 @@ def money(ev):
 def begin(p, e, z):
     ev, gone, _ = G.first(G.FP, p, e, z, lambda t, ev, fail: fail and A.paid(ev))
     return ev, gone
+
+
+def other(n, p, e, z, x, plain=False):
+    """today's plan at firm n (first account there, FundingPips' $10K after a failure before any payout), with the step x after a payout; x None = no step"""
+    ev, gone = Y.begin(n, p, e, z, fails, plain=plain)
+    own = True
+    while gone and not A.paid(ev):
+        ev, gone = ten(p, gone[0], ev, e, z, fails)
+        own = False
+    if not gone:
+        return ev
+    x = x or dict(o=[])
+    k = dict(nxt=lambda p, t, ev, e, z, q: own_next(n, p, t, ev, e, z, plain), fee0=G.W[n][0].fee) if own else {}
+    return plan(p, x["o"], (ev, gone), e, z, 0., x.get("res", 0.), own=x.get("own", True), db=x.get("db", np.inf), do=x.get("do"), **k)
+
+
+def own_next(n, p, t, ev, e, z, plain):
+    """the next account at firm n itself after a payout: today's stronger or other version if the money ahead covers it (rule of scripts/nextfirm_20261229.py), else the first version"""
+    l, c = G.E.PASS.get(n, (None, 0.))
+    x = sum(v for w, v in ev if w <= t)
+    home = G.W[n]
+    F, a, g = (G.L[n][l] if l and x >= (1 + c) * G.L[n][l][0].fee else home[4] or (home[0], home[1], home[3]))[:3]
+    if F.up and x >= F.up[0] * F.fee:                                       # the dearer version of the same account
+        F = F.up[1]
+    if (F, a) != home[:2]:                                                  # (AIFO's single free retry is granted again to each account here: 12 and 11 of 100 histories differ in the check)
+        k = dict(size=12770., lk=.03) if n == G.FT else {}
+        F = G.X.firm(F, wk=0, brk=False, lo=.002, **{"size": F.size, "lk": 0., **k, **(dict(reset=0.) if plain else {})})
+        ent = N._P["ent"]
+        return R.run_h([(i, sh) for i, sh in p if ent[i] + sh * DAY > t], F, replace(a, end=1) if z else a, e, G=g, quit=fails, ev0=ev, at0=t, ever0=True, **home[2])[:2]
+    return Y.begin(n, p, e, z, fails, ev, t, plain)
+
+
+def ojob(j):
+    n, q, z, sd, m, mode = j
+    lim = 1.025 * ((84. if "FXIFY" in n else G.W[n][0].fee) + N.FEE2) + 10.5
+    f = lambda ev: A.totals(sorted(ev, key=lambda y: y[0]), lo(), lim)
+    k = lambda v: sorted((t, round(float(x), 6)) for t, x in v)
+    out = []
+    for p in T.paths_y(q, sd, m, A.WEEKS):
+        now = Y.life(n, G.FP, p, "66", z, plain=True)[0] if mode == "check" else A.life(n, "B", p, "66", z)[0]
+        if mode == "check":
+            out.append([k(now) != k(other(n, p, "66", z, None, plain=True)), k(now) != k(other(n, p, "66", z, OPT[0], plain=True))])
+        else:
+            out.append([f(now)] + [f(other(n, p, "66", z, o)) for o in OPT])
+    return j, np.array(out, float)
 
 
 def option(d, c, f, w=.03):
@@ -224,6 +270,113 @@ def g5(n, O, show=None, sd=range(3007, 3011)):
     miss = lambda m: sum(max(0., 100 * (1 - y[1] / x[1])) + 5 * max(0., y[2] - x[2] - .5) + 5 * max(0., x[3] - 2 - y[3]) for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4))
     for m in sorted(range(len(names)), key=lambda m: (not ok[m], -T_[C4[0]][1 + m][0]) if not show else (not ok[m], miss(m)))[:show]:
         print(f"{'OK ' if ok[m] else '   '}{names[m]:82s}" + " | ".join(f"{y[0] / x[0] - 1:+4.0%} {y[1] / x[1] - 1:+5.0%} {y[2] - x[2]:+4.1f} {y[3] - x[3]:+5.1f}" for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4)))
+
+
+STEPS = {"small step": '3% a day, $25K only, $231 stays, bigger until day 300, own cash until day 270', "big step": '3% a day, $50K or $25K, 2.40% wait, $0 stays'}
+
+
+def others(mode, m):
+    """description: the two steps at the ten other $10K accounts"""
+    global OPT
+    O = {**grid3(), **grid7()}
+    OPT = [O[v] for v in STEPS.values()]
+    names = [n for n in G.W if n != G.FP]
+    if mode == "check":                                                     # no step = today's plan, reset discounts off; the second number shows that the check can fail
+        old = T.V[C.FP]
+        T.V[C.FP] = (old[0], replace(old[1], rs=0))
+    J = [(n, q, False, s, m, mode) for n in names for q in N.POOLS for s in (range(3023, 3027) if mode != "check" else (3027,))]
+    with mp.get_context("fork").Pool(4) as w:
+        r = dict(w.imap_unordered(ojob, J, chunksize=1))
+    for n in names:
+        for q in N.POOLS:
+            v = np.concatenate([x for j, x in r.items() if j[:2] == (n, q)])
+            if mode == "check":
+                print(f"{n:26s} {q}: no step {int(v[:, 0].sum())}, small step {int(v[:, 1].sum())} of {len(v)} differ from today's plan")
+                continue
+            b = v[:, 0]
+            txt = [f"{k}: {y[:, 0].mean():6,.0f} ({y[:, 0].mean() / b[:, 0].mean() - 1:+.0%}), typical {np.median(y[:, 0]):6,.0f} ({np.median(y[:, 0]) - np.median(b[:, 0]):+6,.0f}), below zero {100 * (np.mean(y[:, 0] < 0) - np.mean(b[:, 0] < 0)):+.1f}, day {y[:, 1].mean() - b[:, 1].mean():+.0f}, own cash {y[:, 2].mean() - b[:, 2].mean():+.0f}" for k, y in zip(STEPS, (v[:, 1], v[:, 2]))]
+            print(f"{n:26s} {q} today {b[:, 0].mean():6,.0f} typical {np.median(b[:, 0]):6,.0f} below zero {np.mean(b[:, 0] < 0):4.0%} | " + " | ".join(txt))
+
+
+def audacity(p, t, ev, e, z):
+    """the agreed growth from day 365 on: from here Audacity's 2-Step for good (loop of scripts/grownext_20261230.py plan()); None = the payouts don't allow it yet"""
+    S, ent, ev = G.SPEC["Audacity 2-Step"], N._P["ent"], list(ev)
+    best = lambda x: max((k for k in (1, 2, 3) if x >= 9 * S[k][0].fee), default=None)
+    if best(have(ev, t)) is None:
+        return None
+    while True:
+        x = have(ev, t)
+        k = best(x)
+        if k is None:
+            if x < S[0][0].fee * CARD:
+                return ev
+            k = 0
+        F, a = S[k]
+        w, gone, _ = R.run_q([(i, sh) for i, sh in p if ent[i] + sh * DAY > t], F, replace(a, end=1) if z else a, e, ever0=True, quit=lambda t2, v, fail: fail)
+        j = next(j for j, y in enumerate(w) if y[0] == lo() and y[1] == -F.fee)
+        w[j] = (t, -F.fee)
+        ev = sorted(ev + w, key=lambda y: y[0])
+        if not gone:
+            return ev
+        t = gone[0]
+
+
+def year1(p, x, start, e="66", z=False):
+    """the step x until day 300 (None = plan C's $10K), after that the agreed plan with its growth at Audacity"""
+    ev, gone = list(start[0]), start[1]
+    x = x or dict(o=[])
+    while gone:
+        t, m = gone[0], have(ev, gone[0])
+        day = (t - lo()) / DAY
+        if day >= 365:
+            v = audacity(p, t, ev, e, z)
+            if v is not None:
+                return v
+        c = next((c for c in x["o"] if m >= c[0].fee * CARD + x.get("res", 0.)), None) if day <= x.get("db", np.inf) and day < 365 else None
+        own = day >= 365 or x.get("own", True) if x.get("do") is None else day <= x["do"] or day >= 365
+        if not c and not own and m < N.FEE2 * CARD:
+            t = min((w for w, v in ev if w > t and v > 0), default=None)
+            if t is None:
+                break
+            gone = (t, True)
+            continue
+        ev, gone = big(p, t, ev, c, e, z) if c else ten(p, t, ev, e, z, fails)
+        ev = list(ev)
+    return ev
+
+
+def gjob(j):
+    q, sd, n, mode = j
+    k = lambda v: sorted((t, round(float(x), 6)) for t, x in v)
+    out = []
+    for p in T.paths_y(q, sd, n, 158):
+        s = begin(p, "66", False)
+        now = G.plan(G.FP, p, m="Audacity 2-Step")[0]
+        if mode == "check":
+            out.append([k(now) != k(year1(p, None, s)), k(now) != k(year1(p, OPT[0], s))])
+        else:
+            out.append([G.totals((v, [], lo()), 154.5) for v in (now, *(year1(p, o, s) for o in OPT))])
+    return j, np.array(out, float)
+
+
+def growing(mode, n):
+    """description: the two steps in the first year together with the agreed growth at Audacity after it, three years"""
+    global OPT
+    O = {**grid3(), **grid7()}
+    OPT = [O[v] for v in STEPS.values()]
+    if mode == "check":
+        T.V[C.FP] = (T.V[C.FP][0], replace(T.V[C.FP][1], rs=0))
+    N._P["HI"] = str(np.datetime64(str(N._P["LO"])[:10]) + 1100)              # the prepared process ends the histories before the third year is over
+    J = [(q, s, n, mode) for q in N.POOLS for s in (range(3028, 3032) if mode != "check" else range(3032, 3034))]
+    with mp.get_context("fork").Pool(4) as w:
+        r = dict(w.imap_unordered(gjob, J, chunksize=1))
+    for q in N.POOLS:
+        v = np.concatenate([x for j, x in r.items() if j[0] == q])
+        if mode == "check":
+            print(f"{q}: no step {int(v[:, 0].sum())}, small step {int(v[:, 1].sum())} of {len(v)} differ from the agreed plan with its growth (reset discounts off)")
+            continue
+        for i, nm in enumerate(("agreed plan", *STEPS)):
+            print(f"{q} {nm:12s} ({len(v)} histories) {G.show(v[:, i])}")
 
 
 def pool(J):
@@ -392,7 +545,7 @@ if __name__ == "__main__":
     U = json.load(open(LIST))
     if ARGS[0] == "check":                                                  # plan C handed over to its own $10K account at every failure = plan C without the reset discounts
         old = T.V[C.FP]
-        T.V[C.FP] = (old[0], replace(old[1], rs=0))
+        T.V[C.FP] = old if ARGS[1:] == ["reset"] else (old[0], replace(old[1], rs=0))    # "reset": discounts left on, shows that the check can fail
         bad = n = 0
         for q in N.POOLS:
             for p in T.paths_y(q, 3004, 150, A.WEEKS):
@@ -522,5 +675,9 @@ if __name__ == "__main__":
     if ARGS[0] == "g7":
         g5(int(ARGS[1]), {k: v for k, v in grid7().items() if k.startswith(ARGS[2])}, 24, range(3019, 3023))
     if ARGS[0] == "s3":                                                     # the judgement of amendment 4: fresh seeds 3011-3018
-        O = {**grid5(), **grid6(), **grid7()}
+        O = {**grid3(), **grid5(), **grid6(), **grid7()}
         judge(ARGS[2:], [O[w] for w in ARGS[2:]], range(3011, 3019), int(ARGS[1]), strict=True)
+    if ARGS[0] == "others":
+        others(ARGS[1], int(ARGS[2]))
+    if ARGS[0] == "grow":
+        growing(ARGS[1], int(ARGS[2]))

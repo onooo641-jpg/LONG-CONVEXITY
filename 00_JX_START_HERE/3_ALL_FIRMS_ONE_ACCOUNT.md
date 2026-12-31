@@ -1,4 +1,4 @@
-# Every passing firm, one account each (updated 30 December 2026)
+# Every passing firm, one account each (updated 31 December 2026)
 
 All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest official waiting and payout times, news deductions only where the firm has them. Two figures mean 2016-23 / 2024-26. Days count from the first purchase to money received, failed tries included. Same as a spreadsheet: [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
 
@@ -46,6 +46,26 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 - Payouts under $500 have $15 taken off (assumed transfer cost), larger ones nothing. Real costs are in the transfer table at the bottom of this page. At $10K the smallest payout is $100 ($50 at FXIFY, FTMO and CMC).
 - **26 Dec correction:** a trade's own cost now counts toward the loss limits, and the 1% limits at FXIFY and Blueberry Flex are in, at $10K and $100K. The older $10K variants mentioned in these notes were measured before that.
 - Some firms give no opening or processing time (Finotive, Blueberry, BrightFunded, FXIFY and Audacity in part). There I assumed 2 to 3 working days. FTMO says 1 to 4 business days; since 29 Dec the slow case uses 4, at $10K and $100K.
+
+## The $25K step at the ten other accounts (31 Dec)
+The same choice as in [your plan](1_DASHBOARD.md#new-on-31-december-a-choice-once-youve-been-paid): if an account fails after your first payout, in the first 300 days, and $500 of your payouts is left after all fees, buy FundingPips' $25K ($255) next. Money after the first year, after card and payout fees, with money for two tries:
+
+| First account at | Average now | **Average with the step** | Change | Typical now | Typical with the step |
+|---|---|---|---|---|---|
+| AIFO 2-Step | $2,793 / $3,775 | **$3,746 / $4,922** | +34% / +30% | $1,687 / $3,551 | $1,992 / $4,586 |
+| CMC Direct | $2,789 / $3,423 | **$3,631 / $4,267** | +30% / +25% | $1,890 / $3,218 | $1,987 / $3,588 |
+| Audacity 2-Step | $2,624 / $3,683 | **$3,551 / $4,651** | +35% / +26% | $1,567 / $3,504 | $1,656 / $4,075 |
+| Finotive 1-Phase | $2,318 / $3,287 | **$3,435 / $4,571** | +48% / +39% | $1,406 / $3,480 | $1,496 / $4,261 |
+| WSFunded Ultra | $2,035 / $2,713 | **$3,068 / $3,800** | +51% / +40% | $1,367 / $2,699 | $1,547 / $3,576 |
+| FTMO Swing (£10,000) | $2,458 / $3,230 | **$2,952 / $3,912** | +20% / +21% | $1,579 / $3,065 | $1,677 / $3,594 |
+| FXIFY Pay Later | $1,787 / $2,207 | **$2,878 / $3,627** | +61% / +64% | $1,427 / $1,920 | $1,668 / $2,878 |
+| Blueberry Prime | $2,043 / $2,694 | **$2,842 / $3,519** | +39% / +31% | $1,138 / $2,766 | $871 / $3,265 |
+| BrightFunded | $1,857 / $2,471 | **$2,806 / $3,583** | +51% / +45% | $807 / $2,189 | $634 / $3,237 |
+| Blueberry Flex | $1,275 / $1,601 | **$1,813 / $2,190** | +42% / +37% | $503 / $1,223 | $278 / $1,410 |
+
+- First payout day and own cash don't change. Years below zero: between 0.6 points fewer and 0.8 points more.
+- **The typical year gets lower at both Blueberrys and BrightFunded** in a market like 2016-23. There I wouldn't do it.
+- "Now" means: if the first account fails before any payout, the second one is FundingPips' $10K.
 
 ## After card and payout fees (29 Dec)
 Same $10K accounts, with 2.5% card fee on every purchase and $10 plus 2% off every payout (my assumption for a typical card and bank).

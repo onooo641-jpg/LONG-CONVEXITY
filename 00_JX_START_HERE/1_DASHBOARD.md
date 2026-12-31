@@ -53,15 +53,35 @@ From the first $154, with one account that grows after one year. RM10,000 is abo
 | 14 days after the first funded trade, then 14 days after each payout | Ask for the payout if there is at least $100 of profit | You. The PC tells you the day (new) |
 | First payout is booked | 1.1% risk. New challenges trade every morning again | PC |
 | Payouts are $308 more than all fees | Back to 1.4% risk | PC |
-| Account fails while $616 or more ahead | The $111 account (3% daily limit) | PC tells you; ask Claude before you buy |
+| Account fails in the first 300 days and at least $500 of your payouts is left | **Your choice (new):** the $25K for $255, or another $10K ([figures](#new-on-31-december-a-choice-once-youve-been-paid)) | PC tells you: don't press Reset yet, ask Claude |
+| Account fails later in the year while $616 or more ahead | The $111 account (3% daily limit) | PC tells you; ask Claude before you buy |
 | Two tries fail without a payout | Stop, your $154 is used. Then [decide about a third one](#if-both-tries-fail) | PC tells you |
 | One year after the first purchase, and the account fails | Buy the next one at **Audacity** (2-Step): $25K at $1,755 ahead, $50K at $2,961, $100K at $4,941 | PC tells you; ask Claude before you buy |
 | December 2027 | New half-day calendar for 2028 | PC tells you; Claude makes it |
 
 Only you can buy, reset, log in and press the payout button. How FundingPips books a payout in MT5 is not confirmed yet: if the money has arrived and `BOT STATUS.txt` still says "before the first payout", double-click START once.
 
+## New on 31 December: a choice once you've been paid
+**Nothing to do now, and nothing changes before your first payout.** If the account fails after that and at least **$500 of your payouts is left** after all fees, the next account can be FundingPips' **$25K for $255** (the one with the 3% daily limit) instead of another $10K. Payouts pay for it, not your pocket.
+
+| Your first year | As planned | **With the $25K step** |
+|---|---|---|
+| Average | $2,809 / $3,754 | **$3,657 / $4,706** |
+| Typical | $2,635 / $3,808 | **$2,830 / $4,554** |
+| Below zero after a year | 29% / 13% | 29% / 13% |
+| First payout, own cash | as in the table above | the same |
+| Typical, if the bot's wins are 10% smaller | $1,430 / $2,696 | $1,343 / $3,126 |
+| After three years, with the growth at Audacity, average | $58,483 / $88,188 | $60,511 / $89,983 |
+
+- **I'd take it.** But it missed my strictest check by a little: in the weakest case the typical year is $87 lower. And 29% / 27% of the years end worse than planned, typically by $336 / $198. So it isn't counted in the plan's figures, and you decide when it happens. ("As planned" differs a little from the other tables because these are other random draws.)
+- **Only in the first 300 days after buying.** From day 270 on, only payouts may pay for a new account.
+- **The bigger step, $50K for $353, is not my advice.** It earns more in the first year ($5,013 / $5,951), but nothing extra after three years, and in the weakest case the typical year drops to $207.
+- **Your PC speaks up at the right moment:** "Do NOT press Reset yet, ask Claude first". The two settings files are ready.
+- **The ten other $10K accounts gain the same way:** +20% to +64% on average, first payout and own cash unchanged ([table](3_ALL_FIRMS_ONE_ACCOUNT.md#the-25k-step-at-the-ten-other-accounts-31-dec)).
+- **Not found this time: a faster first payout or less own cash.** I read all 321 bigger accounts that $154 can buy, and tested a trade on the 8:30 news ([what failed](4_WHAT_FAILED.md)).
+
 ## New on 30 December: your first year
-**Your plan stays as it is, and it still earns the most in the first year of all eleven accounts for the money you put in.** No other setting or firm I tried on 30 and 31 December (624 accounts at other firms) is a usable improvement ([what failed](4_WHAT_FAILED.md)). What does count is clicking on time:
+**Your plan stays as it is, and it still earns the most in the first year of all eleven accounts for the money you put in.** No other setting or firm I tried on 30 and 31 December (624 $10K accounts and 321 bigger ones) is a usable improvement before your first payout ([what failed](4_WHAT_FAILED.md)). What does count is clicking on time:
 
 | If you click late | Money in the first year |
 |---|---|
@@ -312,6 +332,7 @@ Because you put in $154 and FundingPips puts up the $10,000. The dollars themsel
 - The profit isn't a calculation bug as far as I can test: two separate programs agree on the trades (all 2,804 days) and on the account money.
 
 ## Later, once payouts come in
+- **In the first 300 days:** if the account fails and $500 of your payouts is left, you can choose the $25K ([figures](#new-on-31-december-a-choice-once-youve-been-paid)).
 - **After one year:** if the account fails and you are $1,755 or more ahead, buy a bigger one at Audacity ([table](#new-on-30-december-a-better-second-year)). If Audacity isn't possible by then, FundingPips' own bigger accounts from $2,295 ahead ([details](7_OLDER_RESULTS.md#one-account-only-grow-after-one-year-27-dec-passed-at-seven-firms)).
 - **A second $10K account:** from payouts only ([best order](7_OLDER_RESULTS.md#two-10k-accounts-best-order-26-dec), older figures).
 

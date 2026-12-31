@@ -72,3 +72,26 @@ Same rule as amendment 5. **Grid:** versions 2% a day 1.67% / 1.4% and 3% a day 
 - Main cases (2016-23 slow, quick, 2024-26 slow, quick): average +30 / +35 / +25 / +26%, typical +7 / +14 / +20 / +20%, losing years +0.2 / +0.3 / +0.1 / 0.0 points, two years +42 to +48%, first payout day and own cash the same; bigger accounts' payouts x 0.7: +3 to +6%. **All bars of stage 2 met.**
 - Added bar: typical year with winners 10% smaller on 2016-23 1,343 against 1,430 (-6%); years with at least $500 with fills 1 point worse on 2016-23 -2.1 points (limit -2).
 **So nothing is adopted automatically.** Both versions stay as a described choice for the time after the first payout: the small step (above) and the big step of amendment 3 (average +57 to +88%, typical +15 to +46%, but 76 instead of 1,399 in that weak case). The search for a bigger next account in the first year is closed.
+
+## Repeat runs (31 Dec)
+Both judgements repeated: identical. The hand-over check gives 0 of 300 histories different with the reset discounts off and 296 of 300 with them on, so it can fail (`nextbig_check_20261231.txt`). Page table: both versions on the same histories, seeds 3011-3018 (`nextbig_page_20261231.txt`).
+
+## Description, not a test: the two steps at the ten other $10K accounts (seeds 3023-3026, 1,000 histories a cell, slow, `nextbig_others_20261231.txt`)
+Check with the step off against today's plan: 0 of 100 different at nine accounts, 12 and 11 of 100 at AIFO, whose single free retry is granted again to each account here (`nextbig_others_check_20261231.txt`).
+- **Small step:** average first year +20 to +61% (2016-23) and +21 to +64% (2024-26), first payout day and own cash the same (within $1), losing years -0.6 to +0.8 points. Typical year in 2016-23 higher at seven (+$89 to +$305), lower at Blueberry Prime (-$267), Blueberry Flex (-$226) and BrightFunded (-$173); in 2024-26 higher at all ten (+$187 to +$1,048).
+- **Big step:** average +34 to +127%, but the typical year in 2016-23 is $170 to $1,777 lower at nine of ten.
+
+## Description, not a test: the step in the first year, then the agreed growth at Audacity (three years, seeds 3028-3031, 4,000 histories a cell, slow, `nextbig_grow_20261231.txt`)
+Step off = the agreed plan: 0 of 300 different, step on: 219 and 209 (`nextbig_grow_check_20261231.txt`). After day 365 the agreed plan runs unchanged.
+| | after 1 year | after 2 years | after 3 years | typical, 1 / 2 / 3 years | below zero |
+|---|---|---|---|---|---|
+| 2016-23 agreed plan | 2,800 | 23,891 | 58,483 | 2,655 / 10,299 / 49,181 | 29.1% |
+| 2016-23 small step | 3,580 | 25,761 | 60,511 | 2,782 / 11,767 / 53,089 | 29.6% |
+| 2016-23 big step | 4,939 | 26,446 | 58,076 | 3,042 / 14,292 / 48,933 | 28.1% |
+| 2024-26 agreed plan | 3,658 | 34,964 | 88,188 | 3,751 / 27,706 / 89,441 | 13.5% |
+| 2024-26 small step | 4,526 | 36,898 | 89,983 | 4,405 / 30,369 / 91,987 | 13.7% |
+| 2024-26 big step | 5,751 | 34,502 | 83,819 | 5,274 / 28,698 / 84,081 | 13.0% |
+
+Correction before anything was quoted: the first run ended every history after 1,032 days, so the third year was about 10% too low in all arms (52,033 instead of 58,483 for the agreed plan). Years 1 and 2 were not affected. `paths_y` now stops with an error in that case; no other script had it.
+
+**So the small step does not hurt the later growth; the big step loses its lead there.** The small step is the one offered to Jx; it is his choice, made only after the first payout, when an account fails with at least about $492 ($255 plus card cost plus $231) of payout money left. On Jx's pages and in the PC message this is rounded to $500. Settings files: `fundingpips3pct25k_challenge` and `_funded`.

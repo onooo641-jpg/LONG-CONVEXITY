@@ -1,0 +1,20 @@
+Finotive 1-Phase 10K       16-23: no step 0, small step 100 of 100 differ from today's plan
+Finotive 1-Phase 10K       24-26: no step 0, small step 100 of 100 differ from today's plan
+Blueberry Prime 10K        16-23: no step 0, small step 100 of 100 differ from today's plan
+Blueberry Prime 10K        24-26: no step 0, small step 100 of 100 differ from today's plan
+Blueberry Flex 10K         16-23: no step 0, small step 98 of 100 differ from today's plan
+Blueberry Flex 10K         24-26: no step 0, small step 99 of 100 differ from today's plan
+WSFunded Ultra 10K         16-23: no step 0, small step 100 of 100 differ from today's plan
+WSFunded Ultra 10K         24-26: no step 0, small step 100 of 100 differ from today's plan
+BrightFunded 10K           16-23: no step 0, small step 100 of 100 differ from today's plan
+BrightFunded 10K           24-26: no step 0, small step 100 of 100 differ from today's plan
+FXIFY Pay Later 200K 10K   16-23: no step 0, small step 100 of 100 differ from today's plan
+FXIFY Pay Later 200K 10K   24-26: no step 0, small step 100 of 100 differ from today's plan
+FTMO Swing 10K             16-23: no step 0, small step 100 of 100 differ from today's plan
+FTMO Swing 10K             24-26: no step 0, small step 100 of 100 differ from today's plan
+AIFO 2-Step 10K            16-23: no step 12, small step 100 of 100 differ from today's plan
+AIFO 2-Step 10K            24-26: no step 11, small step 100 of 100 differ from today's plan
+CMC Direct 10K             16-23: no step 0, small step 100 of 100 differ from today's plan
+CMC Direct 10K             24-26: no step 0, small step 100 of 100 differ from today's plan
+Audacity 2-Step 10K        16-23: no step 0, small step 100 of 100 differ from today's plan
+Audacity 2-Step 10K        24-26: no step 0, small step 100 of 100 differ from today's plan

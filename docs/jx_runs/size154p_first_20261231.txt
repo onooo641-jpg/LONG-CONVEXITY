@@ -1,0 +1,13 @@
+plan C:  3,141 (typical  3,482) | paid 77.2% | day  84 | own cash  117 | below zero  26% | two years  7,321
+best average     PRIME $50K 0.80% 0.65% close at +5% every morning    689 (typical   -154) | paid 28.4% | day 730 | own cash  147 | below zero  79% | two years  1,268
+best average     PRIME $50K 0.80% 0.30% close at +5%             662 (typical   -154) | paid 33.2% | day 730 | own cash  138 | below zero  69% | two years  1,212
+best average     PRIME $50K 0.80% 0.80% close at +5% every morning    657 (typical   -154) | paid 29.6% | day 730 | own cash  145 | below zero  79% | two years  1,254
+most often paid  PRIME $50K 0.30% 0.65% close at +5%             616 (typical   -154) | paid 38.4% | day 730 | own cash  139 | below zero  63% | two years  1,033
+most often paid  PRIME $50K 0.30% 0.80% close at +5%             497 (typical   -154) | paid 38.4% | day 730 | own cash  138 | below zero  63% | two years    913
+most often paid  PRIME $50K 0.30% 0.30% close at +5%             509 (typical   -154) | paid 37.2% | day 730 | own cash  140 | below zero  63% | two years    896
+best average     PRIME $100K 0.80% 0.80% close at +5%          1,128 (typical   -113) | paid 19.2% | day 730 | own cash  113 | below zero  82% | two years  2,280
+best average     PRIME $100K 0.80% 0.65% close at +5%          1,080 (typical   -113) | paid 19.2% | day 730 | own cash  113 | below zero  82% | two years  2,109
+best average     PRIME $100K 0.80% 0.30% close at +5%            993 (typical   -113) | paid 21.6% | day 730 | own cash  113 | below zero  80% | two years  1,831
+most often paid  PRIME $100K 0.65% 0.30%                         736 (typical   -113) | paid 21.6% | day 730 | own cash  113 | below zero  80% | two years  1,395
+most often paid  PRIME $100K 0.65% 0.30% close at +5%            804 (typical   -113) | paid 21.6% | day 730 | own cash  113 | below zero  80% | two years  1,544
+most often paid  PRIME $100K 0.65% 0.30% close at +7%            735 (typical   -113) | paid 21.6% | day 730 | own cash  113 | below zero  80% | two years  1,394
