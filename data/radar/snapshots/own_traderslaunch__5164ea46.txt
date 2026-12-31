@@ -1,4 +1,4 @@
-FAQ - Traders Launch | Traders Launch
+FAQ | Traders Launch
 Futures Crypto
 Use Code 2027
 Holiday Sale: 30% Off All Accounts Use Code 2027
@@ -32,6 +32,7 @@ The evaluation is a one-time fee from $99 to $599, depending on account size, se
 See Pricing
 Are there any activation fees or hidden costs?
 No. You pay the evaluation fee once. There is no activation fee when you pass, no recurring charge once you're SimFunded, and no hidden cost at any stage.
+What an Evaluation Costs
 Are there any restricted countries?
 Yes. Traders Launch does not accept traders from Crimea, Afghanistan, Central African Republic, Congo (Brazzaville), Democratic Republic of Congo, Cuba, Guinea, Haiti, Iran, Iraq, North Korea, Libya, Mali, Myanmar (Burma), Russia, Somalia, South Sudan, Sudan, Syria, Ukraine, Venezuela, and Yemen.
 Terms of Service
@@ -46,7 +47,7 @@ See Pricing
 Is there a maximum time limit to pass?
 Yes. The evaluation window is 60 days. If you haven't passed by day 60 but you're above 50% of your profit target, you get a free 30-day extension automatically, at no extra cost. SimFunded accounts have no time limit once you're funded.
 Is there a minimum number of trading days?
-No minimum on futures plans: if you reach the target while staying above your drawdown floor, you pass, even on day one. A plan card that shows a minimum has one. SimFunded accounts have no minimum number of trading days before you request a payout.
+No minimum on futures plans: you pass when you reach the target while staying above your drawdown floor. The session profit limit still sets the pace. At 40% of the target per session, a Premium evaluation takes at least 3 sessions; at 50%, a Static one takes at least 2. A plan whose card shows no session limit can be passed on day one. A plan card that shows a minimum has one. SimFunded accounts have no minimum number of trading days before you request a payout.
 How does the drawdown work?
 End-of-day only. Moves up, never down. Locks at your starting balance.
 Drawdown by size Size Standard 60% / 80% Legacy NYC
@@ -55,6 +56,7 @@ $200K $2,000 $1,000
 $300K $3,000 $2,000
 Account equity EOD drawdown floor Starting balance Profit target No plan uses intraday trailing drawdown. The level never moves during a session, but it applies in real time: if your balance, counting open profit and loss, is at or below the level at any moment, the account fails at that moment.
 Daily loss limit. If your plan has one, it is on your plan card. The card says what happens when you reach it.
+See a Worked Example
 What is the 40% rule?
 During the evaluation, your profit in one session cannot go above 40% of the profit target (50% on static plans). When you reach it, positions are closed and trading pauses until the next session. It is not a breach. The 40% rule does not apply in your SimFunded account.
 Are there inactivity rules?
@@ -117,7 +119,7 @@ $300K $3,000 $2,000
 Then sign your contract and complete KYC to move into your payout-eligible SimFunded account.
 Payouts 3
 What are the payout rules?
-You can request a payout once your SimFunded account is above +1% profit from its starting balance. You keep the profit split of the plan you chose at purchase: 60% or 80% on standard accounts, 55% or 80% on Legacy NYC and earlier 55% accounts. There is no consistency rule once you're SimFunded. Minimum: $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own. You can request one payout every 24 hours. Don't trade that account until we confirm the payout is finalized and trading can resume. There is no cap on a single payout and no cap on the total you can earn. Reaching $100,000 puts you among our top traders, and we want to get to know you. When your earnings with us reach $100,000 in total (the gross amount of your finalized payouts, before the profit split and including payouts partly applied to purchases or left unpaid, each counted once, plus the profit on your SimFunded accounts, including open positions), we may invite you to a call with our team, by video or phone, at a time that suits you; we offer times within 5 business days. If we offer no time within that period, trading resumes. A delay caused by our scheduling or availability alone is not your failure to attend and does not permit closure or forfeiture on that ground. Until the call, we may close (flatten) your open positions at the market price and pause trading on your trading accounts. Payout requests stay open to you during the pause and are handled as usual. A position we close counts on your account like any other trade, and the inactivity rule does not run during the pause. On the call we go over your trading with you and talk about how we can work with you from here, which can include an upgrade such as a larger account or other terms, offered separately and in writing. After the call, trading resumes under these rules. The call does not close your account or change its size or its rules, and payout requests are handled under these rules as usual. If you decline or fail to attend the call within 30 days of our invitation despite reasonable times offered by us, we may close your trading accounts and pay out the profit eligible for a payout under these rules. As with any account matter, we confirm that we are speaking with the account holder.
+On Premium futures, you can request a payout once your SimFunded account is above +1% profit from its starting balance. On Static, all SimFunded profit counts toward a payout. You keep the profit split of the plan you chose at purchase: 60% or 80% on standard accounts, 55% or 80% on Legacy NYC and earlier 55% accounts. There is no consistency rule once you're SimFunded. Minimum: $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own. You can request one payout every 24 hours. Don't trade that account until we confirm the payout is finalized and trading can resume. There is no cap on a single payout and no cap on the total you can earn. Reaching $100,000 puts you among our top traders, and we want to get to know you. When your earnings with us reach $100,000 in total (the gross amount of your finalized payouts, before the profit split and including payouts partly applied to purchases or left unpaid, each counted once, plus the profit on your SimFunded accounts, including open positions), we may invite you to a call with our team, by video or phone, at a time that suits you; we offer times within 5 business days. If we offer no time within that period, trading resumes. A delay caused by our scheduling or availability alone is not your failure to attend and does not permit closure or forfeiture on that ground. Until the call, we may close (flatten) your open positions at the market price and pause trading on your trading accounts. Payout requests stay open to you during the pause and are handled as usual. A position we close counts on your account like any other trade, and the inactivity rule does not run during the pause. On the call we go over your trading with you and talk about how we can work with you from here, which can include an upgrade such as a larger account or other terms, offered separately and in writing. After the call, trading resumes under these rules. The call does not close your account or change its size or its rules, and payout requests are handled under these rules as usual. If you decline or fail to attend the call within 30 days of our invitation despite reasonable times offered by us, we may close your trading accounts and pay out the profit eligible for a payout under these rules. As with any account matter, we confirm that we are speaking with the account holder.
 Read the Payout Rules
 How and when do I get paid?
 You can request one payout every 24 hours, counted from your last accepted request. The limit is per trader, across all your accounts. We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request. Methods: crypto, ACH bank transfer and wire.
@@ -148,13 +150,16 @@ Evaluations
 Futures
 Crypto
 Pricing
+What It Costs
 Rules
 Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
+Drawdown Explained
 FAQ
 Company
+About
 Results
 Affiliates
 Facts

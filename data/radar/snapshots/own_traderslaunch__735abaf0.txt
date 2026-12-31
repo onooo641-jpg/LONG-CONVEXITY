@@ -32,95 +32,113 @@ Real paid payouts from the last 30 days, biggest first.
 Largest Payout Shown $5,723.12
 Payout Schedule Every business day
 WANG L.
-19 d ago
+20 d ago
 $5,723.12
 Matthew M.
-6 d ago
+7 d ago
 $5,189.40
 Dung L.
-27 d ago
+28 d ago
 $5,049.02
 Michael B.
-24 d ago
+25 d ago
 $4,088.80
 DeAndre P.
-19 d ago
+20 d ago
 $4,030.59
 shunrong C.
-28 d ago
+29 d ago
 $3,845.79
-Teodoro S.
-21 d ago
-$2,942.40
 Yongce J.
-11 d ago
-$2,785.27
+19 h ago
+$3,614.03
+Teodoro S.
+22 d ago
+$2,942.40
 Brad L.
-27 d ago
+28 d ago
 $2,756.80
-Michael M.
-14 h ago
-$590.69
-YANI W.
-9 h ago
-$360.90
-SAMAN N.
-14 h ago
-$300
-WEICHENG Z.
-14 h ago
-$208.32
-Yufeng X.
+Jisheng R.
+19 h ago
+$926.59
+yuxian J.
+16 h ago
+$800
+Steve H.
+10 h ago
+$776.38
+YA L.
+12 h ago
+$648.90
+Shuqi W.
+15 h ago
+$500.67
+youssef M.
 13 h ago
-$206.87
-wenjun Z.
-9 h ago
-$138.77
+$316.10
+Norcoreyell R.
+19 h ago
+$253.73
+WEICHENG Z.
+12 h ago
+$179.88
+simone B.
+15 h ago
+$161.39
 WANG L.
-19 d ago
+20 d ago
 $5,723.12
 Matthew M.
-6 d ago
+7 d ago
 $5,189.40
 Dung L.
-27 d ago
+28 d ago
 $5,049.02
 Michael B.
-24 d ago
+25 d ago
 $4,088.80
 DeAndre P.
-19 d ago
+20 d ago
 $4,030.59
 shunrong C.
-28 d ago
+29 d ago
 $3,845.79
-Teodoro S.
-21 d ago
-$2,942.40
 Yongce J.
-11 d ago
-$2,785.27
+19 h ago
+$3,614.03
+Teodoro S.
+22 d ago
+$2,942.40
 Brad L.
-27 d ago
+28 d ago
 $2,756.80
-Michael M.
-14 h ago
-$590.69
-YANI W.
-9 h ago
-$360.90
-SAMAN N.
-14 h ago
-$300
-WEICHENG Z.
-14 h ago
-$208.32
-Yufeng X.
+Jisheng R.
+19 h ago
+$926.59
+yuxian J.
+16 h ago
+$800
+Steve H.
+10 h ago
+$776.38
+YA L.
+12 h ago
+$648.90
+Shuqi W.
+15 h ago
+$500.67
+youssef M.
 13 h ago
-$206.87
-wenjun Z.
-9 h ago
-$138.77
+$316.10
+Norcoreyell R.
+19 h ago
+$253.73
+WEICHENG Z.
+12 h ago
+$179.88
+simone B.
+15 h ago
+$161.39
 From the Community
 Payout Certificates, in Traders' Own Words
 Screenshots traders have shared with us, with the caption they wrote.
@@ -213,13 +231,16 @@ Evaluations
 Futures
 Crypto
 Pricing
+What It Costs
 Rules
 Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
+Drawdown Explained
 FAQ
 Company
+About
 Results
 Affiliates
 Facts

@@ -101,7 +101,6 @@ Instant Funded FAQ
 Instant Funded FAQ
 All FAQs
 Trading
-Lightning Plan
 Platforms
 TradingView
 DXTrade

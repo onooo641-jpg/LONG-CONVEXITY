@@ -101,7 +101,6 @@ Educational Course
 Educational Course
 All FAQs
 Trading
-Lightning Plan
 Platforms
 TradingView
 DXTrade

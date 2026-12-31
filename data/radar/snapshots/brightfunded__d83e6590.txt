@@ -7,7 +7,7 @@ Getting Started
 Futures vs CFD: which one is for me?
 Futures vs CFD: which one is for me?
 A side-by-side comparison of BrightFunded Futures and BrightFunded CFD, and a quick way to choose.
-Updated today
+Updated yesterday
 Table of contents
 BrightFunded offers two separate programs: Futures and CFD . They use different markets, platforms and rules. This guide helps you choose the one that fits how you trade.
 Note: The 2x Payout Cap and 3 Day Payout Cycle addons are no longer sold for new purchases. Active accounts that already have the removed addons keep them, and can use the reset to continue with them. This change only affects new purchases.
@@ -67,8 +67,8 @@ Not sure which one to choose? Contact our Support team and tell us how you like 
 GET FUNDED!
 Related Articles
 What is BrightFunded Futures?
-How does the Evaluation work?
 BrightPlus vs BrightCore: which plan is right for me?
+Max Loss Limit explained
 Futures glossary
 What changes between Evaluation and SIM Funded?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃

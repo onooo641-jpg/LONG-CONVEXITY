@@ -210,13 +210,16 @@ Evaluations
 Futures
 Crypto
 Pricing
+What It Costs
 Rules
 Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
+Drawdown Explained
 FAQ
 Company
+About
 Results
 Affiliates
 Facts

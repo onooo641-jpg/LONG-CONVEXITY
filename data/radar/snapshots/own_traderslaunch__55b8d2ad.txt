@@ -23,6 +23,7 @@ See Crypto Pricing
 01 Evaluation Rules
 One-step evaluation
 24/7 crypto trading
+Profit in one day cannot go above 25% of the profit target
 Minimum 4 trading days
 60-day maximum time limit to pass
 At least 1 trade in any 7 days; an evaluation with no trade for 7 days in a row is breached
@@ -36,23 +37,23 @@ No activation fees
 No additional fees once funded
 Payouts and funded account restrictions are subject to program rules and Terms
 03 Account Sizes
-Each account is a one-step evaluation with a one-time fee.
+Each account is a one-step evaluation with a one-time fee. A sale can lower the list price; checkout shows the price you pay before you buy.
 $5,000 account
-One-Time Fee $20
+List Price $20
 Profit Target $200
 Max Drawdown $200
 Leverage 5x
 $10,000 account
-One-Time Fee $69
+List Price $69
 Profit Target $500
 Max Drawdown $500
 Leverage 5x
 $20,000 account
-One-Time Fee $199
+List Price $199
 Profit Target $1,500
 Max Drawdown $1,500
 Leverage 5x
-Crypto account sizes with one-time fee, profit target, max drawdown and leverage Account One-Time Fee Profit Target Max Drawdown Leverage
+Crypto account sizes with list price, profit target, max drawdown and leverage Account List Price Profit Target Max Drawdown Leverage
 $5,000 $20 $200 $200 5x
 $10,000 $69 $500 $500 5x
 $20,000 $199 $1,500 $1,500 5x
@@ -66,13 +67,16 @@ Evaluations
 Futures
 Crypto
 Pricing
+What It Costs
 Rules
 Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
+Drawdown Explained
 FAQ
 Company
+About
 Results
 Affiliates
 Facts

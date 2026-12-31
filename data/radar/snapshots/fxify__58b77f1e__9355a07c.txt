@@ -101,7 +101,6 @@ DXTrade
 DXTrade
 All FAQs
 Trading
-Lightning Plan
 Platforms
 TradingView
 DXTrade

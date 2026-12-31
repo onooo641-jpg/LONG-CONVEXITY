@@ -84,13 +84,15 @@ In this article
 Payout And Withdrawal Are Two Steps
 How Long It Takes
 When You Can Ask For A Payout
+Weekly And Any Time Payouts For VIP Traders
 How CTI Compares
 Where We Send Your Money
 Eight Years Of Paying Traders
-Three Traders We Paid
+Case Studies
+What Traders Say About Our Payouts
 Can CTI Refuse A Payout?
-Check Us Yourself
-Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how long it takes, how we compare with other firms, and three traders who got paid.
+Ask Other Traders
+Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how long it takes, how we compare with other firms, and what traders say about their payouts.
 Payout And Withdrawal Are Two Steps
 Payout: your profit moves from your trading account to your Wallet in the dashboard. Before we approve it, we check that the account followed the rules.
 Withdrawal: the money moves from your Wallet to your bank account or crypto wallet. This is when you get paid.
@@ -107,7 +109,24 @@ Program First payout Later payouts
 2-Step Challenge After 7 profitable days Last 5 days of the month
 Instant Funding , fully funded After 5 profitable days 14th or 15th, and the last 5 days of the month
 Direct Funding After 5 profitable days 14th or 15th, and the last 5 days of the month
-A day is profitable when you close at least 0.5% profit. Once you reach 10% profit, you don’t have to wait for these dates. VIP traders get paid more often: every week at Bronze, and any time at Silver. You can find all conditions in our Help Center .
+A day is profitable when you close at least 0.5% profit. Once you reach 10% profit, you don’t have to wait for these dates. You can find all conditions in our Help Center .
+Weekly And Any Time Payouts For VIP Traders
+When you keep getting payouts, you can move up to Bronze and Silver in our VIP program . You get paid more often, and your profit share goes up to 100%. This is the same on every program:
+Funded trader
+Monthly
+or twice a month
+Up to 80%
+profit share
+VIP Bronze
+Weekly
+payouts
+90%
+profit share
+VIP Silver
+Any time
+payouts
+100%
+profit share
 How CTI Compares
 This is when you can ask for your first payout on a funded account:
 Firm 1-Step 2-Step Instant account
@@ -128,21 +147,30 @@ Eight Years Of Paying Traders
 CTI has paid funded traders since 2018. Many prop firms have opened and closed in that time. We are still here, with the same two founders, Daniel Martin and Martin Najat.
 In 2018, we had one program. We called it the Evaluation, and today you know it as Instant Funding. There was no challenge to pass first. Challenges became popular in the industry later, so we added the 1-Step and 2-Step. When an older trader story on our website says “CTI Evaluation”, it means Instant Funding.
 Today, more than 100,000 traders in over 178 countries have joined CTI. In 2025, we were named Most Trusted Prop Firm at the Funded Trading Awards. You can meet the team on our About Us page .
-Three Traders We Paid
-Vil: $8,400 in 2023
+Case Studies
+Vil: $8,400 Payout In 2023
 Vil worked in hospitality and lost his job in the pandemic. He learned to day trade, got a $100,000 CTI account and made $10,000 in one week. His payout was $8,400. Read Vil’s story
-Emmanuel: $7,000 in 2022
+Emmanuel: $7,000 Payout In 2022
 Emmanuel lost his first $50,000 account because he traded too much. He went through his old trades for two months and found that 60% of them didn’t fit his own rules. Then he came back and got a $7,000 payout. Read Emmanuel’s story
-Long: about $6,000 in 2022
+Long: About $6,000 Payout In 2022
 Long, from Vietnam, lost a lot of money in crypto in 2017. He taught himself to trade trends with tight stop losses, and his payout was about $6,000. Read Long’s story
 These are the results of three people, not a promise of what you will earn.
 Payout Certificates On Video
+What Traders Say About Our Payouts
+These traders wrote about their payouts on Trustpilot and Google:
+Sajeewa, Australia, May 2026: asked for a payout after 7 profitable days, and the money arrived within 24 hours. Trustpilot
+Abdelrahman, Egypt, February 2026: got the payouts in less than 48 hours. Trustpilot
+Riyadh, Bangladesh, February 2026: got paid from a funded account, and liked the clear system and the support. Trustpilot
+Tojika, 2024: says that CTI does pay out, and is one of the more professional prop firms. Google
+Highly Rated
+Google Rating
+Our newest 4 and 5 star reviews, live from Trustpilot:
+Trustpilot
+Read all our reviews on Trustpilot and Google .
 Can CTI Refuse A Payout?
-Yes. We refuse a payout when the account broke a trading rule or doesn’t meet the payout conditions yet. If your program only allows your own EA, we can also ask you to prove that the EA is yours.
-We refuse a withdrawal when the bank or crypto account is not in your name, or when your payment details are missing. If you don’t understand a decision, ask our support team for the reason.
-Check Us Yourself
-Don’t only trust our own page. Read our newest reviews on Trustpilot , ask traders in our Discord , and watch the trader interviews on our YouTube channel .
-Our programs are provided by City Traders Imperium Limited (company number 15969, Comoros Union). Our academy courses are provided by CTI FZCO (company number DSO-FZCO-21340, Dubai).
+Yes, when a trader breaks the rules. Examples are hedging between accounts, trading as a group, copying other traders and gambling with one big trade. These trading methods are not allowed at CTI, and this protects the traders who follow the rules.
+Ask Other Traders
+Don’t only trust our own page. Ask traders about their payouts in our Discord , and watch the trader interviews on our YouTube channel .
 Martin Najat
 Co-Founder & Chief Executive Officer
 7+ years in prop-firm operations, MBA, BSc Banking and Finance
@@ -160,12 +188,14 @@ In this article
 Payout And Withdrawal Are Two Steps
 How Long It Takes
 When You Can Ask For A Payout
+Weekly And Any Time Payouts For VIP Traders
 How CTI Compares
 Where We Send Your Money
 Eight Years Of Paying Traders
-Three Traders We Paid
+Case Studies
+What Traders Say About Our Payouts
 Can CTI Refuse A Payout?
-Check Us Yourself
+Ask Other Traders
 Categories
 Market News
 Forex Education

@@ -98,7 +98,7 @@ BrightCore
 Prefer payouts unlocked by winning days instead of a buffer and fresh profit
 BrightCore
 Want a payout cycle of only 3 winning days
-BrightCore with the 3 Day Payout Cycle addon
+The 3 Day Payout Cycle addon is no longer sold for new purchases. Accounts that already have it keep it, also on a reset. For a new purchase, BrightCore payouts are every 5 winning days, and BrightPlus has daily payouts.
 Frequently asked questions
 Is the profit target different?
 No. It is 6% of the account on both plans.

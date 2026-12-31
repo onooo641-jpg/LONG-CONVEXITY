@@ -1,0 +1,216 @@
+[Pass Now, Pay Later Plan] What are the rules? | FXIFY
+We use essential cookies to make the site work. With your permission we also use
+cookies to measure traffic and to show you relevant ads. Non-essential cookies stay off until you
+allow them, and you can change your choice at any time from "Cookie settings" in the footer.
+Analytics
+Advertising
+Ad measurement
+Personalised ads
+Functional
+Always on
+Security
+Always on
+Preferences
+Reject all
+Let me choose
+Allow all
+Privacy Policy
+USA
+UK
+Europe
+Canada
+Skip to content
+Crypto NEW
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+NEW27
+SAVE WITH OUR EXCLUSIVE PROMOS
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+NEW YEAR SALE: 27% OFF ALL PROGRAMS + ALL ADDONS FREE
+Expires: 12th January 2027
+NEW27
+English
+Português
+Español
+Get Funded
+English
+Português
+Español
+Login / Register
+Home
+Free Trading Course
+One Phase
+Two Phase
+Three Phase
+Instant Funding
+Pass Now, Pay Later
+Become a Partner
+Resources
+Blog Fast Payouts Backed By A Broker How It Works Newsroom
+FAQs
+Contact
+Free Trading Course
+Programs
+One Phase
+Two Phase
+Three Phase
+Instant Funding
+Crypto
+Pass Now, Pay Later
+Support
+Support Hub
+FAQs
+Contact Us
+Careers
+Resources
+Blog
+Newsroom
+Fast Payouts
+Backed by a Broker
+How It Works
+Become a Partner
+Login / Register
+Get Funded
+FAQs /
+All FAQs
+All FAQs
+Everything you need to know about our platform, evaluations and how to set up your FXIFY™ account.
+All FAQs
+Crypto Accounts
+DXTrade
+Educational Course
+General
+Getting Started
+Instant Funded FAQ
+Instant Funding Lite FAQ
+Orders & Billing
+Payouts
+Platforms
+Rules
+Trading
+TradingView
+Two Phase PRO
+Do you still need help?
+Everything you need to know about our platform, evaluations and how to set up your FXIFY™ account.
+S p e a k t o u s
+FAQs
+/
+All FAQs
+/
+[Pass Now, Pay Later Plan] What are the rules?
+[Pass Now, Pay Later Plan] What are the rules?
+The MAX and Daily Drawdown apply to both: Challenge and Funded Phase:
+The MAX Drawdown is a Trailing Type of 8%: It works the same way as any other Trailing Drawdown is offered by FXIFY.
+It is calculated by taking the high water mark ( the highest balance the account has ever reached) minus 8% of the initial balance to find the MAX Trailing Drawdown level.
+The MAX Drawdown will stop trailing – it will LOCK at the initial balance if either of the below happens (whichever happens first):
+A payout was processed
+If the profit made, brings the balance +8% of the initial balance. ( example: 10 000 initial balance, 8% of 10 000 is 800. If balance goes to 10 800)
+Daily Drawdown of 4%: This is calculated based on the balance recorded at the end of the previous day (at 5PM EST time).
+1% MAX Daily PnL per Symbol which applies only on the Funded Phase :
+The overall risk for either Closed or Floating PnL ( Equity), should not exceed 1% of the Initial Balance per symbol, in a single day. Each symbol is tracked and compared to the 1% limit separately .
+How the 1% limit is calculated:
+• Losing trades are summed up: The system adds together all losing trades on a given symbol for the day—both open (floating) and closed trades.
+• Winning trades do NOT offset losses: Any profitable trades made on that symbol during the day do not reduce or offset your recorded losses. The limit is always 1% of the initial balance.
+Net result evaluation (Profit + Commission + Swap): Each trade is evaluated on its net result:
+Swap is included in the calculation.
+Commission is added when a trade closes .
+If a closed trade’s net result is positive , the entire trade (including its commission) is excluded and does not offset losses.
+If a trade’s commission turns a small profit into a net loss , that net loss is counted toward the symbol’s daily limit.
+• Per-symbol separation: Each trade’s commission and loss count only toward its own symbol. Reaching the limit on one symbol (e.g., XAUUSD) does not stop you from trading other symbols (e.g., XAUEUR or EURUSD).
+Important scenarios to watch out for:
+• A trade can breach when it closes due to commission: Because commission is added upon closing, your total loss on a symbol can jump once you close a position.
+Example ($1,000 limit of a $100,000 account): A trade sitting at a -$995 floating loss with $6 (1 lot) in commission counts as $995 while open. Once closed, the $6 commission is added, making the total loss $1,001 —which triggers a hard breach .
+• A small winning trade can count as a loss: If commission exceeds your gross profit, the trade becomes a net loss.
+Example: A trade that closes with $2 in profit and $3 in commission counts as a -$1 loss toward that symbol’s daily limit.
+• Multiple trades add up:
+Example ($10,000 initial balance = $100 limit per symbol): If you close a trade on XAUUSD for a -$40 total loss (net loss + commission fees + swap fees), you have $60 of loss allowance remaining on XAUUSD for the rest of the day (across both open and closed trades). Even if you make a $50 winning trade on XAUUSD, your remaining allowance stays at $59.99 . You can lose up to $99.99 total on XAUUSD for the day without breaching; exceeding $100 results in a hard breach.
+If any of the above 3 rules is breached, the account fails.
+Was this FAQ helpful?
+Yes No
+Recommended questions
+We don't have any recommendations for this question....
+All FAQs
+Crypto Accounts
+DXTrade
+Educational Course
+General
+Getting Started
+Instant Funded FAQ
+Instant Funding Lite FAQ
+Orders & Billing
+Payouts
+Platforms
+Rules
+Trading
+TradingView
+Two Phase PRO
+Do you still need help?
+Everything you need to know about our platform, evaluations and how to set up your FXIFY™ account.
+S p e a k t o u s
+FXIFY Solutions Limited ( FXIFY )
+142, Central Street, Clerkenwell, London, United Kingdom, EC1V 8AR
+Cookie settings
+Contacts
+Support Portal
+Live Chat
+Contact
+FAQs
+Become a Partner
+Important Links
+Trader Dashboard
+Competitions
+Jobs
+Purchase Assessment
+Programs
+How It Works
+One Phase
+Two Phase
+Three Phase
+Instant Funding
+Community
+Official Discord Community
+Official Twitter Community
+Official Facebook Community
+Official Instagram Community
+Documents
+Privacy Policy
+USA
+UK
+EU
+Canada
+AU
+FXIFY Solutions Limited is a registered company in the United Kingdom (Company No. 14451720), with its registered office at 142 Central Street, Clerkenwell, London, United Kingdom, EC1V 8AR, operating as a payment agent.
+All information provided on this website is intended for educational purposes only and is not directed at residents of any jurisdiction where such distribution or use would be contrary to local laws or regulations.
+The content on this site does not constitute investment advice, business recommendations, investment opportunity analysis, or any form of general recommendation regarding the trading of financial instruments and is intended for users 18 years and older. Before engaging in trading, ensure you fully understand the risks involved and, if necessary, seek independent financial advice.
+Restricted Jurisdictions: We do not establish accounts to residents of certain jurisdictions including the United States, Zimbabwe, Iran, Iraq, North Korea, Somalia, Vietnam, Burundi, Central African Republic, Ivory Coast, Liberia, Libya, Sudan, Cuba, Syria, Afghanistan, Yemen, Palestine, Myanmar, Nicaragua, Congo Republic, Crimea, Democratic Republic of Congo, Eritrea, Guinea, Guinea-Bissau, Papua New Guinea, South Sudan, Vanuatu, Venezuela, Algeria, Russia, Belarus, Kenya and Ghana and / or any particular country or jurisdiction where such distribution or use would be contrary to local law or regulation. This website is intended for users who are 18 years and older.
+JOIN US NOW!
+JOIN US NOW!
+JOIN US NOW!
+GET EARLY ACCESS TO UPCOMING OFFERS
+*By submitting this form, you agree to receive marketing emails from FXIFY.
+NOTIFY ME

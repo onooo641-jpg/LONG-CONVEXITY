@@ -120,46 +120,46 @@ $39
 $78
 5K
 $17
-$36
+$28
 8K
 $59
 $118
 10K
-$33
-$65
+$48
+$107
 15K
-$79
+$71
 $157
 25K
-$79
-$158
+$108
+$240
 50K
-$154
-$308
+$161
+$357
 100K
 Popular
 $99
-$239
-$478
+$296
+$657
 150K
 $379
 $758
 200K
-$599
-$1198
+$521
+$1157
 250K
 $832
 $1663
 300K
-$1199
-$2398
+$748
+$1663
 400K
-$1499
-$2998
+$1049
+$2330
 News Trading
 Weekend Holding
 Unlimited Trading Period
-Challenge & Funded Resets
+Challenge Resets
 Profit Target Phase 1
 10%
 Profit Target Phase 2
@@ -167,13 +167,13 @@ Profit Target Phase 2
 Maximum Daily Loss
 3%
 Maximum Loss (Static)
-6%
-Consistency
-NO
-Leverage
-Up to 1:100
-Rewards
 5%
+Consistency
+15%
+Leverage
+1:50
+Rewards
+90% Bi-weekly
 Split
 5%
 Account Lifespan
@@ -186,7 +186,7 @@ Maximum Payout
 3% of initial balance
 Floating Loss Limit
 i
-Turn on Floating Loss for a lower fee. Open trades must stay within 1% floating loss.
+The fee is lower with the 1% Floating Loss Limit on. You can switch it on or off. Open trades must stay within 1% floating loss.
 Off
 1%
 Minimum Trading Days
@@ -195,16 +195,15 @@ Mandatory Profit Buffer
 None
 5%
 6%
-2 Step
+Instant Hero
 One-time fee
-$99
+$296
 NEWYEAR50 45% OFF
-$478.00
-100k Account
+$657
+100K Account
 Get Funded
 Listed on
 TradingPilot
-4.7
 Trading Revolutionized. Don’t Risk your own Money
 How It Works
 Trade with our simulated Capital and get paid real Rewards
@@ -295,7 +294,7 @@ GFT Points
 Loyalty rewarded
 TRADE UP TO $2M, GET PAID 100% ON DEMAND
 Get Funded
-4.8 Stars from 5k verified Reviews
+4.8 Stars from 17K+ verified Reviews
 Security matters
 100% Own GFT Technology
 Enjoy the best Traders Dashboard in the World on all devices
@@ -324,7 +323,7 @@ FAQ
 Contact
 Loved. Trusted. United by Greatness.
 Join the 1.1M+ Traders who trust GFT
-4.8 Stars from 5k verified Reviews
+4.8 Stars from 17K+ verified Reviews
 A game changer for traders. I've been trading for years, and this is by far the best experience I've had with a prop firm. The platform is stable, the support team is always available, and the profit split is one of the best in the industry.
 Marie
 The best prop firm to trade for the long term. What really fascinated me to join The GFT was the mouth-watering scaling program. Best scaling program I saw so far.. and that's the main purpose I started my journey here. Also that the CEO and the team are very supportive. I highly recommend GFT from the bottom of my heart. And if you want to succeed in your trading path, check out their scaling plan.. that would tell you all you NEED!!

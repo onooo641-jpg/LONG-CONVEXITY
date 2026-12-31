@@ -15,7 +15,7 @@ English
 Português (Brasil)
 TradeDay rules and fees
 TradeDay is a futures prop firm founded in 2020 and based in Chicago. You pay a one-time fee for an evaluation account, pass it by reaching the profit target within the rules, then trade a funded account and keep up to 90% of profits. This page lists every fee, rule and payout term.
-Last updated: 23 December 2026
+Last updated: 30 December 2026
 At a glance
 No monthly subscription and no activation fee. You pay once per evaluation.
 Two programs: Quick Pay and Fast Pass.
@@ -26,7 +26,7 @@ Up to a 90/10 profit split in Funded Live.
 Up to 50 micro contracts on Quick Pay $50k, $100k and $150k accounts.
 Run up to 10 accounts at once, counted across all account types, with up to 5 in Funded Sim and 5 in Funded Live.
 Fees
-Each evaluation is a one-time fee. There is no monthly subscription, and no activation fee when you pass. CoPilot, an optional trading tool in the members area, is a separate subscription at $24 a month. Trading commissions are charged per side at the broker's rate with no TradeDay markup, for example $2.88 for ES and $0.95 for MES. Funded Live accounts pay CME professional market data fees of $156 per exchange per month. There is no reset fee: to retry a failed evaluation, you buy a new one.
+Each evaluation is a one-time fee. There is no monthly subscription, and no activation fee when you pass. CoPilot, an optional trading tool in the members area, is a separate subscription at $24 a month. Trading commissions are charged per side at the broker's rate with no TradeDay markup, for example $2.88 for ES and $0.95 for MES. On evaluation and Funded Sim accounts the commission is simulated, at the same rate as Funded Live. For Funded Live accounts only, there are also CME professional market data fees of $156 per exchange per month. There is no reset fee: to retry a failed evaluation, you buy a new one.
 Account size Program Drawdown Current price
 $25k Quick Pay Intraday trailing $39
 $25k Quick Pay End of day $49
@@ -59,10 +59,10 @@ Profit split 50/50 up to $4,000 net profit, then 80/20; 90/10 in Funded Live 80/
 Minimum payout $250 $250
 Time to first payout Day one (minimum 1 day) 5 profitable days, not necessarily in a row, each above $100 to $250 depending on account size
 Payout buffer None None
-Maximum payout per cycle No maximum payout No maximum payout
+Maximum payout per cycle No maximum payout 50% of account balance, up to $750 on $25k, $1,500 on $50k, $1,875 on $100k and $2,250 on $150k
 Processing time Most requests within 24 hours Most requests within 24 hours
-The 90/10 split starts in Funded Live. Quick Pay: each Funded Sim account is reviewed when its gross profit (profit plus payouts taken) reaches $10,000. Trading pauses, profit above $10,000 is removed, and in most cases the trader moves to Funded Live, which can take up to 10 business days. Fast Pass: TradeDay may move a trader who shows consistency to Funded Live before their 5th payout request. Funded Live accounts carry the market data fee listed under Fees, and traders in Germany, or in Canada outside Ontario, can trade Funded Sim only.
-Payouts are paid through Riseworks, by bank wire (free in the US, $15 international) or crypto ($2.50 plus gas on L1, free on L2). Funded Sim traders request a payout from the dashboard, and Funded Live traders email fundedtrader@tradeday.com . Requests before 5:30 pm CT are processed within 24 hours on business days. Fast Pass needs 5 qualifying profitable days before each request. There is no maximum payout on either program. The Quick Pay 50/50 and 80/20 tiers are worked out per account.
+The 90/10 split starts in Funded Live. Quick Pay: each Funded Sim account is reviewed when its gross profit (profit plus payouts taken) reaches $10,000. Trading pauses, profit above $10,000 is removed, and in most cases the trader moves to Funded Live, which can take up to 10 business days. Fast Pass: the trader moves to Funded Live no later than their 5th payout, or sooner depending on their consistency. Funded Live accounts carry the market data fee listed under Fees, and traders in Germany, or in Canada outside Ontario, can trade Funded Sim only.
+Payouts are paid through Riseworks, by bank wire (free in the US, $15 international) or crypto ($2.50 plus gas on L1, free on L2). Funded Sim traders request a payout from the dashboard, and Funded Live traders email fundedtrader@tradeday.com . Requests before 5:30 pm CT are processed within 24 hours on business days. Fast Pass needs 5 qualifying profitable days before each request, and each payout is limited to 50% of the account balance, up to the cap for the account size in the table. These Fast Pass caps apply to accounts opened from 26 July 2026. Quick Pay has no maximum payout, and its 50/50 and 80/20 tiers are worked out per account.
 Position limits
 Limits are set by account size and program.
 Account size Quick Pay Fast Pass (starting size)
@@ -95,7 +95,7 @@ Privacy Policy
 ›
 Cookie Policy
 ›
-Accessibilty Statement
+Accessibility Statement
 Follow Us
 Excellent
 Based on 1000s of reviews
@@ -107,7 +107,7 @@ Permitted Products: Clients may only trade the permitted products listed on our 
 ‍
 Risk Disclosure: Futures trading involves substantial risk of loss and is not appropriate for all investors. Past performance is not necessarily indicative of future results. The risk of loss in trading can be substantial and you should carefully consider whether such trading is suitable for you in light of your financial condition.
 ‍
-Evaluation Challenge Disclaimer: The trader pass rate of the evaluation program was 36% between Januaury 2026 and June 2026. The evaluation is a realistic simulation of trading under actual market conditions and is difficult to pass even for experienced traders. Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Evaluation Challenge Disclaimer: The trader pass rate of the evaluation program was 36% between January 2026 and June 2026. The evaluation is a realistic simulation of trading under actual market conditions and is difficult to pass even for experienced traders. Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
 Simulated Trading – CFTC Rule 4.41: Simulated or hypothetical trading programmes are subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will achieve profits or losses similar to those shown.
-Refund Policy: All subscription fees are non-refundable except where required by law. Please review our full Refund Policy on our website.
+Refund Policy: All fees are non-refundable except where required by law. Please review our full Refund Policy on our website.
 TradeDay LLC is not registered with the SEC or CFTC as a broker-dealer, investment advisor, futures commission merchant, or commodity trading advisor.

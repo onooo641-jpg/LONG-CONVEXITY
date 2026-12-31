@@ -7,7 +7,7 @@ Getting started
 After the Evaluation: identity verification and signing your agreement
 After the Evaluation: identity verification and signing your agreement
 What happens after you hit your target.
-Updated over 2 weeks ago
+Updated over 3 weeks ago
 Table of contents
 After you pass the Evaluation, identity verification is usually reviewed within about 24 working hours. If your identity verification is already approved, your Elite Account is created as soon as you meet all the requirements for passing. Then sign the Elite Account Access Agreement to activate it. The Elite plan has no activation charge.
 Identity verification rules
@@ -17,7 +17,6 @@ Identity verification is reviewed every time an account is upgraded. If two or m
 If Veriff can't accept your document, the upgrade waits until you provide one it supports.
 Related Articles
 How FuturesElite works
-Elite checkout options
 Scalping rules
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents

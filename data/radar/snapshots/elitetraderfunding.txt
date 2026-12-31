@@ -234,7 +234,7 @@ Max drawdown $500 Static
 Min trading days to pass 5
 Full Static rules
 $ 13 M+ paid out to traders since February 2022
-Average payout $1,802
+Average payout $1,801
 Median time to first payout 31 days after passing
 Paid more than once 59 % of paid traders
 Payout requests Reviewed every business day

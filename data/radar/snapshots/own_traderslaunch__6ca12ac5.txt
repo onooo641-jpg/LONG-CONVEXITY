@@ -6,10 +6,10 @@ Traders Launch How It Works Results Affiliates FAQ Join Discord
 Sign In Get Funded
 Payout Rules
 Daily Payout Requests
-You can request one payout every 24 hours, counted from your last accepted request. The limit is per trader, across all your accounts. Futures funded accounts are eligible once the account is above +1% profit. Minimum: $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own. We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request. There is no cap on a single payout and no cap on the total you can earn. When your earnings with us reach $100,000 in total, we may invite you to a call with our team. Until the call, we may pause trading on your trading accounts. Payout requests stay open to you during the pause.
+You can request one payout every 24 hours, counted from your last accepted request. The limit is per trader, across all your accounts. Premium futures: you can request a payout once your SimFunded account is above +1% profit. Static futures: all profit on your SimFunded account is eligible, with a $200 minimum per request, measured before your split. Minimum: $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own. We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request. There is no cap on a single payout and no cap on the total you can earn. When your earnings with us reach $100,000 in total, we may invite you to a call with our team. Until the call, we may pause trading on your trading accounts. Payout requests stay open to you during the pause.
 Last reviewed December 8, 2026
 Payout Requests One every 24 hours per trader
-Futures Eligibility SimFunded account above +1%
+Futures Eligibility Premium: SimFunded account above +1%. Static: all SimFunded profit.
 Minimum Request $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own.
 Answer and Payment We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request.
 Payout Policy No cap, and an invitation at $100,000
@@ -23,7 +23,8 @@ On This Page
 See Trader Results
 01 Key Points
 One payout request every 24 hours per trader, across all accounts
-Futures funded accounts are eligible once above +1%
+Premium futures: you can request a payout once your SimFunded account is above +1% profit
+Static futures: all profit on your SimFunded account is eligible, with a $200 minimum per request, measured before your split
 Minimum: $200 of profit above your payout line per request, measured before your split. Each account must meet the minimum on its own.
 While a request is open. Do not trade that account until we confirm the payout is finalized, the gross deduction and applicable drawdown adjustment are complete, and trading may resume.
 We answer in up to two business days (approved, declined, or on hold while we review it) and start the payment within up to two business days of approval, except for any part you chose to be paid later; we start that payment within up to two business days of approving your later request.
@@ -49,13 +50,16 @@ Evaluations
 Futures
 Crypto
 Pricing
+What It Costs
 Rules
 Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
+Drawdown Explained
 FAQ
 Company
+About
 Results
 Affiliates
 Facts

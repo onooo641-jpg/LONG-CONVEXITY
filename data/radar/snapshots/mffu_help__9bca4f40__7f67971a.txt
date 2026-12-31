@@ -7,7 +7,7 @@ Trading Platforms
 DEEPCHART: Login Instructions
 DEEPCHART: Login Instructions
 Deepchart/Deepdom Download and Connection Guide
-Updated yesterday
+Updated this week
 Table of contents
 Getting started into Deepchart is a straightforward process. Simply click the Platforms button from your MFFU dashboard , select Deepchart, and you will be directed to log in to the dxFeed web platform.
 When you click the link, you will be prompted to log in with your platform credentials, which MyFunded Futures will send you via e-mail.

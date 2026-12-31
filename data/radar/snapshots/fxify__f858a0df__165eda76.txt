@@ -108,7 +108,6 @@ General
 Getting Started
 Instant Funded FAQ
 Instant Funding Lite FAQ
-Lightning Plan
 Orders & Billing
 Payouts
 Platforms
@@ -138,7 +137,6 @@ General
 Getting Started
 Instant Funded FAQ
 Instant Funding Lite FAQ
-Lightning Plan
 Orders & Billing
 Payouts
 Platforms

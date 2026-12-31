@@ -75,7 +75,7 @@ By Martin Najat
 ·
 October 22, 2025
 ·
-Updated December 29, 2026
+Updated December 31, 2026
 ·
 9 min read
 Reading mode
@@ -125,9 +125,9 @@ Recognition & Support
 VIP members gain access to priority support channels with faster response times. All tiers receive certificates of achievement and free 1-on-1 performance coaching.
 Silver+ members receive physical CTI merchandise delivery, while Gold members become “part of the team” with institutional-level trading conditions.
 Profit Splits that Grow with You
-Standard Instant Funding accounts begin with 80% profit splits . The VIP program creates a clear progression of tiered increases that reward consistency and longevity.
+Instant Funding starts with a 50% profit split . It grows to 70% when your account is fully funded, and to 80% at the next level. The VIP program creates a clear progression of tiered increases that reward consistency and longevity.
 Baseline vs. Tiered Increases:
-Standard : 80% profit split (industry competitive)
+Standard : up to 80% profit split
 Bronze VIP : 90% profit split (+10 percentage points)
 Silver VIP : 100% profit split (+20 percentage points)
 Gold VIP : 100% profit split + potential guaranteed salaries
@@ -138,7 +138,7 @@ On $30,000 total yearly profits:
 100% split : Keep $30,000 annually (+$6,000 difference)
 The progression from standard to Silver VIP means keeping $6,000 more per year on the same trading performance. A 25% increase in take-home profits that quickly offsets any evaluation fees and compounds nicely as account sizes scale.
 Payout Enhancements for Instant Funding
-Standard Instant Funding accounts are paid twice a month (mid-month and end of month), with the first withdrawal available after 5 profitable trading days.
+Standard Instant Funding accounts are paid twice a month (mid-month and end of month), with the first payout available after you reach 10% profit and then 5 profitable days.
 Payout Frequency Upgrades
 Standard : Fixed payout dates, monthly on challenges and twice a month on Instant and Direct Funding
 Bronze VIP : Weekly payout option
@@ -146,7 +146,7 @@ Silver VIP : On-demand/anytime payouts
 Gold VIP : Customized payout schedules plus salary options
 Processing Times & Methods
 All payouts are paid within 24 hours of approval, with VIP accounts in many instances receiving same-day processing.
-Payment methods include bank transfers (no fees), PayPal, and cryptocurrency. VIP members may access additional payment options and higher withdrawal limits.
+We send payouts by bank transfer or crypto, and CTI takes no payout fee.
 Cash-Flow Scenarios
 Weekly and on-demand funded account payouts solve the biggest challenge in prop trading: irregular income . Instead of waiting until month-end to access profits, Bronze VIPs can withdraw weekly, while Silver VIPs access funds immediately upon closing profitable trades.
 For active day traders generating consistent daily profits, on-demand payouts mean treating your prop account like a business checking account – profits flow directly to personal finances without artificial delays.
@@ -158,7 +158,7 @@ This upward spiral is precisely what separates career traders from evaluation pa
 Bridging the “No Fee Refund” Gap
 One difference with CTI’s Instant Funding program is that the upfront fee is non-refundable . Unlike our 1-Step and 2-Step Challenge, where the fee is refunded when you reach 10% profit on your funded account, Instant Funding is pay-to-play : you purchase direct access to capital without any trial phase.
 At first glance, this might seem like a disadvantage, but CTI’s VIP Program is designed to more than offset that cost over time.
-The clearest offset comes from profit splits. A standard Instant Funding account begins at 80%. Once you achieve Bronze VIP, that share jumps to 90%, and at Silver, you keep 100% of profits .
+The clearest offset comes from profit splits. A standard Instant Funding account grows from 50% to 80%. Once you achieve Bronze VIP, that share jumps to 90%, and at Silver, you keep 100% of profits .
 On just $10,000 of profit, the difference between 80% ($8,000 take-home) and 100% ($10,000 take-home) is already $2,000 – easily covering most account fees.
 Add in CTI’s 30% discount on all future programs once Bronze is reached, and the upfront investment becomes a stepping stone rather than a sunk cost.
 Gold VIP goes even further with the possibility of a guaranteed 12-month salary on top of trading profits.
@@ -186,13 +186,13 @@ Experienced Traders Seeking Partnership
 Veteran traders tired of transactional prop firm relationships. Gold VIP benefits approach true business partnerships rather than simple capital rental agreements.
 FAQs
 Do VIP perks apply to Instant Funding accounts from day one?
-No. All Instant Funding traders start on the standard payout schedule and 80% profit split. VIP perks, such as weekly or on-demand payouts and higher splits, unlock only after you qualify for Bronze and above.
+No. All Instant Funding traders start on the standard payout schedule and a 50% profit split, which grows to 80%. VIP perks, such as weekly or on-demand payouts and higher splits, unlock only after you qualify for Bronze and above.
 How do I qualify, and how long does it take?
 Bronze requires at least four months of active, funded trading , four reward payouts of 4% profit each, and no breaches.
 Silver requires maintaining Bronze for another four months, hitting four payouts at 3% profit each, and reaching maximum allocation.
 Gold requires maintaining Silver for four months and processing four more payouts at 2% profit.
 Are payouts truly weekly/on-demand? Are there any minimums/fees?
-Yes. Bronze VIPs can withdraw weekly, and Silver VIPs have on-demand withdrawals. Standard Instant Funding accounts are paid twice a month, with the first withdrawal after 5 profitable trading days. Payouts are paid within 24 hours of approval. Bank transfers are fee-free; PayPal and crypto may carry service/network fees.
+Yes. Bronze VIPs can withdraw weekly, and Silver VIPs have on-demand withdrawals. Standard Instant Funding accounts are paid twice a month, with the first payout after 10% profit and then 5 profitable days. Payouts are paid within 24 hours of approval. We send them by bank transfer or crypto, and CTI takes no payout fee.
 Do higher splits apply to all my accounts?
 Yes. VIP status is tied to the trader, not the account. If you reach Bronze, Silver, or Gold, those profit splits and payout schedules apply across any CTI program you hold, including Instant Funding, Direct Funding, and challenge accounts.
 Can VIP status be lost?
@@ -244,8 +244,8 @@ What Is a Prop Firm?
 What Is a Prop Firm? The Ultimate Guide A prop firm, short for proprietary trading firm, is a company that gives traders…
 18 min read
 CTI Payout Proof: Real Trader Success Stories & Timeline
-“Show me the money.” That’s what skeptical traders ask on Reddit and Telegram when evaluating prop firms. Fair enough—you’ve seen the horror…
-8 min read
+Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how…
+5 min read
 Keep reading
 CTI vs Prop Firms
 CTI vs Vest Markets: Direct Funding Compared

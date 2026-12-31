@@ -497,14 +497,14 @@ Most markets are open 24 hours a day, 7 days a week, including weekends. Some st
 Terms ref: cl. 2.1 "Trading Day", 41
 What happens to my positions over a weekend or market pause?
 They stay open and keep paying or receiving funding. QT is not responsible for price moves, gaps or breaches that happen while you hold through a pause, a weekend or thin liquidity.
-Terms ref: cl. 41.3, 48.1
+Terms ref: cl. 41.3 , 48.1
 Does my fill price always match the screen?
 Not always. Fills are simulated from Hyperliquid data. If a fill could not realistically have been achieved in Hyperliquid's real order book, because of its size, the liquidity at the time or the speed, QT may void the trade and its profit.
 Terms ref: cl. 40.5
 4.4 Leverage, margin and liquidation
 What leverage can I use?
 It varies by market and is shown on the Arca Trader platform. The leverage shown when you open a position is the one that applies to it. QT may change maximum leverage on notice, and in extreme conditions may cut it at once, including on open positions.
-Terms ref: cl. 42.1, 42.2
+Terms ref: cl. 42.1 , 42.2
 How much can the market move before my drawdown is gone?
 Not much. Your drawdown is 3% of the initial balance. If you use your whole balance at a given leverage, the adverse price move that uses up all 3% is roughly 3% divided by the leverage, before fees and funding:
 Leverage used on full balance Price move that uses the full 3% drawdown
@@ -514,7 +514,7 @@ Leverage used on full balance Price move that uses the full 3% drawdown
 10x 0.30%
 12x 0.25%
 Size your positions so that a normal move against you cannot reach the floor.
-Terms ref: Important notices, cl. 42.3
+Terms ref: Important notices , cl. 42.3
 What is a liquidation?
 If the margin supporting an open position falls below what Arca Trader needs to keep it open, the platform closes it automatically. The loss, and any fee on it, counts towards your profit and loss and the drawdown.
 Terms ref: cl. 43.1 , 43.2

@@ -351,7 +351,8 @@ How do I withdraw my payout from a Live Funded Account?
 An FTMO Live Funded Trader can request a payout from a Live Funded Account once the Safety Net is cleared and the conditions outlined on the Trading Objectives and Rules page are met. Please familiarise yourself with those payout conditions to understand them all and prevent violating the Maximum Drawdown by requesting a full withdrawal.
 When you are moved to a Live Funded Account, we will inform you how to submit your Payout requests. Each Payout request is subject to FTMO’s approval.
 Payouts from a Live Funded Account are paid out in USD by default, and the minimum payout amount is $20 . For bank wire payouts, clients residing outside the United States can change the payout currency to EUR, GBP, CHF, CAD, AUD or CZK. The exchange rate is shown in the Client Area during the withdrawal process. Clients residing in the United States can receive bank wire payouts in USD only.
-Available payout methods are: Wise , Revolut bank wire , and instant withdrawal via Visa Direct and Mastercard Send (Mastercard Send is not available for US clients) and withdrawal via cryptocurrencies . FTMO does not charge any additional commissions for payouts. However, the payment provider, bank, or cryptocurrency network may charge a transaction fee, so the amount you receive may be lower.
+Available payout methods are: Wise , Revolut bank wire , instant withdrawal via Visa Direct and Mastercard Send , and withdrawal via cryptocurrencies .
+Clients residing in the United States can receive payouts only via bank wire or cryptocurrencies .
 Available cryptocurrencies (and networks) for the withdrawals for non-US-residing clients are:
 Bitcoin (BTC)
 Ethereum (ETH)
@@ -362,6 +363,7 @@ Available cryptocurrencies (and networks) for the withdrawals for US residing cl
 USDC (ETH, Solana)
 USDG (ETH, Solana)
 Additionally, all US-based clients must have submitted the appropriate IRS Form (W-9) and provide proof of ownership for the US bank account where they wish to receive their payout.
+FTMO does not charge any additional commissions for payouts. However, the payment provider, bank, or cryptocurrency network may charge a transaction fee, so the amount you receive may be lower.
 Please bear in mind that you are solely responsible and liable for the payment of any and all taxes, levies, or fees that apply to you in relation to your FTMO Futures Live Funded Account under the applicable laws and regulations. FTMO is neither able nor authorised to provide any tax advice or instructions.
 How does the FTMO Refer & Save program work?
 Why should I join FTMO?

@@ -230,16 +230,16 @@ If prohibited trading practices are detected at FuturesElite, the account may be
 Giveaway accounts Rules
 Giveaway accounts follow the same guidelines and rules as all other accounts. The only difference is in the payout cap, which is set at 2%, the profit target at 8% and the days between payouts set at 21, regardless of the plan or account size, and the consistency is set at 50% and set only in the challenge phase of your account.
 Challenges
-FuturesElite - Nitro - 1-Step - 25K $137.00
+FuturesElite - Nitro - 1-Step - 25K $171.00
 FuturesElite - Prime - 1-Step - 25K $96.00
 FuturesElite - Elite - With DLL - 1-Step - 150K $294.40
 FuturesElite - Elite - With DLL - 1-Step - 100K $244.80
 FuturesElite - Elite - With DLL - 1-Step - 50K $128.00
 FuturesElite - Elite - With DLL - 1-Step - 25K $79.20
 FuturesElite - Elite - Without DLL - 1-Step - 25K $99.00
-FuturesElite - Nitro - 1-Step - 150K $328.00
-FuturesElite - Nitro - 1-Step - 100K $240.00
-FuturesElite - Nitro - 1-Step - 50K $152.00
+FuturesElite - Nitro - 1-Step - 150K $410.00
+FuturesElite - Nitro - 1-Step - 100K $300.00
+FuturesElite - Nitro - 1-Step - 50K $190.00
 Payout Policy
 Instant Accounts Profit split
 90% (100% option at checkout, +25% on price)

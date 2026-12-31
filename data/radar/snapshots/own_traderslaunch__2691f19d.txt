@@ -1,0 +1,109 @@
+End-of-Day Drawdown Explained | Traders Launch
+Futures Crypto
+Use Code 2027
+Holiday Sale: 30% Off All Accounts Use Code 2027
+Traders Launch How It Works Results Affiliates FAQ Join Discord
+Sign In Get Funded
+Guide
+End-of-Day Drawdown Explained
+An end-of-day drawdown is a balance level your account must stay above. It is set once a session, from your closing balance, so it never follows your highs during the session.
+Last reviewed December 28, 2026
+When It Moves Once a session, at the close
+Direction Up only
+Where It Locks Your starting balance
+When It Counts At every moment, open profit and loss included
+This Page Covers Premium futures accounts
+Intraday Trailing None
+On This Page
+01 How the Level Moves
+02 A Worked Example
+03 What Still Ends the Account
+04 How Much Room Each Account Has
+05 After You Pass
+06 Static Accounts Work Differently
+07 Related Pages
+See Pricing
+01 How the Level Moves
+The level starts below your starting balance by the drawdown amount of your account.
+At the end of each session we take your closing balance and subtract the drawdown amount. If the result is higher than the level, the level moves up to it.
+It never moves down, so a losing session does not change it.
+It locks when it reaches your starting balance.
+Account equity EOD drawdown floor Starting balance Profit target 02 A Worked Example
+A $100,000 account has a $1,000 drawdown, so the level starts at $99,000. These numbers are made up to show the rule.
+First session close
+Closing Balance $100,600
+Level for the Next Session $99,600
+What Happened The level moves up with the close
+Second session close
+Closing Balance $100,400
+Level for the Next Session $99,600
+What Happened A losing session. The level stays
+Third session close
+Closing Balance $101,200
+Level for the Next Session $100,000
+What Happened The level reaches the starting balance and locks
+Fourth session close
+Closing Balance $101,900
+Level for the Next Session $100,000
+What Happened Locked. More profit no longer moves it
+How the drawdown level follows four closing balances Session Close Closing Balance Level for the Next Session What Happened
+First $100,600 $99,600 The level moves up with the close
+Second $100,400 $99,600 A losing session. The level stays
+Third $101,200 $100,000 The level reaches the starting balance and locks
+Fourth $101,900 $100,000 Locked. More profit no longer moves it
+03 What Still Ends the Account
+No plan uses intraday trailing drawdown. The level never moves during a session, but it applies in real time: if your balance, counting open profit and loss, is at or below the level at any moment, the account fails at that moment. In the example, an open loss that takes the balance to $99,000 in the first session ends the account, even if the price comes back a minute later.
+04 How Much Room Each Account Has
+$100,000 account size
+Drawdown Amount $1,000
+First Level $99,000
+Profit Target $2,000
+$200,000 account size
+Drawdown Amount $2,000
+First Level $198,000
+Profit Target $4,000
+$300,000 account size
+Drawdown Amount $3,000
+First Level $297,000
+Profit Target $6,000
+Drawdown amount and first level for each Premium futures account Account Size Drawdown Amount First Level Profit Target
+$100,000 $1,000 $99,000 $2,000
+$200,000 $2,000 $198,000 $4,000
+$300,000 $3,000 $297,000 $6,000
+05 After You Pass
+The buffer account follows the same drawdown rule.
+A Premium SimFunded account starts at the account size plus the buffer, with the level fixed at the account size.
+At finalization, the approved gross payout is deducted from your simulated account balance once, and any applicable drawdown adjustment on your plan card is applied. Unless your plan card says otherwise, a payout does not raise your drawdown level.
+06 Static Accounts Work Differently
+Static futures accounts have no end-of-day drawdown. Their level is a fixed level below the starting balance that never moves: $500 on $25,000, $1,000 on $50,000, $2,000 on $100,000.
+07 Related Pages
+Rules The drawdown rule in full
+Futures Rules Every evaluation and SimFunded rule on one page
+What a Futures Evaluation Costs The fee, and what is free
+Compare Accounts
+Drawdown, profit target and one-time fee for each account size.
+See Pricing
+Traders Launch Futures and crypto evaluations with daily payouts.
+Evaluations
+Futures
+Crypto
+Pricing
+What It Costs
+Rules
+Trading and Payout Rules
+Futures Rules
+Crypto Rules
+Payout Rules
+Drawdown Explained
+FAQ
+Company
+About
+Results
+Affiliates
+Facts
+Evaluation and funded accounts operate in a simulated trading environment. Payouts are real. Trading futures and crypto involves substantial risk of loss and is not suitable for every trader. Passing an evaluation does not guarantee funding, and payouts are not guaranteed; all payouts are subject to program rules. See terms .
+Traders Launch LLC · 1700 Market Street Suite 1005, Philadelphia, PA 19103
+© 2026 Traders Launch LLC . All rights reserved.
+Privacy Policy
+Terms of Service
+Your Privacy Choices

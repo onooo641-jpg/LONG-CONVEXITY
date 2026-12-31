@@ -1,0 +1,576 @@
+Crypto Fund Trader - FAQ
+[ MENU ]
+[ Programas ] NEW
+[ Cómo funciona ]
+[ Afiliados ]
+[ Soporte
+]
+Blog
+FAQ
+Contacto
+Preguntas frecuentes
+Términos y condiciones
+Política de reembolso
+Proof of Scholarship
+Programa de afiliados
+Herramientas teóricas
+Blog
+CFT x Bybit
+Elige tu desafío
+Torneos gratuitos
+Match - Trader Platform
+Terminal web MT5
+Plataforma BYBIT
+Contáctanos
+Cookies
+Auditoría KYC
+Política de privacidad
+Ranking competitivo
+[ RANK ]
+[ PANEL ]
+FAQs
+PREGUNTAS FRECUENTES
+×
+Empezar
+¿Qué es Crypto Fund Trader?
+Crypto Fund Trader es una empresa de evaluación de trading simulado que ofrece a los traders la oportunidad de demostrar sus habilidades mediante diferentes programas de evaluación.
+Los traders que cumplan con los requisitos del programa podrán optar a una cuenta financiada simulada con hasta 300.000 $ de capital virtual y podrán ser elegibles para recibir recompensas basadas en su rendimiento.
+¿Cómo empiezo?
+Para empezar, elige el programa de evaluación que mejor se adapte a tu estilo de trading desde la sección de Programas y completa tu compra.
+Una vez completada tu compra, recibirás las credenciales de tu cuenta en unos minutos. Después de eso, podrás iniciar sesión, empezar a operar y trabajar para completar los requisitos de la evaluación.
+If you selected the CFT Terminal:
+If you don't have a CFT account yet, you will receive an email with your dashboard login credentials.
+If you already have a CFT account, you will receive a confirmation email that redirects you to your dashboard.
+Once in your dashboard ( https://app.cryptofundtrader.com/login ), go to the Terminal section to access the CFT Terminal and start trading.
+¿Qué es la evaluación?
+La evaluación es un desafío de trading simulado diseñado para poner a prueba tus habilidades de trading, gestión de riesgo y capacidad para seguir las reglas del programa.
+Después de completar con éxito los requisitos de la evaluación, podrás optar a la fase final y ser elegible para recibir recompensas basadas en tu rendimiento.
+¿Qué tamaños de cuenta están disponibles?
+Crypto Fund Trader ofrece diferentes tamaños de cuentas simuladas según el programa seleccionado. Cada tamaño de cuenta tiene su propio precio, reglas y requisitos de evaluación.
+Available account sizes may vary by program, including 1-Phase (Classic, Pro and Turbo), 2-Phase, and any special programs offered
+from time to time.
+Para consultar los tamaños de cuenta y precios más actualizados, visita la sección de Programas.
+¿Puedo obtener recompensas con Crypto Fund Trader?
+Nos centramos en evaluar a traders con talento. Cualquier trader que supere con éxito nuestra evaluación y cumpla con todas las reglas del programa podrá ser elegible para recibir una recompensa basada en su rendimiento para ayudar a impulsar su carrera como trader.
+¿Qué métodos de pago están disponibles?
+Aceptamos pagos con tarjeta de crédito, PayPal, Apple Pay, Google Pay y criptomonedas a través de nuestras pasarelas de pago disponibles.
+Actualmente, los pagos con criptomonedas son compatibles con múltiples criptomonedas.
+¿Qué países pueden unirse a Crypto Fund Trader?
+La disponibilidad por país puede depender de la plataforma de trading seleccionada.
+Match-Trader:
+Actualmente no existen restricciones por país para los traders que utilizan Match-Trader.
+MetaTrader 5:
+MetaTrader 5 no está disponible para usuarios residentes en Estados Unidos.
+CFT Terminal:
+There are currently no country restrictions for traders using the CFT Terminal, including users residing in the United States.
+Bybit:
+Bybit is not available for users residing in the United States. Crypto Fund Trader does not apply any other additional country restrictions for traders who choose to use Bybit.
+However, traders must use their own personal Bybit account and are fully responsible for complying with
+Bybit’s Terms of Service, jurisdictional restrictions, and any rules that may apply in their country of
+residence.
+Los traders que utilicen Bybit lo hacen bajo su propia discreción y riesgo. Crypto Fund Trader no se responsabiliza de ningún incumplimiento de los términos de Bybit ni de ninguna acción tomada por Bybit contra la cuenta de un usuario.
+PROCESO DE EVALUACIÓN
+¿Cómo llego a la fase final?
+Para llegar a la fase final, debes completar con éxito los requisitos del programa de evaluación seleccionado, como el Challenge de 1 fase o el Challenge de 2 fases.
+Después de completar la evaluación, tu cuenta podrá ser revisada para confirmar que se han cumplido todas las reglas del programa. Si es aprobada, podrás optar a una cuenta financiada simulada y ser elegible para recibir recompensas basadas en tu rendimiento.
+¿Qué ocurre después de superar la Fase 1?
+If you selected a 1-Phase Evaluation (Classic, Pro or Turbo), there is only one phase: once you reach the profit target of your modality, you will receive your simulated funded account within a few minutes.
+Si has seleccionado la Evaluación de 2 fases y superas la Fase 1, recibirás tu cuenta de Fase 2 en unos minutos.
+¿Qué ocurre después de superar la Fase 2?
+Si superas la Fase 2, recibirás un correo electrónico de confirmación y tu cuenta financiada simulada será enviada en unos minutos.
+¿Qué ocurre si incumplo una regla de trading?
+Si superas cualquier límite de drawdown o incumples alguna de nuestras reglas del programa, tu cuenta podrá ser desactivada y recibirás una notificación por correo electrónico.
+This includes the maximum daily drawdown, maximum overall drawdown, trailing drawdown in the former 1-Phase
+Evaluation and the Break Evaluation, or any other rule listed in your selected program.
+¿Hay un límite de tiempo para completar la evaluación?
+No. Queremos dar a nuestros traders la mayor libertad posible, por lo que no existe un límite máximo de tiempo para completar la evaluación.
+Puedes hacer trading a tu propio ritmo y tomarte el tiempo que necesites.
+¿Existe un requisito mínimo de días de trading?
+Both 1-phase and 2-phase evaluations have no minimum trading days requirement. Traders can complete each phase as soon as they reach the profit target and meet all other applicable trading rules, even within a single day.
+¿Cómo se calculan los límites máximos de pérdida diaria y total?
+Los incumplimientos de drawdown se calculan en función del equity.
+La pérdida máxima diaria se calcula en función del saldo de tu cuenta a las 12:05 AM UTC de cada día.
+Para la Evaluación de 2 fases, la pérdida máxima diaria es del 5% y la pérdida máxima total está fijada en el 10% del saldo inicial de la cuenta.
+For 1-Phase Classic, Pro and Turbo Evaluations, the daily maximum loss is 3% in all modalities, and the maximum overall loss is static, fixed on the initial account balance: 6% for 1-Phase Classic, 5% for 1-Phase Pro and 3% for 1-Phase Turbo. Limits are calculated in the same way as in the 2-Phase Evaluation.
+For the former 1-Phase Evaluation (existing accounts), the daily maximum loss is 4%, and the trailing drawdown rule applies instead of a fixed overall loss limit.
+¿Cómo se calcula el drawdown dinámico?
+The trailing drawdown applies only to the former 1-Phase Evaluation (existing accounts) and Break Evaluations. It does not apply to 1-Phase Classic, Pro and Turbo Evaluations, which use a static maximum loss.
+Se calcula en función del saldo, lo que significa que sigue el saldo máximo alcanzado por la cuenta y se ajusta en consecuencia a medida que la cuenta crece.
+For former 1-Phase evaluations only, the trailing drawdown is set at 6% of the initial account balance and moves
+upward as your account reaches new highs. Once the trailing drawdown reaches the initial account balance, it
+stops moving and remains fixed.
+Ejemplo: Si comienzas con una cuenta de $100,000, tu límite inicial de trailing drawdown será de $94,000. Si tu cuenta crece hasta $107,000, el trailing drawdown alcanza los $100,000. A partir de ese momento, deja de seguir al saldo y permanece fijo en el saldo inicial de la cuenta. Si tu equity cae por debajo del límite de trailing drawdown en cualquier momento, la cuenta se considerará incumplida.
+CONDICIONES DE TRADING
+¿Qué instrumentos puedo operar?
+En Bybit actualmente puedes operar más de 550 pares de futuros de criptomonedas.
+En Match-Trader y MetaTrader 5 tenemos más de 720 instrumentos disponibles gracias a nuestros proveedores de liquidez y Data Feed (Criptomonedas, Forex, Índices, Materias primas, Acciones...).
+556 Criptomonedas
+106 Forex
+15 Índices
+22 Materias primas
+25 Acciones
+On the CFT Terminal you can trade 515 crypto pairs and more than 120 perpetual contracts on stocks, commodities, indices, forex and IPOs.
+515 Cryptocurrencies
+94 Stocks
+9 IPOs
+8 Commodities
+5 Indices
+3 Forex
+¿Qué plataforma de trading puedo utilizar?
+Crypto Fund Trader currently offers access to Match-Trader, MetaTrader 5, Bybit and the CFT Terminal.
+Los instrumentos disponibles dependen de la plataforma de trading que elijas.
+Match-Trader
+Match-Trader está disponible en web, escritorio, iOS y Android.
+Puedes probar la plataforma utilizando las siguientes credenciales de demostración:
+Correo electrónico: demo@cryptofundtrader.com
+Contraseña: DemoCFT1
+MetaTrader 5
+También ofrecemos MetaTrader 5 ,
+una de las plataformas de trading minorista más populares del mercado.
+Credenciales de demostración:
+Cuenta: 123456
+Contraseña: 7cZy-gEo
+Servidor: RLCrates-Live
+CFT Terminal
+The CFT Terminal is Crypto Fund Trader's own trading platform. You can access it from the Terminal section of your dashboard ( https://app.cryptofundtrader.com/login ) once your evaluation is active. No separate platform credentials are needed.
+Crypto Fund Trader también ofrece acceso a través de Bybit. Para utilizar Bybit, debes crear y utilizar tu propia cuenta personal de Bybit. No necesitas completar el KYC en Bybit para utilizarlo en tu evaluación de Crypto Fund Trader.
+¿Qué apalancamiento está disponible?
+El apalancamiento depende del tipo de cuenta y de la plataforma de trading seleccionada.
+CUENTAS DE BYBIT:
+El apalancamiento está disponible hasta 1:100, dependiendo del instrumento y de las condiciones proporcionadas por Bybit.
+CFT TERMINAL ACCOUNTS:
+Leverage is available up to 1:100, depending on the instrument, regardless of the account size or account type.
+CUENTAS AVANZADAS (Match-Trader y MetaTrader 5):
+Forex: apalancamiento 1:100
+Materias primas: apalancamiento 1:100
+Índices: apalancamiento 1:100
+Criptomonedas: apalancamiento 1:100
+Acciones: apalancamiento 1:100
+STUDENT ACCOUNTS (Match-Trader & MetaTrader 5):
+Forex: apalancamiento 1:30
+Materias primas: apalancamiento 1:30
+Índices: apalancamiento 1:20
+Criptomonedas: apalancamiento 1:5
+Acciones: apalancamiento 1:5
+¿Cuáles son los spreads?
+Crypto Fund Trader ofrece spreads competitivos, con ejemplos como EUR/USD desde 0 pips y BTC/USDT desde 1 pip.
+You can check the available spreads at any time directly through Match-Trader, MetaTrader 5, Bybit or the CFT Terminal using
+the demo access below.
+Credenciales de demostración de Match-Trader:
+Correo electrónico: demo@cryptofundtrader.com
+Contraseña: DemoCFT1
+Credenciales de demostración de MetaTrader 5:
+Cuenta: 123456
+Contraseña: 7cZy-gEo
+Servidor: RLCrates-Live
+Plataforma BYBIT
+En Bybit, los spreads y el slippage dependen completamente de la liquidez de Bybit y de las condiciones del mercado.
+Crypto Fund Trader no añade ningún recargo, spread artificial ni slippage ficticio al precio proporcionado por el proveedor.
+¿Cuáles son las comisiones?
+Crypto Fund Trader ofrece comisiones competitivas dependiendo de la plataforma y del instrumento operado.
+Plataforma Bybit:
+En las evaluaciones realizadas a través de Bybit, los traders están sujetos a la estructura de comisiones de trading propia de Bybit. Estas son comisiones del mercado que pueden variar según el par de trading, la clasificación de maker/taker y el nivel de volumen.
+Crypto Fund Trader no tiene control sobre estas comisiones y no aplica ningún recargo adicional.
+Match-Trader, MetaTrader 5 & CFT Terminal:
+Criptomonedas: 0,0325% por lado
+Materias primas: 0,0005% por lado
+Acciones: 0,002% por lado
+Forex: 2,5 $ por lote por lado
+Índices: 0,005% por lote por lado
+¿Se cobran comisiones por swap?
+Sí. Pueden aplicarse comisiones de swap a las posiciones de CFD que permanezcan abiertas durante la noche en Match-Trader y MetaTrader 5.
+Las comisiones de swap se cobran en las operaciones abiertas a las 00:00 UTC en MetaTrader 5 y a las 22:00 UTC en Match-Trader.
+Bybit
+Bybit no utiliza las tradicionales comisiones de swap de los CFD. En su lugar, las posiciones pueden estar sujetas a tasas de financiación, dependiendo del mercado y de si el trader mantiene una posición larga o corta.
+Las tasas de financiación son determinadas por Bybit y pueden variar con el tiempo. Crypto Fund Trader no controla ni añade ningún recargo a las tasas de financiación de Bybit.
+CFT Terminal
+Swap fees are not charged on the CFT Terminal. Instead, open positions may be subject to funding fees, which vary in both timing and amount depending on the instrument and market conditions. You can check the current funding fee for each instrument directly in the CFT Terminal when selecting it.
+Cálculo del swap — porcentaje anual
+Fórmula:
+(Lote × Compra o Venta / 100 / 360) × Precio de apertura
+Ejemplo para 1 lote BTCUSD:
+(1 × -5 / 100 / 360) × 24.484,24 = -3,40 $
+Cálculo del swap — puntos
+Fórmula:
+Lote × Compra o Venta × Tamaño del contrato × Precisión de cotización
+Ejemplo para 2 lotes XAGUSD:
+2 × -35.673 × 100 × 0.01 = -$71.35
+¿Puedo operar durante noticias?
+Sí. El trading durante noticias está permitido. Queremos que los traders tengan la libertad de operar utilizando su propia estrategia y estilo.
+¿Puedo operar los fines de semana?
+Los mercados de criptomonedas están abiertos las 24 horas del día, los 7 días de la semana.
+Los mercados de Forex están abiertos las 24 horas del día de lunes a viernes.
+Las materias primas, los índices y las acciones siguen sus propios horarios de trading. Puedes consultar el horario de cada instrumento directamente dentro de la plataforma de trading haciendo clic en la sección “Info” del activo.
+¿Permitís mantener posiciones abiertas durante la noche y los fines de semana?
+Sí. Los traders pueden mantener posiciones abiertas durante la noche y durante el fin de semana, independientemente del tipo de cuenta o del instrumento.
+Esto permite a los traders utilizar estrategias de swing trading si así lo desean.
+¿Qué estrategias están permitidas?
+Creemos que la libertad del trader es importante, por lo que la mayoría de estrategias de trading están permitidas siempre que se mantenga una gestión de riesgo adecuada y se cumplan todas las reglas del programa.
+Sin embargo, no están permitidas las estrategias abusivas o poco realistas. Esto incluye, entre otras, el trading de alta frecuencia, el scalping basado en ticks, el arbitraje de latencia o cualquier estrategia que no refleje las condiciones reales del mercado.
+Tampoco permitimos trading basado en apuestas, operar con todo el capital (all-in), coberturas abusivas o cualquier comportamiento de trading que demuestre una falta de una gestión de riesgo adecuada.
+¿Existe un tamaño máximo de lote?
+No existe un límite máximo fijo de lotes. El tamaño máximo de la posición depende del margen disponible de la cuenta y del apalancamiento.
+Cuenta de fase final
+¿Cómo están estructuradas las recompensas en la fase final?
+Los traders que alcancen la fase final podrán ser elegibles para recibir recompensas basadas en su rendimiento, según sus resultados de trading simulado.
+Las recompensas se calculan según las reglas del programa seleccionado y solo están disponibles para los traders que continúan cumpliendo con todos los requisitos del programa.
+Todo el trading se realiza en un entorno simulado. Las recompensas se basan en el rendimiento simulado y no representan beneficios reales del mercado, rentabilidades de inversión ni exposición financiera real.
+¿Cuál es el capital máximo asignado por usuario?
+La asignación máxima simulada financiada por usuario es de 300.000 $.
+Esto significa que el saldo inicial total de todas las cuentas activas de fase final del mismo usuario no debe superar los 300.000 $.
+Los beneficios generados en las cuentas de fase final no cuentan para este límite de asignación y pueden hacer que el saldo de la cuenta supere los 300.000 $.
+No existe un límite en el número de evaluaciones que un usuario puede comprar o tener activas al mismo tiempo, siempre que se respete el límite máximo de asignación de la fase final.
+Las cuentas Ascend, las cuentas Instant y las cuentas Break no están incluidas en este límite de asignación, ya que tienen sus propios límites independientes.
+¿Qué métodos de pago de recompensas están disponibles?
+Métodos de pago:
+Directamente mediante transferencia bancaria en EUR o USD.
+Transfiere directamente a tu wallet de criptomonedas en las siguientes monedas disponibles:
+USDT (ERC20)
+USDT (TRC20)
+Bitcoin (BTC)
+Ethereum (ETH)
+¿Necesito completar el KYC?
+Sí. Antes de que cualquier recompensa de la beca pueda ser procesada, tu KYC debe estar completado y aprobado.
+You can complete your KYC from your dashboard, in the Withdrawals section, after you reach a simulated
+funded account, complete an Ascend Challenge, or hold an Instant Account.
+Para completar el KYC, debes firmar el contrato requerido y superar el proceso de verificación. Se te solicitará proporcionar un documento de identidad y un documento que acredite tu domicilio.
+Los documentos de identidad aceptados incluyen: pasaporte, permiso de conducir, documento nacional de identidad o permiso de residencia.
+Los documentos aceptados como prueba de domicilio incluyen: factura de impuestos, factura de servicios públicos, extracto bancario, extracto de tarjeta de crédito, carta de referencia bancaria, certificado o contrato hipotecario, contrato de alquiler, póliza de seguro de coche o vivienda, documento de matriculación del vehículo, carta de empleo, nómina de la empresa, carta oficial de una institución educativa o carta emitida por una autoridad pública.
+Los documentos de prueba de domicilio deben mostrar claramente tu nombre completo, dirección y fecha de emisión.
+¿Cómo puedo solicitar mi recompensa de la beca?
+You can request a scholarship reward after trading for at least 7 days, or alternatively, every 15
+calendar days, as long as no program rules have been violated.
+No existe un número máximo de días de trading en la cuenta de fase final.
+Si tienes el complemento Weekly Payouts, puedes solicitar una recompensa de la beca cada 7 días de trading, siempre que se cumplan todos los requisitos del programa.
+For 1-Phase Classic, Pro and Turbo accounts, you can request a scholarship reward every 7 traded days by default. With the 48h Payout add-on, you can request it every 2 traded days.
+Para enviar una solicitud, debes hacerlo directamente desde tu panel .
+Antes de que tu retiro pueda ser procesado, tu KYC debe estar completado y aprobado.
+Después de enviar tu solicitud, recibirás un correo electrónico solicitando los datos de pago necesarios para procesar tu retiro.
+Todas las operaciones deben estar cerradas antes de enviar una solicitud de retiro. Si queda alguna operación abierta, podrá cerrarse manualmente.
+Para los tipos de cuenta ofrecidos como parte de promociones especiales o líneas de productos especiales, consulta su sección de preguntas frecuentes específica. Esto incluye las cuentas Break, Instant y Ascend.
+¿Cuánto tiempo se tarda en recibir mi recompensa de la beca?
+Nuestro tiempo medio de procesamiento de los pagos de recompensas de becas es de aproximadamente 8 horas. Sin embargo, nuestro equipo puede tardar hasta 48 horas laborables en revisar la solicitud, verificar la información y enviar el pago.
+Una vez enviado el pago, el tiempo que tardes en recibir los fondos puede depender del método de pago y del proveedor seleccionado.
+¿Hay algún mínimo o máximo de días de trading en la cuenta de fase final?
+There is no maximum number of trading days in the final stage account. The minimum number of traded days
+required to request a scholarship reward is 7 days, or alternatively, every 15 calendar days.
+For 1-Phase Classic, Pro and Turbo accounts, the minimum is 7 traded days by default, or 2 traded days with the 48h Payout add-on.
+¿Qué ocurre con mis beneficios simulados si mi cuenta de fase final es suspendida?
+If your final stage account is suspended while it has simulated profits, you may still be eligible to
+receive a performance-based scholarship reward of up to 50%, as long as all required conditions are met.
+This applies only to Final Stage accounts under the 1-Phase (Classic, Pro and Turbo), former 1-Phase and 2-Phase evaluation types.
+Para ser elegible para esta revisión:
+Todas las operaciones de la cuenta de fase final deben haber tenido un Stop Loss.
+Ninguna operación individual puede haber superado un riesgo del 2% del tamaño de la cuenta.
+You must have traded for at least 7 days.
+Si se cumplen estas condiciones, tienes hasta 7 días naturales después de la infracción de la regla para solicitar una revisión de recompensa de rendimiento del 50% desde la cuenta de fase final suspendida.
+¿Puedo reiniciar mi cuenta de fase final después de incumplir una regla?
+Si tu cuenta de fase final ha sido suspendida, puedes ser elegible para comprar una cuenta de reinicio si tu actividad de trading cumple los siguientes criterios:
+Todas las operaciones de la cuenta de fase final deben haber tenido un Stop Loss.
+Ninguna operación individual puede haber superado un riesgo del 2% del tamaño de la cuenta.
+Both criteria must be met to qualify for a reset account. If eligible, you have up to 30 calendar days
+after the rule violation to request the reset. This feature applies only to Final Stage accounts under the
+1-Phase (Classic, Pro and Turbo), former 1-Phase and 2-Phase evaluation types.
+El precio de la cuenta de reinicio depende del tamaño de la cuenta y del tipo de evaluación seleccionado.
+Precios de las cuentas de reinicio de 2 fases
+Reinicio de cuenta 2-Phase de $5.000 – $180.
+Reinicio de cuenta 2-Phase de $10.000 – $345.
+Reinicio de cuenta 2-Phase de $25.000 – $760.
+Reinicio de cuenta 2-Phase de $50.000 – $1140.
+Reinicio de cuenta 2-Phase de $100.000 – $1880.
+Reinicio de cuenta 2-Phase de $200.000 – $3620.
+Former 1-Phase Reset Account Prices
+$5,000 former 1-Phase reset account – $198.
+$10,000 former 1-Phase reset account – $380.
+$25,000 former 1-Phase reset account – $840.
+$50,000 former 1-Phase reset account – $1255.
+$100,000 former 1-Phase reset account – $2079.
+$200,000 former 1-Phase reset account – $3980.
+1-Phase Classic Reset Account Prices
+$5,000 1-Phase Classic reset account – $229.
+$10,000 1-Phase Classic reset account – $419.
+$25,000 1-Phase Classic reset account – $999.
+$50,000 1-Phase Classic reset account – $1799.
+$100,000 1-Phase Classic reset account – $2999.
+$200,000 1-Phase Classic reset account – $5999.
+1-Phase Pro Reset Account Prices
+$5,000 1-Phase Pro reset account – $149.
+$10,000 1-Phase Pro reset account – $299.
+$25,000 1-Phase Pro reset account – $649.
+$50,000 1-Phase Pro reset account – $1249.
+$100,000 1-Phase Pro reset account – $2299.
+$200,000 1-Phase Pro reset account – $3999.
+1-Phase Turbo Reset Account Prices
+$5,000 1-Phase Turbo reset account – $95.
+$10,000 1-Phase Turbo reset account – $179.
+$25,000 1-Phase Turbo reset account – $435.
+$50,000 1-Phase Turbo reset account – $879.
+$100,000 1-Phase Turbo reset account – $1499.
+$200,000 1-Phase Turbo reset account – $2599.
+Reglas de evaluación
+TODAS LAS FASES/CUENTA FINANCIADA
+Regla de trading inverso
+El trading inverso no está permitido cuando se mantienen posiciones opuestas abiertas al mismo tiempo durante 60 segundos o más.
+Si abres una posición SELL y quieres operar en la dirección opuesta con un BUY, primero debes cerrar todas las posiciones SELL abiertas antes de abrir la operación BUY.
+Si abres una posición SELL y quieres operar en la dirección opuesta con un BUY, primero debes cerrar todas las posiciones SELL abiertas antes de abrir la operación BUY.
+Las operaciones opuestas sobre el mismo activo con diferentes divisas de cotización, como BTC/USD y BTC/EUR, no están permitidas.
+Las operaciones opuestas entre diferentes cuentas no están permitidas.
+No está permitido hacer hedging entre dos o más cuentas controladas por el mismo usuario, incluso si las cuentas están registradas con diferentes direcciones de correo electrónico.
+Puedes abrir una operación opuesta sobre el mismo instrumento únicamente si la primera operación ha estado abierta durante al menos 24 horas.
+Regla de trading con apuestas / All-In
+Crypto Fund Trader no permite el trading basado en apuestas ni comportamientos de trading All-In.
+El beneficio simulado máximo permitido por día y/o por operación es de $10.000. Si el equity de la cuenta alcanza más de $10.000 de beneficio simulado en un solo día y/o en una sola operación, cualquier operación activa puede cerrarse y cualquier cantidad que supere el límite de $10.000 puede ser deducida.
+La diferencia de beneficio diario se calcula en función del saldo de la cuenta simulada a las 00:10 UTC.
+Las operaciones cerradas en múltiples partes, o varias operaciones abiertas aproximadamente al mismo tiempo como parte de la misma estrategia, pueden considerarse como una única operación a efectos de esta regla.
+REGLAS DE BYBIT
+Añadir fondos adicionales a la subcuenta
+No está permitido añadir fondos adicionales a la subcuenta de Bybit asignada.
+Cualquier depósito, transferencia o adición de fondos no autorizada a la subcuenta puede resultar en la suspensión de la cuenta.
+Desconectar o modificar la API
+Está estrictamente prohibido desconectar, modificar, alterar o interferir con la conexión API asignada.
+Cualquier intento de desconectar o modificar la conexión API puede resultar en la suspensión inmediata de la cuenta.
+Trading al contado
+El trading al contado en la subcuenta de Bybit está estrictamente prohibido.
+Cualquier actividad de trading al contado puede resultar en la suspensión de la cuenta.
+Solo pares USDT
+Solo se permiten pares de trading USDT en las cuentas de Bybit.
+Las operaciones realizadas en pares USDC no se contabilizarán para el beneficio simulado de la cuenta ni para los resultados de la evaluación.
+TIPOS DE EA PROHIBIDOS
+Trading de alta frecuencia
+El trading de alta frecuencia no está permitido. Esto incluye el uso de programas, algoritmos, bots o sistemas automatizados para ejecutar un gran número de operaciones en periodos de tiempo muy cortos.
+Crypto Fund Trader no permite estrategias que dependan de una ejecución extremadamente rápida, un volumen excesivo de órdenes o una actividad de trading que no refleje las condiciones normales del mercado.
+Scalping por ticks
+El scalping por ticks no está permitido. Esto incluye cualquier estrategia que abra y cierre operaciones extremadamente rápido, especialmente cuando se realizan un gran número de operaciones en un corto periodo de tiempo para capturar pequeños movimientos de precio.
+El scalping por ticks está prohibido, ya sea realizado manualmente o mediante un Expert Advisor, bot, script o sistema automatizado.
+Arbitraje
+Las estrategias de arbitraje no están permitidas. Esto incluye el uso de bots, Expert Advisors o sistemas automatizados diseñados para aprovechar el entorno de trading simulado, los retrasos de precios, las diferencias de ejecución, la latencia o cualquier otra condición que no refleje el trading normal del mercado.
+Las estrategias prohibidas incluyen, entre otras, EAs de scalping de noticias, EAs de arbitraje, EAs de trading inverso entre múltiples cuentas o cualquier sistema similar diseñado para explotar la plataforma o el flujo de datos.
+CFT Terminal
+What is the CFT Terminal?
+The CFT Terminal is Crypto Fund Trader's own trading platform, available as an alternative to Match-Trader, MetaTrader 5 and Bybit.
+How do I access the CFT Terminal?
+After your purchase:
+If you don't have a CFT account yet, you will receive an email with your dashboard login credentials.
+If you already have a CFT account, you will receive a confirmation email that redirects you to your dashboard.
+Once in your dashboard ( https://app.cryptofundtrader.com/login ), go to the Terminal section to access the CFT Terminal and start trading. The CFT Terminal does not have its own login credentials: you always access it through your dashboard.
+Which evaluations are available on the CFT Terminal?
+The CFT Terminal is available for the 1-Phase (Classic, Pro and Turbo) and 2-Phase evaluations.
+¿Qué instrumentos se pueden operar?
+On the CFT Terminal you can trade 515 crypto pairs and more than 120 perpetual contracts on stocks, commodities, indices, forex and IPOs.
+¿Cuál es el apalancamiento disponible?
+All CFT Terminal accounts have leverage of up to 1:100, depending on the instrument, regardless of the account size or account type.
+¿Cuáles son las comisiones de trading?
+The CFT Terminal has the same commissions as Match-Trader and MetaTrader 5. You can check them in the "What are the commissions?" section.
+¿Se cobran comisiones por swap?
+No. Swap fees are not charged on the CFT Terminal. Open positions may be subject to funding fees instead, which vary in both timing and amount. You can check the current funding fee for each instrument directly in the CFT Terminal when selecting it.
+¿Qué países están permitidos?
+There are currently no country restrictions for traders using the CFT Terminal, including users residing in the United States.
+FAQ sobre las últimas actualizaciones
+PLATAFORMA BYBIT
+Cómo crear una cuenta y conectar la clave API
+Para participar en la evaluación a través de Bybit, los usuarios deben crear una cuenta personal de Bybit desde aquí . Una vez registrados, deberán generar una clave API y conectarla al panel de Crypto Fund Trader. Las instrucciones completas se proporcionan durante el proceso de incorporación. La clave API debe permanecer activa y sin modificaciones durante todo el periodo de evaluación.
+¿Qué países están permitidos?
+Bybit is not available for users residing in the United States. Crypto Fund Trader does not apply any other additional country restrictions to users who choose to complete their
+evaluation through Bybit.
+Sin embargo, todos los traders deben utilizar su propia cuenta personal de Bybit y son plenamente responsables de cumplir con los Términos de Servicio de Bybit, las restricciones jurisdiccionales y cualquier norma que pueda aplicarse en su país de residencia.
+Los traders que utilicen Bybit lo hacen bajo su propia decisión y responsabilidad. Crypto Fund Trader no se responsabiliza de ningún incumplimiento de los términos de Bybit ni de cualquier acción tomada por Bybit contra la cuenta del usuario.
+¿Qué instrumentos se pueden operar?
+Puedes operar más de 550 pares de futuros de criptomonedas en Bybit.
+Durante la evaluación, solo se permiten contratos de futuros de criptomonedas con USDT. El trading al contado, el trading de opciones, los pares USDC u otros instrumentos no admitidos están prohibidos.
+Información importante sobre las claves API
+Una vez que una clave API y una subcuenta estén conectadas a la evaluación, no podrán editarse, eliminarse ni sustituirse. Hacerlo provocará la invalidación automática de la cuenta de evaluación. En caso de que la clave API caduque, la cuenta quedará pausada y marcada como “pendiente” hasta que se proporcione y apruebe una nueva clave válida.
+¿Es obligatorio realizar el KYC en Bybit?
+El KYC no es obligatorio para participar en la evaluación con capital demo. Sin embargo, cada participante es responsable de cumplir con las políticas de Bybit. Crypto Fund Trader no aplica ni elude ningún requisito de KYC impuesto por la plataforma.
+¿Cuáles son las comisiones de trading?
+Las comisiones de trading en las evaluaciones de Bybit dependen de las condiciones de la cuenta maestra conectada de cada usuario.
+Las comisiones varían según el par de trading, el estado de maker/taker y el nivel de volumen.
+Consulta la estructura completa de comisiones directamente en Bybit en el siguiente enlace .
+¿Cuál es el apalancamiento disponible?
+Las evaluaciones de Bybit ofrecen un apalancamiento de hasta 1:100. El apalancamiento disponible puede depender del instrumento operado y de las condiciones proporcionadas por Bybit.
+1-PHASE EVALUATIONS (CLASSIC, PRO, TURBO)
+What are the 1-Phase Classic, Pro and Turbo Evaluations?
+The 1-Phase Classic, Pro and Turbo Evaluations are single-phase evaluations with no time limit, available from $5,000 to $200,000. You pass the evaluation once you reach the profit target of your modality without breaching any rule. They replace the former 1-Phase and Instant Evaluations.
+What are the rules of each 1-Phase Evaluation?
+1-Phase Classic: 3% daily loss · 6% max loss · 10% profit target
+1-Phase Pro: 3% daily loss · 5% max loss · 12% profit target
+1-Phase Turbo: 3% daily loss · 3% max loss · 9% profit target
+The maximum loss is static and fixed on the initial balance; it does not trail. Daily loss is calculated on the balance at 12:05 AM UTC, as in the 2-Phase Evaluation.
+What is the maximum allocation in the 1-Phase Classic, Pro and Turbo Evaluations?
+1-Phase Classic, Pro and Turbo accounts are included in the standard maximum allocation of $300,000 per user, together with 2-Phase and former 1-Phase Final Stage accounts.
+What leverage is available in the 1-Phase Classic, Pro and Turbo Evaluations?
+$5,000, $10,000 and $25,000 accounts are Student accounts. $50,000, $100,000 and $200,000 accounts are Advanced accounts.
+On the CFT Terminal, all accounts have leverage of up to 1:100, depending on the instrument, regardless of the account type.
+Check the account types here .
+¿Cómo puedo solicitar un retiro?
+You can request a scholarship reward every 7 traded days by default, or every 2 traded days with the 48h Payout add-on, as long as no program rules have been violated.
+Para enviar una solicitud, debes hacerlo directamente desde tu panel .
+Antes de que tu retiro pueda ser procesado, tu KYC debe estar completado y aprobado.
+All trades must be closed before submitting a scholarship reward request. If any trades remain open, they may be manually closed.
+Can I reset my 1-Phase Classic, Pro or Turbo Final Stage account?
+Yes. 1-Phase Classic, Pro and Turbo Final Stage accounts can be reset under the same conditions as other evaluations. Check the reset criteria and prices in the Final Stage Account section.
+Which add-ons are available?
+48h Payout (+20%), available exclusively for 1-Phase Classic, Pro and Turbo evaluations, and 90% Bonus Performance (+20%). Drawdown add-ons and the Weekly Scholarship Request are not available for these evaluations, since scholarship requests every 7 traded days are already included by default.
+EVALUACIÓN BREAK
+¿Cuál es la asignación máxima en la Evaluación Break?
+Para las cuentas Break, los traders no pueden tener más de cinco (5) cuentas de Fase Final al mismo tiempo, independientemente del tamaño de la cuenta.
+Las cuentas que todavía se encuentren en la fase de Evaluación no están sujetas a este límite.
+¿Qué apalancamiento está disponible en la Evaluación Break?
+Todas las cuentas Break tienen un apalancamiento de 1:100, independientemente de la clase de activo operada, el tamaño de la cuenta o la plataforma utilizada.
+¿Cuál es el límite de pérdida flotante (Trailing Loss) de Break?
+El límite de pérdida trailing se aplica tanto durante la Evaluación Break como durante la Fase Final Break.
+En las cuentas Break de $25.000 y $50.000, los traders no pueden registrar pérdidas en ninguna operación demo abierta o cerrada que, en conjunto, superen el 4% del mayor saldo de cuenta demo alcanzado.
+En las cuentas Break de $100.000, los traders no pueden registrar pérdidas en ninguna operación demo abierta o cerrada que, en conjunto, superen el 3% del mayor saldo de cuenta demo alcanzado.
+Si se supera el límite de pérdida trailing aplicable en cualquier momento, se podrá considerar que la cuenta ha incumplido las reglas de trading aplicables.
+¿Qué es la regla de consistencia?
+La Regla de Consistencia se aplica únicamente a las cuentas Break Final Stage.
+Ningún día de trading individual puede representar más del 40% de los beneficios totales generados en la cuenta.
+Cuando solicites un retiro, revisaremos la cuenta para asegurarnos de que ningún día de trading individual represente más del 40% de tus beneficios totales acumulados hasta la fecha.
+Por ejemplo, si tu beneficio total es de $5.000, tu mejor día de trading puede ser como máximo de $2.000. Si un día de trading supera esta cantidad, deberás continuar operando hasta que tus beneficios estén distribuidos de forma más equilibrada antes de enviar una nueva solicitud.
+La Regla de Consistencia solo se comprueba cuando se presenta una solicitud de retiro. No impide que continúes operando.
+¿Qué es la tarifa de activación de Break?
+La Tarifa de Activación Break se paga después de completar con éxito la Evaluación Break para poder pasar a la Fase Final Break.
+Una vez completes la Evaluación Break sin incumplir ninguna de las reglas aplicables, tu cuenta y actividad de trading serán revisadas manualmente por nuestro equipo. Si se cumplen todas las condiciones y reglas aplicables, la opción de pagar la Tarifa de Activación podrá estar disponible a través de tu panel personal.
+Las Tarifas de Activación aplicables son:
+Cuenta Break de $25.000: $138
+Cuenta Break de $50.000: $198
+Cuenta Break de $100.000: $328
+¿Cómo puedo solicitar una recompensa de beca en las cuentas Break?
+Las cuentas Break ofrecen retiros bajo demanda una vez que el trader haya completado con éxito la fase de Evaluación, haya pagado la Tarifa de Activación correspondiente y haya pasado a la Fase Final, siempre que no se hayan infringido las reglas del programa.
+No existe un número mínimo de días operados requerido para solicitar un retiro en las cuentas Break.
+Los traders también deben cumplir con la Regla de Consistencia antes de enviar una solicitud de retiro.
+Las solicitudes deben enviarse directamente desde el panel del trader, donde también se podrán proporcionar los datos de pago.
+Antes de que un retiro pueda ser procesado, el KYC debe completarse y ser aprobado.
+Todas las operaciones deben estar cerradas antes de enviar una solicitud de retiro. Si queda alguna operación abierta, podrá cerrarse manualmente.
+¿Está permitido el copy trading en las cuentas Break?
+Sí, pero únicamente durante la fase de Evaluación y solo entre las cuentas Break propias del trader.
+El copy trading entre diferentes traders, terceros, grupos o cuentas no relacionadas está prohibido. Esto incluye operaciones coordinadas o replicadas, como entradas, salidas, instrumentos, dirección de la operación, sincronización o tamaño de posición similares que no puedan atribuirse razonablemente a la coincidencia.
+El copy trading o la actividad coordinada no están permitidos en la Fase Final.
+EVALUACIÓN ASCEND
+¿Cuál es la asignación máxima en la Evaluación Ascend?
+Las cuentas Ascend Evaluation no están incluidas en el límite máximo de asignación estándar que se aplica a otros tipos de cuentas.
+Esto significa que tu asignación de Ascend se calcula por separado de cualquier otra cuenta que puedas tener.
+Sin embargo, el límite máximo de beneficio simulado permitido por día y/o por operación sigue aplicándose.
+¿Qué apalancamiento está disponible en la Evaluación Ascend?
+Las cuentas Ascend Evaluation tienen el siguiente apalancamiento:
+Forex: apalancamiento 1:30
+Materias primas: apalancamiento 1:30
+Índices: apalancamiento 1:20
+Criptomonedas: apalancamiento 1:5
+Acciones: apalancamiento 1:5
+¿Cómo puedo solicitar un retiro?
+Si tienes una cuenta Ascend, puedes solicitar un retiro una vez completes el objetivo de beneficio de la Fase 2. No se requiere ningún porcentaje de beneficio adicional.
+El valor de cada retiro depende de la Evaluación Ascend seleccionada.
+Una vez completado el objetivo de beneficio de la Fase 2, la cuenta se cerrará y se convertirá en un ticket canjeable, que estará disponible en tu panel dentro de la sección de Retiros.
+Si tu KYC ha sido completado y aprobado, podrás canjear el ticket y solicitar tu retiro.
+¿Está permitido el copy trading en las cuentas Ascend?
+No. El copy trading entre cuentas Ascend está prohibido.
+Esto incluye actividades de trading coordinadas o replicadas, como entradas, salidas, instrumentos, dirección de la operación, sincronización o tamaño de posición similares que no puedan atribuirse razonablemente a la coincidencia.
+Si se detecta copy trading o actividad coordinada, Crypto Fund Trader podrá retener o revocar el ticket canjeable, reiniciar o cancelar la evaluación, o tomar medidas basadas en datos internos y evidencias.
+Regla de trading durante noticias
+En la Evaluación Ascend, no puedes abrir nuevas operaciones ni aumentar tu riesgo durante eventos de noticias de alto impacto o aperturas de mercado.
+Esta restricción se aplica desde 2 minutos antes hasta 2 minutos después del evento.
+Durante este periodo, no puedes abrir nuevas posiciones, añadir volumen a posiciones existentes ni arriesgar más del 2% del saldo inicial de la cuenta.
+El incumplimiento de esta regla puede resultar en la suspensión de la cuenta.
+EVALUACIÓN DE 3 FASES
+¿Cómo se calculan los límites máximos de pérdida diaria y total?
+Los incumplimientos de drawdown se calculan en función del equity.
+La pérdida máxima diaria es del 5% y se calcula en función del saldo de la cuenta a las 12:05 AM UTC de cada día.
+La pérdida máxima total está fijada en un 5% del saldo inicial de la cuenta.
+La cuenta se considerará incumplida si tu equity cae por debajo de cualquiera de estos límites.
+¿Qué apalancamiento está disponible en la Evaluación de 3 Fases?
+El apalancamiento disponible en la Evaluación de 3 Fases depende de si seleccionas una Cuenta Advanced o una Cuenta Student.
+CUENTAS ADVANCED:
+Forex: apalancamiento 1:100
+Materias primas: apalancamiento 1:100
+Índices: apalancamiento 1:100
+Criptomonedas: apalancamiento 1:100
+Acciones: apalancamiento 1:100
+CUENTAS STUDENT:
+Forex: apalancamiento 1:30
+Materias primas: apalancamiento 1:30
+Índices: apalancamiento 1:20
+Criptomonedas: apalancamiento 1:5
+Acciones: apalancamiento 1:5
+¿Cómo puedo solicitar un retiro?
+En la Evaluación de 3 Fases, puedes solicitar tu primer retiro después de solo 5 días operados, siempre que no se haya incumplido ninguna regla del programa.
+After your first request, you can request a scholarship reward after trading for at least 7 days, or
+alternatively, every 15 calendar days.
+Para enviar una solicitud, debes hacerlo directamente desde tu panel .
+Antes de que tu retiro pueda ser procesado, tu KYC debe estar completado y aprobado.
+Después de enviar tu solicitud, recibirás un correo electrónico solicitando los datos de pago necesarios para procesar tu retiro.
+Todas las operaciones deben estar cerradas antes de enviar una solicitud de retiro. Si queda alguna operación abierta, podrá cerrarse manualmente.
+EVALUACIÓN INSTANT
+The Instant Evaluation is no longer available for purchase. The information below applies to existing Instant accounts.
+¿Cuál es el capital máximo asignado por usuario?
+Las cuentas Instant Evaluation no están incluidas en el límite máximo de asignación estándar que se aplica a otros tipos de cuentas.
+Esto significa que tu asignación de Instant Evaluation se calcula por separado de cualquier otra cuenta que puedas tener.
+Sin embargo, cada usuario solo puede tener hasta tres cuentas Instant Evaluation activas al mismo tiempo.
+¿Qué apalancamiento está disponible en las cuentas Instant?
+Las cuentas Instant tienen el siguiente apalancamiento:
+Forex: apalancamiento 1:30
+Materias primas: apalancamiento 1:30
+Índices: apalancamiento 1:20
+Criptomonedas: apalancamiento 1:5
+Acciones: apalancamiento 1:5
+¿Cómo puedo solicitar un retiro y actualizar mi cuenta Instant?
+Si tienes una cuenta Instant, puedes solicitar un Retiro y Escalado una vez que tu cuenta alcance un 10% de beneficio simulado. No existe un requisito mínimo de días de trading para esta opción.
+Cuando solicites un Retiro y Escalado, tu recompensa de la beca será procesada y tu Cuenta Instant pasará a la siguiente fase.
+Si deseas solicitar un retiro antes de alcanzar el 10% de beneficio simulado, puedes hacerlo bajo las mismas condiciones que el resto de evaluaciones.
+¿Cuánto puedo aumentar el tamaño de mi cuenta Instant?
+Puedes escalar tu Cuenta Instant hasta $1.280.000.
+Cada vez que tu cuenta alcance un 10% de beneficio simulado y solicites el “Retiro y Escalado” desde el panel, el tamaño de tu cuenta demo se duplicará.
+Puedes encontrar esta información al seleccionar tu cuenta preferida en la sección “ESTRUCTURA DE ESCALADO”.
+COMPLEMENTOS (ADD-ONS)
+¿Qué son los complementos (ADD-ONS) y cómo funcionan?
+Los complementos (ADD-ONS) son funciones opcionales que puedes añadir a tu evaluación antes de realizar la compra. Permiten a los traders personalizar determinadas condiciones del programa seleccionado.
+Add-ons disponibles para las Evaluaciones de 2 Fases:
+– Solicitud de Retiro Semanal: Este addon tiene un coste del 20% del precio de la evaluación y permite a los traders solicitar un retiro después de 7 días operados.
+– Bonus de Rendimiento del 90%: Este addon tiene un coste del 20% del precio de la evaluación y aumenta la elegibilidad del trader para recibir hasta un 90% de la recompensa de la beca basada en rendimiento.
+– Pérdida diaria máxima del 6%: Este addon tiene un coste del 15% del precio de la evaluación y aumenta el límite de pérdida diaria al 6%.
+– Pérdida máxima del 12%: Este addon tiene un coste del 25% del precio de la evaluación y aumenta el límite de pérdida máxima al 12%.
+Available add-ons for 1-Phase Evaluations (Classic, Pro, Turbo):
+48h Payout: This add-on costs 20% of the evaluation price and allows traders to request a scholarship reward every 2 traded days. Available exclusively for 1-Phase Classic, Pro and Turbo evaluations.
+90% Bonus Performance: This add-on costs 20% of the evaluation price and increases the trader's eligibility to receive up to 90% of the performance-based scholarship reward.
+1-Phase Classic, Pro and Turbo evaluations include scholarship requests every 7 traded days by default.
+¿Puedo comprar múltiples evaluaciones con complementos (ADD-ONS)?
+Sí. Puedes comprar múltiples evaluaciones con addons en el mismo pedido.
+El precio final se calculará en función del precio total de las evaluaciones y addons seleccionados. Cada cuenta se creará con los addons seleccionados durante la compra.
+If your cart includes a 1-Phase Classic, Pro or Turbo Evaluation, drawdown add-ons and the Weekly Scholarship Request will not be available for that evaluation.
+¡Ponte en contacto!
+CRYPTO FUND TRADER ES UNA EMPRESA DE EVALUACIÓN DONDE IMPULSAMOS A LOS MEJORES TRADERS, ADEMÁS DE PONER A PRUEBA SUS HABILIDADES.
+support@cryptofundtrader.com
+Claim my 22% → Last 22% OFF of 2026 with code LASTONE until 31 Dec, 23:59 UTC → Claim my 22%
+Last 22% OFF of 2026 with code  LASTONE until 31 Dec, 23:59 UTC CLAIM 22%
+ES
+EN
+Preguntas frecuentes
+Términos y condiciones
+Política de reembolso
+Proof of Scholarship
+Programa de afiliados
+Herramientas teóricas
+Blog
+CFT x Bybit
+Elige tu desafío
+Torneos gratuitos
+Plataforma Match-Trader
+Terminal web MT5
+Plataforma BYBIT
+Contáctanos
+Cookies
+Auditoría KYC
+Política de privacidad
+Bahnhofstrasse 21, 6300, Zug, Switzerland
+SWISS RLCRATES AG (CHE-162.567.204)
+Crypto Fund Trader © 2026 All Rights Reserved.
+SWISS RLCRATES AG is a provider of educational services, all information available on our
+site is intended solely for the study purposes related to trading on financial markets. Accordingly, we do not
+offer financial, investment, tax, brokerage or other advice and/or services. Trading in financial markets is a
+high-risk activity, past performance do not guarantee future ones. It is highly advised not to risk more, than
+you can afford to lose. Brokers and operators of trading platforms are persons or entities that are separate
+from SWISS RLCRATES AG and their own terms and conditions will apply when you use their services and products.
+Neither SWISS RLCRATES AG nor RLCRATES, S.L. (the company that provides services with MT5) operate in countries
+where crypto or CFD’s activity is not allowed. The content in our platform is applicable to the extent local
+laws and/or regulations permit. SWISS RLCRATES AG acts as a payment/marketing agent for RLCRATES SL.
+SWISS RLCRATES AG is not authorized or licensed in Switzerland and does not offer any trading services with MT5
+neither conducts any regulated activities.

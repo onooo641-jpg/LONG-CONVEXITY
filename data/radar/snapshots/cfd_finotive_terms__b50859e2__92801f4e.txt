@@ -117,7 +117,7 @@ Pro
 موثوقة وفعّالة لمتداولينا.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,695,181.54'
+$refs.odometer.textContent = '24,699,395.96'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24695181.54)
+odometer.update(24699395.96)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >
@@ -141,6 +141,54 @@ $
 إجمالي السحوبات
 يتم تحديثه يوميًا
 موثق من قبل
+$2,006.87
+Jatin S.
+🇮🇳
+100k Instant Funding
+$3,484.56
+Benard B.
+🇲🇼
+100k Instant Funding
+$4,001.25
+Mohit K.
+🇮🇳
+100k Finotive Pro
+$4,612.02
+Daniel K.
+🇮🇹
+100k Instant Funding
+$2,212.28
+HARGUN A.
+🇮🇳
+100k Instant Funding
+$1,632.90
+HARGUN A.
+🇮🇳
+100k Instant Funding
+$1,027.85
+krishna kumar G.
+🇳🇵
+100k Instant Funding
+$1,010.26
+Majed M.
+🇩🇪
+100k Instant Funding
+$1,715.16
+Raul P.
+🇲🇽
+100k Instant Funding
+$1,185.24
+Ric M.
+🇵🇭
+25k Instant Funding
+$2,016.14
+Daniel K.
+🇮🇹
+100k Instant Funding
+$1,027.50
+SYED MOHAMAD BIN M.
+🇲🇾
+100k Instant Funding
 $4,820.27
 Sandro A.
 🇮🇹
@@ -205,54 +253,6 @@ $3,533.35
 MOHAMED GAMAL ABDELHALIM HUSSEIN Y.
 🇪🇬
 100k Instant Funding
-$4,385.01
-Deiveegan M.
-🇮🇳
-200k Challenge
-$1,309.56
-Thulang R.
-🇿🇦
-100k Finotive Pro
-$2,011.90
-Sohail A.
-🇬🇧
-100k Challenge
-$1,157.90
-ZAID ABD AL-SAJJAD ADNAN F.
-🇮🇶
-50k Instant Funding
-$1,047.59
-Omran M.
-🇲🇾
-100k Instant Funding
-$1,018.04
-Vishal N.
-🇮🇳
-100k Instant Funding
-$2,870.62
-Jonathan H.
-🇺🇸
-200k Challenge
-$1,007.39
-ALI A.
-🇰🇼
-100k Instant Funding
-$1,023.69
-Muhammad S.
-🇵🇰
-50k Instant Funding
-$1,029.83
-Awwal A.
-🇳🇬
-100k Instant Funding
-$1,030.85
-Stefan Luis M.
-🇮🇹
-100k Instant Funding
-$1,036.50
-Jaffar A.
-🇮🇳
-50k Instant Funding
 انمُ معنا
 عملية السحب
 تمنحك Finotive Pay حرية اختيار طريقة استلام سحوباتك، سواء بالعملات الرقمية أو العملات التقليدية. اختر أيًا من الطرق التالية ودعنا نتكفّل بالباقي!

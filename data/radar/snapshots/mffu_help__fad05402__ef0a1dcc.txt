@@ -51,7 +51,9 @@ Up to 3 per size (25K or 50K)
 Both sizes count toward the overall limit of 5.
 Example: 3 x 50K + 2 x 25K or 3 x 25K + 2 x 50K.
 Builder
-1 per user, or 2 on 25K
+Up to 3 accounts per user: a maximum of 2 x 25k accounts plus 1 additional (50k, 100k or 150k)
+​
+Or, 1 account each across the 50k, 100k and 150k accounts.
 A second account is allowed only when both are 25K.
 Pro
 1 per size at a time

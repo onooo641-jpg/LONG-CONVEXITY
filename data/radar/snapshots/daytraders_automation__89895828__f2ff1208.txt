@@ -52,7 +52,7 @@ Related Articles
 Connect BookMap to Rithmic
 Connecting Finamark to Rithmic
 Onyx Platform FAQ (Rithmic-Powered)
-Connecting VolFix to Rithmic
+Connect to Onyx: Step-by-Step Setup
 Supported Platforms
 On this page
 Connecting on a Mac:

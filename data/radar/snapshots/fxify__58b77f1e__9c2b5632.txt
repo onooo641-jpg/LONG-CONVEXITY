@@ -102,7 +102,6 @@ General
 Everything you need to know about our platform, evaluations and how to set up your FXIFY ™ account.
 All FAQs
 Trading
-Lightning Plan
 Platforms
 TradingView
 DXTrade

@@ -101,7 +101,6 @@ Crypto Accounts
 Crypto Accounts
 All FAQs
 Trading
-Lightning Plan
 Platforms
 TradingView
 DXTrade

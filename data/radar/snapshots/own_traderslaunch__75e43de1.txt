@@ -11,7 +11,7 @@ Last reviewed December 8, 2026
 Evaluation Type One-step evaluation
 Trading Days No minimum
 Account Limit Up to 5 Futures evaluations, 5 buffer accounts and 5 sim funded accounts per user at a time
-Payout Eligibility SimFunded account above +1%
+Payout Eligibility Premium: SimFunded account above +1%. Static: all SimFunded profit.
 Drawdown EOD drawdown, no intraday trailing
 Fees Once Funded $0 activation or ongoing fees
 On This Page
@@ -19,6 +19,7 @@ On This Page
 02 SimFunded Account Rules
 03 Markets and Profit Split
 04 Multiple Accounts
+05 Guides
 See Futures Pricing
 01 Evaluation Rules
 One-step evaluation with no Phase 2
@@ -32,7 +33,7 @@ Reasonable adding to a position and averaging are allowed.
 Very short trades: if more than 5% of your trades on an account are opened and fully closed in less than 5 seconds, we may flag and review the account, and a deliberate pattern can fail it. We count completed trades over the life of the account, from the first opening fill to the final closing fill of each trade, using the recorded execution timestamps without rounding the duration to whole seconds. Exactly 5 seconds does not count toward this test. Positions we close and closes at the end of a session do not count. For an account from an evaluation bought before 8 December 2026, the earlier rule applies instead: repeated trades opened and closed in under 5 seconds are not allowed and can fail or flag the account. Scalping (a trade held 5 to 30 seconds) is allowed.
 Stay outside the price limit zone: while an index future is within 2% of its CME daily limit (7% today, so a 5% move from the previous settlement, up or down), close your position and do not trade it until it is back out
 02 SimFunded Account Rules
-Eligible for payouts once funded account profit is above +1%
+Premium futures: you can request a payout once your SimFunded account is above +1% profit
 Stay outside the price limit zone: while an index future is within 2% of its CME daily limit (7% today, so a 5% move from the previous settlement, up or down), close your position and do not trade it until it is back out
 One payout request every 24 hours per trader, across all accounts
 There is no cap on a single payout and no cap on the total you can earn. When your earnings with us reach $100,000 in total, we may invite you to a call with our team. Until the call, we may pause trading on your trading accounts. Payout requests stay open to you during the pause.
@@ -44,6 +45,9 @@ Payouts and funded account restrictions are subject to program rules and Terms
 Trade common contracts including NQ, ES, GC, YM and CL. Standard accounts offer a 60% or 80% profit split with full-session trading.
 04 Multiple Accounts
 You can hold up to five funded futures accounts at a time. Payouts and SimFunded account restrictions are subject to program rules and Terms.
+05 Guides
+End-of-Day Drawdown Explained When the level moves, with a worked example
+What a Futures Evaluation Costs The fee, what is free and what is not
 Compare Futures Accounts
 Account sizes, one-time fees and profit targets, side by side.
 See Futures Pricing
@@ -52,13 +56,16 @@ Evaluations
 Futures
 Crypto
 Pricing
+What It Costs
 Rules
 Trading and Payout Rules
 Futures Rules
 Crypto Rules
 Payout Rules
+Drawdown Explained
 FAQ
 Company
+About
 Results
 Affiliates
 Facts

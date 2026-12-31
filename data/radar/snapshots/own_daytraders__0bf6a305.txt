@@ -85,6 +85,90 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 30, 2026
+Jonathan W***
+$600
+8 Mins
+Live Account
+CA, USA
+Dec 30, 2026
+Hieu N***
+$650
+1 Mins
+25k Trail ArcTrader
+IA, USA
+Dec 30, 2026
+Hieu N***
+$1,000
+1 Mins
+25k Trail ArcTrader
+IA, USA
+Dec 30, 2026
+Artur M***
+$3,500
+4 Mins
+150k Trail ArcTrader
+PT-LI, Portugal
+Dec 30, 2026
+Artur M***
+$3,500
+5 Mins
+150k Trail ArcTrader
+PT-LI, Portugal
+Dec 30, 2026
+Jalpen P***
+$1,850
+42 Mins
+Live Account
+PA, USA
+Dec 30, 2026
+Hyeonwoo K***
+$500
+10 Mins
+Live Account
+KR-41, South Korea
+Dec 30, 2026
+Liam D***
+$800
+37 Mins
+50k Static Rithmic
+NJ, USA
+Dec 30, 2026
+Ruben S***
+$1,600
+1 Hours
+50k Trail ArcTrader
+MA, USA
+Dec 30, 2026
+Lawal B***
+$600
+3 Hours
+25k Trail Rithmic
+WA, USA
+Dec 30, 2026
+Eliot H***
+$950
+4 Hours
+25k Trail Rithmic
+GT-GU, Guatemala
+Dec 30, 2026
+Daniel S***
+$3,500
+4 Hours
+150k Static Rithmic
+ON, Canada
+Dec 30, 2026
+Daniel S***
+$3,500
+4 Hours
+150k Static Rithmic
+ON, Canada
+Dec 30, 2026
+Daniel S***
+$3,500
+4 Hours
+150k Static Rithmic
+ON, Canada
 Dec 29, 2026
 Nebojsa N***
 $1,450
@@ -151,90 +235,6 @@ $700
 1 Hours
 25k Trail ArcTrader
 TX, USA
-Dec 28, 2026
-Ryan N***
-$2,000
-1 Hours
-50k Static ArcTrader
-GB-LND, United Kingdom
-Dec 28, 2026
-Roy C***
-$2,500
-1 Hours
-150k Static Rithmic
-ON, Canada
-Dec 28, 2026
-Jay M***
-$2,000
-2 Hours
-50k Trail Rithmic
-CA, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Matthew B***
-$600
-2 Hours
-25k Trail Rithmic
-OH, USA
-Dec 28, 2026
-Hani S***
-$3,000
-2 Hours
-150k Straight to Sim Funded EOD Rithmic
-IL-N, Israel
 1
 2
 3

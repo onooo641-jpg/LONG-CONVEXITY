@@ -17,7 +17,7 @@ LEGAL
 WE FUND FUTURES TRADERS
 Pass our evaluation and you get funded in the live markets from day one
 PRIVACY POLICY
-Last Updated: 12 th January 2024
+Last Updated: 31 December 2026
 1. INTRODUCTION
 This Privacy Policy explains how information about you is collected, used, and shared by Tradeday LLC (hereafter “ Tradeday ,” “ our ,” “ we ,” or “ us ”). This Privacy Policy is intended to inform our users (“ user(s) ”, “ you ”, or “ your ”) about how we may collect and use the personal information that you provide through your use of and access to our website, mobile applications, and other services, or when you otherwise interact with us (collectively, the “ Services ”), the manner in which we may use such information, how we protect it, and the choices available to you regarding our use of your personal information.
 We may modify or supplement this Privacy Policy from time to time by posting those changes on this page. Any changes will become effective as of the date of posting. Please review this Privacy Policy often so you are always fully informed of any changes.
@@ -226,6 +226,7 @@ For more information on how Google uses this data, visit Google’s Privacy Poli
 Additionally, the Services may use or participate in advertising networks and related advertising services that are managed and provided by third-party advertising servers, advertising agencies, technology vendors, and research firms, including, without limitation, Google Ads. These services collect information about your visits to and interactions with the Services and other websites and will use that information to target advertisements for goods and services and to display those advertisements on other websites. The information collected may be associated with your personal information.
 We use Google Ads and Google Analytics advertising features on our Services, which we use for the purposes set forth in this Privacy Policy. Through Google Ads, Google uses your Internet searches, cookies, and similar identifiers (e.g., pixel tags) to collect information about your visits to the Services and your interaction with our products and services to generate targeted advertisements to you on other websites that you visit across the Internet. We may also enable and implement Google Analytics advertising features on the Services. To opt out of remarketing advertising provided through Google, to customize your ad preferences, or to limit Google’s collection or use this information, visit Google’s Safety Center and Google’s Ad Settings and follow Google’s personalized ad opt-out instructions . Opting out will not affect your use of the Services.
 For certain Facebook advertising services, Facebook Ireland is a Joint Controller (as defined in the GDPR) and that information required under the GDPR related to such processing can be found at https://www.facebook.com/about/privacy . We work with Facebook and use their advertising services to measure and improve our ads and marketing efforts, as well as to display more relevant advertising to you. For further information on how Facebook Ireland processes your personal information, including the legal basis, and the ways to exercise your rights, please visit https://www.facebook.com/about/privacy .
+When you register or make a purchase, we may share a hashed version of the contact details you give us, such as your email address, phone number, name, and address, with advertising partners such as Google and Meta. We do this to measure the performance of our advertising and to choose who sees our ads, including leaving out existing customers.
 To change your preferences with respect to certain online ads and to obtain more information about third-party ad networks and online behavioral advertising, please visit the National Advertising Initiative Consumer opt-out page or the Digital Advertising Alliance Self-Regulatory Program . Please remember that changing your settings with individual web browsers or ad networks will not necessarily carry over to other browsers or ad networks. As a result, depending on the opt-outs you request, you may still see our ads from time to time. Your device may also include a feature (“Limit Ad Tracking” on iOS or “Opt Out of Interest-Based Ads” on Android) that allows you to opt out of having certain information collected through apps used for behavioral advertising purposes.
 1 6. ACCESS TO AND ACCURACY OF YOUR PERSONAL DATA
 Personal Data you provide to us should be relevant to the purposes for which it is to be used, and, to the extent necessary for those purposes, should be accurate, complete, and up-to-date. Tradeday strives to keep your Personal Data accurately recorded. You have the right to access and request the correction, amendment, or deletion of all of your recorded personal information that has been collected by us.
@@ -254,7 +255,7 @@ Privacy Policy
 ›
 Cookie Policy
 ›
-Accessibilty Statement
+Accessibility Statement
 Follow Us
 Excellent
 Based on 1000s of reviews
@@ -266,7 +267,7 @@ Permitted Products: Clients may only trade the permitted products listed on our 
 ‍
 Risk Disclosure: Futures trading involves substantial risk of loss and is not appropriate for all investors. Past performance is not necessarily indicative of future results. The risk of loss in trading can be substantial and you should carefully consider whether such trading is suitable for you in light of your financial condition.
 ‍
-Evaluation Challenge Disclaimer: The trader pass rate of the evaluation program was 36% between Januaury 2026 and June 2026. The evaluation is a realistic simulation of trading under actual market conditions and is difficult to pass even for experienced traders. Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
+Evaluation Challenge Disclaimer: The trader pass rate of the evaluation program was 36% between January 2026 and June 2026. The evaluation is a realistic simulation of trading under actual market conditions and is difficult to pass even for experienced traders. Testimonials appearing on this website may not be representative of other clients or customers and are not a guarantee of future performance or success.
 Simulated Trading – CFTC Rule 4.41: Simulated or hypothetical trading programmes are subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will achieve profits or losses similar to those shown.
-Refund Policy: All subscription fees are non-refundable except where required by law. Please review our full Refund Policy on our website.
+Refund Policy: All fees are non-refundable except where required by law. Please review our full Refund Policy on our website.
 TradeDay LLC is not registered with the SEC or CFTC as a broker-dealer, investment advisor, futures commission merchant, or commodity trading advisor.
