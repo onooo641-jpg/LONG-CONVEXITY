@@ -1,0 +1,73 @@
+800 histories, 161 options
+   plan C  2,861 (typical  2,886) | paid 73.4% | average day 247 | own cash  115 | below zero 29.0% | two years  6,880
+   plan C with the new rule only                                  -2% typical   -3% below zero -1.7 points, own cash  -0.5, two years   -4%
+
+within the limits: 36
+   3% a day, $50K or $25K, 2.40% wait, $0 stays                  +77% typical  +17% below zero -1.7 points, own cash  -0.5, two years +112%
+   3% a day, $50K only, 2.40% wait, $0 stays                     +76% typical  +15% below zero -1.7 points, own cash  -0.5, two years +114%
+   3% a day, $50K or $25K, 2.40% wait, $77 stays                 +75% typical  +15% below zero -1.7 points, own cash  -0.5, two years +115%
+   2% a day, $50K or $25K, 1.40% no wait, $0 stays               +73% typical   +8% below zero -1.7 points, own cash  -0.5, two years  +99%
+   3% a day, $50K only, 2.40% wait, $77 stays                    +73% typical  +13% below zero -1.7 points, own cash  -0.5, two years +115%
+   2% a day, $50K only, 1.40% no wait, $0 stays                  +73% typical   +8% below zero -1.7 points, own cash  -0.5, two years +100%
+   2% a day, $50K or $25K, 1.40% no wait, $77 stays              +72% typical   +8% below zero -1.7 points, own cash  -0.5, two years +101%
+   3% a day, $50K or $25K, 2.40% wait, $154 stays                +71% typical  +13% below zero -1.7 points, own cash  -0.5, two years +116%
+   2% a day, $50K only, 1.40% no wait, $77 stays                 +71% typical   +7% below zero -1.7 points, own cash  -0.5, two years +101%
+   2% a day, $50K or $25K, 1.40% no wait, $154 stays             +69% typical   +7% below zero -1.7 points, own cash  -0.5, two years +101%
+   3% a day, $50K only, 2.40% wait, $154 stays                   +68% typical   +8% below zero -1.7 points, own cash  -0.5, two years +114%
+   3% a day, $50K or $25K, 2.40% wait, $231 stays                +66% typical   +9% below zero -1.7 points, own cash  -0.5, two years +114%
+   3% a day, $50K or $25K, 1.40% wait, $0 stays                  +65% typical  +18% below zero -1.7 points, own cash  -0.5, two years  +94%
+   3% a day, $50K only, 1.40% wait, $0 stays                     +64% typical  +17% below zero -1.7 points, own cash  -0.5, two years  +96%
+   3% a day, $50K or $25K, 1.40% wait, $77 stays                 +64% typical  +16% below zero -1.7 points, own cash  -0.5, two years  +97%
+   2% a day, $50K or $25K, 1.40% wait, $0 stays                  +63% typical  +19% below zero -1.7 points, own cash  -0.5, two years  +89%
+   2% a day, $50K only, 1.40% wait, $0 stays                     +63% typical  +17% below zero -1.7 points, own cash  -0.5, two years  +90%
+   2% a day, $50K only, 1.67% wait, $0 stays                     +63% typical  +12% below zero -1.7 points, own cash  -0.5, two years  +92%
+   2% a day, $50K or $25K, 1.67% wait, $0 stays                  +63% typical   +9% below zero -1.7 points, own cash  -0.5, two years  +89%
+   3% a day, $50K only, 1.40% wait, $77 stays                    +63% typical  +14% below zero -1.7 points, own cash  -0.5, two years  +98%
+   2% a day, $50K or $25K, 1.67% wait, $77 stays                 +62% typical  +13% below zero -1.7 points, own cash  -0.5, two years  +93%
+   2% a day, $50K or $25K, 1.40% wait, $77 stays                 +61% typical  +17% below zero -1.7 points, own cash  -0.5, two years  +90%
+   2% a day, $50K only, 1.67% wait, $77 stays                    +61% typical  +12% below zero -1.7 points, own cash  -0.5, two years  +94%
+   2% a day, $50K only, 1.40% wait, $77 stays                    +61% typical  +16% below zero -1.7 points, own cash  -0.5, two years  +91%
+   3% a day, $50K or $25K, 1.40% wait, $154 stays                +61% typical  +15% below zero -1.7 points, own cash  -0.5, two years  +98%
+
+highest average for each group, limits or not
+   plan C with the new rule only                                  -2% typical   -3% below zero -1.7 points, own cash  -0.5, two years   -4%
+   2% a day, $50K or $25K, 1.40% no wait, $0 stays               +73% typical   +8% below zero -1.7 points, own cash  -0.5, two years  +99%
+   2% a day, $50K or $25K, 1.40% no wait, $77 stays              +72% typical   +8% below zero -1.7 points, own cash  -0.5, two years +101%
+   2% a day, $50K or $25K, 1.40% no wait, $154 stays             +69% typical   +7% below zero -1.7 points, own cash  -0.5, two years +101%
+   2% a day, $50K or $25K, 1.40% no wait, $231 stays             +64% typical   +2% below zero -1.7 points, own cash  -0.5, two years  +99%
+   2% a day, $50K or $25K, 1.40% no wait, $308 stays             +60% typical   +2% below zero -1.7 points, own cash  -0.5, two years  +98%
+   2% a day, $50K only, 1.40% no wait, $0 stays                  +73% typical   +8% below zero -1.7 points, own cash  -0.5, two years +100%
+   2% a day, $50K only, 1.40% no wait, $77 stays                 +71% typical   +7% below zero -1.7 points, own cash  -0.5, two years +101%
+   2% a day, $50K only, 1.40% no wait, $154 stays                +66% typical   +2% below zero -1.7 points, own cash  -0.5, two years +100%
+   2% a day, $50K only, 1.40% no wait, $231 stays                +62% typical   +2% below zero -1.7 points, own cash  -0.5, two years  +98%
+   2% a day, $50K only, 1.40% no wait, $308 stays                +59% typical   -4% below zero -1.7 points, own cash  -0.5, two years  +97%
+   2% a day, $100K, $50K or $25K, 1.40% no wait, $0 stays       +114% typical  -26% below zero -1.7 points, own cash  -0.5, two years +177%
+   2% a day, $100K, $50K or $25K, 1.40% no wait, $77 stays      +115% typical  -18% below zero -1.7 points, own cash  -0.5, two years +184%
+   2% a day, $100K, $50K or $25K, 1.67% no wait, $154 stays     +109% typical  -16% below zero -1.7 points, own cash  -0.5, two years +187%
+   2% a day, $100K, $50K or $25K, 1.40% no wait, $231 stays      +98% typical  -18% below zero -1.7 points, own cash  -0.5, two years +180%
+   2% a day, $100K, $50K or $25K, 1.67% no wait, $308 stays      +93% typical  -28% below zero -1.7 points, own cash  -0.5, two years +181%
+   2% a day, $100K or $50K, 1.40% no wait, $0 stays             +114% typical  -25% below zero -1.7 points, own cash  -0.5, two years +181%
+   2% a day, $100K or $50K, 1.40% no wait, $77 stays            +112% typical  -17% below zero -1.7 points, own cash  -0.5, two years +186%
+   2% a day, $100K or $50K, 1.67% no wait, $154 stays           +103% typical  -27% below zero -1.7 points, own cash  -0.5, two years +182%
+   2% a day, $100K or $50K, 1.40% no wait, $231 stays            +95% typical  -27% below zero -1.7 points, own cash  -0.5, two years +181%
+   2% a day, $100K or $50K, 1.67% no wait, $308 stays            +92% typical  -31% below zero -1.7 points, own cash  -0.5, two years +180%
+   3% a day, $50K or $25K, 2.40% no wait, $0 stays               +86% typical   -2% below zero -1.7 points, own cash  -0.5, two years +122%
+   3% a day, $50K or $25K, 2.40% no wait, $77 stays              +83% typical   -2% below zero -1.7 points, own cash  -0.5, two years +125%
+   3% a day, $50K or $25K, 2.40% no wait, $154 stays             +81% typical   -8% below zero -1.7 points, own cash  -0.5, two years +126%
+   3% a day, $50K or $25K, 2.40% no wait, $231 stays             +75% typical  -10% below zero -1.7 points, own cash  -0.5, two years +124%
+   3% a day, $50K or $25K, 2.40% no wait, $308 stays             +68% typical  -14% below zero -1.7 points, own cash  -0.5, two years +119%
+   3% a day, $50K only, 2.40% no wait, $0 stays                  +83% typical   -2% below zero -1.7 points, own cash  -0.5, two years +123%
+   3% a day, $50K only, 2.40% no wait, $77 stays                 +81% typical   -6% below zero -1.7 points, own cash  -0.5, two years +125%
+   3% a day, $50K only, 2.40% no wait, $154 stays                +75% typical  -10% below zero -1.7 points, own cash  -0.5, two years +124%
+   3% a day, $50K only, 2.40% no wait, $231 stays                +71% typical  -12% below zero -1.7 points, own cash  -0.5, two years +122%
+   3% a day, $50K only, 2.40% no wait, $308 stays                +67% typical  -13% below zero -1.7 points, own cash  -0.5, two years +120%
+   3% a day, $100K, $50K or $25K, 2.40% no wait, $0 stays       +121% typical  -27% below zero -1.7 points, own cash  -0.5, two years +192%
+   3% a day, $100K, $50K or $25K, 2.40% no wait, $77 stays      +119% typical  -20% below zero -1.7 points, own cash  -0.5, two years +199%
+   3% a day, $100K, $50K or $25K, 2.40% no wait, $154 stays     +112% typical  -24% below zero -1.7 points, own cash  -0.5, two years +199%
+   3% a day, $100K, $50K or $25K, 2.40% no wait, $231 stays     +105% typical  -25% below zero -1.7 points, own cash  -0.5, two years +196%
+   3% a day, $100K, $50K or $25K, 2.40% no wait, $308 stays      +95% typical  -35% below zero -1.7 points, own cash  -0.5, two years +188%
+   3% a day, $100K or $50K, 2.40% no wait, $0 stays             +118% typical  -26% below zero -1.7 points, own cash  -0.5, two years +193%
+   3% a day, $100K or $50K, 2.40% no wait, $77 stays            +115% typical  -24% below zero -1.7 points, own cash  -0.5, two years +199%
+   3% a day, $100K or $50K, 2.40% no wait, $154 stays           +107% typical  -25% below zero -1.7 points, own cash  -0.5, two years +196%
+   3% a day, $100K or $50K, 2.40% no wait, $231 stays           +100% typical  -34% below zero -1.7 points, own cash  -0.5, two years +192%
+   3% a day, $100K or $50K, 2.40% no wait, $308 stays            +96% typical  -35% below zero -1.7 points, own cash  -0.5, two years +191%

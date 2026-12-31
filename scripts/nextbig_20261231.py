@@ -151,6 +151,79 @@ def again(g):
     return job(("16-23", False, 3006, 200, "66", 0.))
 
 
+def weak():
+    """winners 10% smaller"""
+    a = N._P["t"]["66"]
+    pts = [v * .9 if v > 0 else v for v in a["pts"]]
+    N._P["t"]["weak"] = {**a, "pts": pts}
+
+
+def judge(names, O, sd, n, title="", strict=False):
+    """stage 2 for the options in O (the last one of each pair is the same option with the payouts of the bigger accounts x 0.7)"""
+    global OPT
+    weak()
+    cut = lambda o: dict(o, o=[(G.X.firm(F, split=F.split * .7), a) for F, a in o["o"]])
+    OPT = [x for o in O for x in (o, cut(o))]
+    C4 = [(q, z, e, com) for q in N.POOLS for z, e, com in ((False, "66", 0.), (True, "66", 0.), (False, "weak", 0.), (False, "66", 1.))]
+    J = [(q, z, s, n, e, com) for q, z, e, com in C4 for s in sd]
+    with mp.get_context("fork").Pool(4) as w:
+        r = dict(zip(J, w.map(job, J, chunksize=1)))
+    ok = [[] for _ in O]
+    for q, z, e, com in C4:
+        v = np.concatenate([r[q, z, s, n, e, com] for s in sd])
+        b = v[:, 0]
+        nm = "winners 10% smaller" if e == "weak" else "1 point worse" if com else "quick" if z else "slow"
+        print(f"\n## {q} {nm} ({len(b)} histories)\n   {'plan C':44s} {line(b)}")
+        main = e == "66" and not com
+        for k, name in enumerate(names):
+            y, c = v[:, 1 + 2 * k], v[:, 2 + 2 * k]
+            d = y[:, 0] - b[:, 0]
+            g, m = y[:, 0].mean() / b[:, 0].mean() - 1, np.median(y[:, 0]) / np.median(b[:, 0]) - 1
+            low = 100 * (np.mean(y[:, 0] < 0) - np.mean(b[:, 0] < 0))
+            same = abs(y[:, 1].mean() - b[:, 1].mean()) <= 1 and y[:, 2].mean() <= b[:, 2].mean() + 1 and np.quantile(y[:, 2], .9) <= np.quantile(b[:, 2], .9) + 1
+            t2 = y[:, 3].mean() / b[:, 3].mean() - 1
+            gc = c[:, 0].mean() / b[:, 0].mean() - 1
+            good = (g >= .05 and m >= 0 and same and low <= .5 and t2 >= 0 and gc >= 0) if main else g >= 0
+            p5 = 100 * (np.mean(y[:, 0] >= 500) - np.mean(b[:, 0] >= 500))
+            if strict:                                                     # amendment 4
+                good = good and m >= 0 and p5 >= -2
+            ok[k].append(good)
+            print(f"   {name:44s} {line(y)}\n   {'':44s} average {g:+.0%}, typical {m:+.0%}, below zero {low:+.1f} points, at least $500 {p5:+.1f} points, two years {t2:+.0%}; bigger accounts' payouts x 0.7: {gc:+.0%} | {'ok' if good else 'NOT OK'}")
+            if main and not z:
+                Q = lambda x: " / ".join(f"{np.quantile(x, w):,.0f}" for w in (.1, .25, .5, .75, .9))
+                print(f"   {'':44s} 10 / 25 / 50 / 75 / 90% of the years: plan C {Q(b[:, 0])} | new {Q(y[:, 0])}\n   {'':44s} better in {np.mean(d > 1):.0%}, the same in {np.mean(abs(d) <= 1):.0%}, worse in {np.mean(d < -1):.0%} of the years; when worse, by {-np.median(d[d < -1]) if (d < -1).any() else 0:,.0f} typically")
+    print()
+    for name, k in zip(names, ok):
+        print(f"{title}{name}: {'PASS' if all(k) else 'FAIL'}")
+    return r
+
+
+def g5(n):
+    """amendment 4: the choice"""
+    global OPT
+    O = grid5()
+    OPT, names = list(O.values()), list(O)
+    C4 = [(q, e) for q in N.POOLS for e in ("66", "weak")]
+    weak()
+    J = [(q, False, s, n, e, 0.) for q, e in C4 for s in range(3007, 3011)]
+    with mp.get_context("fork").Pool(4) as w:
+        r = dict(zip(J, w.map(job, J, chunksize=1)))
+    T_ = {}
+    for c in C4:
+        v = np.concatenate([r[c[0], False, s, n, c[1], 0.] for s in range(3007, 3011)])
+        b = v[:, 0]
+        f = lambda y: (y[:, 0].mean(), np.median(y[:, 0]), 100 * np.mean(y[:, 0] < 0), 100 * np.mean(y[:, 0] >= 500), y[:, 3].mean())
+        T_[c] = [f(b)] + [f(v[:, 1 + m]) for m in range(len(names))]
+        print(c[0], "winners 10% smaller" if c[1] == "weak" else "normal", "plan C", line(b), f"| at least $500: {np.mean(b[:, 0] >= 500):.1%}")
+    ok = []
+    for m in range(len(names)):
+        good = all(y[0] >= x[0] and y[1] >= x[1] and y[2] <= x[2] + .5 and y[3] >= x[3] - 2 and y[4] >= x[4] for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4))
+        ok.append(good and T_[C4[0]][1 + m][0] >= 1.05 * T_[C4[0]][0][0])
+    print(sum(ok), "of", len(names), "meet every bar in all four cases\naverage / typical / points below zero / points of years with at least $500, for", ", ".join(f"{q} {'weak' if e == 'weak' else 'normal'}" for q, e in C4))
+    for m in sorted(range(len(names)), key=lambda m: (-ok[m], -T_[C4[0]][1 + m][0])):
+        print(f"{'OK ' if ok[m] else '   '}{names[m]:74s}" + " | ".join(f"{y[0] / x[0] - 1:+4.0%} {y[1] / x[1] - 1:+5.0%} {y[2] - x[2]:+4.1f} {y[3] - x[3]:+5.1f}" for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4)))
+
+
 def pool(J):
     with mp.get_context("fork").Pool(4) as w:
         return np.concatenate(w.map(job, J, chunksize=1))
@@ -224,6 +297,18 @@ def grid3():
 def grid4():
     """amendment 3: the other firms with their adopted settings"""
     return {f"{m}, {n}, ${r} stays": dict(o=[s[k] for k in i], res=r, own=False) for m, s in G.SPEC.items() if m != "FundingPips" for n, i in (("$50K or $25K", (2, 1)), ("$50K only", (2,))) for r in (0, 77, 154, 308)}
+
+
+def grid5():
+    """amendment 4: FundingPips, three versions, own cash allowed or not"""
+    o = {}
+    for v, c, f in ((.02, .0167, .014), (.03, .024, .014), (.03, .024, .024)):
+        k = {z: flex(z, q, v, c, f, .03) for z, q in PRICE[v].items()}
+        for n, s in (("$50K or $25K", (5e4, 25e3)), ("$25K only", (25e3,)), ("$50K only", (5e4,))):
+            for r in (0, 77, 154, 308, 616):
+                for own in (False, True):
+                    o[f"{v:.0%} a day, {n}, {c:.2%} {f:.2%}, ${r} stays, {'own cash allowed' if own else 'payout money only'}"] = dict(o=[k[z] for z in s], res=r, own=own)
+    return o
 
 
 def nano(size, fee, c, f, wait=.03, **k):
@@ -398,3 +483,12 @@ if __name__ == "__main__":
         key = (lambda k: (k[:2], k.split(" a day, ")[-1].rsplit(", ", 2)[0], k.split(", ")[-1])) if ARGS[0] == "g3" else (lambda k: k.split(", ")[0])
         for g in dict.fromkeys(map(key, names)):
             print("  ", show(max((m for m, k in enumerate(names) if key(k) == g), key=a)))
+    if ARGS[0] == "s2":                                                     # the judgement: fresh seeds 2997-3004, 500 histories each
+        O = {**grid3(), **grid4()}
+        want = ARGS[2:]
+        judge(want, [O[w] for w in want], range(2997, 3005), int(ARGS[1]))
+    if ARGS[0] == "g5":
+        g5(int(ARGS[1]))
+    if ARGS[0] == "s3":                                                     # the judgement of amendment 4: fresh seeds 3011-3018
+        O = grid5()
+        judge(ARGS[2:], [O[w] for w in ARGS[2:]], range(3011, 3019), int(ARGS[1]), strict=True)

@@ -1,0 +1,14 @@
+800 histories, 64 options
+   plan C  2,861 (typical  2,886) | paid 73.4% | average day 247 | own cash  115 | below zero 29.0% | two years  6,880
+
+within the limits: 0
+
+highest average for each group, limits or not
+   CMC Classic, $50K or $25K, $77 stays                         +208% typical  -15% below zero -1.7 points, own cash  -0.5, two years +289%
+   FTMO Standard, $50K only, $154 stays                         +124% typical  -63% below zero -1.7 points, own cash  -0.5, two years +206%
+   Audacity 2-Step, $50K or $25K, $154 stays                    +123% typical  -61% below zero -1.7 points, own cash  -0.5, two years +213%
+   AIFO at $5 a lot, $50K or $25K, $0 stays                      +68% typical  -71% below zero -1.7 points, own cash  -0.5, two years  +85%
+   Finotive, $50K or $25K, $77 stays                             +81% typical  -77% below zero -1.7 points, own cash  -0.5, two years +130%
+   Blueberry Prime, $50K or $25K, $0 stays                       +39% typical  -97% below zero -1.7 points, own cash  -0.5, two years  +65%
+   WSFunded, $50K only, $0 stays                                 +48% typical  -56% below zero -1.7 points, own cash  -0.5, two years  +84%
+   BrightFunded, $50K only, $0 stays                             +26% typical  -86% below zero -1.7 points, own cash  -0.5, two years  +42%
