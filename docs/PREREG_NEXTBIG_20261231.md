@@ -50,3 +50,13 @@ At a failure after a payout, in this order: the largest bigger account whose pri
 **New bar (added, none removed):** in all eight cases (both markets x slow, quick, winners 10% smaller, 1 point worse) the typical first year is not lower than plan C's, and the share of years ending with at least $500 is at most 2 points lower.
 **Grid:** three versions of the bigger account (2% a day 1.67% / 1.4%; 3% a day 2.4% / 1.4%; 3% a day 2.4% / 2.4%; all wait at +3%), sizes "$50K or $25K", "$25K only", "$50K only", R = $0 / 77 / 154 / 308 / 616, after the first payout only payout money (as amendment 3) or own cash allowed as in plan C.
 **Choice:** seeds 3007-3010, 200 histories each, four cases (both markets, normal and winners 10% smaller, slow): the highest average on 2016-23 among those that meet every bar in all four (losing years at most half a point more). **Judgement:** fresh seeds 3011-3018, 500 each, all eight cases, all old bars plus the new one.
+
+## Result of amendment 4 (31 Dec, `nextbig_g5_20261231.txt`): 0 of 90 meet every bar
+Average +6 to +81%. On 2016-23 with winners 10% smaller the typical year is lower in all but three versions, and those three have 4 to 5 points more losing years. Payout money only: fewer losing years, but 3 to 10 points fewer years with at least $500. Own cash allowed: the other way round.
+Description of one bigger account (`bigfacts`): paid 37-63% of the time, first payout after 44-50 days, a failed one is gone after three weeks; returns 7 to 24 times its price on average.
+
+## Amendment 5 (31 Dec, before its runs): the day of the year as a second condition
+**Why.** An account bought late in the year cannot pay back within it: it only costs. And own cash is worth using again only while enough of the year is left.
+**Rule at a failure after a payout on day d, money ahead x:** (1) d <= DB and x covers the bigger account and leaves R: buy it ($50K, else $25K if allowed); (2) else x covers $77: the $10K account as in plan C; (3) else d <= DO: the $10K account with own cash, inside the $154 as in plan C; (4) else wait for a payout on the way or stop until day 365. From day 365 on: as before (bigger account again allowed, own cash not).
+**Grid:** versions 2% a day 1.67% / 1.4% and 3% a day 2.4% / 2.4% (wait at +3%), "$50K or $25K" and "$50K only", R = $0 / 77, DB = 180 / 240 / 300 / none, DO = 0 / 120 / 180 / 240 / none.
+**Choice** seeds 3007-3010 as in amendment 4 (all bars in all four cases, highest average on 2016-23). **Judgement** seeds 3011-3018, all eight cases, all bars of amendment 4. If nothing passes, the amendment-3 version is reported as what it is: higher average and higher typical year in normal conditions, lower typical year if the winners are 10% smaller on a 2016-23 market.

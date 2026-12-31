@@ -82,15 +82,17 @@ def big(p, t, ev, o, e, z, com=0.):
     return R.run_h([(i, sh) for i, sh in p if ent[i] + sh * DAY > t], F, replace(a, com=a.com + com, end=int(z)), e, quit=fails, ev0=ev, at0=t, ever0=A.paid(ev))[:2]
 
 
-def plan(p, o, start, e="66", z=False, com=0., res=0., log=None, own=True):
-    """start = plan C until its first failure after a payout (events, that moment); o = one candidate or several, the largest first; res = what must stay after the purchase; own = False: only money received buys accounts (amendment 3)"""
+def plan(p, o, start, e="66", z=False, com=0., res=0., log=None, own=True, db=np.inf, do=None):
+    """start = plan C until its first failure after a payout (events, that moment); o = one candidate or several, the largest first; res = what must stay after the purchase; own = False: only money received buys accounts (amendment 3);
+    db = last day of the first year for a bigger account, do = last day for own cash after a payout (amendment 5)"""
     ev, gone = list(start[0]), start[1]
     o = o if isinstance(o, list) else [o]
     while gone:
         t = gone[0]
         x = have(ev, t)
-        c = next((c for c in o if x >= c[0].fee * CARD + res), None)
-        if not c and not own and x < N.FEE2 * CARD:                         # not even the $10K account: wait for a payout on the way, else stop
+        day = (t - lo()) / DAY
+        c = next((c for c in o if x >= c[0].fee * CARD + res), None) if day <= db or day >= 365 else None
+        if not c and not (own if do is None else day <= do) and x < N.FEE2 * CARD:                         # not even the $10K account: wait for a payout on the way, else stop
             t = min((w for w, v in ev if w > t and v > 0), default=None)
             if t is None:
                 break
@@ -133,7 +135,7 @@ def job(j):
     for p in T.paths_y(q, sd, n, A.WEEKS)[PART[0]::PART[1]]:
         s = begin(p, e, z)
         b = money(G.first(G.FP, p, e, z, A.never)[0])
-        out.append([b] + [money(plan(p, o["o"], s, e, z, com, o.get("res", 0.), own=o.get("own", True)) if isinstance(o, dict) else plan(p, o, s, e, z, com)) if s[1] else b for o in OPT])
+        out.append([b] + [money(plan(p, o["o"], s, e, z, com, o.get("res", 0.), own=o.get("own", True), db=o.get("db", np.inf), do=o.get("do")) if isinstance(o, dict) else plan(p, o, s, e, z, com)) if s[1] else b for o in OPT])
     return np.array(out, float)
 
 
@@ -198,10 +200,9 @@ def judge(names, O, sd, n, title="", strict=False):
     return r
 
 
-def g5(n):
-    """amendment 4: the choice"""
+def g5(n, O, show=None):
+    """amendments 4 and 5: the choice"""
     global OPT
-    O = grid5()
     OPT, names = list(O.values()), list(O)
     C4 = [(q, e) for q in N.POOLS for e in ("66", "weak")]
     weak()
@@ -220,8 +221,9 @@ def g5(n):
         good = all(y[0] >= x[0] and y[1] >= x[1] and y[2] <= x[2] + .5 and y[3] >= x[3] - 2 and y[4] >= x[4] for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4))
         ok.append(good and T_[C4[0]][1 + m][0] >= 1.05 * T_[C4[0]][0][0])
     print(sum(ok), "of", len(names), "meet every bar in all four cases\naverage / typical / points below zero / points of years with at least $500, for", ", ".join(f"{q} {'weak' if e == 'weak' else 'normal'}" for q, e in C4))
-    for m in sorted(range(len(names)), key=lambda m: (-ok[m], -T_[C4[0]][1 + m][0])):
-        print(f"{'OK ' if ok[m] else '   '}{names[m]:74s}" + " | ".join(f"{y[0] / x[0] - 1:+4.0%} {y[1] / x[1] - 1:+5.0%} {y[2] - x[2]:+4.1f} {y[3] - x[3]:+5.1f}" for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4)))
+    miss = lambda m: sum(max(0., 100 * (1 - y[1] / x[1])) + 5 * max(0., y[2] - x[2] - .5) + 5 * max(0., x[3] - 2 - y[3]) for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4))
+    for m in sorted(range(len(names)), key=lambda m: (-ok[m], -T_[C4[0]][1 + m][0]) if not show else (-ok[m], miss(m)))[:show]:
+        print(f"{'OK ' if ok[m] else '   '}{names[m]:82s}" + " | ".join(f"{y[0] / x[0] - 1:+4.0%} {y[1] / x[1] - 1:+5.0%} {y[2] - x[2]:+4.1f} {y[3] - x[3]:+5.1f}" for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4)))
 
 
 def pool(J):
@@ -308,6 +310,19 @@ def grid5():
             for r in (0, 77, 154, 308, 616):
                 for own in (False, True):
                     o[f"{v:.0%} a day, {n}, {c:.2%} {f:.2%}, ${r} stays, {'own cash allowed' if own else 'payout money only'}"] = dict(o=[k[z] for z in s], res=r, own=own)
+    return o
+
+
+def grid6():
+    """amendment 5: last day for a bigger account, last day for own cash"""
+    o = {}
+    for v, c, f in ((.02, .0167, .014), (.03, .024, .024)):
+        k = {z: flex(z, q, v, c, f, .03) for z, q in PRICE[v].items()}
+        for n, s in (("$50K or $25K", (5e4, 25e3)), ("$50K only", (5e4,))):
+            for r in (0, 77):
+                for db in (180, 240, 300, 9999):
+                    for do in (0, 120, 180, 240, 9999):
+                        o[f"{v:.0%} a day, {n}, ${r} stays, bigger until day {db if db < 999 else 'any'}, own cash until day {do if do < 999 else 'any'}"] = dict(o=[k[z] for z in s], res=r, db=db, do=do)
     return o
 
 
@@ -488,7 +503,9 @@ if __name__ == "__main__":
         want = ARGS[2:]
         judge(want, [O[w] for w in want], range(2997, 3005), int(ARGS[1]))
     if ARGS[0] == "g5":
-        g5(int(ARGS[1]))
+        g5(int(ARGS[1]), grid5())
+    if ARGS[0] == "g6":                                                     # one of the two versions: 2% or 3%
+        g5(int(ARGS[1]), {k: v for k, v in grid6().items() if k.startswith(ARGS[2])}, 30)
     if ARGS[0] == "s3":                                                     # the judgement of amendment 4: fresh seeds 3011-3018
-        O = grid5()
+        O = {**grid5(), **grid6()}
         judge(ARGS[2:], [O[w] for w in ARGS[2:]], range(3011, 3019), int(ARGS[1]), strict=True)
