@@ -1,0 +1,57 @@
+
+## FXIFY Pay Later 200K 10K: 0.1 ch
+16-23 slow 66     today first year  1,877 (typical  1,424) | paid 78.2% | day 113, by 45/90 3%/30% | own cash 120.0 | below zero 27%
+                  new   first year  1,840 (typical  1,399) | paid 76.7% | day 112, by 45/90 3%/31% | own cash 119.6 | below zero 29% | -2.0%
+16-23 quick 66    today first year  2,216 (typical  1,735) | paid 78.8% | day 102, by 45/90 5%/38% | own cash 119.2 | below zero 27%
+                  new   first year  2,113 (typical  1,564) | paid 76.6% | day 105, by 45/90 7%/38% | own cash 119.7 | below zero 28% | -4.6%
+24-26 slow 66     today first year  2,317 (typical  1,960) | paid 92.0% | day 105, by 45/90 1%/37% | own cash 104.5 | below zero 12%
+                  new   first year  2,194 (typical  1,773) | paid 89.9% | day 106, by 45/90 3%/35% | own cash 106.7 | below zero 15% | -5.3%
+24-26 quick 66    today first year  2,479 (typical  2,034) | paid 92.1% | day  98, by 45/90 5%/42% | own cash 105.4 | below zero 12%
+                  new   first year  2,309 (typical  1,787) | paid 89.2% | day  99, by 45/90 7%/41% | own cash 107.6 | below zero 15% | -6.8%
+16-23 slow full   today first year  2,201 (typical  1,792) | paid 80.0% | day 109, by 45/90 3%/31% | own cash 117.9 | below zero 25%
+                  new   first year  2,176 (typical  1,752) | paid 79.1% | day 108, by 45/90 4%/31% | own cash 117.1 | below zero 25% | -1.1%
+16-23 slow weak   today first year  1,276 (typical    759) | paid 72.0% | day 121, by 45/90 2%/26% | own cash 124.9 | below zero 36%
+                  new   first year  1,309 (typical    784) | paid 72.0% | day 121, by 45/90 3%/27% | own cash 124.3 | below zero 36% | +2.6%
+24-26 slow full   today first year  2,858 (typical  2,523) | paid 94.0% | day 100, by 45/90 2%/39% | own cash 101.9 | below zero 9%
+                  new   first year  2,720 (typical  2,332) | paid 91.6% | day 105, by 45/90 4%/36% | own cash 103.5 | below zero 11% | -4.8%
+24-26 slow weak   today first year  1,672 (typical  1,287) | paid 88.8% | day 108, by 45/90 1%/33% | own cash 110.6 | below zero 19%
+                  new   first year  1,565 (typical  1,170) | paid 86.7% | day 112, by 45/90 3%/31% | own cash 112.5 | below zero 22% | -6.4%
+RESULT|FXIFY Pay Later 200K 10K|0.1|ch|FAIL|-4.7%|16-23 slow 66 money; 16-23 slow 66 paid; 16-23 quick 66 money; 16-23 quick 66 paid; 16-23 quick 66 day; 24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 slow 66 cash; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 quick 66 cash; 16-23 slow full money; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## FXIFY Pay Later 200K 10K: 0.09 ch
+16-23 slow 66     today first year  1,877 (typical  1,424) | paid 78.2% | day 113, by 45/90 3%/30% | own cash 120.0 | below zero 27%
+                  new   first year  1,840 (typical  1,399) | paid 77.5% | day 112, by 45/90 2%/30% | own cash 119.1 | below zero 28% | -2.0%
+16-23 quick 66    today first year  2,216 (typical  1,735) | paid 78.8% | day 102, by 45/90 5%/38% | own cash 119.2 | below zero 27%
+                  new   first year  2,127 (typical  1,616) | paid 78.2% | day 105, by 45/90 6%/38% | own cash 119.1 | below zero 27% | -4.0%
+24-26 slow 66     today first year  2,317 (typical  1,960) | paid 92.0% | day 105, by 45/90 1%/37% | own cash 104.5 | below zero 12%
+                  new   first year  2,158 (typical  1,757) | paid 87.8% | day 107, by 45/90 2%/34% | own cash 107.6 | below zero 16% | -6.9%
+24-26 quick 66    today first year  2,479 (typical  2,034) | paid 92.1% | day  98, by 45/90 5%/42% | own cash 105.4 | below zero 12%
+                  new   first year  2,291 (typical  1,758) | paid 87.1% | day 100, by 45/90 6%/40% | own cash 108.5 | below zero 17% | -7.6%
+16-23 slow full   today first year  2,201 (typical  1,792) | paid 80.0% | day 109, by 45/90 3%/31% | own cash 117.9 | below zero 25%
+                  new   first year  2,202 (typical  1,763) | paid 79.5% | day 108, by 45/90 3%/32% | own cash 116.8 | below zero 25% | +0.1%
+16-23 slow weak   today first year  1,276 (typical    759) | paid 72.0% | day 121, by 45/90 2%/26% | own cash 124.9 | below zero 36%
+                  new   first year  1,306 (typical    803) | paid 72.9% | day 120, by 45/90 2%/27% | own cash 124.0 | below zero 36% | +2.4%
+24-26 slow full   today first year  2,858 (typical  2,523) | paid 94.0% | day 100, by 45/90 2%/39% | own cash 101.9 | below zero 9%
+                  new   first year  2,613 (typical  2,261) | paid 90.0% | day 105, by 45/90 3%/35% | own cash 104.3 | below zero 14% | -8.6%
+24-26 slow weak   today first year  1,672 (typical  1,287) | paid 88.8% | day 108, by 45/90 1%/33% | own cash 110.6 | below zero 19%
+                  new   first year  1,557 (typical  1,150) | paid 84.5% | day 112, by 45/90 2%/31% | own cash 113.5 | below zero 23% | -6.9%
+RESULT|FXIFY Pay Later 200K 10K|0.09|ch|FAIL|-5.1%|16-23 slow 66 money; 16-23 slow 66 paid; 16-23 quick 66 money; 16-23 quick 66 paid; 16-23 quick 66 day; 24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 slow 66 cash; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 quick 66 cash; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## CMC Direct 10K: 0.09 ch
+16-23 slow 66     today first year  2,914 (typical  2,289) | paid 68.5% | day  77, by 45/90 33%/55% | own cash 204.2 | below zero 38%
+                  new   first year  2,969 (typical  2,358) | paid 70.0% | day  66, by 45/90 36%/60% | own cash 203.6 | below zero 36% | +1.9%
+16-23 quick 66    today first year  3,243 (typical  2,610) | paid 68.8% | day  70, by 45/90 37%/58% | own cash 204.8 | below zero 38%
+                  new   first year  3,239 (typical  2,651) | paid 69.5% | day  59, by 45/90 42%/62% | own cash 203.7 | below zero 37% | -0.1%
+24-26 slow 66     today first year  3,842 (typical  3,636) | paid 80.8% | day  64, by 45/90 34%/64% | own cash 197.5 | below zero 26%
+                  new   first year  3,530 (typical  3,239) | paid 72.2% | day  60, by 45/90 37%/65% | own cash 203.5 | below zero 35% | -8.1%
+24-26 quick 66    today first year  4,198 (typical  3,936) | paid 80.5% | day  58, by 45/90 39%/66% | own cash 197.4 | below zero 25%
+                  new   first year  3,897 (typical  3,546) | paid 72.2% | day  53, by 45/90 43%/66% | own cash 203.1 | below zero 34% | -7.2%
+16-23 slow full   today first year  3,441 (typical  3,110) | paid 71.8% | day  70, by 45/90 35%/58% | own cash 202.4 | below zero 34%
+                  new   first year  3,481 (typical  3,155) | paid 72.0% | day  60, by 45/90 39%/63% | own cash 203.0 | below zero 34% | +1.1%
+16-23 slow weak   today first year  1,882 (typical    644) | paid 62.6% | day  98, by 45/90 29%/48% | own cash 207.5 | below zero 46%
+                  new   first year  2,022 (typical  1,135) | paid 66.6% | day  74, by 45/90 32%/55% | own cash 206.1 | below zero 42% | +7.5%
+24-26 slow full   today first year  4,955 (typical  4,765) | paid 83.0% | day  58, by 45/90 39%/68% | own cash 197.0 | below zero 22%
+                  new   first year  4,554 (typical  4,408) | paid 74.2% | day  58, by 45/90 38%/68% | own cash 203.5 | below zero 30% | -8.1%
+24-26 slow weak   today first year  2,747 (typical  2,384) | paid 76.3% | day  74, by 45/90 29%/56% | own cash 202.2 | below zero 30%
+                  new   first year  2,521 (typical  1,948) | paid 68.3% | day  72, by 45/90 31%/58% | own cash 206.4 | below zero 38% | -8.3%
+RESULT|CMC Direct 10K|0.09|ch|FAIL|-3.4%|16-23 quick 66 money; 24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 cash; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 cash; 24-26 slow full money; 24-26 slow weak money; average gain under 3%

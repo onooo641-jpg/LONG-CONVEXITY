@@ -17,3 +17,9 @@ Known at each decision (09:36 open): closed 1-minute bars since 09:30, the earli
 **Stage 2.** Fresh seeds 2961-2968, 4,000 histories (others 2961-2964, 2,000), 2016-23 and 2024-26, slow and quick. PASS if in all four cells money, share paid and day are not worse and own cash is at most 1% higher, the four cells gain on average at least 3% of money, and with full edge and with winners 10% smaller the money is not lower.
 **Before use:** real ticks 2024-26, bot settings, replay, rule check. No PASS is told to Jx before that.
 **If nothing passes:** closed; no other widths or splits of the score.
+
+## Result (31 Dec 2026): FAIL everywhere, closed
+- **Stage 1, plan C (today $2,829, paid 72.5%, day 86, own cash $116.9):** wider stops lose at every place (0.14: -15.8% everywhere, -3.6% in the challenge; 0.15: -25.2% / -4.7%; 0.16: -31.5% / -7.0%). Size by clean score -1.7 to -14.2%, size by width -0.7 to -6.2%. One arm went on: 0.09 only in the challenge (+4.8%, paid +2.2 points, 13 days sooner, own cash -$1.3), although 0.11 at the same place lost 2.5%.
+- **Stage 2, 0.09 in the challenge:** 2016-23 +6.2 / +4.8% and 12 to 14 days sooner, but 2024-26 -7.0 / -4.7% and paid 79.0 / 79.7% instead of 89.0 / 88.2%. FAIL.
+- **Ten others:** three survivors of stage 1 (FXIFY 0.10 and 0.09, CMC Direct 0.09, all in the challenge), all FAIL in stage 2 (-4.7%, -5.1%, -3.4% on average).
+- Files: `docs/jx_runs/finestop_s1_fp_20261231.txt`, `finestop_s2_fp_20261231.txt`, `finestop_s1_ten_20261231.txt`, `finestop_s2_ten_20261231.txt`. Not repeated (failed).

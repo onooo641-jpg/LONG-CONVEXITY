@@ -1,7 +1,12 @@
-# What failed, and why (updated 2026-12-30)
+# What failed, and why (updated 2026-12-31)
 
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
+
+**Search of 31 December (first year, all three goals, your plan and the ten others):** 30 versions at each of the 11 accounts, none passed.
+- **A slightly wider stop** (last night's 60 points as 67, 72 or 77): your plan earns 16% to 32% less in the first year if used everywhere, 4% to 7% less if used only in the challenge.
+- **A tighter stop only in the challenge** (43 points instead of 60): 5% to 6% more money and about two weeks sooner in a market like 2016-23, but 5% to 7% less in one like 2024-26, and 79 instead of 89 in 100 accounts paid. FXIFY and CMC: the same picture.
+- **Bigger trades on the cleanest mornings, or on days with a wide stop:** 1% to 14% less money.
 
 **Fourth search of 30 December (first year, all three goals, your plan and the ten others):**
 - **The trade in three parts (10:35, 10:36 and 10:37pm):** same profit per trade with 20% smaller swings. In your plan 76 instead of 71 in 100 accounts got paid, but the first year brought 7% less money and the first payout came 11 days later. A funded account needs the big swings: its losses are capped, and you keep 80% of the gains.

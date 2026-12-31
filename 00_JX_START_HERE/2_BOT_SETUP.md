@@ -58,6 +58,8 @@ The same message is in `BOT STATUS.txt` on the desktop. It is sent once, and aga
 - **Tested (26 Dec)** on a Windows server with a real MT5: installing MT5, trial, bought account, reset, passed, two payouts, a restart. Always the right settings and exactly one bot. The logins were simulated. The same steps without anybody at the PC: tested 27 Dec. The new messages (what to click after you pass, the day to ask for a payout): tested 30 Dec. Clean mornings only until the first payout, and the switch back: tested 29 Dec, all checks passed. A real FundingPips trial login: worked on 27 Dec (in MT5 search for **FundingPips**, take **FundingPips Corp**, existing account, server **FundingPips-Trial**). **Not tested:** a real trade there, how FundingPips books a payout, a real phone message, and whether your PC wakes up (START offers that test the first time).
 
 ## Get paid: prepare this before the first payout (30 Dec)
+
+**When you pay the fee (31 Dec):** look up your card's fee for paying in dollars. My figures use 2.5%. GXBank's debit card is listed with 1.2% or none, a Wise card with about 0.43% for the exchange, both from comparison sites, so check in the app. That saves about $1 to $2 on each $77, at every firm. Use a card you already have; a new Wise card costs money, which eats the saving.
 About half of the first payouts are under $500. FundingPips sends those only in crypto or to a card. **The crypto way to your bank is now confirmed: Hata,** licensed in Malaysia. It costs about $7 to $10 on a $500 payout, plus what FundingPips takes off (it doesn't publish that). My tables count $20.
 
 **Once, while the challenge runs:**

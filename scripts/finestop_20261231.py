@@ -98,6 +98,7 @@ if __name__ == "__main__":
     if ARGS[0] == "s1":
         go = []
         for n in " ".join(ARGS[1:]).split("|"):
+            n = G.FP if n == "FP" else n
             sd, k = (range(2955, 2959), 500) if n == G.FP else (range(2955, 2957), 400)
             A = [("now", "all")] + [(a, w) for a in ARMS for w in ("all", "ch", "rest")]
             r = many([(n, a, w, "16-23", False, "66", s, k) for a, w in A for s in sd])
@@ -120,6 +121,7 @@ if __name__ == "__main__":
     if ARGS[0] == "s2":
         for g in " ".join(ARGS[1:]).split("|"):
             n, a, w = g.split(":")
+            n = G.FP if n == "FP" else n
             a = float(a) if a[0] == "0" else a
             sd = range(2961, 2969) if n == G.FP else range(2961, 2965)
             cells = [(q, z, "66") for q in N.POOLS for z in (False, True)] + [(q, False, e) for q in N.POOLS for e in ("full", "weak")]
