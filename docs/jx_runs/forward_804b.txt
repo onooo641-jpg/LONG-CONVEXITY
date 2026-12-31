@@ -282,3 +282,7 @@ TypeError: Invalid value '2026-12-01' for dtype 'float64'
   efts SC TO-I/A 2026-12-18..2026-12-29 from 0: status 500
 #804b forward log 2026-12-29: new filings 0; open 4; closed 0; skipped 5
 #804b forward log 2026-12-30: new filings 2; open 4; closed 0; skipped 7
+  efts SC TO-I 2026-12-21..2026-12-31 from 0: status 500
+  efts SC TO-I/A 2026-12-18..2026-12-31 from 0: status 500
+#804b forward log 2026-12-31: new filings 0; open 3; closed 1; skipped 7
+   closed deals: mean $-30.2 at the $50 fee, total $-30 (registered bar after 10 deals: mean > $0)
