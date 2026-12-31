@@ -1,6 +1,8 @@
 # START.bat's work on a real MT5 without any login: a custom US100 stands in for the broker's symbol
 $ErrorActionPreference = 'Stop'
 $dir = $args[0]                                                        # the unpacked ZIP
+$nf = Join-Path $dir 'night.ps1'                                       # this machine must not go to sleep
+[IO.File]::WriteAllText($nf, [IO.File]::ReadAllText($nf).Replace('Add-Type -AssemblyName System.Windows.Forms', "return`r`n    Add-Type -AssemblyName System.Windows.Forms"))
 . (Join-Path $dir 'setup.ps1')
 $fail = 0
 function Check($n, $got, $want) { if ("$got" -ne "$want") { Write-Host "FAIL $n : got $got, want $want"; $script:fail++ } else { Write-Host "ok   $n" } }
@@ -30,6 +32,9 @@ Check 'messy morning after the target' ((Get-Status @((L '2026.12.28' 'exit' 'ta
 Check 'messy morning, not yet at the target' ((Get-Status @((L '2026.12.28' 'exit' 'target' '1' '900' '11190'), $messy) 10000).Say -like 'TARGET*') 'False'
 Check 'messy morning, funded, high balance' ((Get-Status @((L '2026.12.28' 'exit' 'target' '1' '900' '11205'), (L '2026.12.30' 'skip' 'messy opening move' '0.31')) 10000).Say -like 'TARGET*') 'False'
 Check 'messy morning keeps the payout message' ((Get-Status @((L '2026.12.28' 'skip' 'payout secured: paused'), (L '2026.12.30' 'skip' 'messy opening move' '0.31')) 10000).Say -like 'PAYOUT READY*') 'True'
+$wrong = L '2026.12.30' 'skip' 'account size does not fit the settings' '10000.00' '100000.00'
+Check 'wrong size: said' ((Get-Status @((L '2026.12.28' 'exit' 'stop' '1' '-1400' '98600'), $wrong) 100000).Say -like 'NO TRADE*Double-click START.') 'True'
+Check 'night: wrong size means done' (Get-BotState @($wrong) ([DateTime]'2026-12-30 09:40')) 'done'
 Check 'night: messy means done' (Get-BotState @($messy) ([DateTime]'2026-12-30 09:40')) 'done'
 
 Check 'funded file: no payout' (Get-Funded 0 3) '2'
@@ -182,7 +187,27 @@ try {
     Check 'phone message' (Get-Content (Join-Path $files 'opening_drive_say.txt')) 'PAYOUT of about $416.00 seen.'
     Remove-Item (Join-Path $files 'opening_drive_say.txt'); Write-Status 'PAYOUT of about $416.00 seen.'
     Check 'phone message not repeated' (Test-Path (Join-Path $files 'opening_drive_say.txt')) 'False'
-    $want = 2; Go 'START after the bot did it alone' @{ account = 'D'; balance = 10000 } @('Y', 'N') '4' 'risk 1.40 funded' 4
+    # the evening message, tonight's result, and START shortly before the trade (the bot's account file is again written by hand)
+    $say = Join-Path $files 'opening_drive_say.txt'; $acc = Join-Path $files 'opening_drive_account.txt'; $keep = [IO.File]::ReadAllText($acc)
+    function Acc($acct, $min) { [IO.File]::WriteAllLines($acc, [string[]]@("written=$([DateTime]::UtcNow.AddMinutes($min).ToString('yyyy.MM.dd HH:mm:ss'))", "account=$acct", 'balance=10000.00', 'open_positions=0', 'phone=0', 'complete=1', 'end=1')) }
+    function Wait-Night { for ($i = 0; $i -lt 25 -and (Get-ScheduledTask OpeningDriveNight).State -eq 'Running'; $i++) { Start-Sleep 1 }; Stop-ScheduledTask OpeningDriveNight -ErrorAction SilentlyContinue }
+    $n0 = Get-Ny; Acc 'D' 5; Send-Ready ([DateTime]::UtcNow) ($n0.Hour * 60 + $n0.Minute + 1)
+    Check "ready message ($(Get-Content $say))" ((Get-Content $say) -match '^Ready\. Trade at \d{1,2}:36[ap]m if the US market is open\.$') 'True'
+    Remove-Item $say; Acc 'D' -10; Send-Ready ([DateTime]::UtcNow) 0
+    Check 'no ready message when MT5 is not connected' (Test-Path $say) 'False'
+    Write-Status '' 'Trade closed (stop): -140.21. Balance 9859.79.'
+    Check 'result on the phone' (Get-Content $say) 'Trade closed (stop): -140.21. Balance 9859.79.'
+    Check 'status file: phone messages off' ((Get-Content (Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOT STATUS.txt') -Raw) -match 'Phone messages are OFF') 'True'
+    $b = @(Starts).Count; Acc 'D' 5
+    Check 'START before the trade, same login: left alone' "$(Resume-Evening $t 'D' 8) $(@(Starts).Count - $b)" 'True 0'
+    Wait-Night; Check 'START also starts the wake-up task' ((Get-Content (Join-Path $dir 'night_log.txt') -Tail 3) -join '|' -match 'New York') 'True'
+    Close-Terminal $t; Acc 'D' 5
+    Check 'START before the trade, MT5 was closed: bot is back' "$(Resume-Evening $t 'D' 8) $(@(Starts).Count - $b) $(Test-Bot $t)" 'True 1 True'
+    Wait-Night
+    Acc 'E' 5; Check 'START before the trade, other login: full setup' (Resume-Evening $t 'D' 8) 'False'
+    Acc 'D' -10; Check 'START before the trade, not connected: full setup' (Resume-Evening $t 'D' 8) 'False'
+    [IO.File]::WriteAllText($acc, $keep); Remove-Item $say
+    $want = 3; Go 'START after the bot did it alone' @{ account = 'D'; balance = 10000 } @('Y', 'N') '4' 'risk 1.40 funded' 4
     # MT5 closed or restarted without the bot: the nightly check brings back exactly one
     Close-Terminal $t; $b = @(Starts).Count
     Start-Process $t.Exe; Start-Sleep 15

@@ -25,6 +25,11 @@ Check 'open too late' (Get-Action 'open' 980) 'warn-open'
 Check 'sleep when done' (Get-Action 'done' 590) 'sleep'
 Check 'wait early' (Get-Action 'waiting' 590) 'stay'
 Check 'nothing by ten' (Get-Action 'waiting' 600) 'warn-nothing'
+$end = "$d 14:47:10,$d 09:47:10,A,exit,stop,28131.30,-140.21,9859.79,,,,,,"
+Check 'phone: result' (Get-Result @((L $d 'A' 'entry' 'ok'), $end) $ny) 'Trade closed (stop): -140.21. Balance 9859.79.'
+Check 'phone: no trade' (Get-Result @((L $d 'A' 'skip' 'messy opening move (challenge)')) $ny) 'No trade tonight: messy opening move (challenge).'
+Check 'phone: a skip after the trade is not the result' (Get-Result @($end, (L $d 'A' 'skip' 'late')) $ny) 'Trade closed (stop): -140.21. Balance 9859.79.'
+Check 'phone: nothing from yesterday' (Get-Result @((L $y 'A' 'exit' 'stop')) $ny) ''
 
 # native calls, journal search and the scheduled task on this machine
 Add-Native; Set-Awake $true; Set-Awake $false
@@ -37,8 +42,9 @@ $lock.Close()
 powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $dir 'install.ps1')
 $k = Get-ScheduledTask OpeningDriveNight
 Check 'wakes the PC' $k.Settings.WakeToRun 'True'
-Check 'two triggers' $k.Triggers.Count 2
-Check 'weekdays' (($k.Triggers | ForEach-Object { $_.DaysOfWeek }) -join ',') '62,62'
+Check 'two triggers in each of the two hours' $k.Triggers.Count 4
+Check 'ten minutes apart' ((@($k.Triggers | ForEach-Object { ([DateTime]$_.StartBoundary).ToUniversalTime().ToString('HH:mm') }) | Sort-Object) -join ' ') '13:12 13:22 14:12 14:22'
+Check 'weekdays' (($k.Triggers | ForEach-Object { $_.DaysOfWeek }) -join ',') '62,62,62,62'
 Start-ScheduledTask OpeningDriveNight; Start-Sleep 25
 $log = Get-Content (Join-Path $dir 'night_log.txt') -ErrorAction SilentlyContinue
 Write-Host "log: $log"; Check 'task ran the script' ([bool]($log -match 'New York')) 'True'

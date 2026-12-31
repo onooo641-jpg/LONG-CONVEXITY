@@ -43,6 +43,7 @@ RUNS = {"a1": (dict(), "A1", 0, None, ""),
         "lb60p": (dict(InpLimitSec="60"), "LB60", 0, None, "#define PHASE_MS 1000\n"),
         "lb30c15p": (LB30C, "LB30_C1.5", 0, 1.5, "#define PHASE_MS 1000\n"),
         "lb60h2p": (LB60H2, "LB60", 1, None, "#define PHASE_MS 1000\n")}
+GUARD = {"wrongsize": (dict(InpAccountSize="1000000"), "A1", 0, None, "")}   # v1.39: $100,000 in the account, settings for $1,000,000: no trade
 TWIN = {"lb60h2f": "lb60h2", "lb30c15f": "lb30c15", "lb60h2r": "lb60h2"}   # Addendum A safety runs vs their twin
 ORIG = ("a1", "lb60", "lb30c15", "lb60h2", "lb60h2f", "lb30c15f", "lb60h2r")
 SOFT_LINE = "CopyRates(_Symbol, PERIOD_M1, 1, 1, r)"
@@ -71,7 +72,7 @@ def write_sources(out: Path) -> None:
     assert src.count(inc) == 1 and src.count(SOFT_LINE) == 1
     src = src.replace(inc, "// (Trade.mqh dropped: SimBrokerTick.mqh supplies the trade class)")
     src = src.replace(SOFT_LINE, SOFT_LINE.replace("CopyRates", "H_CopyRatesPos"))
-    for tag, (extra, _v, _h2, _H, defs) in RUNS.items():
+    for tag, (extra, _v, _h2, _H, defs) in {**RUNS, **GUARD}.items():
         s = src
         for name, val in {**COMMON, **extra, "InpJournal": f'"journal_{tag}.csv"'}.items():
             pat = re.compile(rf"^(input\s+\w+\s+{name}\s*=\s*)[^;]+;", re.M)
@@ -82,7 +83,7 @@ def write_sources(out: Path) -> None:
             f'#define BARS_FILE "us100dk_us_m1.csv"\n#define TICKS_FILE "us100_ticks.bin"\n{defs}'
             f'#include "SimBrokerTick.mqh"\n#include "EaTickUnderTest_{tag}.mqh"\n#include "HarnessTickMain.mqh"\n',
             encoding="utf-8")
-    print("wrote sources for", ", ".join(RUNS))
+    print("wrote sources for", ", ".join([*RUNS, *GUARD]))
 
 
 def day_hours(day: str) -> list[pd.Timestamp]:
@@ -263,6 +264,12 @@ def compare(outdir: str, gotdir: str) -> None:
         print(f"  report: limit gain at +1 s, lb60p - a1p: EA {means['lb60p'][0] - means['a1p'][0]:+.4f} R, "
               f"Python {means['lb60p'][1] - means['a1p'][1]:+.4f} R")
     print("VERDICT (Addendum A):", "PASS" if a_ok else "FAIL")
+    for tag in GUARD:
+        f = got / f"journal_{tag}.csv"
+        j = pd.read_csv(f, dtype=str) if f.exists() else pd.DataFrame(columns=["event", "a"])
+        n = int(((j.event == "skip") & (j.a == "account size does not fit the settings")).sum())
+        print(f"v1.39 size guard ({tag}): {n} of {len(days)} days refused, orders sent {int((j.event == 'entry').sum())} -> "
+              f"{'PASS' if n == len(days) and not (j.event == 'entry').any() else 'FAIL'}")
 
 
 if __name__ == "__main__":

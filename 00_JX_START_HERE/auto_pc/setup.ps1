@@ -16,6 +16,7 @@ $Sets = @{
 $Inv = [Globalization.CultureInfo]::InvariantCulture
 # a message for the phone may have 245 characters
 $Reached = 'TARGET REACHED. FundingPips dashboard: ID check if still open, sign the agreement they email you, then at status New click Set Reward Cycle: Bi-Weekly 80%. Without that click it cannot trade. Log in to the new account in MT5 the same day.'
+$PhoneOff = 'Phone messages are OFF. Switch them on once: MT5 > Tools > Options > Notifications (steps in the setup page). Then no message in the evening tells you that something is wrong.'
 # the settings of a stage. A bought challenge trades clean mornings only until the first payout has come (the owner's choice, 29 Dec 2026).
 function Get-Set([string]$Key, [int]$Challenges, [double]$Paid) { if ($Key -eq '1' -and $Challenges -ge 2 -and $Paid -le 0) { return $Sets['1c'] }; return $Sets[$Key] }
 
@@ -94,6 +95,7 @@ function Get-Status([string[]]$Lines, [double]$Size) {
             if ($f[4] -like '*(challenge)*' -and $Size -gt 0 -and $bal -ge $Size * 1.12 - 0.005) { $say = $Reached }
             elseif ($say -like 'Nothing*') { $say = 'Nothing to do. The last morning was messy, so the bot did not trade. That is normal. Leave MT5 open.' }
         }
+        if ($f[3] -eq 'skip' -and $f[4] -like 'account size does not fit*') { $say = 'NO TRADE: the bot still has the settings of another account size. Double-click START.' }
         if ($f[3] -eq 'skip' -and $f[4] -like 'payout secured*') { $say = 'PAYOUT READY. Request it on the FundingPips dashboard as soon as it lets you. The bot notices by itself when it is paid.' }
         if ($f[3] -eq 'entry' -and $f[4] -eq 'FAILED') { $no = $f[1]; $say = 'PROBLEM: an order was refused. Send Claude FOR_CLAUDE.txt from the desktop.' }
     }
@@ -317,13 +319,30 @@ function Resume-Open($T) {
     Write-Host 'DONE. The bot is running again and looks after the open trade. Leave the PC on until the trade has closed.' -ForegroundColor Green
 }
 
+# START in the last 20 minutes before the trade (no message came on the phone). Same login as before: changes no settings, only brings the bot back.
+# Another login, or not connected: returns $false and the full setup follows. That closes the old bot first, so it can't trade a new account with old settings.
+function Resume-Evening($T, [string]$Account, [int]$Wait = 80) {
+    Write-Host 'Checking the bot for tonight, up to 2 minutes. Do not touch MT5.'
+    $since = [DateTime]::UtcNow
+    $r = Repair-Bot $T
+    for ($i = 0; $i -lt $Wait / 4 -and (Get-Written $T) -lt $since; $i++) { Start-Sleep -Seconds 4 }
+    if ($r -notin 'running', 'restarted' -or (Get-Written $T) -lt $since -or (Read-Pairs (Join-Path $T.Data 'MQL5\Files\opening_drive_account.txt'))['account'] -ne $Account) { return $false }
+    # the wake-up task keeps the PC on until the trade has closed. Windows ignores this start if the task is already running
+    if (Get-ScheduledTask 'OpeningDriveNight' -ErrorAction SilentlyContinue) { Start-ScheduledTask 'OpeningDriveNight' }
+    Write-Host 'DONE. The bot is running and MT5 is connected. Leave the PC on, it goes to sleep by itself after the trade.' -ForegroundColor Green
+    return $true
+}
+
 function Invoke-Start {
     $t = Select-Terminal
     $old = Get-Stage $t; $ny = Get-Ny; $m = $ny.Hour * 60 + $ny.Minute
+    $evening = -not $Offline -and $ny.DayOfWeek -notin 'Saturday', 'Sunday' -and $m -ge 540 -and $m -le 573
     if (-not $Offline) {
         if ((Get-BotState @(Read-Journals) $ny) -eq 'open') { Resume-Open $t; return }
-        if ($ny.DayOfWeek -notin 'Saturday', 'Sunday' -and $m -ge 555 -and $m -le 585) { Write-Host 'The market opens about now, so nothing was changed. Double-click START again in half an hour.' -ForegroundColor Yellow; return }
+        if ($evening -and $m -ge 555 -and $old['size'] -and (Resume-Evening $t $old['account'])) { return }
+        if ($ny.DayOfWeek -notin 'Saturday', 'Sunday' -and $m -ge 574 -and $m -le 585) { Write-Host 'The market opens about now, so nothing was changed. Double-click START again in half an hour.' -ForegroundColor Yellow; return }
     }
+    if ($evening) { Stop-ScheduledTask 'OpeningDriveNight' -ErrorAction SilentlyContinue }      # it would bring the old bot back while this script works
     Write-Host 'Working for 1 to 3 minutes. MT5 opens and closes by itself. Do not touch it.'
     Close-Terminal $t
     Install-Files $t
@@ -361,13 +380,15 @@ function Invoke-Start {
     Write-Stage $t $p $key $size $n $old $newLog $guess
     $first = -not (Get-ScheduledTask 'OpeningDriveNight' -ErrorAction SilentlyContinue)
     & (Join-Path $PSScriptRoot 'install.ps1') | Out-Null
+    if ($evening) { Start-ScheduledTask 'OpeningDriveNight' }
     $st = Get-Status @(Read-Journals) $size
     Write-Host ''
     Write-Host "DONE. The bot is running ($((Get-Set $key $n (Get-Payouts $t)).Name), $($size.ToString('N0', $Inv)) dollar account)." -ForegroundColor Green
     if ($st.Trades) { Write-Host "Trades so far: $($st.Trades)   Result: $($st.Sum.ToString('+0.00;-0.00;0.00', $Inv))" }
     Write-Host (Get-Todo $st (Get-Stage $t) (Get-Payouts $t) (Get-Date) (Get-CalendarEnd $t) (Get-PayInfo (Read-Account $t) (Get-Stage $t) @(Get-AllLines))) -ForegroundColor Cyan
     Write-Host 'Leave MT5 open. In the evening put the PC to SLEEP, not shut down, and keep it plugged in.'
-    if ($first -and (Ask-Yes 'Test now that the PC wakes up by itself? It sleeps for about 4 minutes')) { & (Join-Path $PSScriptRoot 'install.ps1') -Test }
+    if ((Read-Pairs (Join-Path $t.Data 'MQL5\Files\opening_drive_account.txt'))['phone'] -eq '0') { Write-Host $PhoneOff -ForegroundColor Yellow }
+    if ($first -and -not $evening -and (Ask-Yes 'Test now that the PC wakes up by itself? It sleeps for about 4 minutes')) { & (Join-Path $PSScriptRoot 'install.ps1') -Test }
 }
 
 if ($MyInvocation.InvocationName -ne '.') {

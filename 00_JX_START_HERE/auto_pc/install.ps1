@@ -22,13 +22,14 @@ if ($Test) {
     exit
 }
 
-# 09:12 New York is 13:12 UTC in US summer time and 14:12 UTC in winter; night.ps1 ignores the wrong one
+# 09:12 New York is 13:12 UTC in US summer time and 14:12 UTC in winter; night.ps1 ignores the wrong one.
+# 09:22 is a second chance: the PC was put to sleep again, was off, or somebody logged in late. Ignored while the first one is running.
 $days = 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'
-$trg = foreach ($h in 13, 14) {
-    $t = [DateTime]::SpecifyKind([DateTime]::UtcNow.Date.AddHours($h).AddMinutes(12), 'Utc').ToLocalTime()
+$trg = foreach ($h in 13, 14) { foreach ($min in 12, 22) {
+    $t = [DateTime]::SpecifyKind([DateTime]::UtcNow.Date.AddHours($h).AddMinutes($min), 'Utc').ToLocalTime()
     New-ScheduledTaskTrigger -Weekly -DaysOfWeek $days -At $t
-}
+} }
 $set = New-ScheduledTaskSettingsSet -WakeToRun -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 9) -MultipleInstances IgnoreNew
 Register-ScheduledTask -TaskName $Name -Action (New-Act '') -Trigger $trg -Settings $set -Force | Out-Null
-Write-Host "Done. The PC wakes up Monday to Friday at $(($trg | ForEach-Object { ([DateTime]$_.StartBoundary).ToString('HH:mm') }) -join ' and ') (one of the two is only for the US clock change)."
+Write-Host "Done. The PC wakes up Monday to Friday at $(($trg | ForEach-Object { ([DateTime]$_.StartBoundary).ToString('HH:mm') }) -join ' and ') (two hours, because the US changes its clocks; the second time in each hour is a second chance)."
 Write-Host 'Put it to SLEEP in the evening, not shut down. Keep it plugged in.'

@@ -57,10 +57,14 @@
 //|   opening_drive_account.txt once a minute, so that the scripts on |
 //|   this PC notice them, and sends opening_drive_say.txt to the     |
 //|   owner's phone (MT5 notifications). No effect on trading.        |
+//| v1.39: no trade when the balance is far from InpAccountSize (below|
+//|   0.55x or above 1.9x): another account was logged in and START   |
+//|   has not set the bot up for it yet. No firm lets a real account  |
+//|   get there, so a normal day is not affected.                     |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
-#property version   "1.38"
+#property version   "1.39"
 
 
 #include <Trade/Trade.mqh>
@@ -936,6 +940,10 @@ void TryEntry(datetime nyNow)
       GlobalVariableSet(gvDay, (double)StringToTime(today));  // one decision per day, whatever happens below
       if(m > sigMin + 1 + InpLateMinutes) { Journal("skip", "late", IntegerToString(m)); return; }
      }
+
+   double have = AccountInfoDouble(ACCOUNT_BALANCE);          // v1.39: these settings belong to an account of another size
+   if(have < 0.55 * InpAccountSize || have > 1.9 * InpAccountSize)
+     { Journal("skip", "account size does not fit the settings", DoubleToString(have, 2), DoubleToString(InpAccountSize, 2)); return; }
 
    string days[]; double rng[], op[], sc[];
    int n = RthRanges(InpRangeDays * 2 + 15, days, rng, op, sc, sigMin);

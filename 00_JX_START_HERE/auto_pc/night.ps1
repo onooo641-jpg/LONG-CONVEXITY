@@ -30,6 +30,18 @@ function Get-BotState([string[]]$Lines, [DateTime]$Ny) {
     return 'done'
 }
 
+# tonight in one line, for the phone
+function Get-Result([string[]]$Lines, [DateTime]$Ny) {
+    $today = $Ny.ToString('yyyy.MM.dd'); $r = ''
+    foreach ($l in $Lines) {
+        $f = $l.Split(',')
+        if ($f.Count -lt 8 -or -not $f[1].StartsWith($today)) { continue }
+        if ($f[3] -eq 'exit') { $r = "Trade closed ($($f[4])): $($f[6]). Balance $($f[7])." }
+        elseif ($f[3] -eq 'skip' -and -not $r) { $r = "No trade tonight: $($f[4])." }
+    }
+    return $r
+}
+
 # What to do now: stay, sleep, or sleep with a warning. Minutes are New York minutes after midnight.
 function Get-Action([string]$State, [int]$M) {
     if ($State -eq 'open') { if ($M -ge 975) { return 'warn-open' } else { return 'stay' } }   # 16:15: the bot closes at 15:56
@@ -120,6 +132,32 @@ function Start-Mt5 {
     }
 }
 
+# when the bot last wrote its account file (UTC). It does that once a minute while MT5 is connected and logged in.
+function Get-Written($T) {
+    $l = @(Get-Content (Join-Path $T.Data 'MQL5\Files\opening_drive_account.txt') -ErrorAction SilentlyContinue | Where-Object { $_ -like 'written=*' })
+    if (-not $l.Count) { return [DateTime]::MinValue }
+    return [DateTime]::ParseExact($l[0].Substring(8), 'yyyy.MM.dd HH:mm:ss', [Globalization.CultureInfo]::InvariantCulture)
+}
+# One phone message each evening, about 20 minutes before the trade. If it does not come, this PC is off, asleep, logged out or offline,
+# and the owner still has time. Waits for a connected bot until minute $Until (New York).
+function Send-Ready([DateTime]$SinceUtc, [int]$Until) {
+    try {
+        $n = 0
+        while ($true) {
+            $all = @(Get-Terminals | Where-Object { Test-Path (Join-Path $_.Data 'openingdrive_start.ini') })
+            if (-not $all.Count) { return }
+            if (-not @($all | Where-Object { (Get-Written $_) -lt $SinceUtc -or -not (Test-Bot $_) }).Count) { break }
+            $ny = Get-Ny
+            if ($ny.Hour * 60 + $ny.Minute -ge $Until) { Say 'PROBLEM: MT5 is not connected or the bot is not running. No ready message sent.'; return }
+            Start-Sleep -Seconds 10
+            if ((++$n % 12) -eq 0 -and @($all | Where-Object { -not (Test-Bot $_) }).Count) { Start-Mt5 }
+        }
+        $at = [TimeZoneInfo]::ConvertTime((Get-Ny).Date.AddMinutes(576), $NyZone, [TimeZoneInfo]::Local).ToString('h:mmtt', [Globalization.CultureInfo]::InvariantCulture).ToLower()
+        foreach ($t in $all) { [IO.File]::WriteAllText((Join-Path $t.Data 'MQL5\Files\opening_drive_say.txt'), "Ready. Trade at $at if the US market is open.") }
+        Say "ready for the trade at $at"
+    } catch { Say "ready message not sent: $($_.Exception.Message)" }
+}
+
 function Add-Native {
     Add-Type -Namespace W -Name N -MemberDefinition @'
 [DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);
@@ -144,7 +182,7 @@ function Enter-Sleep([double]$NeedIdle = 10) {
 }
 
 # one file on the desktop that says in plain words what to do; the same line goes to the phone when it is new, and again every 3 days
-function Write-Status([string]$News = '') {
+function Write-Status([string]$News = '', [string]$Result = '') {
     try {
         . (Join-Path $PSScriptRoot 'setup.ps1')
         $z = 10000.0; $g = @{}; $paid = 0.0; $end = (Get-Date).AddYears(1); $mine = $null; $pay = $null
@@ -155,6 +193,7 @@ function Write-Status([string]$News = '') {
         $l = @($todo, '')
         if ($News -and $News -ne $todo) { $l += $News, '' }
         if ($g['stage']) { $l += "Settings now: $((Get-Set $g['stage'] ([int]$g['challenges']) $paid).Name)" }
+        if ($mine -and (Read-Pairs (Join-Path $mine.Data 'MQL5\Files\opening_drive_account.txt'))['phone'] -eq '0') { $l += $PhoneOff }
         if ($g['bought'] -and ((Get-Date) - [DateTime]::ParseExact($g['bought'], 'yyyy-MM-dd', $Inv)).TotalDays -ge 365) { $l += 'Year 1 is over: if this account fails, ask Claude which size comes next.' }
         [IO.File]::WriteAllLines((Join-Path ([Environment]::GetFolderPath('Desktop')) 'BOT STATUS.txt'), [string[]]($l + @("Trades so far: $($s.Trades)", "Result: $($s.Sum.ToString('+0.00;-0.00;0.00', $Inv))", "Last trade: $($s.Last)", "Updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm')")))
         if ($mine) {
@@ -163,7 +202,7 @@ function Write-Status([string]$News = '') {
             if ($m -and -not ($was.Count -gt 1 -and $was[0] -eq $m -and ((Get-Date) - [DateTime]::ParseExact($was[1], 'yyyy-MM-dd HH:mm', $Inv)).TotalDays -lt 3)) {
                 [IO.File]::WriteAllText((Join-Path $mine.Data 'MQL5\Files\opening_drive_say.txt'), $m)
                 [IO.File]::WriteAllLines($f, [string[]]@($m, (Get-Date -Format 'yyyy-MM-dd HH:mm')))
-            }
+            } elseif ($Result) { [IO.File]::WriteAllText((Join-Path $mine.Data 'MQL5\Files\opening_drive_say.txt'), $Result) }
         }
     } catch { Say "status file not written: $($_.Exception.Message)" }
 }
@@ -195,6 +234,7 @@ function Start-Night {
     if ((Find-Journals).Count -eq 0) { Say 'PROBLEM: the bot journal was not found. Is the bot on a chart in MT5?' }
     $woke = [DateTime]::UtcNow
     Start-Mt5
+    Send-Ready $woke.AddSeconds(60) 570                                                        # about 09:14. The minute gives the network time to come back
     $news = Update-Bot $woke 564 $false                                                        # until 09:24, twelve minutes before the entry
     if ($news) { Write-Status $news }
     $sure = 0; $min = 0
@@ -211,7 +251,7 @@ function Start-Night {
             if ($on) { Say 'WARNING: the bot wrote nothing by 10:00 New York, but MT5 is connected. Probably a US holiday.' } else { $news = 'MT5 IS NOT LOGGED IN, no trade tonight. Log in to MT5 and tick Save password.'; Say "PROBLEM: $news" }
         } else { Say 'the bot is done for tonight' }
         if ($a -eq 'sleep') { $x = Update-Bot ([DateTime]::UtcNow.AddMinutes(-3)) 0 $true; if ($x) { $news = $x } }
-        Write-Status $news
+        Write-Status $news (Get-Result @(Read-Journals) (Get-Ny))
         Start-Sleep -Seconds 75                                                                # the bot sends the phone message within a minute
         Enter-Sleep
         return
