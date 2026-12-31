@@ -1,0 +1,14 @@
+800 histories, 120 options
+   plan C  3,000 (typical  2,907) | paid 74.8% | average day 239 | own cash  116 | below zero 26.8% | two years  7,120
+   $25K, 2.40% 1.40% no wait, $0 stays                                 +74% typical  +34% below zero +1.0 points, own cash  +0.1, two years  +92%
+   $25K, 2.00% 1.40% no wait, $0 stays                                 +71% typical  +30% below zero +0.8 points, own cash  +0.0, two years  +85%
+   $25K, 1.75% 1.40% no wait, $0 stays                                 +67% typical  +31% below zero +0.4 points, own cash  +0.2, two years  +81%
+   $50K or $25K, 2.40% 1.40% no wait, $77 stays                       +188% typical  +64% below zero +1.7 points, own cash  +0.4, two years +250%
+   $50K or $25K, 2.00% 1.40% no wait, $77 stays                       +182% typical  +57% below zero +1.7 points, own cash  +0.6, two years +240%
+   $50K or $25K, 1.75% 1.40% no wait, $77 stays                       +174% typical  +50% below zero +1.6 points, own cash  +0.4, two years +230%
+   $50K or $25K, 2.40% 1.40% no wait, $154 stays                      +182% typical  +53% below zero +1.1 points, own cash  +0.2, two years +250%
+   $50K or $25K, 2.00% 1.40% no wait, $154 stays                      +177% typical  +47% below zero +1.6 points, own cash  +0.4, two years +237%
+   $50K or $25K, 1.75% 1.40% no wait, $154 stays                      +169% typical  +45% below zero +1.5 points, own cash  +0.3, two years +230%
+   $50K or $25K, 2.40% 1.40% no wait, $308 stays                      +164% typical  +36% below zero +0.6 points, own cash  +0.1, two years +241%
+   $50K or $25K, 2.00% 1.40% no wait, $308 stays                      +160% typical  +35% below zero +0.8 points, own cash  +0.0, two years +227%
+   $50K or $25K, 1.75% 1.40% no wait, $308 stays                      +153% typical  +33% below zero +0.9 points, own cash  -0.0, two years +220%

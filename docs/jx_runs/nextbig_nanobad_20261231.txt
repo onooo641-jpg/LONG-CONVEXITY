@@ -1,0 +1,26 @@
+800 histories, 24 options
+   plan C  3,000 (typical  2,907) | paid 74.8% | average day 239 | own cash  116 | below zero 26.8% | two years  7,120
+   $25K, as listed                                                     +74% typical  +34% below zero +1.0 points, own cash  +0.1, two years  +92%
+   $50K or $25K, as listed                                            +164% typical  +36% below zero +0.6 points, own cash  +0.1, two years +241%
+   $25K, fee back at the first payout                                  +76% typical  +37% below zero +1.0 points, own cash  +0.1, two years  +94%
+   $50K or $25K, fee back at the first payout                         +167% typical  +39% below zero +0.6 points, own cash  +0.1, two years +245%
+   $25K, loss limit follows the balance, stops at the start             +5% typical   -9% below zero +1.0 points, own cash  +0.2, two years   -4%
+   $50K or $25K, loss limit follows the balance, stops at the start    +50% typical   +4% below zero +0.6 points, own cash  +0.1, two years  +63%
+   $25K, best day at most 25% of a payout                               +5% typical  -65% below zero +2.0 points, own cash  +0.6, two years  +41%
+   $50K or $25K, best day at most 25% of a payout                      +49% typical  -63% below zero +0.6 points, own cash  +0.1, two years +138%
+   $25K, best day at most 40%                                          +41% typical  -29% below zero +1.9 points, own cash  +0.6, two years  +65%
+   $50K or $25K, best day at most 40%                                 +103% typical  -39% below zero +0.6 points, own cash  +0.1, two years +179%
+   $25K, 5 trading days a phase and a payout                           +61% typical  +26% below zero +0.4 points, own cash  +0.1, two years  +74%
+   $50K or $25K, 5 trading days a phase and a payout                  +139% typical  +16% below zero +0.6 points, own cash  -0.0, two years +205%
+   $25K, 3 days of 0.5% a phase and a payout                           +50% typical  +10% below zero +1.6 points, own cash  +0.5, two years  +64%
+   $50K or $25K, 3 days of 0.5% a phase and a payout                  +121% typical   -1% below zero +0.9 points, own cash  +0.0, two years +186%
+   $25K, 1% stays in the account                                       +71% typical  +32% below zero +1.0 points, own cash  +0.1, two years  +88%
+   $50K or $25K, 1% stays in the account                              +156% typical  +29% below zero +0.6 points, own cash  +0.1, two years +232%
+   $25K, share 85%, 3% fee                                             +54% typical  +26% below zero +1.0 points, own cash  +0.1, two years  +65%
+   $50K or $25K, share 85%, 3% fee                                    +130% typical  +31% below zero +0.6 points, own cash  +0.1, two years +191%
+   $25K, index leverage 1:20                                           +71% typical  +40% below zero +0.5 points, own cash  -0.1, two years  +88%
+   $50K or $25K, index leverage 1:20                                  +156% typical  +35% below zero +0.9 points, own cash  +0.0, two years +230%
+   $25K, price $80 / $152                                              +71% typical  +30% below zero +1.1 points, own cash  +0.0, two years  +87%
+   $50K or $25K, price $80 / $152                                     +156% typical  +31% below zero +1.0 points, own cash  +0.1, two years +232%
+   $25K, loss limit 8%                                                 +61% typical  +24% below zero +1.1 points, own cash  +0.5, two years  +72%
+   $50K or $25K, loss limit 8%                                        +131% typical  +18% below zero +1.3 points, own cash  +0.1, two years +194%

@@ -82,14 +82,20 @@ def big(p, t, ev, o, e, z, com=0.):
     return R.run_h([(i, sh) for i, sh in p if ent[i] + sh * DAY > t], F, replace(a, com=a.com + com, end=int(z)), e, quit=fails, ev0=ev, at0=t, ever0=A.paid(ev))[:2]
 
 
-def plan(p, o, start, e="66", z=False, com=0., res=0., log=None):
-    """start = plan C until its first failure after a payout (events, that moment); o = one candidate or several, the largest first; res = what must stay after the purchase"""
+def plan(p, o, start, e="66", z=False, com=0., res=0., log=None, own=True):
+    """start = plan C until its first failure after a payout (events, that moment); o = one candidate or several, the largest first; res = what must stay after the purchase; own = False: only money received buys accounts (amendment 3)"""
     ev, gone = list(start[0]), start[1]
     o = o if isinstance(o, list) else [o]
     while gone:
         t = gone[0]
         x = have(ev, t)
         c = next((c for c in o if x >= c[0].fee * CARD + res), None)
+        if not c and not own and x < N.FEE2 * CARD:                         # not even the $10K account: wait for a payout on the way, else stop
+            t = min((w for w, v in ev if w > t and v > 0), default=None)
+            if t is None:
+                break
+            gone = (t, True)
+            continue
         if log is not None:
             log.append((round((t - lo()) / DAY), round(x), c[0].size if c else 1e4))
         ev, gone = big(p, t, ev, c, e, z, com) if c else ten(p, t, ev, e, z, fails)
@@ -127,7 +133,7 @@ def job(j):
     for p in T.paths_y(q, sd, n, A.WEEKS)[PART[0]::PART[1]]:
         s = begin(p, e, z)
         b = money(G.first(G.FP, p, e, z, A.never)[0])
-        out.append([b] + [money(plan(p, o["o"], s, e, z, com, o.get("res", 0.)) if isinstance(o, dict) else plan(p, o, s, e, z, com)) if s[1] else b for o in OPT])
+        out.append([b] + [money(plan(p, o["o"], s, e, z, com, o.get("res", 0.), own=o.get("own", True)) if isinstance(o, dict) else plan(p, o, s, e, z, com)) if s[1] else b for o in OPT])
     return np.array(out, float)
 
 
@@ -199,22 +205,70 @@ def grid2():
     return o
 
 
+SIZES = {"$50K or $25K": (5e4, 25e3), "$50K only": (5e4,), "$100K, $50K or $25K": (1e5, 5e4, 25e3), "$100K or $50K": (1e5, 5e4)}
+
+
+def grid3():
+    """amendment 3: FundingPips"""
+    o = {"plan C with the new rule only": dict(o=[], own=False)}
+    for v, c, F1 in ((.02, .0167, (.014, .0167)), (.03, .024, (.014, .024))):
+        for f in F1:
+            for w in (.03, 9.):
+                k = {z: flex(z, q, v, c, f, w) for z, q in PRICE[v].items()}
+                for n, s in SIZES.items():
+                    for r in (0, 77, 154, 231, 308):
+                        o[f"{v:.0%} a day, {n}, {f:.2%} {'wait' if w < 1 else 'no wait'}, ${r} stays"] = dict(o=[k[z] for z in s], res=r, own=False)
+    return o
+
+
+def grid4():
+    """amendment 3: the other firms with their adopted settings"""
+    return {f"{m}, {n}, ${r} stays": dict(o=[s[k] for k in i], res=r, own=False) for m, s in G.SPEC.items() if m != "FundingPips" for n, i in (("$50K or $25K", (2, 1)), ("$50K only", (2,))) for r in (0, 77, 154, 308)}
+
+
 def nano(size, fee, c, f, wait=.03, **k):
     """Blue Guardian 2 Step Nano as listed; k = an unread rule in its bad version"""
     e = k.pop("evals", ((.08, .03, .10, 0, 0), (.05, .03, .10, 0, 0)))
     b = dict(first=14, every=14, refund=False, wait=(4, 2), pwait=(1, 0), proc=(2, 1), arrive=(5, 2), news="5", minpay=.004)
-    F = G.X.Firm(float(fee), e, .03, .10, .97, (.01, .01), (15., 15.), size=float(size), lo=.002, **{**b, **k})
+    F = G.X.Firm(float(fee), e, .03, .10, k.pop("split", .97), (.01, .01), (15., 15.), size=float(size), lo=.002, **{**b, **k})
     return F, R.Arm(tab=((c,) * 4 + (0.,) * 4,) * 2, rf=f / .01, rf0=1., cf=.5, cf2=.5, pause=wait, ask=True, st=1, lv=(15., 15.), nwait=True)
 
 
 def nanoopts():
+    """amendment 1, part 2: the choice, rules as listed"""
     o = {}
-    for size, fee in ((25e3, 66.66), (5e4, 127.)):
-        for c in (.012, .014, .0175, .020, .024):
-            for f in (.010, .012, .014):
-                for w in (.03, 9.):
-                    o[f"${size / 1000:.0f}K {c:.2%} {f:.2%}{' wait' if w < 1 else ''}"] = dict(o=nano(size, fee, c, f, w))
+    for c in (.012, .014, .0175, .020, .024):
+        for f in (.010, .012, .014):
+            for w in (.03, 9.):
+                k25, k50 = nano(25e3, 66.66, c, f, w), nano(5e4, 127., c, f, w)
+                n = f"{c:.2%} {f:.2%} {'wait' if w < 1 else 'no wait'}"
+                o[f"$25K, {n}, $0 stays"] = dict(o=[k25], res=0)
+                for r in (77, 154, 308):
+                    o[f"$50K or $25K, {n}, ${r} stays"] = dict(o=[k50, k25], res=r)
     return o
+
+
+BAD = {"as listed": {}, "fee back at the first payout": dict(refund=True), "loss limit follows the balance, stops at the start": dict(trail=True), "best day at most 25% of a payout": dict(cons=.25), "best day at most 40%": dict(cons=.40),
+       "5 trading days a phase and a payout": dict(evals=((.08, .03, .10, 5, 0), (.05, .03, .10, 5, 0)), days=5), "3 days of 0.5% a phase and a payout": dict(evals=((.08, .03, .10, 0, 3), (.05, .03, .10, 0, 3)), pdays=3),
+       "1% stays in the account": dict(buffer=.01), "share 85%, 3% fee": dict(split=.8245), "index leverage 1:20": dict(), "price $80 / $152": dict(), "loss limit 8%": dict(evals=((.08, .03, .08, 0, 0), (.05, .03, .08, 0, 0)), dd=.08)}
+
+
+def badopts(c, f, w, r):
+    """the chosen version with each unread rule in its bad version"""
+    o = {}
+    for n, k in BAD.items():
+        x = []
+        for size, fee in ((5e4, 127.), (25e3, 66.66)):
+            F, a = nano(size, fee * (1.2 if n.startswith("price") else 1.), c, f, w, **k) if n != "loss limit 8%" else nano8(size, fee, c, f, w)
+            x.append((F, replace(a, lv=(40 / 3, 40 / 3)) if "leverage" in n else a))
+        o[f"$25K, {n}"] = dict(o=x[1:], res=0)
+        o[f"$50K or $25K, {n}"] = dict(o=x, res=r)
+    return o
+
+
+def nano8(size, fee, c, f, w):
+    F, a = nano(size, fee, c, f, w, evals=((.08, .03, .08, 0, 0), (.05, .03, .08, 0, 0)))
+    return G.X.firm(F, dd=.08), a
 
 
 line = lambda v: f"{v[:, 0].mean():6,.0f} (typical {np.median(v[:, 0]):6,.0f}) | paid {np.mean(v[:, 1] < 365):5.1%} | average day {v[:, 1].mean():3.0f} | own cash {v[:, 2].mean():4.0f} | below zero {np.mean(v[:, 0] < 0):5.1%} | two years {v[:, 3].mean():6,.0f}"
@@ -277,7 +331,19 @@ if __name__ == "__main__":
         print(sum(v[0] for v in out), "get through both, at", len({n.split()[0] for v in out if v[0] for n in v[4]["names"]}), "firms")
         for ok, a, m, z, d, x in out:
             print(f"{("GOES ON" if ok else "closed"):7s} {a:+5.0%} typical {m:+5.0%} below zero {z:4.0%} | ${d['size'] / 1000:.0f}K ${d['fee']:.0f}{f' + {d['act']:.0f}' if d['act'] else ''} T {pc(d['tg']) or 'none'} D {pc(d['day'])} L {pc(d['mx'])}{' trail' if d['trail'] else ''} | {x[0]:.2%} {x[1]:.2%} | {' = '.join(d['names'])[:170]}")
-    if ARGS[0] in ("fp", "nano"):                                           # the choice on 2016-23, slow, seeds 2993-2996
+    if ARGS[0] in ("nano", "bad"):
+        O = nanoopts() if ARGS[0] == "nano" else badopts(*map(float, ARGS[2:6]))
+        OPT, names = list(O.values()), list(O)
+        r = pool([("16-23", False, s, int(ARGS[1]), "66", 0.) for s in range(2993, 2997)])
+        b = r[:, 0]
+        a = lambda m: r[:, 1 + m, 0].mean() / b[:, 0].mean() - 1
+        ty = lambda m: np.median(r[:, 1 + m, 0]) / np.median(b[:, 0]) - 1
+        z = lambda m: 100 * (np.mean(r[:, 1 + m, 0] < 0) - np.mean(b[:, 0] < 0))
+        print(len(b), "histories,", len(OPT), "options\n   plan C", line(b))
+        I = range(len(names)) if ARGS[0] == "bad" else [m for g in ("$25K", "$50K") for x in (0, 77, 154, 308) for m in sorted((m for m, k in enumerate(names) if k.startswith(g) and k.endswith(f" ${x} stays")), key=a, reverse=True)[:3]]
+        for m in I:
+            print(f"   {names[m]:66s} {a(m):+5.0%} typical {ty(m):+5.0%} below zero {z(m):+4.1f} points, own cash {r[:, 1 + m, 2].mean() - b[:, 2].mean():+5.1f}, two years {r[:, 1 + m, 3].mean() / b[:, 3].mean() - 1:+5.0%}")
+    if ARGS[0] in ("fp",):                                           # the choice on 2016-23, slow, seeds 2993-2996
         O = fpopts() if ARGS[0] == "fp" else nanoopts()
         OPT, names = list(O.values()), list(O)
         r = pool([("16-23", False, s, int(ARGS[1]), "66", 0.) for s in range(2993, 2997)])
@@ -310,5 +376,25 @@ if __name__ == "__main__":
             print("  ", show(m))
         print("\nhighest average for each group, limits or not")
         key = (lambda k: (k[:8], k.split(", ")[1], k.split(", ")[-1])) if ARGS[0] == "g1" else (lambda k: k)
+        for g in dict.fromkeys(map(key, names)):
+            print("  ", show(max((m for m, k in enumerate(names) if key(k) == g), key=a)))
+    if ARGS[0] in ("g3", "g4"):
+        O = grid3() if ARGS[0] == "g3" else grid4()
+        OPT, names = list(O.values()), list(O)
+        r = pool([("16-23", False, s, int(ARGS[1]), "66", 0.) for s in range(3007, 3011)])
+        b = r[:, 0]
+        a = lambda m: r[:, 1 + m, 0].mean() / b[:, 0].mean() - 1
+        ty = lambda m: np.median(r[:, 1 + m, 0]) / np.median(b[:, 0]) - 1
+        z = lambda m: 100 * (np.mean(r[:, 1 + m, 0] < 0) - np.mean(b[:, 0] < 0))
+        show = lambda m: f"{names[m]:60s} {a(m):+5.0%} typical {ty(m):+5.0%} below zero {z(m):+4.1f} points, own cash {r[:, 1 + m, 2].mean() - b[:, 2].mean():+5.1f}, two years {r[:, 1 + m, 3].mean() / b[:, 3].mean() - 1:+5.0%}"
+        print(len(b), "histories,", len(OPT), "options\n   plan C", line(b))
+        if ARGS[0] == "g3":
+            print("  ", show(0))
+        ok = sorted((m for m in range(len(names)) if ty(m) >= .05 and z(m) <= 0), key=a, reverse=True)
+        print("\nwithin the limits:", len(ok))
+        for m in ok[:25]:
+            print("  ", show(m))
+        print("\nhighest average for each group, limits or not")
+        key = (lambda k: (k[:2], k.split(" a day, ")[-1].rsplit(", ", 2)[0], k.split(", ")[-1])) if ARGS[0] == "g3" else (lambda k: k.split(", ")[0])
         for g in dict.fromkeys(map(key, names)):
             print("  ", show(max((m for m, k in enumerate(names) if key(k) == g), key=a)))

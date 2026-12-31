@@ -1,0 +1,70 @@
+800 histories, 64 options
+   plan C  3,000 (typical  2,907) | paid 74.8% | average day 239 | own cash  116 | below zero 26.8% | two years  7,120
+
+within the limits: 0
+
+highest average for each group, limits or not
+   CMC Classic, to $50K, $154 stays                               +209% typical  +10% below zero +3.4 points, own cash  +1.0, two years +303%
+   CMC Classic, to $50K, $308 stays                               +183% typical   -6% below zero +1.1 points, own cash  +0.3, two years +289%
+   CMC Classic, to $50K, $462 stays                               +159% typical  -12% below zero +0.9 points, own cash  +0.1, two years +275%
+   CMC Classic, to $50K, $616 stays                               +148% typical   -9% below zero +0.6 points, own cash  +0.1, two years +270%
+   CMC Classic, to $100K, $154 stays                              +371% typical  -36% below zero +4.5 points, own cash  +1.2, two years +604%
+   CMC Classic, to $100K, $308 stays                              +330% typical  -38% below zero +1.3 points, own cash  +0.3, two years +587%
+   CMC Classic, to $100K, $462 stays                              +303% typical  -39% below zero +0.8 points, own cash  +0.0, two years +569%
+   CMC Classic, to $100K, $616 stays                              +285% typical  -35% below zero +0.6 points, own cash  +0.1, two years +570%
+   FTMO Standard, to $50K, $154 stays                             +130% typical  -45% below zero +3.5 points, own cash  +0.9, two years +222%
+   FTMO Standard, to $50K, $308 stays                             +119% typical  -41% below zero +1.5 points, own cash  +0.3, two years +216%
+   FTMO Standard, to $50K, $462 stays                             +105% typical  -43% below zero +0.8 points, own cash  +0.0, two years +215%
+   FTMO Standard, to $50K, $616 stays                              +94% typical  -43% below zero +0.8 points, own cash  +0.1, two years +206%
+   FTMO Standard, to $100K, $154 stays                            +254% typical  -63% below zero +6.4 points, own cash  +1.3, two years +445%
+   FTMO Standard, to $100K, $308 stays                            +231% typical  -58% below zero +1.7 points, own cash  +0.5, two years +443%
+   FTMO Standard, to $100K, $462 stays                            +202% typical  -57% below zero +0.9 points, own cash  +0.1, two years +429%
+   FTMO Standard, to $100K, $616 stays                            +179% typical  -61% below zero +0.8 points, own cash  +0.1, two years +415%
+   Audacity 2-Step, to $50K, $154 stays                           +131% typical  -36% below zero +3.9 points, own cash  +1.3, two years +221%
+   Audacity 2-Step, to $50K, $308 stays                           +121% typical  -35% below zero +1.4 points, own cash  +0.2, two years +216%
+   Audacity 2-Step, to $50K, $462 stays                           +103% typical  -38% below zero +0.6 points, own cash  +0.2, two years +210%
+   Audacity 2-Step, to $50K, $616 stays                            +95% typical  -33% below zero +0.8 points, own cash  +0.1, two years +199%
+   Audacity 2-Step, to $100K, $154 stays                          +255% typical  -53% below zero +5.6 points, own cash  +1.4, two years +444%
+   Audacity 2-Step, to $100K, $308 stays                          +238% typical  -51% below zero +2.6 points, own cash  +0.4, two years +429%
+   Audacity 2-Step, to $100K, $462 stays                          +200% typical  -51% below zero +1.0 points, own cash  +0.2, two years +410%
+   Audacity 2-Step, to $100K, $616 stays                          +187% typical  -48% below zero +0.9 points, own cash  +0.1, two years +406%
+   AIFO at $5 a lot, to $50K, $154 stays                           +68% typical  -25% below zero +3.1 points, own cash  +0.8, two years +106%
+   AIFO at $5 a lot, to $50K, $308 stays                           +60% typical  -27% below zero +1.0 points, own cash  +0.1, two years +102%
+   AIFO at $5 a lot, to $50K, $462 stays                           +51% typical  -35% below zero +0.6 points, own cash  +0.1, two years  +98%
+   AIFO at $5 a lot, to $50K, $616 stays                           +48% typical  -32% below zero +0.5 points, own cash  -0.0, two years  +94%
+   AIFO at $5 a lot, to $100K, $154 stays                         +150% typical  -53% below zero +4.4 points, own cash  +1.3, two years +246%
+   AIFO at $5 a lot, to $100K, $308 stays                         +129% typical  -52% below zero +1.7 points, own cash  +0.2, two years +236%
+   AIFO at $5 a lot, to $100K, $462 stays                         +114% typical  -49% below zero +0.6 points, own cash  -0.0, two years +229%
+   AIFO at $5 a lot, to $100K, $616 stays                         +104% typical  -48% below zero +0.5 points, own cash  +0.0, two years +222%
+   Finotive, to $50K, $154 stays                                   +94% typical  -30% below zero +4.9 points, own cash  +0.9, two years +153%
+   Finotive, to $50K, $308 stays                                   +88% typical  -36% below zero +1.5 points, own cash  +0.1, two years +149%
+   Finotive, to $50K, $462 stays                                   +80% typical  -33% below zero +0.6 points, own cash  +0.1, two years +147%
+   Finotive, to $50K, $616 stays                                   +71% typical  -34% below zero +0.5 points, own cash  +0.0, two years +146%
+   Finotive, to $100K, $154 stays                                 +222% typical  -52% below zero +5.2 points, own cash  +1.0, two years +370%
+   Finotive, to $100K, $308 stays                                 +199% typical  -48% below zero +1.7 points, own cash  +0.2, two years +366%
+   Finotive, to $100K, $462 stays                                 +179% typical  -43% below zero +0.8 points, own cash  +0.0, two years +359%
+   Finotive, to $100K, $616 stays                                 +170% typical  -40% below zero +0.6 points, own cash  +0.0, two years +352%
+   Blueberry Prime, to $50K, $154 stays                            +33% typical  -50% below zero +3.4 points, own cash  +1.0, two years  +89%
+   Blueberry Prime, to $50K, $308 stays                            +25% typical  -49% below zero +1.4 points, own cash  +0.4, two years  +86%
+   Blueberry Prime, to $50K, $462 stays                            +21% typical  -49% below zero +1.0 points, own cash  +0.2, two years  +87%
+   Blueberry Prime, to $50K, $616 stays                            +18% typical  -45% below zero +0.6 points, own cash  +0.1, two years  +87%
+   Blueberry Prime, to $100K, $154 stays                           +65% typical  -78% below zero +5.5 points, own cash  +1.1, two years +189%
+   Blueberry Prime, to $100K, $308 stays                           +55% typical  -74% below zero +2.0 points, own cash  +0.3, two years +184%
+   Blueberry Prime, to $100K, $462 stays                           +45% typical  -71% below zero +1.1 points, own cash  +0.2, two years +182%
+   Blueberry Prime, to $100K, $616 stays                           +41% typical  -65% below zero +0.6 points, own cash  +0.1, two years +181%
+   WSFunded, to $50K, $154 stays                                   +53% typical  -25% below zero +2.9 points, own cash  +1.0, two years  +92%
+   WSFunded, to $50K, $308 stays                                   +43% typical  -29% below zero +1.4 points, own cash  +0.3, two years  +88%
+   WSFunded, to $50K, $462 stays                                   +37% typical  -30% below zero +0.6 points, own cash  +0.1, two years  +84%
+   WSFunded, to $50K, $616 stays                                   +33% typical  -29% below zero +0.9 points, own cash  +0.2, two years  +82%
+   WSFunded, to $100K, $154 stays                                 +115% typical  -47% below zero +4.9 points, own cash  +1.7, two years +218%
+   WSFunded, to $100K, $308 stays                                  +97% typical  -46% below zero +1.9 points, own cash  +0.3, two years +209%
+   WSFunded, to $100K, $462 stays                                  +94% typical  -44% below zero +0.8 points, own cash  +0.3, two years +209%
+   WSFunded, to $100K, $616 stays                                  +80% typical  -44% below zero +0.9 points, own cash  +0.2, two years +204%
+   BrightFunded, to $50K, $154 stays                               +26% typical  -52% below zero +3.6 points, own cash  +1.2, two years  +58%
+   BrightFunded, to $50K, $308 stays                               +23% typical  -51% below zero +0.9 points, own cash  +0.1, two years  +55%
+   BrightFunded, to $50K, $462 stays                               +20% typical  -47% below zero +0.5 points, own cash  +0.1, two years  +54%
+   BrightFunded, to $50K, $616 stays                               +15% typical  -41% below zero +0.6 points, own cash  +0.2, two years  +54%
+   BrightFunded, to $100K, $154 stays                              +75% typical  -69% below zero +5.9 points, own cash  +1.9, two years +159%
+   BrightFunded, to $100K, $308 stays                              +67% typical  -66% below zero +1.7 points, own cash  +0.2, two years +154%
+   BrightFunded, to $100K, $462 stays                              +64% typical  -60% below zero +0.8 points, own cash  +0.1, two years +156%
+   BrightFunded, to $100K, $616 stays                              +56% typical  -53% below zero +0.6 points, own cash  +0.2, two years +154%
