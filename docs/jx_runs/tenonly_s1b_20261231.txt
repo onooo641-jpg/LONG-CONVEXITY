@@ -1,0 +1,14 @@
+plan C, seed 2980:  2,771 (typical  2,697) | paid 71.7% | day  85 | own cash  119
+  40%  1,117 (typical   -122) | paid 26.0% | day 730 | own cash  125 | 1.4% 1.4% wait | NEO ACCESS, best day 25%
+  53%  1,480 (typical   -122) | paid 30.3% | day 730 | own cash  124 | 1.4% 1.4% wait | NEO ACCESS, best day 35%, 80% share
+  87%  2,423 (typical  2,559) | paid 60.0% | day  38 | own cash  122 | 2.0% 1.4% wait | NEO ACCESS, no best-day rule
+ 111%  3,067 (typical  2,847) | paid 77.3% | day  66 | own cash   93 | 2.0% 1.4% wait | T4T 1-Step, limit fixed
+  42%  1,171 (typical    888) | paid 62.7% | day  72 | own cash  119 | 2.0% 1.4% wait | T4T 1-Step, limit follows the balance
+  95%  2,634 (typical  1,950) | paid 64.3% | day  94 | own cash  113 | 2.0% 1.4% wait | Atlas 2-Step $50, 5 days a payout
+  82%  2,263 (typical    835) | paid 55.0% | day 179 | own cash  120 | 2.0% 1.4% wait | Atlas 2-Step $50, 5 winning days a payout
+ 116%  3,213 (typical  2,964) | paid 75.0% | day  63 | own cash   89 | 2.0% 1.4% wait | FXC 1-Phase, funded 4% / 8%
+  84%  2,335 (typical  2,155) | paid 67.3% | day  30 | own cash  137 | 0.8% 0.6% wait | FXC Instant, limit follows
+  17%    475 (typical   -123) | paid 16.0% | day 730 | own cash  123 | 0.8% 1.0% wait | Instant Lite $120, follows, 3% buffer, best day 25%
+  33%    922 (typical   -136) | paid 27.3% | day 730 | own cash  136 | 0.8% 1.0% wait | Instant Lite $133, fixed, 3% buffer, best day 25%
+ 110%  3,058 (typical  2,649) | paid 71.3% | day  74 | own cash   88 | 2.0% 1.4%  | Hex 2-Step Classic $32
+  40%  1,102 (typical    -82) | paid 29.3% | day 730 | own cash   82 | 1.4% 1.4%  | Hex 2-Step Classic $80 list

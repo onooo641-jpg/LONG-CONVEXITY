@@ -1,0 +1,10 @@
+16-23 
+plan C                                 2,771 (typical  2,697) | paid 71.7% | day  85 | own cash  119
+no cap                                 3,213 (typical  2,964) | paid 75.0% | day  63 | own cash   89 | 2.0% 1.4% 0.03 | level with plan C if it pays in 86% of cases
+cap $500 to you                        3,030 (typical  2,812) | paid 75.0% | day  63 | own cash   89 | 2.0% 1.4% 0.03 | level with plan C if it pays in 91% of cases
+cap $500 of profit ($400 to you)       2,988 (typical  2,721) | paid 75.0% | day  63 | own cash   89 | 2.0% 1.4% 0.03 | level with plan C if it pays in 93% of cases
+24-26 
+plan C                                 3,826 (typical  3,991) | paid 89.0% | day  78 | own cash  107
+no cap                                 4,301 (typical  4,170) | paid 88.0% | day  52 | own cash   77 | 2.0% 1.4% 0.03 | level with plan C if it pays in 89% of cases
+cap $500 to you                        4,150 (typical  4,077) | paid 88.0% | day  52 | own cash   77 | 2.0% 1.4% 0.03 | level with plan C if it pays in 92% of cases
+cap $500 of profit ($400 to you)       4,108 (typical  4,027) | paid 88.0% | day  52 | own cash   77 | 2.0% 1.4% 0.03 | level with plan C if it pays in 93% of cases

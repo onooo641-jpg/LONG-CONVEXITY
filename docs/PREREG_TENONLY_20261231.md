@@ -39,3 +39,36 @@ Closed if one is clear: own bot banned, Malaysia excluded, no US100 on a platfor
 - **PASS** (all in both markets, slow and quick): average and typical first-year money not lower, share of histories paid not lower, typical day of the first payout not later, average own cash not higher, years below zero not more, and at least one of: average +5%, 5 days sooner, own cash -10%.
   With winners -10% the average must still not be lower. A firm whose payouts I cannot confirm from an independent source is reported as such and is not put into Jx's plan.
 - A pass is run a second time and gets a rules entry and a settings file before Jx is told to use it.
+
+## Results so far and desk check (31 Dec, written before stage 2)
+Stage 1 (`docs/jx_runs/tenonly_s1_20261231.txt`): 311 rule sets, 33 cost more than $154, 278 screened, 14 went on. Plan C on the same histories: $2,771 (typical $2,697), paid 71.7%, day 85, own cash $119.
+Same screen again with the rules read on the pages (`tenonly_s1b_20261231.txt`):
+
+| Survivor | Stage 1 | What the pages say | Outcome |
+|---|---|---|---|
+| FXC Funded One Phase $42 | 130% | bots allowed, MT5, US100, Malaysia not excluded; funded limit 8% / 4% a day; first payout at most 5% of the account | **stage 2** |
+| FXC Funded Instant $70 | 184% | loss limit follows the highest equity, 7 qualifying days | closed (84%, more own cash) |
+| Venus 1-Step $68 | 173% | no company named, no payout proof (27 Dec) | closed, Jx's decision |
+| Master Funders Speed Challenge $10 | 160% | must be passed within 24 hours with five separate +2% trades; Match-Trader only | closed |
+| Shark Funded Prime Instant $83 | 148% | open loss at most 1%; Trustpilot 2.4 on 120 reviews | closed |
+| Flagship Haul $20 | 147% | own platform (VOID Trader) only; share starts at 50% by a score; paid monthly | closed |
+| PropHelix Instant $145 | 124% | TradeLocker only; typical year already a loss, more own cash | closed |
+| T4T Capital 1-Step $36 | 121% | loss limit follows the balance (own site): 42% | closed |
+| Living Off 4x / Sparrow / TradePath Instant Lite $120-133 | 112-114% | trailing 5%, 3% buffer stays in, best day 20-25%: 17-33% | closed |
+| Forge of Traders One Phase $55 | 108% | bots are a hard breach | closed |
+| Atlas 2-Step $40-50 | 98% | 5 trading days per payout: 95%, typical year $1,950 against $2,697, first payout later | closed as plan A |
+| Hex 2-Step Classic $32 (60% sale) | 91-110% | several refused payouts on record (23 Dec), $80 at list price: 40% | closed |
+| NEOM NEO ACCESS $10 + $99 | 87% | best day at most 25% of the profit, 35% from the third payout: 40% | closed |
+
+## Stage 2, FXC Funded One Phase $10K: rules used
+Official pages fxcfunded.com, /rules, /legal-documents (saved 22 Dec 2026, terms of 28 Oct 2026); price $42 from propfirmmap.com ($5K = $32 on both).
+- Target 10%; 5% a day from the day's starting equity, 10% fixed; funded 4% a day, 8% fixed; 80%; fee not refunded.
+- 2 qualifying days (held 10+ minutes with at least 0.25% risk) before the pass and before the first payout. 63% of the bot's clean trades last that long (`scripts.tenonly_facts_20261231`): taken as **3 trading days**.
+- First payout on demand, **at most $500 of profit = $400 to Jx, the rest is lost**; then every 14 days, no cap; the account restarts at $10,000 after each payout.
+- **A size may never go up after a losing trade.** On the real order of mornings that leaves 95% of the bot's lots (lowest tenth 82%): all risks x 0.95.
+- At most 3% risk a trade, stop within 2 minutes, news allowed, at most 40% of equity in one position (read as margin: "risk"). Costs of the US100 there are not published ("risk"): normal cost, and 1 and 2 points more as information.
+- Payouts by bank or crypto: $10 + 2% as everywhere.
+
+**Settings:** clean mornings; challenge 1.4 / 1.7 / 2.0 / 2.4%; funded before the first payout 0.6 / 0.8 / 1.0 / 1.4%, after it 1.0 / 1.4%; wait at +3%, at +5% or not: 96. Highest average first year on 2016-23, slow, seeds 2981-2982 (250 histories each), among those whose typical day is not later than plan C's.
+**Judged** as written above (seeds 2983-2990, 500 histories each, four cells; winners -10%; no edge as information). Only use A is run: B and C need the same firm to pay, so they are run only if A passes and a payout can be confirmed.
+Trust line, reported in any case: how often FXC would have to pay to draw level with plan C.

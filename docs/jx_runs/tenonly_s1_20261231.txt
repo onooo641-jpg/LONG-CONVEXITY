@@ -1,0 +1,282 @@
+278 different rule sets that $154 can buy; 33 cost more and are closed
+plan C, seed 2979:  2,753 (typical  2,832) | paid 70.0% | day  90 | own cash  113 
+plan C, seed 2980:  2,771 (typical  2,697) | paid 71.7% | day  85 | own cash  119
+GOES ON 184%  5,100 (typical  5,731) | paid 72.3% | day  29 | own cash  112 | $70 target none daily 3 loss 5 | 0.8% 1.4%  | fundedfxc Not documented
+GOES ON 173%  4,791 (typical  4,496) | paid 84.3% | day  53 | own cash   96 | $68 target 8 daily 6 loss 15 | 2.0% 1.4% wait | F4 Venus 1-Step 100K
+GOES ON 160%  4,431 (typical  4,054) | paid 100.0% | day  57 | own cash   26 | $10 target 10 daily 10 loss 10 | 2.0% 1.4%  | masterfunders Speed Challenge = master-funders Speed Challenge
+GOES ON 148%  4,112 (typical  4,424) | paid 56.7% | day  22 | own cash   85 | $83 target none daily 4 loss 7 | 0.8% 1.4%  | sharkfunded Shark Funded Prime Instant Funding
+GOES ON 147%  4,078 (typical  3,797) | paid 95.7% | day  66 | own cash   52 | $20 target 12 daily 4 loss 10 | 2.0% 1.4%  | flagshipfunded Haul
+GOES ON 130%  3,601 (typical  3,545) | paid 79.0% | day  57 | own cash   85 | $42 target 10 daily 5 loss 10 | 2.0% 1.4%  | fundedfxc
+GOES ON 124%  3,434 (typical    -96) | paid 51.3% | day  27 | own cash  149 | $145 target none daily 3 loss 6 | 0.8% 1.4%  | prophelix Instant Funding  Not documented
+GOES ON 121%  3,359 (typical  3,244) | paid 76.0% | day  58 | own cash   92 | $36 target 10 daily 2.5 loss 7.5 | 2.0% 1.4%  | t4tcapitalfm 1-Step
+GOES ON 114%  3,170 (typical  3,565) | paid 70.7% | day  23 | own cash  123 | $120 target none daily 3 loss 5 | 0.8% 0.6%  | livingoff4x Instant Lite Funding Not documented = sparrowfunding Instant Funding LITE (CTRADER) Not documented = sparrowfunding Instant Funding LITE (DXTRADE) Not documen
+GOES ON 112%  3,102 (typical  3,360) | paid 70.7% | day  23 | own cash  137 | $133 target none daily 3 loss 5 | 0.8% 0.6%  | tradepathfunding Instant Funding Lite Not documented
+GOES ON 108%  2,980 (typical  3,085) | paid 67.7% | day  53 | own cash   89 | $55 target 10 daily 5 loss 10 | 2.0% 1.4% wait | forgeoftraders 1 Phase Challenge
+GOES ON  98%  2,724 (typical  1,909) | paid 64.3% | day  94 | own cash   90 | $40 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 Atlas 2-Step 100K promo lev4 = F4 Atlas 2-Step 100K promo lev8 = F4 Atlas 2-Step 200K promo lev4 = F4 Atlas 2-Step 200K promo lev8
+GOES ON  91%  2,529 (typical  2,056) | paid 61.0% | day  81 | own cash   93 | $40 target 6/4 daily 4/4 loss 8/8 | 2.0% 1.4%  | F4 Hex 2-Step Classic 200K lev4 = F4 Hex 2-Step Classic 200K lev12
+closed   89%  2,455 (typical    -84) | paid 42.0% | day 730 | own cash   85 | $82 target 10 daily 5 loss 10 | 2.0% 1.4% wait | F4 Alpha Forex Capital Pro One Phase 100K [funded rules assumed]
+closed   88%  2,447 (typical  1,777) | paid 65.0% | day  85 | own cash  110 | $49 target 8/5 daily 4/4 loss 10/10 | 2.0% 1.4%  | daycano 2-Step Evaluation
+closed   88%  2,434 (typical  1,683) | paid 61.3% | day  74 | own cash  124 | $10 + 104 target 6/4 daily 5/5 loss 10/10 | 2.0% 1.4%  | propips 2 Step ProPass
+GOES ON  87%  2,423 (typical  2,559) | paid 60.0% | day  38 | own cash  122 | $10 + 99 target 3 daily 5 loss 7 | 2.0% 1.4% wait | neomaaafunded NEO ACCESS
+closed   83%  2,311 (typical  1,488) | paid 58.0% | day  87 | own cash   94 | $40 target 8/4 daily 4/4 loss 8/8 | 2.0% 1.4%  | F4 Hex 2-Step Classic 200K lev4 8+4 = F4 Hex 2-Step Classic 200K lev12 8+4
+closed   81%  2,243 (typical   -141) | paid 47.0% | day 730 | own cash  121 | $69 target 5 daily 3 loss 6 | 2.0% 1.4%  | prophelix Steady
+closed   81%  2,240 (typical  1,681) | paid 68.3% | day  99 | own cash   99 | $36 target 10/8 daily 5/5 loss 10/10 | 2.0% 1.4%  | fundedfxc
+closed   77%  2,133 (typical   -125) | paid 50.3% | day 136 | own cash  107 | $61 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 Atlas 2-Step 200K list lev4 = F4 Atlas 2-Step 200K list lev8
+closed   76%  2,117 (typical   -134) | paid 50.3% | day 136 | own cash  116 | $66 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 Atlas 2-Step 100K list lev4 = F4 Atlas 2-Step 100K list lev8
+closed   75%  2,070 (typical    -92) | paid 43.0% | day 730 | own cash   93 | $90 target 8 daily 100 loss 10 | 2.0% 1.4%  | F4 FundedChartstead Elite One-Step 100K lev4 = F4 FundedChartstead Elite One-Step 100K lev8
+closed   74%  2,059 (typical    -92) | paid 43.7% | day 730 | own cash   92 | $90 target 12 daily 5 loss 12 | 2.0% 1.4%  | FF Lark 1-Step Max 100K
+closed   73%  2,029 (typical   -102) | paid 43.7% | day 730 | own cash  102 | $100 target 12 daily 3 loss 12 | 2.0% 1.4%  | F3 FundingPips 1-Step Flex 100K
+closed   73%  2,017 (typical    277) | paid 52.7% | day  92 | own cash  131 | $75 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 CMC Funded Classic 100K (reward 5/10)
+closed   72%  1,988 (typical    487) | paid 55.7% | day 114 | own cash  129 | $75 target 8/5 daily 4/4 loss 10/10 | 1.4% 1.4%  | F4 Hyper Funding Downforce Pro 2-Step 100K [3rd-party]
+closed   72%  1,986 (typical    -87) | paid 39.0% | day 730 | own cash   88 | $85 target 8 daily 4 loss 8 | 2.0% 1.4% wait | fundedfx Phase One Instant
+closed   71%  1,955 (typical    -87) | paid 39.7% | day 730 | own cash   88 | $85 target 8 daily 2.5 loss 8 | 2.0% 1.4%  | FF E8 Pro 100K
+closed   70%  1,936 (typical   -113) | paid 46.3% | day 730 | own cash   98 | $55 target 8/5 daily 5/5 loss 9/9 | 2.0% 1.4%  | forgeoftraders 2 Phase Challenge
+closed   70%  1,927 (typical  1,347) | paid 55.7% | day  70 | own cash  115 | $66 target 10 daily 4 loss 7 | 2.0% 1.0%  | F4 Atlas 1-Step 100K lev4 = F4 Atlas 1-Step 100K lev8
+closed   69%  1,900 (typical  1,016) | paid 55.3% | day  62 | own cash   99 | $58 target 10 daily 3 loss 6 | 2.0% 0.6%  | F3 Monevis 1-Step 100K = FF Monevis 1-Step 100K
+closed   69%  1,899 (typical     35) | paid 51.7% | day 120 | own cash  106 | $60 target 8/5 daily 4/4 loss 10/10 | 2.0% 1.4%  | F4 Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party]
+closed   68%  1,886 (typical   -115) | paid 50.3% | day 136 | own cash   99 | $56 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 The Funded Pro 2-Step 100K [3rd-party]
+closed   68%  1,877 (typical   -142) | paid 47.0% | day 730 | own cash  122 | $69 target 6/4 daily 4/4 loss 8/8 | 2.0% 1.4%  | F4 Hex 2-Step Classic 200K lev12 list price
+closed   68%  1,873 (typical    469) | paid 55.7% | day 114 | own cash  119 | $69 target 8/5 daily 4/4 loss 10/10 | 1.4% 1.4%  | legionfunding Two-Step
+closed   68%  1,871 (typical    666) | paid 57.3% | day 110 | own cash  108 | $45 target 8/5/3 daily 5/5/5 loss 10/10/10 | 2.0% 1.4%  | forgeoftraders 3 Phase Challenge
+closed   67%  1,856 (typical    414) | paid 55.7% | day 114 | own cash  130 | $75 target 8/5 daily 5/5 loss 10/10 | 1.4% 1.4%  | masterfunders Core Challenge = master-funders Core Challenge
+closed   66%  1,837 (typical   -138) | paid 50.3% | day 136 | own cash  118 | $67 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 AIFO 2-Step 100K
+closed   66%  1,823 (typical    300) | paid 55.3% | day  93 | own cash  123 | $50 target 8/5 daily 5/5 loss 8/8 | 2.0% 1.4%  | athenaedge 2 Step = fundedcove Two Step = propips 2 Step
+closed   65%  1,795 (typical  1,325) | paid 65.3% | day  53 | own cash  107 | $9 + 80 target 6 daily 3 loss 5 | 2.0% 0.6%  | legionfunding Fast Track
+closed   64%  1,786 (typical    378) | paid 55.7% | day 119 | own cash  125 | $72 target 8/6 daily 4/4 loss 10/10 | 1.4% 1.4%  | F3 Goat 2-Step GOAT 100K = FF Goat 2-Step GOAT 100K
+closed   62%  1,713 (typical   -132) | paid 48.3% | day 730 | own cash  113 | $64 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 Eleonex Static Flex 2-Step 100K lev4 = F4 Eleonex Static Flex 2-Step 100K lev12
+closed   61%  1,698 (typical     94) | paid 54.0% | day 124 | own cash  123 | $70 target 9/6 daily 4/4 loss 10/10 | 1.4% 1.4%  | sharkfunded Shark Funded Prime Daily 2 Step
+closed   61%  1,696 (typical    481) | paid 56.7% | day 108 | own cash  112 | $36 target 10/5 daily 2.5/2.5 loss 7.5/7.5 | 2.0% 1.4%  | t4tcapitalfm 2-Step
+closed   61%  1,683 (typical   -150) | paid 48.3% | day 730 | own cash  129 | $73 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 Minta 2-Step 100K [3rd-party]
+closed   60%  1,672 (typical    219) | paid 54.7% | day 130 | own cash  118 | $67 target 10/5 daily 5/5 loss 10/10 | 1.4% 1.4%  | mintacapital 2-Step Standard
+closed   58%  1,614 (typical    420) | paid 55.3% | day 118 | own cash  119 | $49 target 10/8 daily 5/5 loss 10/10 | 2.0% 1.4% wait | F4 FXC Funded Two Phase 100K
+closed   58%  1,603 (typical    -78) | paid 39.3% | day 730 | own cash   78 | $76 target 8/5 daily 6/6 loss 12/12 | 2.0% 1.4%  | F4 Eleonex Static Prime 2-Step 75K lev4 = F4 Eleonex Static Prime 2-Step 75K lev12
+closed   57%  1,586 (typical    -93) | paid 56.0% | day  61 | own cash  109 | $63 target 9 daily 3 loss 6 | 2.0% 0.6%  | sharkfunded Shark Funded Lite 1 Step
+closed   57%  1,583 (typical   -129) | paid 46.0% | day 730 | own cash  112 | $63 target 10/8 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 InstFunding 2-Step 100K lev4 = F4 InstFunding 2-Step 100K lev12
+closed   56%  1,565 (typical   -153) | paid 43.0% | day 730 | own cash  136 | $75 target 5/5 daily 4/4 loss 7/7 | 1.4% 1.4% wait | F4 Propanium Two-Step Prime 100K [fee assumed]
+closed   56%  1,553 (typical   -132) | paid 39.0% | day 730 | own cash  132 | $129 target 8 daily 4 loss 8 | 2.0% 1.4% wait | carrotfunding 1-Phase Challenge
+closed   55%  1,520 (typical   -100) | paid 34.7% | day 730 | own cash  100 | $98 target 10 daily 4 loss 7.5 | 2.0% 1.4%  | F3 Finotive 1-Phase 100K
+closed   53%  1,475 (typical    -96) | paid 35.3% | day 730 | own cash   97 | $94 target 7.5/6 daily 4/4 loss 11/11 | 2.0% 1.4%  | falconfunded Regular -  - MetaTrader 5 = falconfunded Swing -  - MetaTrader 5
+closed   52%  1,449 (typical   -104) | paid 53.0% | day  73 | own cash  119 | $69 target 10 daily 3 loss 6 | 2.0% 0.6%  | daycano 1-Step Evaluation
+closed   52%  1,447 (typical   -150) | paid 39.7% | day 730 | own cash  131 | $73 target 10 daily 3 loss 6 | 2.0% 1.4%  | F4 AIFO 1-Step 100K
+closed   52%  1,433 (typical   -147) | paid 45.7% | day 730 | own cash  129 | $72 target 8/4 daily 3/3 loss 8/8 | 1.4% 1.4% wait | F3 Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)
+closed   51%  1,416 (typical   -138) | paid 47.7% | day 730 | own cash  121 | $68 target 10/7 daily 5/5 loss 10/10 | 1.4% 1.4% wait | F4 Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port] = F4 Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]
+closed   51%  1,412 (typical   -126) | paid 53.0% | day  73 | own cash  131 | $75 target 10 daily 5 loss 6 | 2.0% 0.6%  | stealthtrader Core One Step Challenge = investiqa One Step Assessment = proptimeusa FX One-Step
+closed   51%  1,411 (typical    752) | paid 51.0% | day  59 | own cash  108 | $40 target 6 daily 3 loss 6 trailing | 2.0% 1.4% wait | F3 Leveraged ONE 1-Step 100K [flag]
+closed   50%  1,381 (typical    -94) | paid 55.3% | day  60 | own cash  124 | $72 target 10 daily 3 loss 6 | 2.0% 0.6%  | F3 Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)
+closed   50%  1,373 (typical   -143) | paid 42.7% | day 730 | own cash  126 | $70 target 8/5 daily 5/5 loss 8/8 | 1.4% 1.4%  | fundedforex 2 Step
+closed   49%  1,368 (typical   -146) | paid 42.7% | day 730 | own cash  129 | $71 target 8/5 daily 5/5 loss 8/8 | 1.4% 1.4%  | fundedtradernetwork Two Step Assessment = funded-trader-network Two Step Assessment
+closed   49%  1,346 (typical   -154) | paid 45.7% | day 730 | own cash  128 | $50 target 8/5 daily 5/5 loss 7/7 | 2.0% 1.4%  | stealthtrader Pro Two Step Challenge = investiqa Two Step Assessment = proptimeusa FX Two-Step = tradepathfunding Two Step Assessment
+closed   48%  1,334 (typical   -149) | paid 36.7% | day 730 | own cash  149 | $145 target 10/5 daily 100/100 loss 12/12 | 2.0% 1.4%  | corefunded 2-Step Flex
+closed   46%  1,286 (typical   -141) | paid 45.3% | day 730 | own cash  141 | $137 target 10 daily 4 loss 8 | 2.0% 0.6%  | F3 Finotive 1-Phase Pro 100K
+closed   46%  1,278 (typical    -85) | paid 35.0% | day 730 | own cash   86 | $83 target 10/8 daily 4/4 loss 12/12 | 2.0% 1.4%  | F3 FundingPips 2-Step Flex 100K
+closed   46%  1,272 (typical    -92) | paid 31.7% | day 730 | own cash   92 | $90 target 8/5 daily 5/5 loss 10/10 | 1.4% 1.4%  | fundedfx Classic Basic
+closed   45%  1,259 (typical   -125) | paid 55.0% | day  53 | own cash  122 | $49 target 9 daily 100 loss 4 | 2.0% 0.6%  | F4 Lark Beta Build 001 100K
+closed   45%  1,245 (typical   -123) | paid 25.0% | day 730 | own cash  102 | $40 target 6/4 daily 4/4 loss 8/8 | 0.8% 1.4% wait | F4 UZO Two Step 100K lev4 = F4 UZO Two Step 100K lev4 guard = F4 UZO Two Step 100K lev24 = F4 UZO Two Step 100K lev24 guard
+closed   45%  1,240 (typical    -20) | paid 32.0% | day 730 | own cash   91 | $10 + 138 target 6/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | athenaedge FlexPass 2 Step = fundedcove Two Step FlexPass
+closed   45%  1,238 (typical   -109) | paid 41.3% | day 730 | own cash  114 | $5 + 97 target 5 daily 4 loss 8 trailing | 2.0% 1.4% wait | F4 FXIFY Pass Now Pay Later 1-Step 100K
+closed   44%  1,222 (typical   -113) | paid 50.7% | day  66 | own cash  115 | $5 + 100 target 3 daily 4 loss 8 trailing | 2.0% 1.4% wait | fundingrock Pay After You Pass
+closed   44%  1,216 (typical   -153) | paid 37.0% | day 730 | own cash  138 | $75 target 5/10 daily 4/4 loss 8/8 | 2.0% 1.4%  | F4 Moneta 2-Step 100K [fee assumed, 3rd-party]
+closed   44%  1,213 (typical   -109) | paid 32.3% | day 730 | own cash  109 | $106 target 10 daily 6 loss 8 | 1.4% 1.4%  | tentrade TenExpress Challenge BRONZE
+closed   44%  1,211 (typical   -121) | paid 40.7% | day 730 | own cash  107 | $59 target 10/5 daily 5/5 loss 8/8 | 1.4% 1.4%  | prestigefunded Two Step Assessment
+closed   44%  1,210 (typical   -153) | paid 32.3% | day 730 | own cash  140 | $75 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4% wait | F4 Propify 2-Step Flex 100K [fee assumed] = F4 Propify 2-Step Flex 100K [fee assumed] guard
+closed   44%  1,207 (typical    -59) | paid 59.3% | day  80 | own cash  128 | $75 target 8/5 daily 5/5 loss 10/10 | 2.0% 0.6%  | F4 CMC Funded Classic 100K
+closed   42%  1,167 (typical   -114) | paid 31.7% | day 730 | own cash  115 | $112 target 7.5/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F3 Finotive 2-Phase Pro 100K
+closed   42%  1,158 (typical   -128) | paid 32.3% | day 730 | own cash  128 | $125 target 10 daily 5 loss 8 | 1.4% 1.4%  | traderonthestreet One Step Assessment -
+closed   42%  1,154 (typical   -130) | paid 32.3% | day 730 | own cash  130 | $127 target 10 daily 6 loss 8 | 1.4% 1.4%  | tentrade TenEdge Challenge RISING
+closed   41%  1,143 (typical    -81) | paid 33.0% | day 730 | own cash   82 | $79 target 7/6 daily 5/5 loss 10/10 | 1.4% 1.4%  | rhodiumfx Bronze  Challenge
+closed   41%  1,137 (typical    -97) | paid 30.7% | day 730 | own cash   98 | $95 target 7/5 daily 4/4 loss 10/10 | 2.0% 1.4%  | fx2funding 2-Step Evaluation = fx2-funding 2-Step Evaluation
+closed   41%  1,136 (typical    -87) | paid 29.3% | day 730 | own cash   88 | $85 target 12 daily 3 loss 8 | 2.0% 1.4%  | F3 FundedElite 1-Step 100K [flag]
+closed   41%  1,124 (typical   -154) | paid 45.7% | day 730 | own cash  154 | $150 target 3 daily 100 loss 5 | 2.0% 0.6%  | kingdomwealthfunding Instant Funding Lite Not documented
+closed   40%  1,119 (typical    -87) | paid 31.7% | day 730 | own cash   87 | $85 target 8/5 daily 5/5 loss 10/10 | 1.4% 1.4%  | emergeprofit EmergeFX 2 Fases
+closed   40%  1,112 (typical   -131) | paid 36.7% | day 730 | own cash  125 | $20 + 49 target 7 daily 2 loss 3 | 1.4% 1.4% wait | qatsprop Small Accounts - Monthly, Activation fee option
+closed   40%  1,108 (typical    -84) | paid 38.0% | day 730 | own cash   85 | $82 target 10/5 daily 7.5/5 loss 15/10 | 1.4% 1.4%  | F4 Audacity Ability Challenge 2-Step 100K official = F4 Audacity Ability Challenge 2-Step 100K official lev4 = F4 Audacity Ability Challenge 2-Step 100K official lev40
+closed   40%  1,104 (typical    -96) | paid 31.7% | day 730 | own cash   96 | $93 target 8/5 daily 5/5 loss 10/10 | 1.4% 1.4% wait | F3 Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)
+closed   40%  1,102 (typical    -83) | paid 29.7% | day 730 | own cash   83 | $81 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F3 FunderPro Classic 100K = FF FunderPro Classic 100K
+closed   40%  1,098 (typical    -99) | paid 31.7% | day 730 | own cash  100 | $97 target 8/5 daily 5/5 loss 10/10 | 1.4% 1.4%  | traderscale Pro 2-Step
+closed   39%  1,089 (typical   -153) | paid 32.3% | day 730 | own cash  153 | $149 target 10 daily 4 loss 8 | 1.4% 1.4%  | zenotraders Challenger
+closed   39%  1,088 (typical   -123) | paid 38.3% | day 730 | own cash  107 | $40 target 6/6 daily 3/3 loss 6/6 | 2.0% 1.4%  | F4 FundingRock 2-Step 100K [3rd-party]
+closed   39%  1,088 (typical    -81) | paid 29.7% | day 730 | own cash   81 | $79 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F3 FundingPips 2-Step Std 100K = FF FundingPips 2-Step Std 100K
+closed   39%  1,083 (typical    -84) | paid 29.7% | day 730 | own cash   84 | $82 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | FF The5ers High Stakes 100K
+closed   39%  1,074 (typical   -106) | paid 31.7% | day 730 | own cash  106 | $103 target 8/5 daily 4/4 loss 10/10 | 1.4% 1.4%  | cyberfunded Dual Protocol = cyberfunded Dual Protocol Swing
+closed   39%  1,071 (typical   -108) | paid 31.7% | day 730 | own cash  108 | $105 target 8/5 daily 5/5 loss 10/10 | 1.4% 1.4%  | fundedguru Rookie Package
+closed   38%  1,067 (typical   -154) | paid 43.3% | day 730 | own cash  135 | $75 target 6/6/6 daily 4/4/4 loss 10/10/10 | 1.4% 1.4% wait | cyberfunded Triple Core
+closed   38%  1,066 (typical   -112) | paid 28.0% | day 730 | own cash  112 | $109 target 10 daily 3 loss 7 | 1.4% 1.4%  | F3 Funded Squad 1-Step Lite 100K = FF Funded Squad 1-Step Lite 100K
+closed   38%  1,057 (typical    -85) | paid 38.3% | day 730 | own cash   85 | $82 target 10/5 daily 4/4 loss 12/12 | 1.4% 1.4%  | F4 ForexFundsFlow 2-Step 100K lev4 = F4 ForexFundsFlow 2-Step 100K lev8
+closed   38%  1,056 (typical   -133) | paid 39.0% | day 730 | own cash  131 | $10 + 110 target 4 daily 8 loss 15 | 2.0% 0.6% wait | F4 ForReal PAP 1-Step 200K lev4 = F4 ForReal PAP 1-Step 200K lev4 guard = F4 ForReal PAP 1-Step 200K lev12 = F4 ForReal PAP 1-Step 200K lev12 guard
+closed   38%  1,051 (typical   -154) | paid 37.7% | day 730 | own cash  138 | $75 target 10/5 daily 4/4 loss 8/8 | 1.4% 1.4%  | F4 FirstFundClub Two Step 100K lev4 = F4 FirstFundClub Two Step 100K lev12
+closed   38%  1,051 (typical   -115) | paid 38.0% | day 730 | own cash  103 | $56 target 8/5 daily 5/5 loss 7/7 | 1.4% 1.4%  | bestprop4u Forex CFD 2-Phase
+closed   38%  1,047 (typical   -153) | paid 22.7% | day 730 | own cash  140 | $75 target 8/5 daily 4/4 loss 10/10 | 1.4% 1.4% wait | F4 XPIPS 2-Step 100K [fee assumed] = F4 XPIPS 2-Step 100K [fee assumed] guard
+closed   38%  1,047 (typical   -121) | paid 47.3% | day 730 | own cash  106 | $59 target 10 daily 2 loss 5 | 1.4% 0.6%  | fundedtick 1-Step Challenge
+closed   38%  1,044 (typical   -141) | paid 39.0% | day 730 | own cash  138 | $10 + 118 target 4 daily 8 loss 15 | 2.0% 0.6% wait | F4 ForReal PAP 1-Step 100K lev4 = F4 ForReal PAP 1-Step 100K lev4 guard = F4 ForReal PAP 1-Step 100K lev12 = F4 ForReal PAP 1-Step 100K lev12 guard
+closed   37%  1,035 (typical   -122) | paid 30.3% | day 730 | own cash  122 | $119 target 5/8 daily 5/5 loss 10/10 | 2.0% 1.4%  | carrotfunding 2-Phase Challenge
+closed   37%  1,035 (typical   -123) | paid 38.0% | day 730 | own cash  110 | $60 target 8/5 daily 5/5 loss 7/7 | 1.4% 1.4%  | veridiumtrading FX/CFD’s Two Step Assessment
+closed   37%  1,028 (typical    -91) | paid 39.7% | day 730 | own cash   93 | $89 target 7.5/5 daily 4.5/4.5 loss 9/9 | 2.0% 0.6%  | F3 Finotive 2-Phase 100K
+closed   37%  1,027 (typical    -81) | paid 29.3% | day 730 | own cash   82 | $79 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F3 WSFunded Ultra 2-Phase 100K
+closed   37%  1,021 (typical    -81) | paid 29.0% | day 730 | own cash   82 | $79 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | flagshipfunded Port
+closed   36%  1,001 (typical   -109) | paid 44.3% | day 730 | own cash  111 | $5 + 97 target 5 daily 4 loss 8 trailing | 2.0% 0.6% wait | F4 FXIFY PNPL 1-Step 100K official lev4 buf4 = F4 FXIFY PNPL 1-Step 100K official lev8 buf4
+closed   36%    999 (typical    -97) | paid 34.3% | day 730 | own cash   99 | $95 target 9 daily 100 loss 6 | 2.0% 0.6%  | fncfunding Cryptocurrency 1-Step Challenge = getfundedpro One Step Crypto Challenge = icebergfunding Crypto One Step Assessment = netrico One Step Crypto Assessment = get
+closed   36%    999 (typical    -97) | paid 34.3% | day 730 | own cash   99 | $95 target 9 daily 3 loss 6 | 2.0% 0.6%  | jasperforex One Step Crypto Assessment
+closed   36%    997 (typical   -101) | paid 27.0% | day 730 | own cash  102 | $99 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F3 Crypto Fund Trader 2-Phase 100K [flag]
+closed   36%    996 (typical    -94) | paid 29.0% | day 730 | own cash   95 | $92 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | tiaris Two-Step Challenge
+closed   36%    993 (typical   -151) | paid 34.7% | day 730 | own cash  133 | $24 + 49 target 7 daily 2 loss 3 | 1.4% 1.4% wait | qatsprop Small Accounts - One-time, Activation fee option
+closed   36%    991 (typical    -81) | paid 30.3% | day 730 | own cash   82 | $79 target 5/10 daily 6/6 loss 10/10 | 1.4% 1.4%  | fundedtick 2-Step Challenge
+closed   36%    991 (typical    -84) | paid 29.0% | day 730 | own cash   85 | $82 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4% wait | F3 Atmos Standard 2-Step 100K
+closed   36%    986 (typical   -138) | paid 36.7% | day 730 | own cash  124 | $68 target 8/5 daily 5/5 loss 7/7 | 1.4% 1.4%  | F4 Funded Right Two-Step 100K
+closed   36%    984 (typical    -93) | paid 29.0% | day 730 | own cash   94 | $91 target 5/5 daily 100/100 loss 8/8 | 1.4% 1.4%  | traderonthestreet Two Step Assessment -  Not documented
+closed   35%    977 (typical   -102) | paid 34.3% | day 730 | own cash  103 | $100 target 9 daily 100 loss 6 | 2.0% 0.6%  | proptimeusa Crypto One-Step = traderonthestreet One Step Crypto Assessment -
+closed   35%    968 (typical   -146) | paid 36.7% | day 730 | own cash  131 | $71 target 8/5 daily 5/5 loss 7/7 | 1.4% 1.4%  | F4 Wilson Blanc Two Step 100K
+closed   35%    961 (typical    -82) | paid 27.7% | day 730 | own cash   83 | $80 target 6/9 daily 3/3 loss 9/9 | 1.4% 1.4%  | livingoff4x Crypto 2-Step Evaluation
+closed   35%    961 (typical    -82) | paid 27.7% | day 730 | own cash   83 | $80 target 6/9 daily 100/100 loss 9/9 | 1.4% 1.4%  | getfundedpro Two Step Crypto Challenge = netrico Two Step Crypto Assessment = proptimeusa Crypto Two-Step = sparrowfunding Two Step Crypto Assessment (DXTRADE) = sparrowf
+closed   34%    942 (typical   -110) | paid 34.3% | day 730 | own cash  110 | $107 target 9 daily 3 loss 6 | 2.0% 0.6%  | bestprop4u Crypto 1-Phase
+closed   34%    941 (typical    -92) | paid 27.7% | day 730 | own cash   93 | $90 target 6/9 daily 100/100 loss 9/9 | 1.4% 1.4%  | fncfunding Cryptocurrency 2-Step Challenge
+closed   34%    941 (typical    -92) | paid 27.7% | day 730 | own cash   93 | $90 target 6/9 daily 3/3 loss 9/9 | 1.4% 1.4%  | bestprop4u Crypto 2-Phase
+closed   34%    939 (typical   -109) | paid 48.3% | day 730 | own cash  112 | $5 + 97 target 5 daily 4 loss 8 trailing | 2.0% 0.6% wait | F4 FXIFY PNPL 1-Step 100K official lev4 buf2 = F4 FXIFY PNPL 1-Step 100K official lev8 buf2
+closed   34%    939 (typical   -109) | paid 41.0% | day 730 | own cash  101 | $53 target 6/6 daily 3/3 loss 6/6 | 2.0% 0.6%  | F4 Shark Funded Lite 2-Step 100K lev4 [EA policy unread] = F4 Shark Funded Lite 2-Step 100K lev12 [EA policy unread]
+closed   34%    932 (typical    -91) | paid 29.7% | day 730 | own cash   92 | $89 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | FF FTMO 2-Step 100K
+closed   33%    928 (typical   -106) | paid 29.0% | day 730 | own cash  106 | $103 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 Octo 2-Step 100K
+closed   33%    921 (typical   -113) | paid 34.3% | day 730 | own cash  113 | $110 target 9 daily 100 loss 6 | 2.0% 0.6%  | kingdomwealthfunding One Step Crypto Assessment
+closed   33%    912 (typical   -129) | paid 42.3% | day 730 | own cash  116 | $63 target 10/8 daily 4/4 loss 10/10 | 2.0% 1.4% wait | F4 InstFunding Institutional 2-Step 100K lev4 = F4 InstFunding Institutional 2-Step 100K lev12
+closed   33%    912 (typical   -137) | paid 30.7% | day 730 | own cash  137 | $134 target 8/6 daily 4/4 loss 10/10 | 1.4% 1.4%  | F3 Blueberry Prime 2-Step 100K [flag]
+closed   32%    900 (typical   -117) | paid 27.7% | day 730 | own cash  117 | $114 target 6/9 daily 3/3 loss 9/9 | 1.4% 1.4%  | fundedtradernetwork Two Step Crypto Assessment = funded-trader-network Two Step Crypto Assessment
+closed   32%    889 (typical   -143) | paid 41.0% | day 730 | own cash  130 | $70 target 6/6 daily 3/3 loss 6/6 | 2.0% 0.6% wait | F3 FundingPips 2-Step Pro 100K
+closed   32%    888 (typical    -94) | paid 18.7% | day 730 | own cash   94 | $91 target 7 daily 4 loss 8 | 2.0% 1.4% wait | F4 Foxx 1-Step 100K [flag] = F4 Foxx 1-Step 100K [flag] guard
+closed   32%    886 (typical   -141) | paid 30.3% | day 730 | own cash  141 | $137 target 5/10 daily 3/3 loss 10/10 | 1.4% 1.4%  | F3 Tradeify FX Classic 100K
+closed   32%    885 (typical    -84) | paid 27.0% | day 730 | own cash   85 | $82 target 10/5 daily 5/5 loss 10/10 | 1.4% 1.4%  | F3 CTI 2-Step 100K = FF CTI 2-Step 100K
+closed   31%    867 (typical   -108) | paid 40.3% | day 730 | own cash   99 | $52 target 6/6 daily 3/3 loss 6/6 | 2.0% 0.6%  | F4 FundingRock 2-Step 100K list price [3rd-party]
+closed   31%    859 (typical    -92) | paid 34.3% | day 730 | own cash   93 | $90 target 4/8 daily 4/4 loss 8/8 | 2.0% 0.6%  | F3 FXIFY Pro 2-Step 100K
+closed   31%    856 (typical   -109) | paid 23.0% | day 730 | own cash  113 | $5 + 97 target 5 daily 4 loss 8 trailing | 2.0% 1.4% wait | F4 FXIFY PNPL 1-Step 100K official lev4 buf6 = F4 FXIFY PNPL 1-Step 100K official lev8 buf6
+closed   31%    855 (typical    -90) | paid 38.7% | day 730 | own cash  102 | $8 + 72 target 5 daily 3 loss 5 trailing | 2.0% 1.4% wait | everfunded Flash 7.77
+closed   31%    852 (typical   -132) | paid 28.0% | day 730 | own cash  132 | $129 target 10 daily 4 loss 7 | 1.4% 1.4%  | joinxcapital 1 Step Challenge
+closed   31%    848 (typical    -84) | paid 28.3% | day 730 | own cash   85 | $82 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4%  | F4 Dolvero 2-Step 100K lev4 = F4 Dolvero 2-Step 100K lev8
+closed   30%    837 (typical    -82) | paid 27.7% | day 730 | own cash   83 | $80 target 6/9 daily 3/3 loss 9/9 | 1.4% 1.4%  | investiqa Two Step Crypto Assessment
+closed   30%    836 (typical   -101) | paid 27.0% | day 730 | own cash  102 | $99 target 8/5 daily 5/5 loss 10/8 | 1.4% 1.4%  | zenotraders Challenger
+closed   30%    834 (typical    -97) | paid 34.3% | day 730 | own cash   99 | $95 target 9 daily 3 loss 6 | 2.0% 0.6%  | investiqa One Step Crypto Assessment
+closed   30%    833 (typical    -87) | paid 26.0% | day 730 | own cash   87 | $84 target 8/5 daily 5/5 loss 8/8 | 1.4% 1.4%  | F3 WSFunded Classic 2-Phase 100K
+closed   30%    831 (typical    -86) | paid 33.7% | day 730 | own cash   87 | $84 target 10 daily 4 loss 6 | 1.4% 0.6% wait | F3 WSFunded Rapid 100K = FF WSFunded Rapid 100K
+closed   30%    827 (typical    -84) | paid 35.3% | day 730 | own cash   86 | $82 target 10 daily 4 loss 6 | 1.4% 0.6% wait | F4 CMC Funded Direct 100K $549
+closed   29%    813 (typical   -153) | paid 29.7% | day 730 | own cash  153 | $149 target 10/5 daily 5/5 loss 10/10 | 1.4% 1.4%  | flagshipfunded Starboard
+closed   29%    809 (typical   -107) | paid 20.3% | day 730 | own cash  107 | $105 target 10/5 daily 4/4 loss 10/10 | 2.0% 1.4% wait | F3 Goat Premium 2-Step 100K
+closed   29%    807 (typical    -92) | paid 35.3% | day 730 | own cash   94 | $90 target 10 daily 4 loss 6 | 1.4% 0.6% wait | F4 CMC Funded Direct 100K
+closed   29%    803 (typical    -82) | paid 32.7% | day 730 | own cash   83 | $80 target 10 daily 5 loss 6 | 1.4% 0.6%  | tradepathfunding One Step Assessment = veridiumtrading FX/CFD’s One Step Assessment
+closed   29%    802 (typical   -151) | paid 32.3% | day 730 | own cash  139 | $74 target 12 daily 3 loss 6 | 1.4% 1.4%  | FF PipFarm Classic 100K
+closed   29%    799 (typical    -80) | paid 25.3% | day 730 | own cash   81 | $78 target 8/5 daily 5/5 loss 8/8 | 1.4% 1.4%  | F3 FundedElite 2-Step 100K [flag]
+closed   29%    797 (typical    -81) | paid 25.3% | day 730 | own cash   82 | $79 target 8/5 daily 4/4 loss 8/8 | 1.4% 1.4%  | F3 BrightFunded 2-Step Bright 100K
+closed   29%    793 (typical   -101) | paid 32.7% | day 730 | own cash  102 | $99 target 10 daily 3 loss 6 | 1.4% 0.6%  | falconfunded Knockout -  - MetaTrader 5
+closed   29%    793 (typical    -86) | paid 32.7% | day 730 | own cash   88 | $84 target 10 daily 5 loss 6 | 1.4% 0.6%  | bestprop4u Forex CFD 1-Phase
+closed   29%    791 (typical    -87) | paid 32.7% | day 730 | own cash   89 | $85 target 10 daily 5 loss 6 | 1.4% 0.6%  | fncfunding Forex/CFD 1-Step Challenge = getfundedpro One Step Challenge = get-funded-pro One Step Challenge
+closed   28%    781 (typical    -91) | paid 32.7% | day 730 | own cash   93 | $89 target 10 daily 3 loss 6 | 1.4% 0.6%  | mintacapital 1-Step Standard
+closed   28%    781 (typical    -91) | paid 32.7% | day 730 | own cash   93 | $89 target 10 daily 4 loss 6 | 1.4% 0.6%  | cyberfunded Neon Step
+closed   28%    776 (typical   -102) | paid 50.7% | day 142 | own cash  127 | $15 + 74 target 10/10 daily 4/4 loss 6/6 | 2.0% 0.6%  | truefund Futures & Forex 2-Step
+closed   28%    775 (typical   -139) | paid 34.3% | day 730 | own cash  139 | $136 target 9 daily 3 loss 6 | 2.0% 0.6%  | fundedtradernetwork One Step Crypto Assessment = funded-trader-network One Step Crypto Assessment
+closed   28%    769 (typical    -93) | paid 32.7% | day 730 | own cash   95 | $91 target 10 daily 4 loss 6 | 1.4% 0.6%  | F3 Blueberry 1-Step Classic 100K [flag]
+closed   28%    762 (typical   -101) | paid 33.7% | day 730 | own cash  103 | $99 target 10 daily 3 loss 6 | 1.4% 0.6%  | F3 FXIFY 1-Phase Static 100K
+closed   27%    754 (typical    -93) | paid 34.0% | day 730 | own cash   95 | $91 target 10 daily 4 loss 6 | 1.4% 0.6% wait | F4 Blueberry 1-Step Classic 100K official = F4 Blueberry 1-Step Classic 100K official lev8 = F4 Blueberry 1-Step Classic 100K official lev8 pd
+closed   27%    753 (typical   -102) | paid 25.3% | day 730 | own cash  103 | $100 target 8/5 daily 5/5 loss 8/8 | 1.4% 1.4%  | gemscend Two Step Challenge
+closed   27%    748 (typical    -95) | paid 34.0% | day 730 | own cash   97 | $93 target 10 daily 4 loss 6 | 1.4% 0.6%  | F4 InstFunding 1-Step 100K lev4 = F4 InstFunding 1-Step 100K lev12
+closed   27%    741 (typical   -104) | paid 25.3% | day 730 | own cash  104 | $101 target 8/5 daily 4/4 loss 8/8 | 1.4% 1.4% wait | F4 QT Two 100K
+closed   27%    741 (typical    -97) | paid 32.7% | day 730 | own cash   98 | $95 target 10 daily 3 loss 6 | 1.4% 0.6%  | legionfunding One-Step
+closed   27%    736 (typical   -110) | paid 35.7% | day 730 | own cash  102 | $54 target 8/8 daily 3/3 loss 6/6 | 2.0% 0.6%  | F3 Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)
+closed   27%    735 (typical   -101) | paid 39.3% | day 730 | own cash  102 | $99 target 8/5 daily 5/5 loss 8/8 | 0.8% 0.6%  | F4 Gemscend 2-Step 100K [needs port]
+closed   26%    729 (typical   -100) | paid 32.7% | day 730 | own cash  101 | $98 target 10 daily 5 loss 6 | 1.4% 0.6%  | axiqon FX/CFD One Step Assessment
+closed   26%    714 (typical   -102) | paid 32.7% | day 730 | own cash  103 | $100 target 10 daily 5 loss 6 | 1.4% 0.6%  | livingoff4x 1-Step Evaluation = jasperforex One Step Assessment (FX/CFD) = kingdomwealthfunding One Step Assessment
+closed   26%    713 (typical    -79) | paid 24.0% | day 730 | own cash   80 | $77 target 8/5 daily 5/5 loss 8/8 | 1.4% 1.4%  | F4 Amadeux 2-Step 100K
+closed   26%    711 (typical   -101) | paid 32.7% | day 730 | own cash  102 | $99 target 10 daily 3 loss 6 | 1.4% 0.6% wait | F3 Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)
+closed   26%    710 (typical    -90) | paid 29.7% | day 730 | own cash   91 | $88 target 10 daily 3 loss 7 | 1.4% 1.4% wait | F4 TenTrade TenEdge 1-Step 100K lev4 [EA policy unread] = F4 TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]
+closed   26%    710 (typical   -104) | paid 32.7% | day 730 | own cash  105 | $102 target 10 daily 3 loss 6 | 1.4% 0.6%  | F3 Goat 1-Step 100K = FF Goat 1-Step 100K
+closed   25%    697 (typical   -110) | paid 32.7% | day 730 | own cash  110 | $107 target 10 daily 5 loss 6 | 1.4% 0.6%  | fundedtradernetwork One Step Assessment = funded-trader-network One Step Assessment
+closed   25%    690 (typical   -113) | paid 32.7% | day 730 | own cash  113 | $110 target 10 daily 5 loss 6 | 1.4% 0.6%  | wefundtraders One Step Assessment = netrico One Step Assessment
+closed   24%    671 (typical   -141) | paid 25.3% | day 730 | own cash  141 | $138 target 8/5 daily 5/5 loss 8/8 | 1.4% 1.4%  | neomaaafunded NEO DUO
+closed   24%    666 (typical    -81) | paid 16.0% | day 730 | own cash   81 | $79 target 10/5 daily 5/5 loss 10/10 | 2.0% 1.4% wait | F4 NextGen Standard 2-Phase 100K [flag] = F4 NextGen Standard 2-Phase 100K [flag] guard
+closed   24%    654 (typical   -121) | paid 32.7% | day 730 | own cash  121 | $118 target 10 daily 3 loss 6 | 1.4% 0.6%  | tiaris One-Step Challenge
+closed   23%    650 (typical   -123) | paid 32.7% | day 730 | own cash  123 | $120 target 10 daily 3 loss 6 | 1.4% 0.6%  | paidtotrade 1-Step Static = paid-to-trade 1-Step Static
+closed   23%    641 (typical   -107) | paid 32.7% | day 730 | own cash  108 | $105 target 10 daily 3 loss 6 | 1.4% 0.6%  | F3 Audacity Ability One 100K [flag: Malaysia unread]
+closed   23%    625 (typical    -97) | paid 23.7% | day 730 | own cash   98 | $95 target 10/5 daily 5/5 loss 8/8 | 1.4% 1.4%  | corefunded 2-Step Standard
+closed   23%    624 (typical   -101) | paid 30.7% | day 730 | own cash  101 | $99 target 10 daily 4 loss 8 | 1.4% 0.6% wait | F4 Eightcap 1-Phase 100K
+closed   23%    624 (typical    -92) | paid 14.0% | day 730 | own cash   92 | $90 target 10/5 daily 4/4 loss 10/10 | 2.0% 1.4% wait | F3 FXIFY 2-Phase Classic 100K = FF FXIFY 2-Phase Classic 100K
+closed   22%    610 (typical   -123) | paid 25.0% | day 730 | own cash  116 | $40 target 10 daily 100 loss 6 trailing | 2.0% 1.4% wait | F4 Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port] = F4 Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port]
+closed   22%    604 (typical   -150) | paid 38.0% | day 730 | own cash  140 | $10 + 126 target 4 daily 4 loss 8 trailing | 1.4% 1.4% wait | propips 1 Step ProPass
+closed   22%    599 (typical   -153) | paid 37.0% | day 730 | own cash  139 | $75 target 5/5 daily 4/4 loss 7/7 trailing | 1.4% 1.4% wait | F4 Propanium Two-Step Prime 100K EOD trail [fee assumed]
+closed   22%    596 (typical   -113) | paid 23.7% | day 730 | own cash  113 | $110 target 10/5 daily 4/4 loss 8/8 | 1.4% 1.4%  | fncfunding Forex/CFD 2-Step Challenge = getfundedpro Two Step Challenge = netrico Two Step Assessment = get-funded-pro Two Step Challenge
+closed   21%    586 (typical   -143) | paid 32.7% | day 730 | own cash  144 | $140 target 10 daily 3 loss 6 | 1.4% 0.6%  | tradepathfunding One Step Prediction Assessment
+closed   21%    580 (typical   -146) | paid 32.7% | day 730 | own cash  146 | $142 target 10 daily 2 loss 6 | 1.4% 0.6%  | mypropcapital 1 Step Classic
+closed   21%    572 (typical   -101) | paid 24.0% | day 730 | own cash  102 | $99 target 7/6 daily 5/4 loss 8/7 | 1.4% 1.4%  | prophelix Vortex
+closed   21%    569 (typical    -88) | paid 29.7% | day 730 | own cash   90 | $86 target 10 daily 3 loss 5 | 2.0% 0.6%  | hyperpnl 1-Step Flex -
+closed   20%    566 (typical   -146) | paid 33.7% | day 730 | own cash  146 | $142 target 10 daily 3 loss 6 | 1.4% 0.6% wait | F3 Crypto Fund Trader 1-Phase 100K [flag]
+closed   20%    563 (typical   -153) | paid 23.3% | day 730 | own cash  153 | $150 target 8/5 daily 4/4 loss 10/10 | 2.0% 1.4% wait | F4 FTM 2-Step Plus 100K
+closed   20%    554 (typical   -154) | paid 32.7% | day 730 | own cash  154 | $150 target 10 daily 3 loss 6 | 1.4% 0.6%  | emergeprofit EmergeFX 1 Fase
+closed   20%    545 (typical   -101) | paid 39.3% | day 730 | own cash  102 | $99 target 5/8 daily 5/5 loss 8/8 | 0.8% 0.6%  | joinxcapital 2 Step Challenge
+closed   20%    540 (typical    -88) | paid 15.3% | day 730 | own cash  106 | $86 + 39 target 8/5 daily 5/5 loss 10/10 | 2.0% 1.4% wait | F4 WGF 2-Step 100K
+closed   19%    531 (typical    -90) | paid 18.7% | day 730 | own cash   90 | $88 target 8/5 daily 5/5 loss 7/7 | 1.4% 1.4%  | F4 Axiqon 2-Step 100K [needs port]
+closed   19%    525 (typical   -144) | paid 23.7% | day 730 | own cash  144 | $140 target 10/5 daily 4/4 loss 8/8 | 1.4% 1.4%  | livingoff4x 2-Step Evaluation = vertexfunding 2-Phase Funding
+closed   19%    524 (typical   -123) | paid 15.3% | day 730 | own cash  117 | $40 target 6 daily 3 loss 6 trailing | 2.0% 1.0% wait | F4 UZO One Step 100K lev4 = F4 UZO One Step 100K lev4 guard = F4 UZO One Step 100K lev24 = F4 UZO One Step 100K lev24 guard
+closed   18%    510 (typical   -153) | paid 23.7% | day 730 | own cash  153 | $149 target 10/5 daily 4/4 loss 8/8 | 1.4% 1.4%  | propexone Two Step Assessment
+closed   18%    510 (typical    -93) | paid 14.0% | day 730 | own cash   95 | $5 + 80 target 3 daily 5 loss 10 trailing | 2.0% 1.0% wait | F4 Atlas Access 200K lev4 = F4 Atlas Access 200K lev8
+closed   18%    500 (typical   -127) | paid 22.3% | day 730 | own cash  127 | $124 target 10/5 daily 4/4 loss 8/8 | 1.4% 1.4% wait | F4 Paid To Trade 2-Step 80K lev4 [EA needs written OK] = F4 Paid To Trade 2-Step 80K lev12 [EA needs written OK]
+closed   18%    496 (typical   -104) | paid 19.0% | day 730 | own cash  107 | $10 + 71 target 6 daily 3 loss 6 trailing | 1.4% 1.0% wait | F4 The Prop Trade PayFlex Edge 100K TPT30 = F4 The Prop Trade PayFlex Edge 100K TPT30 guard
+closed   18%    496 (typical   -101) | paid 29.7% | day 730 | own cash  103 | $99 target 10 daily 3 loss 5 | 2.0% 0.6%  | veridiumtrading One Step Intraday Equities Assessment
+closed   18%    491 (typical    -84) | paid 24.7% | day 730 | own cash   85 | $82 target 10 daily 3 loss 6 | 1.4% 0.6% wait | F4 Audacity Ability One 100K official = F4 Audacity Ability One 100K official guard = F4 Audacity Ability One 100K official lev4 guard = F4 Audacity Ability One 100K offi
+closed   18%    490 (typical   -111) | paid 24.3% | day 730 | own cash  112 | $108 target 7/7 daily 5/5 loss 8/8 | 1.4% 1.4%  | fundedmission 2-Step Evaluation
+closed   18%    487 (typical    -85) | paid 24.0% | day 730 | own cash   85 | $82 target 10/6 daily 5/5 loss 10/10 | 2.0% 1.4% wait | F4 InstFunding Standard 2-Step 100K lev4 = F4 InstFunding Standard 2-Step 100K lev12
+closed   17%    474 (typical   -154) | paid 33.0% | day 730 | own cash  143 | $50 target 8 daily 2 loss 4 trailing | 1.4% 1.4% wait | proptimeusa PropTime Core
+closed   17%    465 (typical   -123) | paid 35.3% | day 730 | own cash  134 | $15 + 104 target 10 daily 4 loss 6 trailing | 2.0% 1.4% wait | truefund Futures & Forex 1-Step
+closed   16%    444 (typical    -97) | paid  8.7% | day 730 | own cash  100 | $5 + 85 target 3 daily 100 loss 8 trailing | 2.0% 1.4% wait | F4 FundingRock PAYP 200K lev4 [needs port] = F4 FundingRock PAYP 200K lev4 guard [needs port] = F4 FundingRock PAYP 200K lev12 [needs port] = F4 FundingRock PAYP 200K lev
+closed   16%    439 (typical   -154) | paid 31.0% | day 730 | own cash  154 | $150 target 10 daily 5 loss 6 | 1.4% 0.6%  | F4 ATS 1-Step 100K [needs port]
+closed   15%    429 (typical   -101) | paid 20.0% | day 730 | own cash  102 | $99 target 10/8 daily 4/4 loss 8/8 | 1.4% 1.4%  | kudofunded Basecamp
+closed   14%    392 (typical   -108) | paid 30.3% | day 730 | own cash  108 | $52 target 8/6 daily 5/5 loss 10/10 trailing | 2.0% 1.4%  | F4 Plutus Two-Step 100K [3rd-party]
+closed   14%    385 (typical   -115) | paid 17.7% | day 730 | own cash  115 | $112 target 8/12 daily 4/4 loss 8/8 | 2.0% 1.4%  | joinxcapital Crypto Challenge
+closed   13%    363 (typical   -141) | paid 22.7% | day 730 | own cash  141 | $137 target 10 daily 3 loss 6 | 1.4% 0.6% wait | F4 EverFunded 1-Step 100K
+closed   13%    352 (typical    -84) | paid 20.0% | day 730 | own cash   85 | $82 target 5 daily 4 loss 8 trailing | 2.0% 0.6% wait | F3 Atmos Nova 1-Step 100K (fee assumed $549)
+closed   13%    348 (typical   -104) | paid 10.3% | day 730 | own cash  107 | $10 + 71 target 6 daily 3 loss 6 trailing | 1.4% 1.0% wait | F4 The Prop Trade PayFlex Edge 100K TPT15 = F4 The Prop Trade PayFlex Edge 100K TPT15 guard
+closed   11%    316 (typical   -154) | paid 26.7% | day 730 | own cash  152 | $75 target 10 daily 5 loss 6 trailing | 2.0% 1.4% wait | athenaedge 1 Step = fundedcove One Step
+closed   11%    311 (typical    -86) | paid 26.3% | day 730 | own cash   88 | $84 target 5/5 daily 5/5 loss 5/5 | 0.8% 0.6%  | masterfunders Lite Challenge = master-funders Lite Challenge
+closed   11%    308 (typical   -118) | paid 19.3% | day 730 | own cash  117 | $58 target 9 daily 3 loss 6 trailing | 2.0% 1.4%  | F4 UZO One Step Flex 100K lev4 = F4 UZO One Step Flex 100K lev24
+closed    9%    249 (typical    -81) | paid 17.7% | day 730 | own cash   84 | $79 target 9 daily 100 loss 3 | 2.0% 0.6%  | vanquishtrader Rapid Express
+closed    9%    249 (typical    -98) | paid  6.3% | day 730 | own cash   98 | $95 target none daily 3 loss 5 trailing | 0.8% 1.4% wait | F4 Atlas Instant Zero 100K
+closed    8%    227 (typical   -123) | paid 18.3% | day 730 | own cash  113 | $40 target 6/6/6/6/6/6 daily 4/4/4/4/4/4 loss 8/8/8/8/8/8 | 0.8% 1.4%  | F4 PropHelix Odyssey (to $1M)
+closed    7%    201 (typical   -133) | paid 18.7% | day 730 | own cash  130 | $65 target 10 daily 2.5 loss 3 | 1.4% 1.4% wait | icebergfunding Equities Single Session Assessment
+closed    7%    191 (typical   -150) | paid 17.3% | day 730 | own cash  150 | $146 target 15 daily 4 loss 6 | 1.4% 0.6% wait | F3 Ment 1-Step Static 100K = FF Ment 1-Step Static 100K
+closed    7%    187 (typical   -123) | paid 20.3% | day 730 | own cash  122 | $60 target 6 daily 4 loss 4 trailing | 2.0% 1.4% wait | neomaaafunded NEO NOVA
+closed    6%    174 (typical   -109) | paid 18.7% | day 730 | own cash  109 | $53 target 6/4 daily 3/3 loss 6/6 trailing | 1.4% 1.4%  | F4 UZO Two Step Flex 100K lev4 = F4 UZO Two Step Flex 100K lev24
+closed    6%    166 (typical   -101) | paid  5.7% | day 730 | own cash  101 | $99 target none daily 3 loss 5 trailing | 0.8% 1.4%  | flagshipfunded Vanguard Not documented
+closed    5%    144 (typical   -138) | paid 11.0% | day 730 | own cash  138 | $67 target 8 daily 100 loss 5 trailing | 2.0% 1.4% wait | F3 CTI 1-Step 100K = FF CTI 1-Step 100K
+closed    5%    142 (typical   -154) | paid 18.7% | day 730 | own cash  149 | $75 target 10 daily 2.5 loss 3 | 1.4% 1.4% wait | tradepathfunding One Step Equities Assessment
+closed    4%    123 (typical    -82) | paid  5.7% | day 730 | own cash   82 | $80 target none daily 3 loss 5 trailing | 0.8% 1.4%  | athenaedge Instant Funding = fundedcove Instant = propips Instant Funding
+closed    4%    114 (typical   -111) | paid  5.7% | day 730 | own cash  111 | $108 target none daily 3 loss 5 trailing | 0.8% 1.4%  | legionfunding Instant Funding
+closed    3%     91 (typical   -101) | paid 17.7% | day 730 | own cash  104 | $99 target 9 daily 100 loss 3 | 0.8% 0.6%  | vanquishtrader Rapid Elite
+closed    3%     82 (typical   -136) | paid 11.7% | day 730 | own cash  136 | $66 target 6 daily 3 loss 4 trailing | 1.4% 0.6% wait | FF E8 One 100K
+closed    3%     81 (typical   -108) | paid 23.3% | day 730 | own cash  109 | $105 target 10 daily 3 loss 10 trailing | 1.4% 0.6% wait | F4 Plutus Freedom 100K [3rd-party]
+closed    3%     70 (typical    -92) | paid 15.3% | day 730 | own cash   94 | $90 target 5/5/5 daily 100/100/100 loss 5/5/5 | 0.8% 0.6%  | livingoff4x 3-Step Evaluation
+closed    2%     67 (typical   -101) | paid 15.3% | day 730 | own cash  102 | $99 target 5/5/5 daily 100/100/100 loss 5/5/5 | 0.8% 0.6% wait | netrico Three Step Assessment
+closed    1%     23 (typical    -90) | paid 16.7% | day 730 | own cash   92 | $88 target 10 daily 2.5 loss 3 | 0.8% 0.6% wait | traderonthestreet One Step Equities Assessment -
+closed    1%     14 (typical    -84) | paid  8.0% | day 730 | own cash   85 | $82 target 10 daily 3 loss 6 trailing | 2.0% 0.6%  | FF BrightFunded 1-Step Daily 100K
+closed    0%      7 (typical   -101) | paid 16.7% | day 730 | own cash  102 | $99 target 10 daily 2.5 loss 3 | 0.8% 0.6% wait | netrico One Step Equities Assessment
+closed   -0%    -13 (typical    -10) | paid  0.0% | day 730 | own cash   13 | $10 + 168 target 4 daily 4 loss 8 trailing | 0.8% 0.6% wait | athenaedge FlexPass 1 Step = fundedcove One Step FlexPass
+closed   -1%    -15 (typical   -121) | paid 20.7% | day 730 | own cash  122 | $59 target 6 daily 1.5 loss 3 trailing | 0.8% 0.6%  | mypropcapital Futures
+closed   -1%    -17 (typical   -120) | paid 17.7% | day 730 | own cash  121 | $117 target 9 daily 100 loss 3 | 0.8% 0.6%  | mypropcapital 1 Step Light
+closed   -1%    -30 (typical    -94) | paid  1.3% | day 730 | own cash   94 | $92 target none daily 3 loss 6 trailing | 0.8% 1.4% wait | FF AquaFunded Instant Pro 50K
+closed   -1%    -33 (typical    -26) | paid  0.0% | day 730 | own cash   33 | $25 + 194 target 4 daily 4 loss 8 trailing | 0.8% 0.6% wait | fundedforex FlexPass 1 Step
+closed   -1%    -37 (typical    -31) | paid  0.0% | day 730 | own cash   37 | $15 + 235 target 10 daily 4 loss 6 trailing | 2.0% 0.6% wait | truefund Crypto Spot 1-Step Bronze
+closed   -1%    -38 (typical    -91) | paid  4.0% | day 730 | own cash   92 | $89 target 10 daily 4 loss 8 trailing | 2.0% 1.4%  | flagshipfunded Rudder
+closed   -1%    -39 (typical    -98) | paid  1.0% | day 730 | own cash   98 | $95 target none daily 3 loss 5 trailing | 0.8% 1.4% wait | F4 Atlas Instant Standard 100K
+closed   -1%    -41 (typical    -84) | paid  4.7% | day 730 | own cash   85 | $82 target 10 daily 4 loss 6 trailing | 0.8% 1.4%  | FF FT+ 1-Step Express 100K
+closed   -2%    -46 (typical    -98) | paid  1.0% | day 730 | own cash   98 | $95 target none daily 3 loss 5 trailing | 0.8% 1.4% wait | FF Atlas Instant 100K
+closed   -2%    -48 (typical    -91) | paid  2.3% | day 730 | own cash   91 | $89 target 9 daily 3 loss 6 trailing | 0.8% 1.4%  | flagshipfunded Anchor
+closed   -2%    -49 (typical   -100) | paid  1.0% | day 730 | own cash  100 | $97 target none daily 3 loss 5 trailing | 0.8% 1.4% wait | F3 Atmos Instant 100K
+closed   -2%    -51 (typical    -31) | paid  0.0% | day 730 | own cash   51 | $15 + 184 target 10/10 daily 4/4 loss 6/6 | 0.8% 0.6% wait | truefund Crypto Spot 2-Step Bronze
+closed   -2%    -54 (typical    -84) | paid  1.7% | day 730 | own cash   84 | $82 target 10 daily 3 loss 6 trailing | 2.0% 1.4% wait | F3 FXIFY 1-Phase 100K
+closed   -2%    -56 (typical    -82) | paid  2.0% | day 730 | own cash   82 | $80 target 10 daily 5 loss 6 trailing | 0.8% 1.4%  | fundedforex 1 Step
+closed   -3%    -73 (typical    -84) | paid  0.3% | day 730 | own cash   84 | $82 target 10 daily 3 loss 10 trailing | 1.4% 0.6% wait | F3 FTMO 1-Step 100K = FF FTMO 1-Step 100K
+closed   -3%    -79 (typical   -138) | paid  1.3% | day 730 | own cash  138 | $135 target none daily 3 loss 6 trailing | 0.8% 1.4% wait | FF ThinkCapital Bolt 100K
+closed   -3%    -80 (typical    -87) | paid  0.7% | day 730 | own cash   87 | $85 target 10 daily 2.5 loss 3 trailing | 0.8% 1.4%  | axiqon One Step Equities Assessment
+closed   -3%    -81 (typical   -112) | paid  3.7% | day 730 | own cash  112 | $109 target 10/5 daily 4/4 loss 8/8 trailing | 1.4% 1.4%  | paidtotrade 2-Step Static = paid-to-trade 2-Step Static
+closed   -3%    -92 (typical    -96) | paid  0.3% | day 730 | own cash   96 | $93 target 10 daily 4 loss 6 trailing | 0.8% 1.0% wait | F4 FTM 1-Step Nitro 100K
+closed   -3%    -94 (typical   -123) | paid  5.7% | day 730 | own cash  123 | $120 target 10 daily 4 loss 8 trailing | 0.8% 1.4% wait | F4 Carrot 1-Phase 100K [by hand]
+closed   -3%    -96 (typical   -154) | paid  1.3% | day 730 | own cash  154 | $150 target none daily 3 loss 6 trailing | 0.8% 1.4% wait | F3 Tradeify FX Direct 100K
+closed   -4%    -98 (typical   -122) | paid  3.3% | day 730 | own cash  122 | $119 target 20 daily 100 loss 10 trailing | 1.4% 1.4%  | propmarket The Evaluation
+closed   -4%   -102 (typical   -107) | paid  1.0% | day 730 | own cash  107 | $105 target 5/10 daily 4/4 loss 8/8 trailing | 0.8% 1.4% wait | F4 Carrot 2-Phase 100K [by hand]
+closed   -4%   -112 (typical   -128) | paid  9.0% | day 730 | own cash  128 | $125 target 6 daily 1 loss 4 | 0.8% 0.6% wait | mypropcapital 1 Step Flex
+closed   -4%   -118 (typical   -150) | paid  3.7% | day 730 | own cash  150 | $146 target 10 daily 4 loss 8 trailing | 0.8% 1.4%  | traderscale Speedy 1-Step
+closed   -4%   -124 (typical   -128) | paid  2.0% | day 730 | own cash  128 | $125 target 10 daily 5 loss 6 trailing | 0.8% 1.4%  | dojotraders One-Step FX & CFD
+closed   -5%   -129 (typical   -140) | paid  0.7% | day 730 | own cash  140 | $136 target 10 daily 3 loss 8 trailing | 0.8% 1.0% wait | F4 FundedVerse EA 1-Step 25K
+closed   -5%   -131 (typical   -133) | paid  2.0% | day 730 | own cash  133 | $130 target 10 daily 3 loss 6 trailing | 0.8% 1.4%  | proptimeusa Prediction Markets
+STAGE1|14 of 278 go on

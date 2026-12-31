@@ -1,0 +1,12352 @@
+[
+{
+"src": "listed",
+"firm": "athenaedge",
+"plan": "1 Step",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "athenaedge",
+"plan": "2 Step",
+"fee": 50.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "athenaedge",
+"plan": "FlexPass 1 Step",
+"fee": 10.0,
+"act": 168.0,
+"tg": [
+0.04
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "athenaedge",
+"plan": "FlexPass 2 Step",
+"fee": 10.0,
+"act": 138.0,
+"tg": [
+0.06,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "athenaedge",
+"plan": "Instant Funding",
+"fee": 80.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": true,
+"split": 0.7
+},
+{
+"src": "listed",
+"firm": "carrotfunding",
+"plan": "2-Phase Challenge",
+"fee": 119.0,
+"act": 0.0,
+"tg": [
+0.05,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "carrotfunding",
+"plan": "1-Phase Challenge",
+"fee": 129.0,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "corefunded",
+"plan": "2-Step Standard",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "corefunded",
+"plan": "2-Step Flex",
+"fee": 145.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.12,
+0.12
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "daycano",
+"plan": "2-Step Evaluation",
+"fee": 48.75,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "daycano",
+"plan": "1-Step Evaluation",
+"fee": 68.75,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "falconfunded",
+"plan": "Knockout -  - MetaTrader 5",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.85
+},
+{
+"src": "listed",
+"firm": "falconfunded",
+"plan": "Regular -  - MetaTrader 5",
+"fee": 94.0,
+"act": 0.0,
+"tg": [
+0.075,
+0.06
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.11,
+0.11
+],
+"trail": false,
+"split": 0.85
+},
+{
+"src": "listed",
+"firm": "falconfunded",
+"plan": "Swing -  - MetaTrader 5",
+"fee": 94.0,
+"act": 0.0,
+"tg": [
+0.075,
+0.06
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.11,
+0.11
+],
+"trail": false,
+"split": 0.85
+},
+{
+"src": "listed",
+"firm": "flagshipfunded",
+"plan": "Haul",
+"fee": 20.0,
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.04
+],
+"mx": [
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "flagshipfunded",
+"plan": "Anchor",
+"fee": 89.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": true,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "flagshipfunded",
+"plan": "Rudder",
+"fee": 89.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "flagshipfunded",
+"plan": "Port",
+"fee": 79.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "flagshipfunded",
+"plan": "Starboard",
+"fee": 149.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "flagshipfunded",
+"plan": "Vanguard Not documented",
+"fee": 99.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": true,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "forexfundsflow",
+"plan": "Instant Boost Not documented Not documented",
+"fee": 199.0,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 0.65
+},
+{
+"src": "listed",
+"firm": "forgeoftraders",
+"plan": "1 Phase Challenge",
+"fee": 55.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "forgeoftraders",
+"plan": "2 Phase Challenge",
+"fee": 55.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "forgeoftraders",
+"plan": "3 Phase Challenge",
+"fee": 45.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05,
+0.03
+],
+"day": [
+0.05,
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "forgeoftraders",
+"plan": "Instant Funding Challenge  Not documented",
+"fee": 495.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedcove",
+"plan": "One Step",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedcove",
+"plan": "Two Step",
+"fee": 50.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedcove",
+"plan": "One Step FlexPass",
+"fee": 10.0,
+"act": 168.0,
+"tg": [
+0.04
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedcove",
+"plan": "Two Step FlexPass",
+"fee": 10.0,
+"act": 138.0,
+"tg": [
+0.06,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedcove",
+"plan": "Instant",
+"fee": 80.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": true,
+"split": 0.7
+},
+{
+"src": "listed",
+"firm": "fundedforex",
+"plan": "1 Step",
+"fee": 79.99,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedforex",
+"plan": "2 Step",
+"fee": 69.99,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedforex",
+"plan": "FlexPass 1 Step",
+"fee": 24.99,
+"act": 193.99,
+"tg": [
+0.04
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedguru",
+"plan": "Rookie Package",
+"fee": 105.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedmission",
+"plan": "2-Step Evaluation",
+"fee": 108.33,
+"act": 0.0,
+"tg": [
+0.07,
+0.07
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.7
+},
+{
+"src": "listed",
+"firm": "fundedmission",
+"plan": "Crypto 1-Step",
+"fee": 218.33,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedmission",
+"plan": "Instant Funded Not documented",
+"fee": 280.33,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.5
+},
+{
+"src": "listed",
+"firm": "fundedtick",
+"plan": "1-Step Challenge",
+"fee": 59.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.02
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedtick",
+"plan": "2-Step Challenge",
+"fee": 79.0,
+"act": 0.0,
+"tg": [
+0.05,
+0.1
+],
+"day": [
+0.06,
+0.06
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundingrock",
+"plan": "Pay After You Pass",
+"fee": 5.0,
+"act": 100.0,
+"tg": [
+0.03
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "ifundsio",
+"plan": "Ambitious  Not documented",
+"fee": 700.0,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"trail": false,
+"split": 0.5
+},
+{
+"src": "listed",
+"firm": "joinxcapital",
+"plan": "1 Step Challenge",
+"fee": 129.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.07
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "joinxcapital",
+"plan": "2 Step Challenge",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.05,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.7
+},
+{
+"src": "listed",
+"firm": "joinxcapital",
+"plan": "Crypto Challenge",
+"fee": 112.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.12
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "kudofunded",
+"plan": "Basecamp",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "legionfunding",
+"plan": "Two-Step",
+"fee": 69.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "legionfunding",
+"plan": "One-Step",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "legionfunding",
+"plan": "Instant Funding",
+"fee": 108.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "legionfunding",
+"plan": "Fast Track",
+"fee": 9.0,
+"act": 80.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "livingoff4x",
+"plan": "1-Step Evaluation",
+"fee": 100.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "livingoff4x",
+"plan": "2-Step Evaluation",
+"fee": 140.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "livingoff4x",
+"plan": "3-Step Evaluation",
+"fee": 90.0,
+"act": 0.0,
+"tg": [
+0.05,
+0.05,
+0.05
+],
+"day": [
+1.0,
+1.0,
+1.0
+],
+"mx": [
+0.05,
+0.05,
+0.05
+],
+"trail": false,
+"split": 0.75
+},
+{
+"src": "listed",
+"firm": "livingoff4x",
+"plan": "Crypto 2-Step Evaluation",
+"fee": 80.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "livingoff4x",
+"plan": "Instant Funding Not documented",
+"fee": 500.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "livingoff4x",
+"plan": "Instant Lite Funding Not documented",
+"fee": 120.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "mintacapital",
+"plan": "2-Step Standard",
+"fee": 67.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "mintacapital",
+"plan": "1-Step Standard",
+"fee": 89.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "mypropcapital",
+"plan": "1 Step Classic",
+"fee": 142.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.02
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "mypropcapital",
+"plan": "1 Step Light",
+"fee": 117.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "mypropcapital",
+"plan": "1 Step Flex",
+"fee": 125.0,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.01
+],
+"mx": [
+0.04
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "mypropcapital",
+"plan": "Futures",
+"fee": 59.0,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.015
+],
+"mx": [
+0.03
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "neomaaafunded",
+"plan": "NEO NOVA",
+"fee": 60.0,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.04
+],
+"mx": [
+0.04
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "neomaaafunded",
+"plan": "NEO DUO",
+"fee": 138.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "neomaaafunded",
+"plan": "NEO EXPRESS  Not documented",
+"fee": 249.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"trail": false,
+"split": 0.7
+},
+{
+"src": "listed",
+"firm": "neomaaafunded",
+"plan": "NEO ACCESS",
+"fee": 10.0,
+"act": 99.0,
+"tg": [
+0.03
+],
+"day": [
+0.05
+],
+"mx": [
+0.07
+],
+"trail": false,
+"split": 0.7
+},
+{
+"src": "listed",
+"firm": "prestigefunded",
+"plan": "Two Step Assessment",
+"fee": 59.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "primetimefunding",
+"plan": "1-Step Assessment",
+"fee": 247.5,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "primetimefunding",
+"plan": "2-Step Assessment",
+"fee": 220.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "primetimefunding",
+"plan": "Instant Funding  Not documented",
+"fee": 495.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "propexone",
+"plan": "Two Step Assessment",
+"fee": 149.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "prophelix",
+"plan": "Steady",
+"fee": 69.0,
+"act": 0.0,
+"tg": [
+0.05
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "prophelix",
+"plan": "Instant Funding  Not documented",
+"fee": 145.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "prophelix",
+"plan": "Vortex",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.07,
+0.06
+],
+"day": [
+0.05,
+0.04
+],
+"mx": [
+0.08,
+0.07
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "propips",
+"plan": "2 Step",
+"fee": 50.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "propips",
+"plan": "Instant Funding",
+"fee": 80.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": true,
+"split": 0.7
+},
+{
+"src": "listed",
+"firm": "propips",
+"plan": "1 Step ProPass",
+"fee": 10.0,
+"act": 126.0,
+"tg": [
+0.04
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "propips",
+"plan": "2 Step ProPass",
+"fee": 10.0,
+"act": 103.5,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "propmarket",
+"plan": "The Evaluation",
+"fee": 119.0,
+"act": 0.0,
+"tg": [
+0.2
+],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "qatsprop",
+"plan": "Small Accounts - Monthly, Activation fee option",
+"fee": 19.6,
+"act": 49.0,
+"tg": [
+0.07
+],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "qatsprop",
+"plan": "Small Accounts - One-time, Activation fee option",
+"fee": 24.5,
+"act": 49.0,
+"tg": [
+0.07
+],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "rhodiumfx",
+"plan": "Bronze  Challenge",
+"fee": 79.0,
+"act": 0.0,
+"tg": [
+0.07,
+0.06
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "sharkfunded",
+"plan": "Shark Funded Strike 1 Step",
+"fee": 155.0,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "sharkfunded",
+"plan": "Shark Funded Prime Instant Funding",
+"fee": 83.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.07
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "sharkfunded",
+"plan": "Shark Funded Prime Daily 2 Step",
+"fee": 70.0,
+"act": 0.0,
+"tg": [
+0.09,
+0.06
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "sharkfunded",
+"plan": "Shark Funded Lite 1 Step",
+"fee": 63.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "stealthtrader",
+"plan": "Core One Step Challenge",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "stealthtrader",
+"plan": "Pro Two Step Challenge",
+"fee": 50.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "t4tcapitalfm",
+"plan": "2-Step",
+"fee": 36.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.025,
+0.025
+],
+"mx": [
+0.075,
+0.075
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "t4tcapitalfm",
+"plan": "1-Step",
+"fee": 36.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.025
+],
+"mx": [
+0.075
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tiaris",
+"plan": "One-Step Challenge",
+"fee": 118.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tiaris",
+"plan": "Two-Step Challenge",
+"fee": 92.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "traderscale",
+"plan": "Speedy 1-Step",
+"fee": 146.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "traderscale",
+"plan": "Pro 2-Step",
+"fee": 97.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "truefund",
+"plan": "Futures & Forex 1-Step",
+"fee": 15.0,
+"act": 104.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "truefund",
+"plan": "Futures & Forex 2-Step",
+"fee": 15.0,
+"act": 74.0,
+"tg": [
+0.1,
+0.1
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.06,
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "truefund",
+"plan": "Crypto Spot 1-Step Bronze",
+"fee": 15.0,
+"act": 235.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "truefund",
+"plan": "Crypto Spot 2-Step Bronze",
+"fee": 15.0,
+"act": 184.0,
+"tg": [
+0.1,
+0.1
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.06,
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "vanquishtrader",
+"plan": "Rapid Express",
+"fee": 79.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 1.0
+},
+{
+"src": "listed",
+"firm": "vanquishtrader",
+"plan": "Rapid Elite",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 1.0
+},
+{
+"src": "listed",
+"firm": "wefundtraders",
+"plan": "One Step Assessment",
+"fee": 110.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "zenotraders",
+"plan": "Challenger",
+"fee": 149.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "zenotraders",
+"plan": "Challenger",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "everfunded",
+"plan": "Flash 7.77",
+"fee": 7.77,
+"act": 72.23,
+"tg": [
+0.05
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "cyberfunded",
+"plan": "Neon Step",
+"fee": 89.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "cyberfunded",
+"plan": "Dual Protocol",
+"fee": 103.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "cyberfunded",
+"plan": "Dual Protocol Swing",
+"fee": 103.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "cyberfunded",
+"plan": "Triple Core",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.06,
+0.06
+],
+"day": [
+0.04,
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "cyberfunded",
+"plan": "Instant Pulse Not documented",
+"fee": 389.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.65
+},
+{
+"src": "listed",
+"firm": "fundedfxc",
+"plan": "",
+"fee": 36.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedfxc",
+"plan": "",
+"fee": 42.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedfxc",
+"plan": "Not documented",
+"fee": 70.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "aiprop",
+"plan": "AI Prop 1-Step Challenge -",
+"fee": 198.0,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "axiqon",
+"plan": "One Step Equities Assessment",
+"fee": 85.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.025
+],
+"mx": [
+0.03
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "axiqon",
+"plan": "FX/CFD One Step Assessment",
+"fee": 98.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fncfunding",
+"plan": "Forex/CFD 1-Step Challenge",
+"fee": 85.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fncfunding",
+"plan": "Forex/CFD 2-Step Challenge",
+"fee": 110.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fncfunding",
+"plan": "Cryptocurrency 1-Step Challenge",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "fncfunding",
+"plan": "Cryptocurrency 2-Step Challenge",
+"fee": 90.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "fncfunding",
+"plan": "FNC Instant Funding Not documented",
+"fee": 425.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedfx",
+"plan": "Phase One Instant",
+"fee": 85.0,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "fundedfx",
+"plan": "Classic Basic",
+"fee": 90.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "fundedtradernetwork",
+"plan": "One Step Assessment",
+"fee": 107.14,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedtradernetwork",
+"plan": "Two Step Assessment",
+"fee": 71.43,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedtradernetwork",
+"plan": "One Step Crypto Assessment",
+"fee": 135.71,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "fundedtradernetwork",
+"plan": "Two Step Crypto Assessment",
+"fee": 114.29,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "fundedtradernetwork",
+"plan": "Instant Funding Not documented",
+"fee": 571.43,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fx2funding",
+"plan": "2-Step Evaluation",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.07,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "getfundedpro",
+"plan": "One Step Challenge",
+"fee": 85.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "getfundedpro",
+"plan": "One Step Crypto Challenge",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "getfundedpro",
+"plan": "Instant Funding Not documented",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "getfundedpro",
+"plan": "Two Step Crypto Challenge",
+"fee": 80.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "getfundedpro",
+"plan": "Two Step Challenge",
+"fee": 110.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "investiqa",
+"plan": "Instant Funding Not documented",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "investiqa",
+"plan": "One Step Assessment",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "investiqa",
+"plan": "One Step Crypto Assessment",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "investiqa",
+"plan": "Two Step Assessment",
+"fee": 50.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "investiqa",
+"plan": "Two Step Crypto Assessment",
+"fee": 80.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "jasperforex",
+"plan": "One Step Assessment (FX/CFD)",
+"fee": 100.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "jasperforex",
+"plan": "One Step Crypto Assessment",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "jasperforex",
+"plan": "Instant Funding (FX/CFD) Not documented",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "masterfunders",
+"plan": "Core Challenge",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "masterfunders",
+"plan": "Lite Challenge",
+"fee": 84.0,
+"act": 0.0,
+"tg": [
+0.05,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.05,
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "masterfunders",
+"plan": "Speed Challenge",
+"fee": 10.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.1
+],
+"mx": [
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "masterfunders",
+"plan": "Direct Access Pro  Not documented",
+"fee": 478.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "paidtotrade",
+"plan": "2-Step Static",
+"fee": 109.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "paidtotrade",
+"plan": "1-Step Static",
+"fee": 120.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "paidtotrade",
+"plan": "Instant Funding Not documented",
+"fee": 459.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "traderfundingprogram",
+"plan": "Immediate Live Trading Account Not documented",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "gemscend",
+"plan": "Two Step Challenge",
+"fee": 100.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "hyperpnl",
+"plan": "1-Step Flex -",
+"fee": 86.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "bestprop4u",
+"plan": "Forex CFD 1-Phase",
+"fee": 84.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "bestprop4u",
+"plan": "Forex CFD 2-Phase",
+"fee": 56.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "bestprop4u",
+"plan": "Crypto 1-Phase",
+"fee": 107.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "bestprop4u",
+"plan": "Crypto 2-Phase",
+"fee": 90.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "bestprop4u",
+"plan": "Instant Funding",
+"fee": 450.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "dojotraders",
+"plan": "Instant Funding  Not documented",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "dojotraders",
+"plan": "One-Step FX & CFD",
+"fee": 125.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "emergeprofit",
+"plan": "EmergeFX 2 Fases",
+"fee": 85.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "emergeprofit",
+"plan": "EmergeFX 1 Fase",
+"fee": 150.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fundedhero",
+"plan": "Hero Live Not documented Not documented",
+"fee": 368.0,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"trail": true,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "icebergfunding",
+"plan": "Equities Single Session Assessment",
+"fee": 65.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.025
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "icebergfunding",
+"plan": "Crypto One Step Assessment",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "kingdomwealthfunding",
+"plan": "One Step Assessment",
+"fee": 100.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "kingdomwealthfunding",
+"plan": "One Step Crypto Assessment",
+"fee": 110.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "kingdomwealthfunding",
+"plan": "Instant Funding Lite Not documented",
+"fee": 150.0,
+"act": 0.0,
+"tg": [
+0.03
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "netrico",
+"plan": "One Step Assessment",
+"fee": 110.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "netrico",
+"plan": "Two Step Assessment",
+"fee": 110.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "netrico",
+"plan": "Three Step Assessment",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.05,
+0.05,
+0.05
+],
+"day": [
+1.0,
+1.0,
+1.0
+],
+"mx": [
+0.05,
+0.05,
+0.05
+],
+"trail": false,
+"split": 0.75
+},
+{
+"src": "listed",
+"firm": "netrico",
+"plan": "Two Step Crypto Assessment",
+"fee": 80.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "netrico",
+"plan": "One Step Crypto Assessment",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "netrico",
+"plan": "Instant Funding Not documented",
+"fee": 550.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "netrico",
+"plan": "One Step Equities Assessment",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.025
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "netrico",
+"plan": "One Step Prediction Assessment",
+"fee": 159.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "proptimeusa",
+"plan": "PropTime Core",
+"fee": 50.0,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.02
+],
+"mx": [
+0.04
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "proptimeusa",
+"plan": "FX One-Step",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "proptimeusa",
+"plan": "FX Two-Step",
+"fee": 50.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "proptimeusa",
+"plan": "Instant Funding",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "proptimeusa",
+"plan": "Crypto One-Step",
+"fee": 100.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "proptimeusa",
+"plan": "Crypto Two-Step",
+"fee": 80.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "proptimeusa",
+"plan": "Prediction Markets",
+"fee": 130.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "sparrowfunding",
+"plan": "Two Step Crypto Assessment (DXTRADE)",
+"fee": 80.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "sparrowfunding",
+"plan": "Two Step Crypto Assessment (PropX)",
+"fee": 80.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "sparrowfunding",
+"plan": "Instant Funding LITE (CTRADER) Not documented",
+"fee": 120.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "sparrowfunding",
+"plan": "Instant Funding LITE (DXTRADE) Not documented",
+"fee": 120.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "sparrowfunding",
+"plan": "Instant Funding LITE (MTR) Not documented",
+"fee": 120.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "sparrowfunding",
+"plan": "Instant Funding LITE (PropX) Not documented",
+"fee": 120.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tradepathfunding",
+"plan": "One Step Assessment",
+"fee": 79.99,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tradepathfunding",
+"plan": "Two Step Assessment",
+"fee": 49.99,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tradepathfunding",
+"plan": "Instant Funding Not documented",
+"fee": 419.99,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tradepathfunding",
+"plan": "One Step Equities Assessment",
+"fee": 74.99,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.025
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tradepathfunding",
+"plan": "One Step Prediction Assessment",
+"fee": 139.99,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tradepathfunding",
+"plan": "Instant Funding Lite Not documented",
+"fee": 132.99,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "traderonthestreet",
+"plan": "One Step Assessment -",
+"fee": 125.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "traderonthestreet",
+"plan": "Two Step Assessment -  Not documented",
+"fee": 91.0,
+"act": 0.0,
+"tg": [
+0.05,
+0.05
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "traderonthestreet",
+"plan": "One Step Crypto Assessment -",
+"fee": 100.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "traderonthestreet",
+"plan": "Instant Funding -  Not documented",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "traderonthestreet",
+"plan": "One Step Equities Assessment -",
+"fee": 88.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.025
+],
+"mx": [
+0.03
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "veridiumtrading",
+"plan": "FX/CFD\u2019s One Step Assessment",
+"fee": 80.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "veridiumtrading",
+"plan": "FX/CFD\u2019s Two Step Assessment",
+"fee": 60.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "veridiumtrading",
+"plan": "One Step Intraday Equities Assessment",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "vertexfunding",
+"plan": "Instant Funding Not documented",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "vertexfunding",
+"plan": "2-Phase Funding",
+"fee": 140.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "paid-to-trade",
+"plan": "2-Step Static",
+"fee": 109.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": true,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "paid-to-trade",
+"plan": "1-Step Static",
+"fee": 120.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "paid-to-trade",
+"plan": "Instant Funding Not documented",
+"fee": 459.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "funded-trader-network",
+"plan": "One Step Assessment",
+"fee": 107.14,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "funded-trader-network",
+"plan": "Two Step Assessment",
+"fee": 71.43,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "funded-trader-network",
+"plan": "One Step Crypto Assessment",
+"fee": 135.71,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "funded-trader-network",
+"plan": "Two Step Crypto Assessment",
+"fee": 114.29,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "funded-trader-network",
+"plan": "Instant Funding Not documented",
+"fee": 571.43,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tentrade",
+"plan": "TenEdge Challenge RISING",
+"fee": 127.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.06
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tentrade",
+"plan": "TenEdge Instant RISING Not documented",
+"fee": 396.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.06
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.7
+},
+{
+"src": "listed",
+"firm": "tentrade",
+"plan": "TenExpress Challenge BRONZE",
+"fee": 106.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.06
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "tentrade",
+"plan": "TenExpress Instant BRONZE Not documented",
+"fee": 330.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.06
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.7
+},
+{
+"src": "listed",
+"firm": "ai-prop",
+"plan": "AI Prop 1-Step Challenge -",
+"fee": 198.0,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "fx2-funding",
+"plan": "2-Step Evaluation",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.07,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "get-funded-pro",
+"plan": "One Step Challenge",
+"fee": 85.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "get-funded-pro",
+"plan": "One Step Crypto Challenge",
+"fee": 95.0,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "get-funded-pro",
+"plan": "Instant Funding Not documented",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "get-funded-pro",
+"plan": "Two Step Crypto Challenge",
+"fee": 80.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.09,
+0.09
+],
+"trail": false,
+"split": 0.9
+},
+{
+"src": "listed",
+"firm": "get-funded-pro",
+"plan": "Two Step Challenge",
+"fee": 110.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "master-funders",
+"plan": "Core Challenge",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "master-funders",
+"plan": "Lite Challenge",
+"fee": 84.0,
+"act": 0.0,
+"tg": [
+0.05,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.05,
+0.05
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "master-funders",
+"plan": "Speed Challenge",
+"fee": 10.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.1
+],
+"mx": [
+0.1
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "master-funders",
+"plan": "Direct Access Pro  Not documented",
+"fee": 478.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "listed",
+"firm": "trader-funding-program",
+"plan": "Immediate Live Trading Account Not documented",
+"fee": 400.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"trail": false,
+"split": 0.8
+},
+{
+"src": "coded",
+"firm": "F3 FTMO 1-Step 100K",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.5,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FundingPips 2-Step Std 100K",
+"plan": "",
+"fee": 79.35,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FunderPro Classic 100K",
+"plan": "",
+"fee": 80.85,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"ondemand",
+0,
+0,
+0.01
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Ment 1-Step Static 100K",
+"plan": "",
+"fee": 146.25,
+"act": 0.0,
+"tg": [
+0.15
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+30
+],
+"cons": 0.33,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 WSFunded Rapid 100K",
+"plan": "",
+"fee": 83.85,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+10
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Funded Squad 1-Step Lite 100K",
+"plan": "",
+"fee": 109.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.07,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.015,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 CTI 1-Step 100K",
+"plan": "",
+"fee": 67.35,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"md": [
+3
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 1.0,
+"fdd": 0.05,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 7,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.02
+},
+{
+"src": "coded",
+"firm": "F3 CTI 2-Step 100K",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FXIFY 2-Phase Classic 100K",
+"plan": "",
+"fee": 89.85,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+4,
+4
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Goat 1-Step 100K",
+"plan": "",
+"fee": 101.7,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Goat 2-Step GOAT 100K",
+"plan": "",
+"fee": 72.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Monevis 1-Step 100K",
+"plan": "",
+"fee": 57.75,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.85,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Tradeify FX Classic 100K",
+"plan": "",
+"fee": 137.25,
+"act": 0.0,
+"tg": [
+0.05,
+0.1
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Atmos Standard 2-Step 100K",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 3,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Atmos Instant 100K",
+"plan": "",
+"fee": 97.35,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"md": [],
+"etr": [],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.05,
+"mode": [
+"every",
+14
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Atmos Nova 1-Step 100K (fee assumed $549)",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.05
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+7,
+0.005,
+0.03
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.02,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Hola Prime 1-Step Prime 100K (+EA add-on assumed 20%)",
+"plan": "",
+"fee": 98.82,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 3,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Hola Prime 2-Step Prime 100K (+EA add-on assumed 20%)",
+"plan": "",
+"fee": 93.41999999999999,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 3,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Hola Prime 2-Step Lite 100K (+EA add-on assumed 20%)",
+"plan": "",
+"fee": 71.82,
+"act": 0.0,
+"tg": [
+0.08,
+0.04
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 3,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FXIFY 1-Phase 100K",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FXIFY 1-Phase Static 100K",
+"plan": "",
+"fee": 98.85,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+10
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FXIFY Pro 2-Step 100K",
+"plan": "",
+"fee": 89.85,
+"act": 0.0,
+"tg": [
+0.04,
+0.08
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+10
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FundingPips 1-Step Flex 100K",
+"plan": "",
+"fee": 99.9,
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.03
+],
+"mx": [
+0.12
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.12,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FundingPips 2-Step Flex 100K",
+"plan": "",
+"fee": 83.25,
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.12,
+0.12
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.12,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FundingPips 2-Step Pro 100K",
+"plan": "",
+"fee": 69.89999999999999,
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Goat Premium 2-Step 100K",
+"plan": "",
+"fee": 104.55,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.85,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"ondemand",
+7,
+0.005,
+0.0
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Hola Prime 1-Step Fly 100K (+EA add-on assumed 20%)",
+"plan": "",
+"fee": 71.82,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.7,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+0,
+0,
+0.005
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Hola Prime 2-Step Fly 100K (+EA add-on assumed 20%)",
+"plan": "",
+"fee": 53.82,
+"act": 0.0,
+"tg": [
+0.08,
+0.08
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+0,
+0,
+0.001
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 WSFunded Classic 2-Phase 100K",
+"plan": "",
+"fee": 84.45,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.08,
+"mode": [
+"every",
+10
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 WSFunded Ultra 2-Phase 100K",
+"plan": "",
+"fee": 79.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+10
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 BrightFunded 2-Step Bright 100K",
+"plan": "",
+"fee": 78.705,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Tradeify FX Direct 100K",
+"plan": "",
+"fee": 149.85,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [],
+"etr": [],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+0,
+0,
+0.01
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Finotive 1-Phase 100K",
+"plan": "",
+"fee": 97.5,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.075
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.075,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Finotive 1-Phase Pro 100K",
+"plan": "",
+"fee": 137.1,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Finotive 2-Phase 100K",
+"plan": "",
+"fee": 89.25,
+"act": 0.0,
+"tg": [
+0.075,
+0.05
+],
+"day": [
+0.045,
+0.045
+],
+"mx": [
+0.09,
+0.09
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.045,
+"fdd": 0.09,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Finotive 2-Phase Pro 100K",
+"plan": "",
+"fee": 111.6,
+"act": 0.0,
+"tg": [
+0.075,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Audacity Ability One 100K [flag: Malaysia unread]",
+"plan": "",
+"fee": 104.85,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Crypto Fund Trader 2-Phase 100K [flag]",
+"plan": "",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Crypto Fund Trader 1-Phase 100K [flag]",
+"plan": "",
+"fee": 142.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+10
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FundedElite 1-Step 100K [flag]",
+"plan": "",
+"fee": 85.35,
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.03
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 FundedElite 2-Step 100K [flag]",
+"plan": "",
+"fee": 77.85,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Blueberry 1-Step Classic 100K [flag]",
+"plan": "",
+"fee": 90.75,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Blueberry Prime 2-Step 100K [flag]",
+"plan": "",
+"fee": 133.95,
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F3 Leveraged ONE 1-Step 100K [flag]",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 AIFO 2-Step 100K",
+"plan": "",
+"fee": 67.35,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 AIFO 1-Step 100K",
+"plan": "",
+"fee": 73.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+2
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Octo 2-Step 100K",
+"plan": "",
+"fee": 103.2,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FTM 1-Step Nitro 100K",
+"plan": "",
+"fee": 93.3,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.784,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+5,
+0.0,
+0.01
+],
+"cons": 0.45,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.01
+},
+{
+"src": "coded",
+"firm": "F4 FTM 2-Step Plus 100K",
+"plan": "",
+"fee": 149.7,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.6859999999999999,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"ondemand",
+5,
+0.005,
+0.01
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.01,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Investabl Ultra 50K",
+"plan": "",
+"fee": 167.7,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.776,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+3,
+0.005,
+0.01
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Investabl Pro 50K",
+"plan": "",
+"fee": 164.7,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.776,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+3,
+0.005,
+0.01
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 WGF 2-Step 100K",
+"plan": "",
+"fee": 85.95,
+"act": 38.93,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+30
+],
+"cons": 0.3,
+"fd": 7,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Amadeux 2-Step 100K",
+"plan": "",
+"fee": 77.39999999999999,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+4,
+4
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Eightcap 1-Phase 100K",
+"plan": "",
+"fee": 98.85,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+5
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.3,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 QT Two 100K",
+"plan": "",
+"fee": 101.25,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 4,
+"buf": 0.0,
+"cap": 0.01,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FundedVerse EA 1-Step 25K",
+"plan": "",
+"fee": 136.2,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.08
+],
+"md": [
+8
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.3,
+"fd": 8,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Investabl Pro 50K bd40",
+"plan": "",
+"fee": 164.7,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.776,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+3,
+0.005,
+0.01
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Investabl Pro 50K bd40 funded too",
+"plan": "",
+"fee": 164.7,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.776,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+3,
+0.005,
+0.01
+],
+"cons": 0.4,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas Instant Zero 100K",
+"plan": "",
+"fee": 95.25,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"md": [],
+"etr": [],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.05,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas Instant Standard 100K",
+"plan": "",
+"fee": 95.25,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"md": [],
+"etr": [],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.05,
+"mode": [
+"every",
+14
+],
+"cons": 0.2,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Venus 1-Step 100K",
+"plan": "",
+"fee": 67.5,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.06
+],
+"mx": [
+0.15
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.95,
+"fday": 0.06,
+"fdd": 0.15,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 EverFunded 1-Step 100K",
+"plan": "",
+"fee": 137.25,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.35,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Funded Right Two-Step 100K",
+"plan": "",
+"fee": 67.5,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.07,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.03,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Wilson Blanc Two Step 100K",
+"plan": "",
+"fee": 71.25,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.07,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.03,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 CMC Funded Classic 100K",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+1
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 CMC Funded Classic 100K (reward 5/10)",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+1
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 CMC Funded Direct 100K",
+"plan": "",
+"fee": 89.85,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+1
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 PropHelix Odyssey (to $1M)",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.06,
+0.06,
+0.06,
+0.06,
+0.06
+],
+"day": [
+0.04,
+0.04,
+0.04,
+0.04,
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08,
+0.08,
+0.08,
+0.08,
+0.08
+],
+"md": [
+0,
+0,
+0,
+0,
+0,
+0
+],
+"etr": [
+false,
+false,
+false,
+false,
+false,
+false
+],
+"trail": false,
+"split": 1.0,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+1
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Plutus Two-Step 100K [3rd-party]",
+"plan": "",
+"fee": 52.5,
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+4,
+4
+],
+"etr": [
+true,
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Plutus Freedom 100K [3rd-party]",
+"plan": "",
+"fee": 105.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.04,
+"mode": [
+"every",
+1
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.03,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Minta 2-Step 100K [3rd-party]",
+"plan": "",
+"fee": 73.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 The Funded Pro 2-Step 100K [3rd-party]",
+"plan": "",
+"fee": 56.25,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Propanium Two-Step Prime 100K [fee assumed]",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.05,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.07,
+0.07
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.07,
+"mode": [
+"every",
+1
+],
+"cons": 0.0,
+"fd": 3,
+"buf": 0.04,
+"cap": 0.02,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Propanium Two-Step Prime 100K EOD trail [fee assumed]",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.05,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.07,
+0.07
+],
+"md": [
+0,
+0
+],
+"etr": [
+true,
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.07,
+"mode": [
+"every",
+1
+],
+"cons": 0.0,
+"fd": 3,
+"buf": 0.04,
+"cap": 0.02,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Moneta 2-Step 100K [fee assumed, 3rd-party]",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.05,
+0.1
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.88,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Hyper Funding Downforce Pro 2-Step 100K [3rd-party]",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.85,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FundingRock 2-Step 100K [3rd-party]",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FundingRock 2-Step 100K list price [3rd-party]",
+"plan": "",
+"fee": 52.5,
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Hyper Funding Downforce Pro 2-Step 100K $399 [3rd-party]",
+"plan": "",
+"fee": 59.84999999999999,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.85,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Lark Beta Build 001 100K",
+"plan": "",
+"fee": 49.35,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.04
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 1.0,
+"fdd": 0.04,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FXIFY Pass Now Pay Later 1-Step 100K",
+"plan": "",
+"fee": 5.0,
+"act": 96.73,
+"tg": [
+0.05
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+1
+],
+"cons": 0.0,
+"fd": 7,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FXC Funded Two Phase 100K",
+"plan": "",
+"fee": 48.6,
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+2,
+2
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 2,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Alpha Forex Capital Pro One Phase 100K [funded rules assumed]",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 CMC Funded Direct 100K $549",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+1
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Foxx 1-Step 100K [flag]",
+"plan": "",
+"fee": 91.35,
+"act": 0.0,
+"tg": [
+0.07
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+1
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+7
+],
+"cons": 0.25,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 NextGen Standard 2-Phase 100K [flag]",
+"plan": "",
+"fee": 79.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.3,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Propify 2-Step Flex 100K [fee assumed]",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.35,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 XPIPS 2-Step 100K [fee assumed]",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.2,
+"fd": 3,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Blueberry 1-Step Classic 100K official",
+"plan": "",
+"fee": 90.75,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 3,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Audacity Ability One 100K official",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.5,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Audacity Ability Challenge 2-Step 100K official",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.075,
+0.05
+],
+"mx": [
+0.15,
+0.1
+],
+"md": [
+4,
+4
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Blueberry 1-Step Classic 100K official lev8",
+"plan": "",
+"fee": 90.75,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 3,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FXIFY PNPL 1-Step 100K official lev4 buf2",
+"plan": "",
+"fee": 5.0,
+"act": 96.73,
+"tg": [
+0.05
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+7,
+0.005,
+0.025
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.02,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FXIFY PNPL 1-Step 100K official lev4 buf4",
+"plan": "",
+"fee": 5.0,
+"act": 96.73,
+"tg": [
+0.05
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+7,
+0.005,
+0.045
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.04,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FXIFY PNPL 1-Step 100K official lev4 buf6",
+"plan": "",
+"fee": 5.0,
+"act": 96.73,
+"tg": [
+0.05
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+7,
+0.005,
+0.065
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.06,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FXIFY PNPL 1-Step 100K official lev8 buf2",
+"plan": "",
+"fee": 5.0,
+"act": 96.73,
+"tg": [
+0.05
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+7,
+0.005,
+0.025
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.02,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FXIFY PNPL 1-Step 100K official lev8 buf4",
+"plan": "",
+"fee": 5.0,
+"act": 96.73,
+"tg": [
+0.05
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+7,
+0.005,
+0.045
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.04,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FXIFY PNPL 1-Step 100K official lev8 buf6",
+"plan": "",
+"fee": 5.0,
+"act": 96.73,
+"tg": [
+0.05
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+7,
+0.005,
+0.065
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.06,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Blueberry 1-Step Classic 100K official lev8 pd",
+"plan": "",
+"fee": 90.75,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 3,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Now Trade Progressive 1-Step 100K lev4 [needs LaserTrader port]",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"md": [
+1
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 1.0,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 10,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Now Trade Progressive 1-Step 100K lev12 [needs LaserTrader port]",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"md": [
+1
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 1.0,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 10,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Now Trade Standard 2-Step 100K lev4 [needs LaserTrader port]",
+"plan": "",
+"fee": 67.5,
+"act": 0.0,
+"tg": [
+0.1,
+0.07
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+1,
+1
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 10,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Now Trade Standard 2-Step 100K lev12 [needs LaserTrader port]",
+"plan": "",
+"fee": 67.5,
+"act": 0.0,
+"tg": [
+0.1,
+0.07
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+1,
+1
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 10,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 TenTrade TenEdge 1-Step 100K lev4 [EA policy unread]",
+"plan": "",
+"fee": 87.75,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"md": [
+10
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.7,
+"fday": 0.03,
+"fdd": 0.07,
+"mode": [
+"every",
+15
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 TenTrade TenEdge 1-Step 100K lev12 [EA policy unread]",
+"plan": "",
+"fee": 87.75,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"md": [
+10
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.7,
+"fday": 0.03,
+"fdd": 0.07,
+"mode": [
+"every",
+15
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Shark Funded Lite 2-Step 100K lev4 [EA policy unread]",
+"plan": "",
+"fee": 53.4,
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Shark Funded Lite 2-Step 100K lev12 [EA policy unread]",
+"plan": "",
+"fee": 53.4,
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 TenTrade TenEdge Instant 100K lev4",
+"plan": "",
+"fee": 480.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"md": [],
+"etr": [],
+"trail": false,
+"split": 0.7,
+"fday": 0.03,
+"fdd": 0.07,
+"mode": [
+"every",
+15
+],
+"cons": 0.0,
+"fd": 10,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 TenTrade TenEdge Instant 100K lev12",
+"plan": "",
+"fee": 480.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"md": [],
+"etr": [],
+"trail": false,
+"split": 0.7,
+"fday": 0.03,
+"fdd": 0.07,
+"mode": [
+"every",
+15
+],
+"cons": 0.0,
+"fd": 10,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 TenTrade TenEdge Instant 50K lev4",
+"plan": "",
+"fee": 570.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"md": [],
+"etr": [],
+"trail": false,
+"split": 0.7,
+"fday": 0.03,
+"fdd": 0.07,
+"mode": [
+"every",
+15
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 TenTrade TenEdge Instant 50K lev12",
+"plan": "",
+"fee": 570.0,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"md": [],
+"etr": [],
+"trail": false,
+"split": 0.7,
+"fday": 0.03,
+"fdd": 0.07,
+"mode": [
+"every",
+15
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 The Prop Trade PayFlex Edge 100K TPT30",
+"plan": "",
+"fee": 9.99,
+"act": 71.23,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.001
+],
+"cons": 0.3,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 The Prop Trade PayFlex Edge 100K TPT15",
+"plan": "",
+"fee": 9.99,
+"act": 71.23,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.001
+],
+"cons": 0.15,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Audacity Ability Challenge 2-Step 100K official lev4",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.075,
+0.05
+],
+"mx": [
+0.15,
+0.1
+],
+"md": [
+4,
+4
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Paid To Trade 2-Step 80K lev4 [EA needs written OK]",
+"plan": "",
+"fee": 123.5625,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+4,
+4
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+7,
+0.0,
+0.01
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Paid To Trade 2-Step 80K lev12 [EA needs written OK]",
+"plan": "",
+"fee": 123.5625,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+4,
+4
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+7,
+0.0,
+0.01
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Gemscend 2-Step 100K [needs port]",
+"plan": "",
+"fee": 99.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.08,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Axiqon 2-Step 100K [needs port]",
+"plan": "",
+"fee": 87.75,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.07,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ATS 1-Step 100K [needs port]",
+"plan": "",
+"fee": 150.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.05,
+"fdd": 0.06,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Foxx 1-Step 100K [flag] guard",
+"plan": "",
+"fee": 91.35,
+"act": 0.0,
+"tg": [
+0.07
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+1
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+7
+],
+"cons": 0.25,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 NextGen Standard 2-Phase 100K [flag] guard",
+"plan": "",
+"fee": 79.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.3,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Propify 2-Step Flex 100K [fee assumed] guard",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.35,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 XPIPS 2-Step 100K [fee assumed] guard",
+"plan": "",
+"fee": 74.85,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.2,
+"fd": 3,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Audacity Ability One 100K official guard",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.5,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 The Prop Trade PayFlex Edge 100K TPT30 guard",
+"plan": "",
+"fee": 9.99,
+"act": 71.23,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.001
+],
+"cons": 0.3,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 The Prop Trade PayFlex Edge 100K TPT15 guard",
+"plan": "",
+"fee": 9.99,
+"act": 71.23,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.001
+],
+"cons": 0.15,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Audacity Ability One 100K official lev4 guard",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.5,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Audacity Ability One 100K official lev40 guard",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.5,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Audacity Ability Challenge 2-Step 100K official lev40",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.075,
+0.05
+],
+"mx": [
+0.15,
+0.1
+],
+"md": [
+4,
+4
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForReal PAP 1-Step 100K lev4",
+"plan": "",
+"fee": 9.99,
+"act": 117.64000000000001,
+"tg": [
+0.04
+],
+"day": [
+0.08
+],
+"mx": [
+0.15
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForReal PAP 1-Step 100K lev4 guard",
+"plan": "",
+"fee": 9.99,
+"act": 117.64000000000001,
+"tg": [
+0.04
+],
+"day": [
+0.08
+],
+"mx": [
+0.15
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForReal PAP 1-Step 100K lev12",
+"plan": "",
+"fee": 9.99,
+"act": 117.64000000000001,
+"tg": [
+0.04
+],
+"day": [
+0.08
+],
+"mx": [
+0.15
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForReal PAP 1-Step 100K lev12 guard",
+"plan": "",
+"fee": 9.99,
+"act": 117.64000000000001,
+"tg": [
+0.04
+],
+"day": [
+0.08
+],
+"mx": [
+0.15
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForReal PAP 1-Step 200K lev4",
+"plan": "",
+"fee": 9.99,
+"act": 109.65,
+"tg": [
+0.04
+],
+"day": [
+0.08
+],
+"mx": [
+0.15
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForReal PAP 1-Step 200K lev4 guard",
+"plan": "",
+"fee": 9.99,
+"act": 109.65,
+"tg": [
+0.04
+],
+"day": [
+0.08
+],
+"mx": [
+0.15
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForReal PAP 1-Step 200K lev12",
+"plan": "",
+"fee": 9.99,
+"act": 109.65,
+"tg": [
+0.04
+],
+"day": [
+0.08
+],
+"mx": [
+0.15
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForReal PAP 1-Step 200K lev12 guard",
+"plan": "",
+"fee": 9.99,
+"act": 109.65,
+"tg": [
+0.04
+],
+"day": [
+0.08
+],
+"mx": [
+0.15
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FundingRock PAYP 200K lev4 [needs port]",
+"plan": "",
+"fee": 5.0,
+"act": 84.915,
+"tg": [
+0.03
+],
+"day": [
+1.0
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.0005
+],
+"cons": 0.15,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FundingRock PAYP 200K lev4 guard [needs port]",
+"plan": "",
+"fee": 5.0,
+"act": 84.915,
+"tg": [
+0.03
+],
+"day": [
+1.0
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.0005
+],
+"cons": 0.15,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FundingRock PAYP 200K lev12 [needs port]",
+"plan": "",
+"fee": 5.0,
+"act": 84.915,
+"tg": [
+0.03
+],
+"day": [
+1.0
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.0005
+],
+"cons": 0.15,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FundingRock PAYP 200K lev12 guard [needs port]",
+"plan": "",
+"fee": 5.0,
+"act": 84.915,
+"tg": [
+0.03
+],
+"day": [
+1.0
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.0005
+],
+"cons": 0.15,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 UZO One Step 100K lev4",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+5
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.01
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 UZO One Step 100K lev4 guard",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+5
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.01
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 UZO One Step 100K lev24",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+5
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.01
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 UZO One Step 100K lev24 guard",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+5
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.01
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 UZO Two Step 100K lev4",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.01
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 UZO Two Step 100K lev4 guard",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.01
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 UZO Two Step 100K lev24",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.01
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 UZO Two Step 100K lev24 guard",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.01
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 UZO One Step Flex 100K lev4",
+"plan": "",
+"fee": 57.59999999999999,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+5
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.03
+},
+{
+"src": "coded",
+"firm": "F4 UZO One Step Flex 100K lev24",
+"plan": "",
+"fee": 57.59999999999999,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+5
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.03
+},
+{
+"src": "coded",
+"firm": "F4 UZO Two Step Flex 100K lev4",
+"plan": "",
+"fee": 53.4,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"md": [
+5,
+5
+],
+"etr": [
+true,
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.03
+},
+{
+"src": "coded",
+"firm": "F4 UZO Two Step Flex 100K lev24",
+"plan": "",
+"fee": 53.4,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"md": [
+5,
+5
+],
+"etr": [
+true,
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.03
+},
+{
+"src": "coded",
+"firm": "F4 Carrot 1-Phase 100K [by hand]",
+"plan": "",
+"fee": 119.85,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.001
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Carrot 2-Phase 100K [by hand]",
+"plan": "",
+"fee": 104.85,
+"act": 0.0,
+"tg": [
+0.05,
+0.1
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+1,
+0.0,
+0.001
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Eleonex Static Flex 2-Step 100K lev4",
+"plan": "",
+"fee": 64.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Eleonex Static Flex 2-Step 100K lev12",
+"plan": "",
+"fee": 64.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Eleonex Static Prime 2-Step 75K lev4",
+"plan": "",
+"fee": 76.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.06,
+0.06
+],
+"mx": [
+0.12,
+0.12
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.06,
+"fdd": 0.12,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Eleonex Static Prime 2-Step 75K lev12",
+"plan": "",
+"fee": 76.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.06,
+0.06
+],
+"mx": [
+0.12,
+0.12
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.06,
+"fdd": 0.12,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Hex 2-Step Classic 200K lev4",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Hex 2-Step Classic 200K lev4 8+4",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Hex 2-Step Classic 200K lev12",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Hex 2-Step Classic 200K lev12 8+4",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Hex 2-Step Classic 200K lev12 list price",
+"plan": "",
+"fee": 69.075,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 InstFunding 2-Step 100K lev4",
+"plan": "",
+"fee": 63.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 InstFunding 2-Step 100K lev12",
+"plan": "",
+"fee": 63.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 InstFunding 1-Step 100K lev4",
+"plan": "",
+"fee": 93.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 InstFunding 1-Step 100K lev12",
+"plan": "",
+"fee": 93.0,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FirstFundClub Two Step 100K lev4",
+"plan": "",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FirstFundClub Two Step 100K lev12",
+"plan": "",
+"fee": 75.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.04,
+"fdd": 0.08,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 InstFunding Institutional 2-Step 100K lev4",
+"plan": "",
+"fee": 63.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+7,
+7
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.7,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 InstFunding Institutional 2-Step 100K lev12",
+"plan": "",
+"fee": 63.0,
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+7,
+7
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.7,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 InstFunding Standard 2-Step 100K lev4",
+"plan": "",
+"fee": 82.5,
+"act": 0.0,
+"tg": [
+0.1,
+0.06
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+7,
+7
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.7,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 InstFunding Standard 2-Step 100K lev12",
+"plan": "",
+"fee": 82.5,
+"act": 0.0,
+"tg": [
+0.1,
+0.06
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+7,
+7
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.7,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 5,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 2-Step 100K list lev4",
+"plan": "",
+"fee": 66.45,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 2-Step 100K list lev8",
+"plan": "",
+"fee": 66.45,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 2-Step 100K promo lev4",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 2-Step 100K promo lev8",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 2-Step 200K list lev4",
+"plan": "",
+"fee": 61.2,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 2-Step 200K list lev8",
+"plan": "",
+"fee": 61.2,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 2-Step 200K promo lev4",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 2-Step 200K promo lev8",
+"plan": "",
+"fee": 40.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 1-Step 100K lev4",
+"plan": "",
+"fee": 66.45,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.07
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.07,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas 1-Step 100K lev8",
+"plan": "",
+"fee": 66.45,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.07
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.04,
+"fdd": 0.07,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas Access 200K lev4",
+"plan": "",
+"fee": 5.0,
+"act": 80.325,
+"tg": [
+0.03
+],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Atlas Access 200K lev8",
+"plan": "",
+"fee": 5.0,
+"act": 80.325,
+"tg": [
+0.03
+],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FundedChartstead Elite One-Step 100K lev4",
+"plan": "",
+"fee": 90.0,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 1.0,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 FundedChartstead Elite One-Step 100K lev8",
+"plan": "",
+"fee": 90.0,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"md": [
+3
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 1.0,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Dolvero 2-Step 100K lev4",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 Dolvero 2-Step 100K lev8",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+5,
+5
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForexFundsFlow 2-Step 100K lev4",
+"plan": "",
+"fee": 82.5,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.12,
+0.12
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.65,
+"fday": 0.04,
+"fdd": 0.12,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "F4 ForexFundsFlow 2-Step 100K lev8",
+"plan": "",
+"fee": 82.5,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.12,
+0.12
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.65,
+"fday": 0.04,
+"fdd": 0.12,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF FTMO 2-Step 100K",
+"plan": "",
+"fee": 89.1,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+4,
+4
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF FTMO 1-Step 100K",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.5,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF FundingPips 2-Step Std 100K",
+"plan": "",
+"fee": 79.35,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF E8 One 100K",
+"plan": "",
+"fee": 66.45,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.04,
+"mode": [
+"ondemand",
+0,
+0,
+0.015
+],
+"cons": 0.4,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF E8 Pro 100K",
+"plan": "",
+"fee": 85.2,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.025
+],
+"mx": [
+0.08
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.025,
+"fdd": 0.08,
+"mode": [
+"ondemand",
+0,
+0,
+0.01
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF BrightFunded 1-Step Daily 100K",
+"plan": "",
+"fee": 82.05,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+0,
+0,
+0.011
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.01,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF FunderPro Classic 100K",
+"plan": "",
+"fee": 80.85,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"ondemand",
+0,
+0,
+0.01
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF FT+ 1-Step Express 100K",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0005
+},
+{
+"src": "coded",
+"firm": "FF Ment 1-Step Static 100K",
+"plan": "",
+"fee": 146.25,
+"act": 0.0,
+"tg": [
+0.15
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.75,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+30
+],
+"cons": 0.33,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF WSFunded Rapid 100K",
+"plan": "",
+"fee": 83.85,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.06,
+"mode": [
+"every",
+10
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF Funded Squad 1-Step Lite 100K",
+"plan": "",
+"fee": 109.35,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.9,
+"fday": 0.03,
+"fdd": 0.07,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF ThinkCapital Bolt 100K",
+"plan": "",
+"fee": 134.85,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [],
+"etr": [],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.06
+},
+{
+"src": "coded",
+"firm": "FF CTI 1-Step 100K",
+"plan": "",
+"fee": 67.35,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"md": [
+3
+],
+"etr": [
+true
+],
+"trail": true,
+"split": 0.8,
+"fday": 1.0,
+"fdd": 0.05,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 7,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.02
+},
+{
+"src": "coded",
+"firm": "FF CTI 2-Step 100K",
+"plan": "",
+"fee": 82.35,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF The5ers High Stakes 100K",
+"plan": "",
+"fee": 81.75,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+3,
+3
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.005
+},
+{
+"src": "coded",
+"firm": "FF FXIFY 2-Phase Classic 100K",
+"plan": "",
+"fee": 89.85,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+4,
+4
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.25,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF Goat 1-Step 100K",
+"plan": "",
+"fee": 101.7,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF Goat 2-Step GOAT 100K",
+"plan": "",
+"fee": 72.0,
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"md": [
+0,
+0
+],
+"etr": [
+false,
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.04,
+"fdd": 0.1,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF Lark 1-Step Max 100K",
+"plan": "",
+"fee": 89.85,
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.05
+],
+"mx": [
+0.12
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.8,
+"fday": 0.05,
+"fdd": 0.12,
+"mode": [
+"every",
+14
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.01,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF Monevis 1-Step 100K",
+"plan": "",
+"fee": 57.75,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.85,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+7
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF PipFarm Classic 100K",
+"plan": "",
+"fee": 73.5,
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [
+0
+],
+"etr": [
+false
+],
+"trail": false,
+"split": 0.7,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+30
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF Atlas Instant 100K",
+"plan": "",
+"fee": 95.25,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"md": [],
+"etr": [],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.05,
+"mode": [
+"every",
+14
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.02,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF AquaFunded Instant Pro 50K",
+"plan": "",
+"fee": 91.5,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [],
+"etr": [],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"every",
+14
+],
+"cons": 0.2,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.0,
+"mp": 0.0
+},
+{
+"src": "coded",
+"firm": "FF TFW Rapid PRO 100K",
+"plan": "",
+"fee": 169.95,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"md": [],
+"etr": [],
+"trail": true,
+"split": 0.8,
+"fday": 0.03,
+"fdd": 0.06,
+"mode": [
+"ondemand",
+5,
+0.005,
+0.05
+],
+"cons": 0.0,
+"fd": 0,
+"buf": 0.0,
+"cap": 0.01,
+"mp": 0.01
+}
+]
