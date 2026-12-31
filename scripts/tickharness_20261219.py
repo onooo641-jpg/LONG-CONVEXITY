@@ -43,7 +43,10 @@ RUNS = {"a1": (dict(), "A1", 0, None, ""),
         "lb60p": (dict(InpLimitSec="60"), "LB60", 0, None, "#define PHASE_MS 1000\n"),
         "lb30c15p": (LB30C, "LB30_C1.5", 0, 1.5, "#define PHASE_MS 1000\n"),
         "lb60h2p": (LB60H2, "LB60", 1, None, "#define PHASE_MS 1000\n")}
-GUARD = {"wrongsize": (dict(InpAccountSize="1000000"), "A1", 0, None, "")}   # v1.39: $100,000 in the account, settings for $1,000,000: no trade
+HAND = "a trade placed by hand is in this account"
+SKIP = {"wrongsize": "account size does not fit the settings", "handopen": HAND, "handclosed": HAND}
+GUARD = {"wrongsize": (dict(InpAccountSize="1000000"), "A1", 0, None, ""),   # v1.39: $100,000 in the account, settings for $1,000,000: no trade
+         "handopen": (dict(), "A1", 0, None, "#define HAND_OPEN\n"), "handclosed": (dict(), "A1", 0, None, "#define HAND_CLOSED\n")}
 TWIN = {"lb60h2f": "lb60h2", "lb30c15f": "lb30c15", "lb60h2r": "lb60h2"}   # Addendum A safety runs vs their twin
 ORIG = ("a1", "lb60", "lb30c15", "lb60h2", "lb60h2f", "lb30c15f", "lb60h2r")
 SOFT_LINE = "CopyRates(_Symbol, PERIOD_M1, 1, 1, r)"
@@ -267,8 +270,8 @@ def compare(outdir: str, gotdir: str) -> None:
     for tag in GUARD:
         f = got / f"journal_{tag}.csv"
         j = pd.read_csv(f, dtype=str) if f.exists() else pd.DataFrame(columns=["event", "a"])
-        n = int(((j.event == "skip") & (j.a == "account size does not fit the settings")).sum())
-        print(f"v1.39 size guard ({tag}): {n} of {len(days)} days refused, orders sent {int((j.event == 'entry').sum())} -> "
+        n = int(((j.event == "skip") & (j.a == SKIP[tag])).sum())
+        print(f"v1.39 guard ({tag}): {n} of {len(days)} days refused, orders sent {int((j.event == 'entry').sum())} -> "
               f"{'PASS' if n == len(days) and not (j.event == 'entry').any() else 'FAIL'}")
 
 

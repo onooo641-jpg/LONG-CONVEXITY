@@ -118,12 +118,19 @@ double H_AccountInfoDouble(ENUM_ACCOUNT_INFO_DOUBLE p)
    return 0;
   }
 
-int    H_PositionsTotal() { return H_pos ? 1 : 0; }
-ulong  H_PositionGetTicket(int i) { return H_pos ? H_ticket : 0; }
-bool   H_PositionSelectByTicket(ulong t) { return H_pos && t == H_ticket; }
+// #define HAND_OPEN: a trade placed by hand (magic 0) is always open. #define HAND_CLOSED: one was opened and closed in the last half hour.
+#ifdef HAND_OPEN
+#define H_HAND 1
+#else
+#define H_HAND 0
+#endif
+ulong  H_sel = 0;
+int    H_PositionsTotal() { return (H_pos ? 1 : 0) + H_HAND; }
+ulong  H_PositionGetTicket(int i) { return i == 0 && H_HAND == 1 ? 7 : H_pos ? H_ticket : 0; }
+bool   H_PositionSelectByTicket(ulong t) { H_sel = t; return (H_HAND == 1 && t == 7) || (H_pos && t == H_ticket); }
 long   H_PositionGetInteger(ENUM_POSITION_PROPERTY_INTEGER p)
   {
-   if(p == POSITION_MAGIC) return H_posMagic;
+   if(p == POSITION_MAGIC) return H_sel == 7 ? 0 : H_posMagic;
    if(p == POSITION_TYPE) return H_dir > 0 ? POSITION_TYPE_BUY : POSITION_TYPE_SELL;
    if(p == POSITION_TIME_MSC) return H_openMs;
    return 0;
@@ -247,8 +254,21 @@ public:
   };
 
 bool   H_HistoryDealSelect(ulong t) { return true; }
+#ifdef HAND_CLOSED
+int    H_HistoryDealsTotal() { return 3; }                 // the first deposit, then the hand trade in and out
+#else
+int    H_HistoryDealsTotal() { return 1; }                 // the first deposit only
+#endif
+bool   H_HistorySelect(datetime a, datetime b) { return true; }
+ulong  H_HistoryDealGetTicket(int i) { return 1 + i; }
 long   H_HistoryDealGetInteger(ulong t, ENUM_DEAL_PROPERTY_INTEGER p)
   {
+   if(t >= 1 && t <= 3)
+     {
+      if(p == DEAL_TYPE) return t == 1 ? DEAL_TYPE_BALANCE : t == 2 ? DEAL_TYPE_BUY : DEAL_TYPE_SELL;
+      if(p == DEAL_ENTRY) return t == 3 ? DEAL_ENTRY_OUT : DEAL_ENTRY_IN;
+      if(p == DEAL_MAGIC) return 0;
+     }
    if(p == DEAL_MAGIC) return H_dealMagic;
    if(p == DEAL_ENTRY) return DEAL_ENTRY_OUT;
    if(p == DEAL_REASON) return H_dealReason;
@@ -281,6 +301,9 @@ void H_Sleep(int ms) {}
 #define HistoryOrderSelect     H_HistoryOrderSelect
 #define HistoryOrderGetInteger H_HistoryOrderGetInteger
 #define HistoryDealSelect      H_HistoryDealSelect
+#define HistoryDealsTotal      H_HistoryDealsTotal
+#define HistoryDealGetTicket   H_HistoryDealGetTicket
+#define HistorySelect          H_HistorySelect
 #define HistoryDealGetInteger  H_HistoryDealGetInteger
 #define HistoryDealGetDouble   H_HistoryDealGetDouble
 #define EventSetTimer          H_EventSetTimer

@@ -83,8 +83,8 @@ def test_same_trade_as_backtest(whole_day):
     keep = lambda *a, **k: "x"
     any_ = type("A", (), {"__getattr__": lambda s, n: "x"})()
     g = dict(NA=np.nan, isna=lambda x: x != x, v_time=None, v_hour=lambda *a: g["v_minutes"] // 60, v_minute=lambda *a: g["v_minutes"] % 60, v_indicator=keep, v_fill=keep, v_plot=keep,
-             v_input=NS(bool=lambda d, *a: d), v_timeframe=NS(period="1"), v_math=NS(abs=abs, max=max, min=min), v_barstate=NS(isconfirmed=True), v_position=any_,
-             v_str=NS(tostring=lambda x, f: format(x, ".1f" if "." in f else ".0f")), v_alertcondition=lambda c, n, m: alerts.append(n) if c else None,
+             v_input=NS(bool=lambda d, *a: d, float=lambda d, *a: d), v_timeframe=NS(period="1"), v_math=NS(abs=abs, max=max, min=min, floor=lambda x: x if x != x else math.floor(x)), v_barstate=NS(isconfirmed=True), v_position=any_,
+             v_str=NS(tostring=lambda x, f: format(x, f".{len(f.partition('.')[2])}f")), v_alertcondition=lambda c, n, m: alerts.append(n) if c else None,
              v_label=NS(new=lambda i, y, text, **k: labels.append((g["day"], text)) or 1), v_table=NS(new=keep, cell=lambda i, a, c, text, **k: box.__setitem__(g["day"], text)))
     g["v_color"] = type("C", (), {"__getattr__": lambda s, n: "c", "new": lambda s, *a: "c"})()
     g["v_plot"] = type("P", (), {"__call__": lambda s, *a: "p", "style_linebr": "l"})()
@@ -102,6 +102,9 @@ def test_same_trade_as_backtest(whole_day):
     print(f"\n{len(j)} days: entry same {np.isclose(j.px, j.e).sum()}, clean number same {np.isclose(j.eff, j.cl).sum()}, stop size within 2% {(abs(j.s / j.S - 1) < .02).sum()} (largest gap {abs(j.s / j.S - 1).max():.1%}); "
           f"result within half a stop {(abs(x - y) < .5).sum()}; another kind of ending {((x == -1) != (y == -1)).sum()}; half days without a closing label {(~k).sum()}; sums {x[k].sum():.1f} / {y.sum():.1f}")
     print(labels[-2:], box[max(box)], len(alerts))
+    plans = {d: x for d, x in labels if " lots " in x}
+    assert set(plans) == set(got) and all(float(x.split(" lots ")[1].split()[0]) == math.floor(140 / (got[d][1] * 20) * 100) / 100 for d, x in plans.items())   # FundingPips: 1 lot = $20 a point
+    print("lots shown:", min(float(x.split(" lots ")[1].split()[0]) for x in plans.values()), "to", max(float(x.split(" lots ")[1].split()[0]) for x in plans.values()))
     assert len(j) > 200 and np.allclose(j.px, j.e) and np.allclose(j.eff, j.cl)
     assert abs(j.s / j.S - 1).max() < .06                                 # the script's daily range includes the last five minutes, the bot's doesn't
     odd = [d for d in j.index[((x == -1) != (y == -1)) | ((x == 8) != (y == 8))]]            # stopped or target: the same days

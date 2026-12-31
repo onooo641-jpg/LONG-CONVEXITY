@@ -15,6 +15,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
   - Instead of your second try: 6.5 / 3.9 more accounts in 100 get paid, on average 32 / 17 days sooner. But 3% to 4% less money and $10 more of your own.
 - **PumpkinVine's "Micro $50K" for $50:** its own help page counts profit without the leverage. A 10% gain pays about $5.
 - **Firms that give the fee back or pay when you pass:** I read 190 firm pages. None is usable: too dear, not for Malaysia, or a rule the bot breaks.
+- **Joining the trade late when the PC was late:** on clean mornings a trade joined 15 minutes late keeps 65% / 17% of the result (market like 2016-23 / like 2024-26), half an hour late 48% / 3%. So the bot must be awake at 10:36pm; after 10:39pm it skips the evening.
 - **A third try with the last $21 of your $154:** only $2K to $5K accounts cost that little, and most don't allow bots or MT5. It would add less than 1% to the average first year.
 
 **Third search of 31 December: every other firm again, this time as a $10K account.** In December I had judged most firms as $100K accounts. So I read all 321 firms on a comparison site again and ran the 624 different $10K accounts that $154 can buy through your bot. None is usable instead of your plan, or as a better second try for the ten others.

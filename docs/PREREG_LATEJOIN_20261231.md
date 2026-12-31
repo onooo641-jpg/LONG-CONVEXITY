@@ -29,3 +29,20 @@ Otherwise the bot keeps skipping. No account simulation is needed: a joined even
 ## After a pass
 Bot: new input for the join window, the check "stop not touched since 9:36" from the 1-minute bars, everything else (spread, news minutes, size, daily limit)
 unchanged. START must then work at any time until the end of the window. Tick harness and Windows tests before it goes into the ZIP.
+
+## Results (31 Dec 2026)
+`docs/jx_runs/latejoin_20261231.txt`, 2,987 evenings; the on-time rows equal the simulators' own exactly.
+
+**FAIL.** What is left of the on-time result (J1), 2016-23 / 2024-26:
+| Minutes late | Clean mornings | All mornings |
+|---|---|---|
+| 4 | 66 / 89% | 110 / 71% |
+| 5 | 27 / 79% | 34 / 96% |
+| 10 | 79 / 34% | 113 / 22% |
+| 15 | 65 / 17% | 93 / -12% |
+| 20 | 51 / 11% | 84 / -16% |
+| 30 | 48 / 3% | 67 / -24% |
+| 60 | 11 / 0% | -13 / 11% |
+
+The registered window is 4 minutes (10 were needed). J2 (the on-time trade's own stop and target) is no better, J3 (joining even after the stop) neither.
+In today's market (2024-26) a trade joined 15 minutes late or more earns about nothing. The big days leave early. The bot keeps skipping when it is more than 3 minutes late.

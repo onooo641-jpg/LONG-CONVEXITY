@@ -60,7 +60,10 @@
 //| v1.39: no trade when the balance is far from InpAccountSize (below|
 //|   0.55x or above 1.9x): another account was logged in and START   |
 //|   has not set the bot up for it yet. No firm lets a real account  |
-//|   get there, so a normal day is not affected.                     |
+//|   get there, so a normal day is not affected. And no trade when a |
+//|   trade that isn't the bot's is open in the account or was opened |
+//|   in the last half hour (placed by hand on the phone): two at once|
+//|   could break the daily loss limit.                               |
 //| Own code by Jx's team; written for one account per terminal.     |
 //+------------------------------------------------------------------+
 #property copyright "LONG-CONVEXITY"
@@ -546,6 +549,25 @@ bool HasTraded()
    return false;
   }
 
+// v1.39: a trade in this account that isn't the bot's: still open, or opened in the last half hour
+bool HandTrade()
+  {
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong t = PositionGetTicket(i);
+      if(PositionSelectByTicket(t) && PositionGetInteger(POSITION_MAGIC) != InpMagic) return true;
+     }
+   if(!HistorySelect(TimeCurrent() - 1800, TimeCurrent() + 86400)) return false;
+   for(int i = HistoryDealsTotal() - 1; i >= 0; i--)
+     {
+      ulong tk = HistoryDealGetTicket(i);
+      long ty = HistoryDealGetInteger(tk, DEAL_TYPE);
+      if(tk != 0 && (ty == DEAL_TYPE_BUY || ty == DEAL_TYPE_SELL) && HistoryDealGetInteger(tk, DEAL_ENTRY) == DEAL_ENTRY_IN
+         && HistoryDealGetInteger(tk, DEAL_MAGIC) != InpMagic) return true;
+     }
+   return false;
+  }
+
 // v1.35: challenge risk for this morning; -1 = the inputs are not four numbers
 double ChalRisk(double clean)
   {
@@ -944,6 +966,7 @@ void TryEntry(datetime nyNow)
    double have = AccountInfoDouble(ACCOUNT_BALANCE);          // v1.39: these settings belong to an account of another size
    if(have < 0.55 * InpAccountSize || have > 1.9 * InpAccountSize)
      { Journal("skip", "account size does not fit the settings", DoubleToString(have, 2), DoubleToString(InpAccountSize, 2)); return; }
+   if(InpMode == 0 && HandTrade()) { Journal("skip", "a trade placed by hand is in this account"); return; }
 
    string days[]; double rng[], op[], sc[];
    int n = RthRanges(InpRangeDays * 2 + 15, days, rng, op, sc, sigMin);
