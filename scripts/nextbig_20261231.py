@@ -222,7 +222,7 @@ def g5(n, O, show=None, sd=range(3007, 3011)):
         ok.append(good and T_[C4[0]][1 + m][0] >= 1.05 * T_[C4[0]][0][0])
     print(sum(ok), "of", len(names), "meet every bar in all four cases\naverage / typical / points below zero / points of years with at least $500, for", ", ".join(f"{q} {'weak' if e == 'weak' else 'normal'}" for q, e in C4))
     miss = lambda m: sum(max(0., 100 * (1 - y[1] / x[1])) + 5 * max(0., y[2] - x[2] - .5) + 5 * max(0., x[3] - 2 - y[3]) for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4))
-    for m in sorted(range(len(names)), key=lambda m: (-ok[m], -T_[C4[0]][1 + m][0]) if not show else (-ok[m], miss(m)))[:show]:
+    for m in sorted(range(len(names)), key=lambda m: (not ok[m], -T_[C4[0]][1 + m][0]) if not show else (not ok[m], miss(m)))[:show]:
         print(f"{'OK ' if ok[m] else '   '}{names[m]:82s}" + " | ".join(f"{y[0] / x[0] - 1:+4.0%} {y[1] / x[1] - 1:+5.0%} {y[2] - x[2]:+4.1f} {y[3] - x[3]:+5.1f}" for x, y in ((T_[c][0], T_[c][1 + m]) for c in C4)))
 
 
