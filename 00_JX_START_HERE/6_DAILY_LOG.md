@@ -3,6 +3,11 @@
 Newest day first. Days are UTC, so late work can be the next morning in Malaysia.
 Every figure is from a backtest. **Don't add the days together:** each day used the settings and checks of that day, and some older figures were corrected later. The current numbers are on the [dashboard](1_DASHBOARD.md).
 
+## 31 Dec
+
+- **TradingView script fixed.** The old one drew the stop too far away; the new one runs on your phone and shows the 30 Dec trade as stopped at 60 points.
+- **How long until RM10,000 a month?** Not in the first year. Growing at Audacity after that, the middle case is about 22 to 27 months ([table](1_DASHBOARD.md#how-long-until-rm10000-a-month-31-dec)).
+
 ## 30 Dec
 
 - **Fourth search: the first year again, all three goals.** Result: one sure gain, a cheaper way to get paid. No trading idea passed, so the bot's settings stay as they are.

@@ -28,6 +28,19 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 
 First figure: a market like 2016-23, second: like 2024-26. "Below zero" means both tries failed: you lose about $148 and stop. Backtest, 57% of the edge. The 2029 and 2030 figures count on Audacity paying a $100K account 5 to 6 times a year, typically $8,000 to $10,000 each time and now and then over $20,000. Nobody can promise that.
 
+### How long until RM10,000 a month? (31 Dec)
+From the first $154, with one account that grows after one year. RM10,000 is about $2,400 at RM4.17. "Reached" means half a year with that much a month on average, after fees.
+
+| After one year you grow at | Reached within 2 years | Within 3 years | Middle case |
+|---|---|---|---|
+| Audacity, full size | 44% / 64% | 64% / 86% | 27 / 22 months |
+| Audacity, half the trade size | 26% / 30% | 48% / 65% | over 3 years / 30 months |
+| FundingPips | 17% / 18% | 43% / 45% | over 3 years |
+
+- **In the first year: never.** The average is about $170 to $390 a month.
+- **It isn't a salary.** Even in the third year only 35-42% / 63-66% of the half years at Audacity reach it. Accounts fail and start again.
+- One of the open points is whether Audacity accepts trades that big ([details](#new-on-30-december-a-better-second-year)).
+
 ### What changes later, and when
 **The PC does this by itself.** It shows what to do in `BOT STATUS.txt` and, if you switch it on, on your phone ([how](2_BOT_SETUP.md)).
 
