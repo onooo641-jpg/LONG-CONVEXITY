@@ -1,0 +1,9 @@
+base: v2 start, head 77828848
+base: loaded 67914 cached positions
+base: recalibrated 1069 cached positions
+base: positions ready: 67914 users, 18993 with debt
+base: reopened 273 recorded unhealthy episodes
+base: head 77830944 cycles 35 debtors 18992 cand 333 last_cycle 10701 ms rpc ok/err 438/7
+base: head 77832495 cycles 73 debtors 18992 cand 332 last_cycle 7705 ms rpc ok/err 762/13
+base: head 77834007 cycles 110 debtors 18992 cand 332 last_cycle 5980 ms rpc ok/err 1073/20
+base: loop error https://base.api.pocket.network: {'code': -32602, 'message': 'block range extends beyond current head block: requested 77834540, head 77834460'}
