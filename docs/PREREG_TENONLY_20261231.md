@@ -78,3 +78,37 @@ propfirmmap.com lists 322 firms; the saved pages behind part (a) covered 143 of 
 Their pages are read now and every $9-12.5K row goes through **the same stage 1** (same seeds, histories, 18 settings and bar) and the same desk check. Futures firms drop out by themselves (no such rows).
 Programmes that the ten accounts, plan C or an earlier $10K test already cover (SAMEFIRM, NEXTFIRM, TENONLY part b) are not judged a second time; a row whose listed rules or price are clearly better than the ones tested is looked at again.
 Stage 2 for anything that survives: exactly the FXC procedure (settings on seeds 2991-2992, judged on 2993-3000).
+
+## Results (31 Dec)
+**Stage 2, FXC Funded One Phase $10K** (`tenonly_s2_20261231.txt`, second run identical): chosen 2.4% in the challenge, 1.0% before the first payout, 1.4% after it, no wait. Against plan C on the same 4,000 histories a cell:
+
+| | average first year | paid | day of the first payout | own cash | below zero | level with plan C if FXC pays in |
+|---|---|---|---|---|---|---|
+| 2016-23 slow | 2,826 -> 3,342 (+18%) | 73 -> 84% | 85 -> 46 | 115 -> 81 | 28 -> 19% | 85% of the cases |
+| 2016-23 quick | 3,280 -> 3,552 (+8%) | 73 -> 84% | 78 -> 43 | 116 -> 82 | 28 -> 19% | 92% |
+| 2024-26 slow | 4,008 -> 4,423 (+10%) | 89 -> 95% | 71 -> 42 | 103 -> 68 | 11 -> 6% | 91% |
+| 2024-26 quick | 4,340 -> 4,671 (+8%) | 88 -> 95% | 65 -> 36 | 104 -> 68 | 12 -> 7% | 93% |
+
+Winners -10%: +15 to +36%; no edge: +40 to +80%. The first payout is smaller: typically $295 / $211 against $465 / $447 (`tenonly_first_20261231.txt`). **On paper a pass in every cell.**
+
+**Why it is not adopted:**
+1. Rule 13 allows "maximum 40% equity in one position". At 1.0% risk the bot's position is typically 6.8 times the account, at 2.4% 16 times (`tenonly_facts_20261231.txt`). That fits only if the rule means margin and the index has 1:100. At 1:20 (at most 8 times the account) the first year is 2,527 / 3,077 against 2,802 / 4,005 for plan C, at 1:10 1,129 / 1,159 (`tenonly_s2cap_20261231.txt`). FXC does not publish its index leverage.
+2. Payouts: a Trustpilot reviewer names @Funded_FXC and says a payout was refused for more than 40% of equity in use, although the firm's moderator had said the rule applies only to the funded phase; on FXC's own profile two more report refused payouts without a reason, one reports a payout within 3 hours. Trustpilot has restricted the profile (propfirmmap: grade D, trust 0 of 100). No independent payout proof found in five searches.
+3. Rule 50 (no bigger size after a loss) would need a change in the bot.
+By the rule above ("a firm whose payouts I cannot confirm is not put into Jx's plan") and the desk criterion "documented non-payment" it is closed. Uses B and C were not run.
+
+**Amendment 1** (`tenonly_pages_20261231.txt`, `tenonly_s1d_20261231.txt`): 190 pages, 507 accounts at 136 firms; 446 rule sets not screened before, 100 cost more than $154, 346 screened, 58 went on. Desk check of the 58 (page text, saved official pages, notes of 16-24 December); each is closed by at least one of:
+
+| Reason | Programmes |
+|---|---|
+| Bots banned, or banned once funded | Next Level Instant Flex $20 (also best day 15%, $100 a day), Phoenix, Maven (3), Funded Profit, Instant Funding (2), OneFunded, Alpha Trader, WenCrypto, Fundedbit, FundedTrade, Altura; OneStopProp, Top One Trader Nova, Orion Nova (only in the challenge) |
+| Best day at most 10-20% of the profit | SFX, 100X Club, Capital Mint (2), AquaFunded Instant (2), Hantec Instant24, Orion Nova, Tradovault, **WSFunded POWER** ($9.99 + $76: 20% once funded, official FAQ), TX3 |
+| No MT5, or the wrong market | PumpkinVine (7), Firewood, Pipster, Oracle and Altura (prediction markets), Humbprop, WeMasterTrade (now cTrader) |
+| Refused payouts on record | WeMasterTrade ($11,280 refused), Pipstone (2.0 on 587 reviews; also 1% open-loss limit, 60 seconds), Hex |
+| One try only, so own cash above plan C's | Funded Daily $142, Capital Mint $143, Funded Profit $129, PropXP $125, Dolvero $129, OneFunded $139, Goat $138, Blueberry Instant Lite $125, 100X $119, Humbprop $119 |
+| Typical year a loss even on the screen's assumptions | Evercrest, Hex (2), OneStopProp, AquaFunded Instant Pro, Tradovault, Oracle |
+| Buffer of 5-8% stays in | Hydra (2) |
+| Other | FundYourFX (1% profit on ten days in a row), AquaFunded 2-Step and 1-Step (Malaysia: instant accounts only), FundingPips Zero (tested 24-30 December) |
+
+**Verdict: no pass.** 624 different programmes that $154 can buy, at all 321 firms on propfirmmap.com and those read on their own sites. One is better on paper and is not usable. Plan C and the ten other accounts stay as they are; no better second try for the ten either.
+Also looked up: cashback sites give 2-5% of a fee (at most about $3 a try, paid later).

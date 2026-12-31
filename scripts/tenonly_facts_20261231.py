@@ -22,3 +22,8 @@ if __name__ == "__main__":
             last, lost = x, p < 0
         r = np.array(lots) / want
         print(n, len(k), "clean mornings | lots kept:", f"average {r.mean():.3f}, lowest tenth {np.quantile(r, .1):.3f}", "| held 10 min:", None if ex is None or ent is None else f"{np.mean((ex - ent)[k] >= 10):.0%}, of the losing ones {np.mean((ex - ent)[k][pts[k] < 0] >= 10):.0%}")
+    k = np.flatnonzero((eff >= .5) & (S > 0))
+    size = np.array(t["px"], float)[k] / S[k]
+    for r in (.01, .014, .024):
+        x = .95 * r * size
+        print(f"risk {r:.1%}: position typically {np.median(x):.1f} x the account, highest tenth {np.quantile(x, .9):.1f} x | above 40% of equity as margin at 1:100 {np.mean(x > 40):.0%}, 1:50 {np.mean(x > 20):.0%}, 1:20 {np.mean(x > 8):.0%}, 1:10 {np.mean(x > 4):.0%}; as the position's full value (0.4 x) {np.mean(x > .4):.0%}")

@@ -1,0 +1,11634 @@
+[
+{
+"src": "page31dec",
+"firm": "100xclub",
+"plan": "The Pro Choice (2-Step)",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "100xclub",
+"plan": "The Fast Track (1-Step)",
+"fee": 109.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "100xclub",
+"plan": "Instant Access (Instant Funding)",
+"fee": 119.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "10four",
+"plan": "2-Stage Perpetuals",
+"fee": 100.0,
+"code": [
+70.0,
+"10FOUR"
+],
+"act": 0.0,
+"tg": [
+0.05,
+0.1
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "10four",
+"plan": "1-Stage Perpetuals",
+"fee": 109.0,
+"code": [
+76.3,
+"10FOUR"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "alphacapitalgroup",
+"plan": "Alpha Pro 10%",
+"fee": 77.0,
+"code": [
+53.9,
+"30SIX"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "alphacapitalgroup",
+"plan": "Alpha One 10%",
+"fee": 87.0,
+"code": [
+60.9,
+"30SIX"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "alphacapitalgroup",
+"plan": "Alpha Swing",
+"fee": 147.0,
+"code": [
+102.9,
+"30SIX"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "alphatrader",
+"plan": "50K from $179.60 $100K from $320 $200K from $640 $300K from $960 $400K from $1,280 1 Step",
+"fee": 95.0,
+"code": [
+38.0,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "alphatrader",
+"plan": "2 Steps",
+"fee": 120.0,
+"code": [
+48.0,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.04
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.05,
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "alphatrader",
+"plan": "Instant",
+"fee": 149.0,
+"code": [
+59.6,
+"XMAS"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "alturafunded",
+"plan": "Pro",
+"fee": 49.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+1.0
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "The fee is refunded with your first payout. To pass you need 15 settled picks across 5 different markets. Payouts are capped at $2,500 or 10% of the account size, whichever is higher, in any 30 days.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "aquafunded",
+"plan": "2 Step Pro",
+"fee": 39.0,
+"code": [
+25.35,
+"NEWYEAR"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "aquafunded",
+"plan": "1 Step Turbo",
+"fee": 44.0,
+"code": [
+28.6,
+"NEWYEAR"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "aquafunded",
+"plan": "2 Steps Elite (8% Target)",
+"fee": 53.85,
+"code": [
+35.0,
+"NEWYEAR"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.12,
+0.12
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "aquafunded",
+"plan": "2 Step Standard",
+"fee": 76.46,
+"code": [
+49.7,
+"NEWYEAR"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "aquafunded",
+"plan": "Instant Standard",
+"fee": 78.0,
+"code": [
+50.7,
+"NEWYEAR"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "aquafunded",
+"plan": "Instant Pro",
+"fee": 86.66,
+"code": [
+56.33,
+"NEWYEAR"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "aquafunded",
+"plan": "1 Step (9% Target)",
+"fee": 96.93,
+"code": [
+63.0,
+"NEWYEAR"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "aquafunded",
+"plan": "1 Step Flex (10% Target)",
+"fee": 107.7,
+"code": [
+70.01,
+"NEWYEAR"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.12
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "aquafunded",
+"plan": "Instant Flex",
+"fee": 225.0,
+"code": [
+146.25,
+"NEWYEAR"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "arlier",
+"plan": "1-Step",
+"fee": 79.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"split": 0.9,
+"trail": true,
+"notes": "The fee is not refunded. First Reward 14 days after the first trade on the Arlier Account, then on request.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "arlier",
+"plan": "2-Step",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "The fee is refunded with the first approved Reward. First Reward 14 days after the first trade on the Arlier Account, then on request.",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "arlier",
+"plan": "2-Step Flex",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "The fee is refunded with the first approved Reward. First Reward 14 days after the first trade on the Arlier Account, then on request. News trading and weekend holding stay allowed once funded.",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "atmosfunded",
+"plan": "Standard",
+"fee": 94.0,
+"code": [
+61.1,
+"WELCOME"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Drawdown type: Static. Min trading days: 3 days. Consistency rule: No. Reward cycle: 14 Days.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "atmosfunded",
+"plan": "Standard",
+"fee": 124.0,
+"code": [
+80.6,
+"WELCOME"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": true,
+"notes": "Drawdown type: Trailing. Trailing lock-on: Yes. DD lock on payout: Yes. Consistency rule: 20%. Reward cycle: 14 Days.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "atmosfunded",
+"plan": "Nova",
+"fee": 5.0,
+"code": [
+3.25,
+"WELCOME"
+],
+"act": 79.0,
+"tg": [
+0.05
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": true,
+"notes": "1 phase, no minimum trading days, no consistency rule. No time limit. On-demand payouts once funded. After passing, a one-time activation fee unlocks the funded account.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "bemfunding",
+"plan": "BEM One",
+"fee": 89.0,
+"code": [
+62.3,
+"ONE"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "BEM-One: Reward on Demand (instant withdrawal), challenge refund on first payout, 1:30 leverage",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "bemfunding",
+"plan": "2 Steps",
+"fee": 95.0,
+"code": [
+66.5,
+"ONE"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "BEM Extended: weekly reward cycle, unlimited time, challenge refund on first payout",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "bemfunding",
+"plan": "BEM Classic",
+"fee": 99.0,
+"code": [
+69.3,
+"ONE"
+],
+"act": 0.0,
+"tg": [
+0.09,
+0.045
+],
+"day": [
+0.045,
+0.045
+],
+"mx": [
+0.09,
+0.09
+],
+"split": 0.8,
+"trail": false,
+"notes": "BEM Classic Normal: weekly reward cycle, unlimited time, challenge refund on first payout",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "bemfunding",
+"plan": "BEM Classic Swing",
+"fee": 155.0,
+"code": [
+108.5,
+"ONE"
+],
+"act": 0.0,
+"tg": [
+0.09,
+0.045
+],
+"day": [
+0.045,
+0.045
+],
+"mx": [
+0.09,
+0.09
+],
+"split": 0.8,
+"trail": false,
+"notes": "BEM Classic Swing: weekly reward cycle, unlimited time, challenge refund on first payout",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "bidsasksfunded",
+"plan": "Starter",
+"fee": 65.0,
+"code": [
+48.75,
+"XMAS25"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.9,
+"trail": false,
+"notes": "The fee is not refunded. Counted profit per Reward is capped at 5% of the account.",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "bidsasksfunded",
+"plan": "Two-Step",
+"fee": 79.0,
+"code": [
+59.25,
+"XMAS25"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "The fee comes back with the first Reward, as trading credit that cannot be withdrawn and expires after 30 days. Counted profit per Reward is capped at 5% of the account.",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "bidsasksfunded",
+"plan": "One-Step",
+"fee": 109.0,
+"code": [
+81.75,
+"XMAS25"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "The fee is not refunded. Counted profit per Reward is capped at 5% of the account.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "bitavix",
+"plan": "Two-Step",
+"fee": 139.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "The 80% split applies to the first payout, then rises 5% with each payout up to 90%. The fee is refunded once the funded account has made 8% profit. No reset.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "bitavix",
+"plan": "One-Step",
+"fee": 189.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "The 80% split applies to the first payout, then rises 5% with each payout up to 90%. The fee is refunded once the funded account has made 8% profit. No reset.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "bitfunded",
+"plan": "1-Step Express Starter",
+"fee": 49.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "bitfunded",
+"plan": "2-Step Challenge Starter",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "bitfunded",
+"plan": "1-Step Challenge Starter",
+"fee": 149.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "bitfunded",
+"plan": "Instant Funding Starter",
+"fee": 449.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.6,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "blueberryfunded",
+"plan": "2-Step",
+"fee": 70.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Two phases. Lower targets. Broad account range.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "blueberryfunded",
+"plan": "Elite Prime 2-Step",
+"fee": 112.0,
+"code": [
+78.4,
+"PRIME30"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Premium challenge with the tightest drawdown control.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "blueberryfunded",
+"plan": "1-Step",
+"fee": 83.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "One evaluation. Prove it once, get funded.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "blueberryfunded",
+"plan": "Flex 1-Step",
+"fee": 155.0,
+"code": [
+108.5,
+"FLEX30"
+],
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.03
+],
+"mx": [
+0.12
+],
+"split": 0.85,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "blueberryfunded",
+"plan": "Instant Lite",
+"fee": 125.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": false,
+"notes": "Smaller accounts, lower barrier. Get in and grow.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "blueberryfunded",
+"plan": "Instant Elite",
+"fee": 400.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Skip evaluation entirely. Start trading funded immediately.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "blueguardian",
+"plan": "1 Step Nano",
+"fee": 38.66,
+"code": [
+23.2,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 1.0,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "blueguardian",
+"plan": "1 Step Standard",
+"fee": 66.0,
+"code": [
+39.6,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.85,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "blueguardian",
+"plan": "2 Step Standard",
+"fee": 75.0,
+"code": [
+45.0,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.85,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "blueguardian",
+"plan": "Instant Standard",
+"fee": 100.0,
+"code": [
+60.0,
+"XMAS"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "breakout",
+"plan": "Turbo",
+"fee": 40.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "breakout",
+"plan": "Pro",
+"fee": 65.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "breakout",
+"plan": "Classic",
+"fee": 85.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "bridgefunded",
+"plan": "1-Step Challenge",
+"fee": 97.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "One-phase evaluation. Homepage plan table: Goal 10%, Daily Draw-Down Limit 3%, Overall DD Limit 6%, 'Consitensy Score' No. /faq/1-step-challenge/ states the same 10% target, a 3% daily loss limit on the higher of starting equity or balance resetting 00:00 UTC, and a 6% maximum loss limit against initial account size. Reward split 80%, requestable every 14 days after the first trade; minimum payout 1% of initial balance. Minimum trading days conflict (1 vs 3), left null.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "brightfunded",
+"plan": "Perps BrightLite",
+"fee": 58.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "Daily payouts starting 24 hours after the first funded trade, from 1% of the account. No consistency rule. The buyer can change target, loss limits and split, and the price moves with each choice.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "brightfunded",
+"plan": "Instant",
+"fee": 85.0,
+"code": [
+59.5,
+"BRIGHT27"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payout on request after 5 profitable days of 0.5% each, with a 3% buffer kept in the account. Minimum payout 1% of the account size. No weekend holding. A paid add-on raises the split to 100%.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "brightfunded",
+"plan": "2-Step Bright",
+"fee": 87.0,
+"code": [
+60.9,
+"BRIGHT27"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "First payout 14 days after the first funded trade, then every 14 days, or every 7 days with a paid add-on. No buffer and no minimum payout. A paid add-on raises the split to 90%.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "brightfunded",
+"plan": "1-Step Daily",
+"fee": 97.0,
+"code": [
+67.9,
+"BRIGHT27"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "Payouts any trading day, for the profit above a 1% buffer. No minimum or maximum payout. A paid add-on raises the split to 90%. The fee is refunded only with a paid add-on.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "brightfunded",
+"plan": "Perps BrightClassic",
+"fee": 108.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "Daily payouts starting 24 hours after the first funded trade, from 1% of the account. No consistency rule. The buyer can change target, loss limits and split, and the price moves with each choice.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "capitalmintmarkets",
+"plan": "Minty Flash (limited-time promo)",
+"fee": 36.0,
+"code": [
+32.4,
+"PROPMAP"
+],
+"act": 0.0,
+"tg": [
+0.04
+],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "capitalmintmarkets",
+"plan": "Mint Precision (1-Step Challenge)",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "capitalmintmarkets",
+"plan": "Mint Ascend (2-Step Challenge)",
+"fee": 110.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "capitalmintmarkets",
+"plan": "Mint Sprint (1-Step Challenge)",
+"fee": 119.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "capitalmintmarkets",
+"plan": "Mint Vault (Instant Funding)",
+"fee": 143.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "capitalmintmarkets",
+"plan": "Mint Direct (Instant Funding)",
+"fee": 149.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "capitalmintmarkets",
+"plan": "Mint Freedom+ (Instant Funding - MT5)",
+"fee": 225.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": true,
+"notes": "Mint Freedom+ MT5 - instant funded, no evaluation, 7 qualifying trading days (>=0.6% profit/day) before first payout, 5% profit cap per payout cycle",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "capitalmintmarkets",
+"plan": "Mint Freedom+ (Instant Funding - Match Trader)",
+"fee": 225.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": true,
+"notes": "Mint Freedom+ Match Trader - instant funded, no evaluation, 7 qualifying trading days (>=0.6% profit/day) before first payout, 5% profit cap per payout cycle",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "citytradersimperium",
+"plan": "10K 1-Step Challenge",
+"fee": 79.0,
+"code": [
+55.3,
+"NYCTI2027"
+],
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.05
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "1-Step evaluation. 5% trailing drawdown, no daily drawdown limit. 8% profit target. 3 min profitable days. First withdrawal in 7 days.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "citytradersimperium",
+"plan": "10K 2-Step Challenge",
+"fee": 99.0,
+"code": [
+89.1,
+"PROPFIRMMAP"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "2-Step evaluation. 10% total drawdown, 5% daily drawdown limit. Phase 1: 10% target, Phase 2: 5% target. 3 min profitable days. First withdrawal in 7 days.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "citytradersimperium",
+"plan": "Instant Funding",
+"fee": 259.0,
+"code": [
+233.1,
+"PROPFIRMMAP"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "Straight-to-funded, no challenge phase. Profit target to scale (no strict pass/fail target). No daily drawdown limit. First withdrawal in 5 days.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "citytradersimperium",
+"plan": "Direct Funding",
+"fee": 399.0,
+"code": [
+359.1,
+"PROPFIRMMAP"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Elite direct-funding tier. No challenge phase. Profit target to scale. No daily drawdown limit. First withdrawal in 5 days.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "coinprop",
+"plan": "Booster Advanced",
+"fee": 44.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "coinprop",
+"plan": "Signature Advanced",
+"fee": 98.0,
+"code": [
+63.7,
+"SANTA35"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "coinprop",
+"plan": "Instant",
+"fee": 200.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "cointracts",
+"plan": "Grow $10K 2-Step",
+"fee": 89.0,
+"code": [
+71.2,
+"start20"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "cointracts",
+"plan": "Grow $10K 1-Step",
+"fee": 119.0,
+"code": [
+95.2,
+"start20"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "cryptofundtrader",
+"plan": "1 Step",
+"fee": 80.0,
+"code": [
+64.0,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "cryptofundtrader",
+"plan": "2 Steps",
+"fee": 110.0,
+"code": [
+88.0,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "cryptofundtrader",
+"plan": "Instant",
+"fee": 475.0,
+"code": [
+380.0,
+"XMAS"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "cryptostreet",
+"plan": "om $98 $25K from $280 $50K from $450 $100K from $950 $200K from $2,000 Two-Step Challenge",
+"fee": 98.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.09,
+0.09
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "cryptostreet",
+"plan": "One-Step Challenge",
+"fee": 160.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "dnafunded",
+"plan": "2-Phase Evaluation",
+"fee": 79.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "dnafunded",
+"plan": "1-Phase Evaluation",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "dnafunded",
+"plan": "Rapid Challenge (10-Day)",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "dnafunded",
+"plan": "Instant Funding",
+"fee": 309.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "dolvero",
+"plan": "CFD Classic 2-Step $10K",
+"fee": 99.0,
+"code": [
+69.3,
+"PROPFIRMMAP30"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "dolvero",
+"plan": "Crypto Challenge 2-Step $10K",
+"fee": 99.0,
+"code": [
+69.3,
+"PROPFIRMMAP30"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "dolvero",
+"plan": "CFD 1-Step Instant Evaluation $10K",
+"fee": 129.0,
+"code": [
+90.3,
+"PROPFIRMMAP30"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "dolvero",
+"plan": "Crypto 1-Step Instant Evaluation $10K",
+"fee": 129.0,
+"code": [
+90.3,
+"PROPFIRMMAP30"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "e2tprop",
+"plan": "2 Steps",
+"fee": 98.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.03
+],
+"mx": [
+0.08,
+0.05
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "e2tprop",
+"plan": "Instant",
+"fee": 300.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.05
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "e8markets",
+"plan": "E8 One",
+"fee": 88.0,
+"code": [
+57.2,
+"SANTA"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "elitesfunding",
+"plan": "rom $95 $25K from $209 $50K from $299 $100K from $499 $200K from $949 Standard Evaluation",
+"fee": 95.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"fday": 0.05,
+"fdd": 0.1,
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "elitesfunding",
+"plan": "Express Challenge",
+"fee": 105.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"fday": 0.03,
+"fdd": 0.06,
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "elitesfunding",
+"plan": "Instant Funding",
+"fee": 157.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 10
+},
+{
+"src": "page31dec",
+"firm": "elitetraderfunding",
+"plan": "27.70 $50K from $74.70 $100K from $99.70 $150K $34.70 All 1 step Instant 10K Mini Inferno",
+"fee": 357.0,
+"code": [
+35.7,
+"JINGLE90"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.15
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "elitetraderfunding",
+"plan": "10K EOD Fast Track Eval",
+"fee": 57.0,
+"code": [
+5.7,
+"JINGLE90"
+],
+"act": 87.0,
+"tg": [
+0.2
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "elitetraderfunding",
+"plan": "10K Static Fast Track Eval",
+"fee": 77.0,
+"code": [
+7.7,
+"JINGLE90"
+],
+"act": 87.0,
+"tg": [
+0.2
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "elitetraderfunding",
+"plan": "10K Static Eval",
+"fee": 147.0,
+"code": [
+14.7,
+"JINGLE90"
+],
+"act": 87.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "evercrestfunding",
+"plan": "2-Step Core 10K",
+"fee": 58.33,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "evercrestfunding",
+"plan": "One Step Standard 10K",
+"fee": 64.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "evercrestfunding",
+"plan": "2-Step Plus 10K",
+"fee": 68.33,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "evercrestfunding",
+"plan": "One Step Plus 10K",
+"fee": 79.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "evercrestfunding",
+"plan": "Instant Standard 10K",
+"fee": 104.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "evercrestfunding",
+"plan": "Instant Static 10K",
+"fee": 129.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "evercrestfunding",
+"plan": "Instant Plus 10K",
+"fee": 260.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.05
+],
+"split": 0.7,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "evertrader",
+"plan": "$25K from $158.90 $50K from $235.90 $100K from $389.90 $200K from $763 2 Phase Evaluation",
+"fee": 109.0,
+"code": [
+76.3,
+"90ET"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "evertrader",
+"plan": "1 Phase Evaluation",
+"fee": 109.0,
+"code": [
+76.3,
+"90ET"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fintokei",
+"plan": "SwiftTrader $10K",
+"fee": 89.0,
+"code": [
+71.2,
+"BLACKFRIDAY20"
+],
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"split": 0.9,
+"trail": false,
+"notes": "SwiftTrader - fastest path to payout, single phase, min profit per payout +3%, min 5 max unlimited trading days, max risk on any single open trade -3%, instant payouts. Performance reward ratio not published on the programs page.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "fintokei",
+"plan": "ProTrader $10K",
+"fee": 99.0,
+"code": [
+79.2,
+"BLACKFRIDAY20"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "ProTrader - flagship program, min 3 profitable days max unlimited trading days, 80% initial performance reward, instant payouts",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "fintokei",
+"plan": "ProTrader $10K Swing",
+"fee": 119.0,
+"code": [
+95.2,
+"BLACKFRIDAY20"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "firewoodfunded",
+"plan": "FirewoodFunded 2-Phase",
+"fee": 62.0,
+"code": [
+43.4,
+"FIREWOOD30"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.06,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"fday": 0.02,
+"fdd": 0.03,
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "firewoodfunded",
+"plan": "FirewoodFunded FastTrack 1-Phase",
+"fee": 79.0,
+"code": [
+55.3,
+"FIREWOOD30"
+],
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"fday": 0.02,
+"fdd": 0.03,
+"md0": 15
+},
+{
+"src": "page31dec",
+"firm": "firewoodfunded",
+"plan": "FirewoodFunded Instant",
+"fee": 83.0,
+"code": [
+58.1,
+"FIREWOOD30"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "ftmo",
+"plan": "1-Step FTMO Challenge",
+"fee": 79.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"split": 0.9,
+"trail": true,
+"notes": "$10,000 1-Step FTMO Challenge - Standard account",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "ftmo",
+"plan": "2-Step FTMO Challenge",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "$10,000 FTMO Challenge - Standard or Swing account, 100% refund of initial fee on first reward",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "ftmo",
+"plan": "FTMO Instant Account",
+"fee": 339.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "ftmous",
+"plan": "89 $25K from $229 $50K from $359 $100K from $463 $200K from $1,149 FTMO Challenge: 1-Step",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "ftmous",
+"plan": "FTMO Challenge: 2-Step",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "ftuk",
+"plan": "Instant Funding $10K",
+"fee": 179.0,
+"code": [
+94.87,
+"EXTRA47"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "ftuk",
+"plan": "Flex Challenge $10K (Pay After You Pass)",
+"fee": 9.0,
+"code": null,
+"act": 98.0,
+"tg": [
+0.04
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "funded7",
+"plan": "Instant Funding",
+"fee": 574.8,
+"code": [
+431.1,
+"OCT25"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "fundedacademy",
+"plan": "2-Step Standard $10K",
+"fee": 89.99,
+"code": null,
+"act": 0.0,
+"tg": [
+0.07,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedacademy",
+"plan": "2-Step Pro Flex $10K",
+"fee": 89.99,
+"code": null,
+"act": 0.0,
+"tg": [
+0.07,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "fundedacademy",
+"plan": "1-Step $10K",
+"fee": 92.88,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.85,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "fundedbit",
+"plan": "2-Phase $10K",
+"fee": 62.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "fundedbit",
+"plan": "1-Phase $10K",
+"fee": 69.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "fundedbit",
+"plan": "Fast Track $10K",
+"fee": 5.0,
+"code": null,
+"act": 79.0,
+"tg": [
+0.05
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 1.0,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "fundedcore",
+"plan": "PRO 2.0 $10K",
+"fee": 75.0,
+"code": [
+60.0,
+"WELCOME20"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "fundedcore",
+"plan": "PRO $10K",
+"fee": 80.0,
+"code": [
+64.0,
+"WELCOME20"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "fundedcore",
+"plan": "Instant Lite $10K",
+"fee": 120.0,
+"code": [
+96.0,
+"WELCOME20"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundeddaily",
+"plan": "2 Step Challenge",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Two-step evaluation with no time limit; both steps must be passed in order. No free reset is available on this program. Once funded, payout-eligible profit is capped at 5% of the account balance per 14-day cycle.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "fundeddaily",
+"plan": "1 Step Challenge",
+"fee": 109.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "Single-step evaluation with no time limit and one free reset if the funded account is lost to a rule breach within the first 10 days. Once funded, payout-eligible profit is capped at 5% of the account balance per 14-day cycle.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "fundeddaily",
+"plan": "Instant Funding Pro",
+"fee": 122.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "No profit target: the account is funded from day one with no evaluation phase. Payout-eligible profit is capped at 5% of the account balance per 14-day cycle, and profit above the cap is not payable and does not carry forward.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundeddaily",
+"plan": "Instant Funding",
+"fee": 142.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "No profit target: the account is funded from day one with no evaluation phase. Payout-eligible profit is capped at 5% of the account balance per 14-day cycle, and profit above the cap is not payable and does not carry forward.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedfast",
+"plan": "FundedFast 2-Phase $10K",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Entry fee $99 refunded on first payout; min 3 trading days per phase; leverage 1:100; no time limit",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedfast",
+"plan": "FundedFast 1-Phase $10K",
+"fee": 119.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Entry fee $119 refunded on first payout; min 3 trading days; leverage 1:100; no time limit",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedforge",
+"plan": "Two Step Assessment",
+"fee": 79.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.1
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.75,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedforge",
+"plan": "Two Step Crypto Assessment",
+"fee": 90.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.09,
+0.09
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedforge",
+"plan": "One Step Assessment",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.75,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedforge",
+"plan": "One Step Crypto Assessment",
+"fee": 100.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedforge",
+"plan": "Instant Funding LITE",
+"fee": 160.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedforge",
+"plan": "Instant Funding",
+"fee": 336.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundednext",
+"plan": "Stellar Lite $10K",
+"fee": 59.99,
+"code": [
+55.79,
+"PFMap"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "Funded & Reward Rules: Daily Loss Limit 4%, Maximum Loss Limit 8%, Reward Share 80% (95% with the Lifetime Reward 95% add-on), First Withdrawal 10 Business Days, Refundable Fee at 3rd Reward, News Trading Profit 40%, Max Risk 3% at any time. Challenge: Minimum Trading Days 2, News Trading Allowed, Reset Applicable.",
+"md0": 2
+},
+{
+"src": "page31dec",
+"firm": "fundednext",
+"plan": "Stellar Instant $10K",
+"fee": 299.99,
+"code": [
+278.99,
+"PFMap"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "Reward Rules: Reward Share up to 80%, Refund None, News Trading Profit 40%, Max Risk 3% at any time, First Withdrawal On-Demand/Bi-Weekly. Account: No Challenge, Daily Loss Limit None, Maximum Loss Limit 6%, Drawdown Type Trailing, Reset Applicable.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedprofit",
+"plan": "$10K Instant Funding",
+"fee": 129.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 1.0,
+"trail": false,
+"notes": "",
+"md0": 8
+},
+{
+"src": "page31dec",
+"firm": "fundedtrade",
+"plan": "2-Step Classic",
+"fee": 39.0,
+"code": [
+31.2,
+"LAUNCH20"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "The fee you paid comes back with the first payout, add-ons excluded. First payout 14 days after the first funded trade, then on demand.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "fundedtrade",
+"plan": "1-Step Pro",
+"fee": 55.0,
+"code": [
+44.0,
+"LAUNCH20"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": true,
+"notes": "The fee you paid comes back with the first payout, add-ons excluded. First payout 14 days after the first funded trade, then on demand.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "fundedtrade",
+"plan": "Instant Funded",
+"fee": 85.0,
+"code": [
+68.0,
+"LAUNCH20"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.7,
+"trail": true,
+"notes": "First payout after 14 days and 5 profitable days, then every 14 days. The account grows by 25% after every 10% of growth with 4 payouts. No fee refund.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedtradersglobal",
+"plan": "Challenge 10K Rookie",
+"fee": 85.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05,
+0.05,
+0.05
+],
+"day": [
+1.0,
+1.0,
+1.0
+],
+"mx": [
+0.05,
+0.05,
+0.05
+],
+"split": 0.9,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedtradersglobal",
+"plan": "Challenge 10K Rookie",
+"fee": 100.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedtradersglobal",
+"plan": "Challenge 10K Rookie",
+"fee": 110.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.9,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedtradingplus",
+"plan": "Instant",
+"fee": 450.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.06
+],
+"mx": [
+0.06
+],
+"split": 1.0,
+"trail": false,
+"notes": "10",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedtradingplus",
+"plan": "1 Step",
+"fee": 119.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 1.0,
+"trail": false,
+"notes": "12.5",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundedverse",
+"plan": "Instant Funding",
+"fee": 197.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 10
+},
+{
+"src": "page31dec",
+"firm": "funderpro",
+"plan": "FunderPro One Phase $10K",
+"fee": 109.0,
+"code": [
+76.3,
+"OCT30"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Bi-Weekly payouts. Min $100 threshold. Challenge fee credited back with first reward.",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "funderpro",
+"plan": "FunderPro Classic $10K",
+"fee": 109.0,
+"code": [
+76.3,
+"OCT30"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Bi-Weekly payouts. Min $100 threshold. Challenge fee credited back with first reward.",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "funderpro",
+"plan": "FunderPro Pro $10K",
+"fee": 129.0,
+"code": [
+90.3,
+"OCT30"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.6,
+"trail": false,
+"notes": "Daily Rewards (60% split, withdraw anytime 1% above starting balance) OR Weekly Rewards (90% split, one scheduled payout per week). Built-in, no add-on. Min $100 threshold.",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "funderpro",
+"plan": "FunderPro Instant $10K",
+"fee": 169.0,
+"code": [
+118.3,
+"OCT30"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingpips",
+"plan": "Pro",
+"fee": 55.0,
+"code": [
+42.9,
+"CLOSE22"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Reward cycle: Weekly 80% fixed, no scaling. No 4th-reward fee refund on this model. Swap-Free add-on available (+10%).",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingpips",
+"plan": "Standard",
+"fee": 59.0,
+"code": [
+46.02,
+"CLOSE22"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingpips",
+"plan": "Flex",
+"fee": 64.0,
+"code": [
+49.92,
+"CLOSE22"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.12,
+0.12
+],
+"split": 0.8,
+"trail": false,
+"notes": "Reward cycle Biweekly 85%, or Biweekly 95% with add-on. No 4th-reward fee refund on this model.",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "fundingpips",
+"plan": "Standard",
+"fee": 72.0,
+"code": [
+56.16,
+"CLOSE22"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "fundingpips",
+"plan": "Flex",
+"fee": 77.0,
+"code": [
+60.06,
+"CLOSE22"
+],
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.02
+],
+"mx": [
+0.12
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingpips",
+"plan": "Zero",
+"fee": 88.0,
+"code": [
+68.64,
+"CLOSE22"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.95,
+"trail": false,
+"notes": "No evaluation, instant funded account. Consistency rule 15% (Master). Reward cycle Biweekly 95%. Swap-Free add-on available (+10%).",
+"md0": 7
+},
+{
+"src": "page31dec",
+"firm": "fundingpips",
+"plan": "Flex",
+"fee": 111.0,
+"code": [
+86.58,
+"CLOSE22"
+],
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.03
+],
+"mx": [
+0.12
+],
+"split": 0.8,
+"trail": false,
+"notes": "Phases: 1 - then Master. Consistency rule: None. Minimum profitable days: None - 1 day pass. Reward cycle: Biweekly 80%, On Demand 100%.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingpredicts",
+"plan": "$10K from $51 $25K from $75 $50K from $125.40 $100K from $215.40 $150K $321 10K Challenge",
+"fee": 85.0,
+"code": [
+51.0,
+"V1"
+],
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.02
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingpredicts",
+"plan": "Elite Challenge",
+"fee": 105.0,
+"code": [
+63.0,
+"V1"
+],
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingtraders",
+"plan": "2-Step PRO6",
+"fee": 79.0,
+"code": [
+39.5,
+"TRYFT"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingtraders",
+"plan": "1-Step PRO",
+"fee": 109.0,
+"code": [
+54.5,
+"TRYFT"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingtraders",
+"plan": "2-Step PRO10",
+"fee": 150.0,
+"code": [
+75.0,
+"TRYFT"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingtraders",
+"plan": "Instant Funded",
+"fee": 179.0,
+"code": [
+89.5,
+"TRYFT"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 1.0,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundingyourtrades",
+"plan": "1 Step Challenge",
+"fee": 114.0,
+"code": [
+62.7,
+"NEWFYT"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.95,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundyourfx",
+"plan": "1-Step Classic",
+"fee": 70.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundyourfx",
+"plan": "2-Step Classic",
+"fee": 75.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundyourfx",
+"plan": "1 Step",
+"fee": 100.0,
+"code": [
+35.0,
+"GRAB65"
+],
+"act": 0.0,
+"tg": [
+0.01
+],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "10X Quest: 1% daily profit for 10 consecutive trading days; 10x investment fixed payout; no daily loss limit; 10% static max drawdown; 14-day window; EAs allowed; weekend holding allowed; 24h payout",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundyourfx",
+"plan": "2-Step Pro",
+"fee": 143.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.85,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundyourfx",
+"plan": "Instant Funding Classic",
+"fee": 179.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fundyourfx",
+"plan": "Instant Funding Pro",
+"fee": 349.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"split": 0.6,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "Three Phase $10K",
+"fee": 59.0,
+"code": [
+38.35,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [
+0.05,
+0.05,
+0.05
+],
+"day": [
+0.05,
+0.05,
+0.05
+],
+"mx": [
+0.05,
+0.05,
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "FXIFY Three Phase - three 5% targets, 5% daily loss, 5% static drawdown, refundable 100% fee",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "Lightning $10K",
+"fee": 59.0,
+"code": [
+38.35,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [
+0.05
+],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": true,
+"notes": "FXIFY Lightning - fast single-phase challenge (5% target, 3-5 trading days min, consistency 30%)",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "One Phase $10K",
+"fee": 89.0,
+"code": [
+57.85,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "FXIFY One Phase - single assessment (10% target, 3% daily loss, 6% trailing), refundable 100% fee on first payout",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "2 Steps",
+"fee": 89.0,
+"code": [
+57.85,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [
+0.05,
+0.1
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 1.0,
+"trail": false,
+"notes": "FXIFY Two Phase - 5% then 10% targets, 4% daily loss, 10% static drawdown, 25% consistency on funded - Classic variant",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "2 Steps",
+"fee": 89.0,
+"code": [
+57.85,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": true,
+"notes": "FXIFY Two Phase - 5% then 10% targets, 4% daily loss, 10% static drawdown, 25% consistency on funded - Standard variant",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "Instant Funding Lite $10K",
+"fee": 89.0,
+"code": [
+57.85,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": true,
+"notes": "FXIFY Instant Funding - skip evaluation, 8% daily loss, 8% trailing drawdown - Lite variant",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "Crypto Standard (1 Step) $10K",
+"fee": 99.0,
+"code": [
+64.35,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "One Phase Black Friday Account $10K",
+"fee": 109.0,
+"code": [
+70.85,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "Two Phase Pro $10K",
+"fee": 129.0,
+"code": [
+83.85,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [
+0.04,
+0.08
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "Crypto Instant Funding $10K",
+"fee": 250.0,
+"code": [
+162.5,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "fxify",
+"plan": "Instant Funding Standard $10K",
+"fee": 449.0,
+"code": [
+291.85,
+"ONESTEP35"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.08
+],
+"mx": [
+0.08
+],
+"split": 0.9,
+"trail": true,
+"notes": "FXIFY Instant Funding - skip evaluation, 8% daily loss, 8% trailing drawdown - Standard variant",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "getfundednow",
+"plan": "2 Step",
+"fee": 55.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "getfundednow",
+"plan": "Instant",
+"fee": 100.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.7,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "getfundednow",
+"plan": "One-Step Audition",
+"fee": 175.0,
+"code": [
+105.0,
+"FIRST40"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "First payout 14 days after first trade",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "goatfundedfutures",
+"plan": "GOAT Static 10K",
+"fee": 150.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "goatfundedtrader",
+"plan": "Goat",
+"fee": 78.0,
+"code": [
+35.1,
+"FIRSTGFT"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "goatfundedtrader",
+"plan": "Hero",
+"fee": 106.67,
+"code": [
+48.0,
+"NEWYEAR55"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.9,
+"trail": true,
+"notes": "Bi-weekly",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "goatfundedtrader",
+"plan": "Premium",
+"fee": 113.33,
+"code": [
+51.0,
+"FIRSTGFT"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.85,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "goatfundedtrader",
+"plan": "Instant",
+"fee": 138.0,
+"code": [
+62.1,
+"NEWYEAR55"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": false,
+"notes": "Bi-weekly",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "goatfundedtrader",
+"plan": "1 Step",
+"fee": 140.0,
+"code": [
+63.0,
+"FIRSTGFT"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "goatfundedtrader",
+"plan": "Goat",
+"fee": 170.0,
+"code": [
+76.5,
+"NEWYEAR55"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "Bi-weekly",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "goatfundedtrader",
+"plan": "Daily",
+"fee": 228.0,
+"code": [
+102.6,
+"NEWYEAR55"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "goatfundedtrader",
+"plan": "Premium",
+"fee": 330.0,
+"code": [
+148.5,
+"NEWYEAR55"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hantectrader",
+"plan": "Instant24",
+"fee": 38.0,
+"code": [
+26.6,
+"3CHEERS"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": true,
+"notes": "24 hours from 1st trade, trailing drawdown, 15% trade consistency, no weekend holding",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hantectrader",
+"plan": "Endurance",
+"fee": 59.0,
+"code": [
+41.3,
+"3CHEERS"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.06,
+0.06
+],
+"day": [
+0.04,
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "hantectrader",
+"plan": "Express",
+"fee": 99.0,
+"code": [
+69.3,
+"3CHEERS"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "First payout on demand, news/weekend holding allowed, no consistency rule, 14 days reward frequency (7 with add-on)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hantectrader",
+"plan": "EnhancedX",
+"fee": 99.0,
+"code": [
+69.3,
+"3CHEERS"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "Static drawdown, first payout on demand, news/weekend holding allowed, consistency rule applies, 14 days reward frequency (7 with add-on)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hantectrader",
+"plan": "Enhanced",
+"fee": 99.0,
+"code": [
+69.3,
+"3CHEERS"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Static drawdown, first payout on demand, news/weekend holding allowed, no consistency rule, 14 days reward frequency (7 with add-on)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hantectrader",
+"plan": "Instant Lite",
+"fee": 129.0,
+"code": [
+90.3,
+"3CHEERS"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": true,
+"notes": "Balance-trailing drawdown, 14 days reward frequency (7 with add-on), no first payout on demand, no news/weekend trading, no consistency rule",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hantectrader",
+"plan": "Instant Funding",
+"fee": 428.0,
+"code": [
+299.6,
+"3CHEERS"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.06
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "Balance-trailing drawdown, 14 days reward frequency (7 with add-on), no first payout on demand, no news/weekend trading, consistency rule applies",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hashhedge",
+"plan": "2-Stage",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "2-Stage Challenge $10K. Stage 1: 8% profit target, 5% max daily loss, 10% max overall drawdown, 5 minimum trading days. Stage 2 (Verification): 6% profit target, 5% max daily loss, 8% max overall drawdown, 5 minimum trading days. Funded: no profit target, 5% max daily loss, 8% max overall drawdown, payouts in USDT to wallet. Trading period unlimited at every stage, max leverage 1:5. Compact account for first-time funded traders who want more room.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "hashhedge",
+"plan": "1-Stage",
+"fee": 159.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "1-Stage Challenge $10K. Stage 1: 10% profit target, 3% max daily loss, 6% max overall drawdown, 3 minimum trading days. Funded: no profit target, 3% max daily loss, 6% max overall drawdown, payouts in USDT to wallet. Trading period unlimited, max leverage 1:5. Compact 1-stage account with the lowest drawdown.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "helixtrading",
+"plan": "Helix Apex",
+"fee": 79.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "The fee is refunded with the first payout. Payouts every 14 days, from EUR 250. Capital grows 40% after 4 months with 10% profit and 2 payouts.",
+"md0": 7
+},
+{
+"src": "page31dec",
+"firm": "helixtrading",
+"plan": "Helix Prime",
+"fee": 109.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.9,
+"trail": true,
+"notes": "The fee is refunded with the first payout. Payouts every 14 days, from EUR 250. Capital grows 40% after 4 months with 10% profit and 2 payouts.",
+"md0": 7
+},
+{
+"src": "page31dec",
+"firm": "helixtrading",
+"plan": "Helix Ascend",
+"fee": 179.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": true,
+"notes": "No evaluation. First payout after 30 days with at least 3% profit, then every 30 days, from EUR 250. The fee is not refunded.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hexfunded",
+"plan": "2 Step Pro $10K",
+"fee": 35.0,
+"code": [
+14.0,
+"CYBER"
+],
+"act": 0.0,
+"tg": [
+0.05,
+0.05
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": true,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "hexfunded",
+"plan": "1 Step Standard $10K",
+"fee": 60.0,
+"code": [
+24.0,
+"CYBER"
+],
+"act": 0.0,
+"tg": [
+0.07
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": true,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "hexfunded",
+"plan": "2 Step Standard $10K",
+"fee": 60.0,
+"code": [
+24.0,
+"CYBER"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "hexfunded",
+"plan": "Instant Funding Standard $10K",
+"fee": 70.0,
+"code": [
+28.0,
+"CYBER"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": true,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "hexfunded",
+"plan": "Instant Funding Pro $10K",
+"fee": 80.0,
+"code": [
+32.0,
+"CYBER"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.9,
+"trail": true,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "hexfunded",
+"plan": "1 Step Pro $10K",
+"fee": 100.0,
+"code": [
+40.0,
+"CYBER"
+],
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "horizontrade",
+"plan": "1-Step Pro",
+"fee": 68.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "Payouts any time, up to 20% of the account size ($2,000) in any 5 days, all payouts added up. The smallest payout is $20.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "horizontrade",
+"plan": "1-Step Classic",
+"fee": 134.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "Payouts any time, up to 20% of the account size ($2,000) in any 5 days, all payouts added up. The smallest payout is $20.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "humbprop",
+"plan": "Pay As You Progress ($10K)",
+"fee": 39.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.6,
+"trail": false,
+"notes": "Up to 60% performance rewards; weekly payouts in the funded phase",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "humbprop",
+"plan": "Instant Funding ($10K)",
+"fee": 119.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.7,
+"trail": false,
+"notes": "Up to 70% performance rewards; bi-weekly payouts (weekly with Boost add-on)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hydrafunding",
+"plan": "Instant Lite Crypto $10K",
+"fee": 59.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.75,
+"trail": true,
+"notes": "Profit Buffer 5%; Best Day Rule 15%; Trader Payout 75% standard (90% add-on +20% fee)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hydrafunding",
+"plan": "Instant Lite Forex $10K",
+"fee": 59.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.75,
+"trail": true,
+"notes": "Profit Buffer 5%; Best Day Rule 15%; Trader Payout 75% standard (90% add-on +20% fee)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hydrafunding",
+"plan": "Instant Prime Crypto $10K",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.75,
+"trail": false,
+"notes": "Profit Buffer 8%; Best Day Rule 50%; Trader Payout 75% standard (90% add-on +20% fee)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hydrafunding",
+"plan": "Instant Prime Forex $10K",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.75,
+"trail": false,
+"notes": "Profit Buffer 8%; Best Day Rule 50%; Trader Payout 75% standard (90% add-on +20% fee)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hydrafunding",
+"plan": "Instant Pro Crypto $10K",
+"fee": 190.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.75,
+"trail": true,
+"notes": "Profit Buffer 0%; Best Day Rule 25%; Trader Payout 75% standard (90% add-on +20% fee)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hydrafunding",
+"plan": "Instant Pro Forex $10K",
+"fee": 190.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.75,
+"trail": true,
+"notes": "Profit Buffer 0%; Best Day Rule 25%; Trader Payout 75% standard (90% add-on +20% fee)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hydrafunding",
+"plan": "Instant Pro Futures $10K",
+"fee": 190.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.75,
+"trail": true,
+"notes": "Profit Buffer 0%; Best Day Rule 25%; Trader Payout 75% standard (90% add-on +20% fee); Futures platform fee: First 30 days included \u00b7 $29/mo after",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hyperticks",
+"plan": "HyperTicks FX 2 Step $10K",
+"fee": 118.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06,
+0.07
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "Plan card states an Average Reward of $433 and a 100% Refundable Fee. Leverage 1:50.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hyperticks",
+"plan": "HyperTicks FX 1 Step $10K",
+"fee": 136.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.07
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Plan card states an Average Reward of $558 and a 100% Refundable Fee. Leverage 1:50.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hyperticks",
+"plan": "HyperTicks FX Instant Plus $10K",
+"fee": 298.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Plan card states an Average Reward of $420 and a 100% Refundable Fee. Leverage 1:50.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hyperticks",
+"plan": "HyperTicks FX Hyper Instant $10K",
+"fee": 298.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Plan card states an Average Reward of $588 and a 100% Refundable Fee. Leverage 1:50.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hyrotrader",
+"plan": "Two Step 10,000 USDT",
+"fee": 119.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "hyrotrader",
+"plan": "One Step 10,000 USDT",
+"fee": 129.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "icfunded",
+"plan": "IC Funded Professional $10K",
+"fee": 125.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.05
+],
+"mx": [
+0.08,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "icfunded",
+"plan": "IC Funded Accelerated $10K",
+"fee": 154.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "icfunded",
+"plan": "IC Funded Instant $10K",
+"fee": 159.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "instantfunding",
+"plan": "IF Evolve",
+"fee": 49.0,
+"code": [
+29.4,
+"LITE40"
+],
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+1.0
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "instantfunding",
+"plan": "IF Micro Lite",
+"fee": 99.0,
+"code": [
+59.4,
+"LITE40"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "instantfunding",
+"plan": "One-Phase Lite",
+"fee": 100.0,
+"code": [
+60.0,
+"LITE40"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "instantfunding",
+"plan": "IF Micro PRO",
+"fee": 109.0,
+"code": [
+65.4,
+"LITE40"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "instantfunding",
+"plan": "One-Phase PRO",
+"fee": 127.0,
+"code": [
+76.2,
+"LITE40"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "instantfunding",
+"plan": "Instant Funding Lite",
+"fee": 367.0,
+"code": [
+220.2,
+"LITE40"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "instantfunding",
+"plan": "Instant Funding PRO",
+"fee": 459.0,
+"code": [
+275.4,
+"LITE40"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "investabl",
+"plan": "Pro 40%",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "investabl",
+"plan": "Pro 50%",
+"fee": 109.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "investabl",
+"plan": "Ultra",
+"fee": 109.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "investabl",
+"plan": "Pro (MetaTrader 5)",
+"fee": 111.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "investabl",
+"plan": "Ultra (MetaTrader 5)",
+"fee": 111.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "kais",
+"plan": "Instant Funding",
+"fee": 80.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.7,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "larkfunding",
+"plan": "1-Step Max",
+"fee": 99.0,
+"code": [
+89.1,
+"TRUSTED"
+],
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.05
+],
+"mx": [
+0.12
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "larkfunding",
+"plan": "3 Steps",
+"fee": 105.0,
+"code": [
+94.5,
+"TRUSTED"
+],
+"act": 0.0,
+"tg": [
+0.05,
+0.04,
+0.03
+],
+"day": [
+1.0,
+1.0,
+1.0
+],
+"mx": [
+0.05,
+0.05,
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "larkfunding",
+"plan": "1 Step",
+"fee": 200.0,
+"code": [
+180.0,
+"TRUSTED"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.07
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "larkfunding",
+"plan": "Instant",
+"fee": 400.0,
+"code": [
+360.0,
+"TRUSTED"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "lenium",
+"plan": "$10K 2-Step",
+"fee": 79.0,
+"code": [
+51.35,
+"MERRY35"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.05,
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "2-Step: Phase 1 target 8%, Phase 2 target 5%, one fee covers both phases (Phase 2 free); 5% static max loss per phase (each phase has its own floor 5% below that phase's start); 3% daily loss limit per New York day; at least 3 trading days per phase; no time limit; per-event consistency cap 2% of the account (3% with the Consistency boost add-on); no single New York day over 35% of profit to pass. Funded: 4% trailing max loss that locks at the starting balance after the first approved payout, 80% profit split (90% with the add-on), 1% commission on opening trades, payouts every 14 days capped at 3%, 3%, then 4% of the starting balance. No evaluation fee back with a payout.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "lenium",
+"plan": "$10K 1-Step",
+"fee": 85.0,
+"code": [
+55.25,
+"MERRY35"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "1-Step: one phase, 10% profit target within 30 days; 5% static max loss; 3% daily loss limit per New York day; no minimum trading days; per-event consistency cap 20% of the target (30% with the Consistency boost add-on); no single New York day over 35% of profit to pass. Funded: 4% trailing max loss that locks at the starting balance after the first approved payout, 80% profit split (90% with the add-on), 1% commission on opening trades, payouts every 14 days capped at 3%, 3%, then 4% of the starting balance. No evaluation fee back with a payout.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "maventrading",
+"plan": "1 Step $10K",
+"fee": 37.0,
+"code": [
+22.2,
+"OMO"
+],
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "Consistency score: No. Payout: Funded 10 business days. Price shown reflects automatic coupon; refundable on the third withdrawal (per site).",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "maventrading",
+"plan": "Instant $10K",
+"fee": 37.0,
+"code": [
+22.2,
+"OMO"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "Consistency score: Yes. Payout: Funded When Requirements are met. Price shown reflects automatic coupon; refundable on the third withdrawal (per site).",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "maventrading",
+"plan": "3 Step $10K",
+"fee": 38.0,
+"code": [
+22.8,
+"OMO"
+],
+"act": 0.0,
+"tg": [
+0.03,
+0.03,
+0.03
+],
+"day": [
+0.02,
+0.02,
+0.02
+],
+"mx": [
+0.03,
+0.03,
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "Consistency score: No. Payout: Funded 10 business days. Price shown reflects automatic coupon; refundable on the third withdrawal (per site).",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "maventrading",
+"plan": "2 Step $10K",
+"fee": 44.0,
+"code": [
+26.4,
+"OMO"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "Consistency score: No. Payout: Funded 10 business days. Price shown reflects automatic coupon; refundable on the third withdrawal (per site).",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "maventrading",
+"plan": "Instant Mini $10K",
+"fee": 44.0,
+"code": [
+26.4,
+"OMO"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"split": 0.7,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "maventrading",
+"plan": "Omo 2-Step $10K",
+"fee": 62.0,
+"code": [
+37.2,
+"OMO"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.08
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "mentfunding",
+"plan": "Equities",
+"fee": 420.0,
+"code": [
+273.0,
+"MENTWALLET"
+],
+"act": 0.0,
+"tg": [
+0.15
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "2:1 buying power",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "mfatraders",
+"plan": "Challenge 1-phase Beginner $10K",
+"fee": 109.0,
+"code": [
+92.65,
+"BTNS2"
+],
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.035
+],
+"mx": [
+0.1
+],
+"split": 0.65,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "midgardtrading",
+"plan": "Steadfast Shield",
+"fee": 141.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.0275
+],
+"mx": [
+0.055
+],
+"split": 0.8,
+"trail": false,
+"notes": "Micros only. No consistency rule, no minimum number of trading days, no payout buffer and no resets. Daily payouts from $200, up to $2,500 a session before the 80/20 split.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "midgardtrading",
+"plan": "Steadfast Unbound",
+"fee": 181.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.055
+],
+"split": 0.8,
+"trail": false,
+"notes": "Micros only. No consistency rule, no minimum number of trading days, no payout buffer and no resets. Daily payouts from $200, up to $2,500 a session before the 80/20 split.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "monetafunded",
+"plan": "Instant Funding $10K",
+"fee": 73.0,
+"code": [
+32.85,
+"NY55"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.6,
+"trail": true,
+"notes": "14-day payouts, $100 min withdrawal, 15%/20% consistency option",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "monetafunded",
+"plan": "2-Step Challenge $10K",
+"fee": 86.0,
+"code": [
+38.7,
+"NY55"
+],
+"act": 0.0,
+"tg": [
+0.05,
+0.1
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.88,
+"trail": false,
+"notes": "5%/10% phase targets, 3 min profitable days, 14-day payouts",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "myfundedcapital",
+"plan": "Instant Funding $10K",
+"fee": 189.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.7,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "myfundedcapital",
+"plan": "2-Step Challenge",
+"fee": 189.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "myfundedcapital",
+"plan": "1-Step Challenge $10K",
+"fee": 219.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "myfundedcapital",
+"plan": "Stocks",
+"fee": 219.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.07
+],
+"day": [
+0.02
+],
+"mx": [
+0.05
+],
+"split": 0.7,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "myfundedcapital",
+"plan": "Prediction Markets",
+"fee": 324.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.75,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "myfundedfutures",
+"plan": "Signature",
+"fee": 233.0,
+"code": [
+139.8,
+"CLUB"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "myfundedperps",
+"plan": "Select",
+"fee": 40.0,
+"code": [
+30.0,
+"PERPS"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "myfundedperps",
+"plan": "Elite 3% DLL",
+"fee": 115.0,
+"code": [
+86.25,
+"PERPS"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "myfundedperps",
+"plan": "Elite No DLL",
+"fee": 194.0,
+"code": [
+145.5,
+"PERPS"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nextlevelfunded",
+"plan": "Instant Funding Flex",
+"fee": 19.8,
+"code": [
+9.9,
+"WINTER"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 1.0,
+"trail": false,
+"notes": "Instant funding, no evaluation phase. Rewards Split 100%, Reward Cycle On-Demand, Maximum Trading Days Unlimited, Daily Payout Cap $100, Minimum Trading Days None. News trading and weekend holding both allowed.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nextlevelfunded",
+"plan": "Instant Pro",
+"fee": 99.0,
+"code": [
+49.5,
+"WINTER"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Instant funding, no evaluation phase. Rewards Split 100%*, Reward Cycle On-Demand, Maximum Trading Days Unlimited.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nextlevelfunded",
+"plan": "Instant Crown",
+"fee": 179.0,
+"code": [
+89.5,
+"WINTER"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": false,
+"notes": "Instant funding, no evaluation phase. Rewards Split 100%*, Reward Cycle On-Demand*, Maximum Trading Days Unlimited, Consistency None, Minimum Trading Days None. News trading and weekend holding both allowed.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nextproptrader",
+"plan": "unt $10K \u20ac38.15 $25K \u20ac48.65 $50K \u20ac59.15 $100K \u20ac83.65 $150K \u20ac104.65 $250K \u20ac174.65 Beginner",
+"fee": 38.15,
+"code": null,
+"act": 95.0,
+"tg": [
+0.065
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 1.0,
+"trail": true,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "nordicfunder",
+"plan": "Three-Stage",
+"fee": 77.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05,
+0.05,
+0.05
+],
+"day": [
+1.0,
+1.0,
+1.0
+],
+"mx": [
+0.05,
+0.05,
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nordicfunder",
+"plan": "One-Step Lite",
+"fee": 80.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.025
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nordicfunder",
+"plan": "Two-Step Lite",
+"fee": 80.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.12,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nordicfunder",
+"plan": "Crypto One-Step",
+"fee": 80.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.025
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nordicfunder",
+"plan": "Crypto Two-Step",
+"fee": 80.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.12,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nordicfunder",
+"plan": "Equities One-Step Daily",
+"fee": 80.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.015
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nordicfunder",
+"plan": "One-Stage",
+"fee": 85.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nordicfunder",
+"plan": "Two-Stage",
+"fee": 110.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nordicfunder",
+"plan": "Instant Funding Lite",
+"fee": 150.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.01
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "CFD 2 Step",
+"fee": 63.0,
+"code": [
+18.9,
+"save70"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "CFD Turbo",
+"fee": 78.0,
+"code": [
+23.4,
+"save70"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "Futures Flex",
+"fee": 90.0,
+"code": [
+27.0,
+"save70"
+],
+"act": 0.0,
+"tg": [
+0.075
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.95,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "NYS Stocks Thunder $10K",
+"fee": 99.0,
+"code": [
+29.7,
+"save70"
+],
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.02
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "Futures Turbo",
+"fee": 105.0,
+"code": [
+31.5,
+"save70"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.95,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "CFD Instant",
+"fee": 133.0,
+"code": [
+39.9,
+"save70"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "CFD One Rule Instant",
+"fee": 180.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.01
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "Futures One Rule Instant",
+"fee": 180.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.01
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "CFD Instant Daily",
+"fee": 370.0,
+"code": [
+111.0,
+"save70"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.7,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "NYS Stocks Bee $10K",
+"fee": 439.0,
+"code": [
+131.7,
+"save70"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "Futures Instant Daily",
+"fee": 445.0,
+"code": [
+133.5,
+"save70"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.7,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "CFD One Rule 1-Step",
+"fee": 318.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "nysmarkets",
+"plan": "Futures One Rule 1-Step",
+"fee": 318.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "ofunded",
+"plan": "2 Steps",
+"fee": 49.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.07,
+0.07
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "ofunded",
+"plan": "1 Step",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "ofunded",
+"plan": "Instant",
+"fee": 500.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "onefunded",
+"plan": "Value",
+"fee": 59.0,
+"code": [
+47.2,
+"DEC20"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "onefunded",
+"plan": "Core",
+"fee": 65.0,
+"code": [
+52.0,
+"DEC20"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "onefunded",
+"plan": "Flash",
+"fee": 98.0,
+"code": [
+78.4,
+"DEC20"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "onefunded",
+"plan": "Instant",
+"fee": 139.0,
+"code": [
+111.2,
+"DEC20"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "onestopprop",
+"plan": "00K from $322 $200K from $651 $300K from $913 All 1 step 2 steps Instant 2 Steps $10K Pro",
+"fee": 93.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 1.0,
+"trail": false,
+"notes": "Payouts every 5 Days; Trading Period: Unlimited; Leverage 1:20; Copy Trading Allowed; News Trading Allowed; Min Trading Days Phase 1: 5, Phase 2: 4, Funded: 8",
+"fday": 0.04,
+"fdd": 0.06,
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "onestopprop",
+"plan": "1 Step $10K Pro",
+"fee": 103.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 1.0,
+"trail": false,
+"notes": "Payouts every 5 Days; Trading Period: Unlimited; Leverage 1:20; Copy Trading Allowed; News Trading Allowed; Min Trading Days Phase 1: 4, Funded: 8",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "onestopprop",
+"plan": "2 Steps $10K Standard",
+"fee": 110.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "Daily Payouts; Trading Period: Unlimited; Leverage 1:50; Min Trading Days Phase 1: 4, Phase 2: 4, Funded: 6",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "onestopprop",
+"plan": "1 Step $10K Standard",
+"fee": 121.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": false,
+"notes": "Daily Payouts; Trading Period: Unlimited; Leverage 1:50; Min Trading Days Phase 1: 3, Funded: 6",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "oraclefunded",
+"plan": "Two phase evaluation",
+"fee": 62.3,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.02,
+0.03
+],
+"mx": [
+0.03,
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "Funded account: daily loss 3%, total loss 5%. Each payout counts profit up to 5% of the account. All payouts together are capped at 50% of the account ($5,000), then it closes.",
+"md0": 10
+},
+{
+"src": "page31dec",
+"firm": "oraclefunded",
+"plan": "Instant funded",
+"fee": 90.3,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "Each payout counts profit up to 5% of the account. All payouts together are capped at 50% of the account ($5,000), then it closes.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "orionfunded",
+"plan": "Orion Select",
+"fee": 89.0,
+"code": [
+66.75,
+"WINTER"
+],
+"act": 0.0,
+"tg": [
+0.05,
+0.05,
+0.05
+],
+"day": [
+0.05,
+0.05,
+0.05
+],
+"mx": [
+0.05,
+0.05,
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "orionfunded",
+"plan": "Orion Standard",
+"fee": 99.0,
+"code": [
+74.25,
+"WINTER"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "orionfunded",
+"plan": "Orion Swing",
+"fee": 99.0,
+"code": [
+74.25,
+"WINTER"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "orionfunded",
+"plan": "Orion Nova",
+"fee": 7.0,
+"code": [
+5.25,
+"WINTER"
+],
+"act": 109.0,
+"tg": [
+0.02
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "orionfunded",
+"plan": "Orion Zero",
+"fee": 349.0,
+"code": [
+261.75,
+"WINTER"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "paragonfundedtrader",
+"plan": "One Step Equities Assessment",
+"fee": 65.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.025
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": true,
+"notes": "S&P 100 stocks, day trading only: every position closes by 15:55 ET.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "paragonfundedtrader",
+"plan": "One Step Assessment",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.75,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "paragonfundedtrader",
+"plan": "Three Step Assessment",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05,
+0.05,
+0.05
+],
+"day": [
+1.0,
+1.0,
+1.0
+],
+"mx": [
+0.05,
+0.05,
+0.05
+],
+"split": 0.75,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "paragonfundedtrader",
+"plan": "One Step Crypto Assessment",
+"fee": 119.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "paragonfundedtrader",
+"plan": "Two Step Assessment",
+"fee": 129.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.75,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "paragonfundedtrader",
+"plan": "One Step Prediction Assessment",
+"fee": 130.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "Event markets. At most 0.5% of the account size as profit from one event.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "paragonfundedtrader",
+"plan": "Instant Funding",
+"fee": 499.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "phoenixtraderfunding",
+"plan": "Spark Seed",
+"fee": 44.0,
+"code": [
+30.8,
+"SIERRA"
+],
+"act": 29.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": false,
+"notes": "",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "phoenixtraderfunding",
+"plan": "Daily Seed",
+"fee": 99.0,
+"code": [
+69.3,
+"SIERRA"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 2
+},
+{
+"src": "page31dec",
+"firm": "pinexcapital",
+"plan": "2-Step Challenge",
+"fee": 98.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pinexcapital",
+"plan": "Pay Later",
+"fee": 102.0,
+"code": [
+51.0,
+"MT5"
+],
+"act": 0.0,
+"tg": [
+0.04
+],
+"day": [
+0.03
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "pinexcapital",
+"plan": "1-Step Challenge",
+"fee": 119.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "pinexcapital",
+"plan": "Instant Funding",
+"fee": 139.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "pinexcapital",
+"plan": "Instant Funding Elite",
+"fee": 299.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 6
+},
+{
+"src": "page31dec",
+"firm": "pinexcapital",
+"plan": "Direct Funding",
+"fee": 398.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 7
+},
+{
+"src": "page31dec",
+"firm": "pipcy",
+"plan": "PIPCY Classic Two-Step $10K",
+"fee": 97.0,
+"code": [
+51.41,
+"SPOOKY47"
+],
+"act": 0.0,
+"tg": [
+0.12,
+0.06
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.12,
+0.12
+],
+"split": 1.0,
+"trail": false,
+"notes": "Funded account up to $300k via the Growth Plan",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "pipcy",
+"plan": "PIPCY Classic One-Step $10K",
+"fee": 129.0,
+"code": [
+68.37,
+"SPOOKY47"
+],
+"act": 0.0,
+"tg": [
+0.18
+],
+"day": [
+1.0
+],
+"mx": [
+0.12
+],
+"split": 1.0,
+"trail": false,
+"notes": "Funded account up to $300k via the Growth Plan",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "pipster",
+"plan": "1-Phase Challenge",
+"fee": 79.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "pipster",
+"plan": "2-Phase Challenge",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "pipster",
+"plan": "Pipster Entry",
+"fee": 1.99,
+"code": null,
+"act": 88.99,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "pipster",
+"plan": "Instant Funded",
+"fee": 429.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "pipstonecapital",
+"plan": "Instant",
+"fee": 79.0,
+"code": [
+67.15,
+"TRADER15"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "pipstonecapital",
+"plan": "1 Step",
+"fee": 132.0,
+"code": [
+112.2,
+"TRADER15"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "primeperps",
+"plan": "Gold",
+"fee": 158.0,
+"code": [
+142.2,
+"PRIME10"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Ready-made 1-Step: 10% profit target, 6% maximum drawdown, no daily loss limit by default, 80% profit split. No minimum number of trading days.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "primeperps",
+"plan": "Instant 10,000",
+"fee": 400.0,
+"code": [
+360.0,
+"PRIME10"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.04
+],
+"split": 0.95,
+"trail": false,
+"notes": "Instant account: funded from day one, no profit target, no daily loss limit, 95% profit split.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propfunded",
+"plan": "Starter 10K",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.07,
+0.07
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propfunded",
+"plan": "Starter 10K",
+"fee": 149.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propr",
+"plan": "Turbo 1-Step $10K",
+"fee": 50.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propr",
+"plan": "Pro 1-Step $10K",
+"fee": 85.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.12
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propr",
+"plan": "Classic 2-Step $10K",
+"fee": 100.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05,
+0.1
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propr",
+"plan": "Classic 1-Step $10K",
+"fee": 110.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propshoptrader",
+"plan": "K $162.25 $25K from $125 $50K from $200 Gladiator Swing Futures 12.5K (Intraday Drawdown)",
+"fee": 295.0,
+"code": [
+162.25,
+"PFMAP"
+],
+"act": 0.0,
+"tg": [
+0.04
+],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": true,
+"notes": "Sim payouts up to $3,000. Overnight/weekend holding allowed. Reset $150.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propw",
+"plan": "Standard Mode Advanced $10K",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05,
+0.1
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propw",
+"plan": "Pro Mode Initial $10K",
+"fee": 129.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.001
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propxp",
+"plan": "2-Step Challenge $10K",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propxp",
+"plan": "1-Step Challenge $10K",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "propxp",
+"plan": "Instant Funding $10K",
+"fee": 125.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Futures Micro Challenge",
+"fee": 10.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.95
+],
+"split": 1.0,
+"trail": false,
+"notes": "The account is 1000 times the fee. Withdraw profit at any time. The account closes when 95% of it is lost. One trade may lose at most 1.5%.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals Micro Challenge",
+"fee": 10.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.95
+],
+"split": 1.0,
+"trail": false,
+"notes": "The account is 1000 times the fee. Withdraw profit at any time. The account closes when 95% of it is lost.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Futures 1-Step No Consistency",
+"fee": 22.9,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": true,
+"notes": "Once funded the daily limit is 2%. Payouts: on demand from 3% profit. First payout up to $200, rising to $400. With an 80% share the fee is $19.90, with 100% $25.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Futures 1-Step With Consistency",
+"fee": 22.9,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": true,
+"notes": "Once funded the daily limit is 2%. Payouts: on demand from 1% profit. First payout up to $200, rising to $400. With an 80% share the fee is $19.90, with 100% $25.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals 1-Step With Consistency",
+"fee": 24.9,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: on demand from 1% profit. First payout up to $100, rising to $750, no cap from the 8th. With an 80% share the fee is $22.90, with 100% $26.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals 2-Step With Consistency",
+"fee": 26.9,
+"code": null,
+"act": 0.0,
+"tg": [
+0.04,
+0.04
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: on demand from 1% profit. First payout up to $100, rising to $750, no cap from the 8th. With an 80% share the fee is $24.90, with 100% $28.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Futures 1-Step No Consistency, No Daily Limit",
+"fee": 31.9,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+1.0
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: on demand from 3% profit. First payout up to $200, rising to $400. With an 80% share the fee is $28.90, with 100% $35.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Futures 1-Step With Consistency, No Daily Limit",
+"fee": 31.9,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+1.0
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: on demand from 1% profit. First payout up to $200, rising to $400. With an 80% share the fee is $28.90, with 100% $35.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals 1-Step With Consistency, 2% Target",
+"fee": 41.9,
+"code": null,
+"act": 0.0,
+"tg": [
+0.02
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: on demand from 1% profit. First payout up to $100, rising to $750, no cap from the 8th. With an 80% share the fee is $37.90, with 100% $45.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals Instant With Consistency, 5% Loss",
+"fee": 41.9,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.05
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: on demand from 1% profit. First payout up to $100, rising to $750, no cap from the 8th. With an 80% share the fee is $36.90, with 100% $45.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals 1-Step No Consistency",
+"fee": 45.9,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: every 14 days from 3% profit. First payout up to $100, rising to $750. With an 80% share the fee is $40.90, with 100% $48.90.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals 2-Step No Consistency",
+"fee": 57.9,
+"code": null,
+"act": 0.0,
+"tg": [
+0.07,
+0.07
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: every 14 days from 3% profit. First payout up to $100, rising to $750. With an 80% share the fee is $49.90, with 100% $68.90.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals Instant With Consistency",
+"fee": 62.9,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: on demand from 1% profit. First payout up to $100, rising to $750, no cap from the 8th. With an 80% share the fee is $57.90, with 100% $68.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals Instant No Consistency",
+"fee": 68.9,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: every 14 days from 3% profit. First payout up to $100, rising to $750. With an 80% share the fee is $60.90, with 100% $73.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "pumpkinvine",
+"plan": "Perpetuals Instant No Consistency, Profile B",
+"fee": 68.9,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payouts: every 14 days from 3% profit. First payout up to $100, rising to $750. With an 80% share the fee is $60.90, with 100% $73.90.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "quantumfunding",
+"plan": "1-Step Prime Challenge",
+"fee": 79.0,
+"code": [
+59.25,
+"OCT"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "quantumfunding",
+"plan": "1-Step Challenge",
+"fee": 99.0,
+"code": [
+74.25,
+"OCT"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "quantumfunding",
+"plan": "2-Step Challenge",
+"fee": 99.0,
+"code": [
+74.25,
+"OCT"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "quantumfunding",
+"plan": "Instant Funding",
+"fee": 499.0,
+"code": [
+374.25,
+"OCT"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "rebelsfunding",
+"plan": "Copper 4-Phase",
+"fee": 44.0,
+"code": [
+30.8,
+"PF2027"
+],
+"act": 0.0,
+"tg": [
+0.05,
+0.05,
+0.05,
+0.05
+],
+"day": [
+0.05,
+0.05,
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1,
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Copper 4-Phase - reward 80% - 90%, refund of fee 200% with payout, maximum scaling $20,000, unlimited days",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "rebelsfunding",
+"plan": "Bronze 3-Phase",
+"fee": 64.0,
+"code": [
+44.8,
+"PF2027"
+],
+"act": 0.0,
+"tg": [
+0.05,
+0.05,
+0.05
+],
+"day": [
+0.05,
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Bronze 3-Phase - reward 80% - 90%, refund of fee 150% with payout, maximum scaling $20,000, unlimited days",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "rebelsfunding",
+"plan": "Silver 2-Phase",
+"fee": 80.0,
+"code": [
+56.0,
+"PF2027"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.75,
+"trail": false,
+"notes": "Silver 2-Phase - reward 75% - 90%, refund of fee 100% with payout, maximum scaling $20,000, unlimited days",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "rebelsfunding",
+"plan": "Gold 1-Phase",
+"fee": 114.0,
+"code": [
+79.8,
+"PF2027"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.75,
+"trail": false,
+"notes": "Gold 1-Phase - reward 75% - 90%, refund of fee Non, maximum scaling $20,000, unlimited days",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "rebelsfunding",
+"plan": "Diamond Half-Instant",
+"fee": 360.0,
+"code": [
+252.0,
+"PF2027"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.75,
+"trail": false,
+"notes": "Diamond Half-Instant - reward 75%, refund of fee 100% after passing, maximum scaling $265,000, unlimited days",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "sfxfunded",
+"plan": "1-Step Pro",
+"fee": 59.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.85,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "sfxfunded",
+"plan": "Instant Plan",
+"fee": 74.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.85,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "sizeprop",
+"plan": "Degen",
+"fee": 61.0,
+"code": [
+54.9,
+"IGLOO"
+],
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.02
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "Degen $10K \u2014 295 leaderboard points (5x boosted)",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "sizeprop",
+"plan": "Speedrun",
+"fee": 94.0,
+"code": [
+84.6,
+"IGLOO"
+],
+"act": 0.0,
+"tg": [
+0.065
+],
+"day": [
+0.02
+],
+"mx": [
+0.035
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "spacefunded",
+"plan": "10K Three Phases Classic",
+"fee": 59.0,
+"code": [
+44.25,
+"SPACE25"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.06,
+0.05
+],
+"day": [
+0.04,
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "No time limit on any phase. Fee refundable with the third withdrawal.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "spacefunded",
+"plan": "10K Flash Standard",
+"fee": 59.0,
+"code": [
+44.25,
+"SPACE25"
+],
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": false,
+"notes": "Time limit: 14 calendar days from the first trade. Fee refundable with the third withdrawal.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "spacefunded",
+"plan": "10K Flash Extended",
+"fee": 69.0,
+"code": [
+51.75,
+"SPACE25"
+],
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": false,
+"notes": "Time limit: 21 calendar days from the first trade. Fee refundable with the third withdrawal.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "spacefunded",
+"plan": "10K Flash Max",
+"fee": 79.0,
+"code": [
+59.25,
+"SPACE25"
+],
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.04
+],
+"split": 0.8,
+"trail": false,
+"notes": "Time limit: 28 calendar days from the first trade. Fee refundable with the third withdrawal.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "spacefunded",
+"plan": "10K Two Phases Classic",
+"fee": 99.0,
+"code": [
+74.25,
+"SPACE25"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "No time limit on either phase. Fee refundable with the third withdrawal.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "spacefunded",
+"plan": "10K One Phase Classic",
+"fee": 109.0,
+"code": [
+81.75,
+"SPACE25"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "No time limit to complete the evaluation. Fee refundable with the third withdrawal.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "spacefunded",
+"plan": "10K 1 Phase PRO",
+"fee": 139.0,
+"code": [
+104.25,
+"SPACE25"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "No time limit to complete the evaluation. Fee refundable with the third withdrawal.",
+"md0": 1
+},
+{
+"src": "page31dec",
+"firm": "spacefunded",
+"plan": "10K Instant Funding",
+"fee": 159.0,
+"code": [
+119.25,
+"SPACE25"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.04
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "No evaluation and no profit target. Fee is non-refundable. All positions must be closed by 3:45 PM EST on Friday.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "superfunded",
+"plan": "1 Step",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": true,
+"notes": "1-Step Challenge, direct to funded",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "superfunded",
+"plan": "2 Steps",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "2-Step Challenge; optional paid '7 Withdrawal Days Add-on' shortens first withdrawal wait from 14 to 7 days",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "swayfunded",
+"plan": "Regular $10K",
+"fee": 66.0,
+"code": [
+33.0,
+"FIRST"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "Regular (2-step): 4 min trading days/phase, no time limit, no consistency rule, news & weekend trading allowed, up to 90% reward, refundable fee",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "swayfunded",
+"plan": "Rapid $10K",
+"fee": 99.0,
+"code": [
+49.5,
+"FIRST"
+],
+"act": 0.0,
+"tg": [
+0.15
+],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "Rapid (1-step): 4 min trading days, no time limit, no consistency rule, news & weekend trading allowed, up to 90% reward, refundable fee",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "swayfunded",
+"plan": "Instant $10K",
+"fee": 399.0,
+"code": [
+199.5,
+"FIRST"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.08
+],
+"split": 0.75,
+"trail": false,
+"notes": "Instant funded: 8 min trading days, 20% consistency rule, min 8% profit before payout, up to 75% reward, fee refunded after payout",
+"md0": 8
+},
+{
+"src": "page31dec",
+"firm": "tefs",
+"plan": "10000 Challenge",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Evaluation purchase fee 100% refunded alongside the first Performance Payment",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "tefs",
+"plan": "Instant Access",
+"fee": 445.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.65,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "texaris",
+"plan": "2 Step",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "texaris",
+"plan": "1 Step",
+"fee": 129.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "texaris",
+"plan": "2 Step NO Rules",
+"fee": 149.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 7
+},
+{
+"src": "page31dec",
+"firm": "texaris",
+"plan": "Instant",
+"fee": 199.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "the5ers",
+"plan": "High Stakes",
+"fee": 69.0,
+"code": [
+55.2,
+"2027"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "$10 reward on pass",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "the5ers",
+"plan": "High Stakes",
+"fee": 78.0,
+"code": [
+62.4,
+"2027"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "the5ers",
+"plan": "Pro Growth",
+"fee": 98.0,
+"code": [
+78.4,
+"2027"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 1.0,
+"trail": false,
+"notes": "Bonus from $25",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "the5ers",
+"plan": "Hyper Growth",
+"fee": 450.0,
+"code": [
+360.0,
+"2027"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 1.0,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "theconcepttrading",
+"plan": "Foundation - Foundation 10K",
+"fee": 110.0,
+"code": [
+66.0,
+"XMAS40"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.65,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "theconcepttrading",
+"plan": "Xtreme - Explorer",
+"fee": 300.0,
+"code": [
+180.0,
+"XMAS40"
+],
+"act": 0.0,
+"tg": [
+0.06
+],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "theconcepttrading",
+"plan": "Instant Funded - Explorer L1",
+"fee": 360.0,
+"code": [
+216.0,
+"XMAS40"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.03
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "theconcepttrading",
+"plan": "Premier - Executive",
+"fee": 997.0,
+"code": [
+598.2,
+"XMAS40"
+],
+"act": 0.0,
+"tg": [
+0.07
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.5,
+"trail": false,
+"notes": "Premier Executive - scale to $5,000,000 Max Equity, breakeven Level 2, 12 levels to Max Equity, capital increase 70% per level, 1:200 leverage, no time limit",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "theconcepttrading",
+"plan": "Empire - Spanish",
+"fee": 997.0,
+"code": [
+598.2,
+"XMAS40"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "theconcepttrading",
+"plan": "Instant Funded - Spanish L1",
+"fee": 1197.0,
+"code": [
+718.2,
+"XMAS40"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.1
+],
+"split": 0.5,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thefundedway",
+"plan": "Starter Way - 2 Step",
+"fee": 92.0,
+"code": [
+50.6,
+"WELCOME45"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thefundedway",
+"plan": "Straight Way - 2 Step",
+"fee": 115.0,
+"code": [
+63.25,
+"WELCOME45"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thefundedway",
+"plan": "Swift Way - 1 Step",
+"fee": 115.0,
+"code": [
+63.25,
+"WELCOME45"
+],
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thefundedway",
+"plan": "Pro Way - 2 Step",
+"fee": 132.0,
+"code": [
+72.6,
+"WELCOME45"
+],
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thefundedway",
+"plan": "Swift PRO Way - 1 Step",
+"fee": 132.0,
+"code": [
+72.6,
+"WELCOME45"
+],
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thefundedway",
+"plan": "Rapid Way - Instant Funding",
+"fee": 165.0,
+"code": [
+90.75,
+"WELCOME45"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thefundedway",
+"plan": "Rapid PRO Way - Instant Funding",
+"fee": 233.0,
+"code": [
+128.15,
+"WELCOME45"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thefundedway",
+"plan": "Prime Way - Instant Funding",
+"fee": 378.0,
+"code": [
+207.9,
+"WELCOME45"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thetradingpit",
+"plan": "CFD Intraday",
+"fee": 75.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thetradingpit",
+"plan": "CFD Intraday",
+"fee": 85.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thetradingpit",
+"plan": "CFD Prime",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thetradingpit",
+"plan": "CFD Prime",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thetradingpit",
+"plan": "CFD Instant",
+"fee": 224.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thinkcapital",
+"plan": "Nexus",
+"fee": 79.0,
+"code": [
+55.3,
+"XMAS26"
+],
+"act": 0.0,
+"tg": [
+0.07,
+0.06,
+0.05
+],
+"day": [
+0.04,
+0.04,
+0.04
+],
+"mx": [
+0.08,
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thinkcapital",
+"plan": "Lightning",
+"fee": 99.0,
+"code": [
+69.3,
+"XMAS26"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thinkcapital",
+"plan": "Intraday",
+"fee": 99.0,
+"code": [
+69.3,
+"XMAS26"
+],
+"act": 0.0,
+"tg": [
+0.09,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.07,
+0.07
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "thinkcapital",
+"plan": "Swing",
+"fee": 138.0,
+"code": [
+96.6,
+"XMAS26"
+],
+"act": 0.0,
+"tg": [
+0.09,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.07,
+0.07
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "toponetrader",
+"plan": "One-Step FLASH $10K",
+"fee": 107.0,
+"code": [
+32.1,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.07
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "toponetrader",
+"plan": "Two-Step PRO $10K",
+"fee": 162.0,
+"code": [
+48.6,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.04,
+0.04
+],
+"mx": [
+0.09,
+0.09
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "toponetrader",
+"plan": "Instant Prime $10K",
+"fee": 223.0,
+"code": [
+66.9,
+"XMAS"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.025
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "toponetrader",
+"plan": "Instant Funding $10K",
+"fee": 226.0,
+"code": [
+67.8,
+"XMAS"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "toponetrader",
+"plan": "Nova (No Challenge) $10K",
+"fee": 7.0,
+"code": [
+2.1,
+"XMAS"
+],
+"act": 99.0,
+"tg": [
+0.05
+],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 1.0,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradeiators",
+"plan": "Starter",
+"fee": 38.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.07
+],
+"day": [
+0.04,
+0.03
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Once funded: maximum drawdown 10% end-of-day trailing, daily loss 5%. First withdrawal after 10 profitable days, then weekly. The fee is not refunded.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "tradeiators",
+"plan": "Starter",
+"fee": 68.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Once funded: maximum drawdown 6% end-of-day trailing, daily loss 3%. First withdrawal after 10 profitable days, then weekly. The fee is not refunded.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "tradeiators",
+"plan": "Pro Trader",
+"fee": 84.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": false,
+"notes": "Once funded: maximum drawdown 6% end-of-day trailing, daily loss 3%. First withdrawal after 10 profitable days, then weekly. The fee is not refunded.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "tradeiators",
+"plan": "Pro Trader",
+"fee": 88.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "Once funded: maximum drawdown 10% end-of-day trailing, daily loss 5%. First withdrawal after 10 profitable days, then weekly. The fee is not refunded.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "tradeiators",
+"plan": "Starter",
+"fee": 95.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": true,
+"notes": "First withdrawal after 10 profitable days, then weekly. The fee is not refunded.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradeiators",
+"plan": "Pro Trader",
+"fee": 130.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.9,
+"trail": true,
+"notes": "First withdrawal after 10 profitable days, then weekly. The fee is not refunded.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradeiators",
+"plan": "Elite",
+"fee": 133.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.12
+],
+"split": 0.9,
+"trail": false,
+"notes": "Once funded: maximum drawdown 6% end-of-day trailing, daily loss 3%. First withdrawal after 10 profitable days, then weekly. The fee is not refunded.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "tradeiators",
+"plan": "Elite",
+"fee": 253.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06,
+0.05
+],
+"day": [
+0.06,
+0.04
+],
+"mx": [
+0.12,
+0.08
+],
+"split": 0.9,
+"trail": false,
+"notes": "Once funded: maximum drawdown 10% end-of-day trailing, daily loss 5%. First withdrawal after 10 profitable days, then weekly. The fee is not refunded.",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "tradeiators",
+"plan": "Elite",
+"fee": 357.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.07
+],
+"split": 0.9,
+"trail": true,
+"notes": "First withdrawal after 10 profitable days, then weekly. The fee is not refunded.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradeifycrypto",
+"plan": "1-Step, 3% daily loss limit, 50% consistency",
+"fee": 105.0,
+"code": [
+63.0,
+"LAUNCH"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradeifycrypto",
+"plan": "1-Step, 3% daily loss limit, no consistency rule",
+"fee": 129.0,
+"code": [
+77.4,
+"LAUNCH"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradeifycrypto",
+"plan": "1-Step, no daily loss limit, 50% consistency",
+"fee": 196.0,
+"code": [
+117.6,
+"LAUNCH"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradeifycrypto",
+"plan": "1-Step, no daily loss limit, no consistency rule",
+"fee": 217.0,
+"code": [
+130.2,
+"LAUNCH"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+1.0
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "traderfunder",
+"plan": "$600 $250K from $1,500 $400K from $2,400 All 1 step 2 steps One Step Assessment (FX/CFD)",
+"fee": 100.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "traderfunder",
+"plan": "Two Step Assessment (FX/CFD)",
+"fee": 100.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "traderfunder",
+"plan": "One Step Crypto Assessment",
+"fee": 100.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "traderfunder",
+"plan": "Two Step Crypto Assessment",
+"fee": 100.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09,
+0.06
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradersedgefx",
+"plan": "m $89 $25K from $149 $50K from $249 $100K from $499 $200K from $899 2 Step Evaluation 10K",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.06,
+0.06
+],
+"mx": [
+0.12,
+0.12
+],
+"split": 0.7,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradersedgefx",
+"plan": "1 Step Evaluation 10K",
+"fee": 159.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.06
+],
+"mx": [
+0.12
+],
+"split": 0.7,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "traderslaunch",
+"plan": "1 Step",
+"fee": 69.0,
+"code": [
+48.3,
+"2027"
+],
+"act": 0.0,
+"tg": [
+0.05
+],
+"day": [
+0.05
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "tradethepool",
+"plan": "Max",
+"fee": 297.0,
+"code": [
+267.3,
+"INVEST"
+],
+"act": 0.0,
+"tg": [
+0.15
+],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"split": 0.7,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradethepool",
+"plan": "Flex",
+"fee": 420.0,
+"code": [
+378.0,
+"INVEST"
+],
+"act": 0.0,
+"tg": [
+0.15
+],
+"day": [
+0.03
+],
+"mx": [
+0.07
+],
+"split": 0.7,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradexprop",
+"plan": "X-2 Step Forex",
+"fee": 75.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "Two-step Forex/CFD evaluation. Phase 1 target 8%, Phase 2 target 5%, daily max loss 5%, max static drawdown 8%, leverage 50:1, 80% profit split, 45% consistency score, infinite duration, weekend holding allowed, instant first payout, bi-weekly payouts.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradexprop",
+"plan": "X-2 Step Crypto",
+"fee": 80.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.06,
+0.09
+],
+"day": [
+0.03,
+0.03
+],
+"mx": [
+0.09,
+0.09
+],
+"split": 0.9,
+"trail": false,
+"notes": "Two-step Crypto evaluation. Profit target 6% & 9%, daily cap +/-3%, max static drawdown 9%, leverage up to 5:1, 90% profit split, min trading days 0, instant first payout, weekend holding allowed.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradexprop",
+"plan": "X-1 Step Forex",
+"fee": 85.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.05
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "One-step Forex/CFD evaluation. Profit target 10%, daily max loss 5%, max static drawdown 6%, leverage 50:1, 80% profit split, 45% consistency score, infinite duration, no stop-loss required, weekend holding allowed, instant first payout, bi-weekly payouts.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradexprop",
+"plan": "X-1 Step Crypto",
+"fee": 95.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.9,
+"trail": false,
+"notes": "One-step Crypto evaluation. Profit target 9%, daily cap +/-3%, max static drawdown 6%, leverage up to 5:1, 90% profit split, min trading days 0, pass in 1 day possible, instant first payout, weekend holding allowed.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradexprop",
+"plan": "Instant Funded X",
+"fee": 400.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": true,
+"notes": "Instant funding (no evaluation). No profit target, daily loss limit 5%, max trailing drawdown 8%, leverage 50:1, profit split 80% (up to 90% with add-ons), no consistency rules, 30-day inactivity period, instant first payout, EA allowed, weekend holding with add-ons.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradovault",
+"plan": "2-Step",
+"fee": 57.0,
+"code": [
+34.2,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.7,
+"trail": false,
+"notes": "Payout every 5 profitable days, from 2% profit. The first trade that is down 3% cuts your share to 50%; the second one closes the account.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradovault",
+"plan": "1-Step",
+"fee": 63.0,
+"code": [
+37.8,
+"XMAS"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.7,
+"trail": false,
+"notes": "Payout every 5 profitable days, from 1% profit. The first trade that is down 2% cuts your share to 50%; the second one closes the account.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tradovault",
+"plan": "Instant",
+"fee": 80.0,
+"code": [
+48.0,
+"XMAS"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.7,
+"trail": false,
+"notes": "Payout once every 7 days, up to 1.5% of the account in your hand each time. Best day at most 20% of your profit.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tx3funding",
+"plan": "Instant Pro $10K",
+"fee": 50.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.05
+],
+"split": 0.5,
+"trail": true,
+"notes": "First payout 10 days after the first funded trade, then every 10 days. 10% consistency rule when funded. The checkout rules also list a 10% ($1,000) profit target on the funded account. A 5% ($500) buffer stays in the account. Open losses may not reach 1% ($100). Positions close before the weekend. Leverage 1:5. Up to $600,000 funded.",
+"md0": 10
+},
+{
+"src": "page31dec",
+"firm": "tx3funding",
+"plan": "2 Phase Flex Challenge $10K",
+"fee": 59.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+1.0,
+1.0
+],
+"mx": [
+0.05,
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "First payout 14 days after the first funded trade, then every 2 weeks. 20% consistency rule when funded. A 2.5% ($250) daily loss limit applies once funded. Open losses may not reach 0.5% ($50). Positions close before the weekend unless you buy the weekend add-on. Leverage 1:50. Up to $600,000 funded.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "tx3funding",
+"plan": "Instant Standard $10K",
+"fee": 95.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": true,
+"notes": "First payout 14 days after the first funded trade, then every 2 weeks. 15% consistency rule when funded. A 3% ($300) buffer stays in the account. Open losses may not reach 1% ($100). Positions close before the weekend. Leverage 1:50. Up to $300,000 funded.",
+"md0": 7
+},
+{
+"src": "page31dec",
+"firm": "tx3funding",
+"plan": "1 Phase Challenge $10K",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.85,
+"trail": true,
+"notes": "First payout 3 days after first trade; subsequent every 3 days. Minimum $100. Leverage 1:30 (up to 1:60 with add-on).",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "tx3funding",
+"plan": "2 Phase Pro Challenge $10K",
+"fee": 129.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Payouts on demand. 40% consistency rule when funded. Positions close before the weekend unless you buy the weekend add-on. Leverage 1:50. Up to $600,000 funded.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "uprofit",
+"plan": ".60 $10K from $19.60 $50K from $52 $100K from $77.20 $150K from $130.80 $200K $232 Legacy",
+"fee": 89.0,
+"code": [
+35.6,
+"UPTXMAS60"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03888888888888889
+],
+"mx": [
+0.08888888888888889
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 5
+},
+{
+"src": "page31dec",
+"firm": "uprofit",
+"plan": "Day Soft",
+"fee": 49.0,
+"code": [
+19.6,
+"UPTXMAS60"
+],
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+0.022
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payout after 3 profit days of at least $200 each, up to $300 per request and only from the profit above a $500 safety net. At most 6 payouts per account, then it closes.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "uprofit",
+"plan": "Day Flex",
+"fee": 65.0,
+"code": [
+26.0,
+"UPTXMAS60"
+],
+"act": 0.0,
+"tg": [
+0.08
+],
+"day": [
+1.0
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": true,
+"notes": "Payout after 3 profit days of at least $200 each, up to $300 per request and only from the profit above a $500 safety net. At most 6 payouts per account, then it closes.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "upscale",
+"plan": "Basic (RWA)",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Two-stage evaluation. Stage 1 needs 5% profit and 3 profit days; stage 2 needs 8% profit and 5 profit days. Daily drawdown 5% and maximum drawdown 10% of the starting balance in both stages and on the funded account.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "upscale",
+"plan": "Accelerated (RWA)",
+"fee": 109.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Single-stage evaluation: 10% profit target and 3 profit days, with a tighter 3% daily drawdown and 6% maximum drawdown of the starting balance, carried over to the funded account.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "upscale",
+"plan": "Basic (Crypto)",
+"fee": 119.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Two-stage evaluation. Stage 1 needs 5% profit and 3 profit days; stage 2 needs 8% profit and 5 profit days. Daily drawdown 5% and maximum drawdown 10% of the starting balance in both stages and on the funded account.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "upscale",
+"plan": "Accelerated (Crypto)",
+"fee": 129.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Single-stage evaluation: 10% profit target and 3 profit days, with a tighter 3% daily drawdown and 6% maximum drawdown of the starting balance, carried over to the funded account.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "upscale",
+"plan": "Basic (ALL)",
+"fee": 144.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.05,
+0.08
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "Two-stage evaluation. Stage 1 needs 5% profit and 3 profit days; stage 2 needs 8% profit and 5 profit days. Daily drawdown 5% and maximum drawdown 10% of the starting balance in both stages and on the funded account.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "upscale",
+"plan": "Accelerated (ALL)",
+"fee": 189.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "Single-stage evaluation: 10% profit target and 3 profit days, with a tighter 3% daily drawdown and 6% maximum drawdown of the starting balance, carried over to the funded account.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "upscale",
+"plan": "Turbo (RWA)",
+"fee": 399.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "Instant funding: no evaluation stage and no profit target. Trailing 6% maximum drawdown measured from the highest balance reached, no daily drawdown, 5 profit days and the 30% rule before a first withdrawal.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "upscale",
+"plan": "Turbo (Crypto)",
+"fee": 449.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "Instant funding: no evaluation stage and no profit target. Trailing 6% maximum drawdown measured from the highest balance reached, no daily drawdown, 5 profit days and the 30% rule before a first withdrawal.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "upscale",
+"plan": "Turbo (ALL)",
+"fee": 549.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+1.0
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "Instant funding: no evaluation stage and no profit target. Trailing 6% maximum drawdown measured from the highest balance reached, no daily drawdown, 5 profit days and the 30% rule before a first withdrawal.",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "vantatrading",
+"plan": "Classic (All Markets)",
+"fee": 127.0,
+"code": [
+95.25,
+"VANTA25"
+],
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 1.0,
+"trail": false,
+"notes": "Weekly rewards at the chosen split (60/40 to 100/0, 100/0 by default); automatic promotion to Grow with 3, 5 or 10 times the account up to $1,000,000 in demo capital at no additional cost",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "vegafunded",
+"plan": "om $319 $100K from $509 $200K from $929 $500K from $3,699 $1M $7,029 $2M $13,320 Two Step",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": true,
+"notes": "Challenge fee refunded with first payout. Payouts every 14 calendar days. The terms, FAQ and package table give a 10% trailing maximum loss; the checkout page prints 8%, so ask support before buying.",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "velotrade",
+"plan": "PRO 1-Step",
+"fee": 74.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.03
+],
+"mx": [
+0.03
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "velotrade",
+"plan": "CLASSIC 2-Step",
+"fee": 100.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "velotrade",
+"plan": "CLASSIC 1-Step",
+"fee": 127.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.07
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "wallstreetfunded",
+"plan": "Wall Street FLASH $10K",
+"fee": 99.0,
+"code": [
+49.5,
+"WSFNEW"
+],
+"act": 0.0,
+"tg": [
+0.02
+],
+"day": [
+0.01
+],
+"mx": [
+0.01
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "wallstreetfunded",
+"plan": "Wall Street Elite $10K",
+"fee": 109.0,
+"code": [
+54.5,
+"WSFNEW"
+],
+"act": 0.0,
+"tg": [
+0.06,
+0.06
+],
+"day": [
+0.025,
+0.025
+],
+"mx": [
+0.06,
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "wallstreetfunded",
+"plan": "Wall Street ULTRA $10K",
+"fee": 89.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "wallstreetfunded",
+"plan": "Wall Street POWER $10K",
+"fee": 9.99,
+"code": [
+5.0,
+"WSFNEW"
+],
+"act": 76.0,
+"tg": [
+0.06
+],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "wallstreetfunded",
+"plan": "Wall Street CLASSIC $10K",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.08,
+0.05
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "wallstreetfunded",
+"plan": "Wall Street RAPID $10K",
+"fee": 105.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1
+],
+"day": [
+0.04
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 4
+},
+{
+"src": "page31dec",
+"firm": "wallstreetfunded",
+"plan": "Instant Pro $10K",
+"fee": 115.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "wallstreetfunded",
+"plan": "Instant Standard $10K",
+"fee": 465.0,
+"code": null,
+"act": 0.0,
+"tg": [],
+"day": [
+0.03
+],
+"mx": [
+0.06
+],
+"split": 0.8,
+"trail": true,
+"notes": "",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "wemastertrade",
+"plan": "Customize",
+"fee": 35.0,
+"code": [
+28.0,
+"INSTANT20"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.02
+],
+"mx": [
+0.04
+],
+"split": 0.9,
+"trail": false,
+"notes": "Customize Instant Funding: 2% daily loss / 4% max loss, 6% profit target",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "wemastertrade",
+"plan": "Challenge Package",
+"fee": 62.0,
+"code": [
+49.6,
+"INSTANT20"
+],
+"act": 0.0,
+"tg": [
+0.08,
+0.06
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.1,
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "2-Phase Challenge: Phase 1 target 8%, Phase 2 target 6%, daily loss 5%, max loss 10%, leverage 1:100, 30% reward share Phase 2, 90% on funded, 30% reset discount",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "wemastertrade",
+"plan": "51010",
+"fee": 95.0,
+"code": [
+76.0,
+"INSTANT20"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "51010 Instant Funding: 5% daily loss / 10% max loss, 10% profit target",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "wemastertrade",
+"plan": "510Zero",
+"fee": 105.0,
+"code": [
+84.0,
+"INSTANT20"
+],
+"act": 0.0,
+"tg": [],
+"day": [
+0.05
+],
+"mx": [
+0.1
+],
+"split": 0.9,
+"trail": false,
+"notes": "510Zero Instant Funding: 5% daily loss / 10% max loss, no profit target",
+"md0": 0
+},
+{
+"src": "page31dec",
+"firm": "wencrypto",
+"plan": "Double Pass",
+"fee": 79.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.1,
+0.06
+],
+"day": [
+0.05,
+0.05
+],
+"mx": [
+0.08,
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "wencrypto",
+"plan": "Single Pass",
+"fee": 99.0,
+"code": null,
+"act": 0.0,
+"tg": [
+0.09
+],
+"day": [
+0.03
+],
+"mx": [
+0.05
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 3
+},
+{
+"src": "page31dec",
+"firm": "wencrypto",
+"plan": "Buy Now Pay Later",
+"fee": 7.0,
+"code": null,
+"act": 117.0,
+"tg": [
+0.04
+],
+"day": [
+1.0
+],
+"mx": [
+0.08
+],
+"split": 0.8,
+"trail": false,
+"notes": "",
+"md0": 0
+}
+]

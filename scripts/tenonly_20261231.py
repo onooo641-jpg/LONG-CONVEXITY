@@ -1,6 +1,6 @@
 """TENONLY (docs/PREREG_TENONLY_20261231.md): every known $10K programme against plan C in the first year, at most $154 of own money.
 uv run python -W ignore -m scripts.tenonly_20261231 list                      writes docs/jx_runs/tenonly_list_20261231.json
-SOCKET=.. python3 -I scripts/simrun.py scripts.tenonly_20261231 check | s1"""
+SOCKET=.. python3 -I scripts/simrun.py scripts.tenonly_20261231 check | s1 | s1b (survivors, rules read) | s1c (FXC, first payout capped) | s1d (amendment 1) | s2 (FXC, full test)"""
 import dataclasses
 import glob
 import gzip
@@ -177,9 +177,9 @@ def rules(d):
     return (round(d["fee"], 1), round(d["act"], 1), tuple(d["tg"]), tuple(d["day"]), tuple(d["mx"]), tuple(d.get("md", ())), d["trail"], d["split"], *(repr(d.get(k)) for k in ("fday", "fdd", "mode", "cons", "fd", "buf", "mp")))
 
 
-def load():
+def load(f=LIST):
     u = {}
-    for d in json.load(open(LIST)):
+    for d in json.load(open(f)):
         u.setdefault(rules(d), []).append(d)
     names = [" = ".join(dict.fromkeys((f"{x['firm']} {x['plan']}").strip() for x in v)) for v in u.values()]
     return [(n, v[0]) for n, v in zip(names, u.values())]
@@ -193,8 +193,11 @@ if __name__ == "__main__":
         for nm, d in (("same programme, general  ", fp), ("  second try 12% off", {**fp, "off": (.88, .93)}), ("  daily limit 1.5%", {**fp, "day": [.015]}), ("  loss limit 6%", {**fp, "mx": [.06]}), ("  trailing 12%", {**fp, "trail": True}), ("  fee $120", {**fp, "fee": 120.}),
                       ("  $10 + $77 after passing", {**fp, "fee": 10., "act": 77.}), ("  best day 25%", {**fp, "cons": .25}), ("  target 3%", {**fp, "tg": [.03]}), ("  no challenge, $150", {**fp, "tg": [], "fee": 150.})):
             print(f"{nm:26s}", line(job((0, d, (.014, .014, .03), "16-23", False, 2979, 300))[1]))
-    if ARGS[0] == "s1":
+    if ARGS[0] in ("s1", "s1d"):                                             # s1d = amendment 1: the pages that were missing, without rule sets already screened
         U = load()
+        if ARGS[0] == "s1d":
+            old = {rules(d) for _, d in U}
+            U = [(n, d) for n, d in load(LIST.replace("list_", "list2_")) if rules(d) not in old]
         dear = [n for n, d in U if d["fee"] * 1.025 > BUDGET]                   # cannot be bought with $154
         U = [(n, d) for n, d in U if d["fee"] * 1.025 <= BUDGET]
         o = {sd: job((0, None, None, "16-23", False, sd, n))[1] for sd, n in ((2979, 150), (2980, 300))}
@@ -275,13 +278,14 @@ FXC = dict(fee=42., act=0., tg=[.10], day=[.05], mx=[.10], md=[3], fday=.04, fdd
 
 
 def fxc(j):
-    """one cell of stage 2: plan C (x None) or FXC with the setting x = (challenge, funded before, after, wait at), risks x 0.95"""
+    """one cell of stage 2: plan C (x None) or FXC with the setting x = (challenge, funded before, after, wait at), risks x 0.95; com below 0 = a position of at most -com times the account"""
     x, q, z, sd, n, com = j
+    com, cap = max(com, 0.), -com if com < 0 else 15.
     if x is None:
         return j, job((0, None, None, q, z, sd, n))[1]
     F = X.Firm(42., (R.E1(.10, .05, .10, 3, 0),), .04, .08, .8, (.01, .01), (15., 15.), 14, first=0, size=1e4, days=3, wait=(2, 1), pwait=(1, 0), proc=(1, 0), arrive=(5, 2), minpay=.001, lo=.002, com=com)
     c, f0, f1, w = (*(.95 * v for v in x[:3]), x[3])
-    a = R.Arm(tab=((c,) * 4 + (0.,) * 4,), rf=f1 / .01, rf0=f0 / f1, cf=.5, cf2=.5, pause=w, ask=True, st=1, lv=(15., 15.), end=int(z))
+    a = R.Arm(tab=((c,) * 4 + (0.,) * 4,), rf=f1 / .01, rf0=f0 / f1, cf=.5, cf2=.5, pause=w, ask=True, st=1, lv=(cap, cap), end=int(z))
     out = []
     for p in G.T.paths_y(q, sd, n, 54):
         ev, lo = R.run_q(p, F, a, "66")[::2]
@@ -324,3 +328,13 @@ if __name__ == "__main__" and ARGS[0] == "s2":
                     for com in (1., 2.):
                         w = np.concatenate([r[best, q, z, sd, 500, com] for sd in range(2983, 2991)])
                         print(f"  +{com:.0f} point ", line(w))
+
+
+if __name__ == "__main__" and ARGS[0] == "s2cap":                           # information: "at most 40% of equity in one position" read as margin at 1:100, 1:20 and 1:10
+    Q.use(*edges()["66"])
+    best, caps = (.024, .010, .014, 9.), (0., -8., -4.)
+    r = pooled([(x, q, False, sd, 250, com) for q in ("16-23", "24-26") for sd in range(2983, 2991) for x, com in [(None, 0.), *((best, c) for c in caps)]])
+    for q in ("16-23", "24-26"):
+        print(q, "plan C                 ", line(np.concatenate([r[None, q, False, sd, 250, 0.] for sd in range(2983, 2991)])))
+        for com, t in zip(caps, ("1:100, up to 15 x       ", "1:20, up to 8 x         ", "1:10, up to 4 x         ")):
+            print(q, t, line(np.concatenate([r[best, q, False, sd, 250, com] for sd in range(2983, 2991)])))

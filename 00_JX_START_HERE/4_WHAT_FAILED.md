@@ -3,6 +3,12 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Third search of 31 December: every other firm again, this time as a $10K account.** In December I had judged most firms as $100K accounts. So I read all 321 firms on a comparison site again and ran the 624 different $10K accounts that $154 can buy through your bot. None is usable instead of your plan, or as a better second try for the ten others.
+- **FXC Funded, One Phase, $42, beats your plan on paper on all three goals:** first year +18% / +10%, first payout 39 / 29 days sooner, $34 / $35 less own cash.
+- **Why I don't use it:** it allows at most 40% of the account in one trade, and the bot's trades are big. If it counts index trades at 1:20 instead of 1:100, it earns 10% / 23% less than your plan. One trader reports a refused payout under exactly this rule, two more report refusals without a reason, and I found no independent proof that it pays.
+- **The other 71 that looked good at first** fail on their real rules: bots banned, no MT5, a limit on your best day, a loss limit that follows the balance, or refused payouts.
+- **Cashback sites:** at most about $3 a try.
+
 **Outside-the-box search of 31 December: let the payouts earn too.** Payout money above all fees plus $154 would take the same trade in a small account of your own. No extra money from you, first payout on the same day.
 - **Plan C, 1.1% risk:** the average first year rises 13% to 21%. But in a market like 2016-23 the typical year gets $12 to $150 worse, and slightly more years end below zero. So it failed my rule. The ten other accounts: the same.
 - **With Interactive Brokers' listed costs** only -1% to +5% is left, because the account is too small for its $1 minimum per order.

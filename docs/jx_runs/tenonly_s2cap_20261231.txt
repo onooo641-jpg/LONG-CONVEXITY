@@ -1,0 +1,8 @@
+16-23 plan C                   2,802 (typical  2,769) | paid 73.0% | day  86 | own cash  116
+16-23 1:100, up to 15 x         3,336 (typical  3,288) | paid 83.2% | day  46 | own cash   81
+16-23 1:20, up to 8 x           2,527 (typical  2,373) | paid 87.9% | day  66 | own cash   77
+16-23 1:10, up to 4 x           1,129 (typical    886) | paid 88.8% | day 128 | own cash   66
+24-26 plan C                   4,005 (typical  4,037) | paid 89.8% | day  71 | own cash  103
+24-26 1:100, up to 15 x         4,450 (typical  4,446) | paid 95.0% | day  43 | own cash   68
+24-26 1:20, up to 8 x           3,077 (typical  2,991) | paid 97.0% | day  57 | own cash   63
+24-26 1:10, up to 4 x           1,159 (typical  1,078) | paid 94.0% | day 128 | own cash   51

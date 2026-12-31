@@ -8,6 +8,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 - **TradingView script fixed.** The old one drew the stop too far away; the new one runs on your phone and shows the 30 Dec trade as stopped at 60 points.
 - **Another search for your plan and the ten others:** stops close to today's, and size by how clean the morning is. None of 30 versions passed, so the settings stay ([details](4_WHAT_FAILED.md)).
 - **Outside the box: payouts that take the same trade in your own small account.** More money on average (13% to 21%), but the typical year got slightly worse in a market like 2016-23, and real broker costs eat most of it. Not adopted ([details](4_WHAT_FAILED.md)).
+- **Every other firm again, as a $10K account:** all 321 firms on a comparison site, 624 accounts that $154 can buy. One, FXC Funded for $42, beats your plan on paper on all three goals, but one of its rules can hit the bot and there are reports of refused payouts. So nothing changes ([details](4_WHAT_FAILED.md)).
+- **Trial trade 3 (Wednesday, 10:36pm):** a sell, stopped out at 10:47pm, about -$1,400 of trial money. Exact figure once I have MT5's.
 - **Small saving when you pay:** I count 2.5% extra for paying in dollars by card. A card with a lower dollar fee saves $1 to $2 on each $77 ([steps](2_BOT_SETUP.md#get-paid-prepare-this-before-the-first-payout-30-dec)).
 - **How long until RM10,000 a month?** Not in the first year. Growing at Audacity after that, the middle case is about 22 to 27 months ([table](1_DASHBOARD.md#how-long-until-rm10000-a-month-31-dec)).
 

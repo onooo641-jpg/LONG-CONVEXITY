@@ -1,0 +1,5 @@
+fields: ['FRAC', 'HI', 'LO', 'NEW', 'NEWS', 'TR', 'YRS', 'cal', 'cal2', 'cap', 'cut', 'eff', 'ent', 'ex', 'fedday', 'fomc', 'ix', 'late', 'nw', 'pth', 'real', 'skip', 'slip', 'speech', 't', 'wk', 'zone'] ['S', 'mae', 'mfe', 'pts', 'px']
+all 1484 clean mornings | lots kept: average 0.950, lowest tenth 0.822 | held 10 min: 63%, of the losing ones 52%
+risk 1.0%: position typically 6.8 x the account, highest tenth 10.7 x | above 40% of equity as margin at 1:100 0%, 1:50 0%, 1:20 32%, 1:10 86%; as the position's full value (0.4 x) 100%
+risk 1.4%: position typically 9.5 x the account, highest tenth 14.9 x | above 40% of equity as margin at 1:100 0%, 1:50 1%, 1:20 63%, 1:10 97%; as the position's full value (0.4 x) 100%
+risk 2.4%: position typically 16.3 x the account, highest tenth 25.6 x | above 40% of equity as margin at 1:100 1%, 1:50 28%, 1:20 93%, 1:10 100%; as the position's full value (0.4 x) 100%

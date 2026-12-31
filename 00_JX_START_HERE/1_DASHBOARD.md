@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 30 December 2026)
+# DASHBOARD: start here (updated 31 December 2026)
 
 **Status:** nothing trades real money yet. The FundingPips free trial is running. Every number is from a backtest on real prices with 57% of the measured edge, fills 1 point worse, and the slowest payout times the firm states. Two figures mean 2016-23 / 2024-26.
 
@@ -61,7 +61,7 @@ From the first $154, with one account that grows after one year. RM10,000 is abo
 Only you can buy, reset, log in and press the payout button. How FundingPips books a payout in MT5 is not confirmed yet: if the money has arrived and `BOT STATUS.txt` still says "before the first payout", double-click START once.
 
 ## New on 30 December: your first year
-**Your plan stays as it is, and it still earns the most in the first year of all eleven accounts for the money you put in.** Nothing I tried on it in three searches today earned more, paid sooner or needed less than the $154 ([what failed](4_WHAT_FAILED.md)). What does count is clicking on time:
+**Your plan stays as it is, and it still earns the most in the first year of all eleven accounts for the money you put in.** No other setting or firm I tried on 30 and 31 December (624 accounts at other firms) is a usable improvement ([what failed](4_WHAT_FAILED.md)). What does count is clicking on time:
 
 | If you click late | Money in the first year |
 |---|---|
@@ -273,8 +273,8 @@ Your plan, $154 at most:
 In 2,822 trades since 2016, every year had 16% to 22% winners; 2018 and 2020 lost money after costs. All of 2026: 54 of 255, 21%, longest losing run 19. The last 8 months: 38 of 171, 22%. Clean mornings only: 314 of 1,380 won, 23%. [Your plan year by year](6_DAILY_LOG.md).
 
 ## Waiting on you
-1. **FundingPips free trial: running until its first win (your decision, 30 Dec).** Two trades so far, both stopped out (-$1,459 and -$1,412 of trial money) and both exactly right by the rule. Next: Wednesday 30 and Thursday 31 December at 10:36pm, then Monday 4 January (US market closed on Friday). About 2 in 10 trades win, so the first win usually takes about 4 evenings. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
-2. **After the first win** send Claude `FOR_CLAUDE.txt` from the desktop. I check fills, size and how the winner was closed. **The trial can also end without a win:** about 5 more losing trades in a row reach its 10% loss limit. That happens in 1 of 3 to 1 of 4 cases, costs nothing and doesn't mean the bot is broken. It also runs out after 14 days, about 10 January. In both cases send the file then.
+1. **FundingPips free trial: running until its first win (your decision, 30 Dec).** Three trades so far, all stopped out (-$1,459, -$1,412 and about -$1,400 of trial money). The first two were exactly right by the rule, the third is checked once I have MT5's figures. Next: Thursday 31 December at 10:36pm, then Monday 4 January (US market closed on Friday). About 2 in 10 trades win, so the first win usually takes about 4 evenings. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
+2. **After the first win** send Claude `FOR_CLAUDE.txt` from the desktop. I check fills, size and how the winner was closed. **The trial can also end without a win:** about 4 more losing trades in a row reach its 10% loss limit. That happens in about 2 of 5 cases, costs nothing and doesn't mean the bot is broken. It also runs out after 14 days, about 10 January. In both cases send the file then.
 3. **Then buy:** 1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%. Code `XMAS22` (22% off and 90% of the first payout) if it still works, else `BRIDGE` or a friend's referral. Without any code it is $77 + $68 = $145, still inside your $154. The page must show the lower price before you pay. Download `OpeningDriveBot.zip` again on that day, and do the ID check right after paying (**Settings > Account Verification**).
 4. **CMC (optional, later):** [five steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec).
 
