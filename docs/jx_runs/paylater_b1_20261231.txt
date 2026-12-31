@@ -1,0 +1,4 @@
+16-23 plan C  2,789 (typical  2,630) | paid 73.0% | average day 252 | own cash   98 | below zero 27.9% | two years  6,714
+24-26 plan C  3,764 (typical  3,903) | paid 88.4% | average day 152 | own cash   87 | below zero 11.9% | two years  8,975
+16-23 passed $10K account instead of the second try  2,685 (typical  2,509) | paid 79.5% | average day 220 | own cash  108 | below zero 25.5% | two years  6,678 | used in 34.2% | share paid within a year +6.5 points, average -3.7% | where it was used: paid 49% -> 68%, average 1,561 -> 1,273
+24-26 passed $10K account instead of the second try  3,650 (typical  3,693) | paid 92.2% | average day 135 | own cash   97 | below zero 11.5% | two years  8,949 | used in 26.9% | share paid within a year +3.9 points, average -3.0% | where it was used: paid 68% -> 83%, average 2,305 -> 1,902

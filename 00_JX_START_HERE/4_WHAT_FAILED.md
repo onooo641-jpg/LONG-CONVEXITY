@@ -10,6 +10,12 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 - **A $50K instead of the $25K after a payout:** more money in the first year, nothing extra after three years, and a bad typical year if the bot's wins are 10% smaller.
 - **A trade at 8:36 New York time after big news at 8:30:** none of 192 versions works. After such news the price swings through both stops.
 - **Money back or insurance for a failed challenge, or a firm with a free second try at $10K:** I found nothing usable.
+- **A $5 challenge at FXIFY, passed on the side and kept until you need it.** You pay for the funded account only then.
+  - As your next account after a payout: the $100K earns +90% / +83% on average, but the typical first year is -27% / +16%. None of 60 versions keeps the typical year of a market like 2016-23, because every payout there needs seven days of at least 0.5% profit.
+  - Instead of your second try: 6.5 / 3.9 more accounts in 100 get paid, on average 32 / 17 days sooner. But 3% to 4% less money and $10 more of your own.
+- **PumpkinVine's "Micro $50K" for $50:** its own help page counts profit without the leverage. A 10% gain pays about $5.
+- **Firms that give the fee back or pay when you pass:** I read 190 firm pages. None is usable: too dear, not for Malaysia, or a rule the bot breaks.
+- **A third try with the last $21 of your $154:** only $2K to $5K accounts cost that little, and most don't allow bots or MT5. It would add less than 1% to the average first year.
 
 **Third search of 31 December: every other firm again, this time as a $10K account.** In December I had judged most firms as $100K accounts. So I read all 321 firms on a comparison site again and ran the 624 different $10K accounts that $154 can buy through your bot. None is usable instead of your plan, or as a better second try for the ten others.
 - **FXC Funded, One Phase, $42, beats your plan on paper on all three goals:** first year +18% / +10%, first payout 39 / 29 days sooner, $34 / $35 less own cash.

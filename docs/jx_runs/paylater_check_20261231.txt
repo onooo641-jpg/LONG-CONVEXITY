@@ -1,0 +1,8 @@
+16-23 seed 3035: no bigger account = plan C: 0 of 100 differ | challenge and funded part apart = one run: 0 of 100 differ | bought a day later: 64 differ (must not be 0)
+16-23 seed 3036: no bigger account = plan C: 0 of 100 differ | challenge and funded part apart = one run: 0 of 100 differ | bought a day later: 62 differ (must not be 0)
+24-26 seed 3035: no bigger account = plan C: 0 of 100 differ | challenge and funded part apart = one run: 0 of 100 differ | bought a day later: 62 differ (must not be 0)
+24-26 seed 3036: no bigger account = plan C: 0 of 100 differ | challenge and funded part apart = one run: 0 of 100 differ | bought a day later: 65 differ (must not be 0)
+
+real	0m0.511s
+user	0m0.021s
+sys	0m0.003s

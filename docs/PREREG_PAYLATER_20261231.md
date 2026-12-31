@@ -25,3 +25,20 @@ At the prices Jx will really pay ($60.06 for the first try with a code, $67.76 f
 - **PASS** only then. A pass is repeated and tried at the ten other accounts.
 
 Command: `SOCKET=.. python3 -I scripts/simrun.py scripts.paylater_20261231 check | s1 | s2 | judge ...` -> `docs/jx_runs/paylater_*_20261231.txt`
+
+## Results (31 Dec 2026)
+**Checks: passed.** No bigger account = plan C and challenge plus funded part apart = one run: 0 of 400 histories differ each. Control: the same account bought one day later differs in 253 of 400, so the check can fail.
+(A first check run showed 99 of 100 different: the reset discount of plan C was still on in the hand-over. Switched off for the check, as in NEXTBIG. The hand-over in the test itself buys at the full price, slightly against the new idea.)
+A first stage 1 run used 100 histories on each of seeds 3035-3038 instead of the registered 400 on 3035-3036. Run again as registered; the verdict was the same in both. Seeds 3039-3048 were never used.
+
+**Part A, the next account after a payout: FAIL, 0 of 60 options go on.** Plan C 2,771 / 3,746 on average, 2,613 / 3,886 typical.
+| Option | Average | Typical | Years below zero, points |
+|---|---|---|---|
+| $100K, passed on the side, until day 270 | +90 / +83% | -27 / +16% | +3.0 / +0.8 |
+| $50K, passed on the side, until day 270 | +33 / +31% | -9 / +14% | +3.0 / +1.1 |
+| $25K, passed on the side, until day 270 | -3 / -2% | -8 / -4% | +2.5 / +0.6 |
+No option keeps the typical year of 2016-23 (best: -3%). Reason: every payout, not only the first, needs seven days of at least 0.5% profit, and this bot wins 2 of 10 mornings. A few accounts pay very well, most never pay.
+
+**Part B, a passed $10K account instead of the second try: FAIL.** Paid within a year 73.0 -> 79.5% and 88.4 -> 92.2% (+6.5 / +3.9 points), first payout on average 32 / 17 days sooner, years below zero 27.9 -> 25.5% / 11.9 -> 11.5%. But the average first year is 3.7 / 3.0% lower (at most 1% was allowed), the typical one 4.6 / 5.4% lower, and own cash $10 higher. Where the second try is used it pays more often (68 / 83% instead of 49 / 68%) but less money (1,273 / 1,902 instead of 1,561 / 2,305).
+
+**Verdict: FAIL, closed.** Outputs: `docs/jx_runs/paylater_check_20261231.txt`, `paylater_s1_20261231.txt`, `paylater_b1_20261231.txt` (commands: `check`, `s1 400`, `b1 400`).

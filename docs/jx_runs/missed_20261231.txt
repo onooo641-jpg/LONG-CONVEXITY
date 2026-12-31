@@ -1,0 +1,10 @@
+16-23 evenings missed   0%:  2,819 (typical  2,713) | paid 72.7% | average day 253 | own cash  117 | below zero 28.3% | two years  6,772 | average +0.0%, typical +0.0%, typical day if paid 66, paid +0.0 points
+16-23 evenings missed   5%:  2,631 (typical  2,444) | paid 73.1% | average day 252 | own cash  117 | below zero 28.5% | two years  6,436 | average -6.7%, typical -9.9%, typical day if paid 67, paid +0.4 points
+16-23 evenings missed  10%:  2,514 (typical  2,294) | paid 72.5% | average day 258 | own cash  118 | below zero 28.9% | two years  6,161 | average -10.8%, typical -15.4%, typical day if paid 70, paid -0.2 points
+16-23 evenings missed  20%:  2,239 (typical  1,985) | paid 72.2% | average day 268 | own cash  117 | below zero 29.2% | two years  5,400 | average -20.6%, typical -26.8%, typical day if paid 78, paid -0.5 points
+16-23 evenings missed  30%:  1,954 (typical  1,629) | paid 71.2% | average day 279 | own cash  118 | below zero 30.2% | two years  4,666 | average -30.7%, typical -40.0%, typical day if paid 86, paid -1.4 points
+24-26 evenings missed   0%:  3,676 (typical  3,817) | paid 87.6% | average day 156 | own cash  104 | below zero 12.8% | two years  8,856 | average +0.0%, typical +0.0%, typical day if paid 63, paid +0.0 points
+24-26 evenings missed   5%:  3,560 (typical  3,616) | paid 87.6% | average day 159 | own cash  105 | below zero 13.2% | two years  8,572 | average -3.1%, typical -5.3%, typical day if paid 65, paid -0.0 points
+24-26 evenings missed  10%:  3,297 (typical  3,310) | paid 87.1% | average day 167 | own cash  106 | below zero 14.3% | two years  8,014 | average -10.3%, typical -13.3%, typical day if paid 67, paid -0.5 points
+24-26 evenings missed  20%:  2,900 (typical  2,890) | paid 85.4% | average day 184 | own cash  106 | below zero 15.8% | two years  7,096 | average -21.1%, typical -24.3%, typical day if paid 74, paid -2.3 points
+24-26 evenings missed  30%:  2,555 (typical  2,513) | paid 86.1% | average day 186 | own cash  106 | below zero 14.9% | two years  6,285 | average -30.5%, typical -34.2%, typical day if paid 84, paid -1.5 points

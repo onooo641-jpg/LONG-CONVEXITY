@@ -17,7 +17,7 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 | Below zero after a year | 31% | 12% |
 | Later years, failed accounts bought again, before card and payout fees | $4,989 a year | $5,471 a year |
 
-**You need $128 to $145:** $60 for the first try with `XMAS22` (or $77), and $68 only if it fails and you reset within 7 days. If both tries fail, stop and [decide about a third one](#if-both-tries-fail).
+**You need $129 to $145:** about $62 for the first try with a 20% code (or $77), and $68 only if it fails and you reset within 7 days. Your card's dollar fee adds $1 to $4. If both tries fail, stop and [decide about a third one](#if-both-tries-fail).
 
 ### Projection from 1 January 2027 ($154 at most, after card and payout fees)
 | Total by | $10K only, average | **After one year bigger at Audacity (new)**, average | The same, typical | Chance of ending below zero |
@@ -81,10 +81,11 @@ Only you can buy, reset, log in and press the payout button. How FundingPips boo
 - **Not found this time: a faster first payout or less own cash.** I read all 321 bigger accounts that $154 can buy, and tested a trade on the 8:30 news ([what failed](4_WHAT_FAILED.md)).
 
 ## New on 30 December: your first year
-**Your plan stays as it is, and it still earns the most in the first year of all eleven accounts for the money you put in.** No other setting or firm I tried on 30 and 31 December (624 $10K accounts and 321 bigger ones) is a usable improvement before your first payout ([what failed](4_WHAT_FAILED.md)). What does count is clicking on time:
+**Your plan stays as it is, and it still earns the most in the first year of all eleven accounts for the money you put in.** No other setting or firm I tried on 30 and 31 December (624 $10K accounts and 321 bigger ones) is a usable improvement before your first payout ([what failed](4_WHAT_FAILED.md)). What does count is a PC that runs every evening, and clicking on time:
 
-| If you click late | Money in the first year |
+| If this goes wrong | Money in the first year |
 |---|---|
+| 1 evening in 10 without the bot (PC off or logged out, no internet) | 10% to 11% less, and the first payout about 4 days later |
 | Every payout asked for 1 day late | about 2% less |
 | 3 days late | 5% to 6% less |
 | A week late | 9% to 13% less |
@@ -295,7 +296,7 @@ In 2,822 trades since 2016, every year had 16% to 22% winners; 2018 and 2020 los
 ## Waiting on you
 1. **FundingPips free trial: running until its first win (your decision, 30 Dec).** Three trades so far, all stopped out (-$1,459, -$1,412 and about -$1,400 of trial money). The first two were exactly right by the rule, the third is checked once I have MT5's figures. Next: Thursday 31 December at 10:36pm, then Monday 4 January (US market closed on Friday). About 2 in 10 trades win, so the first win usually takes about 4 evenings. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
 2. **After the first win** send Claude `FOR_CLAUDE.txt` from the desktop. I check fills, size and how the winner was closed. **The trial can also end without a win:** about 4 more losing trades in a row reach its 10% loss limit. That happens in about 2 of 5 cases, costs nothing and doesn't mean the bot is broken. It also runs out after 14 days, about 10 January. In both cases send the file then.
-3. **Then buy:** 1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%. Code `XMAS22` (22% off and 90% of the first payout) if it still works, else `BRIDGE` or a friend's referral. Without any code it is $77 + $68 = $145, still inside your $154. The page must show the lower price before you pay. Download `OpeningDriveBot.zip` again on that day, and do the ID check right after paying (**Settings > Account Verification**).
+3. **Then buy:** 1-Step Flex, $10K, 2% daily limit, Bi-Weekly 80%. Try the 20% codes `HELLO`, `FP` and `BRIDGE` at the checkout, or a friend's referral: $61.60 instead of $77. (`XMAS22` is gone. The year-end code `CLOSE22` ends today and would save only $1.54 more, so no reason to hurry.) Without any code it is $77 + $68 = $145, still inside your $154. The page must show the lower price before you pay. Download `OpeningDriveBot.zip` again on that day, log in to the new account in MT5 and double-click START, **before 10pm or after 10:45pm**. Do the ID check right after paying (**Settings > Account Verification**).
 4. **CMC (optional, later):** [five steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec).
 
 Tell me "paid $60", "passed", "failed" or "payout $250" each time. I keep the count and tell you the next step.
