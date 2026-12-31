@@ -1,0 +1,4 @@
+16-23 plan C | first payout: typical 465, lowest tenth 188, highest tenth 804 | paid 74.9%, typical day 80 | money back within the year 74.6%, typical day 82
+16-23 FXC    | first payout: typical 295, lowest tenth 68, highest tenth 382 | paid 84.4%, typical day 46 | money back within the year 83.1%, typical day 46
+24-26 plan C | first payout: typical 447, lowest tenth 196, highest tenth 771 | paid 89.2%, typical day 72 | money back within the year 88.9%, typical day 72
+24-26 FXC    | first payout: typical 211, lowest tenth 36, highest tenth 382 | paid 91.8%, typical day 44 | money back within the year 91.1%, typical day 46

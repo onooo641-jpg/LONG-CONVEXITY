@@ -72,3 +72,9 @@ Official pages fxcfunded.com, /rules, /legal-documents (saved 22 Dec 2026, terms
 **Settings:** clean mornings; challenge 1.4 / 1.7 / 2.0 / 2.4%; funded before the first payout 0.6 / 0.8 / 1.0 / 1.4%, after it 1.0 / 1.4%; wait at +3%, at +5% or not: 96. Highest average first year on 2016-23, slow, seeds 2981-2982 (250 histories each), among those whose typical day is not later than plan C's.
 **Judged** as written above (seeds 2983-2990, 500 histories each, four cells; winners -10%; no edge as information). Only use A is run: B and C need the same firm to pay, so they are run only if A passes and a payout can be confirmed.
 Trust line, reported in any case: how often FXC would have to pay to draw level with plan C.
+
+## Amendment 1 (31 Dec, after stage 2, before any new page was screened): the list was not complete
+propfirmmap.com lists 322 firms; the saved pages behind part (a) covered 143 of them (131 still listed). The other 191 were judged earlier only through their own sites, as $100K accounts and with an assumed $10K price, or not at all.
+Their pages are read now and every $9-12.5K row goes through **the same stage 1** (same seeds, histories, 18 settings and bar) and the same desk check. Futures firms drop out by themselves (no such rows).
+Programmes that the ten accounts, plan C or an earlier $10K test already cover (SAMEFIRM, NEXTFIRM, TENONLY part b) are not judged a second time; a row whose listed rules or price are clearly better than the ones tested is looked at again.
+Stage 2 for anything that survives: exactly the FXC procedure (settings on seeds 2991-2992, judged on 2993-3000).
