@@ -27,6 +27,7 @@ Check 'wait early' (Get-Action 'waiting' 590) 'stay'
 Check 'nothing by ten' (Get-Action 'waiting' 600) 'warn-nothing'
 $end = "$d 14:47:10,$d 09:47:10,A,exit,stop,28131.30,-140.21,9859.79,,,,,,"
 Check 'phone: result' (Get-Result @((L $d 'A' 'entry' 'ok'), $end) $ny) 'Trade closed (stop): -140.21. Balance 9859.79.'
+Check 'phone: a winner, closed by time' (Get-Result @("$d 20:56:01,$d 15:56:01,A,exit,flat/other,27500.10,812.40,10812.40,,,,,,") $ny) 'Trade closed (end of the day): +812.40. Balance 10812.40.'
 Check 'phone: no trade' (Get-Result @((L $d 'A' 'skip' 'messy opening move (challenge)')) $ny) 'No trade tonight: messy opening move (challenge).'
 Check 'phone: a skip after the trade is not the result' (Get-Result @($end, (L $d 'A' 'skip' 'late')) $ny) 'Trade closed (stop): -140.21. Balance 9859.79.'
 Check 'phone: nothing from yesterday' (Get-Result @((L $y 'A' 'exit' 'stop')) $ny) ''

@@ -36,7 +36,7 @@ function Get-Result([string[]]$Lines, [DateTime]$Ny) {
     foreach ($l in $Lines) {
         $f = $l.Split(',')
         if ($f.Count -lt 8 -or -not $f[1].StartsWith($today)) { continue }
-        if ($f[3] -eq 'exit') { $r = "Trade closed ($($f[4])): $($f[6]). Balance $($f[7])." }
+        if ($f[3] -eq 'exit') { $r = "Trade closed ($($f[4] -replace '^flat/other$', 'end of the day')): $($f[6] -replace '^(?=\d)', '+'). Balance $($f[7])." }
         elseif ($f[3] -eq 'skip' -and -not $r) { $r = "No trade tonight: $($f[4])." }
     }
     return $r
@@ -237,7 +237,7 @@ function Start-Night {
     Send-Ready $woke.AddSeconds(60) 570                                                        # about 09:14. The minute gives the network time to come back
     $news = Update-Bot $woke 564 $false                                                        # until 09:24, twelve minutes before the entry
     if ($news) { Write-Status $news }
-    $sure = 0; $min = 0
+    $sure = 0; $min = 0; $res = ''
     while ($true) {
         Start-Sleep -Seconds 60
         if ((++$min % 10) -eq 0 -and @(Get-Terminals | Where-Object { (Test-Path (Join-Path $_.Data 'openingdrive_start.ini')) -and -not (Test-Bot $_) }).Count) { Say 'the bot is gone: starting it again'; Start-Mt5 }
@@ -248,10 +248,11 @@ function Start-Night {
         if ($a -eq 'warn-open') { Say 'PROBLEM: the bot still shows an open trade after 16:15 New York. The PC stays on. Check MT5.'; return }
         if ($a -eq 'warn-nothing') {
             $on = @(Get-ChildItem "$env:APPDATA\MetaQuotes\Terminal\*\MQL5\Files\opening_drive_account.txt" -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTimeUtc -gt [DateTime]::UtcNow.AddMinutes(-15) }).Count
-            if ($on) { Say 'WARNING: the bot wrote nothing by 10:00 New York, but MT5 is connected. Probably a US holiday.' } else { $news = 'MT5 IS NOT LOGGED IN, no trade tonight. Log in to MT5 and tick Save password.'; Say "PROBLEM: $news" }
+            if ($on) { Say 'WARNING: the bot wrote nothing by 10:00 New York, but MT5 is connected. Probably a US holiday.'; $res = 'No trade tonight. The US market was probably closed.' } else { $news = 'MT5 IS NOT LOGGED IN, no trade tonight. Log in to MT5 and tick Save password.'; Say "PROBLEM: $news" }
         } else { Say 'the bot is done for tonight' }
         if ($a -eq 'sleep') { $x = Update-Bot ([DateTime]::UtcNow.AddMinutes(-3)) 0 $true; if ($x) { $news = $x } }
-        Write-Status $news (Get-Result @(Read-Journals) (Get-Ny))
+        if (-not $res) { $res = Get-Result @(Read-Journals) (Get-Ny) }
+        Write-Status $news $res
         Start-Sleep -Seconds 75                                                                # the bot sends the phone message within a minute
         Enter-Sleep
         return
