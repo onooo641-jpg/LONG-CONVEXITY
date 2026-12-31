@@ -46,3 +46,6 @@ unchanged. START must then work at any time until the end of the window. Tick ha
 
 The registered window is 4 minutes (10 were needed). J2 (the on-time trade's own stop and target) is no better, J3 (joining even after the stop) neither.
 In today's market (2024-26) a trade joined 15 minutes late or more earns about nothing. The big days leave early. The bot keeps skipping when it is more than 3 minutes late.
+
+**Description, not a test (for a trade placed by hand on the phone, `latejoin_early_20261231.txt`):** 1, 2, 3 minutes late keeps 71 / 68%, 72 / 70%, 58 / 81% on clean
+mornings and 53 / 43%, 97 / 57%, 86 / 109% on all mornings (J1, 2016-23 / 2024-26). The bot's own window of 3 minutes stays.

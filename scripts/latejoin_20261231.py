@@ -1,11 +1,15 @@
 """LATEJOIN (docs/PREREG_LATEJOIN_20261231.md): join the day's trade late when the PC was late.
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.latejoin_20261231"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.latejoin_20261231 [early]   (early = 1 to 3 minutes, a description for trades placed by hand)"""
+import sys
+
+ARGS = sys.argv[1:]
+
 import numpy as np
 
 import scripts.split_20261230 as Q
 from scripts.simready import init
 
-DS = (4, 5, 10, 15, 20, 30, 45, 60, 90, 120, 180)
+DS = (1, 2, 3) if "early" in ARGS else (4, 5, 10, 15, 20, 30, 45, 60, 90, 120, 180)
 
 
 def main():

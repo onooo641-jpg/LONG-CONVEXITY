@@ -21,7 +21,7 @@ simulations, raw data and logs. You never need to open it.
 **CMC only (optional, later):** [`CmcBot.zip`](CmcBot.zip) ([steps](2_BOT_SETUP.md#cmc-its-own-bot-27-dec)).
 
 **The same files one by one (not needed with the ZIP).** They stay in `mt5/` because the GitHub jobs build and test them from there:
-- [`OpeningDriveScaled.mq5`](../mt5/OpeningDriveScaled.mq5): the bot (v1.38).
+- [`OpeningDriveScaled.mq5`](../mt5/OpeningDriveScaled.mq5): the bot (v1.39).
 - [`early_close_2026_27.csv`](../mt5/early_close_2026_27.csv): US half-days. Put it in `MQL5\Files`.
 
 These pages are kept up to date after every result.

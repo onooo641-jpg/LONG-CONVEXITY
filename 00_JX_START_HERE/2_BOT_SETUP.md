@@ -34,27 +34,28 @@ If you forget something, nothing breaks: it keeps trading with the old settings,
 - **How to get paid:** in **USDT through Hata** to your bank, any amount from $100. Open the two Hata accounts [before the first payout](#get-paid-prepare-this-before-the-first-payout-30-dec). Bank transfer works only from $500. A request can't be changed afterwards.
 - **Before you ask for a payout:** no open trade, and at least 15 minutes after the last one closed.
 
-**Get the messages on your phone (once, 2 minutes, recommended):**
-1. MetaTrader 5 app on your phone: open **Messages** (in Settings or the side menu). Your **MetaQuotes ID** (MQID) is at the bottom on iPhone, or behind **MQID** at the top on Android. Allow notifications for the app.
-2. MT5 on the PC: **Tools > Options > Notifications**. Tick **Enable Push Notifications**, type the ID, press **Test**, then OK.
+### Once, at a weekend: new version, phone messages, Windows (10 minutes, 31 Dec)
+Best during the free trial, so that everything is tested before you pay.
+1. **New version:** download [OpeningDriveBot.zip](OpeningDriveBot.zip), extract it, double-click START, wait for DONE. It needs no login and no answers. (If it asks you to log in, FundingPips' server is offline: close the window and try again on Monday afternoon.)
+2. **Phone:** MetaTrader 5 app > **Messages** (in Settings or the side menu). Your **MetaQuotes ID** (MQID) is at the bottom on iPhone, or behind **MQID** at the top on Android. Allow notifications for the app.
+3. **MT5 on the PC:** Tools > Options > **Notifications**. Tick **Enable Push Notifications**, type the ID, press **Test**, then OK.
+4. **Windows Update:** Settings > Windows Update > Advanced options > **Active hours** > **Manually**, 6pm to 6am. Then Windows doesn't restart by itself in the evening. (Windows 10: Settings > Update & Security. [Microsoft's page](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours))
+5. **Sign-in:** Settings > Accounts > Sign-in options: turn on **Use my sign-in info to automatically finish setting up after an update**. Then Windows logs you in again after such a restart. ([Microsoft's page](https://support.microsoft.com/en-gb/windows/automatically-finish-setting-up-a-pc-after-an-update-or-restart-a0dadce5-dca1-1c4d-ce14-a0f480f3265e))
+6. **Phone alarm** at 10:20pm, Monday to Friday: did the "Ready" message come?
 
-**New (31 Dec), with the ZIP you download on the day you buy:**
-- **About 10:15pm, every evening: "Ready. Trade at 10:36pm."** Then the PC is awake, MT5 is connected and the bot is running.
-- **Nothing by 10:20pm?** Turn the PC on, log in to Windows, double-click START. That saves the evening until 10:33pm. A phone alarm at 10:20pm, Monday to Friday, helps you notice. (In US summer time everything is one hour earlier.) Can't reach the PC? [Place the trade on your phone](#pc-cant-run-tonight-place-the-trade-on-your-phone-optional-31-dec).
+**From then on, every evening (one hour earlier in US summer time):**
+- **About 10:15pm: "Ready. Trade at 10:36pm."** The PC is awake, MT5 is connected, the bot is running.
+- **Nothing by 10:20pm?** Turn the PC on, log in to Windows, double-click START. That saves the evening until 10:33pm. Can't reach the PC? [Place the trade on your phone](#pc-cant-run-tonight-place-the-trade-on-your-phone-optional-31-dec).
 - **After the trade:** the result and the balance, or why there was no trade. A winner usually closes at about 4:56am, so put the MT5 app on silent at night.
-- **Why it matters:** 1 missed evening in 10 costs about 10% of the first year's money and about 4 days until the first payout.
+- **When you have to do something** (passed, payout day, failed): one message, and again every 3 days. The same line is in `BOT STATUS.txt` on the desktop.
 
-What you have to do (pass, payout day, failed) is also in `BOT STATUS.txt` on the desktop. That message is sent once, and again every 3 days while there is something to do.
-
-**So that a Windows update doesn't switch the bot off (once, 1 minute; you can do this now):** after an update Windows can restart by itself and then waits at the login screen, where the bot can't run.
-1. **Settings > Windows Update > Advanced options > Active hours:** choose **Manually**, 6pm to 6am. In these hours Windows doesn't restart by itself. (Windows 10: Settings > Update & Security.)
-2. **Settings > Accounts > Sign-in options:** turn on **Use my sign-in info to automatically finish setting up after an update**. Then Windows logs you in again after such a restart. ([Microsoft on 1](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours), [on 2](https://support.microsoft.com/en-gb/windows/automatically-finish-setting-up-a-pc-after-an-update-or-restart-a0dadce5-dca1-1c4d-ce14-a0f480f3265e))
+1 missed evening in 10 costs about 10% of the first year's money and about 4 days until the first payout.
 
 **Every evening:** leave MT5 open and put the PC to **sleep, not shut down**, plugged in, a laptop's lid open.
 
 **Shorter trial: done, passed on 28 Dec (3 clean trades are enough).** How it worked: [CheckPastPrices.zip](CheckPastPrices.zip): unpack, double-click CHECK between 6am and 9pm, wait for DONE (5 to 30 minutes), send Claude `PAST_PRICES.txt` from the desktop. It reads FundingPips' past prices, never trades, and starts the bot again. If it passes, 3 clean trades replace 5 to 10.
 
-**When you buy (new, 29 Dec): download [OpeningDriveBot.zip](OpeningDriveBot.zip) again**, extract it, log in to the new account in MT5, and double-click START in the new folder. **Do this before 10pm or after 10:45pm.** It holds the new challenge settings. Leave the trial as it is until then.
+**When you buy: download [OpeningDriveBot.zip](OpeningDriveBot.zip) again**, extract it, log in to the new account in MT5, and double-click START in the new folder. **Do this before 10pm or after 10:45pm.** START then loads the challenge settings.
 
 **After the first winning trade** (your decision, 30 Dec), or when the trial ends without one: send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
 
@@ -107,7 +108,7 @@ For the paid $10K account, when the PC is off or you can't reach it. **Paste the
 1. Before 10:30pm: open the script's chart in TradingView, and MT5 on the phone, logged in to the same account. No trade may be open there. Leave the PC off until 10:45pm.
 2. At 10:36pm the blue label says, for example, `SELL 26338  lots 0.09  stop 26415 (77 points)  target 25720 (618 points)`. "No trade today": do nothing.
 3. MT5: tap **NDX100 > New Order**, type the lots. For a SELL: Stop Loss = the price you see **plus** the stop points, Take Profit = the price **minus** the target points. For a BUY the other way round. Then tap **Sell** or **Buy**.
-4. **After 10:39pm leave it.** In a market like 2024-26 a trade joined 15 minutes late kept only 17% of the result ([tested](4_WHAT_FAILED.md)).
+4. **After 10:39pm leave it.** 1 to 3 minutes late, a clean-morning trade still kept 58% to 81% of the bot's result. 15 minutes late it was only 17% in a market like 2024-26 ([tested](4_WHAT_FAILED.md)).
 5. Still open when you wake up? Close it. (On the funded account FundingPips closes it itself between 5:45 and 6am. [Its page](https://help.fundingpips.com/hc/en-us/articles/34504137479441-News-Trading-Weekend-Holding) says that is no breach.)
 
 The lots are for 1.4% of $10K. They were 0.09 to 0.27 on every day of the past year, so if you see more than 0.30, something is wrong: don't trade. Several devices in the same city and different internet connections [are allowed](https://help.fundingpips.com/hc/en-us/articles/34505029138449-Trading-Conduct-and-Security-Standards).
