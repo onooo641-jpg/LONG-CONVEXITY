@@ -200,18 +200,18 @@ def judge(names, O, sd, n, title="", strict=False):
     return r
 
 
-def g5(n, O, show=None):
+def g5(n, O, show=None, sd=range(3007, 3011)):
     """amendments 4 and 5: the choice"""
     global OPT
     OPT, names = list(O.values()), list(O)
     C4 = [(q, e) for q in N.POOLS for e in ("66", "weak")]
     weak()
-    J = [(q, False, s, n, e, 0.) for q, e in C4 for s in range(3007, 3011)]
+    J = [(q, False, s, n, e, 0.) for q, e in C4 for s in sd]
     with mp.get_context("fork").Pool(4) as w:
         r = dict(zip(J, w.map(job, J, chunksize=1)))
     T_ = {}
     for c in C4:
-        v = np.concatenate([r[c[0], False, s, n, c[1], 0.] for s in range(3007, 3011)])
+        v = np.concatenate([r[c[0], False, s, n, c[1], 0.] for s in sd])
         b = v[:, 0]
         f = lambda y: (y[:, 0].mean(), np.median(y[:, 0]), 100 * np.mean(y[:, 0] < 0), 100 * np.mean(y[:, 0] >= 500), y[:, 3].mean())
         T_[c] = [f(b)] + [f(v[:, 1 + m]) for m in range(len(names))]
@@ -323,6 +323,19 @@ def grid6():
                 for db in (180, 240, 300, 9999):
                     for do in (0, 120, 180, 240, 9999):
                         o[f"{v:.0%} a day, {n}, ${r} stays, bigger until day {db if db < 999 else 'any'}, own cash until day {do if do < 999 else 'any'}"] = dict(o=[k[z] for z in s], res=r, db=db, do=do)
+    return o
+
+
+def grid7():
+    """amendment 6"""
+    o = {}
+    for v, c, f in ((.02, .0167, .014), (.03, .024, .024)):
+        k = {z: flex(z, q, v, c, f, .03) for z, q in PRICE[v].items()}
+        for n, s in (("$50K or $25K", (5e4, 25e3)), ("$50K only", (5e4,)), ("$25K only", (25e3,))):
+            for r in (77, 154, 231, 308):
+                for db in (240, 300):
+                    for do in (210, 240, 270):
+                        o[f"{v:.0%} a day, {n}, ${r} stays, bigger until day {db}, own cash until day {do}"] = dict(o=[k[z] for z in s], res=r, db=db, do=do)
     return o
 
 
@@ -506,6 +519,8 @@ if __name__ == "__main__":
         g5(int(ARGS[1]), grid5())
     if ARGS[0] == "g6":                                                     # one of the two versions: 2% or 3%
         g5(int(ARGS[1]), {k: v for k, v in grid6().items() if k.startswith(ARGS[2])}, 30)
+    if ARGS[0] == "g7":
+        g5(int(ARGS[1]), {k: v for k, v in grid7().items() if k.startswith(ARGS[2])}, 24, range(3019, 3023))
     if ARGS[0] == "s3":                                                     # the judgement of amendment 4: fresh seeds 3011-3018
-        O = {**grid5(), **grid6()}
+        O = {**grid5(), **grid6(), **grid7()}
         judge(ARGS[2:], [O[w] for w in ARGS[2:]], range(3011, 3019), int(ARGS[1]), strict=True)
