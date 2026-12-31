@@ -1,0 +1,49 @@
+results in stops after costs; 1 stop = $140 on $10K at 1.4%
+
+all mornings 2016-26: 2780 trades, winners 544 = 19.6%, average win 5.15, median 5.49, average loss -1.10, average trade +0.126
+  win 0 to 1 stops: 53 = 10% of wins, 1.9% of trades, 1% of the money won
+  win 1 to 3 stops: 102 = 19% of wins, 3.7% of trades, 8% of the money won
+  win 3 to 5 stops: 98 = 18% of wins, 3.5% of trades, 14% of the money won
+  win 5 to 7.5 stops: 67 = 12% of wins, 2.4% of trades, 14% of the money won
+  win 7.5 to 99 stops: 224 = 41% of wins, 8.1% of trades, 63% of the money won
+  reached the 8-stop target: 223 = 41% of wins
+
+all mornings 2016-23: 2053 trades, winners 395 = 19.2%, average win 5.18, median 5.59, average loss -1.10, average trade +0.108
+  win 0 to 1 stops: 39 = 10% of wins, 1.9% of trades, 1% of the money won
+  win 1 to 3 stops: 74 = 19% of wins, 3.6% of trades, 7% of the money won
+  win 3 to 5 stops: 68 = 17% of wins, 3.3% of trades, 13% of the money won
+  win 5 to 7.5 stops: 51 = 13% of wins, 2.5% of trades, 15% of the money won
+  win 7.5 to 99 stops: 163 = 41% of wins, 7.9% of trades, 63% of the money won
+  reached the 8-stop target: 162 = 41% of wins
+
+all mornings 2024-26: 727 trades, winners 149 = 20.5%, average win 5.08, median 5.41, average loss -1.09, average trade +0.176
+  win 0 to 1 stops: 14 = 9% of wins, 1.9% of trades, 1% of the money won
+  win 1 to 3 stops: 28 = 19% of wins, 3.9% of trades, 8% of the money won
+  win 3 to 5 stops: 30 = 20% of wins, 4.1% of trades, 15% of the money won
+  win 5 to 7.5 stops: 16 = 11% of wins, 2.2% of trades, 13% of the money won
+  win 7.5 to 99 stops: 61 = 41% of wins, 8.4% of trades, 64% of the money won
+  reached the 8-stop target: 61 = 41% of wins
+
+clean mornings 2016-26: 1380 trades, winners 315 = 22.8%, average win 5.30, median 5.84, average loss -1.10, average trade +0.361
+  win 0 to 1 stops: 27 = 9% of wins, 2.0% of trades, 1% of the money won
+  win 1 to 3 stops: 57 = 18% of wins, 4.1% of trades, 7% of the money won
+  win 3 to 5 stops: 55 = 17% of wins, 4.0% of trades, 13% of the money won
+  win 5 to 7.5 stops: 41 = 13% of wins, 3.0% of trades, 15% of the money won
+  win 7.5 to 99 stops: 135 = 43% of wins, 9.8% of trades, 64% of the money won
+  reached the 8-stop target: 135 = 43% of wins
+
+clean mornings 2016-23: 1037 trades, winners 226 = 21.8%, average win 5.36, median 5.87, average loss -1.10, average trade +0.307
+  win 0 to 1 stops: 19 = 8% of wins, 1.8% of trades, 1% of the money won
+  win 1 to 3 stops: 42 = 19% of wins, 4.1% of trades, 7% of the money won
+  win 3 to 5 stops: 35 = 15% of wins, 3.4% of trades, 12% of the money won
+  win 5 to 7.5 stops: 31 = 14% of wins, 3.0% of trades, 15% of the money won
+  win 7.5 to 99 stops: 99 = 44% of wins, 9.5% of trades, 65% of the money won
+  reached the 8-stop target: 99 = 44% of wins
+
+clean mornings 2024-26: 343 trades, winners 89 = 25.9%, average win 5.15, median 5.45, average loss -1.09, average trade +0.525
+  win 0 to 1 stops: 8 = 9% of wins, 2.3% of trades, 1% of the money won
+  win 1 to 3 stops: 15 = 17% of wins, 4.4% of trades, 7% of the money won
+  win 3 to 5 stops: 20 = 22% of wins, 5.8% of trades, 17% of the money won
+  win 5 to 7.5 stops: 10 = 11% of wins, 2.9% of trades, 13% of the money won
+  win 7.5 to 99 stops: 36 = 40% of wins, 10.5% of trades, 62% of the money won
+  reached the 8-stop target: 36 = 40% of wins
