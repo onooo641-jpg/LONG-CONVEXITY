@@ -205,11 +205,12 @@ function Invoke-Auto($T, [DateTime]$SinceUtc, [bool]$MayRestart) {
 # the one line for the owner: what to do now
 function Get-Todo($St, $Old, [double]$Paid, [DateTime]$Today, [DateTime]$CalendarEnd, $Pay = $null) {
     $n = [int]$(if ($Old['challenges']) { $Old['challenges'] } else { 1 }); $net = $Paid - 77 * [Math]::Max(0, $n - 1); $usd = "`$$($net.ToString('N0', $Inv))"
-    $year = $Old['bought'] -and ($Today - [DateTime]::ParseExact($Old['bought'], 'yyyy-MM-dd', $Inv)).TotalDays -ge 365
+    $days = $(if ($Old['bought']) { ($Today - [DateTime]::ParseExact($Old['bought'], 'yyyy-MM-dd', $Inv)).TotalDays } else { 0 }); $year = $days -ge 365
     if ($St.Say -like '*FAILED. Check*') {
         if ($n -le 1) { return 'The free trial account has probably failed. That costs nothing. Send Claude FOR_CLAUDE.txt.' }
         if ($Paid -le 0 -and $n -ge 3) { return 'The second try has probably FAILED. STOP: do not pay again. Send Claude FOR_CLAUDE.txt.' }
         if ($year -and $net -ge 1755) { return "The account has probably FAILED. Year 1 is over and you are $usd ahead: the next one can be a bigger account at Audacity, a $(if ($net -ge 4941) { '$100K' } elseif ($net -ge 2961) { '$50K' } else { '$25K' }) 2-Step. Ask Claude before you buy." }
+        if ($days -le 300 -and $net -ge 500) { return "The account has probably FAILED. You are $usd ahead, all from payouts. Do NOT press Reset yet, ask Claude first: the next one can be a `$25K account (about `$255) or another `$10K." }
         if ($net -ge 616) { return "The account has probably FAILED. You are $usd ahead: next comes the `$111 version with the 3% daily limit. Ask Claude before you buy." }
         return 'The account has probably FAILED. Check the FundingPips dashboard. If so: press Reset there within 7 days and log in to MT5 again if it asks. The bot does the rest.'
     }

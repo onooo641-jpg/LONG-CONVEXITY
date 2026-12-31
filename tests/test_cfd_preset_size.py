@@ -69,6 +69,17 @@ def test_three_percent_files():
     assert 1.2 * float(f["InpRiskPct"]) < 3 and 1.2 * float(c["InpEvalRiskPct"]) < 3
 
 
+def test_small_step_files():
+    """NEXTBIG: the $25K bought from payouts: risks, clean mornings only and the pause as simulated; inside the 3% daily limit and the lot tiers."""
+    read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
+    c, f = (read(OUT / f"fundingpips3pct25k_{x}.set") for x in ("challenge", "funded"))
+    assert (c["InpChalClean"], c["InpChalMessy"], c["InpEvalRiskPct"], c["InpMaxLev"], c["InpPassPct"], c["InpIsFunded"], c["InpAccountSize"]) == ("2.4/2.4/2.4/2.4", "0/0/0/0", "2.4", "13.3", "12.0", "false", "25000.0")
+    assert (f["InpRiskPct"], f["InpMaxLev"], f["InpPausePct"], f["InpMinClean"], f["InpIsFunded"], f["InpAccountSize"]) == ("2.4", "10.0", "3.0", "0.5", "true", "25000.0")
+    assert 1.2 * float(f["InpRiskPct"]) < 3
+    from scripts.cfd_presets import STAGE2
+    assert float(f["InpMaxLev"]) == STAGE2["fundingpips25k"]                 # the tier check of test_after_payout_files covers this size
+
+
 def test_fundingpips_10k_speed_and_news_wait():
     """CFDRULES2: $10K challenge 1.7% inside the margin tiers, pause at 3%; the news wait only on funded files, and only where profit in a window is deducted."""
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
@@ -107,7 +118,7 @@ def test_challenge_risk_by_band():
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
     for f in OUT.glob("*.set"):
         t = read(f)
-        assert (t["InpChalClean"] != "") == (t["InpChalMessy"] != "") == f.name.startswith(("ftmo10k_challenge", "aifo10k_challenge", "fundingpips10k_challenge_until", "ftmo10k_funded_until")), f.name
+        assert (t["InpChalClean"] != "") == (t["InpChalMessy"] != "") == f.name.startswith(("ftmo10k_challenge", "aifo10k_challenge", "fundingpips10k_challenge_until", "fundingpips3pct25k_challenge", "ftmo10k_funded_until")), f.name
     lines = (OUT.parents[1] / "docs/jx_runs/cfdstate_s1_20261225.txt").read_text().splitlines()
     todo = [(tab, k + e, lev) for firm, k, lev in (("FTMO", "ftmo10k_challenge", "6.0"), ("AIFO", "aifo10k_challenge", "20.0"))
             for tab, e in zip(json.loads(next(x for x in lines if "PICK|" + firm in x).split("|")[2]), (".set", "_phase2.set"))]
@@ -124,7 +135,7 @@ def test_clean_mornings_only():
     """CFDAGREE: the filter is on in the funded files that passed and nowhere else, with the funded risks tested; a 20% worse stop stays inside every daily limit."""
     from scripts.cfd_presets import AFTER, CLEAN
     read = lambda f: dict(x.split("=", 1) for x in f.read_text("utf-16").splitlines() if "=" in x and not x.startswith(";"))
-    want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4), "brightfunded10k": ("1.40625", 4),
+    want = {"fundingpips10k": ("1.4", 2), "fundingpips3pct10k": ("2.4", 3), "fundingpips3pct25k": ("2.4", 3), "venus": ("1.5", 6), "wsfunded": ("1.875", 5), "wsfunded10k": ("1.875", 5), "brightfunded": ("1.40625", 4), "brightfunded10k": ("1.40625", 4),
             "ftmo_swing": ("1.125", 5), "ftmo10k": ("0.84375", 5), "aifo10k": ("1.125", 5), "finotive10k": ("1.0", 2), "fxify10k": ("0.5", 1), "audacity10k": ("1.05", 3), "audacity2step10k": ("1.8", 5),
             "ftmo_standard10k": ("2.4", 5), "finotive20x10k": ("1.65", 2)}      # EXTRAS (29 Dec): later accounts only
     assert set(want) == set(CLEAN)
