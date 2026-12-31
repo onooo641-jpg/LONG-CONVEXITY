@@ -1,0 +1,37 @@
+
+## FundingPips Flex 10K
+16-23 slow  66   today      average  2,812 typical  2,643 | below zero 29.9% | 1 in 10   -148, 1 in 4   -148, good quarter  4,791
+                 own 1.1% average  3,168 typical  2,631 | below zero 30.2% | 1 in 10   -148, 1 in 4   -148, good quarter  5,198 | +12.7% | IBKR costs -1.0% | most lost on the way, 1 in 20 -629
+                 own 2.0% average  3,572 typical  2,568 | below zero 30.6% | 1 in 10   -148, 1 in 4   -148, good quarter  5,575 | +27.0% | IBKR costs +2.6% | most lost on the way, 1 in 20 -1,009
+                 own 3.0% average  3,925 typical  2,453 | below zero 30.9% | 1 in 10   -148, 1 in 4   -148, good quarter  5,855 | +39.6% | IBKR costs +6.8% | most lost on the way, 1 in 20 -1,254
+16-23 quick 66   today      average  3,331 typical  3,230 | below zero 29.1% | 1 in 10   -148, 1 in 4   -148, good quarter  5,540
+                 own 1.1% average  3,770 typical  3,080 | below zero 29.5% | 1 in 10   -148, 1 in 4   -148, good quarter  6,076 | +13.2% | IBKR costs -0.5% | most lost on the way, 1 in 20 -730
+                 own 2.0% average  4,276 typical  2,976 | below zero 29.8% | 1 in 10   -148, 1 in 4   -148, good quarter  6,452 | +28.4% | IBKR costs +3.3% | most lost on the way, 1 in 20 -1,170
+                 own 3.0% average  4,726 typical  2,870 | below zero 30.0% | 1 in 10   -148, 1 in 4   -148, good quarter  6,805 | +41.9% | IBKR costs +8.2% | most lost on the way, 1 in 20 -1,467
+24-26 slow  66   today      average  4,042 typical  4,136 | below zero 11.1% | 1 in 10   -148, 1 in 4  2,453, good quarter  5,727
+                 own 1.1% average  4,863 typical  4,640 | below zero 11.1% | 1 in 10   -148, 1 in 4  2,529, good quarter  6,943 | +20.3% | IBKR costs +5.0% | most lost on the way, 1 in 20 -395
+                 own 2.0% average  5,743 typical  5,058 | below zero 11.2% | 1 in 10   -148, 1 in 4  2,548, good quarter  8,107 | +42.1% | IBKR costs +12.3% | most lost on the way, 1 in 20 -710
+                 own 3.0% average  6,193 typical  5,111 | below zero 11.2% | 1 in 10   -148, 1 in 4  2,438, good quarter  8,770 | +53.2% | IBKR costs +13.6% | most lost on the way, 1 in 20 -997
+24-26 quick 66   today      average  4,337 typical  4,414 | below zero 12.7% | 1 in 10   -148, 1 in 4  2,514, good quarter  6,263
+                 own 1.1% average  5,241 typical  4,918 | below zero 12.7% | 1 in 10   -148, 1 in 4  2,531, good quarter  7,665 | +20.8% | IBKR costs +5.3% | most lost on the way, 1 in 20 -421
+                 own 2.0% average  6,214 typical  5,277 | below zero 12.8% | 1 in 10   -148, 1 in 4  2,545, good quarter  8,987 | +43.3% | IBKR costs +12.9% | most lost on the way, 1 in 20 -749
+                 own 3.0% average  6,712 typical  5,341 | below zero 12.9% | 1 in 10   -148, 1 in 4  2,378, good quarter  9,602 | +54.7% | IBKR costs +14.3% | most lost on the way, 1 in 20 -1,064
+16-23 slow  weak today      average  1,867 typical  1,333 | below zero 37.4% | 1 in 10   -148, 1 in 4   -148, good quarter  3,407
+                 own 1.1% average  1,963 typical  1,173 | below zero 38.1% | 1 in 10   -152, 1 in 4   -148, good quarter  3,461 | +5.2% | IBKR costs -5.9% | most lost on the way, 1 in 20 -581
+                 own 2.0% average  2,096 typical  1,062 | below zero 39.1% | 1 in 10   -152, 1 in 4   -148, good quarter  3,495 | +12.3% | IBKR costs -7.3% | most lost on the way, 1 in 20 -931
+                 own 3.0% average  2,207 typical    970 | below zero 39.6% | 1 in 10   -152, 1 in 4   -148, good quarter  3,467 | +18.3% | IBKR costs -6.9% | most lost on the way, 1 in 20 -1,152
+24-26 slow  weak today      average  2,926 typical  2,935 | below zero 15.3% | 1 in 10   -148, 1 in 4  1,273, good quarter  4,402
+                 own 1.1% average  3,292 typical  3,082 | below zero 15.4% | 1 in 10   -148, 1 in 4  1,182, good quarter  4,971 | +12.5% | IBKR costs +0.7% | most lost on the way, 1 in 20 -377
+                 own 2.0% average  3,668 typical  3,189 | below zero 15.7% | 1 in 10   -148, 1 in 4  1,118, good quarter  5,470 | +25.4% | IBKR costs +2.8% | most lost on the way, 1 in 20 -670
+                 own 3.0% average  3,805 typical  3,133 | below zero 15.8% | 1 in 10   -148, 1 in 4  1,010, good quarter  5,581 | +30.1% | IBKR costs +1.3% | most lost on the way, 1 in 20 -953
+16-23 slow  none today      average  1,256 typical    408 | below zero 45.7% | 1 in 10   -152, 1 in 4   -148, good quarter  2,392
+                 own 1.1% average  1,236 typical    270 | below zero 46.9% | 1 in 10   -152, 1 in 4   -148, good quarter  2,213 | -1.6% | IBKR costs -9.9% | most lost on the way, 1 in 20 -538
+                 own 2.0% average  1,253 typical    188 | below zero 47.5% | 1 in 10   -152, 1 in 4   -148, good quarter  2,085 | -0.2% | IBKR costs -15.1% | most lost on the way, 1 in 20 -861
+                 own 3.0% average  1,271 typical    133 | below zero 48.3% | 1 in 10   -152, 1 in 4   -148, good quarter  2,011 | +1.2% | IBKR costs -17.2% | most lost on the way, 1 in 20 -1,065
+24-26 slow  none today      average    928 typical    456 | below zero 39.5% | 1 in 10   -148, 1 in 4   -148, good quarter  1,711
+                 own 1.1% average    902 typical    376 | below zero 40.4% | 1 in 10   -148, 1 in 4   -148, good quarter  1,597 | -2.8% | IBKR costs -4.0% | most lost on the way, 1 in 20 -324
+                 own 2.0% average    891 typical    323 | below zero 41.0% | 1 in 10   -148, 1 in 4   -148, good quarter  1,518 | -3.9% | IBKR costs -10.0% | most lost on the way, 1 in 20 -551
+                 own 3.0% average    853 typical    267 | below zero 41.9% | 1 in 10   -148, 1 in 4   -148, good quarter  1,417 | -8.1% | IBKR costs -14.8% | most lost on the way, 1 in 20 -758
+RESULT|FundingPips Flex 10K|1.1%|FAIL|+12.7%, +13.2%, +20.3%, +20.8%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero
+RESULT|FundingPips Flex 10K|2.0%|FAIL|+27.0%, +28.4%, +42.1%, +43.3%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero; 24-26 quick 66 below zero
+RESULT|FundingPips Flex 10K|3.0%|FAIL|+39.6%, +41.9%, +53.2%, +54.7%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero; 24-26 quick 66 below zero; 24-26 quick 66 bad quarter

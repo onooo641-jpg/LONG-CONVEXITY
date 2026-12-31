@@ -3,6 +3,11 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Outside-the-box search of 31 December: let the payouts earn too.** Payout money above all fees plus $154 would take the same trade in a small account of your own. No extra money from you, first payout on the same day.
+- **Plan C, 1.1% risk:** the average first year rises 13% to 21%. But in a market like 2016-23 the typical year gets $12 to $150 worse, and slightly more years end below zero. So it failed my rule. The ten other accounts: the same.
+- **With Interactive Brokers' listed costs** only -1% to +5% is left, because the account is too small for its $1 minimum per order.
+- **No broker is confirmed** that offers this trade legally to Malaysians at low cost. Without an edge the idea loses money, and it's your real money then, not the firm's.
+
 **Search of 31 December (first year, all three goals, your plan and the ten others):** 30 versions at each of the 11 accounts, none passed.
 - **A slightly wider stop** (last night's 60 points as 67, 72 or 77): your plan earns 16% to 32% less in the first year if used everywhere, 4% to 7% less if used only in the challenge.
 - **A tighter stop only in the challenge** (43 points instead of 60): 5% to 6% more money and about two weeks sooner in a market like 2016-23, but 5% to 7% less in one like 2024-26, and 79 instead of 89 in 100 accounts paid. FXIFY and CMC: the same picture.

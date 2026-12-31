@@ -10,3 +10,11 @@
 **Data.** The simulators' own trades and histories, 57% edge, $154 at plan C, two tries elsewhere.
 **Pass, per account and r, normal costs:** in all four cells (2016-23, 2024-26; slow, quick) first-year average at least +5%, typical year not lower, share below zero not higher, the 25% point not more than 2% lower; with winners 10% smaller the average not lower. Fresh seeds 2971-2978 (plan C, 4,000 histories), 2971-2974 (others, 2,000). Smallest r that passes is the one named; IBKR figures and the no-edge case are shown next to it.
 **Even with a PASS it is an option, not part of the plan:** it needs a broker that takes Malaysians legally, and it puts earned money at risk. Gate for use: a named broker with checked licence and costs, and the free trial's trades in line with the backtest.
+
+## Result (31 Dec 2026): FAIL at all eleven accounts
+- **Plan C, 1.1% / 2% / 3% risk, normal costs:** first-year average +12.7 to +20.8% / +27.0 to +43.3% / +39.6 to +54.7%, but the typical year in 2016-23 is lower ($2,643 -> $2,631 / $2,568 / $2,453 slow; $3,230 -> $3,080 / $2,976 / $2,870 quick) and slightly more years end below zero (29.9 -> 30.2 / 30.6 / 30.9%). First payout and own cash unchanged by design.
+- **IBKR's published costs:** -1.0 to +5.3% at 1.1%, +2.6 to +12.9% at 2%, +6.8 to +14.3% at 3%. The $1 minimum per order and whole units eat it at this size. No edge at all: -0.2 to -3.9% at 2% (normal costs), -10 to -15% (IBKR).
+- **Ten others:** same picture, all FAIL.
+- **Broker:** none confirmed. IBKR takes Malaysians according to a third-party review; whether they may trade its index CFD is not confirmed. Several MT5 brokers are on the Securities Commission's alert list.
+- Not adopted. May be looked at again only as a decision after the first year, with real payouts and a confirmed broker; no other sizes or reserves on this data.
+- Files: `docs/jx_runs/reinvest_FP_20261231.txt` (repeat run identical), `reinvest_ten_20261231.txt`.

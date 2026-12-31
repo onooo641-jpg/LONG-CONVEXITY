@@ -1,0 +1,210 @@
+
+## Finotive 1-Phase 10K
+16-23 slow  66   today      average  2,420 typical  1,687 | below zero 41.9% | 1 in 10   -192, 1 in 4   -192, good quarter  4,568
+                 own 2.0% average  3,180 typical  1,366 | below zero 41.8% | 1 in 10   -192, 1 in 4   -192, good quarter  5,069 | +31.4% | IBKR costs +2.5% | most lost on the way, 1 in 20 -1,043
+16-23 quick 66   today      average  2,686 typical  2,060 | below zero 41.5% | 1 in 10   -192, 1 in 4   -192, good quarter  4,991
+                 own 2.0% average  3,538 typical  1,645 | below zero 41.8% | 1 in 10   -192, 1 in 4   -192, good quarter  5,754 | +31.7% | IBKR costs +2.9% | most lost on the way, 1 in 20 -1,126
+24-26 slow  66   today      average  3,221 typical  3,398 | below zero 28.1% | 1 in 10   -192, 1 in 4   -148, good quarter  5,317
+                 own 2.0% average  4,764 typical  3,879 | below zero 27.4% | 1 in 10   -192, 1 in 4   -134, good quarter  7,476 | +47.9% | IBKR costs +13.9% | most lost on the way, 1 in 20 -658
+24-26 quick 66   today      average  3,447 typical  3,544 | below zero 28.8% | 1 in 10   -192, 1 in 4   -174, good quarter  5,725
+                 own 2.0% average  5,044 typical  3,876 | below zero 28.2% | 1 in 10   -192, 1 in 4   -180, good quarter  8,075 | +46.3% | IBKR costs +12.9% | most lost on the way, 1 in 20 -703
+16-23 slow  weak today      average  1,519 typical   -103 | below zero 51.2% | 1 in 10   -192, 1 in 4   -192, good quarter  2,993
+                 own 2.0% average  1,727 typical   -122 | below zero 52.1% | 1 in 10   -192, 1 in 4   -192, good quarter  2,841 | +13.7% | IBKR costs -9.8% | most lost on the way, 1 in 20 -1,010
+24-26 slow  weak today      average  2,182 typical  2,048 | below zero 35.7% | 1 in 10   -192, 1 in 4   -192, good quarter  3,902
+                 own 2.0% average  2,807 typical  2,024 | below zero 35.4% | 1 in 10   -192, 1 in 4   -192, good quarter  4,630 | +28.7% | IBKR costs +3.3% | most lost on the way, 1 in 20 -654
+16-23 slow  none today      average    992 typical   -162 | below zero 57.9% | 1 in 10   -192, 1 in 4   -192, good quarter  1,881
+                 own 2.0% average    982 typical   -192 | below zero 59.6% | 1 in 10   -192, 1 in 4   -192, good quarter  1,472 | -0.9% | IBKR costs -19.8% | most lost on the way, 1 in 20 -913
+24-26 slow  none today      average    608 typical   -148 | below zero 56.8% | 1 in 10   -192, 1 in 4   -192, good quarter  1,240
+                 own 2.0% average    572 typical   -177 | below zero 58.1% | 1 in 10   -192, 1 in 4   -192, good quarter  1,024 | -6.0% | IBKR costs -13.9% | most lost on the way, 1 in 20 -551
+RESULT|Finotive 1-Phase 10K|1.1%|FAIL|+14.8%, +14.9%, +23.1%, +22.3%|16-23 slow 66 typical; 16-23 quick 66 typical; 16-23 quick 66 below zero
+RESULT|Finotive 1-Phase 10K|2.0%|FAIL|+31.4%, +31.7%, +47.9%, +46.3%|16-23 slow 66 typical; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 quick 66 bad quarter
+RESULT|Finotive 1-Phase 10K|3.0%|FAIL|+46.0%, +46.7%, +60.6%, +58.3%|16-23 slow 66 typical; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 quick 66 bad quarter
+
+## Blueberry Prime 10K
+16-23 slow  66   today      average  2,159 typical  1,349 | below zero 43.7% | 1 in 10   -194, 1 in 4   -194, good quarter  4,074
+                 own 2.0% average  2,761 typical  1,085 | below zero 44.1% | 1 in 10   -194, 1 in 4   -194, good quarter  4,529 | +27.9% | IBKR costs +2.2% | most lost on the way, 1 in 20 -988
+16-23 quick 66   today      average  2,515 typical  1,937 | below zero 42.5% | 1 in 10   -194, 1 in 4   -194, good quarter  4,600
+                 own 2.0% average  3,264 typical  1,532 | below zero 42.9% | 1 in 10   -194, 1 in 4   -194, good quarter  5,076 | +29.8% | IBKR costs +3.1% | most lost on the way, 1 in 20 -1,031
+24-26 slow  66   today      average  2,931 typical  3,062 | below zero 26.8% | 1 in 10   -194, 1 in 4   -194, good quarter  4,715
+                 own 2.0% average  4,123 typical  3,451 | below zero 26.9% | 1 in 10   -194, 1 in 4   -194, good quarter  6,428 | +40.7% | IBKR costs +11.5% | most lost on the way, 1 in 20 -562
+24-26 quick 66   today      average  3,026 typical  3,073 | below zero 30.0% | 1 in 10   -194, 1 in 4   -194, good quarter  5,052
+                 own 2.0% average  4,255 typical  3,332 | below zero 30.0% | 1 in 10   -194, 1 in 4   -194, good quarter  6,735 | +40.6% | IBKR costs +10.7% | most lost on the way, 1 in 20 -630
+16-23 slow  weak today      average  1,353 typical   -115 | below zero 52.2% | 1 in 10   -194, 1 in 4   -194, good quarter  2,631
+                 own 2.0% average  1,517 typical   -115 | below zero 53.0% | 1 in 10   -194, 1 in 4   -194, good quarter  2,466 | +12.1% | IBKR costs -8.7% | most lost on the way, 1 in 20 -901
+24-26 slow  weak today      average  1,948 typical  1,868 | below zero 35.2% | 1 in 10   -194, 1 in 4   -194, good quarter  3,492
+                 own 2.0% average  2,414 typical  1,785 | below zero 35.4% | 1 in 10   -194, 1 in 4   -194, good quarter  4,042 | +24.0% | IBKR costs +1.9% | most lost on the way, 1 in 20 -573
+16-23 slow  none today      average    871 typical   -194 | below zero 58.2% | 1 in 10   -194, 1 in 4   -194, good quarter  1,670
+                 own 2.0% average    860 typical   -194 | below zero 59.7% | 1 in 10   -194, 1 in 4   -194, good quarter  1,380 | -1.3% | IBKR costs -18.0% | most lost on the way, 1 in 20 -806
+24-26 slow  none today      average    486 typical   -194 | below zero 59.9% | 1 in 10   -194, 1 in 4   -194, good quarter    980
+                 own 2.0% average    459 typical   -194 | below zero 61.1% | 1 in 10   -194, 1 in 4   -194, good quarter    806 | -5.6% | IBKR costs -11.3% | most lost on the way, 1 in 20 -454
+RESULT|Blueberry Prime 10K|1.1%|FAIL|+13.0%, +13.8%, +19.7%, +19.7%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
+RESULT|Blueberry Prime 10K|2.0%|FAIL|+27.9%, +29.8%, +40.7%, +40.6%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero
+RESULT|Blueberry Prime 10K|3.0%|FAIL|+41.2%, +44.0%, +51.4%, +51.0%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero; 24-26 quick 66 below zero
+
+## Blueberry Flex 10K
+16-23 slow  66   today      average  1,287 typical    443 | below zero 42.5% | 1 in 10   -238, 1 in 4   -238, good quarter  2,395
+                 own 2.0% average  1,597 typical    347 | below zero 42.9% | 1 in 10   -238, 1 in 4   -238, good quarter  2,570 | +24.1% | IBKR costs +1.0% | most lost on the way, 1 in 20 -630
+16-23 quick 66   today      average  1,481 typical    555 | below zero 41.2% | 1 in 10   -238, 1 in 4   -238, good quarter  2,679
+                 own 2.0% average  1,863 typical    482 | below zero 42.0% | 1 in 10   -238, 1 in 4   -238, good quarter  2,872 | +25.8% | IBKR costs +2.2% | most lost on the way, 1 in 20 -683
+24-26 slow  66   today      average  1,949 typical  1,515 | below zero 28.0% | 1 in 10   -238, 1 in 4   -104, good quarter  3,379
+                 own 2.0% average  2,660 typical  1,781 | below zero 27.2% | 1 in 10   -238, 1 in 4    -75, good quarter  4,211 | +36.5% | IBKR costs +9.0% | most lost on the way, 1 in 20 -452
+24-26 quick 66   today      average  2,051 typical  1,531 | below zero 28.6% | 1 in 10   -238, 1 in 4   -106, good quarter  3,512
+                 own 2.0% average  2,830 typical  1,826 | below zero 28.0% | 1 in 10   -238, 1 in 4    -74, good quarter  4,297 | +38.0% | IBKR costs +9.8% | most lost on the way, 1 in 20 -477
+16-23 slow  weak today      average    810 typical    -83 | below zero 52.4% | 1 in 10   -238, 1 in 4   -238, good quarter  1,506
+                 own 2.0% average    899 typical   -123 | below zero 53.8% | 1 in 10   -238, 1 in 4   -238, good quarter  1,411 | +10.9% | IBKR costs -7.5% | most lost on the way, 1 in 20 -559
+24-26 slow  weak today      average  1,373 typical    827 | below zero 34.9% | 1 in 10   -238, 1 in 4   -238, good quarter  2,543
+                 own 2.0% average  1,667 typical    881 | below zero 34.9% | 1 in 10   -238, 1 in 4   -238, good quarter  2,795 | +21.4% | IBKR costs +2.0% | most lost on the way, 1 in 20 -436
+16-23 slow  none today      average    501 typical   -236 | below zero 59.7% | 1 in 10   -238, 1 in 4   -238, good quarter    867
+                 own 2.0% average    493 typical   -238 | below zero 61.4% | 1 in 10   -238, 1 in 4   -238, good quarter    699 | -1.6% | IBKR costs -15.9% | most lost on the way, 1 in 20 -513
+24-26 slow  none today      average    356 typical   -175 | below zero 57.4% | 1 in 10   -238, 1 in 4   -238, good quarter    733
+                 own 2.0% average    336 typical   -185 | below zero 58.1% | 1 in 10   -238, 1 in 4   -238, good quarter    623 | -5.6% | IBKR costs -10.5% | most lost on the way, 1 in 20 -363
+RESULT|Blueberry Flex 10K|1.1%|FAIL|+11.2%, +12.1%, +17.7%, +18.3%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
+RESULT|Blueberry Flex 10K|2.0%|FAIL|+24.1%, +25.8%, +36.5%, +38.0%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
+RESULT|Blueberry Flex 10K|3.0%|FAIL|+35.2%, +37.6%, +45.7%, +47.7%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
+
+## WSFunded Ultra 10K
+16-23 slow  66   today      average  2,139 typical  1,518 | below zero 40.1% | 1 in 10   -160, 1 in 4   -160, good quarter  3,843
+                 own 2.0% average  2,762 typical  1,323 | below zero 40.6% | 1 in 10   -160, 1 in 4   -160, good quarter  4,356 | +29.1% | IBKR costs +2.4% | most lost on the way, 1 in 20 -863
+16-23 quick 66   today      average  2,419 typical  1,794 | below zero 39.2% | 1 in 10   -160, 1 in 4   -160, good quarter  4,402
+                 own 2.0% average  3,119 typical  1,510 | below zero 40.2% | 1 in 10   -160, 1 in 4   -160, good quarter  4,869 | +29.0% | IBKR costs +2.4% | most lost on the way, 1 in 20 -985
+24-26 slow  66   today      average  2,813 typical  2,891 | below zero 24.8% | 1 in 10   -160, 1 in 4    119, good quarter  4,460
+                 own 2.0% average  3,938 typical  3,252 | below zero 24.8% | 1 in 10   -160, 1 in 4     82, good quarter  6,104 | +40.0% | IBKR costs +10.4% | most lost on the way, 1 in 20 -551
+24-26 quick 66   today      average  2,958 typical  2,903 | below zero 26.3% | 1 in 10   -160, 1 in 4   -139, good quarter  4,876
+                 own 2.0% average  4,184 typical  3,258 | below zero 26.5% | 1 in 10   -160, 1 in 4   -142, good quarter  6,444 | +41.5% | IBKR costs +10.7% | most lost on the way, 1 in 20 -583
+16-23 slow  weak today      average  1,398 typical    341 | below zero 48.4% | 1 in 10   -160, 1 in 4   -160, good quarter  2,626
+                 own 2.0% average  1,568 typical    137 | below zero 48.9% | 1 in 10   -160, 1 in 4   -160, good quarter  2,535 | +12.1% | IBKR costs -9.3% | most lost on the way, 1 in 20 -828
+24-26 slow  weak today      average  1,871 typical  1,653 | below zero 34.4% | 1 in 10   -160, 1 in 4   -160, good quarter  3,322
+                 own 2.0% average  2,309 typical  1,621 | below zero 34.8% | 1 in 10   -160, 1 in 4   -160, good quarter  3,877 | +23.4% | IBKR costs +1.3% | most lost on the way, 1 in 20 -545
+16-23 slow  none today      average    916 typical   -135 | below zero 53.8% | 1 in 10   -160, 1 in 4   -160, good quarter  1,727
+                 own 2.0% average    901 typical   -160 | below zero 55.5% | 1 in 10   -160, 1 in 4   -160, good quarter  1,454 | -1.6% | IBKR costs -18.0% | most lost on the way, 1 in 20 -788
+24-26 slow  none today      average    484 typical   -160 | below zero 59.0% | 1 in 10   -160, 1 in 4   -160, good quarter    888
+                 own 2.0% average    454 typical   -160 | below zero 60.5% | 1 in 10   -160, 1 in 4   -160, good quarter    754 | -6.3% | IBKR costs -10.9% | most lost on the way, 1 in 20 -448
+RESULT|WSFunded Ultra 10K|1.1%|FAIL|+13.6%, +13.5%, +19.4%, +20.0%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero; 24-26 slow 66 bad quarter; 24-26 quick 66 below zero
+RESULT|WSFunded Ultra 10K|2.0%|FAIL|+29.1%, +29.0%, +40.0%, +41.5%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 bad quarter; 24-26 quick 66 below zero; 24-26 quick 66 bad quarter
+RESULT|WSFunded Ultra 10K|3.0%|FAIL|+43.2%, +42.6%, +50.4%, +52.1%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero; 24-26 slow 66 bad quarter; 24-26 quick 66 below zero; 24-26 quick 66 bad quarter
+
+## BrightFunded 10K
+16-23 slow  66   today      average  1,887 typical    867 | below zero 46.0% | 1 in 10   -177, 1 in 4   -177, good quarter  3,534
+                 own 2.0% average  2,460 typical    682 | below zero 46.2% | 1 in 10   -177, 1 in 4   -177, good quarter  3,966 | +30.4% | IBKR costs +2.8% | most lost on the way, 1 in 20 -862
+16-23 quick 66   today      average  2,136 typical  1,074 | below zero 45.1% | 1 in 10   -177, 1 in 4   -177, good quarter  4,124
+                 own 2.0% average  2,790 typical    791 | below zero 45.6% | 1 in 10   -177, 1 in 4   -177, good quarter  4,408 | +30.6% | IBKR costs +2.9% | most lost on the way, 1 in 20 -936
+24-26 slow  66   today      average  2,536 typical  2,451 | below zero 32.8% | 1 in 10   -177, 1 in 4   -177, good quarter  4,368
+                 own 2.0% average  3,607 typical  2,718 | below zero 32.6% | 1 in 10   -177, 1 in 4   -177, good quarter  5,759 | +42.2% | IBKR costs +11.4% | most lost on the way, 1 in 20 -533
+24-26 quick 66   today      average  2,724 typical  2,439 | below zero 33.0% | 1 in 10   -177, 1 in 4   -177, good quarter  4,749
+                 own 2.0% average  3,897 typical  2,750 | below zero 32.8% | 1 in 10   -177, 1 in 4   -177, good quarter  6,279 | +43.1% | IBKR costs +11.7% | most lost on the way, 1 in 20 -579
+16-23 slow  weak today      average  1,196 typical   -138 | below zero 53.9% | 1 in 10   -177, 1 in 4   -177, good quarter  2,310
+                 own 2.0% average  1,359 typical   -167 | below zero 55.1% | 1 in 10   -177, 1 in 4   -177, good quarter  2,163 | +13.6% | IBKR costs -8.7% | most lost on the way, 1 in 20 -790
+24-26 slow  weak today      average  1,698 typical  1,221 | below zero 40.3% | 1 in 10   -177, 1 in 4   -177, good quarter  3,188
+                 own 2.0% average  2,123 typical  1,200 | below zero 40.4% | 1 in 10   -177, 1 in 4   -177, good quarter  3,657 | +25.0% | IBKR costs +1.8% | most lost on the way, 1 in 20 -535
+16-23 slow  none today      average    735 typical   -177 | below zero 61.6% | 1 in 10   -177, 1 in 4   -177, good quarter  1,375
+                 own 2.0% average    726 typical   -177 | below zero 63.0% | 1 in 10   -177, 1 in 4   -177, good quarter  1,106 | -1.3% | IBKR costs -19.1% | most lost on the way, 1 in 20 -741
+24-26 slow  none today      average    390 typical   -177 | below zero 65.0% | 1 in 10   -177, 1 in 4   -177, good quarter    653
+                 own 2.0% average    363 typical   -177 | below zero 66.0% | 1 in 10   -177, 1 in 4   -177, good quarter    513 | -6.9% | IBKR costs -11.9% | most lost on the way, 1 in 20 -435
+RESULT|BrightFunded 10K|1.1%|FAIL|+14.2%, +14.3%, +20.4%, +20.8%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
+RESULT|BrightFunded 10K|2.0%|FAIL|+30.4%, +30.6%, +42.2%, +43.1%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
+RESULT|BrightFunded 10K|3.0%|FAIL|+45.1%, +45.1%, +53.3%, +54.3%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero
+
+## FXIFY Pay Later 200K 10K
+16-23 slow  66   today      average  1,932 typical  1,509 | below zero 25.4% | 1 in 10   -165, 1 in 4    -54, good quarter  3,069
+                 own 2.0% average  2,425 typical  1,466 | below zero 26.6% | 1 in 10   -165, 1 in 4    -82, good quarter  3,521 | +25.5% | IBKR costs +2.5% | most lost on the way, 1 in 20 -749
+16-23 quick 66   today      average  2,169 typical  1,671 | below zero 25.1% | 1 in 10   -165, 1 in 4     -4, good quarter  3,484
+                 own 2.0% average  2,752 typical  1,533 | below zero 25.7% | 1 in 10   -165, 1 in 4    -55, good quarter  4,028 | +26.9% | IBKR costs +3.2% | most lost on the way, 1 in 20 -794
+24-26 slow  66   today      average  2,355 typical  1,997 | below zero 11.8% | 1 in 10   -115, 1 in 4    830, good quarter  3,495
+                 own 2.0% average  3,239 typical  2,341 | below zero 11.8% | 1 in 10   -115, 1 in 4    869, good quarter  4,582 | +37.5% | IBKR costs +9.4% | most lost on the way, 1 in 20 -477
+24-26 quick 66   today      average  2,518 typical  2,051 | below zero 12.6% | 1 in 10   -127, 1 in 4    911, good quarter  3,732
+                 own 2.0% average  3,466 typical  2,425 | below zero 12.8% | 1 in 10   -126, 1 in 4    877, good quarter  4,870 | +37.7% | IBKR costs +8.8% | most lost on the way, 1 in 20 -508
+16-23 slow  weak today      average  1,316 typical    807 | below zero 34.9% | 1 in 10   -165, 1 in 4   -154, good quarter  2,254
+                 own 2.0% average  1,475 typical    657 | below zero 36.0% | 1 in 10   -165, 1 in 4   -154, good quarter  2,284 | +12.1% | IBKR costs -6.1% | most lost on the way, 1 in 20 -685
+24-26 slow  weak today      average  1,696 typical  1,370 | below zero 18.6% | 1 in 10   -154, 1 in 4    289, good quarter  2,664
+                 own 2.0% average  2,065 typical  1,436 | below zero 18.8% | 1 in 10   -154, 1 in 4    266, good quarter  3,044 | +21.8% | IBKR costs +1.3% | most lost on the way, 1 in 20 -474
+16-23 slow  none today      average    818 typical    208 | below zero 45.4% | 1 in 10   -165, 1 in 4   -154, good quarter  1,443
+                 own 2.0% average    815 typical    106 | below zero 47.1% | 1 in 10   -165, 1 in 4   -154, good quarter  1,254 | -0.4% | IBKR costs -13.7% | most lost on the way, 1 in 20 -605
+24-26 slow  none today      average    491 typical     21 | below zero 48.9% | 1 in 10   -165, 1 in 4   -154, good quarter    827
+                 own 2.0% average    474 typical     -1 | below zero 50.0% | 1 in 10   -165, 1 in 4   -154, good quarter    729 | -3.5% | IBKR costs -7.7% | most lost on the way, 1 in 20 -366
+RESULT|FXIFY Pay Later 200K 10K|1.1%|FAIL|+11.9%, +12.5%, +18.2%, +18.3%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 slow 66 bad quarter; 16-23 quick 66 typical; 16-23 quick 66 below zero; 16-23 quick 66 bad quarter; 24-26 quick 66 below zero
+RESULT|FXIFY Pay Later 200K 10K|2.0%|FAIL|+25.5%, +26.9%, +37.5%, +37.7%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 slow 66 bad quarter; 16-23 quick 66 typical; 16-23 quick 66 below zero; 16-23 quick 66 bad quarter; 24-26 slow 66 below zero; 24-26 quick 66 below zero; 24-26 quick 66 bad quarter
+RESULT|FXIFY Pay Later 200K 10K|3.0%|FAIL|+37.5%, +39.5%, +46.9%, +47.1%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 slow 66 bad quarter; 16-23 quick 66 typical; 16-23 quick 66 below zero; 16-23 quick 66 bad quarter; 24-26 slow 66 below zero; 24-26 quick 66 below zero; 24-26 quick 66 bad quarter
+
+## FTMO Swing 10K
+16-23 slow  66   today      average  2,586 typical  1,750 | below zero 33.8% | 1 in 10   -179, 1 in 4   -179, good quarter  4,419
+                 own 2.0% average  3,246 typical  1,580 | below zero 34.4% | 1 in 10   -179, 1 in 4   -179, good quarter  4,897 | +25.5% | IBKR costs +2.2% | most lost on the way, 1 in 20 -1,007
+16-23 quick 66   today      average  2,900 typical  2,138 | below zero 33.4% | 1 in 10   -179, 1 in 4   -179, good quarter  5,094
+                 own 2.0% average  3,632 typical  1,827 | below zero 34.2% | 1 in 10   -179, 1 in 4   -179, good quarter  5,718 | +25.3% | IBKR costs +2.0% | most lost on the way, 1 in 20 -1,125
+24-26 slow  66   today      average  3,380 typical  3,349 | below zero 18.9% | 1 in 10   -179, 1 in 4    785, good quarter  5,193
+                 own 2.0% average  4,584 typical  3,758 | below zero 18.9% | 1 in 10   -179, 1 in 4    784, good quarter  6,811 | +35.6% | IBKR costs +9.8% | most lost on the way, 1 in 20 -643
+24-26 quick 66   today      average  3,678 typical  3,535 | below zero 20.2% | 1 in 10   -179, 1 in 4    768, good quarter  5,630
+                 own 2.0% average  5,031 typical  3,938 | below zero 20.2% | 1 in 10   -179, 1 in 4    772, good quarter  7,500 | +36.8% | IBKR costs +10.2% | most lost on the way, 1 in 20 -680
+16-23 slow  weak today      average  1,588 typical    477 | below zero 43.3% | 1 in 10   -179, 1 in 4   -179, good quarter  2,780
+                 own 2.0% average  1,783 typical    311 | below zero 44.9% | 1 in 10   -179, 1 in 4   -179, good quarter  2,761 | +12.2% | IBKR costs -7.5% | most lost on the way, 1 in 20 -868
+24-26 slow  weak today      average  2,198 typical  1,901 | below zero 27.6% | 1 in 10   -179, 1 in 4   -179, good quarter  3,677
+                 own 2.0% average  2,669 typical  1,879 | below zero 27.8% | 1 in 10   -179, 1 in 4   -179, good quarter  4,135 | +21.4% | IBKR costs +1.5% | most lost on the way, 1 in 20 -581
+16-23 slow  none today      average  1,085 typical    -13 | below zero 50.2% | 1 in 10   -179, 1 in 4   -179, good quarter  1,871
+                 own 2.0% average  1,082 typical   -118 | below zero 52.5% | 1 in 10   -179, 1 in 4   -179, good quarter  1,522 | -0.3% | IBKR costs -15.7% | most lost on the way, 1 in 20 -867
+24-26 slow  none today      average    558 typical   -123 | below zero 54.0% | 1 in 10   -179, 1 in 4   -179, good quarter    998
+                 own 2.0% average    530 typical   -156 | below zero 55.2% | 1 in 10   -179, 1 in 4   -179, good quarter    856 | -5.1% | IBKR costs -9.9% | most lost on the way, 1 in 20 -443
+RESULT|FTMO Swing 10K|1.1%|FAIL|+11.8%, +11.7%, +17.4%, +17.9%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
+RESULT|FTMO Swing 10K|2.0%|FAIL|+25.5%, +25.3%, +35.6%, +36.8%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero
+RESULT|FTMO Swing 10K|3.0%|FAIL|+37.7%, +37.2%, +44.6%, +46.0%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero; 24-26 slow 66 bad quarter; 24-26 quick 66 below zero; 24-26 quick 66 bad quarter
+
+## AIFO 2-Step 10K
+16-23 slow  66   today      average  2,795 typical  1,921 | below zero 37.9% | 1 in 10   -160, 1 in 4   -160, good quarter  4,779
+                 own 2.0% average  3,618 typical  1,680 | below zero 38.8% | 1 in 10   -160, 1 in 4   -160, good quarter  5,244 | +29.5% | IBKR costs +2.7% | most lost on the way, 1 in 20 -1,073
+16-23 quick 66   today      average  3,011 typical  2,091 | below zero 40.1% | 1 in 10   -160, 1 in 4   -160, good quarter  5,257
+                 own 2.0% average  3,951 typical  1,726 | below zero 40.8% | 1 in 10   -160, 1 in 4   -160, good quarter  5,954 | +31.2% | IBKR costs +3.3% | most lost on the way, 1 in 20 -1,259
+24-26 slow  66   today      average  4,128 typical  3,824 | below zero 22.9% | 1 in 10   -160, 1 in 4    872, good quarter  6,144
+                 own 2.0% average  5,942 typical  4,487 | below zero 23.1% | 1 in 10   -160, 1 in 4    731, good quarter  8,397 | +43.9% | IBKR costs +13.9% | most lost on the way, 1 in 20 -771
+24-26 quick 66   today      average  4,345 typical  4,118 | below zero 23.8% | 1 in 10   -160, 1 in 4    614, good quarter  6,577
+                 own 2.0% average  6,294 typical  4,597 | below zero 24.1% | 1 in 10   -160, 1 in 4    424, good quarter  9,310 | +44.9% | IBKR costs +14.0% | most lost on the way, 1 in 20 -782
+16-23 slow  weak today      average  1,919 typical    891 | below zero 44.5% | 1 in 10   -160, 1 in 4   -160, good quarter  3,233
+                 own 2.0% average  2,176 typical    551 | below zero 45.4% | 1 in 10   -160, 1 in 4   -160, good quarter  3,221 | +13.4% | IBKR costs -8.4% | most lost on the way, 1 in 20 -1,066
+24-26 slow  weak today      average  3,018 typical  2,566 | below zero 28.2% | 1 in 10   -160, 1 in 4   -160, good quarter  4,662
+                 own 2.0% average  3,802 typical  2,618 | below zero 28.7% | 1 in 10   -160, 1 in 4   -160, good quarter  5,578 | +26.0% | IBKR costs +3.0% | most lost on the way, 1 in 20 -765
+16-23 slow  none today      average  1,308 typical    -12 | below zero 50.1% | 1 in 10   -160, 1 in 4   -160, good quarter  2,256
+                 own 2.0% average  1,297 typical   -107 | below zero 52.3% | 1 in 10   -160, 1 in 4   -160, good quarter  1,947 | -0.9% | IBKR costs -17.9% | most lost on the way, 1 in 20 -1,011
+24-26 slow  none today      average    988 typical    168 | below zero 48.4% | 1 in 10   -160, 1 in 4   -160, good quarter  1,686
+                 own 2.0% average    939 typical     -8 | below zero 50.2% | 1 in 10   -160, 1 in 4   -160, good quarter  1,459 | -5.0% | IBKR costs -12.4% | most lost on the way, 1 in 20 -686
+RESULT|AIFO 2-Step 10K|1.1%|FAIL|+13.8%, +14.6%, +21.2%, +21.6%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero; 24-26 slow 66 bad quarter; 24-26 quick 66 below zero; 24-26 quick 66 bad quarter
+RESULT|AIFO 2-Step 10K|2.0%|FAIL|+29.5%, +31.2%, +43.9%, +44.9%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero; 24-26 slow 66 bad quarter; 24-26 quick 66 below zero; 24-26 quick 66 bad quarter
+RESULT|AIFO 2-Step 10K|3.0%|FAIL|+43.3%, +46.4%, +55.7%, +56.8%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero; 24-26 slow 66 bad quarter; 24-26 quick 66 below zero; 24-26 quick 66 bad quarter
+
+## CMC Direct 10K
+16-23 slow  66   today      average  2,821 typical  2,042 | below zero 39.1% | 1 in 10   -232, 1 in 4   -232, good quarter  4,894
+                 own 2.0% average  3,679 typical  1,802 | below zero 39.4% | 1 in 10   -232, 1 in 4   -232, good quarter  5,632 | +30.4% | IBKR costs +2.3% | most lost on the way, 1 in 20 -1,249
+16-23 quick 66   today      average  3,177 typical  2,479 | below zero 38.8% | 1 in 10   -232, 1 in 4   -232, good quarter  5,581
+                 own 2.0% average  4,133 typical  2,148 | below zero 39.1% | 1 in 10   -232, 1 in 4   -232, good quarter  6,379 | +30.1% | IBKR costs +2.2% | most lost on the way, 1 in 20 -1,363
+24-26 slow  66   today      average  3,849 typical  3,758 | below zero 26.2% | 1 in 10   -232, 1 in 4   -157, good quarter  5,933
+                 own 2.0% average  5,695 typical  4,355 | below zero 25.9% | 1 in 10   -232, 1 in 4   -140, good quarter  8,320 | +48.0% | IBKR costs +15.4% | most lost on the way, 1 in 20 -799
+24-26 quick 66   today      average  4,206 typical  4,004 | below zero 26.6% | 1 in 10   -232, 1 in 4   -157, good quarter  6,699
+                 own 2.0% average  6,136 typical  4,478 | below zero 26.5% | 1 in 10   -232, 1 in 4   -147, good quarter  9,075 | +45.9% | IBKR costs +14.2% | most lost on the way, 1 in 20 -871
+16-23 slow  weak today      average  1,892 typical    661 | below zero 45.7% | 1 in 10   -232, 1 in 4   -232, good quarter  3,388
+                 own 2.0% average  2,143 typical    363 | below zero 46.6% | 1 in 10   -232, 1 in 4   -232, good quarter  3,304 | +13.3% | IBKR costs -9.8% | most lost on the way, 1 in 20 -1,148
+24-26 slow  weak today      average  2,694 typical  2,356 | below zero 30.9% | 1 in 10   -232, 1 in 4   -231, good quarter  4,393
+                 own 2.0% average  3,467 typical  2,407 | below zero 31.2% | 1 in 10   -232, 1 in 4   -231, good quarter  5,245 | +28.7% | IBKR costs +3.8% | most lost on the way, 1 in 20 -792
+16-23 slow  none today      average  1,392 typical   -151 | below zero 51.3% | 1 in 10   -232, 1 in 4   -232, good quarter  2,482
+                 own 2.0% average  1,368 typical   -164 | below zero 53.0% | 1 in 10   -232, 1 in 4   -232, good quarter  2,068 | -1.7% | IBKR costs -20.1% | most lost on the way, 1 in 20 -1,229
+24-26 slow  none today      average  1,011 typical     64 | below zero 49.5% | 1 in 10   -232, 1 in 4   -232, good quarter  1,743
+                 own 2.0% average    976 typical    -47 | below zero 50.6% | 1 in 10   -232, 1 in 4   -232, good quarter  1,548 | -3.5% | IBKR costs -14.4% | most lost on the way, 1 in 20 -827
+RESULT|CMC Direct 10K|1.1%|FAIL|+14.2%, +14.0%, +22.9%, +22.0%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero; 24-26 slow 66 below zero
+RESULT|CMC Direct 10K|2.0%|FAIL|+30.4%, +30.1%, +48.0%, +45.9%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
+RESULT|CMC Direct 10K|3.0%|FAIL|+45.1%, +44.2%, +60.9%, +57.7%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
+
+## Audacity 2-Step 10K
+16-23 slow  66   today      average  2,754 typical  1,860 | below zero 41.4% | 1 in 10   -160, 1 in 4   -160, good quarter  4,922
+                 own 2.0% average  3,612 typical  1,548 | below zero 41.4% | 1 in 10   -160, 1 in 4   -160, good quarter  5,356 | +31.2% | IBKR costs +3.5% | most lost on the way, 1 in 20 -1,213
+16-23 quick 66   today      average  3,013 typical  2,138 | below zero 41.9% | 1 in 10   -160, 1 in 4   -160, good quarter  5,445
+                 own 2.0% average  3,933 typical  1,895 | below zero 42.2% | 1 in 10   -160, 1 in 4   -160, good quarter  6,020 | +30.6% | IBKR costs +2.8% | most lost on the way, 1 in 20 -1,293
+24-26 slow  66   today      average  3,812 typical  3,607 | below zero 27.4% | 1 in 10   -160, 1 in 4   -160, good quarter  5,927
+                 own 2.0% average  5,603 typical  4,227 | below zero 27.1% | 1 in 10   -160, 1 in 4   -160, good quarter  8,274 | +47.0% | IBKR costs +14.7% | most lost on the way, 1 in 20 -771
+24-26 quick 66   today      average  4,036 typical  3,792 | below zero 28.3% | 1 in 10   -160, 1 in 4   -160, good quarter  6,326
+                 own 2.0% average  5,932 typical  4,354 | below zero 28.1% | 1 in 10   -160, 1 in 4   -160, good quarter  8,774 | +47.0% | IBKR costs +14.6% | most lost on the way, 1 in 20 -823
+16-23 slow  weak today      average  1,826 typical    280 | below zero 48.9% | 1 in 10   -160, 1 in 4   -160, good quarter  3,369
+                 own 2.0% average  2,071 typical     56 | below zero 49.8% | 1 in 10   -160, 1 in 4   -160, good quarter  3,255 | +13.4% | IBKR costs -9.2% | most lost on the way, 1 in 20 -1,195
+24-26 slow  weak today      average  2,662 typical  2,254 | below zero 33.8% | 1 in 10   -160, 1 in 4   -160, good quarter  4,465
+                 own 2.0% average  3,413 typical  2,324 | below zero 33.7% | 1 in 10   -160, 1 in 4   -160, good quarter  5,317 | +28.2% | IBKR costs +3.4% | most lost on the way, 1 in 20 -780
+16-23 slow  none today      average  1,267 typical   -160 | below zero 56.0% | 1 in 10   -160, 1 in 4   -160, good quarter  2,293
+                 own 2.0% average  1,260 typical   -160 | below zero 57.5% | 1 in 10   -160, 1 in 4   -160, good quarter  1,925 | -0.6% | IBKR costs -18.6% | most lost on the way, 1 in 20 -1,145
+24-26 slow  none today      average    865 typical   -153 | below zero 54.9% | 1 in 10   -160, 1 in 4   -160, good quarter  1,610
+                 own 2.0% average    823 typical   -160 | below zero 56.0% | 1 in 10   -160, 1 in 4   -160, good quarter  1,309 | -4.9% | IBKR costs -14.1% | most lost on the way, 1 in 20 -704
+RESULT|Audacity 2-Step 10K|1.1%|FAIL|+14.5%, +14.4%, +22.6%, +22.5%|16-23 slow 66 typical; 16-23 quick 66 typical
+RESULT|Audacity 2-Step 10K|2.0%|FAIL|+31.2%, +30.6%, +47.0%, +47.0%|16-23 slow 66 typical; 16-23 quick 66 typical; 16-23 quick 66 below zero
+RESULT|Audacity 2-Step 10K|3.0%|FAIL|+46.2%, +45.3%, +59.5%, +59.6%|16-23 slow 66 typical; 16-23 slow 66 below zero; 16-23 quick 66 typical; 16-23 quick 66 below zero
