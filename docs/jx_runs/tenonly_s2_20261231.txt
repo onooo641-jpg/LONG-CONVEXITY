@@ -1,0 +1,61 @@
+choice, 2016-23 slow, seeds 2981-2982
+plan C   2,799 (typical  2,579) | paid 72.4% | day  86 | own cash  115
+FXC      3,253 (typical  3,178) | paid 84.4% | day  45 | own cash   82 | (0.024, 0.01, 0.014, 9.0)
+FXC      3,245 (typical  3,149) | paid 87.2% | day  45 | own cash   80 | (0.024, 0.006, 0.014, 9.0)
+FXC      3,233 (typical  3,157) | paid 85.6% | day  45 | own cash   81 | (0.024, 0.008, 0.014, 9.0)
+FXC      3,137 (typical  3,012) | paid 84.8% | day  50 | own cash   82 | (0.02, 0.01, 0.014, 9.0)
+FXC      3,137 (typical  3,007) | paid 89.2% | day  49 | own cash   79 | (0.02, 0.006, 0.014, 9.0)
+FXC      3,133 (typical  3,028) | paid 86.8% | day  49 | own cash   80 | (0.02, 0.008, 0.014, 9.0)
+chosen: (0.024, 0.01, 0.014, 9.0)
+
+66 16-23 slow
+plan C   2,826 (typical  2,744) | paid 73.2% | day  85 | own cash  115 | below zero 28.2%
+FXC      3,342 (typical  3,283) | paid 84.2% | day  46 | own cash   81 | below zero 18.6% | average +18.3% | level if it pays in 85% | worse: nothing
+  +1 point   3,202 (typical  3,125) | paid 83.1% | day  46 | own cash   82
+  +2 point   3,083 (typical  2,985) | paid 82.6% | day  46 | own cash   83
+
+66 16-23 quick
+plan C   3,280 (typical  3,170) | paid 73.2% | day  78 | own cash  116 | below zero 28.3%
+FXC      3,552 (typical  3,474) | paid 84.0% | day  43 | own cash   82 | below zero 18.6% | average +8.3% | level if it pays in 92% | worse: nothing
+
+66 24-26 slow
+plan C   4,008 (typical  4,120) | paid 89.3% | day  71 | own cash  103 | below zero 11.2%
+FXC      4,423 (typical  4,417) | paid 94.7% | day  42 | own cash   68 | below zero 6.3% | average +10.3% | level if it pays in 91% | worse: nothing
+  +1 point   4,106 (typical  4,090) | paid 94.0% | day  43 | own cash   70
+  +2 point   3,947 (typical  3,927) | paid 93.2% | day  43 | own cash   71
+
+66 24-26 quick
+plan C   4,340 (typical  4,471) | paid 88.2% | day  65 | own cash  104 | below zero 12.3%
+FXC      4,671 (typical  4,655) | paid 94.5% | day  36 | own cash   68 | below zero 6.8% | average +7.6% | level if it pays in 93% | worse: nothing
+
+weak 16-23 slow
+plan C   1,850 (typical  1,424) | paid 67.0% | day 101 | own cash  120 | below zero 36.2%
+FXC      2,520 (typical  2,388) | paid 81.8% | day  51 | own cash   84 | below zero 21.5% | average +36.2% | level if it pays in 73% | worse: nothing
+
+weak 16-23 quick
+plan C   2,174 (typical  1,647) | paid 67.1% | day  94 | own cash  120 | below zero 36.2%
+FXC      2,645 (typical  2,520) | paid 81.5% | day  45 | own cash   84 | below zero 22.0% | average +21.7% | level if it pays in 82% | worse: nothing
+
+weak 24-26 slow
+plan C   2,901 (typical  2,959) | paid 86.4% | day  79 | own cash  107 | below zero 15.3%
+FXC      3,371 (typical  3,364) | paid 92.8% | day  45 | own cash   72 | below zero 9.1% | average +16.2% | level if it pays in 86% | worse: nothing
+
+weak 24-26 quick
+plan C   3,059 (typical  3,032) | paid 85.5% | day  74 | own cash  108 | below zero 16.5%
+FXC      3,531 (typical  3,553) | paid 92.8% | day  39 | own cash   72 | below zero 9.1% | average +15.4% | level if it pays in 87% | worse: nothing
+
+none 16-23 slow
+plan C   1,232 (typical    451) | paid 59.4% | day 127 | own cash  124 | below zero 44.7%
+FXC      1,892 (typical  1,732) | paid 79.6% | day  52 | own cash   87 | below zero 25.3% | average +53.6% | level if it pays in 65% | worse: nothing
+
+none 16-23 quick
+plan C   1,413 (typical    461) | paid 59.3% | day 120 | own cash  124 | below zero 44.7%
+FXC      1,980 (typical  1,825) | paid 79.3% | day  46 | own cash   88 | below zero 25.5% | average +40.2% | level if it pays in 71% | worse: nothing
+
+none 24-26 slow
+plan C     950 (typical    493) | paid 67.4% | day 126 | own cash  121 | below zero 38.0%
+FXC      1,508 (typical  1,449) | paid 87.7% | day  51 | own cash   81 | below zero 18.2% | average +58.7% | level if it pays in 63% | worse: nothing
+
+none 24-26 quick
+plan C     894 (typical    393) | paid 65.7% | day 127 | own cash  123 | below zero 41.1%
+FXC      1,605 (typical  1,547) | paid 87.5% | day  45 | own cash   82 | below zero 18.6% | average +79.5% | level if it pays in 56% | worse: nothing

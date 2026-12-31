@@ -258,7 +258,9 @@ if __name__ == "__main__":
 def edges():
     """the trade tables of scripts/reinvest_20261231.py: 66 = the counted edge, weak = winners -10%, none = no edge after costs"""
     N = G.N
+    Q.OWN_T, own = N._P["t"], N._P["eff"]
     base = Q.prepare()
+    Q.EXTRA = list(own)[len(base):]
     T = {"66": (Q.table(base, Q.W), base[:, 6]), "weak": (Q.table(base, [.9 * w for w in Q.W]), base[:, 6])}
     t = {k: np.array(v, float) for k, v in T["66"][0].items()}
     for m in Q.PER:
