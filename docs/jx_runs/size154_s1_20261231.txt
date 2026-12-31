@@ -1,0 +1,313 @@
+310 different rule sets
+plan C:  2,755 (typical  2,561) | paid 71.0% | day  92 | own cash  121
+GOES ON            7986% 220,003 (typical 217,602) | paid 94.0% | day  22 | own cash  101 | $300K $99 target none daily 50 loss 50 | 1.00% 2.40%  | swissfirmup Firmup Real/Funded Direct $300K
+GOES ON            5323% 146,635 (typical 145,031) | paid 94.0% | day  22 | own cash  101 | $200K $99 target none daily 50 loss 50 | 1.00% 2.40%  | swissfirmup Firmup Real/Funded Direct $200K
+GOES ON            2660% 73,266 (typical 72,459) | paid 94.0% | day  22 | own cash  101 | $100K $99 target none daily 50 loss 50 | 1.00% 2.40%  | swissfirmup Firmup Real/Funded Direct $100K
+GOES ON            1357% 37,392 (typical 35,626) | paid 96.7% | day  22 | own cash   52 | $50K $50 target none daily 100 loss 95 | 1.00% 2.40%  | pumpkinvine Futures Micro Challenge = pumpkinvine Perpetuals Micro Challenge
+GOES ON            1328% 36,582 (typical 36,173) | paid 94.0% | day  22 | own cash  101 | $50K $99 target none daily 50 loss 50 | 1.00% 2.40%  | swissfirmup 300K from $99 Firmup Real/Funded Direct $50K
+GOES ON            1001% 27,565 (typical 32,843) | paid 72.3% | day  22 | own cash  119 | $50K $49 target none daily 100 loss 6 trailing | 1.00% 1.20%  | futureselite m $99 $150K from $129 Starter Evaluation 50K
+GOES ON             706% 19,451 (typical 21,569) | paid 76.0% | day  23 | own cash   86 | $50K $59 + 74 target none daily 100 loss 4 | 1.00% 0.80%  | legendstrading 50K Apprentice
+GOES ON             357%  9,838 (typical  9,526) | paid 67.0% | day  78 | own cash   99 | $25K $45 target 12 daily 4 loss 10 | 2.00% 2.00%  | flagshipfunded Haul
+GOES ON             332%  9,139 (typical  9,819) | paid 87.7% | day  25 | own cash   69 | $25K $40 + 5 target none daily 100 loss 3 | 1.00% 0.60%  | daytraders 300K from $140 All 1 step Instant 25K Static
+GOES ON             281%  7,735 (typical 10,142) | paid 61.7% | day  22 | own cash  137 | $25K $69 target none daily 4 loss 5 trailing | 1.00% 1.00% wait | pumpkinvine Perpetuals Instant With Consistency, 5% Loss
+GOES ON             176%  4,859 (typical  5,377) | paid 75.0% | day  25 | own cash  101 | $20K $68 target none daily 2 loss 3 | 1.00% 0.60%  | maventrading Instant $20K
+bigger but riskier  794% 21,872 (typical 24,975) | paid 58.7% | day  22 | own cash  142 | $50K $139 target none daily 2 loss 6 | 1.00% 1.20%  | ftmo FTMO Futures Pro $50K
+bigger but riskier  710% 19,566 (typical   -154) | paid 32.3% | day 730 | own cash  154 | $100K $150 target 12 daily 4 loss 10 | 2.40% 2.00%  | flagshipfunded Haul
+bigger but riskier  583% 16,067 (typical 17,939) | paid 57.0% | day  23 | own cash  100 | $50K $98 target none daily 3 loss 4 | 1.00% 0.80%  | nextlevelfunded Instant Funding Flex
+bigger but riskier  521% 14,353 (typical 15,926) | paid 57.0% | day  23 | own cash  122 | $50K $119 target none daily 2 loss 4 | 1.00% 0.80%  | ftmo FTMO Futures Growth $50K
+bigger but riskier  515% 14,174 (typical   -153) | paid 28.7% | day 730 | own cash  153 | $100K $150 target 8/6 daily 5/5 loss 10/10 | 2.40% 2.00% wait | funded7 PAYG
+bigger but riskier  496% 13,674 (typical   -153) | paid 26.7% | day 730 | own cash  153 | $100K $149 target 10/5 daily 3/3 loss 10/10 | 2.40% 2.00%  | the5ers Summer 10/5
+bigger but riskier  354%  9,757 (typical    -82) | paid 32.3% | day 730 | own cash   82 | $50K $80 target 12 daily 4 loss 10 | 2.40% 2.00%  | flagshipfunded Haul
+bigger but riskier  351%  9,668 (typical   -130) | paid 28.3% | day 730 | own cash  130 | $50K $127 target 8/5 daily 3/3 loss 10/10 | 2.40% 2.00%  | blueguardian 2 Step Nano
+bigger but riskier  284%  7,835 (typical  8,458) | paid 58.7% | day  22 | own cash  140 | $20K $137 target none daily 3 loss 6 | 1.00% 1.20%  | sfxfunded Instant Plan
+bigger but riskier  279%  7,684 (typical   -122) | paid 28.3% | day 730 | own cash  122 | $50K $119 target 8/5 daily 3/3 loss 10/10 | 2.40% 2.00%  | the5ers Summer 8/5
+bigger but riskier  276%  7,602 (typical   -137) | paid 45.7% | day 730 | own cash  117 | $25K $67 target 8/5 daily 3/3 loss 10/10 | 2.40% 2.00%  | blueguardian 2 Step Nano
+bigger but riskier  275%  7,585 (typical   -147) | paid 26.7% | day 730 | own cash  147 | $50K $143 target 10/5 daily 5/5 loss 10/10 | 2.40% 2.00%  | aquafunded 2 Step Pro
+bigger but riskier  274%  7,540 (typical  9,670) | paid 60.3% | day  22 | own cash  151 | $25K $147 target none daily 3 loss 5 | 1.00% 1.00% wait | pipstonecapital Instant
+bigger but riskier  257%  7,085 (typical  7,754) | paid 57.0% | day  23 | own cash   79 | $25K $77 target none daily 2.4 loss 4 | 1.00% 0.80%  | lucidtrading 0K from $297.44 All 1 step Instant LucidFlex
+bigger but riskier  256%  7,065 (typical    -81) | paid 28.7% | day 730 | own cash   81 | $50K $79 target 8/6 daily 5/5 loss 10/10 | 2.40% 2.00% wait | funded7 PAYG
+bigger but riskier  256%  7,050 (typical  7,651) | paid 57.0% | day  23 | own cash   90 | $25K $88 target none daily 2 loss 4 | 1.00% 0.80%  | wemastertrade Customize
+bigger but riskier  256%  7,047 (typical  7,641) | paid 57.0% | day  23 | own cash   91 | $25K $89 target none daily 2 loss 4 | 1.00% 0.80%  | alphafutures 0K from $174.50 All 1 step Instant Zero Eval
+bigger but riskier  246%  6,765 (typical   -101) | paid 26.7% | day 730 | own cash  101 | $50K $99 target 10/5 daily 3/3 loss 10/10 | 2.40% 2.00%  | the5ers Summer 10/5
+bigger but riskier  227%  6,264 (typical   -119) | paid 37.0% | day 730 | own cash  117 | $50K $58 target 5 daily 3 loss 6 trailing | 1.80% 1.20%  | pumpkinvine Perpetuals 1-Step With Consistency
+bigger but riskier  223%  6,148 (typical   -146) | paid 45.7% | day 730 | own cash  126 | $25K $71 target 10/5 daily 5/5 loss 10/10 | 2.00% 2.00%  | aquafunded 2 Step Pro
+bigger but riskier  223%  6,130 (typical   -153) | paid 25.3% | day 730 | own cash  153 | $60K $149 target 8/5 daily 4/4 loss 8/8 | 1.60% 1.60%  | sfxfunded 2-Step Challenge
+bigger but riskier  219%  6,036 (typical  7,888) | paid 60.3% | day  22 | own cash  147 | $25K $74 + 29 target none daily 100 loss 4 trailing | 1.00% 0.80% wait | phoenixtraderfunding Spark Starter
+bigger but riskier  202%  5,554 (typical   -113) | paid 24.3% | day 730 | own cash  113 | $100K $110 target 5 daily 1 loss 3 | 0.83% 0.60%  | wallstreetfunded Wall Street PRIME $100K
+bigger but riskier  199%  5,480 (typical   -108) | paid 36.7% | day 730 | own cash  108 | $25K $105 target 10 daily 5 loss 10 | 2.00% 2.00%  | fundedfxc
+bigger but riskier  194%  5,331 (typical   -132) | paid 36.7% | day 730 | own cash  132 | $25K $129 target 10 daily 5 loss 10 | 2.00% 2.00%  | forgeoftraders 1 Phase Challenge
+bigger but riskier  183%  5,052 (typical   -132) | paid 24.0% | day 730 | own cash  132 | $100K $129 target 6 daily 2 loss 3 | 0.90% 0.60%  | topstep Trading Combine
+bigger but riskier  183%  5,032 (typical   -139) | paid 24.0% | day 730 | own cash  139 | $100K $136 target 6 daily 1.8 loss 3 | 0.90% 0.60%  | aquafunded Futures Daily 30% Intraday
+bigger but riskier  181%  4,991 (typical   -153) | paid 24.0% | day 730 | own cash  153 | $100K $149 target 6 daily 100 loss 3 | 0.90% 0.60%  | topstep Trading Combine
+bigger but riskier  179%  4,942 (typical   -100) | paid 25.0% | day 730 | own cash  100 | $50K $98 target 10 daily 2.5 loss 5 | 1.50% 1.00%  | nextlevelfunded 1-Step Flex
+bigger but riskier  175%  4,810 (typical   -114) | paid 32.3% | day 730 | own cash  114 | $25K $111 target 8/5 daily 4/4 loss 12/12 | 2.40% 2.40%  | aquafunded 2 Steps Elite (8% Target)
+bigger but riskier  166%  4,559 (typical  2,817) | paid 53.0% | day  58 | own cash  114 | $25K $43 target 5 daily 3 loss 6 trailing | 1.80% 1.20%  | pumpkinvine Perpetuals 1-Step With Consistency
+bigger but riskier  159%  4,375 (typical    -81) | paid 28.3% | day 730 | own cash   81 | $50K $79 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Daily 30% Intraday
+bigger but riskier  158%  4,352 (typical    -87) | paid 28.3% | day 730 | own cash   87 | $50K $85 target 6 daily 2 loss 4 | 1.20% 0.80%  | topstep 0K from $129 $150K from $199 Trading Combine
+bigger but riskier  158%  4,344 (typical   -144) | paid 31.3% | day 730 | own cash  146 | $50K $70 + 5 target 6 daily 100 loss 5 trailing | 1.50% 1.00%  | daytraders 50K TRAIL
+bigger but riskier  157%  4,319 (typical    -97) | paid 28.3% | day 730 | own cash   97 | $50K $95 target 6 daily 100 loss 4 | 1.20% 0.80%  | topstep Trading Combine
+bigger but riskier  157%  4,316 (typical    -98) | paid 28.3% | day 730 | own cash   98 | $50K $96 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Daily 40% Intraday
+bigger but riskier  155%  4,277 (typical   -110) | paid 28.3% | day 730 | own cash  110 | $50K $107 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Daily 30% EOD
+bigger but riskier  155%  4,265 (typical   -127) | paid 29.7% | day 730 | own cash  127 | $50K $124 target 6 daily 2.4 loss 4 | 1.20% 0.80% wait | aquafunded Futures Daily 40% EOD
+bigger but riskier  154%  4,255 (typical   -130) | paid 29.7% | day 730 | own cash  130 | $50K $127 target 6 daily 2.4 loss 4 | 1.20% 0.80% wait | aquafunded Futures Flex DLL 40%
+bigger but riskier  154%  4,251 (typical   -149) | paid 45.7% | day 730 | own cash  147 | $25K $73 target 2 daily 3 loss 6 trailing | 1.20% 1.20%  | pumpkinvine erpetuals 1-Step With Consistency, 2% Target
+bigger but riskier  154%  4,251 (typical   -132) | paid 29.7% | day 730 | own cash  132 | $50K $128 target 6 daily 2.4 loss 4 | 1.20% 0.80% wait | lucidtrading LucidFlex
+bigger but riskier  154%  4,249 (typical   -132) | paid 29.7% | day 730 | own cash  132 | $50K $129 target 6 daily 2.4 loss 4 | 1.20% 0.80% wait | atlasfunded Atlas Daily
+bigger but riskier  154%  4,249 (typical   -132) | paid 29.7% | day 730 | own cash  132 | $50K $129 target 6 daily 100 loss 4 | 1.20% 0.80% wait | alphafutures Standard Eval
+bigger but riskier  154%  4,248 (typical   -132) | paid 29.7% | day 730 | own cash  132 | $50K $129 target 6 daily 2.4 loss 4 | 1.20% 0.80% wait | lucidtrading LucidDaily
+bigger but riskier  153%  4,204 (typical   -145) | paid 29.7% | day 730 | own cash  145 | $50K $141 target 6 daily 2.4 loss 4 | 1.20% 0.80% wait | aquafunded Futures Flex DLL 50%
+closed              146%  4,024 (typical   -120) | paid 32.3% | day 730 | own cash  125 | $50K $39 + 99 target 5 daily 100 loss 4 | 0.80% 0.80%  | goatfundedfutures GOAT Access 50K
+closed              146%  4,017 (typical   -118) | paid 32.3% | day 730 | own cash  118 | $50K $115 target 5 daily 3 loss 4 | 0.80% 0.80%  | wallstreetfunded Wall Street Futures Simulation $50K
+closed              146%  4,012 (typical   -142) | paid 30.0% | day 730 | own cash  142 | $25K $139 target 8/5 daily 5/5 loss 10/10 | 2.40% 2.00% wait | onefunded Core
+closed              140%  3,850 (typical   -154) | paid 31.3% | day 730 | own cash  151 | $50K $75 target 6 daily 100 loss 5 trailing | 1.50% 1.00%  | oneuptrader Evaluation
+closed              138%  3,794 (typical    -99) | paid 28.3% | day 730 | own cash   99 | $50K $97 target 6 daily 100 loss 4 | 1.20% 0.80%  | the5ers Day Trade
+closed              137%  3,787 (typical   -101) | paid 28.3% | day 730 | own cash  102 | $50K $99 target 6 daily 100 loss 4 | 1.20% 0.80%  | instantfunding IF Evolve
+closed              137%  3,787 (typical   -101) | paid 28.3% | day 730 | own cash  102 | $50K $99 target 6 daily 2 loss 4 | 1.20% 0.80%  | thetradingpit Futures Prime
+closed              137%  3,773 (typical   -154) | paid 41.7% | day 730 | own cash  134 | $50K $75 target 5 daily 1 loss 3 | 0.60% 0.60%  | wallstreetfunded Wall Street PRIME $50K
+closed              136%  3,755 (typical   -123) | paid 29.7% | day 730 | own cash  123 | $50K $120 target 6 daily 100 loss 4 | 1.20% 0.80% wait | the5ers Swing
+closed              136%  3,747 (typical   -101) | paid 28.3% | day 730 | own cash  102 | $25K $99 target 8/5 daily 5/5 loss 10/10 | 2.40% 2.00%  | fundedtrade 2-Step Classic
+closed              136%  3,738 (typical   -129) | paid 28.7% | day 730 | own cash  129 | $25K $126 target 8/6 daily 5/5 loss 10/10 | 2.40% 2.00% wait | wemastertrade Challenge Package
+closed              133%  3,661 (typical  4,515) | paid 60.3% | day  22 | own cash  153 | $15K $149 target none daily 2 loss 5 | 1.00% 1.00% wait | dolvero Instant Funding $15K
+closed              132%  3,645 (typical   -147) | paid 29.7% | day 730 | own cash  147 | $50K $143 target 6 daily 100 loss 4 | 1.20% 0.80% wait | bulenox Momentum
+closed              132%  3,633 (typical   -101) | paid 30.3% | day 730 | own cash  102 | $25K $99 target 12 daily 100 loss 8 | 2.40% 1.60%  | alturafunded Elite
+closed              132%  3,624 (typical    -87) | paid 32.7% | day 730 | own cash   87 | $25K $85 target 10 daily 2.5 loss 7.5 | 1.50% 1.50%  | t4tcapitalfm 1-Step
+closed              126%  3,467 (typical   -152) | paid 30.0% | day 730 | own cash  152 | $25K $149 target 8/5 daily 4/4 loss 10/10 | 2.40% 2.00% wait | daycano 2-Step Evaluation
+closed              126%  3,466 (typical   -153) | paid 30.0% | day 730 | own cash  153 | $25K $149 target 8/5 daily 5/5 loss 10/10 | 2.40% 2.00% wait | thefundedpro FundedPro 2-Step
+closed              125%  3,449 (typical   -122) | paid 37.7% | day 730 | own cash  122 | $30K $119 target 3 daily 3 loss 4 | 1.20% 0.80%  | sfxfunded Rapid Challenge
+closed              124%  3,412 (typical   -132) | paid 44.7% | day 730 | own cash  113 | $25K $64 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Daily 30% Intraday
+closed              123%  3,382 (typical   -144) | paid 44.7% | day 730 | own cash  124 | $25K $70 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Daily 30% EOD
+closed              122%  3,359 (typical   -152) | paid 44.7% | day 730 | own cash  131 | $25K $74 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Daily 40% Intraday
+closed              121%  3,335 (typical   -100) | paid 18.3% | day 730 | own cash  100 | $50K $98 target 6/6 daily 3/3 loss 6/6 | 1.20% 1.20%  | nextlevelfunded 2-Step Flex
+closed              121%  3,334 (typical   -138) | paid 27.7% | day 730 | own cash  138 | $25K $135 target 8/5 daily 5/5 loss 9/9 | 2.40% 1.80% wait | forgeoftraders 2 Phase Challenge
+closed              121%  3,326 (typical   -153) | paid 31.7% | day 730 | own cash  153 | $25K $149 target 8/5 daily 6/6 loss 12/12 | 1.44% 2.40%  | tradersedgefx 2 Step Evaluation 25K
+closed              117%  3,226 (typical    -91) | paid 30.0% | day 730 | own cash   91 | $25K $89 target 9 daily 4 loss 6 | 1.80% 1.20%  | aquafunded 1 Step Turbo
+closed              114%  3,141 (typical   -153) | paid 30.0% | day 730 | own cash  153 | $25K $149 target 7/6 daily 5/5 loss 10/10 | 2.00% 2.00% wait | rhodiumfx Silver  Challenge
+closed              113%  3,100 (typical   -144) | paid 49.7% | day 730 | own cash  121 | $25K $70 target 5 daily 3 loss 4 | 0.80% 0.80%  | wallstreetfunded Wall Street Futures Simulation $25K
+closed              111%  3,067 (typical   -150) | paid 26.7% | day 730 | own cash  150 | $25K $146 target 10/5 daily 5/5 loss 10/10 | 2.40% 2.00%  | fundedbit 2-Phase $25K
+closed              111%  3,047 (typical   -117) | paid 44.7% | day 730 | own cash  101 | $25K $57 target 6 daily 100 loss 4 | 1.20% 0.80%  | the5ers Day Trade
+closed              110%  3,022 (typical   -136) | paid 32.3% | day 730 | own cash  136 | $100K $133 target 6 daily 0.5 loss 3 | 0.36% 0.36%  | trader2b Toro100 Most Popular
+closed              110%  3,018 (typical  3,018) | paid 56.0% | day  25 | own cash   90 | $20K $88 target none daily 2 loss 3 | 1.00% 0.60%  | maventrading Instant Mini $20K
+closed              109%  2,997 (typical   -101) | paid 25.3% | day 730 | own cash  101 | $30K $99 target 8/5 daily 4/4 loss 8/8 | 1.60% 1.60%  | sfxfunded 2-Step Challenge
+closed              108%  2,966 (typical   -141) | paid 44.7% | day 730 | own cash  122 | $25K $69 target 6 daily 100 loss 4 | 1.20% 0.80%  | instantfunding IF Evolve = the5ers Swing
+closed              105%  2,905 (typical   -122) | paid 30.0% | day 730 | own cash  122 | $25K $119 target 9 daily 100 loss 6 | 1.80% 1.20%  | sfxfunded 1-Step Pro
+closed              104%  2,874 (typical   -113) | paid 28.7% | day 730 | own cash  113 | $25K $110 target 6/4 daily 4/4 loss 8/8 | 0.96% 1.60%  | hexfunded 2 Step Standard $25K
+closed              100%  2,757 (typical   -122) | paid 32.7% | day 730 | own cash  122 | $25K $119 target 6 daily 100 loss 5 | 1.00% 1.00%  | legendstrading 60 $100K from $120 $150K from $162 25K Elite
+closed               99%  2,738 (typical   -139) | paid 43.7% | day 730 | own cash  121 | $20K $68 target 8 daily 3 loss 5 | 1.50% 1.00%  | maventrading 1 Step $20K
+closed               97%  2,681 (typical   -154) | paid  7.3% | day 730 | own cash  154 | $50K $150 target none daily 4 loss 8 trailing | 1.00% 1.60%  | pumpkinvine Perpetuals Instant With Consistency
+closed               96%  2,638 (typical   -125) | paid 25.0% | day 730 | own cash  123 | $50K $61 target 4/4 daily 4/4 loss 6/6 trailing | 1.20% 1.20%  | pumpkinvine Perpetuals 2-Step With Consistency
+closed               96%  2,637 (typical   -123) | paid 31.7% | day 730 | own cash  121 | $25K $60 target 5/5 daily 3/3 loss 10/10 trailing | 2.40% 2.00%  | hexfunded 2 Step Pro $25K
+closed               94%  2,598 (typical   -101) | paid 25.7% | day 730 | own cash  102 | $25K $99 target 8/6 daily 4/4 loss 8/8 | 1.60% 1.60%  | onefunded Value
+closed               92%  2,521 (typical   -113) | paid 33.7% | day 730 | own cash  115 | $25K $55 + 5 target 6 daily 100 loss 6 trailing | 1.20% 1.20%  | daytraders 25K TRAIL
+closed               91%  2,513 (typical   -146) | paid 30.0% | day 730 | own cash  146 | $20K $142 target 8/5 daily 5/5 loss 10/10 | 2.40% 2.00% wait | rebelsfunding Silver 2-Phase
+closed               91%  2,507 (typical   -146) | paid 25.3% | day 730 | own cash  146 | $25K $142 target 8/5 daily 5/5 loss 8/8 | 1.60% 1.60%  | aquafunded 2 Step Standard
+closed               90%  2,471 (typical   -137) | paid 25.3% | day 730 | own cash  137 | $35K $134 target 7.57 daily 1.71 loss 4.29 | 1.29% 0.86%  | onyxfutures EOD Core
+closed               88%  2,424 (typical   -131) | paid 41.0% | day 730 | own cash  115 | $15K $64 target 8/5 daily 4/4 loss 8/8 | 1.60% 1.60%  | sfxfunded 2-Step Challenge
+closed               84%  2,301 (typical   -143) | paid 25.7% | day 730 | own cash  144 | $25K $140 target 8/4 daily 4/4 loss 8/8 | 1.60% 1.60%  | fundednext Stellar Lite $25K
+closed               82%  2,259 (typical   -138) | paid 16.7% | day 730 | own cash  138 | $40K $135 target 5/5/5/5 daily 5/5/5/5 loss 10/10/10/10 | 2.40% 2.00%  | rebelsfunding Copper 4-Phase
+closed               81%  2,245 (typical   -153) | paid 27.3% | day 730 | own cash  153 | $25K $149 target 10 daily 3 loss 6 | 1.80% 1.20%  | quantumfunding 1-Step Prime Challenge
+closed               81%  2,230 (typical   -128) | paid 25.3% | day 730 | own cash  128 | $25K $125 target 8/5 daily 5/5 loss 8/8 | 1.60% 1.60%  | propips 2 Step
+closed               80%  2,203 (typical   -130) | paid 34.3% | day 730 | own cash  130 | $15K $127 target 10 daily 3 loss 8 | 1.60% 1.60%  | fundedverse 1-Step Challenge
+closed               80%  2,198 (typical   -133) | paid 33.7% | day 730 | own cash  130 | $25K $65 target 6 daily 100 loss 6 trailing | 1.20% 1.20%  | oneuptrader 0 $150K from $175 $250K from $325 Evaluation
+closed               79%  2,190 (typical   -154) | paid 24.0% | day 730 | own cash  154 | $50K $150 target 6 daily 100 loss 3 | 0.90% 0.60%  | aquafunded Futures Flex No DLL 40%
+closed               79%  2,179 (typical    -93) | paid 32.3% | day 730 | own cash   93 | $25K $90 target 5 daily 2.4 loss 4 | 0.80% 0.80%  | lucidtrading LucidDaily
+closed               79%  2,173 (typical    -95) | paid 32.3% | day 730 | own cash   95 | $25K $93 target 5 daily 100 loss 4 | 0.80% 0.80%  | phoenixtraderfunding Labs Classic Agile 25K
+closed               79%  2,169 (typical   -100) | paid 25.3% | day 730 | own cash  100 | $25K $98 target 10/8 daily 5/5 loss 10/10 | 1.20% 2.00%  | fundedfxc
+closed               78%  2,158 (typical   -154) | paid 25.3% | day 730 | own cash  154 | $25K $150 target 8/5 daily 5/5 loss 8/8 | 1.60% 1.60%  | fundedforex 2 Step
+closed               76%  2,083 (typical   -101) | paid  6.0% | day 730 | own cash  101 | $100K $99 target none daily 100 loss 3 trailing | 1.00% 0.60%  | futureselite Starter Evaluation 100K
+closed               75%  2,079 (typical   -119) | paid 32.3% | day 730 | own cash  119 | $25K $116 target 5 daily 100 loss 4 | 0.80% 0.80%  | boxcartrading  $50K $180 $100K $272 $150K $365 BoxcarPrime
+closed               75%  2,075 (typical   -120) | paid 32.3% | day 730 | own cash  120 | $25K $117 target 5 daily 2.4 loss 4 | 0.80% 0.80%  | lucidtrading LucidPro
+closed               75%  2,056 (typical   -112) | paid 23.7% | day 730 | own cash  112 | $20K $109 target 5/5/5 daily 5/5/5 loss 10/10/10 | 2.40% 2.00%  | rebelsfunding Bronze 3-Phase
+closed               74%  2,045 (typical  1,114) | paid 60.0% | day 140 | own cash  111 | $25K $66 target 6 daily 0.8 loss 4 | 0.48% 0.48%  | trader2b 25K $66 $100K $133 $250K $199 Toro25 Starter
+closed               74%  2,027 (typical    -91) | paid 30.0% | day 730 | own cash   92 | $15K $89 target 9 daily 4 loss 6 | 1.80% 1.20%  | fundedprofit $15K One Phase
+closed               73%  2,014 (typical   -132) | paid 32.3% | day 730 | own cash  132 | $25K $129 target 5 daily 100 loss 4 | 0.80% 0.80%  | fundedfuturesfamily Prime
+closed               73%  2,003 (typical    -87) | paid 28.3% | day 730 | own cash   88 | $25K $85 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | atlasfunded Atlas Daily
+closed               73%  2,000 (typical    -88) | paid 28.3% | day 730 | own cash   88 | $25K $86 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Flex DLL 40%
+closed               72%  1,997 (typical   -120) | paid 30.0% | day 730 | own cash  120 | $15K $117 target 8/5 daily 5/5 loss 10/10 | 2.40% 2.00% wait | fundedverse 2-Step Challenge
+closed               72%  1,989 (typical   -123) | paid 30.0% | day 730 | own cash  123 | $15K $120 target 8/5 daily 5/5 loss 10/10 | 2.40% 2.00% wait | fundednext Stellar 2-Step $15K
+closed               72%  1,978 (typical   -122) | paid 27.3% | day 730 | own cash  122 | $15K $119 target 5/10 daily 4/4 loss 10/10 | 2.00% 2.00% wait | fxify 2 Steps
+closed               72%  1,975 (typical   -148) | paid 32.3% | day 730 | own cash  148 | $25K $144 target 5 daily 100 loss 4 | 0.80% 0.80%  | fundedfuturesfamily Prime Max
+closed               71%  1,960 (typical   -128) | paid 23.3% | day 730 | own cash  128 | $25K $125 target 8/5 daily 5/5 loss 7/7 | 1.40% 1.40%  | ofunded 2 Steps
+closed               71%  1,956 (typical   -141) | paid 39.7% | day 730 | own cash  128 | $25K $46 target 4/4 daily 4/4 loss 6/6 trailing | 1.20% 1.20%  | pumpkinvine Perpetuals 2-Step With Consistency
+closed               71%  1,952 (typical    -91) | paid 28.3% | day 730 | own cash   91 | $25K $89 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Daily 40% EOD
+closed               70%  1,938 (typical    -95) | paid 28.3% | day 730 | own cash   95 | $25K $93 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Flex DLL 50%
+closed               70%  1,936 (typical   -137) | paid 23.3% | day 730 | own cash  137 | $25K $134 target 10/5 daily 5/5 loss 8/8 | 1.60% 1.60%  | prestigefunded Two Step Assessment
+closed               70%  1,933 (typical    235) | paid 51.7% | day  78 | own cash  101 | $15K $59 target 4 daily 3 loss 4 | 0.80% 0.80%  | capitalmintmarkets Minty Flash (limited-time promo)
+closed               70%  1,919 (typical   -101) | paid 28.3% | day 730 | own cash  101 | $25K $99 target 6 daily 2.4 loss 4 | 1.20% 0.80%  | aquafunded Futures Bolt
+closed               70%  1,918 (typical   -101) | paid 28.3% | day 730 | own cash  102 | $25K $99 target 6 daily 100 loss 4 | 1.20% 0.80%  | holaprime 1 Step
+closed               68%  1,882 (typical   -138) | paid 28.3% | day 730 | own cash  138 | $25K $135 target 6 daily 100 loss 4 | 1.20% 0.80%  | nysmarkets Futures Flex
+closed               68%  1,861 (typical   -146) | paid 25.3% | day 730 | own cash  146 | $25K $142 target 8/5 daily 5/5 loss 8/8 | 1.60% 1.60%  | tradovault 2-Step
+closed               67%  1,854 (typical   -153) | paid 20.7% | day 730 | own cash  153 | $50K $149 target 8/5 daily 3/3 loss 6/6 | 1.20% 1.20%  | humbprop Pay As You Progress ($50K)
+closed               67%  1,841 (typical   -122) | paid 28.7% | day 730 | own cash  122 | $15K $119 target 8/6 daily 5/5 loss 10/10 | 2.40% 2.00% wait | funded7 Two Phase = funded7 Two Phase NEO
+closed               66%  1,810 (typical    -90) | paid 25.3% | day 730 | own cash   90 | $20K $88 target 8/5 daily 4/4 loss 8/8 | 1.60% 1.60%  | maventrading 2 Step $20K
+closed               65%  1,800 (typical   -101) | paid 21.7% | day 730 | own cash  101 | $25K $99 target 8/5/3 daily 5/5/5 loss 10/10/10 | 1.20% 2.00%  | forgeoftraders 3 Phase Challenge
+closed               64%  1,771 (typical    -87) | paid 22.0% | day 730 | own cash   87 | $25K $85 target 10/5 daily 2.5/2.5 loss 7.5/7.5 | 1.50% 1.50%  | t4tcapitalfm 2-Step
+closed               62%  1,717 (typical   -122) | paid 26.7% | day 730 | own cash  122 | $15K $119 target 10/5 daily 5/5 loss 10/10 | 2.40% 2.00%  | fundedfast FundedFast 2-Phase $15K
+closed               61%  1,683 (typical    -96) | paid 28.3% | day 730 | own cash   97 | $25K $94 target 6 daily 100 loss 4 | 1.20% 0.80%  | bulenox 143 $100K from $248 $150K from $358 Momentum
+closed               60%  1,667 (typical   -133) | paid 23.3% | day 730 | own cash  133 | $25K $130 target 8/5 daily 5/5 loss 7/7 | 1.40% 1.40%  | veridiumtrading FX/CFD’s Two Step Assessment
+closed               60%  1,660 (typical   -154) | paid 28.0% | day 730 | own cash  151 | $25K $75 target 9 daily 3 loss 6 trailing | 1.80% 1.20%  | pumpkinvine Perpetuals 1-Step No Consistency
+closed               59%  1,639 (typical    -95) | paid 25.0% | day 730 | own cash   95 | $25K $93 target 7 daily 1.6 loss 4 | 1.20% 0.80%  | onyxfutures 4 $50K from $176 $100K from $228 EOD Starter
+closed               59%  1,637 (typical    -81) | paid 37.7% | day 730 | own cash   82 | $15K $79 target 3 daily 3 loss 4 | 1.20% 0.80%  | sfxfunded Rapid Challenge
+closed               59%  1,612 (typical   -153) | paid 23.3% | day 730 | own cash  153 | $25K $149 target 8/5 daily 5/5 loss 7/7 | 1.40% 1.40%  | stealthtrader Pro Two Step Challenge
+closed               58%  1,602 (typical   -146) | paid 26.3% | day 730 | own cash  146 | $50K $142 target 3 daily 1 loss 2 | 0.60% 0.40%  | monetafunded 1-Step Daily $50K
+closed               57%  1,578 (typical   -153) | paid 25.0% | day 730 | own cash  153 | $25K $149 target 10 daily 3 loss 5 | 1.50% 1.00%  | lenium $25K 1-Step
+closed               57%  1,561 (typical   -123) | paid 28.3% | day 730 | own cash  123 | $25K $120 target 6 daily 100 loss 4 | 1.20% 0.80%  | e8markets E8 Signature
+closed               55%  1,528 (typical   -106) | paid  6.0% | day 730 | own cash  106 | $50K $104 target none daily 4 loss 5 trailing | 1.00% 1.00%  | pumpkinvine Perpetuals Instant With Consistency, 5% Loss
+closed               55%  1,524 (typical   -131) | paid 28.3% | day 730 | own cash  131 | $25K $128 target 6 daily 100 loss 4 | 1.20% 0.80%  | e8markets E8 Zero Starter
+closed               55%  1,504 (typical   -113) | paid 27.0% | day 730 | own cash  124 | $50K $50 + 5 target 7.5 daily 100 loss 2 | 0.60% 0.40%  | daytraders 50K Static
+closed               51%  1,414 (typical    -97) | paid 28.3% | day 730 | own cash   98 | $25K $95 target 6 daily 2 loss 4 | 1.20% 0.80%  | thetradingpit Stocks Prime
+closed               50%  1,370 (typical   -142) | paid 28.3% | day 730 | own cash  142 | $25K $139 target 6 daily 3 loss 4 | 0.80% 0.80%  | spacefunded 25K Flash Standard
+closed               50%  1,367 (typical   -125) | paid 25.3% | day 730 | own cash  125 | $20K $122 target 6/8 daily 4/4 loss 8/8 | 0.96% 1.60%  | maventrading Omo 2-Step $20K
+closed               47%  1,297 (typical   -123) | paid 28.3% | day 730 | own cash  123 | $25K $120 target 6 daily 2 loss 4 | 1.20% 0.80%  | tradethepool Flex
+closed               45%  1,238 (typical   -106) | paid  7.3% | day 730 | own cash  106 | $25K $104 target none daily 4 loss 8 trailing | 1.00% 1.60%  | pumpkinvine Perpetuals Instant With Consistency
+closed               45%  1,232 (typical    -92) | paid 19.3% | day 730 | own cash   94 | $150K $90 + 5 target 4.5 daily 100 loss 1.17 | 0.23% 0.14% wait | daytraders 150K Static
+closed               45%  1,231 (typical   -112) | paid 21.7% | day 730 | own cash  112 | $25K $109 target 6/6/6 daily 4/4/4 loss 8/8/8 | 0.96% 1.60%  | hantectrader Endurance
+closed               44%  1,200 (typical   -120) | paid 25.3% | day 730 | own cash  120 | $15K $117 target 8/5 daily 4/4 loss 8/8 | 1.60% 1.60%  | fortraders Classic
+closed               43%  1,184 (typical   -133) | paid 27.3% | day 730 | own cash  133 | $15K $130 target 10 daily 3 loss 6 | 1.80% 1.20%  | fundednext Stellar 1-Step $15K
+closed               42%  1,163 (typical   -153) | paid 26.0% | day 730 | own cash  153 | $15K $149 target 8/5 daily 5/5 loss 10/8 | 1.60% 1.60%  | bitfunded 2-Step Challenge Skilled
+closed               42%  1,159 (typical   -142) | paid 27.3% | day 730 | own cash  142 | $15K $139 target 10 daily 3 loss 6 | 1.80% 1.20%  | fortraders Fast Static
+closed               42%  1,154 (typical   -153) | paid 22.3% | day 730 | own cash  153 | $25K $149 target 6/6/5 daily 4/4/4 loss 8/8/8 | 0.96% 1.60%  | spacefunded 25K Three Phases Classic
+closed               42%  1,150 (typical   -131) | paid  6.0% | day 730 | own cash  131 | $50K $128 target none daily 100 loss 4 trailing | 1.00% 0.80%  | phoenixtraderfunding Classic Growth
+closed               41%  1,117 (typical   -152) | paid  6.0% | day 730 | own cash  152 | $50K $148 target none daily 100 loss 4 trailing | 1.00% 0.80%  | phoenixtraderfunding Classic Growth
+closed               40%  1,106 (typical    -79) | paid 16.7% | day 730 | own cash   79 | $20K $77 target 5/5/5/5 daily 5/5/5/5 loss 10/10/10/10 | 2.40% 2.00%  | rebelsfunding Copper 4-Phase
+closed               38%  1,042 (typical   -154) | paid 19.7% | day 730 | own cash  127 | $100K $75 + 5 target 5.75 daily 100 loss 1.5 | 0.30% 0.18%  | daytraders 100K Static
+closed               38%  1,037 (typical   -149) | paid 18.3% | day 730 | own cash  149 | $25K $145 target 6/6 daily 3/3 loss 6/6 | 1.20% 1.20%  | fundingpips Pro
+closed               37%  1,021 (typical   -108) | paid 26.3% | day 730 | own cash  107 | $25K $53 target 6 daily 3 loss 4 trailing | 1.20% 0.80%  | pumpkinvine Futures 1-Step With Consistency
+closed               36%    996 (typical   -126) | paid 24.7% | day 730 | own cash  123 | $25K $32 + 59 target 5.4 daily 100 loss 4 trailing | 1.20% 0.80%  | halcyontraderfunding account $25K $32 $50K $41 $150K $83 25K Lite
+closed               36%    984 (typical   -119) | paid 26.3% | day 730 | own cash  117 | $25K $58 target 6 daily 3 loss 4 trailing | 1.20% 0.80%  | pumpkinvine Futures 1-Step No Consistency
+closed               35%    957 (typical   -153) | paid 26.3% | day 730 | own cash  153 | $50K $149 target 6 daily 2 loss 3 | 0.36% 0.60%  | tradovault Futures
+closed               35%    954 (typical   -151) | paid 35.0% | day 730 | own cash  151 | $15K $147 target 4 daily 3 loss 4 | 0.80% 0.80%  | fundedverse Fast Pass 1-Step
+closed               34%    950 (typical   -106) | paid  3.3% | day 730 | own cash  106 | $100K $104 target 5 daily 3 loss 6 trailing | 1.80% 1.20%  | pumpkinvine Perpetuals 1-Step With Consistency
+closed               33%    915 (typical   -142) | paid 19.3% | day 730 | own cash  142 | $25K $139 target 7/6/5 daily 4/4/4 loss 8/8/8 | 0.96% 1.60%  | thinkcapital Nexus
+closed               33%    914 (typical    -81) | paid 20.7% | day 730 | own cash   81 | $25K $79 target 8/5 daily 3/3 loss 6/6 | 1.20% 1.20%  | humbprop Pay As You Progress ($25K)
+closed               32%    875 (typical   -149) | paid 26.3% | day 730 | own cash  147 | $25K $73 target 6 daily 100 loss 4 trailing | 1.20% 0.80%  | pumpkinvine ures 1-Step With Consistency, No Daily Limit
+closed               32%    870 (typical   -151) | paid 26.3% | day 730 | own cash  149 | $25K $74 target 6 daily 100 loss 4 trailing | 1.20% 0.80%  | pumpkinvine utures 1-Step No Consistency, No Daily Limit
+closed               29%    806 (typical    -91) | paid  6.0% | day 730 | own cash   91 | $25K $89 target none daily 100 loss 6 trailing | 1.00% 1.20%  | phoenixtraderfunding Classic Starter
+closed               29%    787 (typical   -154) | paid 23.0% | day 730 | own cash  154 | $25K $150 target 12 daily 3 loss 5 | 0.60% 1.00%  | breakout Pro
+closed               28%    780 (typical   -154) | paid 26.0% | day 730 | own cash  154 | $15K $150 target 5/10 daily 5/5 loss 8/8 | 0.96% 1.60%  | 10four 2-Stage Perpetuals
+closed               28%    767 (typical   -135) | paid 29.3% | day 730 | own cash  125 | $20K $22 + 50 target 6/6/6 daily 100/100/100 loss 5/5/5 | 1.00% 0.80%  | the5ers Bootcamp
+closed               27%    757 (typical   -112) | paid  6.0% | day 730 | own cash  112 | $25K $109 target none daily 100 loss 6 trailing | 1.00% 1.20%  | phoenixtraderfunding Classic Starter
+closed               25%    699 (typical   -108) | paid 14.0% | day 730 | own cash  108 | $25K $105 target 10/7 daily 4/3 loss 6/6 | 1.80% 1.20%  | tradeiators Starter
+closed               25%    696 (typical   -154) | paid  6.0% | day 730 | own cash  154 | $50K $150 target none daily 2 loss 5 trailing | 1.00% 1.00%  | tx3funding Instant Pro $50K
+closed               23%    632 (typical   -142) | paid 16.7% | day 730 | own cash  142 | $25K $139 target 8/5 daily 3/3 loss 5/5 | 1.00% 1.00%  | lenium $25K 2-Step
+closed               22%    607 (typical   -101) | paid 26.3% | day 730 | own cash  101 | $25K $99 target 6 daily 100 loss 3 | 0.36% 0.60%  | aquafunded Futures Flex No DLL 40%
+closed               21%    585 (typical   -116) | paid 26.3% | day 730 | own cash  116 | $25K $113 target 6 daily 100 loss 3 | 0.36% 0.60%  | aquafunded Futures Flex No DLL 50%
+closed               21%    578 (typical   -116) | paid 20.7% | day 730 | own cash  114 | $20K $38 + 89 target 7 daily 2 loss 3 | 0.90% 0.60%  | qatsprop ll Accounts - Monthly, Activation fee option
+closed               21%    576 (typical   -122) | paid 26.3% | day 730 | own cash  122 | $25K $119 target 6 daily 100 loss 3 | 0.36% 0.60%  | fundedfuturesfamily Premier+ (EOD Drawdown)
+closed               20%    564 (typical   -101) | paid 21.3% | day 730 | own cash  101 | $100K $99 target 2 daily 100 loss 1 | 0.12% 0.20%  | traderslaunch 60% Split
+closed               20%    547 (typical    -81) | paid  6.0% | day 730 | own cash   81 | $25K $79 target none daily 100 loss 4 trailing | 1.00% 0.80%  | redlinefuturesfunding om $238 All 1 step Instant 25K Electric Eval
+closed               20%    546 (typical    -82) | paid  6.0% | day 730 | own cash   82 | $25K $80 target none daily 2.4 loss 4 trailing | 1.00% 0.80%  | kairosfunded aday, with daily loss limit, 40% consistency
+closed               19%    536 (typical    -97) | paid 23.0% | day 730 | own cash   98 | $25K $95 target 9 daily 3 loss 3 | 0.60% 0.60%  | breakout Turbo
+closed               19%    531 (typical    -91) | paid  6.0% | day 730 | own cash   91 | $25K $89 target none daily 100 loss 4 trailing | 1.00% 0.80%  | fundedfuturesfamily  1 step Instant Premier+ (Intraday Drawdown)
+closed               19%    526 (typical   -102) | paid 23.0% | day 730 | own cash  103 | $25K $100 target 9 daily 3 loss 3 | 0.60% 0.60%  | myfundedperps Select
+closed               19%    514 (typical    -94) | paid  3.3% | day 730 | own cash   94 | $50K $92 target 2 daily 3 loss 6 trailing | 1.80% 1.20%  | pumpkinvine erpetuals 1-Step With Consistency, 2% Target
+closed               19%    511 (typical   -138) | paid  3.7% | day 730 | own cash  138 | $100K $135 target 6 daily 3 loss 4 trailing | 1.20% 0.80% wait | pumpkinvine Futures 1-Step No Consistency = pumpkinvine Futures 1-Step With Consistency
+closed               18%    506 (typical   -113) | paid 23.0% | day 730 | own cash  113 | $25K $110 target 9 daily 3 loss 3 | 0.60% 0.60%  | coinprop Booster Professional
+closed               18%    498 (typical    -77) | paid 10.7% | day 730 | own cash   98 | $25K $15 + 134 target 10/10 daily 4/4 loss 6/6 | 1.80% 1.20%  | truefund Futures & Forex 2-Step
+closed               17%    469 (typical   -127) | paid 23.0% | day 730 | own cash  127 | $25K $124 target 9 daily 3 loss 3 | 0.60% 0.60%  | bitfunded 1-Step Express Intermediate
+closed               17%    468 (typical   -128) | paid 23.0% | day 730 | own cash  128 | $25K $125 target 9 daily 3 loss 3 | 0.60% 0.60%  | propr Turbo 1-Step $25K
+closed               17%    468 (typical   -118) | paid  6.0% | day 730 | own cash  118 | $25K $115 target none daily 3 loss 4 trailing | 1.00% 0.80%  | pumpkinvine Perpetuals Instant No Consistency, Profile B
+closed               17%    464 (typical   -117) | paid  4.7% | day 730 | own cash  117 | $100K $114 target 4/4 daily 4/4 loss 6/6 trailing | 1.20% 0.72%  | pumpkinvine Perpetuals 2-Step With Consistency
+closed               17%    463 (typical    -88) | paid 37.7% | day 730 | own cash  116 | $15K $29 + 69 target 7 daily 2 loss 3 | 0.36% 0.60%  | qatsprop ll Accounts - Monthly, Activation fee option
+closed               17%    456 (typical   -101) | paid  6.0% | day 730 | own cash  102 | $25K $99 target none daily 100 loss 4 trailing | 1.00% 0.80%  | taurusarena rom $229 All 1 step Instant FREES SAFETY 25K
+closed               16%    439 (typical   -138) | paid 20.3% | day 730 | own cash  138 | $25K $135 target 10 daily 3 loss 3 | 0.60% 0.60%  | nysmarkets Futures Turbo
+closed               16%    435 (typical   -101) | paid 26.3% | day 730 | own cash  102 | $25K $99 target 6 daily 2 loss 3 | 0.36% 0.60%  | tradovault Futures
+closed               16%    428 (typical   -152) | paid 37.0% | day 730 | own cash  136 | $15K $74 target 9 daily 3 loss 3 | 0.60% 0.60%  | bitfunded 1-Step Express Skilled
+closed               15%    420 (typical   -101) | paid  6.0% | day 730 | own cash  101 | $25K $99 target none daily 6 loss 4 trailing | 1.00% 0.80%  | tradeify $150K from $221.40 All 1 step Instant Growth
+closed               15%    418 (typical   -153) | paid 16.0% | day 730 | own cash  153 | $25K $149 target 10/5 daily 100/100 loss 5/5 | 1.00% 1.00%  | tx3funding 2 Phase Flex Challenge $25K
+closed               14%    383 (typical   -101) | paid  6.0% | day 730 | own cash  101 | $25K $99 target none daily 3 loss 4 trailing | 1.00% 0.80%  | hydrafunding Instant Lite Crypto $25K = hydrafunding Instant Lite Forex $25K
+closed               14%    382 (typical   -148) | paid 26.3% | day 730 | own cash  148 | $20K $144 target 6 daily 2 loss 3 | 0.36% 0.60%  | fintokei SwiftTrader $20K
+closed               13%    371 (typical   -136) | paid 23.3% | day 730 | own cash  126 | $20K $44 + 89 target 7 daily 2 loss 3 | 0.36% 0.60%  | qatsprop l Accounts - One-time, Activation fee option
+closed               12%    339 (typical   -118) | paid  3.7% | day 730 | own cash  118 | $50K $115 target 9 daily 3 loss 6 trailing | 1.80% 1.20% wait | pumpkinvine Perpetuals 1-Step No Consistency
+closed               12%    334 (typical   -136) | paid 17.0% | day 730 | own cash  136 | $25K $132 target 8/5 daily 2/3 loss 3/5 | 0.60% 0.60%  | oraclefunded Two phase evaluation
+closed               12%    329 (typical   -154) | paid  3.3% | day 730 | own cash  154 | $100K $150 target 6 daily 100 loss 3.5 trailing | 1.05% 0.70% wait | oneuptrader Evaluation
+closed               11%    311 (typical   -154) | paid 20.3% | day 730 | own cash  154 | $25K $150 target 10 daily 2.5 loss 3 | 0.60% 0.60%  | icebergfunding Equities Single Session Assessment
+closed               11%    304 (typical   -102) | paid  6.0% | day 730 | own cash  102 | $25K $100 target none daily 2 loss 5 trailing | 1.00% 1.00%  | tx3funding Instant Pro $25K
+closed               11%    295 (typical   -118) | paid  6.0% | day 730 | own cash  118 | $25K $115 target none daily 2 loss 3 trailing | 1.00% 0.60%  | pumpkinvine Perpetuals Instant No Consistency
+closed               10%    288 (typical   -153) | paid 12.0% | day 730 | own cash  153 | $25K $149 target 5/5/5 daily 5/5/5 loss 5/5/5 | 1.00% 1.00%  | fxify Three Phase $25K
+closed               10%    283 (typical    -91) | paid  6.0% | day 730 | own cash   91 | $25K $89 target none daily 2 loss 3 trailing | 1.00% 0.60%  | hantectrader Instant24
+closed               10%    279 (typical   -144) | paid  1.7% | day 730 | own cash  145 | $300K $140 + 5 target 5 daily 100 loss 2.33 trailing | 0.70% 0.47%  | daytraders 300K TRAIL
+closed               10%    273 (typical   -130) | paid  3.0% | day 730 | own cash  130 | $50K $127 target 7/7 daily 4/4 loss 10/10 trailing | 2.40% 2.00% wait | pumpkinvine Perpetuals 2-Step No Consistency
+closed                8%    232 (typical   -108) | paid  3.7% | day 730 | own cash  110 | $50K $105 + 5 target 6 daily 2.5 loss 4 trailing | 1.20% 0.80% wait | daytraders 50K EOD
+closed                8%    228 (typical    -97) | paid  3.7% | day 730 | own cash   97 | $50K $95 target 5.5 daily 100 loss 4 trailing | 1.20% 0.80% wait | redlinefuturesfunding 50K Electric Eval
+closed                8%    222 (typical   -123) | paid  3.0% | day 730 | own cash  123 | $50K $120 target 5/5 daily 3/3 loss 10/10 trailing | 0.80% 2.00%  | hexfunded 2 Step Pro $50K
+closed                8%    217 (typical   -123) | paid  3.7% | day 730 | own cash  114 | $50K $41 + 79 target 5.5 daily 100 loss 4 trailing | 1.20% 0.80% wait | halcyontraderfunding 50K Lite
+closed                8%    216 (typical    -94) | paid  3.7% | day 730 | own cash   94 | $50K $92 target 6 daily 3 loss 4 trailing | 1.20% 0.80% wait | pumpkinvine Futures 1-Step No Consistency = pumpkinvine Futures 1-Step With Consistency
+closed                7%    207 (typical   -100) | paid  3.7% | day 730 | own cash  100 | $50K $98 target 6 daily 2.4 loss 4 trailing | 1.20% 0.80% wait | kairosfunded aday, with daily loss limit, 40% consistency
+closed                7%    205 (typical   -101) | paid  3.7% | day 730 | own cash  101 | $50K $99 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | soloclash Limitless Lite
+closed                7%    198 (typical    -81) | paid 12.0% | day 730 | own cash   81 | $15K $79 target 5/5/5 daily 5/5/5 loss 5/5/5 | 1.00% 1.00%  | fxify Three Phase $15K
+closed                7%    196 (typical    -81) | paid  3.7% | day 730 | own cash   81 | $50K $79 target 6 daily 2 loss 4 trailing | 1.20% 0.80% wait | funderprofutures from $219 $200K from $339 Beginner Challenge
+closed                7%    190 (typical   -122) | paid  3.7% | day 730 | own cash  122 | $50K $119 target 5.5 daily 100 loss 4 trailing | 1.20% 0.80% wait | redlinefuturesfunding 50K Gas Standard Eval
+closed                7%    184 (typical   -115) | paid  3.7% | day 730 | own cash  115 | $50K $112 target 6 daily 2.4 loss 4 trailing | 1.20% 0.80% wait | kairosfunded aday, with daily loss limit, 50% consistency
+closed                7%    184 (typical   -102) | paid  3.7% | day 730 | own cash  105 | $150K $100 + 5 target 5.67 daily 100 loss 3 trailing | 0.90% 0.24%  | daytraders 150K TRAIL
+closed                6%    173 (typical   -122) | paid  3.7% | day 730 | own cash  122 | $50K $119 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | fundedfuturesfamily Premier+ (Intraday Drawdown)
+closed                6%    158 (typical   -132) | paid  3.7% | day 730 | own cash  132 | $50K $129 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | soloclash Legacy Lite
+closed                5%    148 (typical   -133) | paid  3.7% | day 730 | own cash  133 | $50K $130 target 6 daily 2.2 loss 4 trailing | 1.20% 0.80% wait | uprofit Day Soft
+closed                5%    142 (typical   -137) | paid  3.7% | day 730 | own cash  137 | $50K $134 target 6 daily 2.4 loss 4 trailing | 1.20% 0.80% wait | kairosfunded Flex with daily loss limit, 40% consistency
+closed                5%    139 (typical   -139) | paid  3.7% | day 730 | own cash  139 | $50K $135 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | kairosfunded traday, no daily loss limit, 40% consistency
+closed                5%    135 (typical    -78) | paid 12.3% | day 730 | own cash   79 | $20K $76 target 3/3/3 daily 2/2/2 loss 3/3/3 | 0.60% 0.60%  | maventrading 3 Step $20K
+closed                5%    130 (typical   -132) | paid  3.7% | day 730 | own cash  132 | $50K $129 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | taurusarena FREES SAFETY 50K = taurusarena FREES MAX 50K
+closed                5%    129 (typical   -146) | paid  3.7% | day 730 | own cash  146 | $50K $142 target 6 daily 2.4 loss 4 trailing | 1.20% 0.80% wait | kairosfunded Flex with daily loss limit, 50% consistency
+closed                4%    122 (typical   -151) | paid  3.7% | day 730 | own cash  151 | $50K $147 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | uprofit Day Flex
+closed                4%    121 (typical   -130) | paid  4.0% | day 730 | own cash  130 | $50K $127 target 6 daily 100 loss 5 trailing | 1.00% 1.00%  | midgardtrading Light Armor
+closed                4%    119 (typical   -153) | paid  3.7% | day 730 | own cash  153 | $50K $149 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | astrofund 50k Evaluation
+closed                4%    119 (typical   -153) | paid  3.7% | day 730 | own cash  153 | $50K $149 target 6 daily 2 loss 4 trailing | 1.20% 0.80% wait | soloclash Liquid Lite
+closed                4%    119 (typical   -153) | paid  3.7% | day 730 | own cash  153 | $50K $149 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | kairosfunded traday, no daily loss limit, 50% consistency
+closed                4%    118 (typical   -154) | paid  3.7% | day 730 | own cash  154 | $50K $150 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | pumpkinvine ures 1-Step With Consistency, No Daily Limit
+closed                4%     99 (typical    -94) | paid  3.0% | day 730 | own cash   94 | $25K $92 target 7/7 daily 4/4 loss 10/10 trailing | 2.40% 2.00% wait | pumpkinvine Perpetuals 2-Step No Consistency
+closed                3%     95 (typical   -128) | paid  4.0% | day 730 | own cash  128 | $50K $125 target 5 daily 100 loss 4 trailing | 0.80% 0.80%  | revonetrading Rev One Flex
+closed                3%     95 (typical   -102) | paid  3.0% | day 730 | own cash  102 | $25K $100 target 6 daily 100 loss 6 trailing | 1.80% 1.20% wait | oneuptrader Pro Evaluation
+closed                3%     87 (typical   -149) | paid  3.7% | day 730 | own cash  149 | $50K $145 target 6 daily 6 loss 4 trailing | 1.20% 0.80% wait | tradeify Growth
+closed                3%     73 (typical   -123) | paid  3.0% | day 730 | own cash  123 | $25K $120 target 7 daily 4 loss 6 trailing | 1.80% 1.20% wait | hexfunded 1 Step Standard $25K
+closed                2%     66 (typical    -82) | paid  3.7% | day 730 | own cash   85 | $25K $80 + 5 target 6 daily 3.2 loss 4 trailing | 1.20% 0.80% wait | daytraders 25K EOD
+closed                2%     62 (typical   -153) | paid  3.0% | day 730 | own cash  153 | $100K $149 target 6 daily 2 loss 3 trailing | 0.90% 0.60% wait | funderprofutures Beginner Challenge
+closed                2%     61 (typical   -109) | paid  3.0% | day 730 | own cash  109 | $25K $106 target 6 daily 100 loss 6 trailing | 1.80% 1.20% wait | midgardtrading Light Armor
+closed                2%     52 (typical    -81) | paid  3.7% | day 730 | own cash   81 | $25K $79 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | soloclash  from $159 $150K from $219 Limitless Starter
+closed                2%     44 (typical    -86) | paid  3.7% | day 730 | own cash   86 | $25K $84 target 6 daily 2.4 loss 4 trailing | 1.20% 0.80% wait | kairosfunded Flex with daily loss limit, 40% consistency
+closed                2%     42 (typical    -88) | paid  3.7% | day 730 | own cash   88 | $25K $86 target 6 daily 2.4 loss 4 trailing | 1.20% 0.80% wait | kairosfunded aday, with daily loss limit, 50% consistency
+closed                1%     33 (typical    -94) | paid  3.7% | day 730 | own cash   94 | $25K $91 target 6 daily 2.4 loss 4 trailing | 1.20% 0.80% wait | kairosfunded Flex with daily loss limit, 50% consistency
+closed                1%     31 (typical    -82) | paid  3.7% | day 730 | own cash   82 | $25K $80 target 6 daily 4 loss 4 trailing | 1.20% 0.80% wait | neomaaafunded NEO NOVA
+closed                1%     29 (typical   -118) | paid  4.0% | day 730 | own cash  118 | $50K $115 target 6 daily 100 loss 5 trailing | 1.00% 0.40%  | oneuptrader Pro Evaluation
+closed                1%     27 (typical   -101) | paid  3.7% | day 730 | own cash  102 | $25K $99 target 5.5 daily 100 loss 4 trailing | 1.20% 0.80% wait | redlinefuturesfunding 25K Gas Standard Eval
+closed                1%     22 (typical   -101) | paid  3.7% | day 730 | own cash  102 | $25K $99 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | astrofund 25k Evaluation = soloclash Legacy Starter
+closed                1%     21 (typical   -102) | paid  3.7% | day 730 | own cash  102 | $25K $100 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | kairosfunded ex with no daily loss limit, 40% consistency = kairosfunded traday, no daily loss limit, 40% consistency
+closed                0%     13 (typical   -144) | paid  3.0% | day 730 | own cash  144 | $25K $140 target 6 daily 100 loss 6 trailing | 1.80% 1.20% wait | midgardtrading Plated
+closed                0%      8 (typical    -92) | paid  4.0% | day 730 | own cash   92 | $25K $90 target 5 daily 100 loss 4 trailing | 0.80% 0.80%  | revonetrading $50K $125 $100K $205 $150K $390 Rev One Flex
+closed                0%      5 (typical   -147) | paid  4.0% | day 730 | own cash  140 | $25K $49 + 95 target 6 daily 100 loss 5 trailing | 1.00% 1.00%  | nextproptrader Advanced
+closed                0%      2 (typical    -81) | paid  4.0% | day 730 | own cash   81 | $25K $79 target 10 daily 4 loss 6 trailing | 1.20% 0.72%  | blueguardian 1 Step Nano
+closed                0%      0 (typical   -101) | paid  3.7% | day 730 | own cash  102 | $25K $99 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | taurusarena FREES MAX 25K
+closed               -0%     -0 (typical   -154) | paid  3.0% | day 730 | own cash  154 | $25K $150 target 6 daily 100 loss 6 trailing | 1.80% 1.20% wait | paragonfundedtrader One Step Futures Assessment
+closed               -0%     -8 (typical   -101) | paid  3.0% | day 730 | own cash  101 | $25K $99 target 6 daily 100 loss 6 trailing | 1.80% 1.20% wait | pumpkinvine Futures 1-Step TDD
+closed               -0%    -10 (typical   -127) | paid  3.7% | day 730 | own cash  127 | $50K $124 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | tradeday $50K Intraday Evaluation (Quick Pay)
+closed               -0%    -12 (typical   -116) | paid  3.7% | day 730 | own cash  116 | $25K $113 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | fundedfuturesfamily Choice
+closed               -0%    -13 (typical   -117) | paid  3.7% | day 730 | own cash  117 | $25K $114 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | kairosfunded ex with no daily loss limit, 50% consistency = kairosfunded traday, no daily loss limit, 50% consistency
+closed               -1%    -17 (typical   -108) | paid  3.7% | day 730 | own cash  108 | $25K $105 target 6 daily 2.4 loss 4 trailing | 1.20% 0.80% wait | myfundedfutures Builder (Default)
+closed               -1%    -17 (typical   -132) | paid  3.7% | day 730 | own cash  132 | $25K $129 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | lvlupfutures Starter Evaluation - One-Time (DXFutures) = lvlupfutures Starter Evaluation - One-Time (Tickblaze)
+closed               -1%    -20 (typical   -122) | paid  3.7% | day 730 | own cash  122 | $25K $119 target 6 daily 2 loss 4 trailing | 1.20% 0.80% wait | soloclash Liquid Starter
+closed               -1%    -23 (typical   -112) | paid  3.7% | day 730 | own cash  112 | $25K $109 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | tradeify Select
+closed               -1%    -30 (typical   -129) | paid  3.7% | day 730 | own cash  129 | $25K $126 target 6 daily 100 loss 4 trailing | 1.20% 0.80% wait | fundednext Futures Rapid Pro $25K
+closed               -1%    -30 (typical   -129) | paid  3.7% | day 730 | own cash  129 | $25K $126 target 6 daily 2 loss 4 trailing | 1.20% 0.80% wait | fundednext Futures Rapid Daily $25K
+closed               -1%    -36 (typical   -119) | paid  4.0% | day 730 | own cash  119 | $25K $116 target 5 daily 2 loss 4 trailing | 0.80% 0.80%  | hyperticks HyperTicks Beginner Standard Futures $25K
+closed               -2%    -43 (typical   -132) | paid  4.0% | day 730 | own cash  132 | $25K $129 target 4.8 daily 2.4 loss 4 trailing | 0.80% 0.80%  | finotivefutures $100K from $179.40 $150K from $239.40 1 Step
+closed               -2%    -43 (typical   -144) | paid  2.7% | day 730 | own cash  144 | $25K $140 target 8/5 daily 5/5 loss 8/8 trailing | 1.60% 1.60% wait | getfundednow 2 Step
+closed               -2%    -57 (typical   -122) | paid  2.3% | day 730 | own cash  122 | $15K $119 target 10/5 daily 4/4 loss 10/10 trailing | 1.20% 2.00%  | fxify 2 Steps
+closed               -3%    -72 (typical   -101) | paid  3.0% | day 730 | own cash  102 | $15K $99 target 9 daily 3 loss 6 trailing | 0.72% 0.72%  | fortraders Fast
+closed               -3%    -73 (typical   -121) | paid  3.7% | day 730 | own cash  121 | $25K $118 target 5 daily 100 loss 3 trailing | 0.24% 0.60%  | hyperticks HyperTicks HYPER Lite Futures $25K
+closed               -3%    -79 (typical   -153) | paid  4.0% | day 730 | own cash  153 | $25K $149 target 5 daily 3 loss 4 trailing | 0.80% 0.80%  | fxify Lightning $25K
+closed               -3%    -82 (typical   -137) | paid  3.0% | day 730 | own cash  137 | $25K $134 target 9 daily 4 loss 6 trailing | 0.72% 0.72%  | blueguardian 1 Step Standard
+closed               -3%    -88 (typical   -101) | paid  2.7% | day 730 | own cash  102 | $25K $99 target 6 daily 100 loss 4 trailing | 0.48% 0.48%  | tradeday $159.20 $25K Intraday Evaluation (Quick Pay)
+closed               -3%    -93 (typical   -128) | paid  3.3% | day 730 | own cash  128 | $50K $125 target 6 daily 2 loss 3 trailing | 0.36% 0.36% wait | myfundedfutures Builder ($1,500 Max Loss)
+closed               -3%    -94 (typical   -138) | paid  2.0% | day 730 | own cash  138 | $25K $135 target 6 daily 100 loss 4 trailing | 0.48% 0.80% wait | tradeify Select (50% consistency)
+closed               -4%    -98 (typical   -123) | paid  2.7% | day 730 | own cash  123 | $25K $120 target 6 daily 100 loss 4 trailing | 0.48% 0.48%  | brightfunded BrightPlus
+closed               -4%    -98 (typical   -149) | paid  2.0% | day 730 | own cash  149 | $25K $145 target 6 daily 100 loss 4 trailing | 0.48% 0.80% wait | myfundedfutures Rapid
+closed               -4%   -101 (typical   -132) | paid  4.0% | day 730 | own cash  132 | $25K $129 target 10 daily 4 loss 6 trailing | 1.20% 0.72%  | fundedtrade 1-Step Pro
+closed               -4%   -104 (typical   -128) | paid  2.7% | day 730 | own cash  128 | $25K $125 target 6 daily 2 loss 4 trailing | 0.48% 0.48%  | fundingpredicts 25K Challenge
+closed               -4%   -105 (typical   -133) | paid  2.7% | day 730 | own cash  133 | $25K $130 target 6 daily 100 loss 4 trailing | 0.48% 0.48%  | hyperticks HyperTicks HYPER Intra Futures $25K
+closed               -4%   -108 (typical   -127) | paid  1.7% | day 730 | own cash  127 | $25K $124 target 6 daily 100 loss 4 trailing | 0.48% 0.80%  | tradeday $25K EOD Evaluation (Quick Pay)
+closed               -4%   -109 (typical   -133) | paid  2.7% | day 730 | own cash  133 | $25K $130 target 6 daily 100 loss 4 trailing | 0.48% 0.48%  | brightfunded BrightCore
+closed               -4%   -109 (typical   -137) | paid  2.7% | day 730 | own cash  137 | $25K $134 target 6 daily 2.4 loss 4 trailing | 0.48% 0.48%  | kairosfunded  EOD, with daily loss limit, 30% consistency
+closed               -4%   -117 (typical   -122) | paid  4.0% | day 730 | own cash  122 | $15K $119 target 10 daily 3 loss 6 trailing | 1.20% 0.72%  | fxify One Phase $15K
+closed               -5%   -128 (typical   -152) | paid  2.7% | day 730 | own cash  152 | $25K $148 target 6 daily 100 loss 3 trailing | 0.36% 0.60% wait | hyperticks HyperTicks HYPER Pro Futures $25K
+closed               -5%   -130 (typical   -146) | paid  1.7% | day 730 | own cash  146 | $50K $142 target 5 daily 100 loss 3 trailing | 0.60% 0.36% wait | fundednext Futures Flex $50K
+closed               -5%   -133 (typical   -142) | paid  4.0% | day 730 | own cash  142 | $20K $139 target 10 daily 5 loss 6 trailing | 1.20% 0.72%  | sabiotrade K $809.25 $1M $5,166.75 SabioTrade Essential
+closed               -6%   -152 (typical   -154) | paid  0.3% | day 730 | own cash  154 | $25K $150 target 10 daily 2.5 loss 3 trailing | 0.36% 0.36% wait | paragonfundedtrader One Step Equities Assessment
+STAGE1|GOES ON 11|bigger but riskier 45|closed 254
