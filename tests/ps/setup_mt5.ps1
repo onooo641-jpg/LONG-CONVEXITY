@@ -155,7 +155,7 @@ try {
     $want = 2; Go 'funded, no payout yet' @{ account = 'C'; balance = 10200 } @('N') '2' 'risk 1.40 funded' 3
     $want = 1; Go 'first payout' @{ account = 'C'; balance = 10000 } @('Y', 'abc', '$250') '3' 'risk 1.10 funded' 3
     Check 'funded: not the challenge rule' (Few) 'False'
-    Go 'second payout, ahead' @{ account = 'C'; balance = 10000 } @('Y', '300') '4' 'risk 1.40 funded' 3
+    Go 'second payout, ahead' @{ account = 'C'; balance = 10000 } @('Y', '300') '4' 'risk 1.55 funded' 3
     # the same without anybody at the PC: the bot's account file is written by hand here, because there is no login
     $pay = Join-Path $files 'opening_drive_payouts.csv'
     function Auto($n, $acct, $bal, $ops, $stage, $risk, $challenges, $says) {
@@ -183,6 +183,7 @@ try {
     [IO.File]::WriteAllLines((Join-Path $files 'opening_drive_account.txt'), [string[]]@("written=$($u.ToString('yyyy.MM.dd HH:mm:ss'))", 'account=D', 'balance=10000.00', 'open_positions=0', 'phone=0', 'complete=1', 'op=2027.02.01 08:00:00,10000.00,10000.00', 'op=2027.03.01 08:00:00,-520.00,10000.00', 'op=2027.03.15 08:00:00,-250.00,10000.00', 'end=1'))
     $x = @(Update-Bot $u.AddMinutes(-1) 0 $true)[-1]; $g = Get-Stage $t
     Check "nightly step ($x)" ($x -like 'PAYOUT of about $200.00*' -and $g['stage'] -eq '4' -and (Test-Bot $t)) 'True'
+    Check 'nightly step settings' ((@(Starts)[-1]) -match 'risk 1\.55 funded') 'True'
     Write-Status 'PAYOUT of about $416.00 seen.'
     Check 'phone message' (Get-Content (Join-Path $files 'opening_drive_say.txt')) 'PAYOUT of about $416.00 seen.'
     Remove-Item (Join-Path $files 'opening_drive_say.txt'); Write-Status 'PAYOUT of about $416.00 seen.'
@@ -207,7 +208,7 @@ try {
     Acc 'E' 5; Check 'START before the trade, other login: full setup' (Resume-Evening $t 'D' 8) 'False'
     Acc 'D' -10; Check 'START before the trade, not connected: full setup' (Resume-Evening $t 'D' 8) 'False'
     [IO.File]::WriteAllText($acc, $keep); Remove-Item $say
-    $want = 3; Go 'START after the bot did it alone' @{ account = 'D'; balance = 10000 } @('Y', 'N') '4' 'risk 1.40 funded' 4
+    $want = 3; Go 'START after the bot did it alone' @{ account = 'D'; balance = 10000 } @('Y', 'N') '4' 'risk 1.55 funded' 4
     # MT5 closed or restarted without the bot: the nightly check brings back exactly one
     Close-Terminal $t; $b = @(Starts).Count
     Start-Process $t.Exe; Start-Sleep 15
