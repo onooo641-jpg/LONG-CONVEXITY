@@ -1,0 +1,23 @@
+
+2010-15: NQ clean mornings 430, NQ +0.222 sd 2.85
+  ES: also clean, same side on 68%: NQ there +0.328, ES there +0.027, correlation 0.60; ES on all its own clean mornings +0.028 (435)
+  YM: also clean, same side on 59%: NQ there +0.321, YM there +0.145, correlation 0.49; YM on all its own clean mornings -0.057 (438)
+  NQ alone                 average +0.222, sd 2.85, 2 x average / variance 0.055
+  NQ + every clean index   average +0.119, sd 2.47, 2 x average / variance 0.039
+  NQ + S&P if clean        average +0.120, sd 2.54, 2 x average / variance 0.037
+
+2016-23: NQ clean mornings 1035, NQ +0.326 sd 2.94
+  ES: also clean, same side on 63%: NQ there +0.337, ES there +0.069, correlation 0.61; ES on all its own clean mornings +0.019 (1028)
+  YM: also clean, same side on 44%: NQ there +0.236, YM there +0.082, correlation 0.40; YM on all its own clean mornings -0.038 (1022)
+  RTY: also clean, same side on 34%: NQ there +0.366, RTY there +0.090, correlation 0.31; RTY on all its own clean mornings +0.186 (824)
+  NQ alone                 average +0.326, sd 2.94, 2 x average / variance 0.075
+  NQ + every clean index   average +0.215, sd 2.48, 2 x average / variance 0.070
+  NQ + S&P if clean        average +0.242, sd 2.68, 2 x average / variance 0.067
+
+2024-26: NQ clean mornings 359, NQ +0.555 sd 3.07
+  ES: also clean, same side on 62%: NQ there +0.575, ES there +0.315, correlation 0.67; ES on all its own clean mornings +0.079 (336)
+  YM: also clean, same side on 23%: NQ there +0.623, YM there +0.133, correlation 0.26; YM on all its own clean mornings -0.191 (357)
+  RTY: also clean, same side on 27%: NQ there +0.352, RTY there +0.030, correlation 0.61; RTY on all its own clean mornings -0.134 (342)
+  NQ alone                 average +0.555, sd 3.07, 2 x average / variance 0.117
+  NQ + every clean index   average +0.420, sd 2.71, 2 x average / variance 0.114
+  NQ + S&P if clean        average +0.474, sd 2.84, 2 x average / variance 0.118

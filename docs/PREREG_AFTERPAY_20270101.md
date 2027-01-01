@@ -68,3 +68,13 @@ Outputs: `docs/jx_runs/afterpay_v1_20270101.txt`, `docs/jx_runs/afterpay_v2_2027
 **Arms:** switch from 2, 3, 4, 5 or 6 fees ahead ($154 to $462) instead of 8, with the new file 4. Nothing before the first payout changes.
 **Stage 1** (2016-23 slow, seeds 3137-3140 x 1,000): average at least +2%, the rest as AFTERPAY2 stage 1; best average goes on. **Stage 2** (seeds 3141-3156 x 1,000): PASS as AFTERPAY3. One look.
 Commands: `... -m scripts.afterpay_20270101 w1 | w2 FEES`
+
+## Result AFTERPAY-111 (1 Jan 2027): stage 1 PICK 4 fees ($308); stage 2 FAIL
+Average +2.4 / +1.9 / +1.7 / +1.8% (needed +2.0% over the four: +1.9%), years below zero +0.3 points in 2016-23 (limit 0.2). The $111 account stays from $616 ahead. Outputs: `docs/jx_runs/afterpay_w1_20270101.txt`, `docs/jx_runs/afterpay_w2_20270101.txt`.
+
+## What was changed (1 Jan 2027)
+- `00_JX_START_HERE/presets/fundingpips10k_funded_once_300_ahead.set`: `InpRiskPct` 1.4 -> 1.55, the only file that differs (`scripts/cfd_presets.py`). 1.2 x 1.55% = 1.86%, inside the 2% daily limit.
+- The simulators' plan C: `VER["A"]` in `scripts/cfdagree_20261225.py`. **Figures of plan C made before 2 January 2027 need `FILE4=.014` in front of their command.**
+- The PC counts the money ahead again at every booking, the simulator keeps the step once reached: 0.1% difference in the first year, so it does not matter (seeds 3157-3160).
+- Replay of every decision through the settings files: 0 differences at all accounts; with the old 1.4% in the simulator it differs, so the test can fail.
+- **Closed:** size, pause and money threshold after the first payout, and the switch to the $111 account.

@@ -155,7 +155,7 @@ def test_clean_mornings_only():
                 if f.stem.endswith("_funded"):
                     assert t["InpRiskPct"] == want[key][0], f.name
     a = [read(OUT / f"fundingpips10k_funded{x}.set") for x in ("", "_after_first_payout", "_once_300_ahead")]
-    assert [x["InpRiskPct"] for x in a] == ["1.4", "1.1", "1.4"] and {x["InpMaxLev"] for x in a} == {"15.0"}
+    assert [x["InpRiskPct"] for x in a] == ["1.4", "1.1", "1.55"] and {x["InpMaxLev"] for x in a} == {"15.0"}
     c = [read(OUT / f"aifo10k_funded{x}.set") for x in ("", "_after_first_payout", "_once_1264_ahead")]
     assert [x["InpRiskPct"] for x in c] == ["1.125", "1.5", "2.25"] and {x["InpMaxLev"] for x in c} == {"20.0"} and {x["InpAccountSize"] for x in c} == {"10000.0"}
     q = {k: [read(OUT / f"{k}_{x}.set") for x in v] for k, v in {"finotive10k": ("challenge", "funded", "funded_after_first_payout"), "fxify10k": ("challenge", "funded", "funded_after_first_payout"),

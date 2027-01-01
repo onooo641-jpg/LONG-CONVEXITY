@@ -1,0 +1,8 @@
+same plan written both ways, histories that differ: 329 of 4000
+8 fees (today)   first year  2,916 (typical  2,817) | two years  6,938 | paid 73.0% | day  85 | own cash 116.7 | below zero 29.1%
+2 fees           first year  3,035 (typical  2,962) | two years  7,047 | paid 73.0% | day  85 | own cash 116.8 | below zero 30.0% | +4.1% below zero
+3 fees           first year  3,018 (typical  2,927) | two years  7,046 | paid 73.0% | day  85 | own cash 116.6 | below zero 29.5% | +3.5% below zero
+4 fees           first year  2,985 (typical  2,862) | two years  7,011 | paid 73.0% | day  85 | own cash 116.7 | below zero 29.2% | +2.4% ok
+5 fees           first year  2,975 (typical  2,852) | two years  7,010 | paid 73.0% | day  85 | own cash 116.6 | below zero 29.0% | +2.0% ok
+6 fees           first year  2,961 (typical  2,855) | two years  7,002 | paid 73.0% | day  85 | own cash 116.6 | below zero 29.0% | +1.6% under +2%
+GOES ON: N4

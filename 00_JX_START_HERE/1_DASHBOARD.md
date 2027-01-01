@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 31 December 2026)
+# DASHBOARD: start here (updated 1 January 2027)
 
 **Status:** nothing trades real money yet. The FundingPips free trial is running. Every number is from a backtest on real prices with 57% of the measured edge, fills 1 point worse, and the slowest payout times the firm states. Two figures mean 2016-23 / 2024-26.
 
@@ -52,7 +52,7 @@ From the first $154, with one account that grows after one year. RM10,000 is abo
 | Funded account is open | Funded settings, 1.4% risk, clean mornings only | PC, after you log in to the funded account in MT5. Do it the same day |
 | 14 days after the first funded trade, then 14 days after each payout | Ask for the payout if there is at least $100 of profit | You. The PC tells you the day (new) |
 | First payout is booked | 1.1% risk. New challenges trade every morning again | PC |
-| Payouts are $308 more than all fees | Back to 1.4% risk | PC |
+| Payouts are $308 more than all fees | **1.55% risk (new, was 1.4%)** | PC |
 | Account fails in the first 300 days and at least $500 of your payouts is left | **Your choice (new):** the $25K for $255, or another $10K ([figures](#new-on-31-december-a-choice-once-youve-been-paid)) | PC tells you: don't press Reset yet, ask Claude |
 | Account fails later in the year while $616 or more ahead | The $111 account (3% daily limit) | PC tells you; ask Claude before you buy |
 | Two tries fail without a payout | Stop, your $154 is used. Then [decide about a third one](#if-both-tries-fail) | PC tells you |
@@ -298,7 +298,7 @@ In 2,822 trades since 2016, every year had 16% to 22% winners; 2018 and 2020 los
 |---|---|---|---|
 | **Losses in a row** | up to 14 | 15 to 19 | 20 or more |
 | **Wins in the last 60 trades** (about 5 months) | 9 to 19 | 8 | 7 or fewer |
-| **A trade itself** | as the rule says | no trade without a reason, or a loss above about $170 on $10K | wrong side, two trades in one evening, or a trade without a stop |
+| **A trade itself** | as the rule says | no trade without a reason, or a loss above about $170 on $10K ($190 once payouts are $308 ahead) | wrong side, two trades in one evening, or a trade without a stop |
 
 For clean mornings, $10K at 1.4%. Since 2016 the longest losing run was 23 (31 counting every morning, like the trial). Two failed tries, about 16 losses, can happen without anything being broken.
 

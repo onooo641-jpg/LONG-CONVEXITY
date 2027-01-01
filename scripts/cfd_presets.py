@@ -101,9 +101,9 @@ PAUSE = {"fundingpips10k": 3.0, "fundingpips3pct10k": 12.0, "fundingpips3pct25k"
 STAGE2 = {"fundingpips10k": 15.0, "fundingpips25k": 10.0}
 RISK2 = {"fundingpips10k": 1.1, "fundingpips25k": 0.8}      # funded risk after the first payout (10K: CFDAGREE, was 0.8)
 LOCK1 = {"ftmo10k": 2.95}                                   # SPAREDAYS (29 Dec): closes at 0.05% above it = +3.0%, only until the first payout
-AHEAD = {"audacity10k": 2.25, "fundingpips10k": 1.4, "aifo10k": 2.25, "ftmo10k": 1.125}
+AHEAD = {"audacity10k": 2.25, "fundingpips10k": 1.55, "aifo10k": 2.25, "ftmo10k": 1.125}
 AT = {"audacity10k": 632, "fundingpips10k": 300, "aifo10k": 1264, "ftmo10k": 392}               # dollars ahead for that file (FundingPips: $308; AIFO: 16 fees of $79)
-# CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees)
+# CFDFRISK 25 Dec: risk once payouts minus fees are $308 (four fees); FundingPips 1.55% since 1 Jan 2027 (AFTERPAY, was 1.4%)
 AFTER = {"audacity10k": 1.5, "audacity2step10k": 2.4, "audacity": 1.25, "aifo10k": 1.5, "ftmo10k": 0.9, "brightfunded": 1.875, "finotive_1phase": 1.5, "finotive10k": 1.5, "finotive_pro": 1.25, "blueberry_prime": 1.875, "blueberry_prime50k": 1.875, "blueberry_prime10k": 2.34375, "fxify10k": 0.75, "fundingpips": 1.35}                              # CFDRULES3: funded risk after the first payout
 BUDGET = {"fundingpips10k": (154, 1.4)}                   # CFD154 (26 Dec): challenge risk when own money stops at $154
 NEWSWAIT = ("fundingpips", "wsfunded", "brightfunded")      # firms that deduct a profit closed in a news window (CFDRULES2/3)

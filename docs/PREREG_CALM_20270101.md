@@ -44,7 +44,7 @@ Commands: `uv run python -W ignore scripts/calm_20270101.py bars NQ|ES|YM|RTY`, 
 Command: `uv run python -W ignore scripts/calm_20270101.py idle NQ|ES|YM|RTY` -> `docs/jx_runs/calm_idle_20270101.txt`
 
 ## Result of amendment 1 (1 Jan 2027, `docs/jx_runs/calm_idle_20270101.txt`): KILLED
-3,168 settings on four indices, none with t >= 3.0 in 2010-19. Best average on the Nasdaq +0.10 before the haircut (needed +0.18); of the five best of each index 2010-19, 16 of 20 lost money afterwards or were flat (t under 0.7). Closed: no calm trade on the idle mornings.
+3,168 settings on four indices, none with t >= 3.0 in 2010-19. Best average on the Nasdaq +0.10 before the haircut (needed +0.18); of the five best of each index 2010-19, 14 of 20 lost money in 2020-26 and the other 6 were flat (t under 0.7). (Corrected on 1 January, evening: this line first said 16 of 20.) Closed: no calm trade on the idle mornings.
 
 ## Amendment 2 (written before running): one index against another
 A position long one index and short another of the same size does not depend on the market's direction, so it would be independent of the bot and possible on every day. Never tested for the CFD accounts.
@@ -53,3 +53,11 @@ A position long one index and short another of the same size does not depend on 
 - Extra shape: the bot's own idea on the pair, 09:36, side of the pair's first 6 minutes when that move is clean (at least half of its range), stop 0.125 M, target 1 M, out 15:55. Goes on with at least +0.35 and t >= 3.0 in 2010-19 and +0.20, t >= 2.0 in 2020-26.
 - Bars otherwise as amendment 1 (+0.15 / t 3.0, then +0.10 / t 2.0, both halves above 0).
 Command: `uv run python -W ignore scripts/calm_20270101.py pair NQ ES` -> `docs/jx_runs/calm_pair_20270101.txt`
+
+## Result of amendment 2 (1 Jan 2027, `docs/jx_runs/calm_pair_20270101.txt`): KILLED
+6,352 settings, 1,588 each on Nasdaq-S&P, Nasdaq-Dow, Nasdaq-Russell and S&P-Russell: none with t >= 3 in 2010-19, at most 1% of them positive in both periods, and the best averages of 2010-19 (-0.019 / +0.041 / +0.145 / +0.181, all weak) turned negative later where they were highest. The bot's own idea on a pair, every morning, 2010-19 / 2020-26: -0.129 / +0.001, +0.030 / +0.140, +0.141 / +0.021, -0.247 / -0.132 stops. No pair trade.
+
+## Description, no test: the same risk shared across all indices that are clean on that morning (`docs/jx_runs/basket_20270101.txt`)
+A smaller average in every period (2010-15 +0.222 -> +0.119, 2016-23 +0.326 -> +0.215, 2024-26 +0.555 -> +0.420 stops) and no better ratio of average to spread. An account would pass more slowly, not more safely. Nothing registered.
+
+**CALM is closed in all its parts: no second, calmer trade helps.**

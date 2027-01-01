@@ -1,5 +1,6 @@
 """CFDAGREE (docs/PREREG_CFDAGREE_20261225.md): take the opening trade only when something else confirms it.
 uv run python -u -m scripts.cfdagree_20261225 stage1 | p | w | stage2 [quick] | raw | placebo"""
+import os
 import glob
 import multiprocessing as mp
 import sys
@@ -160,7 +161,8 @@ def part_w():
               ", ".join(f"{(c + 1) // 60:02d}:{(c + 1) % 60:02d} {np.mean([v[0] == c for v in w.values()]):.0%} {np.mean([v[5] / v[3] for v in w.values() if v[0] == c]):+.2f}" for c in (577, 590, 605, 615, 630)))
 
 
-VER = {"A": dict(cf=.5, rf00=.014, lv00=15.84, rf0=.011, rf1=.014), "B": dict(cf=.5)}
+# AFTERPAY (1 Jan 2027): FundingPips $10K trades 1.55% once $308 ahead, was 1.4%. Figures of that plan made before 2 Jan 2027: put FILE4=.014 in front of their commands
+VER = {"A": dict(cf=.5, rf00=.014, lv00=15.84, rf0=.011, rf1=float(os.environ.get("FILE4", ".0155"))), "B": dict(cf=.5)}
 
 
 def stage2(quick, SS=range(711, 723)):

@@ -295,7 +295,7 @@ if __name__ == "__main__":
             verdict(n, "10K", a, SD, r)
     if ARGS[0] in ("table", "half"):                                        # description only: the owner's projection (draws of project_20261229) | Audacity with half the trade size
         SPEC["Audacity half size"] = [(F, replace(a, tab=((.012,) * 8,) * 2, rf=1.2)) for F, a in SPEC["Audacity 2-Step"]]
-        A, sd = (("10K", "own", "Audacity 2-Step F", "CMC Classic S"), range(2241, 2245)) if ARGS[0] == "table" else (("own", "Audacity 2-Step F", "Audacity half size F"), SD)
+        A, sd = (("10K", "own", "Audacity 2-Step F", "CMC Classic S"), range(2241, 2241 + int(ARGS[1] if len(ARGS) > 1 else 4))) if ARGS[0] == "table" else (("own", "Audacity 2-Step F", "Audacity half size F"), SD)
         r = pool(job, [(FP, a, q, False, y, "66", "") for a in A for q in N.POOLS for y in sd])
         for q in N.POOLS:
             for a in A:

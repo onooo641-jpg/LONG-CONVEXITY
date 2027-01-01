@@ -56,7 +56,9 @@ def hook(arm):
 
 def job(j):
     arm, q, z, e, s, k = j
-    if e != "own":                                                         # own: the simulators' original trade table, left as it is
+    if e == "own":                                                         # own: the simulators' original trade table
+        Q.N._P["t"], Q.N._P["eff"] = Q.OWN_T, OWN_EFF
+    else:
         Q.use(*F.TAB["now", e])
     G = Q.G
     if arm.startswith("N"):                                                 # AFTERPAY-111: the $111 version from N.. fees ahead, new file 4
@@ -65,6 +67,8 @@ def job(j):
         V[FP] = (V[FP][0], replace(V[FP][1], rf1=.0155, n3=float(arm[1:])))
     else:
         hook(arm) if arm != "plain" else exec(Q.A.T.x, Q.N.__dict__)
+        V, FP = G.T.V, G.C.FP
+        V[FP] = (V[FP][0], replace(V[FP][1], rf1=.014))
     return j, np.array([Q.A.totals(*G.first(G.FP, p, "66", z, Q.A.never)[::2], 154.5) for p in G.T.paths_y(q, s, k, Q.A.WEEKS)], float)
 
 
@@ -117,7 +121,7 @@ def tenjob(j):
 def tenmany(J):
     global V0, W0, OWNRUN
     G = Q.G
-    V0, W0, OWNRUN = G.T.V[G.C.FP], dict(G.W), G.R.run_q
+    V0, W0, OWNRUN = (G.T.V[G.C.FP][0], replace(G.T.V[G.C.FP][1], rf1=.014)), dict(G.W), G.R.run_q
     with mp.get_context("fork").Pool(4) as p:
         return dict(p.imap_unordered(tenjob, J, chunksize=1))
 
@@ -141,6 +145,7 @@ def final(a, sd, k, lim, cash, least=.03, base="today"):
 
 if __name__ == "__main__":
     F.setup()
+    OWN_EFF = Q.N._P["eff"]
     if ARGS[0] == "check":
         J = [(a, q, False, "66", 3079, 60) for a in ("plain", "today", "now/none", "1.65/3", "D1", "R140") for q in F.N.POOLS]
         r = many(J)
