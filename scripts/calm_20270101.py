@@ -1,4 +1,4 @@
-"""CALM (docs/PREREG_CALM_20270101.md): bars MARKET | a1 | b1"""
+"""CALM (docs/PREREG_CALM_20270101.md): bars MARKET | a1 | b1 | idle MARKET"""
 import sys
 
 import numpy as np
@@ -106,5 +106,64 @@ def b1():
     print("STAGE 1 B:", "GOES ON (needs real gold bars)" if all(ok.values()) else "KILLED by " + ", ".join(k for k, g in ok.items() if not g))
 
 
+def messy():
+    """days on which the Nasdaq's opening move was under half of its range at 09:36"""
+    z = np.load(f"{CACHE}/calm_NQ.npz")
+    o, h, l, c = z["a"][:, :, R0:R0 + 6].astype(float)
+    k = np.abs(c[:, 5] - o[:, 0]) / (np.nanmax(h, 1) - np.nanmin(l, 1))
+    return set(z["days"][k < .5])
+
+
+def idle(mk):
+    z, MESSY = np.load(f"{CACHE}/calm_{mk}.npz"), messy()
+    days, (o, h, l, c) = z["days"], z["a"].astype(float)
+    F = pd.DataFrame(c).ffill(axis=1).to_numpy()
+    H, L = np.nanmax(h[:, R0:R1], 1), np.nanmin(l[:, R0:R1], 1)
+    M = pd.Series(np.nanmax(h[:, R0:FLAT], 1) - np.nanmin(l[:, R0:FLAT], 1)).rolling(20).median().shift(1).to_numpy()
+    lag = lambda x: np.r_[np.nan, x[:-1]]
+    op, first, last = o[:, R0], np.array([r[np.isfinite(r)][0] for r in o]), F[:, R1 - 1]
+    ibs = lag((last - L) / (H - L))
+    fixed = {"09:30-09:36": F[:, R0 + 5] - op, "gap": op - lag(last), "08:30-09:30": op - F[:, R0 - 61], "night": op - first, "yesterday": lag(last - op),
+             "close at the edge": np.where(ibs >= .8, -1., np.where(ibs <= .2, 1., 0.)), "always": np.ones(len(op))}
+    yr = pd.DatetimeIndex(days).year.to_numpy()
+    use = np.isin(days, np.array(sorted(MESSY))) & np.isfinite(M)
+    A, B, B1, B2 = use & (yr <= 2019), use & (yr >= 2020), use & (yr >= 2020) & (yr <= 2023), use & (yr >= 2024)
+    rows = []
+    for name, e in (("09:36", 936), ("10:00", 960), ("10:30", 990), ("11:00", 1020), ("12:00", 1080), ("13:30", 1170), ("15:00", 1260)):
+        sig = {**fixed, "since 09:30": F[:, e - 1] - op, "last 30 min": F[:, e - 1] - F[:, e - 31]}
+        px = o[:, e]
+        for out, x in (("12:00", 1080), ("15:55", FLAT)):
+            if x - e < 30:
+                continue
+            q = np.where(np.isfinite(o[:, x]), o[:, x], F[:, x - 1])
+            for s in (.25, .5):
+                R = {}
+                for tg in (1, 0):
+                    for w in (1, -1):
+                        st = s * M
+                        adv = np.nan_to_num(((px[:, None] - l[:, e:x]) if w > 0 else (h[:, e:x] - px[:, None])) / st[:, None], nan=-9.)
+                        fav = np.nan_to_num(((h[:, e:x] - px[:, None]) if w > 0 else (px[:, None] - l[:, e:x])) / st[:, None], nan=-9.)
+                        a = np.where((adv >= 1).any(1), (adv >= 1).argmax(1), 9999)
+                        f = np.where((fav >= 1).any(1), (fav >= 1).argmax(1), 9999) if tg else np.full(len(px), 9999)
+                        at = w * (o[np.arange(len(px)), e + np.minimum(a, x - e - 1)] - px) / st
+                        R[tg, w] = np.where((a <= f) & (a < 9999), np.minimum(-1., np.nan_to_num(at, nan=-1.)), np.where(f < 9999, 1., w * (q - px) / st)) - 1.1e-4 * px / st
+                for k, g in sig.items():
+                    for w in (1, -1):
+                        d = np.sign(g) * w
+                        for tg in (1, 0):
+                            r = np.where(d > 0, R[tg, 1], R[tg, -1])
+                            ok = np.isfinite(r) & np.isfinite(d) & (d != 0)
+                            v = [r[m & ok] for m in (A, B, B1, B2)]
+                            rows.append((k, "with" if w > 0 else "against", name, out, s, tg, len(v[0]), v[0].mean() if len(v[0]) else np.nan, t(v[0]), np.mean(v[0] > 0) if len(v[0]) else np.nan, len(v[1]), v[1].mean(), t(v[1]), v[2].mean(), v[3].mean()))
+    d = pd.DataFrame(rows, columns="side way entry out stop target nA mA tA winA nB mB tB m2023 m2026".split())
+    go = d[(d.mA >= .15) & (d.tA >= 3) & (d.mB >= .10) & (d.tB >= 2) & (d.m2023 > 0) & (d.m2026 > 0)]
+    print(f"\n## {mk}: {len(d)} settings, {A.sum()} idle mornings 2010-19, {B.sum()} in 2020-26")
+    print(f"at least +0.15 in 2010-19: {(d.mA >= .15).sum()} | t >= 3: {(d.tA >= 3).sum()} | both: {((d.mA >= .15) & (d.tA >= 3)).sum()} | best average 2010-19 {d.mA.max():+.3f}, 2020-26 {d.mB.max():+.3f} | settings above 0 in both periods {np.mean((d.mA > 0) & (d.mB > 0)):.0%}")
+    print(f"average of all settings 2010-19 {d.mA.mean():+.3f}, 2020-26 {d.mB.mean():+.3f}; correlation of the two {np.corrcoef(d.mA.fillna(0), d.mB)[0, 1]:+.2f}")
+    print("five best of 2010-19 by t, and what they did after:")
+    print(d.sort_values("tA", ascending=False).head(5).round(3).to_string(index=False))
+    print(f"GOES ON: {len(go)}" + ("\n" + go.round(3).to_string(index=False) if len(go) else " -> KILLED"))
+
+
 if __name__ == "__main__":
-    {"bars": lambda: bars(sys.argv[2]), "a1": a1, "b1": b1}[sys.argv[1]]()
+    {"bars": lambda: bars(sys.argv[2]), "a1": a1, "b1": b1, "idle": lambda: idle(sys.argv[2])}[sys.argv[1]]()

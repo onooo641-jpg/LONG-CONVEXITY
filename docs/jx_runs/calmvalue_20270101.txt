@@ -1,0 +1,36 @@
+
+## FundingPips Flex 10K, calm trade at 1 x the bot's risk, on all idle mornings
+16-23 today                    first year  2,697 (typical  2,566) | paid 72.9% | day  84, by 45/90 20%/53% | own cash 117.0 | below zero 29% | +0.0%
+16-23 calm +0.00 (52% wins)    first year  2,490 (typical  2,083) | paid 67.0% | day  84, by 45/90 22%/52% | own cash 120.5 | below zero 35% | -7.7%
+16-23 calm +0.05 (54% wins)    first year  2,737 (typical  2,513) | paid 69.6% | day  79, by 45/90 22%/54% | own cash 118.8 | below zero 32% | +1.5%
+16-23 calm +0.10 (57% wins)    first year  3,061 (typical  2,883) | paid 73.6% | day  74, by 45/90 24%/58% | own cash 115.7 | below zero 28% | +13.5%
+16-23 calm +0.15 (59% wins)    first year  3,324 (typical  3,305) | paid 76.4% | day  72, by 45/90 25%/60% | own cash 114.0 | below zero 25% | +23.3%
+24-26 today                    first year  3,989 (typical  4,049) | paid 89.4% | day  70, by 45/90 26%/64% | own cash 102.8 | below zero 11% | +0.0%
+24-26 calm +0.00 (52% wins)    first year  3,184 (typical  3,207) | paid 78.1% | day  67, by 45/90 28%/64% | own cash 113.8 | below zero 23% | -20.2%
+24-26 calm +0.05 (54% wins)    first year  3,709 (typical  3,811) | paid 85.2% | day  63, by 45/90 31%/69% | own cash 107.2 | below zero 16% | -7.0%
+24-26 calm +0.10 (57% wins)    first year  4,162 (typical  4,255) | paid 87.0% | day  59, by 45/90 35%/72% | own cash 105.1 | below zero 14% | +4.3%
+24-26 calm +0.15 (59% wins)    first year  4,465 (typical  4,587) | paid 89.2% | day  58, by 45/90 35%/73% | own cash 102.3 | below zero 12% | +11.9%
+
+## FundingPips Flex 10K, calm trade at 0.5 x the bot's risk, on all idle mornings
+16-23 today                    first year  2,697 (typical  2,566) | paid 72.9% | day  84, by 45/90 20%/53% | own cash 117.0 | below zero 29% | +0.0%
+16-23 calm +0.00 (52% wins)    first year  2,569 (typical  2,375) | paid 71.1% | day  84, by 45/90 21%/54% | own cash 117.9 | below zero 32% | -4.7%
+16-23 calm +0.05 (54% wins)    first year  2,692 (typical  2,511) | paid 72.0% | day  81, by 45/90 21%/55% | own cash 116.8 | below zero 30% | -0.2%
+16-23 calm +0.10 (57% wins)    first year  2,865 (typical  2,824) | paid 74.3% | day  80, by 45/90 22%/55% | own cash 115.5 | below zero 28% | +6.2%
+16-23 calm +0.15 (59% wins)    first year  3,018 (typical  3,019) | paid 76.4% | day  78, by 45/90 22%/56% | own cash 114.7 | below zero 26% | +11.9%
+24-26 today                    first year  3,989 (typical  4,049) | paid 89.4% | day  70, by 45/90 26%/64% | own cash 102.8 | below zero 11% | +0.0%
+24-26 calm +0.00 (52% wins)    first year  3,601 (typical  3,769) | paid 85.4% | day  70, by 45/90 25%/64% | own cash 106.1 | below zero 16% | -9.7%
+24-26 calm +0.05 (54% wins)    first year  3,845 (typical  3,980) | paid 88.0% | day  67, by 45/90 26%/66% | own cash 103.7 | below zero 13% | -3.6%
+24-26 calm +0.10 (57% wins)    first year  4,118 (typical  4,268) | paid 88.9% | day  65, by 45/90 27%/67% | own cash 102.4 | below zero 12% | +3.2%
+24-26 calm +0.15 (59% wins)    first year  4,291 (typical  4,418) | paid 90.4% | day  64, by 45/90 28%/69% | own cash 101.4 | below zero 11% | +7.6%
+
+## FundingPips Flex 10K, calm trade at 0.01 x the bot's risk, on all idle mornings
+16-23 today                    first year  2,697 (typical  2,566) | paid 72.9% | day  84, by 45/90 20%/53% | own cash 117.0 | below zero 29% | +0.0%
+16-23 calm +0.00 (52% wins)    first year  2,697 (typical  2,559) | paid 73.0% | day  84, by 45/90 20%/53% | own cash 116.9 | below zero 29% | +0.0%
+16-23 calm +0.05 (54% wins)    first year  2,697 (typical  2,559) | paid 73.0% | day  84, by 45/90 20%/53% | own cash 116.9 | below zero 29% | +0.0%
+16-23 calm +0.10 (57% wins)    first year  2,698 (typical  2,565) | paid 73.0% | day  84, by 45/90 20%/53% | own cash 116.9 | below zero 29% | +0.0%
+16-23 calm +0.15 (59% wins)    first year  2,697 (typical  2,565) | paid 73.0% | day  84, by 45/90 20%/53% | own cash 116.9 | below zero 29% | -0.0%
+24-26 today                    first year  3,989 (typical  4,049) | paid 89.4% | day  70, by 45/90 26%/64% | own cash 102.8 | below zero 11% | +0.0%
+24-26 calm +0.00 (52% wins)    first year  3,992 (typical  4,053) | paid 89.4% | day  70, by 45/90 26%/64% | own cash 102.8 | below zero 11% | +0.1%
+24-26 calm +0.05 (54% wins)    first year  3,992 (typical  4,053) | paid 89.4% | day  70, by 45/90 26%/64% | own cash 102.8 | below zero 11% | +0.1%
+24-26 calm +0.10 (57% wins)    first year  3,992 (typical  4,053) | paid 89.4% | day  70, by 45/90 26%/64% | own cash 102.8 | below zero 11% | +0.1%
+24-26 calm +0.15 (59% wins)    first year  3,992 (typical  4,053) | paid 89.4% | day  70, by 45/90 26%/64% | own cash 102.8 | below zero 11% | +0.1%

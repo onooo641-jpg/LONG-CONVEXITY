@@ -28,3 +28,17 @@
 | Bot's size next morning | the night trade's closed result |
 
 Commands: `uv run python -W ignore scripts/calm_20270101.py bars NQ|ES|YM|RTY`, `... a1`, `... b1` -> `docs/jx_runs/calm_s1_20270101.txt`
+
+## Results of stage 1 (1 Jan 2027, `docs/jx_runs/calm_s1_20270101.txt`)
+- **A KILLED:** 2010-19 -0.7 bp a night (t -0.20), 2020-26 +9.9 bp (t +1.88), all t +1.57; not better than the other nights by enough (t 1.58). The version with a wider stop and out at 15:55 looked better (t +2.99 over all years, +1.25 in 2010-19), but it was not the one chosen in advance, and with 37 trades a year it could add at most about 4 to 8% to the bot's yearly gain. Closed.
+- **B KILLED:** gold at night -5.6 bp in 2020-23 (t -2.51), +7.5 bp in 2024-26. Closed.
+
+## Amendment 1 (written before running): a calm trade on the mornings when the bot is idle
+**How good must it be?** `scripts/calmvalue_20270101.py` (made-up trades, no market): one trade on every messy morning on which plan C makes none (first challenges, funded account), winning or losing one stop, same risk as the bot. First-year money 2016-23 / 2024-26: average 0.00 after haircut -8 / -20%, +0.05 +2 / -7%, +0.10 (57% wins) +14 / +4%, +0.15 (59% wins) +23 / +12%; at half the risk +0.10 gives +6 / +3%. So at least +0.10 stops after the 57% haircut, about **+0.18 measured**.
+**Why not done before:** messy mornings were only tried with breakouts and the bot's 1-to-8 shape (CFDCLEAN2, CFDNOISE, OTHERIX); CFDNIGHT took every day and no targets; no fade was ever tried on them.
+**Screen, kill only.** Nasdaq, S&P, Dow (2010-06..2026-10) and Russell (2017-07..), only mornings on which the Nasdaq's clean score at 09:36 is under 0.5.
+- Side, each both ways: move 09:30-09:36; move since 09:30; gap from yesterday's 16:00; 08:30-09:30; the night 18:00-09:30; yesterday 09:30-16:00; the 30 minutes before the entry; yesterday's close in the top or bottom fifth of its range (against it); always buy / always sell.
+- Entry at the open of 09:36, 10:00, 10:30, 11:00, 12:00, 13:30 or 15:00. Out at 12:00 (entries before 11:30) or 15:55. Stop 0.25 M or 0.5 M, target equal to the stop or none. A bar that touches both counts as the stop; a stop is filled at the open if that is worse. Cost 1.1 bp of price a trade (the 3.08 points of the bot).
+- About 800 settings a market. **Goes on if** 2010-19 averages at least +0.15 stops with t >= 3.0 **and** 2020-26 at least +0.10 with t >= 2.0 and both 2020-23 and 2024-26 above 0. By luck alone fewer than 0.1 settings do that. Russell alone cannot go on (too short).
+- Survivors: account test with fresh draws as in stage 2 above, side and size from bars that closed before the entry.
+Command: `uv run python -W ignore scripts/calm_20270101.py idle NQ|ES|YM|RTY` -> `docs/jx_runs/calm_idle_20270101.txt`
