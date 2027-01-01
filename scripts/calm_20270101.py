@@ -1,4 +1,4 @@
-"""CALM (docs/PREREG_CALM_20270101.md): bars MARKET | a1 | b1 | idle MARKET"""
+"""CALM (docs/PREREG_CALM_20270101.md): bars MARKET | a1 | b1 | idle MARKET | pair MARKET MARKET"""
 import sys
 
 import numpy as np
@@ -165,5 +165,67 @@ def idle(mk):
     print(f"GOES ON: {len(go)}" + ("\n" + go.round(3).to_string(index=False) if len(go) else " -> KILLED"))
 
 
+def pair(m1, m2):
+    z1, z2, MESSY = np.load(f"{CACHE}/calm_{m1}.npz"), np.load(f"{CACHE}/calm_{m2}.npz"), messy()
+    days, i, j = np.intersect1d(z1["days"], z2["days"], return_indices=True)
+    ff = lambda a: pd.DataFrame(a.astype(float)).ffill(axis=1).to_numpy()
+    C = np.log(ff(z1["a"][3][i])) - np.log(ff(z2["a"][3][j]))                  # the pair at each minute's close
+    op, last = C[:, R0 - 1], C[:, R1 - 1]                                      # 09:30 = the close of 09:29
+    seg = C[:, R0:FLAT]
+    M = pd.Series(np.nanmax(seg, 1) - np.nanmin(seg, 1)).rolling(20).median().shift(1).to_numpy()
+    lag = lambda x: np.r_[np.nan, x[:-1]]
+    first = np.array([r[np.isfinite(r)][0] for r in C])
+    H, L = np.nanmax(C[:, R0:R1], 1), np.nanmin(C[:, R0:R1], 1)
+    ibs = lag((last - L) / (H - L))
+    fixed = {"09:30-09:36": C[:, R0 + 5] - op, "gap": op - lag(last), "08:30-09:30": op - C[:, R0 - 61], "night": op - first, "yesterday": lag(last - op),
+             "close at the edge": np.where(ibs >= .8, -1., np.where(ibs <= .2, 1., 0.)), "always": np.ones(len(op))}
+    yr = pd.DatetimeIndex(days).year.to_numpy()
+    gapd = np.r_[99, np.diff(days).astype("timedelta64[D]").astype(int)] <= 5
+    quiet = np.isin(days, np.array(sorted(MESSY)))
+
+    def result(e, x, s, tg, w):
+        """result in stops of a trade opened at the close of the minute before e"""
+        st, px = s * M, C[:, e - 1]
+        g = w * (C[:, e:x] - px[:, None]) / st[:, None]
+        a, f = g <= -1, g >= tg if tg else np.zeros_like(g, bool)
+        k = np.where((a | f).any(1), (a | f).argmax(1), x - e - 1)
+        return g[np.arange(len(px)), k] - 2.2e-4 / st
+
+    rows = []
+    for name, e in (("09:36", 936), ("10:00", 960), ("10:30", 990), ("11:00", 1020), ("12:00", 1080), ("13:30", 1170), ("15:00", 1260)):
+        sig = {**fixed, "since 09:30": C[:, e - 1] - op, "last 30 min": C[:, e - 1] - C[:, e - 31]}
+        for out, x in (("12:00", 1080), ("15:55", FLAT)):
+            if x - e < 30:
+                continue
+            for s, tg in ((.25, 1), (.25, 0), (.5, 1), (.5, 0), (.125, 8)):
+                if s == .125 and (name, out) != ("09:36", "15:55"):
+                    continue
+                R = {w: result(e, x, s, tg, w) for w in (1, -1)}
+                for k, g in sig.items():
+                    if s == .125 and k != "09:30-09:36":
+                        continue
+                    for w in (1, -1):
+                        d = np.sign(g) * w
+                        if s == .125:
+                            r6 = np.nanmax(C[:, R0:R0 + 6], 1) - np.nanmin(C[:, R0:R0 + 6], 1)
+                            d = np.where(np.abs(g) >= .5 * np.maximum(r6, np.abs(g)), d, 0.)
+                        r = np.where(d > 0, R[1], R[-1])
+                        for on, u in (("all", gapd), ("idle", gapd & quiet)):
+                            ok = np.isfinite(r) & np.isfinite(d) & (d != 0) & np.isfinite(M) & u
+                            v = [r[ok & q] for q in (yr <= 2019, yr >= 2020, (yr >= 2020) & (yr <= 2023), yr >= 2024)]
+                            rows.append((on, k, "with" if w > 0 else "against", name, out, s, tg, len(v[0]), v[0].mean(), t(v[0]), np.mean(v[0] > 0), len(v[1]), v[1].mean(), t(v[1]), v[2].mean(), v[3].mean()))
+    d = pd.DataFrame(rows, columns="days side way entry out stop target nA mA tA winA nB mB tB m2023 m2026".split())
+    b = d.stop == .125
+    go = d[(d.mA >= np.where(b, .35, .15)) & (d.tA >= 3) & (d.mB >= np.where(b, .2, .1)) & (d.tB >= 2) & (d.m2023 > 0) & (d.m2026 > 0)]
+    print(f"\n## {m1} against {m2}: {len(d)} settings, {(yr <= 2019).sum()} days 2010-19, {(yr >= 2020).sum()} in 2020-26; median stop of 0.5 M = {1e4 * np.nanmedian(.5 * M):.0f} bp, cost 2.2")
+    e = d[~b]
+    print(f"t >= 3 in 2010-19: {(e.tA >= 3).sum()} | at least +0.15: {(e.mA >= .15).sum()} | best average 2010-19 {e.mA.max():+.3f}, 2020-26 {e.mB.max():+.3f} | above 0 in both {np.mean((e.mA > 0) & (e.mB > 0)):.0%} | correlation of the two periods {np.corrcoef(e.mA.fillna(0), e.mB)[0, 1]:+.2f}")
+    print("five best of 2010-19 by t, and what they did after:")
+    print(e.sort_values("tA", ascending=False).head(5).round(3).to_string(index=False))
+    print("the bot's own idea on the pair:")
+    print(d[b].round(3).to_string(index=False))
+    print(f"GOES ON: {len(go)}" + ("\n" + go.round(3).to_string(index=False) if len(go) else " -> KILLED"))
+
+
 if __name__ == "__main__":
-    {"bars": lambda: bars(sys.argv[2]), "a1": a1, "b1": b1, "idle": lambda: idle(sys.argv[2])}[sys.argv[1]]()
+    {"bars": lambda: bars(sys.argv[2]), "a1": a1, "b1": b1, "idle": lambda: idle(sys.argv[2]), "pair": lambda: pair(*sys.argv[2:4])}[sys.argv[1]]()

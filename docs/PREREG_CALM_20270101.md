@@ -42,3 +42,14 @@ Commands: `uv run python -W ignore scripts/calm_20270101.py bars NQ|ES|YM|RTY`, 
 - About 800 settings a market. **Goes on if** 2010-19 averages at least +0.15 stops with t >= 3.0 **and** 2020-26 at least +0.10 with t >= 2.0 and both 2020-23 and 2024-26 above 0. By luck alone fewer than 0.1 settings do that. Russell alone cannot go on (too short).
 - Survivors: account test with fresh draws as in stage 2 above, side and size from bars that closed before the entry.
 Command: `uv run python -W ignore scripts/calm_20270101.py idle NQ|ES|YM|RTY` -> `docs/jx_runs/calm_idle_20270101.txt`
+
+## Result of amendment 1 (1 Jan 2027, `docs/jx_runs/calm_idle_20270101.txt`): KILLED
+3,168 settings on four indices, none with t >= 3.0 in 2010-19. Best average on the Nasdaq +0.10 before the haircut (needed +0.18); of the five best of each index 2010-19, 16 of 20 lost money afterwards or were flat (t under 0.7). Closed: no calm trade on the idle mornings.
+
+## Amendment 2 (written before running): one index against another
+A position long one index and short another of the same size does not depend on the market's direction, so it would be independent of the bot and possible on every day. Never tested for the CFD accounts.
+- Pairs: Nasdaq-S&P, Nasdaq-Dow (2010-06..), Nasdaq-Russell and S&P-Russell (2017-07.., cannot go on alone). Price of a pair = log(first) - log(second), on one-minute closes. Range and M of the pair as for an index (20-day median of its 09:30-15:55 range).
+- Same sides, entries, exits, stops and targets as amendment 1, measured on the pair; stops and targets are seen and filled at the minute's close. Cost 2.2 bp (two legs of 1.1). Once on all mornings, once on the bot's idle mornings. About 1,600 settings a pair.
+- Extra shape: the bot's own idea on the pair, 09:36, side of the pair's first 6 minutes when that move is clean (at least half of its range), stop 0.125 M, target 1 M, out 15:55. Goes on with at least +0.35 and t >= 3.0 in 2010-19 and +0.20, t >= 2.0 in 2020-26.
+- Bars otherwise as amendment 1 (+0.15 / t 3.0, then +0.10 / t 2.0, both halves above 0).
+Command: `uv run python -W ignore scripts/calm_20270101.py pair NQ ES` -> `docs/jx_runs/calm_pair_20270101.txt`
