@@ -5,6 +5,7 @@ All collections Challenge & Pro Progression What is the Pro quarterly profitabil
 What is the Pro quarterly profitability rule?
 Explains quarterly rule.
 Copy for LLM
+Pro Accounts are subject to Pro-specific consistency and profitability rules from the 31st funded day.
 Within each rolling 90-day period, the trader must generate combined realised and unrealised profit of at least 5% of the Initial Account Balance.
-The calculation includes Reward Payments already made and unrealised profit or loss. Breach results in Account Downgrade to the equivalent standard Simulated Funded Challenge Account.
+The calculation includes Reward Payments already made and unrealised profit or loss. Breach results in Account Downgrade to the equivalent standard Simulated Funded Challenge Account. All Pro benefits, including the 100% Reward Split, Pro salary entitlement, Pro commission benefit and other Pro perks, are permanently removed from that Account.
 Related Terms: Section 10.6

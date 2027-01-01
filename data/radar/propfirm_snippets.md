@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2026-12-31)
+# Prop-firm automation / country sentences (2027-01-01)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -1327,6 +1327,9 @@
 - COUNTRY: Services related to the MetaTrader 5 platform and the associated information on this website are not intended for residents or citizens of the United States, the United Arab Emirates or other restricted countries.
 - COUNTRY: Services related to the MetaTrader 5 platform and the associated information on this website are not intended for residents or citizens of the United States, the United Arab Emirates or other restricted countries.
 
+## BrightFunded — https://futures-help.brightfunded.com/en/articles/17507300-how-does-the-evaluation-work
+- AUTO: All positions are closed automatically at 4:45 PM ET , Monday to Friday.
+
 ## BrightFunded — https://futures-help.brightfunded.com/en/articles/17507316-brightplus-vs-brightcore-which-plan-is-right-for-me
 - AUTO: On both plans all positions close automatically at 4:45 PM ET.
 
@@ -1583,10 +1586,14 @@
 - AUTO: Automated Decisions 15.
 - AUTO: Automated technologies and interactions
 - AUTO: When you interact with our website and client dashboard, we may automatically collect technical data about your device, browsing behavior and usage patterns.
+- AUTO: We also use a bot-detection service that scores how likely it is that a visit comes from a real person.
 - AUTO: Next Automated Decisions
-- AUTO: We do not make decisions about you that are based solely on automated processing and that have legal or similarly significant effects on you.
+- AUTO: Apart from the checkout protections described below, we do not make decisions about you that are based solely on automated processing and that have legal or similarly significant effects on you.
+- AUTO: Our checkout has automatic protections.
+- AUTO: They can refuse an order or ask for an extra security check, for example when a visit looks like a bot, when several different cards are tried, or when a product is not available in your country.
 - AUTO: Previous Automated Decisions Next How We Use Your Data for Marketing
 - AUTO: Automated decisions – You have the right not to be subject to a decision based solely on automated processing that significantly affects you (see section 14).
+- COUNTRY: They can refuse an order or ask for an extra security check, for example when a visit looks like a bot, when several different cards are tried, or when a product is not available in your country.
 
 ## City Traders Imperium — https://citytradersimperium.com/vip-program-payout/
 - AUTO: Algorithm or system-based traders with predictable profit patterns.
@@ -1596,65 +1603,6 @@
 
 ## City Traders Imperium — https://citytradersimperium.com/what-is-drawdown-in-prop-trading/
 - AUTO: Use platform alerts or automation to lock you out.
-
-## Crypto Fund Trader — https://cryptofundtrader.com/es/faq/
-- AUTO: Esto incluye, entre otras, el trading de alta frecuencia, el scalping basado en ticks, el arbitraje de latencia o cualquier estrategia que no refleje las condiciones reales del mercado.
-- AUTO: Si queda alguna operación abierta, podrá cerrarse manualmente.
-- AUTO: Desconectar o modificar la API
-- AUTO: Está estrictamente prohibido desconectar, modificar, alterar o interferir con la conexión API asignada.
-- AUTO: Cualquier intento de desconectar o modificar la conexión API puede resultar en la suspensión inmediata de la cuenta.
-- AUTO: TIPOS DE EA PROHIBIDOS
-- AUTO: Esto incluye el uso de programas, algoritmos, bots o sistemas automatizados para ejecutar un gran número de operaciones en periodos de tiempo muy cortos.
-- AUTO: El scalping por ticks no está permitido.
-- AUTO: El scalping por ticks está prohibido, ya sea realizado manualmente o mediante un Expert Advisor, bot, script o sistema automatizado.
-- AUTO: Esto incluye el uso de bots, Expert Advisors o sistemas automatizados diseñados para aprovechar el entorno de trading simulado, los retrasos de precios, las diferencias de ejecución, la latencia o cualquier otra condición que no refleje el trading normal del mercado.
-- AUTO: Las estrategias prohibidas incluyen, entre otras, EAs de scalping de noticias, EAs de arbitraje, EAs de trading inverso entre múltiples cuentas o cualquier sistema similar diseñado para explotar la plataforma o el flujo de datos.
-- AUTO: Cómo crear una cuenta y conectar la clave API
-- AUTO: Una vez registrados, deberán generar una clave API y conectarla al panel de Crypto Fund Trader.
-- AUTO: La clave API debe permanecer activa y sin modificaciones durante todo el periodo de evaluación.
-- AUTO: Información importante sobre las claves API
-- AUTO: Una vez que una clave API y una subcuenta estén conectadas a la evaluación, no podrán editarse, eliminarse ni sustituirse.
-- AUTO: En caso de que la clave API caduque, la cuenta quedará pausada y marcada como “pendiente” hasta que se proporcione y apruebe una nueva clave válida.
-- AUTO: If any trades remain open, they may be manually closed.
-- AUTO: Una vez completes la Evaluación Break sin incumplir ninguna de las reglas aplicables, tu cuenta y actividad de trading serán revisadas manualmente por nuestro equipo.
-- AUTO: Si queda alguna operación abierta, podrá cerrarse manualmente.
-- AUTO: ¿Está permitido el copy trading en las cuentas Break?
-- AUTO: El copy trading entre diferentes traders, terceros, grupos o cuentas no relacionadas está prohibido.
-- AUTO: El copy trading o la actividad coordinada no están permitidos en la Fase Final.
-- AUTO: ¿Está permitido el copy trading en las cuentas Ascend?
-- AUTO: El copy trading entre cuentas Ascend está prohibido.
-- AUTO: Si se detecta copy trading o actividad coordinada, Crypto Fund Trader podrá retener o revocar el ticket canjeable, reiniciar o cancelar la evaluación, o tomar medidas basadas en datos internos y evidencias.
-- AUTO: Si queda alguna operación abierta, podrá cerrarse manualmente.
-
-## Crypto Fund Trader — https://cryptofundtrader.com/es/privacy-policy/
-- AUTO: Automatically collected information.
-- AUTO: will automatically retain and store such information.
-- AUTO: promotional offers, alerts, confirmations, surveys, and/or other general communication.
-
-## Crypto Fund Trader — https://cryptofundtrader.com/es/refund-policy/
-- AUTO: YOU AUTOMATICALLY LOSE YOUR RIGHT TO WITHDRAW FROM
-
-## Crypto Fund Trader — https://cryptofundtrader.com/es/terms-and-conditions/
-- AUTO: API Key and Subaccount Setup on Bybit Evaluations
-- AUTO: 3.3.1 Clients taking evaluations via Bybit must provide a dedicated API Key and Subaccount at the time of
-- AUTO: This API Key and Subaccount must remain unchanged throughout the entire evaluation process.
-- AUTO: 3.3.2 If the user deletes, modifies, or replaces their API Key or Subaccount at any time, the evaluation account
-- AUTO: will be automatically invalidated and closed.
-- AUTO: 3.3.3 If the API Key expires, the evaluation account will be marked as pending activation until a new valid API
-- AUTO: 3.3.5 The same API Key or Subaccount may not be reused across multiple evaluations.
-- AUTO: linked to a unique and exclusive Subaccount and API Key.
-- AUTO: these activities are carried out automatically without any kind of consent, consultation, or approval on your
-- AUTO: or symbol bans, prohibitions or limitations on VPS/VPN or remote access and anti-copy-trading controls.
-- AUTO: other things, copying ideas from other traders and analysts and copying trade signals from any type of trading
-- AUTO: IN ASCEND ACCOUNTS, copy trading is strictly prohibited, whether between a
-- AUTO: manually, via signals, or through automation.
-- AUTO: IN BREAK ACCOUNTS, copy trading is permitted only during the Evaluation phase and
-- AUTO: Copy trading, coordinated trading, mirrored trading, or substantially similar trading activity
-- AUTO: Copy trading or coordinated trading activity is not permitted on Break Final Stage accounts,
-- AUTO: If prohibited copy trading or coordinated activity is detected, the Provider reserves the right
-- AUTO: Once you complete the Break Evaluation without breaching any applicable rules, your account and trading activity will be manually reviewed by our team.
-- AUTO: normally automatically renewed each year.
-- COUNTRY: country or in any manner prohibited by applicable laws, restrictions, or regulations.
 
 ## Crypto Fund Trader — https://cryptofundtrader.com/faq
 - AUTO: high-frequency trading, tick scalping, latency arbitrage, or any strategy that does not reflect real market
@@ -1687,44 +1635,8 @@
 - AUTO: If copy trading or coordinated activity is detected, Crypto Fund Trader may withhold or revoke the
 - AUTO: may be manually closed.
 
-## Crypto Fund Trader — https://cryptofundtrader.com/privacy-policy/
-- AUTO: Automatically collected information.
-- AUTO: will automatically retain and store such information.
-- AUTO: promotional offers, alerts, confirmations, surveys, and/or other general communication.
-
-## Crypto Fund Trader — https://cryptofundtrader.com/refund-policy/
-- AUTO: YOU AUTOMATICALLY LOSE YOUR RIGHT TO WITHDRAW FROM
-
-## Crypto Fund Trader — https://cryptofundtrader.com/terms-and-conditions/
-- AUTO: API Key and Subaccount Setup on Bybit Evaluations
-- AUTO: 3.3.1 Clients taking evaluations via Bybit must provide a dedicated API Key and Subaccount at the time of
-- AUTO: This API Key and Subaccount must remain unchanged throughout the entire evaluation process.
-- AUTO: 3.3.2 If the user deletes, modifies, or replaces their API Key or Subaccount at any time, the evaluation account
-- AUTO: will be automatically invalidated and closed.
-- AUTO: 3.3.3 If the API Key expires, the evaluation account will be marked as pending activation until a new valid API
-- AUTO: 3.3.5 The same API Key or Subaccount may not be reused across multiple evaluations.
-- AUTO: linked to a unique and exclusive Subaccount and API Key.
-- AUTO: these activities are carried out automatically without any kind of consent, consultation, or approval on your
-- AUTO: or symbol bans, prohibitions or limitations on VPS/VPN or remote access and anti-copy-trading controls.
-- AUTO: other things, copying ideas from other traders and analysts and copying trade signals from any type of trading
-- AUTO: IN ASCEND ACCOUNTS, copy trading is strictly prohibited, whether between a
-- AUTO: manually, via signals, or through automation.
-- AUTO: IN BREAK ACCOUNTS, copy trading is permitted only during the Evaluation phase and
-- AUTO: Copy trading, coordinated trading, mirrored trading, or substantially similar trading activity
-- AUTO: Copy trading or coordinated trading activity is not permitted on Break Final Stage accounts,
-- AUTO: If prohibited copy trading or coordinated activity is detected, the Provider reserves the right
-- AUTO: Once you complete the Break Evaluation without breaching any applicable rules, your account and trading activity will be manually reviewed by our team.
-- AUTO: normally automatically renewed each year.
-- COUNTRY: country or in any manner prohibited by applicable laws, restrictions, or regulations.
-
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
-- AUTO: Fast, automated systems
-- AUTO: / 03 Automated Payout Reviews
-- AUTO: Our automated review system checks payout requests quickly and transparently
-- AUTO: Our in-house engine runs the automation and risk controls for every Day Traders account
-- AUTO: Imagine payouts backed by an automated review system : fast, seamless, and stress-free.
-- AUTO: STAY INFORMED Get updates and alerts on up-to-the-moment market conditions.
 
 ## DayTraders — https://daytraders.com/daytraders-vs-funded-next
 - AUTO: Best Firms for Scalpers
@@ -1798,6 +1710,9 @@
 - AUTO: ⚠️ Note: Auto liquidation times do not adjust automatically for daylight saving or standard time.
 - AUTO: You must update it manually as needed.
 
+## DayTraders — https://daytraders.com/help/articles/17703965-arctrader-platform-overview
+- AUTO: Copier : copy trades from a leader account to follower accounts.
+
 ## DayTraders — https://daytraders.com/help/articles/17703976-understanding-your-rtrader-pro-column-breakdown
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 
@@ -1843,6 +1758,7 @@
 - AUTO: It supports market orders, limit orders, stop orders, modifications, cancellations, and OCO brackets — all replicated automatically with sub-millisecond latency.
 - AUTO: Change limit, stop, or quantity — followers update automatically
 - AUTO: Select a leader account — the leader is automatically excluded from the follower list.
+- AUTO: Automation, AI and Trade Copiers
 
 ## DayTraders — https://daytraders.com/help/articles/17704039-disabling-alerts-and-pop-ups-in-rtrader-pro
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc.
@@ -1957,6 +1873,12 @@
 ## DayTraders — https://daytraders.com/help/articles/17704146-dt-wallet-faq
 - AUTO: If a purchase does not complete properly after wallet funds are used, the system may return the funds automatically and provide a reference number.
 
+## DayTraders — https://daytraders.com/help/articles/18671412-arctrader-troubleshooting-and-faq
+- AUTO: Copy Trading Account : this account copies another account and can't place its own orders.
+- AUTO: Does Signal trade for me?
+- AUTO: Signals are marks on the chart only.
+- AUTO: ArcTrader never places, changes or closes an order from a signal.
+
 ## DayTraders — https://daytraders.com/help/articles/18688023-consistency-rules-for-all-accounts
 - AUTO: No High-Frequency Trading
 - AUTO: Automation, AI and Trade Copiers
@@ -1991,9 +1913,6 @@
 ## DayTraders — https://daytraders.com/overnight-trading-rules-prop-firms
 - AUTO: Best Firms for Scalpers
 - AUTO: Scalpers & Day Traders
-
-## DayTraders — https://daytraders.com/prop-firm-account-scaling-explained
-- AUTO: Best Firms for Scalpers
 
 ## DayTraders — https://daytraders.com/prop-firm-consistency-rules-explained
 - AUTO: Best Firms for Scalpers
@@ -2320,9 +2239,6 @@
 ## Elite Trader Funding — https://elitetraderfunding.com/help/rithmic-data-feed-pricing-update
 - AUTO: This charge is applied per active Rithmic account and will automatically renew as part of your monthly subscription.
 - AUTO: On that date, the charge will be automatically added to your monthly subscription for each active Rithmic account.
-
-## Elite Trader Funding — https://elitetraderfunding.com/help/what-are-the-elite-funded-account-fees
-- AUTO: Note: If traders do not wish to reset a failed account, they must cancel their subscription manually to avoid further billing , as the subscription remains active even if the account is in a failed state .
 
 ## Elite Trader Funding — https://elitetraderfunding.com/help/what-if-i-fail-the-evaluation
 - AUTO: As long as your subscription is active , failed non-Fast Track evaluations receive an automatic reset at the time of monthly subscription renewal .
@@ -2977,7 +2893,7 @@
 
 ## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/905-are-all-dashboard-metrics-updated-in-real-time
 - AUTO: Key metrics may be visible in real time or near real time, but manual review rules, Risk Review flags, Challenge Phase Progression Report findings, and some payout-stage checks may not operate as real-time enforcement metrics.
-- AUTO: For example, during Challenge and Pro Challenge phases, Warning-Based and Conditional Strike findings are not issued as real-time dashboard alerts.
+- AUTO: For example, during Challenge and Pro Challenge phases, Warning-Based and Conditional Strike findings are not issued as real-time dashboard alerts unless the applicable rule expressly provides otherwis.
 
 ## Finotive Funding (CFD plan) — https://help.finotivefunding.com/en/articles/907-why-do-i-not-see-real-time-warnings-during-challenge-or-pro-challenge
 - AUTO: During Challenge and Pro Challenge phases, Finotive does not issue real-time dashboard alerts, email alerts, platform notifications, Early Soft Warnings, Formal Warnings, or Conditional Strike indicators for Warning-Based Strike or Conditional Strike rules unless the applicable rule expressly provides otherwise.
@@ -3477,24 +3393,6 @@
 - AUTO: 2.1.8 Engaging in copy trading, where trades mimic or replicate the trading activities of other traders or entities without prior authorization, is prohibited for the Provider.
 - AUTO: Should any ambiguity or question regarding intent or interpretation arise, it shall be resolved in a neutral manner and not automatically against the drafting party.
 
-## FundedNext Futures — https://fundednext.com/privacy-policy
-- AUTO: Do We Use Automated Processing, Profiling or Make Significant Decisions?
-- AUTO: Automatically Through Your Use of the Services.
-- AUTO: Depending on your jurisdiction, you may have rights of access, rectification, erasure, restriction, portability, objection, withdrawal of consent, review of certain automated decisions and to lodge a complaint, as described in Section 15.
-- AUTO: 6.2 Automatically Through Your Use of the Services
-- AUTO: We collect certain technical, device, usage, behavioural, monitoring and activity data automatically when you access or use our website, systems, platform environment, dashboards, portals, communications interfaces or other parts of the Services.
-- AUTO: We process Personal Data to send service-related communications, account notices, legal notices, operational alerts, security messages, compliance-related requests and other communications necessary for the administration or protection of the Services and our relationship with you.
-- AUTO: 7.12 Phone-Based, SMS and Automated Outreach
-- AUTO: Where permitted by applicable law, we may use the telephone number or other communication details that you provide to us to contact you regarding service matters, account administration, security, support, operational matters, programme updates, marketing communications or related outreach, including through manual, automated or AI-assisted means.
-- AUTO: timing patterns, behavioural indicators and usage signals;
-- AUTO: suspicious, irregular, prohibited or escalated activity signals; and
-- AUTO: For the avoidance of doubt, FundedNext may analyse account activity, behavioural patterns, technical signals, device associations and related data to detect direct or indirect attempts to misuse the Services, circumvent our rules, exploit the platform environment unfairly, obtain benefits improperly or interfere with the lawful and intended operation of the Services.
-- AUTO: Do We Use Automated Processing, Profiling or Make Significant Decisions?
-- AUTO: Such processing may include profiling based on technical, behavioural, transactional, usage, verification, payout, account-linkage or payment-related signals.
-- AUTO: Where applicable data protection law grants you rights in relation to decisions based solely on automated processing that produce legal or similarly significant effects, FundedNext will implement such safeguards as are required by law, which may include review procedures and, where applicable, the opportunity to request human intervention.
-- AUTO: Nothing in this Notice shall be interpreted as limiting FundedNext's right to implement reasonable and proportionate automated or semi-automated controls designed to protect the Services, prevent fraud, preserve evidence, safeguard operational integrity, manage payment or security risks, or enforce contractual restrictions and platform rules.
-- AUTO: the right to request review in relation to certain automated decisions, where applicable law so provides; and
-
 ## FundedNext Futures — https://fundednext.com/terms-of-service
 - AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
 - AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
@@ -3885,6 +3783,289 @@
 - AUTO: Copying trades from other traders, signal providers or third-party services is prohibited, even by hand.
 - AUTO: You may copy trades between your own Goat Funded Trader accounts, including between evaluation and funded accounts, by hand or with the GOAT Trade Copier in the Trader Dashboard.
 
+## Hola Prime Futures — https://holaprime.com/
+- AUTO: Is copy trading allowed?
+- AUTO: Copy trading is permitted only between Hola Prime simulated funded accounts owned by the same individual, subject to the conditions published for those accounts.
+- AUTO: Copying trades from another person, an external signal provider or an unrelated account may breach the applicable rules.
+- AUTO: Review the latest Trading Objectives or contact support before activating any copier, Expert Advisor or third-party trading tool.
+
+## Hola Prime Futures — https://holaprime.com/1-hour-payouts/
+- AUTO: Real-time risk alerts
+
+## Hola Prime Futures — https://holaprime.com/anti-money-laundering-policy/
+- AUTO: Unusual trading activities, such as high-frequency trades without financial justification, could indicate money laundering.
+
+## Hola Prime Futures — https://holaprime.com/awards/
+- AUTO: Best EA-Friendly Prop Firm
+
+## Hola Prime Futures — https://holaprime.com/faq/affiliate/affiliate-tracking-dashboard/
+- COUNTRY: Rise is not available in certain countries; you can check the countries list here .
+
+## Hola Prime Futures — https://holaprime.com/forex/
+- AUTO: A multi-asset platform offering advanced charting, technical tools, automated trading, and detailed order management.
+- AUTO: An established platform known for intuitive execution, advanced charting, and algorithmic trading capabilities.
+- AUTO: A multi-asset platform offering advanced charting, technical tools, automated trading, and detailed order management.
+- AUTO: An established platform known for intuitive execution, advanced charting, and algorithmic trading capabilities.
+
+## Hola Prime Futures — https://holaprime.com/forex/1-step-fly/
+- AUTO: Funded account does not automatically entitle you to a payout.
+
+## Hola Prime Futures — https://holaprime.com/forex/2-step-fly/
+- AUTO: Funded account does not automatically entitle you to a payout.
+
+## Hola Prime Futures — https://holaprime.com/forex/2-step-prime-challenge/
+- AUTO: EA Trading add-on is also available for MT5.
+
+## Hola Prime Futures — https://holaprime.com/forex/compare-all-plans/
+- AUTO: News Trading, Swing Trading, Swap-free, and EA trading are available as optional add-ons on applicable accounts during checkout.
+- AUTO: News Trading, Swing Trading, Swap-free, and EA trading are available as optional add-ons on applicable accounts during checkout.
+
+## Hola Prime Futures — https://holaprime.com/forex/direct-account/
+- AUTO: Can I use EAs and indicators?
+- AUTO: The EA add-on isn't available on Direct accounts - it's a challenge-account feature on MT5.
+
+## Hola Prime Futures — https://holaprime.com/forex/direct-fly/
+- AUTO: EAs Not allowed Allowed
+
+## Hola Prime Futures — https://holaprime.com/forex/faq/about-hola-prime/device-registration-compliance-policy/
+- AUTO: VPS usage is permitted only for Trade-Taking Expert Advisors (EAs) that automatically open and close trades based on predefined trading conditions.
+- AUTO: Manual trading through a VPS is not permitted.
+- COUNTRY: Access from a restricted country or region is not permitted .
+- COUNTRY: VPNs must not be used to circumvent geographical restrictions or disguise access from a restricted country or region.
+- COUNTRY: Accessing an account from a restricted country or region, whether directly, through VPN routing, or from an IP address originating from a restricted country, is strictly prohibited.
+- COUNTRY: If a trading account or user profile is found to have accessed the Hola Prime platform from a restricted country or region, the account will be terminated in accordance with our compliance policies.
+- COUNTRY: Participants are strongly advised to review the Restricted Countries List before trading to avoid any unintentional violations.
+
+## Hola Prime Futures — https://holaprime.com/forex/faq/about-hola-prime/what-is-the-maximum-capital-allocation-allowed-across-hola-prime-accounts-forex/
+- AUTO: If a trader intends to use a third-party trading robot (Expert Advisor or EA), they should be aware that other traders may be using the same EA and strategy.
+- AUTO: In cases where similar EA settings result in the maximum allocation limit being exceeded, a funded account may be denied or an existing Hola Prime (Sim.
+- COUNTRY: Traders from Nigeria, Malaysia, Indonesia, Cambodia, Israel, Thailand, Botswana, Mongolia, Kazakhstan, Jamaica, and Mozambique can access a maximum capital allocation of $90K through Classic accounts and up to $400K Proving Ground (Fly) accounts, with the overall maximum allocation capped at $400K.
+
+## Hola Prime Futures — https://holaprime.com/forex/faq/prime-consistency-program/what-is-hola-primes-prime-consistency-program/
+- AUTO: No single factor automatically leads to enrollment.
+
+## Hola Prime Futures — https://holaprime.com/forex/faq/trading-guidelines/
+- AUTO: EA, Algorithmic & Copy Trading
+
+## Hola Prime Futures — https://holaprime.com/forex/faq/trading-guidelines/prohibited-trading-practices/
+- AUTO: Manual trading through a VPS, or using VPS infrastructure for account sharing, third-party account management, coordinated trading or circumvention of Hola Prime’s rules, is not permitted.
+- AUTO: Using an Expert Advisor (EA), algorithm or trading bot to complete or pass a Challenge Account and then switching to manual trading on the corresponding Hola Prime (Sim.
+- AUTO: Switching between EA/algorithmic and manual trading, or materially changing asset classes, symbol categories, margin utilisation or overall risk exposure, is not permitted.
+- AUTO: Using Expert Advisors (EAs) and Algorithms
+- AUTO: Where this applies: EAs can be used on any plan or stage once the EA add-on has been purchased.
+- AUTO: Third-party Expert Advisors (EAs), trading bots, algorithms and automated trading systems are permitted on MT5 accounts where the EA add-on has been purchased.
+- AUTO: EAs are not available on cTrader, Match-Trader, TradeLocker, or on Sim.
+- AUTO: EAs must comply with all Hola Prime Trading Rules, and traders must customise their EA settings so their trading activity remains sufficiently distinct from that of other traders.
+- AUTO: EAs and automated systems must not be used to:
+- AUTO: Copy trades based on another person’s signals or trading activity
+- AUTO: Perform tick scalping, latency arbitrage, reverse arbitrage or hedge arbitrage
+- AUTO: Engage in HFT or use emulators/emulator-based systems
+- AUTO: Traders must declare the strategy used by their EA when their funded account is issued and must notify Hola Prime of any material change to the EA or its strategy.
+- AUTO: Accounts using identical or highly similar EA strategies or configurations may be grouped and subject to a combined maximum capital allocation.
+- AUTO: Hola Prime may also request EA details, configuration, logic or source code for review, and may deny approval of a Hola Prime account, rebalance an existing Hola Prime account, or terminate related accounts where necessary.
+- AUTO: EA source code is reviewed and approved only once.
+- AUTO: Once approved, the EA source code cannot be modified or resubmitted for further review or approval.
+- AUTO: Any EA found engaging in prohibited activity may result in account cancellation and a permanent ban, with associated fees or payments being non-refundable.
+- AUTO: Where this applies: The copy trading limits apply to all plans and stages.
+- AUTO: Copy trading is permitted between Hola Prime accounts where all participating accounts are registered to and owned by the same individual.
+- AUTO: There are no restrictions on copy trading between Challenge Accounts.
+- AUTO: Funded) Accounts, copy trading is limited to a maximum of one Master Account and one Copier Account.
+- AUTO: It will be considered copy trading and a breach of our conditions if a sizable portion of a trader's trades are identical to those of one or more other traders based on opening price, closing price, lot size, lot ratio, symbols, etc.
+- AUTO: This could also indicate group trading, signal services, passing services or any other activity that replicates trading strategies, none of which are permitted.
+- AUTO: Tick Scalping or High-Frequency Trading (HFT)
+- AUTO: Where this applies: Tick scalping and HFT are permitted in the Sim.
+- AUTO: Tick scalping and high-frequency trading (HFT) mean using sophisticated Expert Advisors, algorithms and fast communication networks to profit from small price fluctuations by executing a high volume of trades within a short time frame.
+- AUTO: By making trades extremely quickly, these algorithms can profit from even the slightest price swings, giving them an unfair edge over other traders.
+- AUTO: Trading Strategies at Hola Prime Lot Size Limits Add-Ons Policy on News Trading and Weekend Position Holding EA, Algorithmic & Copy Trading
+- COUNTRY: Using a VPN to circumvent geographical restrictions or to disguise access from a restricted country or region is not permitted.
+- COUNTRY: Multiple registrations, duplicate participation and device sharing are not permitted, and accessing an account from a restricted country or region is also not permitted.
+- COUNTRY: Accessing the account or platform from a restricted country or region, or using a VPN that routes through a restricted country, is not permitted and will lead to account termination.
+
+## Hola Prime Futures — https://holaprime.com/forex/forex-trading-rules/2-step-pro/
+- AUTO: Any trade that remains open at 15:45 EST on Friday will be automatically closed by the system and profit generated from positions closed by the system at that time will be counted in the payout.
+
+## Hola Prime Futures — https://holaprime.com/futures/prohibited-trading-practices
+- AUTO: Arbitrage or Scalping or High-Frequency Trading (HFT)
+- AUTO: Opening and closing trades within less than 3 minutes is considered tick scalping and is a prohibited trading practice at Hola Prime.
+- AUTO: Any profits generated through trades identified as prohibited tick-scalping activity will not be eligible for payout.
+- AUTO: Using Expert Advisors and algorithms
+- AUTO: It is not allowed to employ any kind of semi or fully automated trading like Bots, AI, etc.
+- AUTO: Copy trading is permitted only between your own Hola Prime Challenge and Sim.
+- AUTO: It will be deemed copy trading and a breach of our conditions if a sizable portion of a trader's trades are identical to those of one or more traders based on the following — opening price, closing price, lot size, lot ratio, symbols, etc.
+- AUTO: This could also indicate group trading, signal services, passing services, or any other activity that replicates trading strategies, which are not allowed.
+- AUTO: Ensure all trades are closed before 3:30 PM CT on Friday, or they will be automatically closed by the system, and the account will be terminated.
+- AUTO: Arbitrage or Scalping or High-Frequency Trading (HFT)
+- AUTO: Using Expert Advisors and algorithms
+- COUNTRY: Accessing the account or platform from a restricted country or region, or using a VPN that routes through a restricted country, is strictly prohibited and will lead to account termination.
+
+## Hola Prime Futures — https://holaprime.com/futures/prohibited-trading-practices/
+- AUTO: Arbitrage or Scalping or High-Frequency Trading (HFT)
+- AUTO: Opening and closing trades within less than 3 minutes is considered tick scalping and is a prohibited trading practice at Hola Prime.
+- AUTO: Any profits generated through trades identified as prohibited tick-scalping activity will not be eligible for payout.
+- AUTO: Using Expert Advisors and algorithms
+- AUTO: It is not allowed to employ any kind of semi or fully automated trading like Bots, AI, etc.
+- AUTO: Copy trading is permitted only between your own Hola Prime Challenge and Sim.
+- AUTO: It will be deemed copy trading and a breach of our conditions if a sizable portion of a trader's trades are identical to those of one or more traders based on the following — opening price, closing price, lot size, lot ratio, symbols, etc.
+- AUTO: This could also indicate group trading, signal services, passing services, or any other activity that replicates trading strategies, which are not allowed.
+- AUTO: Ensure all trades are closed before 3:30 PM CT on Friday, or they will be automatically closed by the system, and the account will be terminated.
+- AUTO: Arbitrage or Scalping or High-Frequency Trading (HFT)
+- AUTO: Using Expert Advisors and algorithms
+- COUNTRY: Accessing the account or platform from a restricted country or region, or using a VPN that routes through a restricted country, is strictly prohibited and will lead to account termination.
+
+## Hola Prime Futures — https://holaprime.com/futures/prohibited-trading-practices/futures/faq/about-hola-prime/device-registration-compliance-policy/
+- AUTO: Is copy trading allowed?
+- AUTO: Copy trading is permitted only between Hola Prime simulated funded accounts owned by the same individual, subject to the conditions published for those accounts.
+- AUTO: Copying trades from another person, an external signal provider or an unrelated account may breach the applicable rules.
+- AUTO: Review the latest Trading Objectives or contact support before activating any copier, Expert Advisor or third-party trading tool.
+
+## Hola Prime Futures — https://holaprime.com/payout-stories/payout-review-3/
+- AUTO: Jacob’s High-Frequency Strategy to capitalize on market inefficiencies
+- AUTO: Mark Travell is a dedicated forex scalper based in Irchester, Wellingborough, Great Britain, managing a $100K 2-Step Pro Forex account with Hola Prime.
+- AUTO: Cole Goodwin is a high-performance gold and indices scalper who leverages an advanced optimization routine outside the markets to lock in elite consistency inside them.
+
+## Hola Prime Futures — https://holaprime.com/payout-stories/payout-review-65/
+- AUTO: Mark Travell is a dedicated forex scalper based in Irchester, Wellingborough, Great Britain, managing a $100K 2-Step Pro Forex account with Hola Prime.
+- AUTO: Cole Goodwin is a high-performance gold and indices scalper who leverages an advanced optimization routine outside the markets to lock in elite consistency inside them.
+- AUTO: Jacob’s High-Frequency Strategy to capitalize on market inefficiencies
+
+## Hola Prime Futures — https://holaprime.com/payout-stories/payout-review-66/
+- AUTO: Mark Travell is a dedicated forex scalper based in Irchester, Wellingborough, Great Britain, managing a $100K 2-Step Pro Forex account with Hola Prime.
+- AUTO: Cole Goodwin is a high-performance gold and indices scalper who leverages an advanced optimization routine outside the markets to lock in elite consistency inside them.
+- AUTO: Jacob’s High-Frequency Strategy to capitalize on market inefficiencies
+
+## Hola Prime Futures — https://holaprime.com/payout-stories/payout-review-67/
+- AUTO: Mark Travell is a dedicated forex scalper based in Irchester, Wellingborough, Great Britain, managing a $100K 2-Step Pro Forex account with Hola Prime.
+- AUTO: Cole Goodwin is a high-performance gold and indices scalper who leverages an advanced optimization routine outside the markets to lock in elite consistency inside them.
+- AUTO: Jacob’s High-Frequency Strategy to capitalize on market inefficiencies
+
+## Hola Prime Futures — https://holaprime.com/payout-stories/payout-review-68/
+- AUTO: Mark Travell is a dedicated forex scalper based in Irchester, Wellingborough, Great Britain, managing a $100K 2-Step Pro Forex account with Hola Prime.
+- AUTO: Cole Goodwin is a high-performance gold and indices scalper who leverages an advanced optimization routine outside the markets to lock in elite consistency inside them.
+- AUTO: Jacob’s High-Frequency Strategy to capitalize on market inefficiencies
+
+## Hola Prime Futures — https://holaprime.com/payout-stories/payout-review-7/
+- AUTO: By trading smaller relative sizes on larger accounts, he removes the emotional pressure that leads to manual interference.
+- AUTO: Look for prop firms that actually copy trades of successful users; this alignment of interest ensures that the firm is incentivized to pay you out.
+- AUTO: Mark Travell is a dedicated forex scalper based in Irchester, Wellingborough, Great Britain, managing a $100K 2-Step Pro Forex account with Hola Prime.
+- AUTO: Cole Goodwin is a high-performance gold and indices scalper who leverages an advanced optimization routine outside the markets to lock in elite consistency inside them.
+- AUTO: Jacob’s High-Frequency Strategy to capitalize on market inefficiencies
+
+## Hola Prime Futures — https://holaprime.com/privacy-policy/
+- AUTO: Automatic Data Collection:
+- AUTO: We automatically collect data when you use our website or services, such as:
+- AUTO: When your data is processed automatically, you can obtain it in a structured, commonly used, and machine-readable format, and request its transfer to another data controller.
+- AUTO: Right Against Automated Decision-Making
+- AUTO: You have the right not to be subjected to decisions made solely based on automated processing, including profiling, that significantly impacts you, unless allowed by relevant law or based on your explicit consent.
+
+## Hola Prime Futures — https://holaprime.com/terms-conditions/
+- AUTO: Includes all proprietary data, trading strategies, methodologies, algorithms, market analyses, and client information belonging to the Company, regardless of the medium in which such information is stored or conveyed.
+- AUTO: The Company uses research of a variety of methods to develop educational material and educational signals, but individuals should perform their own due diligence to determine if such material is suitable for their personal investment decisions.
+- AUTO: The Company, its websites, Coaches affiliates, contractors, or employees are NOT acting as registered investment advisers, brokers, knowledgeable persons, broker dealers, or in any other capacity that would make one believe they should trade signals given by any such persons, companies, or affiliates.
+- AUTO: Manual trading through a VPS, or using VPS infrastructure for account sharing, third-party account management, coordinated trading, or circumvention of Hola Prime’s rules is strictly prohibited.
+- AUTO: Any open trades will be automatically closed, and the account will be terminated.
+- AUTO: Any open trades will be automatically closed, and the account will be temporarily disabled till following Monday.
+- AUTO: Any open trades will be automatically closed, and the account will be temporarily disabled till following Monday.
+- AUTO: Any open trades will be automatically closed, and the account will be temporarily disabled till following Monday.
+- AUTO: Any open trades will be automatically closed, and the account will be terminated.
+- AUTO: Without this add-on, holding trades during restricted periods will result in a soft breach, and trades will be automatically liquidated on Friday at 15:45 EST.
+- AUTO: Funded) Accounts only- In case of breach of above guideline, all open trades will be automatically closed by the system and the account will be disabled.
+- AUTO: Using an Expert Advisor (EA), algorithm, or trading bot to complete or pass a Challenge Account and subsequently switching to manual trading on the corresponding Hola Prime (Sim.
+- AUTO: Switching between EA/algorithmic and manual trading, or materially changing asset classes, symbol categories, margin utilisation or overall risk exposure, is strictly prohibited.
+- AUTO: 22.5 Scalping or High-Frequency Trading (HFT)
+- AUTO: It is not allowed to use sophisticated expert advisers, algorithms, and fast communication networks to profit from small price fluctuations by executing a high volume of trades within a short time frame because of its potential for market manipulation and disruptive trading activities.
+- AUTO: By making trades extremely quickly, these algorithms are able to profit from even the slightest price swings, giving them an unfair edge over other traders.
+- AUTO: These algorithms strain market liquidity by the quick influx of orders and subsequent cancellations.
+- AUTO: Consistently (as a pattern)- just opening and closing positions in less than 3 minutes to make profits without any plan, this is tick scalping and not permitted.
+- AUTO: 22.6 Using Expert Advisors (EAs) and Algorithms
+- AUTO: Third-party Expert Advisors (EAs), trading bots, algorithms, and automated trading systems are permitted only on MT5 accounts where the EA usage add-on has been purchased.
+- AUTO: EAs are not permitted on cTrader, Match-Trader, TradeLocker, or on Sim.
+- AUTO: EAs must comply with all Hola Prime Trading Rules, and traders must customize their EA settings so their trading activity remains sufficiently distinct from that of other traders.
+- AUTO: EAs and automated systems must not be used to:
+- AUTO: Copy trades based on another person’s signals or trading activity
+- AUTO: Perform tick scalping, latency arbitrage, reverse arbitrage, or hedge arbitrage
+- AUTO: Engage in HFT or use emulators/emulator-based systems
+- AUTO: Traders must declare the strategy used by their EA when their funded account is issued and must notify Hola Prime of any material change to the EA or its strategy.
+- AUTO: Accounts using identical or highly similar EA strategies or configurations may be grouped and subject to a combined maximum capital allocation.
+- AUTO: Hola Prime may also request EA details, configuration, logic, or source code for review and may deny approval of Hola prime account, rebalance existing Hola Prime account, or terminate related accounts where necessary.
+- AUTO: EA source code shall be reviewed and approved only once.
+- COUNTRY: Using a VPN to circumvent geographical restrictions or disguise access from a restricted country or region is strictly prohibited.
+- COUNTRY: Multiple registrations, duplicate participation, or device-sharing is strictly prohibited, and accessing an account from a restricted country or region is also strictly prohibited.
+- COUNTRY: Accessing the account or platform from a restricted country or region, or using a VPN that routes through a restricted country, is strictly prohibited and will lead to account termination.
+- COUNTRY: Nigeria, Malaysia, Indonesia, Cambodia, Israel, Thailand, Botswana, Mongolia, Kazakhstan, Jamaica,and Mozambique.
+- COUNTRY: Important Note: For Prime Circle members from Nigeria, Malaysia, Indonesia, Cambodia, Israel, Thailand, Botswana, Mongolia, Kazakhstan, Jamaica, and Mozambique, maximum Forex capital allocation is capped at $90K for Classic accounts and $400K for Fly accounts, with an overall combined limit of $400K.
+
+## Hola Prime Futures — https://holaprime.com/trading-rules-list/trading-rules-prohibited-trading-practices
+- AUTO: Manual trading through a VPS, or using VPS infrastructure for account sharing, third-party account management, coordinated trading, or circumvention of Hola Prime’s rules is strictly prohibited.
+- AUTO: Using an Expert Advisor (EA), algorithm, or trading bot to complete or pass a Challenge Account and subsequently switching to manual trading on the corresponding Hola Prime (Sim.
+- AUTO: Switching between EA/algorithmic and manual trading, or materially changing asset classes, symbol categories, margin utilisation or overall risk exposure, is strictly prohibited.
+- AUTO: Using Expert Advisors (EAs) and Algorithms
+- AUTO: Third-party Expert Advisors (EAs), trading bots, algorithms, and automated trading systems are permitted only on MT5 accounts where the EA usage add on has been purchased.
+- AUTO: EAs are not permitted on cTrader, Match-Trader, TradeLocker, or on Sim.
+- AUTO: EAs must comply with all Hola Prime Trading Rules, and traders must customize their EA settings so their trading activity remains sufficiently distinct from that of other traders.
+- AUTO: EAs and automated systems must not be used to:
+- AUTO: Copy trades based on another person’s signals or trading activity
+- AUTO: Perform tick scalping, latency arbitrage, reverse arbitrage, or hedge arbitrage
+- AUTO: Engage in HFT or use emulators/emulator-based systems
+- AUTO: Traders must declare the strategy used by their EA when their funded account is issued and must notify Hola Prime of any material change to the EA or its strategy.
+- AUTO: Accounts using identical or highly similar EA strategies or configurations may be grouped and subject to a combined maximum capital allocation.
+- AUTO: Hola Prime may also request EA details, configuration, logic, or source code for review and may deny approval of Hola prime account, rebalance existing Hola Prime account, or terminate related accounts where necessary.
+- AUTO: EA source code shall be reviewed and approved only once.
+- AUTO: Once approved, the EA source code cannot be modified or resubmitted for further review or approval.
+- AUTO: Any EA found engaging in prohibited activity may result in account cancellation and permanent ban, with associated fees or payments being non-refundable.
+- AUTO: Copy trading is permitted between Hola Prime accounts only where all participating accounts are registered to and owned by the same individual.
+- AUTO: There are no restrictions on copy trading between Challenge Accounts.
+- AUTO: Funded) Accounts, copy trading is restricted to a maximum of one Master Account and one Copier Account.
+- AUTO: It will be deemed copy trading and a breach of our conditions if a sizable portion of a trader's trades are identical to those of one or more traders based on the following — opening price, closing price, lot size, lot ratio, symbols, etc.
+- AUTO: This could also indicate group trading, signal services, passing services, or any other activity that replicates trading strategies, all of which are strictly prohibited across all account types, including Fly Accounts.
+- AUTO: Tick Scalping or High-Frequency Trading (HFT)
+- AUTO: It is not allowed to use sophisticated expert advisers, algorithms, and fast communication networks to profit from small price fluctuations by executing a high volume of trades within a short time frame because of its potential for market manipulation and disruptive trading activities.
+- AUTO: By making trades extremely quickly, these algorithms are able to profit from even the slightest price swings, giving them an unfair edge over other traders.
+- AUTO: These algorithms strain market liquidity by the quick influx of orders and subsequent cancellations.
+- AUTO: Using Expert Advisors (EAs) and Algorithms
+- AUTO: Tick Scalping or High-Frequency Trading (HFT)
+- COUNTRY: Using a VPN to circumvent geographical restrictions or disguise access from a restricted country or region is strictly prohibited.
+- COUNTRY: Multiple registrations, duplicate participation, or device-sharing is strictly prohibited, and accessing an account from a restricted country or region is also strictly prohibited.
+- COUNTRY: Accessing the account or platform from a restricted country or region, or using a VPN that routes through a restricted country, is strictly prohibited and will lead to account termination.
+
+## Hola Prime Futures — https://holaprime.com/trading-rules-list/trading-rules-prohibited-trading-practices/
+- AUTO: Manual trading through a VPS, or using VPS infrastructure for account sharing, third-party account management, coordinated trading, or circumvention of Hola Prime’s rules is strictly prohibited.
+- AUTO: Using an Expert Advisor (EA), algorithm, or trading bot to complete or pass a Challenge Account and subsequently switching to manual trading on the corresponding Hola Prime (Sim.
+- AUTO: Switching between EA/algorithmic and manual trading, or materially changing asset classes, symbol categories, margin utilisation or overall risk exposure, is strictly prohibited.
+- AUTO: Using Expert Advisors (EAs) and Algorithms
+- AUTO: Third-party Expert Advisors (EAs), trading bots, algorithms, and automated trading systems are permitted only on MT5 accounts where the EA usage add on has been purchased.
+- AUTO: EAs are not permitted on cTrader, Match-Trader, TradeLocker, or on Sim.
+- AUTO: EAs must comply with all Hola Prime Trading Rules, and traders must customize their EA settings so their trading activity remains sufficiently distinct from that of other traders.
+- AUTO: EAs and automated systems must not be used to:
+- AUTO: Copy trades based on another person’s signals or trading activity
+- AUTO: Perform tick scalping, latency arbitrage, reverse arbitrage, or hedge arbitrage
+- AUTO: Engage in HFT or use emulators/emulator-based systems
+- AUTO: Traders must declare the strategy used by their EA when their funded account is issued and must notify Hola Prime of any material change to the EA or its strategy.
+- AUTO: Accounts using identical or highly similar EA strategies or configurations may be grouped and subject to a combined maximum capital allocation.
+- AUTO: Hola Prime may also request EA details, configuration, logic, or source code for review and may deny approval of Hola prime account, rebalance existing Hola Prime account, or terminate related accounts where necessary.
+- AUTO: EA source code shall be reviewed and approved only once.
+- AUTO: Once approved, the EA source code cannot be modified or resubmitted for further review or approval.
+- AUTO: Any EA found engaging in prohibited activity may result in account cancellation and permanent ban, with associated fees or payments being non-refundable.
+- AUTO: Copy trading is permitted between Hola Prime accounts only where all participating accounts are registered to and owned by the same individual.
+- AUTO: There are no restrictions on copy trading between Challenge Accounts.
+- AUTO: Funded) Accounts, copy trading is restricted to a maximum of one Master Account and one Copier Account.
+- AUTO: It will be deemed copy trading and a breach of our conditions if a sizable portion of a trader's trades are identical to those of one or more traders based on the following — opening price, closing price, lot size, lot ratio, symbols, etc.
+- AUTO: This could also indicate group trading, signal services, passing services, or any other activity that replicates trading strategies, all of which are strictly prohibited across all account types, including Fly Accounts.
+- AUTO: Tick Scalping or High-Frequency Trading (HFT)
+- AUTO: It is not allowed to use sophisticated expert advisers, algorithms, and fast communication networks to profit from small price fluctuations by executing a high volume of trades within a short time frame because of its potential for market manipulation and disruptive trading activities.
+- AUTO: By making trades extremely quickly, these algorithms are able to profit from even the slightest price swings, giving them an unfair edge over other traders.
+- AUTO: These algorithms strain market liquidity by the quick influx of orders and subsequent cancellations.
+- AUTO: Using Expert Advisors (EAs) and Algorithms
+- AUTO: Tick Scalping or High-Frequency Trading (HFT)
+- COUNTRY: Using a VPN to circumvent geographical restrictions or disguise access from a restricted country or region is strictly prohibited.
+- COUNTRY: Multiple registrations, duplicate participation, or device-sharing is strictly prohibited, and accessing an account from a restricted country or region is also strictly prohibited.
+- COUNTRY: Accessing the account or platform from a restricted country or region, or using a VPN that routes through a restricted country, is strictly prohibited and will lead to account termination.
+
+## Hola Prime Futures — https://holaprime.com/trading-rules-list/trading-rules-prohibited-trading-practices/forex/faq/about-hola-prime/device-registration-compliance-policy/
+- AUTO: Is copy trading allowed?
+- AUTO: Copy trading is permitted only between Hola Prime simulated funded accounts owned by the same individual, subject to the conditions published for those accounts.
+- AUTO: Copying trades from another person, an external signal provider or an unrelated account may breach the applicable rules.
+- AUTO: Review the latest Trading Objectives or contact support before activating any copier, Expert Advisor or third-party trading tool.
+
 ## HyroTrader — https://hyrotrader.com/
 - AUTO: No API setup HyroTrader's own trading platform, with no exchange account needed.
 - AUTO: Connected By API Connect your own Bybit demo account and trade your challenge directly on Bybit.
@@ -4067,42 +4248,94 @@
 ## HyroTrader — https://hyrotrader.com/uk/evaluations/
 - AUTO: Якщо ви обираєте Bybit, підключіть свій біржовий акаунт через безпечний API.
 
+## Legends Trading — https://legendstrading.com/
+- AUTO: Rules Payouts App review Hyperliquid prop firms Hyperliquid app Copy trading Referral code How to start FAQ Risk Privacy Terms © Legends Trading LLC · since 2020
+
+## Legends Trading — https://legendstrading.com/10-dollar-funded-account
+- AUTO: Hyperliquid copy trading How copying a trader works, what it costs, and what to check first.
+- AUTO: Hyperliquid copy trading
+- COUNTRY: Not available in the United Kingdom or sanctioned countries.
+
 ## Legends Trading — https://legendstrading.com/crypto-prop-firm-no-evaluation
-- AUTO: Legend.trade app review The app's fees, deposits, copy trading and free accounts.
+- AUTO: Hyperliquid copy trading How copying a trader works, what it costs, and what to check first.
+- AUTO: Hyperliquid copy trading
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Legends Trading — https://legendstrading.com/faq
 - AUTO: You can sign up to Legend with Google, X, Telegram, email or a passkey, and Legend creates a wallet for you automatically.
+- AUTO: Hyperliquid copy trading
+- COUNTRY: Not available in the United Kingdom or sanctioned countries.
+
+## Legends Trading — https://legendstrading.com/free-crypto-funded-account
+- AUTO: Hyperliquid copy trading How copying a trader works, what it costs, and what to check first.
+- AUTO: Hyperliquid copy trading
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Legends Trading — https://legendstrading.com/funded-accounts
+- AUTO: Hyperliquid copy trading
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Legends Trading — https://legendstrading.com/get-started
 - AUTO: Legend sets up a wallet for you automatically, so you don't need any crypto experience to get this far.
+- AUTO: Hyperliquid copy trading
+- COUNTRY: Not available in the United Kingdom or sanctioned countries.
+
+## Legends Trading — https://legendstrading.com/hyperliquid-copy-trading
+- AUTO: Hyperliquid Copy Trading: How It Works, What It Costs
+- AUTO: Home / Hyperliquid copy trading Hyperliquid
+- AUTO: Hyperliquid copy trading
+- AUTO: Vaults vs copy trading
+- AUTO: Copy trading vs a funded account
+- AUTO: Does Hyperliquid have copy trading?
+- AUTO: What does copy trading on Hyperliquid cost?
+- AUTO: Can I lose money copy trading?
+- AUTO: Can I copy trades on a funded account?
+- AUTO: Legend trading app review The app's fees, deposits, copy trading and free accounts.
+- AUTO: Hyperliquid copy trading
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Legends Trading — https://legendstrading.com/hyperliquid-funded-account
+- AUTO: See Hyperliquid on iPhone and Android and how Hyperliquid copy trading works .
+- AUTO: Hyperliquid copy trading
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Legends Trading — https://legendstrading.com/legend-capital-payouts
 - AUTO: A flagged request goes to manual review, which takes longer.
+- AUTO: Hyperliquid copy trading
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Legends Trading — https://legendstrading.com/legend-capital-review
 - AUTO: Fast trading and short holding periods aren't banned on their own, and automated trading is allowed through Legend's supported Capital API.
 - AUTO: Most are meant to clear quickly; flagged ones go to manual review.
 - AUTO: Its stated goal is near-instant payment after the check, but it doesn't guarantee a payment time, and flagged requests go to manual review.
-- AUTO: Legend.trade app review The app's fees, deposits, copy trading and free accounts.
+- AUTO: Legend trading app review The app's fees, deposits, copy trading and free accounts.
+- AUTO: Hyperliquid copy trading
 - COUNTRY: Not available in the UK (we don't send UK visitors) or in sanctioned countries.
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Legends Trading — https://legendstrading.com/legend-capital-rules
 - AUTO: Can I use bots or automated trading?
 - AUTO: + Yes, through Legend's supported Capital API endpoints, under the same limits as manual trading.
+- AUTO: Hyperliquid copy trading
+- COUNTRY: Not available in the United Kingdom or sanctioned countries.
+
+## Legends Trading — https://legendstrading.com/legend-trade-review
+- AUTO: Legend is a phone and web app for trading crypto perpetuals on Hyperliquid, with trader rankings, copy trading and funded accounts built in.
+- AUTO: Where Web (app.legend.trade), iPhone, Android and a Telegram bot
+- AUTO: Legend's fee 0.05% per trade (0.10% for copy trading), plus Hyperliquid's fee
+- AUTO: Copy trading $50 to $100,000 per trader you copy
+- AUTO: Legend's platform fee (its “builder fee”): 0.05% of the trade's size on perpetuals, and 0.10% on orders placed by copy trading.
+- AUTO: Our Hyperliquid copy trading guide has a worked example of the costs and what to check on a trader's profile first.
+- AUTO: Rewards aren't automatic: open Volume Quests on the desktop web and claim them in order.
+- AUTO: The Telegram bot lets you trade, track positions and set alerts without opening the app.
+- AUTO: Legend is a polished way into Hyperliquid, especially on a phone, and its copy trading, clans and free accounts from Volume Quests are things the bare exchange doesn't offer.
+- AUTO: + Each trade pays Hyperliquid's own trading fee plus Legend's platform fee (its builder fee): 0.05% of the trade's size on perpetuals, or 0.10% on trades placed by copy trading.
+- AUTO: Legend is an app on top of it that adds an easier sign-up, phone apps, trader rankings, copy trading, clans, chat and Legend Capital funded accounts.
+- AUTO: Hyperliquid copy trading
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Legends Trading — https://legendstrading.com/terms
+- AUTO: Hyperliquid copy trading
 - COUNTRY: Not available in the United Kingdom or sanctioned countries.
 
 ## Lucid Trading — https://support.lucidtrading.com/en/articles/11404620-simulated-account-fees
@@ -4367,7 +4600,6 @@
 
 ## MyFundedFutures — https://help.myfundedfutures.com/en/articles/8528337-connecting-to-different-platforms-at-mffu
 - AUTO: Activate Live Data : Once the agreement is signed, your trading account will automatically update, granting you access to live market data.
-- AUTO: Copy Trading at MyFundedFutures
 
 ## MyFundedFutures — https://help.myfundedfutures.com/en/articles/8694840-balancing-freedom-and-responsibility-consistency-for-sim-funded-pro-accounts-at-mffu
 - AUTO: Steering Clear of Dollar-Cost Averaging and High-Frequency Trading : Unless these strategies align with your goals, focus on an approach that matches your risk tolerance and trading style.

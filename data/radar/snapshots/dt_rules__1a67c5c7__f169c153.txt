@@ -1,0 +1,123 @@
+ArcTrader Troubleshooting and FAQ | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Skip to main content
+Home About Products English Español English
+Search ⌘ K
+Evaluation Accounts
+Pro Accounts
+General
+Intraday Trail Accounts
+Static Accounts
+EOD Trail Account
+S2F (Straight-to-Sim-Funded) Accounts
+Live & S2L Program
+Platforms
+General Platform information
+ArcTrader
+ArcTrader Platform Overview
+How to Sign into ArcTrader
+Multiple-Chart Layouts in ArcTrader
+Buy/Sell Buttons and Bid/Ask Lines
+Chart Trading
+Depth of Market
+Market, Limit, and Stop Orders
+Order Ticket
+Take Profit and Stop Loss
+Account Manager
+Details Widget
+News Widget
+ArcTrader Crypto Demo Account
+Using ArcTrader on Your Phone
+Hotkeys in ArcTrader
+Chart Tools in ArcTrader
+Settings: Display and Order Confirmations
+Settings: Streamer Mode
+Signal in ArcTrader
+Stats in ArcTrader
+Trade Copier in ArcTrader
+ArcTrader on Phone and Tablet
+ArcTrader Troubleshooting and FAQ
+Contract Rolls in ArcTrader
+Managing Orders and Positions in ArcTrader
+Settings: Risk Limits and Position Brackets
+NQ Basics: Ticks, Points and Dollars
+How to Add ArcTrader to Your Home Screen
+ATAS
+Bookmap
+Finamark
+Onyx
+Jigsaw
+MotiveWave
+NinjaTrader
+Quantower
+Rithmic & R | Trader Pro
+Sierra Charts
+Wealthcharts
+VolFix
+Trading Rules and Guidelines
+Affiliate Program
+Agreements and Disclaimers
+All Collections Platforms ArcTrader ArcTrader Troubleshooting and FAQ ArcTrader Troubleshooting and FAQ
+Answers to the most common ArcTrader questions: market hours, login, refused orders, hotkeys, locked accounts and more.
+Updated today
+Copy for LLM
+Quick answers to the questions traders ask most about ArcTrader. If yours isn't here, see Still stuck? at the end.
+​
+Market hours
+When can I trade? Futures trade from Sunday 6:00 PM ET to Friday 5:00 PM ET, with a daily break from 5:00 PM to 6:00 PM ET, and are closed on exchange holidays. Crypto (BTC, ETH) trades every day.
+Does ArcTrader close my positions at the end of the day? Yes. ArcTrader closes all open positions at 4:55 PM ET every trading day, so you can't hold positions overnight or over the weekend. Close them yourself before 4:55 PM ET if you want to choose your exit.
+Does ArcTrader have Level 2 market data? No. Level 2 (market depth) data isn't available on ArcTrader, and there's no add-on for it.
+The chart is empty and says the market is closed. A notice in the bottom left corner says when futures trading opens again. It goes away by itself when the market opens. Orders are refused with Market Closed until then.
+I see "Market data delayed" or "Market data outage". Live prices stopped arriving, so trading is paused until they return. After a real outage, your account is reviewed and losses caused by the outage are restored. The message goes away by itself when prices come back.
+Logging in
+"Your session ended. Please log in again." Your session ended, for example after a long time away or because you signed in somewhere else. Sign in as usual.
+​
+"We couldn't load your instruments." Click Log in again and sign in. If you see Instrument list unavailable. Retrying... , ArcTrader can't reach the server and keeps trying by itself. Check your internet connection. If it doesn't clear after a minute, press F5 and sign in again.
+​
+"Market data is open on another device." Your market data runs on one device at a time. Click Move market data here to use this one. A phone with ArcTrader on its home screen counts as its own device.
+​
+I can't log in at all. Check that you picked the right system on the sign-in page (ArcTrader, Rithmic or Crypto) and that your account is active. See How to Sign into ArcTrader .
+Orders
+My order was refused. The message says why:
+Market Closed : trading is closed for this market right now.
+Price Not on Tick : the price isn't on the symbol's price steps. For NQ, use a price ending in .00, .25, .50 or .75.
+Price Too Far From Market : the price is too far from the current market.
+Nothing to Close : you have no position to close. It may already have closed, for example through your take profit.
+Position Limit : the order would make your position bigger than allowed.
+Daily Loss Limit : today's loss limit is reached. New positions are blocked until the next session.
+Copy Trading Account : this account copies another account and can't place its own orders.
+Contract Rolled : this contract is no longer the front month. You can only close it. See Contract Rolls in ArcTrader .
+Complete Your Profile : your profile is missing details. Click Complete profile and fill them in.
+The BUY and SELL buttons sent an order without asking. One-click trading is on by default. To confirm every order first, turn on Show order confirmations in Settings > Display .
+​
+"No reply from the server yet. Check Orders before trying again." Don't send the order again. Open the Orders tab and check whether it arrived.
+I couldn't close my 6J (or another quiet market) trade. Closing works whenever the market is quoting. If no price arrived for 3 seconds, try again a moment later.
+My contract disappeared. It rolled to the next month. It still shows in Positions as close only. Close it with the × or Flatten All. See Contract Rolls in ArcTrader .
+​
+Accounts and limits
+I can't place orders on one of my accounts. The account may be paused, closed or breached, or it may be a copier follower. The Status figure in Account Manager and the message tell you which.
+Trading is locked for the rest of the day. You reached a daily loss limit, the firm's or your own. New positions are blocked until the next session. Closing still works.
+How do I see a position's profit in dollars? The position line on the chart and the Open P&L column in Positions show it.
+Hotkeys and chart
+My hotkey does nothing. Check that Hotkeys on is switched on in Settings > Hotkeys , that you're on the trading screen, and that you aren't typing in a box. Hotkeys don't work on a phone.
+"Chart history unavailable." The chart couldn't load past bars. Click Retry . Quotes and orders aren't affected.
+My chart layout is gone on another computer. Saved layouts are kept in the browser you made them in. Your settings and hotkeys follow your login, but layouts don't.
+Does Signal trade for me? No. Signals are marks on the chart only. ArcTrader never places, changes or closes an order from a signal.
+Still stuck?
+Press F5 to reload the ArcTrader page. Most display problems clear with a reload.
+If that doesn't help, press Ctrl+Shift+R (Cmd+Shift+R on Mac) for a hard refresh, or log out and back in.
+Contact support with your account number, the time it happened, the symbol, and a screenshot of any message.
+Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
+Related Articles
+Depth of Market
+Chart Trading
+ArcTrader Platform Overview
+Onyx Platform FAQ (Rithmic-Powered)
+Trading Hours, Holidays and Overnight Positions
+On this page
+Market hours
+Logging in
+Orders
+Accounts and limits
+Hotkeys and chart
+Still stuck?

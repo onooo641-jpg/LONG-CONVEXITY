@@ -171,9 +171,11 @@ What you expected vs. what happened
 Account names (leader and followers)
 Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction
 Related Articles
+ArcTrader Platform Overview
 Trade Copier – Onyx
 Connect to Onyx: Step-by-Step Setup
 rTrader Pro Copier
+Automation, AI and Trade Copiers
 On this page
 What Is Trade Copier?
 Who Is This For?

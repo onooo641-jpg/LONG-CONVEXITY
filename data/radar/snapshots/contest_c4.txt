@@ -17,14 +17,14 @@ Audit
 Monetrix Yield layer for Hyperliquid, engineered to maximize capital efficiency by funneling all of Hyperliquid's yield sources into one stablecoin. It's the liquid entry point to capture full economic upside of the ecosystem through a unified, composable asset.
 Hyperliquid
 Solidity
-24 Apr 8:00 PM - 04 May 8:00 PM
+24 Apr 2026 8:00 PM - 04 May 2026 8:00 PM
 $22,000 in USDC
 Completed
 Audit
 K2 K2 brings sophisticated DeFi lending to Stellar through pooled, isolated, and gated markets. Built for RWAs, AI agents, and institutions, with an integrated UI and real-time risk dashboards.
 Stellar
 Rust
-17 Apr 8:00 PM - 27 May 8:00 PM
+17 Apr 2026 8:00 PM - 27 May 2026 8:00 PM
 $135,000 in USDC
 Completed
 Mitigation review
@@ -32,47 +32,47 @@ MR
 Intuition Mitigation Review The decentralized language protocol, knowledge network, & native blockchain for InfoFi - unlocking the next generation of the internet. Powered by $TRUST.
 EVM
 Solidity
-02 Apr 8:00 PM - 06 Apr 8:00 PM
+02 Apr 2026 8:00 PM - 06 Apr 2026 8:00 PM
 $4,000 in USDC
 Completed
 Audit
 LayerZero - Stellar endpoint LayerZero x Stellar integration
 Stellar
 Rust
-01 Apr 8:00 PM - 14 Apr 8:00 PM
+01 Apr 2026 8:00 PM - 14 Apr 2026 8:00 PM
 $101,000 in USDC
 Completed
 Mitigation review
 MR
 Swafe Mitigation Review: Round 2 No passwords. No backup phrases. No trusted companies. Swafe protects your access — securely, privately, and on your terms.
-30 Mar 8:00 PM - 01 Apr 8:00 PM
+30 Mar 2026 8:00 PM - 01 Apr 2026 8:00 PM
 $12,000 in USDC
 Completed
 Mitigation review
 MR
 Swafe Mitigation Review No passwords. No backup phrases. No trusted companies. Swafe protects your access — securely, privately, and on your terms.
-20 Mar 8:00 PM - 24 Mar 8:00 PM
+20 Mar 2026 8:00 PM - 24 Mar 2026 8:00 PM
 $12,000 in USDC
 Completed
 Audit
 Chainlink Payment Abstraction V2 Payment Abstraction is onchain infrastructure that enables users to pay for Chainlink services in their preferred form of payment, which is then programmatically converted to LINK.
 EVM
 Solidity
-18 Mar 8:00 PM - 27 Mar 8:00 PM
+18 Mar 2026 8:00 PM - 27 Mar 2026 8:00 PM
 $65,000 in USDC
 Completed
 Audit
 Intuition The decentralized language protocol, knowledge network, & native blockchain for InfoFi - unlocking the next generation of the internet. Powered by $TRUST.
 EVM
 Solidity
-04 Mar 8:00 PM - 09 Mar 8:00 PM
+04 Mar 2026 8:00 PM - 09 Mar 2026 8:00 PM
 $17,500 in USDC
 Completed
 Audit
 Injective Peggy Bridge Injective is a lightning fast interoperable layer one blockchain optimized for building premier Web3 finance applications. Injective provides developers with powerful plug-and-play modules for creating unmatched dApps.
 Cosmos
 GO
-25 Feb 8:00 PM - 17 Mar 8:00 PM
+25 Feb 2026 8:00 PM - 17 Mar 2026 8:00 PM
 $105,500 in USDC
 Completed
 Mitigation review
@@ -80,7 +80,7 @@ MR
 Panoptic: Next Core Mitigation Review: Round 2 Panoptic is a DeFi options protocol designed to enhance LPing and trading. It transforms Uniswap LP positions into onchain options, enabling traders to access liquidity in a new, flexible way.
 EVM
 Solidity
-23 Feb 8:00 PM - 25 Feb 8:00 PM
+23 Feb 2026 8:00 PM - 25 Feb 2026 8:00 PM
 $6,000 in USDC (all rounds)
 Completed
 Mitigation review
@@ -88,28 +88,28 @@ MR
 Panoptic: Next Core Mitigation Review Panoptic is a DeFi options protocol designed to enhance LPing and trading. It transforms Uniswap LP positions into onchain options, enabling traders to access liquidity in a new, flexible way.
 EVM
 Solidity
-13 Feb 8:00 PM - 18 Feb 8:00 PM
+13 Feb 2026 8:00 PM - 18 Feb 2026 8:00 PM
 $6,000 in USDC
 Completed
 Audit
 Jupiter Lend Earn Yield, Borrow Assets, Maximize Returns. Better for Borrowers, Simpler for Lenders.
 Solana
 Rust
-12 Feb 8:00 PM - 13 Mar 8:00 PM
+12 Feb 2026 8:00 PM - 13 Mar 2026 8:00 PM
 $107,000 in USDC
 Completed
 Audit
 Olas Olas enables everyone to own and monetize their AI agents. It is the platform for true co-ownership of AI. Powered by the OLAS Token.
 EVM
 Solidity
-22 Jan 8:00 PM - 09 Feb 8:00 PM
+22 Jan 2026 8:00 PM - 09 Feb 2026 8:00 PM
 $62,000 in USDC
 Completed
 Audit
 Panoptic: Next Core Panoptic is a DeFi options protocol designed to enhance LPing and trading. It transforms Uniswap LP positions into onchain options, enabling traders to access liquidity in a new, flexible way.
 EVM
 Solidity
-19 Dec 2025 8:00 PM - 07 Jan 8:00 PM
+19 Dec 2025 8:00 PM - 07 Jan 2026 8:00 PM
 $56,000 in USDC
 Completed
 Audit
@@ -117,7 +117,7 @@ Rujira Rujira is building the App Layer on THORChain, providing a fully integrat
 THORChain
 Cosmos
 Rust
-16 Dec 2025 8:00 PM - 16 Jan 8:00 PM
+16 Dec 2025 8:00 PM - 16 Jan 2026 8:00 PM
 $40,000 in USDC
 Completed
 Audit

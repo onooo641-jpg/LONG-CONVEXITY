@@ -6,5 +6,5 @@ Can the Dashboard change over time?
 Explains product iteration.
 Copy for LLM
 Yes. Finotive may amend, suspend, limit, withdraw, replace, or modify Dashboard features, account metrics, monitoring, tooltips, UI, and account tools at any time.
-Changes may apply prospectively unless compliance, legal, risk, fraud, system integrity, or security reasons require immediate application.
+Changes apply prospectively unless compliance, legal, risk, fraud, system integrity, or security reasons require immediate application.
 Related Terms: Sections 1.7 and 21.1

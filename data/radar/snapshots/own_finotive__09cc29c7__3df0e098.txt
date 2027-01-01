@@ -4,7 +4,7 @@ Powered by
 All collections Instant Account Instant Account: Complete Guide
 Instant Account: Complete Guide
 Copy for LLM
-Instant Accounts skip the evaluation phase entirely. You trade a funded account from day one, right after purchase and KYC. This article covers everything you need to know in one place.
+Instant Accounts have no evaluation phase. You can start trading a funded account right after purchase. You only need to complete KYC before requesting your first payout. This article covers everything you need to know in one place.
 Key Benefits
 • No evaluation phase. You are funded from day one.
 • No activation fee.
@@ -48,9 +48,9 @@ $8,000
 Daily Drawdown (Soft Breach):
 Daily Drawdown is a Soft Breach. Exceeding it on a single day closes your open positions for  the day but does not fail your account. Max Drawdown is a Hard Breach. Exceeding it closes the account immediately.
 Maximum Drawdown (Hard Breach):
-Max Drawdown trails on an intraday basis: the floor follows your highest equity point reached during the trading day, including open unrealised profit, not just your end of day balance. Example: on a $50,000 account, if your equity climbs to $53,000 intraday, your drawdown floor will trail up to 50,500.
+Max Drawdown trails on an intraday basis: the floor follows your highest equity point reached during the trading day, including open unrealised profit, not just your end of day balance. Example: on a $50,000 account, if your equity climbs to $51,000 intraday, your drawdown floor will trail up to 48,500.
 Consistency Rule
-The Consistency Rule on Instant Accounts is 20%, which means your single day profit can’t be greater than 20% of your overall profit.
+The Consistency Rule on Instant Accounts is 20%, which means no single day's profit can be more than 20% of your profit in the current payout cycle.
 Payouts
 To request a payout on an Instant Account, all of the following must be true:
 • Payout Milestone reached for your account size (see table above). This must be re-achieved for every subsequent Payout Request.

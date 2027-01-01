@@ -7,4 +7,7 @@ Explains Pro consistency.
 Copy for LLM
 Pro Accounts are subject to Pro-specific consistency and profitability rules from the 31st funded day.
 Weekly trade count and instrument volume must remain within +/-25% of the averages recorded during both the Pro Challenge phase and the first 30 funded days. Top five instruments by traded volume and Other instruments must also remain within +/-25% of historical allocation.
+See also:
+Pro quarterly profitability rule
+What happens if I breach a Pro rule?
 Related Terms: Section 10.6

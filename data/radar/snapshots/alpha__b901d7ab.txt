@@ -1,5 +1,5 @@
 OPS 003: Static Drawdown, No Consistency Rule | Alpha Futures
-OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35
+OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 25K, $160.30 with DAILY New 25K, $160.30
 Buy now
 OPS 003 Static Sold out
 OPS 002 Daily
@@ -56,6 +56,8 @@ More from Alpha OPS
 OPS 002
 $230.30 Normally $329 one-time fee
 A 50K evaluation for experienced traders.
+25K New $160.30 Normally $229
+50K $230.30 Normally $329
 Daily requests
 End-of-day drawdown
 One-time fee
@@ -67,6 +69,7 @@ Evaluation
 Profit target 8% ($4,000)
 Max loss 3.5% end of day ($1,750)
 Daily Loss Guard None
+Reset $209
 Minimum days 3
 Consistency 40%
 Max size 3 minis or 30 micros
@@ -82,6 +85,7 @@ Consistency None
 Accounts Up to 3
 View Qualified Rules
 Buy now · $230.30
+Coming soon
 Sold out
 Sold out
 OPS 001

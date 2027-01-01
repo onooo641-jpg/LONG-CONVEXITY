@@ -6,7 +6,8 @@ What are the minimum Reward Payment Request amounts?
 Important minimum table.
 Copy for LLM
 Minimum Reward Payment Request rules depend on account type. Account-specific sections of the Terms state the following rules.
-Account typeMinimum Reward Payment Request
+Account type
+Minimum Reward Payment Request
 Instant Funding Standard, Instant Funding Lite, and any Instant Funding variant
 1% of Initial Account balance
 2-Step Challenge-Funded

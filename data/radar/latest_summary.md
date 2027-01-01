@@ -1,71 +1,71 @@
-# Radar summary 2026-12-31
+# Radar summary 2027-01-01
 
 Baseline date: 2026-11-21
 
 ## Counts
-- S2 protocols: 9412
-- S1 reward pools: 1401
-- S3 Merkl live: 766
-- S4 governance hits: 61
-- pages fetched ok: 2389
-- pages total: 2463
-- candidates surviving to ranking: 82
-- of which all five filter parts verified: 18
-- near-miss rows total: 46301
+- S2 protocols: 9419
+- S1 reward pools: 1415
+- S3 Merkl live: 793
+- S4 governance hits: 60
+- pages fetched ok: 2464
+- pages total: 2538
+- candidates surviving to ranking: 83
+- of which all five filter parts verified: 17
+- near-miss rows total: 47080
 
 ## Near-miss by stage/reason (top)
 
-- first_pass / below threshold: 44621
-- quality / DefiLlama outlier flag: 496
-- filter / F4 price exposure, needs hedge; F5 TVL < $1,000,000: 397
-- filter / F4 price exposure, needs hedge: 216
-- filter / F5 TVL < $1,000,000: 175
-- deep / F1 reward not persistent: 72
-- deep / F2 not long-lived: 71
-- quality / implausible APR > 1000%: 65
+- first_pass / below threshold: 45384
+- quality / DefiLlama outlier flag: 498
+- filter / F4 price exposure, needs hedge; F5 TVL < $1,000,000: 398
+- filter / F4 price exposure, needs hedge: 217
+- filter / F5 TVL < $1,000,000: 176
+- deep / F1 reward not persistent: 74
+- deep / F2 not long-lived: 73
+- quality / implausible APR > 1000%: 66
 - filter / F3 single pool/venue on one chain (no reused setup); F4 price exposure: 19
-- gone / disappeared from source (last seen 2026-12-13): 8
 - gone / disappeared from source (last seen 2026-12-03): 8
+- gone / disappeared from source (last seen 2026-12-13): 8
 - gone / disappeared from source (last seen 2026-12-21): 8
-- gone / disappeared from source (last seen 2026-11-25): 7
 - gone / disappeared from source (last seen 2026-12-08): 7
-- gone / disappeared from source (last seen 2026-12-14): 6
+- gone / disappeared from source (last seen 2026-11-25): 7
+- gone / disappeared from source (last seen 2026-12-04): 6
 
 ## Top 25 by money per competitor (reward APR on competing capital)
 
 | venue | chain | what pays | $/day | capital | reward APR % | F1 | F2 | stable | new | Malaysia |
 |---|---|---|---|---|---|---|---|---|---|---|
-| morpho-blue | Arbitrum | SARGT nan reward tokens ['0x133ddC6a198cea0e0591d9 | 8,303 | 11,884,876 | 25.5 | fail | fail | True | True | unverified-onchain |
-| aero-slipstream | Ethereum | USDC-USDT CL1 - dynamic fee reward tokens ['0x9e14 | 1,993 | 4,541,699 | 16.0 | fail | fail | True | True | unverified-onchain |
-| mento-v3 | Monad | AUSD-USDM nan reward tokens ['0xBC69212B8E4d445b23 | 647 | 1,816,778 | 13.0 | pass | fail | True | False | unverified-onchain |
-| convex-finance | Ethereum | FRXUSD-MSUSD nan reward tokens ['0xd533a949740bb33 | 1,030 | 3,235,263 | 11.6 | pass | unverified | True | False | unverified-onchain |
-| morpho-blue | Base | RE7VENICEUSDC nan reward tokens ['0xacfE6019Ed1A7D | 5,705 | 21,707,834 | 9.6 | fail | fail | True | True | unverified-onchain |
-| morpho-blue | Ethereum | SATCUSDC nan reward tokens ['0xA12CC123ba206d4031D | 1,321 | 5,044,041 | 9.6 | fail | fail | True | True | unverified-onchain |
-| stake-dao-yield | Ethereum | FRXUSD-MSUSD Curve reward tokens ['0xD533a949740bb | 881 | 3,406,898 | 9.4 | pass | fail | True | False | unverified-onchain |
-| aero-slipstream | Ethereum | USDC-USDG CL1 - dynamic fee reward tokens ['0x9e14 | 634 | 2,498,752 | 9.3 | fail | fail | True | True | unverified-onchain |
-| stake-dao-yield | Ethereum | EVAUSDT-EVAUSDC Curve reward tokens ['0xD533a94974 | 727 | 2,975,095 | 8.9 | pass | fail | True | False | unverified-onchain |
-| ipor | Base | POOL Deposit USDC in Tokenized Stocks Yield Fusion | 1,770 | 7,562,411 | 8.5 | unverified | unverified | True | True | unverified-onchain |
-| morpho-blue | Base | BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5 | 822 | 3,608,083 | 8.3 | pass | pass | True | True | unverified-onchain |
-| upshift | Stellar | HOLD Supply PYUSD in Upshift sentPYUSD | 21,318 | 97,264,815 | 8.0 | unverified | pass | True | True | unverified-onchain |
-| upshift | Stellar | HOLD Supply USDC in Upshift sentUSDC | 21,741 | 99,194,548 | 8.0 | unverified | pass | True | False | unverified-onchain |
-| curve-dex | Ethereum | EVAUSDT-EVAUSDC nan reward tokens ['0xD533a949740b | 656 | 3,020,646 | 7.9 | pass | pass | True | True | unverified-onchain |
-| morpho-blue | Ethereum | RE7COUSDC nan reward tokens ['0xA12CC123ba206d4031 | 2,641 | 12,182,443 | 7.9 | fail | fail | True | False | unverified-onchain |
-| stake-dao-yield | Ethereum | DOLA-SWANUSD Curve reward tokens ['0xD533a949740bb | 368 | 1,700,245 | 7.9 | fail | fail | True | True | unverified-onchain |
-| curve-dex | Ethereum | FRAX-USDC nan reward tokens ['0xD533a949740bb3306d | 232 | 1,136,648 | 7.4 | pass | pass | True | True | unverified-onchain |
-| dolomite | Ethereum | LEND Lend USDC on Dolomite | 410 | 2,077,863 | 7.2 | unverified | pass | True | True | unverified-onchain |
-| curve-dex | Ethereum | DOLA-SWANUSD nan reward tokens ['0xD533a949740bb33 | 328 | 1,701,567 | 7.0 | fail | fail | True | True | unverified-onchain |
-| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 25,377 | 132,325,262 | 7.0 | unverified | unverified | True | False | unverified-onchain |
-| morpho-blue | Ethereum | ROXCUSDC nan reward tokens ['0xA0b86991c6218b36c1d | 1,424 | 8,424,965 | 6.2 | fail | fail | True | True | unverified-onchain |
-| curve-dex | Ethereum | FRXUSD-MSUSD nan reward tokens ['0xD533a949740bb33 | 868 | 5,219,863 | 6.1 | pass | pass | True | False | unverified-onchain |
-| pendle-v2 | Xlayer | USDG For LP | Maturity 25FEB2027 reward tokens ['0 | 342 | 2,083,829 | 6.0 | fail | fail | True | True | unverified-onchain |
-| current | Sui | USDC MainMarket reward tokens ['0x0000000000000000 | 2,218 | 13,520,637 | 6.0 | pass | unverified | True | False | unverified-onchain |
-| lista-lending | Robinhood Chain | USDG nan reward tokens ['coingecko:lista'] | 231 | 1,424,970 | 5.9 | fail | fail | True | True | unverified-onchain |
+| morpho-blue | Arbitrum | SARGT nan reward tokens ['0x133ddC6a198cea0e0591d9 | 8,253 | 11,813,197 | 25.5 | fail | fail | True | True | unverified-onchain |
+| aero-slipstream | Ethereum | USDC-USDT CL1 - dynamic fee reward tokens ['0x9e14 | 1,806 | 4,995,896 | 13.2 | fail | fail | True | True | unverified-onchain |
+| mento-v3 | Monad | AUSD-USDM nan reward tokens ['0xBC69212B8E4d445b23 | 642 | 1,807,415 | 13.0 | pass | fail | True | False | unverified-onchain |
+| stake-dao-yield | Ethereum | PYUSD-CRVUSD Curve reward tokens ['0x5d29949f8e64f | 4,643 | 15,818,564 | 10.7 | pass | fail | True | True | unverified-onchain |
+| curve-dex | Ethereum | PYUSD-CRVUSD nan reward tokens ['0xD533a949740bb33 | 13,391 | 46,834,340 | 10.4 | pass | pass | True | True | unverified-onchain |
+| convex-finance | Ethereum | FRXUSD-MSUSD nan reward tokens ['0xd533a949740bb33 | 973 | 3,678,276 | 9.7 | pass | unverified | True | False | unverified-onchain |
+| stake-dao-yield | Ethereum | FRXUSD-MSUSD Curve reward tokens ['0xD533a949740bb | 833 | 3,410,449 | 8.9 | pass | fail | True | False | unverified-onchain |
+| ipor | Base | POOL Deposit USDC in Tokenized Stocks Yield Fusion | 1,770 | 7,565,049 | 8.5 | unverified | unverified | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | EVAUSDT-EVAUSDC Curve reward tokens ['0xD533a94974 | 687 | 2,974,508 | 8.4 | pass | fail | True | False | unverified-onchain |
+| morpho-blue | Base | BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5 | 829 | 3,640,180 | 8.3 | pass | pass | True | True | unverified-onchain |
+| aero-slipstream | Ethereum | USDC-USDG CL1 - dynamic fee reward tokens ['0x9e14 | 519 | 2,340,090 | 8.1 | fail | fail | True | True | unverified-onchain |
+| upshift | Stellar | HOLD Supply PYUSD in Upshift sentPYUSD | 21,325 | 97,294,935 | 8.0 | unverified | pass | True | True | unverified-onchain |
+| upshift | Stellar | HOLD Supply USDC in Upshift sentUSDC | 21,800 | 99,463,420 | 8.0 | unverified | pass | True | False | unverified-onchain |
+| morpho-blue | Ethereum | RE7COUSDC nan reward tokens ['0xA12CC123ba206d4031 | 2,431 | 11,468,152 | 7.7 | fail | fail | True | False | unverified-onchain |
+| dolomite | Ethereum | LEND Lend USDC on Dolomite | 412 | 1,968,438 | 7.6 | unverified | pass | True | True | unverified-onchain |
+| morpho-blue | Ethereum | SATCUSDC nan reward tokens ['0xA12CC123ba206d4031D | 1,215 | 5,872,856 | 7.6 | fail | fail | True | True | unverified-onchain |
+| curve-dex | Ethereum | EVAUSDT-EVAUSDC nan reward tokens ['0xD533a949740b | 619 | 3,025,337 | 7.5 | pass | pass | True | True | unverified-onchain |
+| stake-dao-yield | Ethereum | DOLA-SWANUSD Curve reward tokens ['0xD533a949740bb | 347 | 1,778,067 | 7.1 | fail | fail | True | True | unverified-onchain |
+| aave | Ethereum | LEND Supply RLUSD to the Aave V4 Sentora Hub | 25,450 | 132,702,176 | 7.0 | unverified | unverified | True | False | unverified-onchain |
+| morpho-blue | Base | RE7VENICEUSDC nan reward tokens ['0xacfE6019Ed1A7D | 4,131 | 23,199,090 | 6.5 | fail | fail | True | True | unverified-onchain |
+| curve-dex | Ethereum | DOLA-SWANUSD nan reward tokens ['0xD533a949740bb33 | 309 | 1,779,043 | 6.3 | fail | fail | True | True | unverified-onchain |
+| curve-dex | Ethereum | FRAX-USDC nan reward tokens ['0xD533a949740bb3306d | 197 | 1,160,245 | 6.2 | pass | pass | True | True | unverified-onchain |
+| lista-lending | Robinhood Chain | USDG nan reward tokens ['coingecko:lista'] | 232 | 1,435,889 | 5.9 | fail | fail | True | True | unverified-onchain |
+| pendle-v2 | Xlayer | USDG For LP | Maturity 25FEB2027 reward tokens ['0 | 336 | 2,083,822 | 5.9 | fail | fail | True | True | unverified-onchain |
+| aave | Avalanche | LEND Lend USDt on Aave V4 | 618 | 19,278,581 | 5.9 | unverified | unverified | True | False | unverified-onchain |
 
 ## Test queue (addendum 3: top 3 venues by 90-day mean of base + 0.9 x reward APR)
 
-- ember (Sui) USDC R25 Treasury reward tokens ['0xdba34672e30cb065b1f93e3a: 11.47%/yr over 90 d, TVL $12,892,834, pool 0ce62070-5201-47d1-84d5-f76d7e0cf5c0
-- morpho-blue (Base) BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5559e7a166f: 9.13%/yr over 90 d, TVL $3,608,083, pool 0fce1c82-7429-451f-a41f-301fb9b28075
-- superform (Ethereum) SUPERUSDC SuperVault reward tokens ['0x2c71f70e2ec720ae061ae: 7.94%/yr over 90 d, TVL $1,570,453, pool fbd2a90a-f18f-412f-9f75-cc75432efd3f
+- ember (Sui) USDC R25 Treasury reward tokens ['0xdba34672e30cb065b1f93e3a: 11.44%/yr over 90 d, TVL $12,917,418, pool 0ce62070-5201-47d1-84d5-f76d7e0cf5c0
+- morpho-blue (Base) BITMXNBP nan reward tokens ['0xF197FFC28c23E0309B5559e7a166f: 9.12%/yr over 90 d, TVL $3,640,180, pool 0fce1c82-7429-451f-a41f-301fb9b28075
+- curve-dex (Ethereum) PMUSD-CRVUSD nan reward tokens ['0xD533a949740bb3306d119CC77: 5.67%/yr over 90 d, TVL $1,080,494, pool 37fb91f9-866e-4fb1-9339-1311c04a8a00
 
 ## Governance proposals mentioning incentives (last 45d, newest 25)
 
@@ -95,181 +95,208 @@ Baseline date: 2026-11-21
 - plantswap.eth: [closed] Proposal to sell Foundation PLANT rewards at a fixed price https://snapshot.org/#/plantswap.eth/proposal/0x02525d8ab67902a0abdf1b71714d1cf1abea4c77923bc519e00a4b42efaea91c
 - plantswap.eth: [closed] Reallocate CAKE Garden rewards to the PLANT Garden https://snapshot.org/#/plantswap.eth/proposal/0x39e12a165b54ebc5a5330f40530be025e2ee535cceb7bf4ad7f143c1e41a07b7
 
-## Prop-firm rule/price changes today: 309 pages
+## Prop-firm rule/price changes today: 428 pages
 
-- **Topstep** https://www.topstep.com/: $3,000 / $10,000 / $3,000
-- **MyFundedFutures** https://myfundedfutures.com/: Christmas promo Get paid up to $100K No daily profit cap on Signature until Jan 7 (ET). Get Signature / Profit cap removed Get paid up to $100K · until Jan 7 / Profit cap removed Get paid up to $100K · until Jan 7
-- **Tradeify** https://tradeify.co/: 5-payout challenge / $50,000 / $10K
-- **TradeDay** https://www.tradeday.com/: $18M+ / Over $18 million in Verified Payouts / We publish verified payouts on our site and across social media, and we've processed over $18 million to funded traders since launch. Every 
-- **Top One Futures** https://www.toponefutures.com/: $39 / Drawdown: Static / Profit Target: 3%
-- **Funded Futures Family** https://www.fundedfuturesfamily.com/: $17.90 / $17.90 / Prices include code FFONE. The % off is on the TruTik price; WealthCharts is $16 more per account and Tradovate is $32 more. Velocity and S2
-- **FXIFY** https://fxify.com/: Cheapest Prop Firms in 2027: Entry Prices Compared
-- **Elite Trader Funding** https://elitetraderfunding.com/: Average payout $1,801
-- **Goat Funded Trader** https://goatfundedtrader.com/: $28 / $48 / $107
-- **E8 Markets** https://e8markets.com/: 5% OFF $5K $48 $46 5% OFF $10K $88 $84 5% OFF $25K $188 $179 5% OFF $50K $288 $274 5% OFF $100K Recommended $488 $464 5% OFF $200K $798 $759 / $488 $464 / Save $24 with code E8
-- **Audacity Capital** https://audacitycapital.co.uk/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **finotive-futures (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/finotive-futures: Overview Challenges 11 Reviews 2 Offers 2 Payouts New Discussions 0
-- **futureselite (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/futureselite: FuturesElite - Nitro - 1-Step - 25K $171.00 / FuturesElite - Nitro - 1-Step - 150K $410.00 / FuturesElite - Nitro - 1-Step - 100K $300.00
-- **goat-funded-futures (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/goat-funded-futures: Goat Funded Futures - Goat Daily - 1-Step 150K $228.60 / $508.00 / Goat Funded Futures - Goat Daily - 1-Step 100K $158.85
-- **hola-prime-futures (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/hola-prime-futures: Overview Challenges 8 Reviews 10 Offers 0 Payouts New Discussions 0 / Hola Prime Futures is a real prop firm listed on PropFirmMatch, operating since 2025 and based in Hong Kong. Traders rate it 3.1 from 10 rev
+- **Topstep** https://www.topstep.com/: $1,350 / $25,000 / $3,000
+- **MyFundedFutures** https://myfundedfutures.com/: Limited time promo Get paid up to $100K No daily profit cap on Signature until Jan 7 (ET). Get Signature
+- **Alpha Futures** https://alpha-futures.com/: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Legends Trading** https://legendstrading.com/: Top payouts $2,988 · $10K Classic / What are you interested in? $5,000 Classic, $60 fee $10,000 Classic, $110 fee $25,000 Classic, $275 fee $50,000 Classic, $495 fee $100,000 C / Compare accounts Community Review Is it legit? Rules Payouts App review Hyperliquid prop firms Hyperliquid app Copy trading Referral code Ho
+- **E8 Markets** https://e8markets.com/: Average First Payout $5,819 / $83M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 44,020+ traders
+- **Audacity Capital** https://audacitycapital.co.uk/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **HyroTrader** https://hyrotrader.com/: Trade a simulated account at live market prices. Pass the test, get funded, and keep up to 90% of what you make in real payouts.
+- **daytraders (via saveonpropfirms)** https://saveonpropfirms.com/prop-firms/daytraders/rules: DayTraders Rules (2027): Consistency, News and Overnight
+- **iq-capital (via saveonpropfirms)** https://saveonpropfirms.com/prop-firms/iq-capital/rules: IQ Capital Rules (2027): Consistency, News and Overnight
+- **purdia-capital (via saveonpropfirms)** https://saveonpropfirms.com/prop-firms/purdia-capital/rules: Purdia Capital Rules (2027): Consistency, News and Overnight
+- **goat-funded-futures (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/goat-funded-futures: Overview Challenges 17 Reviews 30 Offers 0 Announcements 2 Payouts New Discussions 0 / Goat Funded Futures - Goat Daily - 1-Step 150K $508.00 / Goat Funded Futures - Goat Daily - 1-Step 100K $353.00
 - **e8-futures (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/e8-futures: E8 Futures is a real prop firm listed on PropFirmMatch, operating since 2024 and based in United States. Traders rate it 4.7 from 22 reviews
-- **Traders Launch** https://traderslaunch.com/: $3,845.79 / $3,614.03 / $2,942.40
-- **Trade The Pool** https://tradethepool.com/: Reveal the new logo within 30 moves and win $10 Hub Credits! / Send my $10 credits
-- **MyFundedFutures** https://myfundedfutures.com/plans/signature: MyFundedFutures Signature Plan: Payouts Anytime Legal / Christmas promo Get paid up to $100K No daily profit cap on Signature until Jan 7 (ET). / 1 Signature 10K 9 payouts
-- **MyFundedFutures** https://myfundedfutures.com/plans/builder: $1,561.82
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: Rapid Plan — Daily Payouts, 90/10 Split | My Funded Futures / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha
-- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: Daily Payouts. Funded EOD Drawdown. / The daily payout plan traders have been asking for. EOD drawdown in funded. No DLL (yes with add-on). / Rapid EOD Plan — Daily Payouts, 90/10 Split | My Funded Futures
-- **MyFundedFutures** https://myfundedfutures.com/plans/pro: $925.92 / $1,485.60 / $4,848.99
-- **TradeDay** https://www.tradeday.com/rules-and-fees: Each evaluation is a one-time fee. There is no monthly subscription, and no activation fee when you pass. CoPilot, an optional trading tool  / Maximum payout per cycle No maximum payout 50% of account balance, up to $750 on $25k, $1,500 on $50k, $1,875 on $100k and $2,250 on $150k / The 90/10 split starts in Funded Live. Quick Pay: each Funded Sim account is reviewed when its gross profit (profit plus payouts taken) reac
-- **Blue Guardian** https://www.blueguardian.com/payouts: $441.74 / $437.37 / $469.67
-- **FundedNext Futures** https://fundednext.com/cfds: $ 100K / $549.99 / $ 200K
-- **FundedNext Futures** https://fundednext.com/cookie-policy: Cookies are small files that are stored on your device and that help us collect information about your activities. In particular, cookies al / Most browsers automatically accept cookies by default. You can get more information about setting up cookies for the most common browsers he / These cookies allow you to browse the Website and use its functionalities. Through these cookies, we also ensure the security and administra
-- **FXIFY** https://fxify.com/blog/what-is-a-funded-trading-account/: Cheapest Prop Firms in 2027: Entry Prices Compared December 31, 2026
-- **FXIFY** https://fxify.com/blog/funded-trader-day-trading-memes/: Cheapest Prop Firms in 2027: Entry Prices Compared December 31, 2026
-- **E8 Markets** https://e8markets.com/e8-traders-stories: E8 Markets maintains one of the highest average payouts at $3,075 per payout. We provide top-notch support and superb trading conditions. Tr / 13h ago $25,000 Classic Markets +$693 / 13h ago $50,000 Perpetual +$843
-- **E8 Markets** https://e8markets.com/compare-simfi-funded-accounts: 5% OFF $5K $48 $46 5% OFF $10K $88 $84 5% OFF $25K $188 $179 5% OFF $50K $288 $274 5% OFF $100K Recommended $488 $464 5% OFF $200K $798 $759 / $488 $464 / Save $24 with code E8
-- **Audacity Capital** https://audacitycapital.co.uk/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **HyroTrader** https://hyrotrader.com/transparency/: $10,322,724 / $2,088,960 / $1,453
-- **Crypto Fund Trader** https://cryptofundtrader.com/faq: Traders who meet the program requirements may qualify for a simulated funded account with up to $300,000 in / size has its own price, rules, and evaluation requirements.
-- **City Traders Imperium** https://citytradersimperium.com/cti-payout-proof/: Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how long it takes, how we compare  / When you keep getting payouts, you can move up to Bronze and Silver in our VIP program . You get paid more often, and your profit share goes / Vil: $8,400 Payout In 2023
-- **City Traders Imperium** https://citytradersimperium.com/balance-based-drawdown-explained/: Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how…
-- **DayTraders** https://daytraders.com/payouts: $600 / $650 / $1,000
-- **Funded Futures Network** https://fundedfuturesnetwork.com/payouts: $5,471,822 / Dec 26 $5,471,822 paid to date / Requested $2,000
-- **Traders Launch** https://traderslaunch.com/results: $3,614.03 / $926.59 / $800
-- **Traders Launch** https://traderslaunch.com/futures/rules: Payout Eligibility Premium: SimFunded account above +1%. Static: all SimFunded profit. / Premium futures: you can request a payout once your SimFunded account is above +1% profit / End-of-Day Drawdown Explained When the level moves, with a worked example
-- **Traders Launch** https://traderslaunch.com/crypto/rules: Profit in one day cannot go above 25% of the profit target / Each account is a one-step evaluation with a one-time fee. A sale can lower the list price; checkout shows the price you pay before you buy. / List Price $20
-- **Traders Launch** https://traderslaunch.com/payout-rules: You can request one payout every 24 hours, counted from your last accepted request. The limit is per trader, across all your accounts. Premi / Premium futures: you can request a payout once your SimFunded account is above +1% profit / Static futures: all profit on your SimFunded account is eligible, with a $200 minimum per request, measured before your split
-- **Traders Launch** https://traderslaunch.com/faq: No minimum on futures plans: you pass when you reach the target while staying above your drawdown floor. The session profit limit still sets / On Premium futures, you can request a payout once your SimFunded account is above +1% profit from its starting balance. On Static, all SimFu
-- **Traders Launch** https://traderslaunch.com/pricing: Choose a 60 % profit split from $99 or an 80% profit split from $159 . These are list prices. Checkout shows the price you pay. / On Premium futures, you can request a payout once your SimFunded account is above +1% profit from its starting balance. On Static, all SimFu
-- **Finotive Funding (CFD plan)** https://finotivefunding.com/payouts: $2,006.87 / $3,484.56 / $4,001.25
-- **Topstep** https://help.topstep.com/en/articles/14434175-topstepx: Reset Layout restores the selected layout's original setup (for example, resetting while in TopstepX Lite restores the default TopstepX Lite
-- **MyFundedFutures** https://myfundedfutures.com: Christmas promo Get paid up to $100K No daily profit cap on Signature until Jan 7 (ET). Get Signature / Profit cap removed Get paid up to $100K · until Jan 7 / Profit cap removed Get paid up to $100K · until Jan 7
-- **MyFundedFutures** https://myfundedfutures.com/coupons: Most payouts approved in just 11 seconds / Get paid up to $100K / No daily profit cap on Signature $5K, $10K and $20K accounts until Jan 7.
-- **MyFundedFutures** http://myfundedfutures.com/plans/signature: MyFundedFutures Signature Plan: Payouts Anytime / 39.2% of participants who reached the simulated Funded Stage earned at least one payout²; / Testimonials: Testimonials reflect the personal experiences of the individuals involved and are not necessarily typical or indicative of wha
-- **Tradeify** https://tradeify.co: 5-payout challenge / $50,000 / $10K
-- **TradeDay** https://www.tradeday.com/pt/rules-and-fees: Cada avaliação é uma taxa única. Não há assinatura mensal nem taxa de ativação ao ser aprovado. O CoPilot, uma ferramenta de negociação opci / Pagamento máximo por ciclo Sem pagamento máximo 50% do saldo da conta, até US$ 750 para US$ 25 mil, US$ 1.500 para US$ 50 mil, US$ 1.875 par / A divisão de 90/10 começa na conta Funded Live. Quick Pay: cada conta Funded Sim é revisada quando seu lucro bruto (lucro mais pagamentos re
-- **Alpha Futures** https://help.alpha-futures.com/en/articles/18783028-alpha-daily-account-overview: $2,000 / $1,000 / $229, one time
-- **FTMO** https://ftmo.com/en/futures/faq/how-do-i-withdraw-my-payout-from-a-live-funded-account/: Available payout methods are: Wise , Revolut bank wire , instant withdrawal via Visa Direct and Mastercard Send , and withdrawal via cryptoc / Clients residing in the United States can receive payouts only via bank wire or cryptocurrencies . / FTMO does not charge any additional commissions for payouts. However, the payment provider, bank, or cryptocurrency network may charge a tra
-- **FTMO** https://ftmo.com/en/futures/faq/how-do-i-withdraw-my-payout-from-a-sim-funded-account/: Available payout methods are: Wise , Revolut bank wire , instant withdrawal via Visa Direct and Mastercard Send , and withdrawal via cryptoc / Clients residing in the United States can receive payouts only via bank wire or cryptocurrencies . / FTMO does not charge any additional commissions for payouts. However, the payment provider, bank, or cryptocurrency network may charge a tra
-- **FXIFY** https://fxify.com/blog/why-most-traders-never-get-a-payout/: Cheapest Prop Firms in 2027: Entry Prices Compared December 31, 2026
-- **FXIFY** https://fxify.com/blog/conviction-without-overtrading-funded-trading/: Cheapest Prop Firms in 2027: Entry Prices Compared December 31, 2026
-- **BrightFunded** https://futures-help.brightfunded.com/en/articles/17507316-brightplus-vs-brightcore-which-plan-is-right-for-me: The 3 Day Payout Cycle addon is no longer sold for new purchases. Accounts that already have it keep it, also on a reset. For a new purchase
-- **Audacity Capital** https://audacitycapital.co.uk/de/terms-and-conditions/: 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges
-- **Audacity Capital** https://audacitycapital.co.uk/de/prohibited-trading-practices/: 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges
-- **Audacity Capital** https://audacitycapital.co.uk/de/whistleblower-policy/: 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges
-- **Audacity Capital** https://audacitycapital.co.uk/de/fake-review-policy/: 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges
-- **Audacity Capital** https://audacitycapital.co.uk/tr/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/es/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/fr/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/it/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/pt/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/de/funded-trader-program/: 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges / Kode: NEWYEAR 🌟 Neujahrsangebot — 20 % RABATT auf alle Challenges
-- **Audacity Capital** https://audacitycapital.co.uk/tl/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/ru/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/ar/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/hi/funded-trader-program/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/ja/funded-trader-program/: $5K アカウント 20 % OFF / $39 （通常$49） / $10K アカウント 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/success/funded-trader-story/wissam/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/success/funded-trader-story/hari-prakash-ramasamy/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **Audacity Capital** https://audacitycapital.co.uk/success/funded-trader-story/shahin/: $5K 20 % OFF / $39 $49 / $10K 20 % OFF
-- **City Traders Imperium** https://citytradersimperium.com/ea-trading-rules/: Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how…
-- **City Traders Imperium** https://citytradersimperium.com/how-to-pass-a-funded-account-challenge/: Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how…
-- **City Traders Imperium** https://citytradersimperium.com/trading-the-2026-midterm-elections/: Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how…
-- **City Traders Imperium** https://citytradersimperium.com/vip-program-payout/: Instant Funding starts with a 50% profit split . It grows to 70% when your account is fully funded, and to 80% at the next level. The VIP pr / Standard : up to 80% profit split / Standard Instant Funding accounts are paid twice a month (mid-month and end of month), with the first payout available after you reach 10% p
-- **City Traders Imperium** https://citytradersimperium.com/category/prop-trading/: March 24, 2026 · 5 Min Read CTI Payout Proof: Real Trader Success Stories & Timeline / Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how long it…
-- **Traders Launch** https://traderslaunch.com/crypto: No minimum on futures plans: you pass when you reach the target while staying above your drawdown floor. The session profit limit still sets / On Premium futures, you can request a payout once your SimFunded account is above +1% profit from its starting balance. On Static, all SimFu
-- **Finotive Funding (CFD plan)** https://finotivefunding.com/ar/payouts: $2,006.87 / $3,484.56 / $4,001.25
-- **Finotive Funding (CFD plan)** https://finotivefunding.com/es/payouts: $2,006.87 / $3,484.56 / $4,001.25
-- **Finotive Funding (CFD plan)** https://finotivefunding.com/ms/payouts: $2,006.87 / $3,484.56 / $4,001.25
+- **brightfunded-futures (via propfirmmatch)** https://propfirmmatch.com/futures/prop-firms/brightfunded-futures: 30% off all accounts + 15% profit share from Phase 1 & Phase 2 + free account at payout / 30% off all accounts + 15% profit share from Phase 1 & Phase 2 + free account at payout
+- **DayTraders** https://daytraders.com/: from $15 / from $50 / from $65
+- **Traders Launch** https://traderslaunch.com/: $809.76 / $610.37 / $607.20
+- **MyFundedFutures** https://myfundedfutures.com/plans/signature: Limited time promo Get paid up to $100K No daily profit cap on Signature until Jan 7 (ET). / 2 Signature 5K 8 payouts / 3 Signature 10K 7 payouts
+- **MyFundedFutures** https://myfundedfutures.com/plans/builder: $843.62
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid: STRAIGHT TALK Yes, Rapid uses intraday trailing drawdown. / Intraday trailing drawdown only applies while building your safety buffer. / After building your buffer above the starting balance +$100, the trailing threshold stops moving and becomes static — it stops trailing upwa
+- **MyFundedFutures** https://myfundedfutures.com/plans/rapid-eod: Daily Payouts. Funded EOD Drawdown. / The daily payout plan traders have been asking for. EOD drawdown in funded. No DLL (yes with add-on). / $613.80
+- **MyFundedFutures** https://myfundedfutures.com/plans/pro: $3,676.00 / $3,847.33 / $2,200.43
+- **Alpha Futures** https://alpha-futures.com/ops-003: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2 / 25K New $160.30 Normally $229 / 50K $230.30 Normally $329
+- **Alpha Futures** https://alpha-futures.com/posts/what-is-a-futures-prop-evaluation: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/terms-and-conditions: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/privacy-policy: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/resources/eod-trailing-drawdown-vs-intraday-drawdown-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/posts/alpha-futures-payout-update-five-business-days-or-less: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/posts/futures-prop-firm-rules-explained-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/terms-of-use: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/return-policy: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Blue Guardian** https://www.blueguardian.com/payouts: $2.50 / $10.00 / $2.50
+- **FundedNext Futures** https://fundednext.com/cfds: $43.79 $59.99 / $ 15K / $87.59 $119.99
+- **FundedNext Futures** https://fundednext.com/privacy-policy: or get $1,000 extra / $ 306.9 $ 0.0 M+ / $ 306.9 $ 0.0 M+
+- **Elite Trader Funding** https://elitetraderfunding.com/help/what-are-the-elite-funded-account-fees: One-time and monthly are alternatives: you pay one or the other, never both. The one-time fee is not charged on top of the $87 monthly fee.  / Fast Track accounts use the monthly plan instead. On a Fast Track account, the first month on the Elite Sim-Funded account is free when you  / Direct To Funded (DTF) accounts have no activation fee. DTF is a one-time purchase that begins as an Elite Sim-Funded account, so there is n
+- **Legends Trading** https://legendstrading.com/legend-capital-rules: $10 funded account
+- **Legends Trading** https://legendstrading.com/legend-capital-payouts: Yes. Legend's transparency page showed $46,757 paid out in total on December 31, 2026 , and it names the wallet it pays from, so you can loo / These are the 21 payouts of $250 or more that Legend listed for the week to December 31, 2026 . Select an amount to see the transfer on a pu / $ 2,988.46 $10,000 Classic Dec 31
+- **Legends Trading** https://legendstrading.com/faq: Is Legend Capital legit? + It's a real program run by Many Labs Inc., which has raised more than $5 million, and it publishes its payouts an / $10 funded account
+- **Legends Trading** https://legendstrading.com/terms: $10 funded account
+- **Legends Trading** https://legendstrading.com/funded-accounts: in funded accounts now $683K / $10 funded account
+- **E8 Markets** https://e8markets.com/e8-traders-stories: E8 Markets maintains one of the highest average payouts at $3,068 per payout. We provide top-notch support and superb trading conditions. Tr / 13h ago $50,000 Classic Markets +$330 / 13h ago $50,000 Classic Markets +$218
+- **E8 Markets** https://e8markets.com/compare-simfi-funded-accounts: Average First Payout $5,819
+- **Audacity Capital** https://audacitycapital.co.uk/terms-and-conditions/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **Audacity Capital** https://audacitycapital.co.uk/anti-money-laundering/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **Audacity Capital** https://audacitycapital.co.uk/prohibited-trading-practices/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **Audacity Capital** https://audacitycapital.co.uk/knowledge-center/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **Audacity Capital** https://audacitycapital.co.uk/whistleblower-policy/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **Audacity Capital** https://audacitycapital.co.uk/fake-review-policy/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **Audacity Capital** https://audacitycapital.co.uk/funded-trader-program/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **HyroTrader** https://hyrotrader.com/transparency/: $10,345,625 / $2,099,816 / $1,449
+- **Crypto Fund Trader** https://cryptofundtrader.com/refund-policy/: U�$5��-����hPݮ�7w��N�������V}� I�5 hJ��>6B��̖�MrP�j��5u�L���~%��@�m���l�d[�$��|�Ĳ. +)_ ��|/���z / &���SC8��M{(9�s���xg�3�d4�[�,w�;�L��g��� nve��k/#F�"����#�խzXw�v�n������o�}���"0�]eMt۠��R��o���$1N@�V���K�>����>NÞ�E�;���
+- **City Traders Imperium** https://citytradersimperium.com/cti-payout-proof/: Read real City Traders Imperium reviews from Trustpilot and Google. See what traders say about payouts, support and…
+- **City Traders Imperium** https://citytradersimperium.com/privacy-policy/: Transaction data: the products you buy or start to buy from us, the coupon you use, your billing address, details of payments, refunds and d / At our checkout, we keep the IP address, device identifier and card details described in section 8 with your order. We also use a bot-detect / Apart from the checkout protections described below, we do not make decisions about you that are based solely on automated processing and th
+- **DayTraders** https://daytraders.com/payouts: $3,500 / $2,000 / $500
+- **Traders Launch** https://traderslaunch.com/results: $809.76 / $610.37 / $607.20
+- **Trade The Pool** https://tradethepool.com/funded-phase/: Reveal the new logo within 30 moves and win $10 Hub Credits! / Send my $10 credits
+- **Trade The Pool** https://tradethepool.com/copyright-infringement-policy/: Reveal the new logo within 30 moves and win $10 Hub Credits! / Send my $10 credits
+- **Trade The Pool** https://tradethepool.com/privacy-policy/: Reveal the new logo within 30 moves and win $10 Hub Credits! / Send my $10 credits
+- **Trade The Pool** https://tradethepool.com/aml-policy/: Reveal the new logo within 30 moves and win $10 Hub Credits! / Send my $10 credits
+- **DayTraders** https://daytraders.com/help/articles/17704089-trading-hours-holidays-and-overnight-positions: There's no firm-set liquidation time on Rithmic. Rithmic auto-liquidates only when you hit your drawdown level or Daily Loss Limit, and the 
+- **DayTraders** https://daytraders.com/help/articles/17704037-ninjatrader-trade-copier-complete-setup-guide: Automation, AI and Trade Copiers
+- **Finotive Funding (CFD plan)** https://finotivefunding.com/payouts: $1,355.20 / $1,065.47 / $1,118.22
+- **MyFundedFutures** https://myfundedfutures.com: Limited time promo Get paid up to $100K No daily profit cap on Signature until Jan 7 (ET). Get Signature
+- **MyFundedFutures** https://myfundedfutures.com/coupons: $0 Activation fee on any MFFU plan / $437.13 / $366.51
+- **MyFundedFutures** http://myfundedfutures.com/plans/signature: MyFundedFutures Signature Plan: Payouts Anytime / Limited time promo Get paid up to $100K No daily profit cap on Signature until Jan 7 (ET). / 2 Signature 5K 8 payouts
+- **Alpha Futures** https://alpha-futures.com/posts/alpha-futures-performance-fee-rules-explained-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/resources/fastest-payout-futures-prop-firms-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/resources/how-do-funded-futures-accounts-work-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/posts/what-is-the-consistency-rule-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/de/posts/what-is-a-futures-prop-evaluation: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/es/posts/what-is-a-futures-prop-evaluation: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/fr/posts/what-is-a-futures-prop-evaluation: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/it/posts/what-is-a-futures-prop-evaluation: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/resources/futures-prop-firm-buffer-vs-drawdown-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/posts/intraday-trailing-drawdown-50k-zero-example: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/resources/futures-prop-firms-with-static-drawdown: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/posts/futures-prop-firms-with-no-consistency-rule-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/posts/alpha-futures-plans-compared-zero-vs-advanced-vs-premium-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/de/posts/alpha-futures-payout-update-five-business-days-or-less: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/es/posts/alpha-futures-payout-update-five-business-days-or-less: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/fr/posts/alpha-futures-payout-update-five-business-days-or-less: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/it/posts/alpha-futures-payout-update-five-business-days-or-less: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/posts/best-futures-prop-firms-2026-a-traders-guide: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/de/posts/futures-prop-firm-rules-explained-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/es/posts/futures-prop-firm-rules-explained-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/fr/posts/futures-prop-firm-rules-explained-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Alpha Futures** https://alpha-futures.com/it/posts/futures-prop-firm-rules-explained-2026: OPS 003 Static is open: static drawdown, no daily loss guard Static is open · STATIC 50% off, from $35 From $35 · OPS 002 New: Alpha Daily 2
+- **Elite Trader Funding** https://elitetraderfunding.com/help/how-the-dtf-plan-works: One-time fee , with no monthly Elite fee. Your subscription must stay active and renews every 30 days: at $0, or at $45 if the account uses 
+- **Legends Trading** https://legendstrading.com/hyperliquid-funded-account: $10 funded account What $10 buys, how much room it gives you, and what a few dollars more gets. / $10 funded account
+- **Legends Trading** https://legendstrading.com/crypto-prop-firm-no-evaluation: Looking at the smallest one? The $10 funded account shows how big a trade that $10 of room really allows. / $10 funded account What $10 buys, how much room it gives you, and what a few dollars more gets. / $10 funded account
+- **Legends Trading** https://legendstrading.com/legend-capital-review: A young program. It had paid out $46,757 in total by December 31, 2026 , and doesn't guarantee payout times. We cover this in is Legend Capi / Is Legend Capital legit? + Legend Capital is run by Many Labs Inc., the company behind the Legend trading app, and it publishes its prices,  / Does Legend Capital actually pay out? + Yes, though the total is small so far: $46,757 across all traders on December 31, 2026, by Legend's 
+- **BrightFunded** https://brightfunded.com/futures: Starting at $91 / Starting at $84 / Starting at $91
+- **Audacity Capital** https://audacitycapital.co.uk/de/terms-and-conditions/: Diese Website und alle Dienste werden über unsere einzige Domain unter https://audacity.capital und über unser Dashboard unter https://trade / Die Nutzung dieser Website und die Teilnahme an unseren Programmen unterliegen den lokalen Gesetzen, und unsere Dienste sind in Ländern, in 
+- **Audacity Capital** https://audacitycapital.co.uk/ru/terms-and-conditions/: Компания AudaCity International FZCO, зарегистрированная по лицензии DSO-FZCO 38282 по адресу Dubai Silicon Oasis, DDP, здание A1/A2, Дубай,
+- **Audacity Capital** https://audacitycapital.co.uk/ar/terms-and-conditions/: شركة Audacity International FZCO، المسجلة بموجب ترخيص DSO-FZCO 38282 في واحة دبي للسيليكون، DDP، مبنى A1/A2، دبي، الإمارات العربية المتحدة، 
+- **Audacity Capital** https://audacitycapital.co.uk/de/prohibited-trading-practices/: Diese Website und alle Dienste werden über unsere einzige Domain unter https://audacity.capital und über unser Dashboard unter https://trade / Die Nutzung dieser Website und die Teilnahme an unseren Programmen unterliegen den lokalen Gesetzen, und unsere Dienste sind in Ländern, in 
+- **Audacity Capital** https://audacitycapital.co.uk/ru/prohibited-trading-practices/: Компания AudaCity International FZCO, зарегистрированная по лицензии DSO-FZCO 38282 по адресу Dubai Silicon Oasis, DDP, здание A1/A2, Дубай,
+- **Audacity Capital** https://audacitycapital.co.uk/ar/prohibited-trading-practices/: شركة Audacity International FZCO، المسجلة بموجب ترخيص DSO-FZCO 38282 في واحة دبي للسيليكون، DDP، مبنى A1/A2، دبي، الإمارات العربية المتحدة، 
+- **Audacity Capital** https://audacitycapital.co.uk/de/whistleblower-policy/: Diese Website und alle Dienste werden über unsere einzige Domain unter https://audacity.capital und über unser Dashboard unter https://trade / Die Nutzung dieser Website und die Teilnahme an unseren Programmen unterliegen den lokalen Gesetzen, und unsere Dienste sind in Ländern, in 
+- **Audacity Capital** https://audacitycapital.co.uk/ru/whistleblower-policy/: Компания AudaCity International FZCO, зарегистрированная по лицензии DSO-FZCO 38282 по адресу Dubai Silicon Oasis, DDP, здание A1/A2, Дубай,
+- **Audacity Capital** https://audacitycapital.co.uk/ar/whistleblower-policy/: شركة Audacity International FZCO، المسجلة بموجب ترخيص DSO-FZCO 38282 في واحة دبي للسيليكون، DDP، مبنى A1/A2، دبي، الإمارات العربية المتحدة، 
+- **Audacity Capital** https://audacitycapital.co.uk/de/fake-review-policy/: Diese Website und alle Dienste werden über unsere einzige Domain unter https://audacity.capital und über unser Dashboard unter https://trade / Die Nutzung dieser Website und die Teilnahme an unseren Programmen unterliegen den lokalen Gesetzen, und unsere Dienste sind in Ländern, in 
+- **Audacity Capital** https://audacitycapital.co.uk/ru/fake-review-policy/: Компания AudaCity International FZCO, зарегистрированная по лицензии DSO-FZCO 38282 по адресу Dubai Silicon Oasis, DDP, здание A1/A2, Дубай,
+- **Audacity Capital** https://audacitycapital.co.uk/ar/fake-review-policy/: شركة Audacity International FZCO، المسجلة بموجب ترخيص DSO-FZCO 38282 في واحة دبي للسيليكون، DDP، مبنى A1/A2، دبي، الإمارات العربية المتحدة، 
+- **Audacity Capital** https://audacitycapital.co.uk/de/funded-trader-program/: Diese Website und alle Dienste werden über unsere einzige Domain unter https://audacity.capital und über unser Dashboard unter https://trade / Die Nutzung dieser Website und die Teilnahme an unseren Programmen unterliegen den lokalen Gesetzen, und unsere Dienste sind in Ländern, in 
+- **Audacity Capital** https://audacitycapital.co.uk/ru/funded-trader-program/: Компания AudaCity International FZCO, зарегистрированная по лицензии DSO-FZCO 38282 по адресу Dubai Silicon Oasis, DDP, здание A1/A2, Дубай,
+- **Audacity Capital** https://audacitycapital.co.uk/ar/funded-trader-program/: شركة Audacity International FZCO، المسجلة بموجب ترخيص DSO-FZCO 38282 في واحة دبي للسيليكون، DDP، مبنى A1/A2، دبي، الإمارات العربية المتحدة، 
+- **Audacity Capital** https://audacitycapital.co.uk/success/funded-trader-story/wissam/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **Audacity Capital** https://audacitycapital.co.uk/success/funded-trader-story/hari-prakash-ramasamy/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **Audacity Capital** https://audacitycapital.co.uk/success/funded-trader-story/shahin/: Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where su
+- **Finotive Futures** https://help.finotivefutures.com/en/articles/36-instant-account-complete-guide: Instant Accounts have no evaluation phase. You can start trading a funded account right after purchase. You only need to complete KYC before / Max Drawdown trails on an intraday basis: the floor follows your highest equity point reached during the trading day, including open unreali / The Consistency Rule on Instant Accounts is 20%, which means no single day's profit can be more than 20% of your profit in the current payou
+- **FuturesElite** https://faq.futureselite.com/en/articles/17585620-live-account-rules-and-costs: Trading hours and the 2% price-limit rule
+- **Trade The Pool** https://tradethepool.com/privacy-policy: Reveal the new logo within 30 moves and win $10 Hub Credits! / Send my $10 credits
+- **DayTraders** https://daytraders.com/help/articles/17704121-how-to-request-a-payout: Getting Started: From Sign-Up to First Payout
+- **Finotive Funding (CFD plan)** https://help.finotivefunding.com/en/articles/918-what-is-daily-drawdown: Daily Drawdown is the maximum permitted loss within a Trading Day. A Trading Day runs from 17:00:00 New York Time to 16:59:59 New York Time 
+- **Finotive Funding (CFD plan)** https://help.finotivefunding.com/en/articles/923-how-does-floating-drawdown-work-on-instant-funding: Only one Strike may be issued per trade or instrument event. Continued drawdown on the same open position does not create additional Strikes
+- **Finotive Funding (CFD plan)** https://help.finotivefunding.com/en/articles/973-what-is-the-pro-quarterly-profitability-rule: Pro Accounts are subject to Pro-specific consistency and profitability rules from the 31st funded day. / The calculation includes Reward Payments already made and unrealised profit or loss. Breach results in Account Downgrade to the equivalent s
+- **Finotive Funding (CFD plan)** https://finotivefunding.com/ar/payouts: $1,355.20 / $1,065.47 / $1,118.22
+- **Finotive Funding (CFD plan)** https://finotivefunding.com/es/payouts: $1,355.20 / $1,065.47 / $1,118.22
+- **Finotive Funding (CFD plan)** https://finotivefunding.com/ms/payouts: $1,355.20 / $1,065.47 / $1,118.22
 
-## Page changes today: 214 with real text changes (102 navigation-only)
+## Page changes today: 349 with real text changes (92 navigation-only)
 
-- Topstep (firm) https://www.topstep.com/: +100 / -100 lines
-- MyFundedFutures (firm) https://myfundedfutures.com/: +21 / -21 lines
-- Tradeify (firm) https://tradeify.co/: +46 / -1 lines
-- TradeDay (firm) https://www.tradeday.com/: +7 / -7 lines
-- Top One Futures (firm) https://www.toponefutures.com/: +24 / -2 lines
-- Funded Futures Family (firm) https://www.fundedfuturesfamily.com/: +15 / -14 lines
-- FXIFY (firm) https://fxify.com/: +7 / -7 lines
+- Topstep (firm) https://www.topstep.com/: +104 / -102 lines
+- MyFundedFutures (firm) https://myfundedfutures.com/: +2 / -2 lines
+- Tradeify (firm) https://tradeify.co/: +2 / -2 lines
+- TradeDay (firm) https://www.tradeday.com/: +1 / -1 lines
+- Alpha Futures (firm) https://alpha-futures.com/: +1 / -1 lines
+- Funded Futures Family (firm) https://www.fundedfuturesfamily.com/: +1 / -1 lines
+- FundedNext (firm) https://fundednext.com/: +1 / -0 lines
+- Breakout (firm) https://breakoutprop.com/: +1 / -1 lines
+- FXIFY (firm) https://fxify.com/: +2 / -2 lines
 - Elite Trader Funding (firm) https://elitetraderfunding.com/: +1 / -1 lines
-- Goat Funded Trader (firm) https://goatfundedtrader.com/: +26 / -27 lines
-- The5ers (firm) https://the5ers.com/: +6 / -5 lines
-- E8 Markets (firm) https://e8markets.com/: +51 / -50 lines
-- Audacity Capital (firm) https://audacitycapital.co.uk/: +29 / -25 lines
-- Crypto Fund Trader (firm) https://cryptofundtrader.com/: +5 / -3 lines
-- propfirmmatch (directory) https://propfirmmatch.com/: +46 / -44 lines
-- saveonpropfirms (directory) https://saveonpropfirms.com/: +1 / -1 lines
-- Kalshi (docs) https://docs.kalshi.com/changelog: +14 / -1 lines
+- Legends Trading (firm) https://legendstrading.com/: +5 / -6 lines
+- Goat Funded Trader (firm) https://goatfundedtrader.com/: +4 / -5 lines
+- The5ers (firm) https://the5ers.com/: +2 / -2 lines
+- E8 Markets (firm) https://e8markets.com/: +43 / -43 lines
+- BrightFunded (firm) https://brightfunded.com/: +2 / -4 lines
+- Audacity Capital (firm) https://audacitycapital.co.uk/: +4 / -4 lines
+- HyroTrader (firm) https://hyrotrader.com/: +1 / -1 lines
+- Crypto Fund Trader (firm) https://cryptofundtrader.com/: +4 / -6 lines
+- propfirmmatch (directory) https://propfirmmatch.com/: +45 / -48 lines
+- saveonpropfirms (directory) https://saveonpropfirms.com/: +2 / -2 lines
+- Polymarket (docs) https://docs.polymarket.com/changelog: +3 / -1 lines
+- Kalshi (docs) https://docs.kalshi.com/changelog: +5 / -1 lines
+- Ethena (docs) https://docs.ethena.fi/: +1 / -1 lines
+- Kamino (docs) https://docs.kamino.finance/: +6 / -7 lines
 - Jupiter (docs) https://station.jup.ag/docs: +1 / -1 lines
-- blueberry-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/blueberry-futures: +2 / -2 lines
-- finotive-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/finotive-futures: +6 / -6 lines
-- futureselite (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/futureselite: +4 / -4 lines
-- goat-funded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/goat-funded-futures: +17 / -17 lines
-- hola-prime-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/hola-prime-futures: +6 / -6 lines
+- blusky-trading-company (via saveonpropfirms) (directory_firm) https://saveonpropfirms.com/prop-firms/blusky-trading-company/rules: +2 / -2 lines
+- daytraders (via saveonpropfirms) (directory_firm) https://saveonpropfirms.com/prop-firms/daytraders/rules: +2 / -2 lines
+- funded-futures-network (via saveonpropfirms) (directory_firm) https://saveonpropfirms.com/prop-firms/funded-futures-network/rules: +2 / -2 lines
+- iq-capital (via saveonpropfirms) (directory_firm) https://saveonpropfirms.com/prop-firms/iq-capital/rules: +2 / -2 lines
+- nexgen-protrader-funding (via saveonpropfirms) (directory_firm) https://saveonpropfirms.com/prop-firms/nexgen-protrader-funding/rules: +2 / -2 lines
+- purdia-capital (via saveonpropfirms) (directory_firm) https://saveonpropfirms.com/prop-firms/purdia-capital/rules: +2 / -2 lines
+- legends-trading (via saveonpropfirms) (directory_firm) https://saveonpropfirms.com/prop-firms/legends-trading/rules: +2 / -2 lines
+- goat-funded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/goat-funded-futures: +10 / -24 lines
+- hola-prime-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/hola-prime-futures: +2 / -2 lines
 - traders-launch (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/traders-launch: +2 / -2 lines
 - e8-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/e8-futures: +3 / -3 lines
-- brightfunded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/brightfunded-futures: +2 / -2 lines
-- Traders Launch (firm) https://traderslaunch.com/: +81 / -63 lines
-- Trade The Pool (firm) https://tradethepool.com/: +3 / -0 lines
-- Immunefi (contest) https://immunefi.com/bug-bounty/: +6 / -6 lines
-- 1inch Fusion resolvers (bot_docs) https://help.1inch.io/en/articles/6796085-what-is-1inch-fusion-and-how-does-it-work: +1 / -0 lines
-- Aster docs (mm_program) https://docs.asterdex.com/: +2 / -0 lines
-- The Trading Pit (firm) https://support.thetradingpit.com/en/articles/836071-futures-prime-rules: +1 / -0 lines
-- DayTraders (firm) https://daytraders.com/help/articles/17697925-moving-from-pro-or-s2f-to-live: +1 / -1 lines
-- WSFunded (CFD plan) (firm) https://faq.wsfunded.com/en/articles/8717202-can-i-use-eas-cbots-or-indicators: +1 / -1 lines
-- WSFunded (CFD plan) (firm) https://faq.wsfunded.com/en/articles/8717214-can-i-do-copy-trading: +1 / -1 lines
-- WSFunded (CFD plan) (firm) https://faq.wsfunded.com/en/articles/8772868-what-strategies-are-not-allowed: +1 / -1 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/signature: +8 / -8 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/builder: +5 / -5 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/rapid: +40 / -23 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/rapid-eod: +17 / -17 lines
-- MyFundedFutures (firm_sub) https://myfundedfutures.com/plans/pro: +7 / -7 lines
+- brightfunded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/brightfunded-futures: +4 / -4 lines
+- the5ers-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/the5ers-futures: +2 / -2 lines
+- the-trading-pit-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/the-trading-pit-futures: +2 / -2 lines
+- aquafunded-futures (via propfirmmatch) (directory_firm) https://propfirmmatch.com/futures/prop-firms/aquafunded-futures: +2 / -2 lines
 
-## Non-prop leads (docs/PREREG_RADAR_NONPROP_20261124.md): new today 7
+## Non-prop leads (docs/PREREG_RADAR_NONPROP_20261124.md): new today 4
 
 ### Audit contest prizes (1)
-- Immunefi: page changed; largest amount in added text $500,000 https://immunefi.com/bug-bounty/
+- Immunefi: page changed; largest amount in added text $250,000 https://immunefi.com/bug-bounty/
 
 ### Governance: incentives / bot programmes (1)
-- celo: Celo Core Co. Season 3 Retrospective https://forum.celo.org/t/celo-core-co-season-3-retrospective/14560
-
-### Perp-venue volume surges (2)
-- GMX Perpetuals V2 (Arbitrum): 24h volume $85,581,681, 2.8x the level 7+ days ago 
-- Strike Finance: 24h volume $26,918,275, 5.8x the level 7+ days ago 
+- lido: LEGO Grant Proposal: Web3Signer https://research.lido.fi/t/lego-grant-proposal-web3signer/12366
 
 ### Malaysia access / bot-role docs / market-maker programme changes (2)
-- 1inch Fusion resolvers: changed: November 30, 2026 https://help.1inch.io/en/articles/6796085-what-is-1inch-fusion-and-how-does-it-work
-- Aster docs: changed:  https://docs.asterdex.com/
-
-### New Korean KRW listings (#395 forward log) (1)
-- upbit: new KRW listing USDGO (on Hyperliquid: False) — #395 paper short 
+- Bebop: changed: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Bebop API Docs","colors":{"primary":"#0 https://docs.bebop.xyz/
+- Orderly docs: changed: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Orderly","colors":{"primary":"#aa5cf8", https://orderly.network/docs/home
 
 ### Source health
 - N1 stablecoins: 491
 - N2 Hyperliquid perps: 235
-- N3 CoW payouts (21d): 1323 transfers, COW price 0.1431822336, $1,894,994 to 92 recipients
+- N3 CoW payouts (21d): 1246 transfers, COW price 0.14175483, $528,884 to 91 recipients
 - N5 forums answering: 22/23
 - N4 Cantina item keys: allowedSeverities,cantinaTriaged,company,createdAt,currencyCode,id,instructions,joined,kind,kycRequired,name,status,timeframe,totalFindings,totalRewardPot,url
 - N4 statuses: {'cantina:complete': 145, 'sherlock:FINISHED': 30, 'cantina:escalations_ended': 1}
 - N4 contests listed: 30 Sherlock, 146 Cantina
-- N7 derivatives venues (CoinGecko): 100; BTC $50867.9
-- N10 wick paper (#389 S2c): 213 fills since 2026-12-01; mean net -2.56%; paper P&L $916; new today 1
+- N7 derivatives venues (CoinGecko): 100; BTC $49495.9
+- N10 wick paper (#389 S2c): 215 fills since 2026-12-01; mean net -2.45%; paper P&L $957; new today 2
 - N10b wick paper (#520 S2c): 173 fills since 2026-12-01; mean net -0.80%
-- N10c minute check: 386 fills checked; minute-confirmed with >= 10x size below bid: 97% (bar 75%)
+- N10c minute check: 388 fills checked; minute-confirmed with >= 10x size below bid: 97% (bar 75%)
 - N13 Aster listing paper (#541): 8 trades; mean net 12.39%
 - N13 Aster listing paper (#542): 0 trades
-- N13 Aster new-perp wick paper (#536 S2c): 17 fills since 2026-12-01; mean net -1.42%
-- N14 hourly cascade paper (#569 S2c): 286 trades since 2026-12-01; mean net -1.11%
+- N13 Aster new-perp wick paper (#536 S2c): 18 fills since 2026-12-01; mean net -1.24%
+- N14 hourly cascade paper (#569 S2c): 294 trades since 2026-12-01; mean net -1.10%
 - N15 Paradex wick paper (#636): 22 fills since 2026-12-01; mean net 3.82%; paper P&L $-101
-- N16 dTAO snapshots (#627/#626): 31 days logged; 147 subnets today (block 9841105)
-- N17 new-listing hourly bids (#682/#683): 0 fills since 2026-12-01
-- N18 #529 other venues (NF35): 1252 fills since 2026-12-01; mean net -3.00%; by venue {'aster': 733, 'extended': 324, 'backpack': 81, 'pacifica': 70, 'dydx': 44}
+- N16 dTAO snapshots (#627/#626): 32 days logged; 147 subnets today (block 9848412)
+- N17 new-listing hourly bids (#682/#683): 1 fills since 2026-12-01; #682 mean -4.09%
+- N18 #529 other venues (NF35): 1271 fills since 2026-12-01; mean net -2.96%; by venue {'aster': 746, 'extended': 329, 'backpack': 82, 'pacifica': 70, 'dydx': 44}
 - N19 #529 on Luno MY (D5): 81 fills since 2026-12-01; mean net 1.15%
 - N20 HyperEVM gaps (NF29 S2): window ended 2026-12-20
-- N21 Akash GPU (NF41 S2): models 25 today, rows 850
-- N22 DEX new-pool bids (NF42): pools known 3863, scored today 0, fills today 0
+- N21 Akash GPU (NF41 S2): models 24 today, rows 874
+- N22 DEX new-pool bids (NF42): pools known 3963, scored today 22, fills today 2
 - N23 SC alert watch: weekly (Mondays)
-- N12 Korea listings (#395): 15 logged since start, 2 on Hyperliquid; new today 1
-- N12b Upbit frenzy signals (#551): 14 signals since 2026-12-01; new today 0
+- N12 Korea listings (#395): 15 logged since start, 2 on Hyperliquid; new today 0
+- N12b Upbit frenzy signals (#551): 16 signals since 2026-12-01; new today 2
 
 ## Prop-firm promos (data/radar/prop_promos.md): 11 on pages today, 0 new

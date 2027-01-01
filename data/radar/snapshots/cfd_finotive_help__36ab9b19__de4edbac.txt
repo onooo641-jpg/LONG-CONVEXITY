@@ -5,7 +5,8 @@ All collections Core Risk Rules & Exposure Controls What are the Daily Drawdown 
 What are the Daily Drawdown limits?
 Table of daily drawdown limits.
 Copy for LLM
-Account typeDaily Drawdown limit
+Account type
+Daily Drawdown limit
 1-Step Challenge
 4.0%
 2-Step Challenge

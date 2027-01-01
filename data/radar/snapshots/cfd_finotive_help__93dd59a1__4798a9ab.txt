@@ -6,5 +6,5 @@ Do I need to keep my account details up to date?
 Explains ongoing account information obligations.
 Copy for LLM
 Yes. Your account information must remain accurate, truthful, complete, current, and not misleading at all times.
-You should notify Finotive from your registered email address if important details change. Finotive may request supporting documents or additional verification at any time.
+You must promptly notify Finotive from your registered email address if any information changes. Finotive may request supporting documents or additional verification at any time.
 Related Terms: Sections 5.1 and 5.3

@@ -117,6 +117,7 @@ Correspond with us by email, chat or other communication channels.
 Register for our services, subscribe to our content or request information.
 Submit information to verify your identity.
 Search for services or report issues related to our platform.
+Enter your details at our checkout. We save them once you have entered a valid email address, even if you do not complete the purchase (see sections 16 and 20).
 If you contact us, we will keep a record of that correspondence.
 2. Automated technologies and interactions
 When you interact with our website and client dashboard, we may automatically collect technical data about your device, browsing behavior and usage patterns. We do this through cookies, server logs and similar technologies (see section 18).
@@ -134,8 +135,9 @@ We may collect, use, store and transfer different types of personal data about y
 Identity data: first and last name and username.
 Contact data: address, email address and telephone number.
 Identity verification data: the identity document, date of birth, a selfie and other information you submit when we verify your identity, and the result of the check. Our identity verification provider collects this on our behalf.
-Transaction data: details of payments you make, the products you buy from us, and the payout details you give us so that we can pay you rewards or profit shares. We do not receive or store your card details; they are handled by our payment processor.
-Technical data: IP address, approximate location worked out from it, login data, browser type and version, time zone setting, operating system and device type.
+Transaction data: the products you buy or start to buy from us, the coupon you use, your billing address, details of payments, refunds and disputes, and the payout details you give us so that we can pay you rewards or profit shares.
+Payment data: the payment method you choose and whether the payment succeeded. For card payments, we receive the card type, the country of issue, the first digits that identify the bank, the last four digits, and a code that lets us recognize the same card again. We never receive or store your full card number or security code. Our payment processors handle those.
+Technical data: IP address, approximate location worked out from it, login data, a device identifier, browser type and version, time zone setting, operating system and device type.
 Usage data: how you use our website, client dashboard and emails.
 Profile data: username, password (stored only in encrypted form), preferences, feedback and survey responses.
 Marketing and communications data: your marketing preferences and your correspondence with us.
@@ -156,6 +158,7 @@ Section 9 of 25
 Sharing Your Personal Data with Third Parties
 We share your personal data only with the following categories of recipients, and only as far as each needs it:
 Service providers acting on our behalf (processors): hosting and IT infrastructure, content delivery and security, customer support and chat, email delivery, payment processing, identity verification, fraud prevention, and marketing attribution and analytics. They may use your data only on our instructions and under a written contract, and not for their own purposes.
+Payment providers: when you pay, we share your order and contact details with the provider of the payment method you choose. Some payment providers also use this data for their own legal duties and fraud checks, under their own privacy policies.
 Advertising and analytics platforms: only where you have allowed analytics and marketing cookies (see section 18). Some of these platforms use the data they receive for their own purposes, under their own privacy policies.
 Professional advisers , such as lawyers, accountants and auditors.
 Authorities, regulators and law enforcement , where the law requires it or to protect our rights.
@@ -205,12 +208,14 @@ To protect our business and our customers, we use fraud-prevention and security 
 We rely on our legitimate interest in preventing fraud. These tools run for all visitors, because they cannot protect us otherwise. They keep the minimum data needed:
 On our website, they keep a session identifier that is deleted when you close your browser.
 In our client dashboard, once you have signed up, we record your activity for every user. This includes pages and actions, IP address, and device and browser information. We use it to detect fraud, account sharing and abuse, and to protect your account. We use this data for fraud prevention and security only.
+At our checkout, we keep the IP address, device identifier and card details described in section 8 with your order. We also use a bot-detection service that scores how likely it is that a visit comes from a real person. We use this to stop stolen cards, card testing, fake orders and orders from countries we cannot serve.
 You can object to this processing (see section 21), and we will consider your objection against our need to prevent fraud.
 Previous Why Do We Process Your Data? Next Automated Decisions
 Section 14 of 25
 Automated Decisions
-We do not make decisions about you that are based solely on automated processing and that have legal or similarly significant effects on you.
-Where our fraud-prevention tools flag an order or account, a member of our team reviews it before any action is taken.
+Apart from the checkout protections described below, we do not make decisions about you that are based solely on automated processing and that have legal or similarly significant effects on you.
+Our checkout has automatic protections. They can refuse an order or ask for an extra security check, for example when a visit looks like a bot, when several different cards are tried, or when a product is not available in your country. If you think your order was refused by mistake, contact support@citytradersimperium.com and a member of our team will review it. You can also give us your point of view and challenge the decision.
+Where our fraud-prevention tools flag an existing account, a member of our team reviews it before any action is taken.
 Previous Fraud Prevention and Security Next And If You Don’t Give Us Any Personal Data?
 Section 15 of 25
 And If You Don’t Give Us Any Personal Data?
@@ -221,6 +226,8 @@ How We Use Your Data for Marketing
 We may use your identity, contact, usage and profile data to decide which products, services and offers may interest you.
 Service emails. When you register, we email you about your account and our services. These include account and security notices, changes to our programs, rules and terms, and updates you need to use our services. They are part of providing our services, so they continue while you have an account.
 Marketing emails. We also send news, offers and promotions about our own programs and services to people who have registered with us or bought from us. We do this under our legitimate interest in promoting our own services. We never send marketing on behalf of other companies.
+Checkout reminders. If you enter your email address at our checkout but do not complete the purchase, we may email you a reminder, sometimes with an offer. We do this under our legitimate interest in promoting our own services. You can opt out at any time with the link in every reminder.
+News and offers from the checkout. When you buy a program from us or start a free trial, we add your email address, first name and country to our mailing list with our email service provider. We send you a welcome email with instructions, and news and offers about our own programs. We do this under our legitimate interest in promoting our own services. You can unsubscribe at any time with the link in every email.
 You can opt out of marketing emails at any time, free of charge, using the unsubscribe link in every email or by contacting support@citytradersimperium.com . Opting out does not affect your account or your service emails. If you do not open or click any of our emails for three months, we remove you from our mailing list.
 Previous And If You Don’t Give Us Any Personal Data? Next We Do Not Sell Your Data
 Section 17 of 25
@@ -236,6 +243,7 @@ Preferences (optional): remember choices you make, such as language or region.
 Fraud prevention and security (always on): help us detect fraud and abuse (see section 13).
 Support chat : loads only when you choose to open it.
 Analytics and marketing (optional): our own analytics and third-party tools that help us understand how our website is used and measure our advertising.
+Your details at checkout. After a successful payment, your browser keeps your name, contact details, billing address and last payment method. Your card number is never saved this way. This information stays on your device for up to 12 months after your last purchase. You can remove it at any time with the “Not you? Clear” button at the checkout, or by clearing your browser data.
 Your choice. If you visit from the EEA, the United Kingdom or Switzerland, no analytics or marketing cookies are set until you accept them in our cookie banner. Elsewhere, they may be set when the page loads, and you can switch them off at any time.
 You can change or withdraw your choice at any time through the Cookie settings link at the foot of every page. You can also block cookies in your browser, though parts of the website may then not work.
 Cookies last from the end of your visit up to two years, depending on their purpose. In our client dashboard, we record activity for all users for fraud prevention and security (see section 13).
@@ -258,13 +266,15 @@ Notify you as required by law.
 Inform relevant regulatory authorities when necessary.
 How long we keep your data
 We keep personal data only as long as we need it for the purpose we collected it for:
-Client records (identity, contact and transaction data): six years after the client relationship ends, for tax, regulatory and insurance purposes.
+Client records (identity, contact, transaction and payment data): at least seven years after the client relationship ends, for tax, regulatory and insurance purposes, and to answer payment disputes.
+Order security data (the IP address, device identifier and card details described in section 8 that are linked to your orders): at least seven years after the order, and longer where we still need it to detect and prevent fraud.
+Unfinished checkouts: for as long as we need them to detect and prevent fraud, to understand how our checkout is used, and to help you complete your purchase. You can ask us to delete them at any time. We then keep only what we need to prevent fraud.
 Identity verification records: for as long as we need them to meet our legal obligations and to prevent fraud, and at least as long as the law requires.
 Your account: while your account is open. You can ask us to close your account and delete your data at any time. We then keep only the records this section says we must keep.
 Mailing list: until you unsubscribe, or three months after you last opened or clicked one of our emails. We then keep only a record of the unsubscribe, so that we do not email you again.
 Support conversations, records of your consents and your data protection requests: while your account is open. After that, we keep them only as long as we need to show that we handled your requests correctly, or to deal with a legal claim.
 Our own website analytics: detailed events for 90 days and visit records for 180 days. Summary records with no identifier in them are kept longer.
-Fraud-prevention data: full IP addresses for 48 hours, or for 90 days where the visit led to a purchase.
+Fraud-prevention data from website visits: full IP addresses for 48 hours, or for 90 days where the visit led to a purchase. The IP address of an order is kept as order security data.
 We may anonymise data so that it can no longer be linked to you, and use it for statistics.
 Previous Change of Purpose Next Your Rights Over Your Personal Data
 Section 21 of 25

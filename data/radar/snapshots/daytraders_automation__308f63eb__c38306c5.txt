@@ -59,7 +59,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Platforms ArcTrader ArcTrader Platform Overview ArcTrader Platform Overview
 ArcTrader is DayTraders’ in-house trading platform built to give traders access to charting, order placement, account management, and market monitoring tools in one workspace.
-Updated over 4 weeks ago
+December 1, 2026
 Copy for LLM
 ArcTrader is DayTraders' main, fully supported platform.
 With ArcTrader, traders can view charts, monitor symbols, manage orders, track positions, use Depth of Market, access watchlists, and manage account activity directly from the platform.
@@ -102,8 +102,8 @@ Related Articles
 Order Ticket
 Account Manager
 Chart Trading
-Onyx Platform FAQ (Rithmic-Powered)
 Multiple-Chart Layouts in ArcTrader
+ArcTrader Troubleshooting and FAQ
 On this page
 What is ArcTrader?
 Main Platform Areas

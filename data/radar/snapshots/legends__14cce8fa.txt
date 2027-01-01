@@ -1,0 +1,89 @@
+Hyperliquid Copy Trading: How It Works, What It Costs
+Skip to content Legends Trading Funded accounts How to start Review Referral code Community FAQ Get funded Funded accounts How to start Review Referral code Community FAQ
+Home / Hyperliquid copy trading Hyperliquid
+Hyperliquid copy trading
+Every trade on Hyperliquid is public, so anyone's positions can be copied. The exchange doesn't do the copying for you, though. Apps built on it do. Here's how it works on Legend, what it costs on a real trade, and what to look at before you copy anyone.
+Independent guide by Legends Trading . Facts checked against Legend's and Hyperliquid's documentation on December 31, 2026. Contains affiliate links .
+Vaults vs copy trading
+Hyperliquid's own answer is vaults. They look similar and work differently:
+Hyperliquid vault Autocopy on Legend
+Where your money sits In a pool with other depositors In your own separate wallet
+Who you can follow Traders who run a vault Traders with a Legend profile
+Their cut 10% of your profit 0% to 20% of winning trades, set by the trader
+Extra trading fee None listed 0.10 % per copied order
+Amount Depends on the vault $50 to $100,000 per trader
+Hyperliquid now calls these original vaults “legacy”, and they can't trade spot or its newer stock and index markets.
+How Autocopy works
+Pick a trader. Open Ranks, then a profile, to see their positions and results.
+Choose an amount from $50 to $100,000. Legend holds it in its own wallet, apart from your main balance and from anyone else you copy.
+Legend copies in proportion. If the trader has $100,000 and you put in $1,000 , you copy at 1%. They open $20,000 , and you open about $200 .
+It follows them out too. When they reduce or close, so do you. Leverage and margin mode match theirs.
+Stop when you like. Legend closes the copied positions at market price and sends the rest back to your main wallet.
+By default it only copies positions opened after you start, so you don't join a trade late at a worse price. You can also copy a single trade from the feed and manage it yourself.
+What it costs on a $1,000 position
+Cost Rate To open Open and close
+Legend's copy fee 0.10 % $1 $2
+Hyperliquid's fee 0.045 % $0.45 $0.90
+Total 0.145 % $1.45 $2.90
+So a copied trade has to move 0.29 % your way to break even. That adds up fast with a trader who opens and closes all day, even if they're good. A profit share comes on top: at 10%, a copied trade that wins $50 gives the trader $5 . Hyperliquid may also charge about $1 once to set up the copy wallet.
+See who you could copy Browse trader profiles on Legend. Copy from $50.
+Open Legend
+What to check before you copy someone
+The worst stretch, not the best month. Look at how far their account has fallen from its high. You'll live through the next one with them.
+How often they trade. Small, frequent trades can work for them and lose for you once the copy fee is added.
+Their account size next to yours. At a 1% copy, they need to move about $1,140 in a market before your order is big enough to be placed.
+Leverage. You get theirs. There's no setting to lower it.
+One lucky trade. A big total from a single win tells you less than steady results over months.
+Their profit share. The rate is locked for you when you start copying.
+Copy trading vs a funded account
+Copying puts your own money at risk on someone else's decisions. A funded account is the other way round: you make the decisions on a simulated balance of up to $200K, and the most you can lose is the one-time fee. If you'd rather trade yourself, compare funded accounts . For the rest of the app, see our Legend trading app review or how to get it on your phone .
+Where it's available
+Legend isn't available in the UK or sanctioned countries. In the US? Legend has told us that US traders can join, including for Legend Capital accounts. Its published Terms of Service, dated November 28, 2026, still list the United States as restricted, so read the terms you're shown at sign-up before you pay. Fees aren't refundable.
+Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
+Questions
+Does Hyperliquid have copy trading? + Not as a built-in feature. Hyperliquid has vaults, where you deposit into a pool that a trader runs. To copy a trader's positions into your own wallet, you need an app built on Hyperliquid, such as Legend.
+How much money do I need to copy a Hyperliquid trader? + On Legend, $50 per trader, up to $100,000. More is better than the minimum: orders under about $11.41 get skipped, so a $50 copy of a large account misses a lot of its smaller moves.
+What does copy trading on Hyperliquid cost? + On Legend, 0.10% per copied order plus Hyperliquid's own fee. A trader can also take up to 20% of your winning trades. You see their rate before you start, and many charge nothing.
+Can I lose money copy trading? + Yes. When the trader you copy loses, you lose in proportion, and leverage makes it faster. Past results on a profile don't tell you what happens next. Only use money you can afford to lose.
+Can I copy trades on a funded account? + Autocopy uses your own money in a separate wallet, not a funded account. Funded accounts on Legend are a separate product with a simulated balance and a one-time fee.
+Ready to try it?
+Funded accounts up to $200K. Keep 80% to 95% of the profit.
+Get funded on Legend Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
+Legend Capital
+Get funded up to $200K
+Keep 80% to 95% of the profit.
+Get funded on Legend
+Related guides
+How to get started From our link to your first payout, step by step.
+Legend.trade funded account review Prices, rules, payouts, and who it suits, with the downsides up front.
+Is Legend.trade legit? Who runs it, what it has paid out, and how to check for yourself.
+Legend trading app review The app's fees, deposits, copy trading and free accounts.
+Legends Trading An independent guide to Legend Capital funded accounts .
+Site
+Compare funded accounts
+How to get started
+Legend referral code
+FAQ
+Legends Trading community
+About Legends Trading
+Guides
+Legend.trade funded account review
+Is Legend.trade legit?
+Legend trading app review
+Legend.trade funded account rules
+Legend.trade payouts and withdrawals
+Hyperliquid prop firms compared
+Hyperliquid funded accounts
+Crypto prop firm with no evaluation
+$10 funded account
+Free crypto funded accounts
+Hyperliquid on iPhone and Android
+Hyperliquid copy trading
+Legal
+Affiliate disclosure
+Risk disclosure
+Privacy
+Terms
+Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 22, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
+© Legends Trading LLC · Running legendstrading.com since 2020

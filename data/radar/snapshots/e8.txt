@@ -10,48 +10,48 @@ $3700 Todays Payout
 724 Behavioral Score
 +0.46% Tilt Factor
 SimFi is a simulated trading environment that measures your discipline and pays you when it improves.
-EURUSD 1.05994 +0.23%
-GBPUSD 1.27229 +0.28%
-USDJPY 162.472 −0.06%
-USDCHF 0.87127 −0.13%
-AUDUSD 0.64871 +0.07%
-USDCAD 1.44267 +0.01%
-NZDUSD 0.5335 +0.07%
-BTCUSD 50,848.05 −0.43%
-ETHUSD 1,633.80 −0.31%
-BNBUSD 474.47 −0.38%
-XRPUSD 0.7589 −0.72%
-SOLUSD 60.53 −0.71%
-ADAUSD 0.12931 −0.54%
-DOGEUSD 0.04795 −0.46%
-WTI 80.843 +0.22%
-BRENT 90.857 +0.42%
-SP 7,306.70 +0.11%
-NSDQ 27,471.94 +0.11%
-DOW 49,771.69 +0.10%
+EURUSD 1.05422 +0.00%
+GBPUSD 1.26681 +0.00%
+USDJPY 162.996 +0.00%
+USDCHF 0.8747 +0.00%
+AUDUSD 0.64704 +0.00%
+USDCAD 1.44672 +0.00%
+NZDUSD 0.53215 +0.00%
+BTCUSD 49,537.37 +0.23%
+ETHUSD 1,614.78 +0.67%
+BNBUSD 464.53 +0.06%
+XRPUSD 0.7477 +0.47%
+SOLUSD 60.74 +0.75%
+ADAUSD 0.12661 +0.96%
+DOGEUSD 0.04654 +0.39%
+WTI 80.641 +0.00%
+BRENT 92.04 +0.00%
+SP 7,251.90 +0.00%
+NSDQ 27,236.14 +0.00%
+DOW 49,422.74 +0.00%
 DAX 26,531.43 +0.00%
-NIKKEI 60,339.00 +0.10%
-EURUSD 1.05994 +0.23%
-GBPUSD 1.27229 +0.28%
-USDJPY 162.472 −0.06%
-USDCHF 0.87127 −0.13%
-AUDUSD 0.64871 +0.07%
-USDCAD 1.44267 +0.01%
-NZDUSD 0.5335 +0.07%
-BTCUSD 50,848.05 −0.43%
-ETHUSD 1,633.80 −0.31%
-BNBUSD 474.47 −0.38%
-XRPUSD 0.7589 −0.72%
-SOLUSD 60.53 −0.71%
-ADAUSD 0.12931 −0.54%
-DOGEUSD 0.04795 −0.46%
-WTI 80.843 +0.22%
-BRENT 90.857 +0.42%
-SP 7,306.70 +0.11%
-NSDQ 27,471.94 +0.11%
-DOW 49,771.69 +0.10%
+NIKKEI 60,036.00 +0.00%
+EURUSD 1.05422 +0.00%
+GBPUSD 1.26681 +0.00%
+USDJPY 162.996 +0.00%
+USDCHF 0.8747 +0.00%
+AUDUSD 0.64704 +0.00%
+USDCAD 1.44672 +0.00%
+NZDUSD 0.53215 +0.00%
+BTCUSD 49,537.37 +0.23%
+ETHUSD 1,614.78 +0.67%
+BNBUSD 464.53 +0.06%
+XRPUSD 0.7477 +0.47%
+SOLUSD 60.74 +0.75%
+ADAUSD 0.12661 +0.96%
+DOGEUSD 0.04654 +0.39%
+WTI 80.641 +0.00%
+BRENT 92.04 +0.00%
+SP 7,251.90 +0.00%
+NSDQ 27,236.14 +0.00%
+DOW 49,422.74 +0.00%
 DAX 26,531.43 +0.00%
-NIKKEI 60,339.00 +0.10%
+NIKKEI 60,036.00 +0.00%
 Over $83M paid out to traders who trained impulse into discipline
 500,000+
 traders worldwide
@@ -102,7 +102,7 @@ Rewards
 Payout 80%
 First payout in as little as 3 Days
 Activation fee No Activation Fee
-Average First Payout $5,833
+Average First Payout $5,819
 Save with code E8 Copy
 Turn reactive trading into controlled execution, Train under real market conditions with SimFi™. Turn reactive trading into controlled execution, and get paid.
 Start Your Training
@@ -280,7 +280,7 @@ A device, an internet connection, and a trading strategy. Select your account si
 How can I start earning?
 Pass the SimFi™ Challenge by hitting the profit target while staying within the guardrails. Once you reach the SimFi™ Performance Account stage and meet the payout conditions, you can request payouts based on your validated performance data.
 Where is your proof?
-$83M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 43,995+ traders is open - ask anyone who has been through the process.
+$83M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 44,020+ traders is open - ask anyone who has been through the process.
 Get in contact with us directly from this site with our live customer support or at our help center
 Quick links
 Challenges
@@ -320,4 +320,4 @@ Jurisdictional Restrictions
 Access to the MT5 platform is restricted to US citizens and to anyone where such usage would violate local regulations. E8 Funding LLC does not offer services to residents of the following jurisdictions: Cuba, Syria, Iran, Lebanon, Iraq, Yemen, North Korea, Russia, Ukraine, and Belarus. All payments made via the E8 platform are for access to educational software and services, and are non-refundable unless unused.
 Contact & Legal Resources
 For further information, please refer to Terms of Use, Privacy Policy, and Risk Disclosures above, or contact support@e8markets.com . Effective Date: 08/20/2025.
-© 2026 — E8Markets™. All rights reserved.
+© 2027 — E8Markets™. All rights reserved.

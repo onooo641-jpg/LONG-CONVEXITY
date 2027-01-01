@@ -30,7 +30,7 @@ Get started with your Elite Sim-Funded account for as little as $47, choose betw
 Watch: Elite Account Fees Walkthrough
 Download video Prefer reading? The full fee breakdown is below.
 Traders are responsible for paying to keep their Elite Sim-Funded account active . Elite Sim-Funded accounts trade in a simulated environment. Real capital is traded only in the LIVE ELITE program, which eligible traders may be considered for. Even if you win a free account through a gaming event in our community or from our socials , you must pay the activation fee . There are tremendous savings to be had and two ways to keep it active: pay once, or pay monthly.
-One-time and monthly are alternatives: you pay one or the other, never both. The one-time fee is not charged on top of the $87 monthly fee.
+One-time and monthly are alternatives: you pay one or the other, never both. The one-time fee is not charged on top of the $87 monthly fee. Accounts that use Rithmic also pay a $45 monthly connection fee, from activation, whichever option you choose.
 You can switch from the monthly plan to the one-time fee later (not available for Fast Track), and the one-time fee is prorated by the months you've already paid.
 There's no deadline to activate after you pass, but your evaluation subscription keeps billing every 30 days until you activate or cancel it.
 One-Time Activation
@@ -61,10 +61,10 @@ $277
 -
 -
 Note: Fast Track evaluations are not eligible for One-Time activation.
-Fast Track accounts use the monthly plan instead. On a Fast Track account, the first month on the Elite Sim-Funded account is free, and the $87 monthly fee starts in month two.
-Direct To Funded (DTF) accounts have no activation fee. DTF is a one-time purchase that begins as an Elite Sim-Funded account, so there is no evaluation to activate and no monthly charge (the subscription renews at $0 every 30 days).
+Fast Track accounts use the monthly plan instead. On a Fast Track account, the first month on the Elite Sim-Funded account is free when you enter your coupon at checkout, and the $87 monthly fee starts in month two.
+Direct To Funded (DTF) accounts have no activation fee. DTF is a one-time purchase that begins as an Elite Sim-Funded account, so there is no evaluation to activate and no monthly Elite fee. The subscription still renews every 30 days: at $0, or at $45 if the account uses Rithmic (the monthly connection fee).
 $87 Monthly Plan
-Still refining your edge, want some flexibility and time to weigh your options, or don't mind paying a modest monthly fee? The $87 monthly option is available for all Elite Sim-Funded accounts . You will continue paying $87 every month to keep your Elite Sim-Funded account active.
+Still refining your edge, want some flexibility and time to weigh your options, or don't mind paying a modest monthly fee? The $87 monthly option is available for all Elite Sim-Funded accounts . You pay the first $87 when you activate, then $87 every month from that date to keep your Elite Sim-Funded account active. There are two exceptions. On Fast Track, the first month is free with a coupon: after you pass, it arrives in the Notification Center on your Trader Dashboard. Enter it at checkout when you activate. It expires 30 days after it's delivered, and there's no refund if you forget to use it. With 3D, your first month (3D One Month) or first three months (3D Three Months) are covered. In both cases, the $87 starts when that time ends.
 Did you know that you always have the option to pay once to keep your Elite Sim-Funded account active ? At any point in time you can switch from the $87 monthly plan to the One-Time activation fee (not available for Fast Track) and you might qualify for a discount ! Take advantage of this option from your Trader Dashboard : on the account card, open Account Actions (the three dots in the top right corner) and choose Switch to One-Time Payment.
 Save on the Monthly Plan With 3D
 The Double Down Deal (3D) lowers what you pay on the $87 monthly activation plan, and you can add it at two points:
@@ -74,7 +74,7 @@ With 3D One Month , your first month of activation is covered for $47, so you do
 With 3D Three Months , you pay for two months and get the third free, so you don't pay the regular monthly fee until month four (you save $87).
 Account Reset After Failure
 In the event of account failure, traders have until subscription renewal to decide if they want to reset their active Elite Sim-Funded account for a fee. There is no limit on the number of resets. Click here to learn more about how to reset your Elite Sim-Funded account.
-Note: If traders do not wish to reset a failed account, they must cancel their subscription manually to avoid further billing , as the subscription remains active even if the account is in a failed state .
+Note: If you don't reset a failed Elite Sim-Funded account before its renewal date, the subscription cancels and the account can no longer be reset. Direct to Funded accounts work the same way. Evaluations are different: most keep renewing until you cancel, and a failed evaluation resets at renewal at no additional charge. Fast Track evaluations don't renew or reset.
 Professional Trader Fee
 If you declare that you are a professional trader, you are required to pay the professional trader fee of $128 per exchange (subject to change) . Elite Trader Funding (ETF) will issue an invoice, and access to accounts will not be permitted until payment has been made.
 you must immediately open a support ticket via the Boomeo AI chat. Please note that you are liable for the fees corresponding to the months you declared professional status, regardless of whether it was done intentionally or unintentionally.

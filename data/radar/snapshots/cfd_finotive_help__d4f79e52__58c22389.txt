@@ -5,7 +5,8 @@ All collections Reviews, Appeals, Complaints & Support What are the Strike categ
 What are the Strike categories?
 Table of strike categories.
 Copy for LLM
-Strike categoryMeaning
+Strike category
+Meaning
 Immediate Strike
 No warning stage. Once confirmed, a Strike is recorded immediately.
 Warning-Based Strike

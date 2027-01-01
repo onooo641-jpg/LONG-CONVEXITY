@@ -40,7 +40,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections General Instruments and Commissions Instruments and Commissions
 Which futures you can trade, micros vs minis, commission rates per contract, and how to check your instrument list.
-October 22, 2026
+Updated today
 Copy for LLM
 DayTraders is for futures only: no forex, crypto or options. You can trade from 6:00 PM to 4:59 PM ET the next day.
 Tradable instruments
@@ -59,6 +59,7 @@ Gold (GC), Silver (SI), Copper (HG), Platinum (PL), Palladium (PA), E-mini Silve
 Micros
 MES, MNQ, MYM, M2K, Micro Gold (MGC), Micro Crude Oil (MCL), Micro AUD/USD (M6A), Micro EUR/USD (M6E)
 Agricultural futures close earlier, between 2:05 and 2:20 PM ET. An order on an instrument that isn't allowed is simply rejected, with no penalty.
+ArcTrader accounts: agricultural futures (HE, ZC, ZW, ZS, ZM, ZL) aren't available on ArcTrader right now. If you can't find a symbol in ArcTrader's symbol search, it isn't available on that platform.
 Micros vs minis
 10 micros = 1 mini. Your max contracts are the total across all instruments and open positions, so on a 10-contract account, 5 NQ + 50 MNQ is the full limit. Orders beyond it are rejected, and any deliberate attempt(s) to circumvent limits will breach your account.
 Commissions

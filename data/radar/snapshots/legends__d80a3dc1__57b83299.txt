@@ -1,5 +1,5 @@
 Legend.trade Funded Account Review 2026 (Legend Capital)
-Skip to content Legends Trading Funded accounts How to start Review Referral code FAQ Get funded Funded accounts How to start Review Referral code FAQ
+Skip to content Legends Trading Funded accounts How to start Review Referral code Community FAQ Get funded Funded accounts How to start Review Referral code Community FAQ
 Home / Legend.trade funded account review Legend Capital review
 Legend.trade funded account review
 Legend Capital is the funded-account program inside Legend (legend.trade), a trading app built on Hyperliquid and run by Many Labs Inc. You pay a one-time fee, trade a simulated balance, and Legend pays you a share of eligible profit in USDC. Here's what it costs, how the rules work, and where it falls short.
@@ -30,8 +30,8 @@ Crypto rails. Fees are paid in USDC and payouts arrive in USDC. Legend's deposit
 Payout limits. Across all accounts you can take out at most $5,000 of gross profit per rolling 24 hours. Flex payouts need five profitable days each, are capped per request, and the account settles after its fifth payout.
 Non-refundable fees. Once an account is active, the fee is gone, even if the account fails on the first day.
 Weekend locks. Funded non-crypto markets don't allow new positions over the weekend.
-Most evaluations fail. Legend's own figures show 12% of completed evaluations passed ( 73 of 592 ).
-A young program. It had paid out $16,744 in total by December 21, 2026 , and doesn't guarantee payout times. We cover this in is Legend Capital legit .
+Most evaluations fail. Legend's own figures show 15% of completed evaluations passed ( 118 of 795 ).
+A young program. It had paid out $46,757 in total by December 31, 2026 , and doesn't guarantee payout times. We cover this in is Legend Capital legit .
 Which program to pick
 Instant if you want to start today and keep the cost tiny. Size positions for the loss allowance.
 Flex if you trade steadily and want a big balance for a small fee. Watch the 40% consistency rule and the trailing drawdown.
@@ -47,8 +47,8 @@ Our verdict
 Legend Capital is a cheap way into a funded account, and its rules are published in unusual detail. The catch is in the small print you'd expect: a tight loss allowance on the cheapest account, payout caps, crypto-only payments and no access from the UK. If those don't rule you out, start with an Instant account you can afford to lose, learn the rules on it, then move up.
 Here's how to sign up, step by step , or see how Legend Capital compares with Propr and other Hyperliquid prop firms .
 Questions
-Is Legend Capital legit? + Legend Capital is run by Many Labs Inc., the company behind the Legend trading app, and it publishes its prices, loss limits, trading-conduct rules and payout process in its documentation. Accounts trade simulated balances and fees are not refundable once an account is active, so treat the fee as the price of access, not a deposit. Its own transparency page showed $16,744 paid out in total on December 21, 2026.
-Does Legend Capital actually pay out? + Yes, though the total is small so far: $16,744 across all traders on December 21, 2026, by Legend's own count. Approved payouts go in USDC to your primary Legend wallet. You close your positions, request a payout from the Capital dashboard, and Legend checks every request. Its stated goal is near-instant payment after the check, but it doesn't guarantee a payment time, and flagged requests go to manual review.
+Is Legend Capital legit? + Legend Capital is run by Many Labs Inc., the company behind the Legend trading app, and it publishes its prices, loss limits, trading-conduct rules and payout process in its documentation. Accounts trade simulated balances and fees are not refundable once an account is active, so treat the fee as the price of access, not a deposit. Its own transparency page showed $46,757 paid out in total on December 31, 2026.
+Does Legend Capital actually pay out? + Yes, though the total is small so far: $46,757 across all traders on December 31, 2026, by Legend's own count. Approved payouts go in USDC to your primary Legend wallet. You close your positions, request a payout from the Capital dashboard, and Legend checks every request. Its stated goal is near-instant payment after the check, but it doesn't guarantee a payment time, and flagged requests go to manual review.
 What's the cheapest Legend Capital account? + The $500 Instant account for a $10 one-time fee. With our referral link it's 5% less on your first Capital purchase made on the web. The cheapest evaluation is Flex at $5,000 for $13.
 Is Legend Capital available in the US or UK? + In the US, yes. Legend has told us that US traders can join, including for Legend Capital accounts. Its published Terms of Service, dated November 28, 2026, still list the United States as restricted, so read the terms you're shown at sign-up before you pay. Fees aren't refundable. In the UK, no: we don't send UK visitors to Legend because of UK rules on crypto derivatives. Legend's terms also bar people in sanctioned countries. Don't use a VPN to get around this: it breaks Legend's terms and can cost you your account and payouts.
 Can I lose more than the fee? + No. Capital accounts trade a simulated balance, so the most you spend is the one-time fee, plus any resets you choose to buy. If you break a loss limit, the account fails and you lose access to it.
@@ -61,7 +61,7 @@ Keep 80% to 95% of the profit.
 Get funded on Legend
 Related guides
 Is Legend.trade legit? Who runs it, what it has paid out, and how to check for yourself.
-Legend.trade app review The app's fees, deposits, copy trading and free accounts.
+Legend trading app review The app's fees, deposits, copy trading and free accounts.
 Legend.trade funded account rules Every loss limit, target and payout rule, with worked examples.
 Legend.trade payouts and withdrawals Minimums, caps, what you keep, and what can delay a payout.
 Legends Trading An independent guide to Legend Capital funded accounts .
@@ -70,16 +70,21 @@ Compare funded accounts
 How to get started
 Legend referral code
 FAQ
-About this site
+Legends Trading community
+About Legends Trading
 Guides
 Legend.trade funded account review
 Is Legend.trade legit?
-Legend.trade app review
+Legend trading app review
 Legend.trade funded account rules
 Legend.trade payouts and withdrawals
 Hyperliquid prop firms compared
 Hyperliquid funded accounts
 Crypto prop firm with no evaluation
+$10 funded account
+Free crypto funded accounts
+Hyperliquid on iPhone and Android
+Hyperliquid copy trading
 Legal
 Affiliate disclosure
 Risk disclosure

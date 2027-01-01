@@ -1,0 +1,116 @@
+Legend Trading App Review: Legend.trade Fees and Safety
+Skip to content Legends Trading Funded accounts How to start Review Referral code Community FAQ Get funded Funded accounts How to start Review Referral code Community FAQ
+Home / Legend trading app review (legend.trade) App review
+Legend trading app review (legend.trade)
+Legend is a phone and web app for trading crypto perpetuals on Hyperliquid, with trader rankings, copy trading and funded accounts built in. It's easy to start and has real volume behind it. You pay 0.05% on top of Hyperliquid's own fees for that. Here's what it costs, how money gets in and out, and what to watch for.
+Independent guide by Legends Trading . Facts checked against Legend's documentation on December 28, 2026. Contains affiliate links .
+Legend at a glance
+What it is A social trading app built on Hyperliquid, run by Many Labs Inc.
+What you can trade Perpetual contracts on the assets Hyperliquid lists, with adjustable leverage
+Where Web (app.legend.trade), iPhone, Android and a Telegram bot
+Sign-up Google, X, Telegram, email, a passkey or an existing wallet
+Your wallet A non-custodial wallet made for you by Privy when you sign up
+Legend's fee 0.05% per trade (0.10% for copy trading), plus Hyperliquid's fee
+Deposits Through Unifold. Most arrive in 5 to 10 minutes
+Withdrawals Through Unifold, to many chains. Most finish in a few minutes
+Copy trading $50 to $100,000 per trader you copy
+Funded accounts Legend Capital, up to $200K of simulated capital
+Traded so far $1.17B , by Legend's count on December 31, 2026
+Fees
+Every trade on Legend pays two fees, and the order form shows the total before you submit:
+Hyperliquid's trading fee. The exchange sets it from your 14-day volume and HYPE staking. Legend doesn't control it.
+Legend's platform fee (its “builder fee”): 0.05% of the trade's size on perpetuals, and 0.10% on orders placed by copy trading.
+So a $1,000 position pays Legend 50 cents to open and 50 cents to close, on top of Hyperliquid's fee. At 10x leverage on $100 of your own money, that's still a $1,000 position, and the fee is on the $1,000.
+Through a referral link , 10% of Legend's fee comes back to you on fills from positions that close at a loss. It builds up in your Rewards balance, and you claim it there.
+Join Legend with our code 10% back on Legend's fee for losing trades, and 5% off your first Capital account.
+Open Legend
+Deposits and withdrawals
+Legend uses a service called Unifold for both. Select Deposit , and Unifold shows the payment methods available where you live. Funds land in your Hyperliquid address, where you trade, usually within 5 to 10 minutes. To take money out, select Withdraw , pick a chain and currency, and confirm. Most withdrawals finish in a few minutes.
+Only money that isn't backing open positions can be withdrawn. If a deposit or withdrawal gets stuck, Legend's support answers through a direct message to @legend in the app, or by email at support@legend.trade if you can't sign in.
+Copy trading
+Legend's Autocopy mirrors another trader's positions in a separate wallet, scaled to the amount you put in. You can also copy a single trade from the feed and manage it yourself after that.
+$50 to $100,000 per trader you copy. You can add money, take some out, or stop at any time.
+Profit share of up to 20% , set by the trader and shown before you start. It's only taken from winning trades, and the rate is locked when you start copying.
+A 0.10% Legend fee on copied orders, double the normal rate, plus Hyperliquid's fee.
+Your leverage matches the trader's. Your dollar risk is scaled to your allocation, but a trader who loses, loses for you too.
+Small copies skip small moves. Orders under about $11.41 aren't placed, so a $50 copy of a large account won't follow every step.
+Our Hyperliquid copy trading guide has a worked example of the costs and what to check on a trader's profile first.
+Free funded accounts from trading volume
+Legend's Volume Quests give you free Legend Capital accounts as your total trading volume on Legend grows. Volume counts from November 28, 2026, entries and exits both count, and it doesn't reset when you claim a reward.
+Quest Volume traded Free account
+Quest I $25,000 $500 Instant account
+Quest II $500,000 $2.5K Instant account
+Quest III $1,000,000 $5K Classic evaluation
+Quest IV $2,500,000 $10K Classic evaluation
+Quest V $10,000,000 $25K Classic evaluation
+Quest VI $50,000,000 $50K Classic evaluation
+Rewards aren't automatic: open Volume Quests on the desktop web and claim them in order. Each free account follows the normal Legend Capital rules and counts toward the limit of five active Capital accounts. Paper trades and Capital trades don't count as volume. Trading that much has a cost, so see what a free funded account really costs .
+Legend Capital funded accounts
+Legend Capital lets you trade a simulated balance of up to $200K for a one-time fee and keep 80% to 95% of the profit, paid in USDC. Some accounts start funded straight away; others need you to pass an evaluation first. Our Legend Capital review covers every price, how hard it is to pass, and what it has paid out.
+The social side
+Ranks compare traders, clans and positions, and every trader has a public profile.
+Clans are teams of up to 300 traders with their own chat and leaderboard. A busy clan earns its members a rebate of up to 5% of Legend's fee.
+The feed has trader posts, chart notes and a daily market recap. Activity shows live trades.
+The Telegram bot lets you trade, track positions and set alerts without opening the app.
+Downsides
+It costs more than trading on Hyperliquid directly. You pay Legend's 0.05% (0.10% when copying) on top of the exchange fee, on the full position size.
+Leverage cuts both ways. Positions can be liquidated if your account falls below the maintenance margin, and you can lose what you deposited.
+Copying isn't a shortcut. Past results on a profile don't predict future ones, and you pay a higher fee plus any profit share.
+It's new. There aren't many independent reviews or a long track record yet.
+It isn't available everywhere. Legend restricts some countries, and that can change.
+No sub-accounts. You can't split your own trading into separate accounts, apart from copy wallets.
+Is Legend safe?
+Legend says the wallet it makes for you is non-custodial, created by Privy, and trades settle on Hyperliquid's public blockchain, so you can see your positions and transfers outside the app. That's different from leaving money with an exchange that holds it for you. The risks that remain are the ones that come with any leveraged trading app: losing trades, liquidations, and smart-contract or exchange problems on Hyperliquid itself. Use the real address, app.legend.trade, and never share your seed phrase or keys with anyone, including us.
+Can US traders use Legend?
+Legend has told us that US traders can join, including for Legend Capital accounts. Its published Terms of Service, dated November 28, 2026, still list the United States as restricted, so read the terms you're shown at sign-up before you pay. Fees aren't refundable. We don't send UK visitors to Legend, because of UK rules on crypto derivatives.
+Our take
+We earn a share of Legend's fees when people sign up through our link, so weigh what we say. Legend is a polished way into Hyperliquid, especially on a phone, and its copy trading, clans and free accounts from Volume Quests are things the bare exchange doesn't offer. If you trade a lot of volume and want the lowest cost, Hyperliquid directly is cheaper. If you want the app, open it through our link for the cashback, start small, and keep leverage low while you learn.
+Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
+Questions
+Is legend.trade legit? + Legend is a real trading app run by Many Labs Inc., backed by a seed round led by Electric Capital. Its trades execute on Hyperliquid's public order book, and its website showed $1.17B traded on Legend on December 31, 2026. It's young, so there's little independent review history yet. Trading with leverage can lose you money quickly.
+What are Legend's trading fees? + Each trade pays Hyperliquid's own trading fee plus Legend's platform fee (its builder fee): 0.05% of the trade's size on perpetuals, or 0.10% on trades placed by copy trading. On a $1,000 position, Legend's part is 50 cents to open and 50 cents to close. Signing up through a referral link gets you 10% of Legend's fee back on trades that close at a loss.
+What's the difference between Legend and Hyperliquid? + Hyperliquid is the exchange: it holds the order book and settles trades on its own blockchain. Legend is an app on top of it that adds an easier sign-up, phone apps, trader rankings, copy trading, clans, chat and Legend Capital funded accounts. You pay Legend's 0.05% fee for that on top of Hyperliquid's.
+How do I withdraw from Legend? + Select Withdraw in the app, pick the chain and currency you want, and confirm. Legend uses a service called Unifold for this, and most withdrawals finish in a few minutes. You can only withdraw funds that aren't holding up open positions.
+Can I get a free Legend Capital account? + Yes, by trading. Legend's Volume Quests give you a free $500 Instant account once you've traded $25,000 in volume on Legend, and bigger accounts at higher milestones, up to a $50K Classic evaluation at $50 million. You claim each one yourself from the Volume Quests menu on the web.
+Is there a Legend referral code? + Yes. Opening our link before you sign up gets you 10% cashback on Legend's fee for losing trades and 5% off your first Legend Capital account bought on the web. See our referral code page for how to make sure it applies.
+Ready to try it?
+Funded accounts up to $200K. Keep 80% to 95% of the profit.
+Get funded on Legend Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
+Legend Capital
+Get funded up to $200K
+Keep 80% to 95% of the profit.
+Get funded on Legend
+Related guides
+Legend.trade funded account rules Every loss limit, target and payout rule, with worked examples.
+Legend.trade payouts and withdrawals Minimums, caps, what you keep, and what can delay a payout.
+Hyperliquid prop firms compared Legend Capital, Propr, Hypernova, E8 and four more, side by side.
+Hyperliquid funded accounts How to trade Hyperliquid markets with a funded account through Legend.
+Legends Trading An independent guide to Legend Capital funded accounts .
+Site
+Compare funded accounts
+How to get started
+Legend referral code
+FAQ
+Legends Trading community
+About Legends Trading
+Guides
+Legend.trade funded account review
+Is Legend.trade legit?
+Legend trading app review
+Legend.trade funded account rules
+Legend.trade payouts and withdrawals
+Hyperliquid prop firms compared
+Hyperliquid funded accounts
+Crypto prop firm with no evaluation
+$10 funded account
+Free crypto funded accounts
+Hyperliquid on iPhone and Android
+Hyperliquid copy trading
+Legal
+Affiliate disclosure
+Risk disclosure
+Privacy
+Terms
+Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 22, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
+© Legends Trading LLC · Running legendstrading.com since 2020

@@ -1,75 +1,98 @@
 DayTraders.com - Funded Futures Trading Accounts for Day Traders
 Home
-Products
-Live
+Go Pro
+Evaluations & Pricing
+Straight to Live (S2L)
 Payouts
-DT Games
+Affiliate
+Go Free
 Arcade New
+DT Games
 Giveaways
+Go Ask
 Help Desk
-Learn
+Learn Hub
 Getting Started
 What Is a Prop Firm?
 How to Start Prop Trading
 Futures Prop Firms
-Prop Funding Explained
-How Evaluations Work
+Prop Funding
+Explained
+How Evaluations
+Work
 Are Prop Firms
 Legit?
 Programs
 Straight to Live (S2L)
 Live Funded Trading
-Account Scaling
-Profit Splits Explained
-Challenge Cost vs Real
+Account
+Scaling
+Profit Splits
+Explained
+Challenge Cost
+vs Real
 Risk
 Dashboard Guide
 Rules and Risk
-Trailing Drawdown Explained
-EOD vs Trailing Drawdown
-Daily Loss Limits Explained
-Consistency Rules
+Trailing Drawdown
 Explained
-Rules That Kill
+EOD vs Trailing
+Drawdown
+Daily Loss Limits
+Explained
+Consistency
+Rules
+Explained
+Rules
+That Kill
 Profitable Traders
 Overnight Trading
 Rules
-News Trading Rules
+News Trading
+Rules
 Trader Development
-Psychology and Risk
+Psychology and
+Risk
 Control
-Why Traders Fail
+Why Traders
+Fail
 Evaluations
-How Long to Pass an
+How Long to
+Pass an
 Evaluation
-Can You Make a Living
+Can You Make a
+Living
 Trading?
 Best Prop Firms
 Best Prop Firms Ranked
 Best for Scalpers
-Best for Swing Traders
+Best for Swing
+Traders
 Best for Small
 Accounts
-Best Futures Markets
+Best Futures
+Markets
 Firm Comparisons
 All Comparisons
 DayTraders vs Topstep
-DayTraders vs MFFU
-DayTraders vs TPT
+DayTraders vs
+MFFU
+DayTraders vs
+TPT
 DayTraders vs Bulenox
 DayTraders vs Tradeify
 DayTraders vs FTMO
-DayTraders vs FundedNext
+DayTraders vs
+FundedNext
 Company
 Press
-Sign Up
+Contact
+Start Trading
 Login
-Sign Up
+Start Trading
 Let's clear something up
 You need $0 and today
-Learn the market, practice with zero risk, and work towards getting paid and earning a firm backed live account
 Start Your Journey
-Trade Free
 Trustpilot
 Sim funded 100% profit split
 Payouts Automated review systems
@@ -78,72 +101,47 @@ Free to practice. Built for traders
 DayTraders Arcade
 Build your skills for free Turn them into cash
 Start Free
-Payout certificates
-Proof, not promises
-Funded traders, paid out. The next certificate could have your name on it
-View Payouts
+Who we work with
+Our Platforms & Partners
+Licensed by
+Licensed by
 Pricing
-Build Your Account
-Clear prices for every platform. A flat $5 activation fee. No gimmicks,
-every rule visible before you buy
-Account Type
-Account Size
+Build your account
+Your last account is loaded. Just pick a platform.
+Spark
+from $15
+Static
+from $50
+Trail
+from $65
+EOD
+from $75
+Instant
+from $217
+Live
+from $174
+The cheapest way to try DayTraders. Hit the profit target and you can take one payout.
+Your loss floor stays in one place, so you always know your limit. There is no daily loss limit.
+No daily loss limit. Your loss floor follows your highest balance up, so a big win raises it too.
+Your loss floor only moves up after the market closes, so swings during the day do not raise it.
+No evaluation. You start sim funded on day one and need 10 qualifying days before your first payout.
+Pass the evaluation, then trade a live account. You keep 80% of the profits.
+Size
 Platform
-ArcTrader is a browser-based platform with TradingView charts. Same rules, lower price.
+In-house, browser friendly
+Links to different platforms
+Buy Now
+Pick a platform
+−
+1
++
+How your floor moves
+Replay
+Your balance Floor
+Example only, not a typical result.
 Trustpilot reviews
-Traders say it best
-Real reviews from real traders, live from Trustpilot
-Read all reviews
+Proof, Not Promises
 Trustpilot
-The Path
-From your first trade
-to a live account
-Five stages. One platform. Here's the whole path at a glance
-STEP 1 P5
-Trade free
-Practice risk-free, win prizes
-Play Free How DT Games work →
-STEP 2 P4
-Evaluation
-Min. 2 days required to pass eval
-See Products Evaluation Rules →
-STEP 3 P3
-Get funded
-Grow your account, scale up
-See Products Funded Account Rules →
-STEP 4 P2
-Get paid
-Fast, automated systems
-View Payouts Payout FAQ →
-STEP 5 P1
-Move to live
-Get moved to a firm backed live account
-Get Started Live Account Rules →
-See the full breakdown
-Who We Are
-We are DayTraders
-/ 01 Instant Account Creation
-Our in-house technology lets you start trading immediately and easily
-/ 02 Your Journey, Our Simulated Funds
-Trade a simulated funded account with a 100% profit split
-/ 03 Automated Payout Reviews
-Our automated review system checks payout requests quickly and transparently
-/ 04 DayTraders Core Tech
-Our in-house engine runs the automation and risk controls for every Day Traders account
-/ 05 24/7 Customer Support
-Around the clock customer support to help traders with any and all questions
-Ready when
-you are
-Start Your Journey
-No Profit Split
-Trader Community
-Transparent Rules
-100+ Countries
-Real-Time Data
-Personalized Accounts
-Risk Management Tools
-Educational Courses
-Flexible Account Sizes
 100% Free Demo Trading
 ·
 No card required
@@ -181,45 +179,6 @@ View Pricing
 Read the FAQ
 No card required
 Trusted by thousands of traders in 100+ countries
-Payouts
-This is the future
-of payouts
-Automated, Fast,
-Stress-free
-Imagine payouts backed by an automated review system : fast, seamless, and stress-free. No more delays. No guesswork. Just consistent, reliable withdrawals.
-That's the power of Future(s) Trading Technology. Welcome to DayTraders.
-Get Started
-100%
-You made it,
-you keep it
-At DayTraders, 100% profit split on sim funded accounts , no hidden splits, just a straightforward model. If you succeed, we believe you should be rewarded for it.
-Trading is about opportunity, and with us, more of what you make stays in your pocket.
-Get Funded Now
-Our Promise
-Transparency,
-before anything else
-We started DayTraders because we're traders too. This firm was built with you in mind, your needs, your goals, your success.
-Transparency isn't just a promise, it's our foundation. From clear rules to straightforward offerings, we're here to support traders like you.
-Get Started
-Why DayTraders
-Innovating futures
-trading technology
-Fast, low-latency , and reliable trading technology built for traders
-01 Funding
-START HERE Funding your evaluation account is just the first step. We provide the tools and resources to help you succeed.
-02 Awareness
-STAY INFORMED Get updates and alerts on up-to-the-moment market conditions. Stay ahead of the curve and the breakout.
-03 Community
-GET CONNECTED Join a vibrant group of fellow traders who live to maximize results. Success is contagious, catch the bug.
-04 Evidence
-DO WHAT WORKS We never guess what works, we prove it time and time again. Leverage our blood, sweat, and tears.
-Start Your Journey
-Trade Free
-Affiliate Program
-20%
-Lifetime Referral Commission
-Enjoy the lasting benefits of earning a generous commission every month for the lifetime of every customer you refer. Be part of this prosperous journey with us. Start referring and earning for a lifetime today!
-Become An Affiliate
 ×
 LIMITED TIME ONLY
 Get a FREE, 100% Off demo trading account!
@@ -266,7 +225,7 @@ Evaluation
 Disclaimer
 Customer
 Compensation
-© 2026 DayTraders.com . All rights reserved.
+© 2027 DayTraders.com . All rights reserved.
 Privacy
 Terms
 EU UK Data

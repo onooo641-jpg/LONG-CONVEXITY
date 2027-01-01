@@ -302,9 +302,9 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Onyx Platform FAQ (Rithmic-Powered)
 Trading Hours, Holidays and Overnight Positions
-Logging In and Credentials
 Glossary
 Holiday Calendar 2027
+ArcTrader Troubleshooting and FAQ
 On this page
 This Calendar includes Holidays and affected surrounding days with their respective hours of trading as per the CME
 New Year's Day (January 1st, 2026)

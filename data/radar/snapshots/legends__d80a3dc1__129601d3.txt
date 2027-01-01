@@ -1,0 +1,94 @@
+$10 Funded Account: No Evaluation, 95% Split, Real Rules
+Skip to content Legends Trading Funded accounts How to start Review Referral code Community FAQ Get funded Funded accounts How to start Review Referral code Community FAQ
+Home / $10 funded account: what you really get Funded accounts
+$10 funded account: what you really get
+For $10 , Legend gives you a $500 account that's already funded. There's no evaluation, and you keep 95% of eligible profit, paid in USDC. The catch is room: the account fails after a $10 loss. Here's what that means in real trades, and what a few dollars more buys.
+Independent guide by Legends Trading . Facts checked against Legend's documentation on December 31, 2026. Contains affiliate links .
+What $10 buys
+Balance $500 , simulated
+Price $10 , once. No fee later, and no subscription
+Evaluation None. It starts funded
+Your share 95% of eligible profit, in USDC
+Fails when Equity drops below $490
+Daily loss limit None
+Smallest payout $0.01, with no minimum number of profitable days
+Leverage cap 25x on BTC, 15x on ETH, 10x on SOL, lower on small coins
+The $490 floor doesn't move. If you build a profit, your room grows with it, unlike a trailing limit that follows you up.
+How big a trade can you take?
+This is the part most $10 offers skip. Your room is $10 , and trading fees come out of it. Here's how far BTC can move against you before the account fails, by position size:
+Position size Fees to open and close Move that fails the account
+$200 $0.18 4.9 %
+$500 $0.45 1.9 %
+$1,000 $0.90 0.9 %
+$2,500 $2.25 0.3 %
+That's for one trade on a fresh account, using market orders at 0.045% each way. At $2,500 , an ordinary hour in BTC can end it. At $200 , you have room to be wrong for a while.
+What a few dollars more gets you
+Instant is the quickest way in, but it isn't the most account for the money. Legend's Flex evaluations start at $13 . You have to hit a 5% target first, and in return you get a much bigger balance and far more room:
+Account Price Room at the start Before you can claim
+Instant $500 $10 $10 Nothing
+Flex $5,000 $13 $200 Pass a 5% target, then 5 profitable days
+Flex $10,000 $26 $400 Pass a 5% target, then 5 profitable days
+Flex $25,000 $65 $1,000 Pass a 5% target, then 5 profitable days
+Classic $5,000 $60 $300 Pass a 10% target
+For $3 more, the $5,000 Flex account gives you $200 of room instead of $10 . Its limit trails your best end-of-day balance, and most people who start an evaluation don't pass it. The full rules explain both, and you can compare every size on the funded accounts page .
+Start funded for $10 No evaluation. Keep 95% of the profit.
+Get funded on Legend
+What to check on any $10 offer
+Is $10 the whole price? “Pay later” tests charge the real fee once you pass, and it can be hundreds of dollars.
+How much can you lose, in dollars? A bigger balance with a tight limit can leave you less room than a small one.
+Is there a cap on what you can withdraw? Some cheap accounts close after one small payout.
+Does the account expire? Some only last 30 days.
+Is the price a sale? Legend's $10 is its normal list price.
+How to get it
+Open Legend through our link before you create an account. It takes 5 % off your first Capital purchase on the web.
+Sign up and add a little more USDC than the price.
+Open Capital, choose Instant, and pick $500 .
+Size your first trade from the table above, not from your maximum leverage.
+The step-by-step version is in how to get started , and Legend.trade payouts covers getting paid. Legend isn't available in the UK or sanctioned countries. In the US? Legend has told us that US traders can join, including for Legend Capital accounts. Its published Terms of Service, dated November 28, 2026, still list the United States as restricted, so read the terms you're shown at sign-up before you pay. Fees aren't refundable.
+Questions
+Can you really get a funded account for $10? + Yes. Legend sells a $500 Instant account for a one-time $10 fee. It starts funded, so there's no evaluation to pass. The balance is simulated, and Legend pays your 95% share of eligible profit in USDC.
+Can I withdraw money from a $10 funded account? + You can withdraw profit, not the $500 starting balance. Close your positions and request a payout from the account. Claims can be as small as $0.01, and there's no set number of trading days to wait. Legend checks every request before it pays.
+How much can I lose with a $10 funded account? + The $10 fee. The account fails if its equity drops below $490, and you don't owe anything more. The fee isn't refunded.
+What happens if I fail the $10 account? + It closes for good. Instant accounts don't have a paid reset, so trying again means buying another one. You can hold up to five active Capital accounts at a time.
+Is there a $10 challenge for a bigger account? + Not on Legend. Its cheapest evaluation is the $5,000 Flex account at $13, which has a 5% profit target. Some firms advertise a $10 test and charge a much larger fee after you pass, so check the total before you start.
+Ready to try it?
+Funded accounts up to $200K. Keep 80% to 95% of the profit.
+Get funded on Legend Affiliate link: we earn a share of Legend's revenue if you sign up. It doesn't raise your price, and you get 5% off your first Capital account. Disclosure
+Legend Capital
+Get funded up to $200K
+Keep 80% to 95% of the profit.
+Get funded on Legend
+Related guides
+Free crypto funded accounts The ways to get one for nothing, and what each really costs.
+Hyperliquid on iPhone and Android Which apps are real, where they're available, and how to set one up.
+Hyperliquid copy trading How copying a trader works, what it costs, and what to check first.
+How to get started From our link to your first payout, step by step.
+Legends Trading An independent guide to Legend Capital funded accounts .
+Site
+Compare funded accounts
+How to get started
+Legend referral code
+FAQ
+Legends Trading community
+About Legends Trading
+Guides
+Legend.trade funded account review
+Is Legend.trade legit?
+Legend trading app review
+Legend.trade funded account rules
+Legend.trade payouts and withdrawals
+Hyperliquid prop firms compared
+Hyperliquid funded accounts
+Crypto prop firm with no evaluation
+$10 funded account
+Free crypto funded accounts
+Hyperliquid on iPhone and Android
+Hyperliquid copy trading
+Legal
+Affiliate disclosure
+Risk disclosure
+Privacy
+Terms
+Independent site. legendstrading.com is not owned, operated or endorsed by Legend (Many Labs Inc.), and it is not affiliated with Legends Trading Group, the futures prop firm. We earn referral rewards when people sign up to Legend through our link.
+Risk. Trading leveraged products can lose money fast. Legend Capital accounts use simulated balances; the fee you pay is not an investment and is not refundable once the account is active. Prices checked December 22, 2026 ; Legend's checkout has the final terms. Nothing here is financial, investment, legal or tax advice. Not available in the United Kingdom or sanctioned countries. 18+ only.
+© Legends Trading LLC · Running legendstrading.com since 2020

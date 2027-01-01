@@ -5,7 +5,8 @@ All collections Core Risk Rules & Exposure Controls What are the Maximum Drawdow
 What are the Maximum Drawdown limits?
 Table of maximum drawdown limits.
 Copy for LLM
-Account typeMaximum Drawdown limit
+Account type
+Maximum Drawdown limit
 1-Step Challenge
 7.5%
 2-Step Challenge

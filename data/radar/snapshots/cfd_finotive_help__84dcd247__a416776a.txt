@@ -5,7 +5,9 @@ All collections Refunds, Cancellations, Scaling & Account Refresh What are the a
 What are the account allocation limits?
 Allocation table.
 Copy for LLM
-ProgrammeMaximum purchased capitalMaximum scaled allocation
+Programme
+Maximum purchased capital
+Maximum scaled allocation
 Challenge Accounts
 USD 600,000
 USD 2,040,000

@@ -7,4 +7,5 @@ Explains Instant FD pathway.
 Copy for LLM
 On Instant Funding accounts, the Floating Drawdown threshold is 1.5% of the Initial Account Balance. A Dashboard or platform reminder may appear at 1.0%.
 The first confirmed Floating Drawdown breach results in a Formal Warning only. From the second confirmed breach onward, each separate qualifying event results in one Strike and Reward Payment reduction to 10% for the relevant Payout Cycle.
+Only one Strike may be issued per trade or instrument event. Continued drawdown on the same open position does not create additional Strikes.
 Related Terms: Section 7.8.1

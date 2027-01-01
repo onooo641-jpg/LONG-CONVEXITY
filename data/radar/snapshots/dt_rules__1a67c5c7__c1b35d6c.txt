@@ -313,7 +313,7 @@ Trading Hours, Holidays and Overnight Positions
 Glossary
 How to Request a Payout
 Holiday Calendar 2026
-Payout Rules for All Accounts
+ArcTrader Troubleshooting and FAQ
 On this page
 New Year’s Day (January 1st, 2027)
 Martin Luther King Jr. Day (Jan 18, 2027)

@@ -5,7 +5,8 @@ All collections Core Risk Rules & Exposure Controls How many Minimum Profitable 
 How many Minimum Profitable Days do I need?
 Table of MPDs.
 Copy for LLM
-Account / stageMinimum Profitable Days
+Account / stage
+Minimum Profitable Days
 1-Step Challenge - Challenge stage
 3
 2-Step Challenge - Phase 1

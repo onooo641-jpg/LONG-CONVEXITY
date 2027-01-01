@@ -6,7 +6,7 @@ What affiliate tiers does Finotive use?
 Explains Gold, Platinum, Diamond, and Titanium tiers.
 Copy for LLM
 Finotive uses a tiered affiliate programme. The main tiers are Gold, Platinum, and Diamond. Titanium is a hidden, invite-only tier reserved for selected long-term, high-performing affiliates.
-TierFirst purchase commission / client discountRecurring purchase commission / client discountRecurring commission limit
+For Gold, Platinum and Diamond: Columns from left: tier; first-purchase commission / client discount; recurring commission / client discount; recurring commission limit.
 Gold (Tier 3)
 15% / 15%
 0% / 5%

@@ -362,7 +362,7 @@ View on Google
 Join 500K+ Traders in 140+ Countries
 Traders in 140 countries have chosen us since 2012, and the financial press has covered the results.
 Get Funded
-Trade on MT5 or DXtrade
+Trade on MT5 or IntraQuote
 Every prop trading program we run works on both platforms, so you take your evaluation on the setup you already trade best.
 MetaTrader 5
 The industry gold standard. Advanced technical analysis tools, automated trading via Expert Advisors, and superior execution speeds.
@@ -370,12 +370,12 @@ MQL5 Strategy Tester
 21 Timeframes
 One-Click Trading
 Trade With MT5
-DXtrade
+IntraQuote
 The modern trader’s choice. Fully customizable web-based platform with integrated performance journals and a mobile-first interface.
 Custom Layouts
 Built-in Trading Journal
 Dynamic Charting
-Trade With DXTrade
+Trade With IntraQuote
 Trading Competition
 Where Traders Become Champions
 Trade against the field for a month. Finish in the top three and you walk away with a funded prop firm account.
@@ -426,11 +426,11 @@ Get Funded
 Company
 Terms of Use Contact Us Affiliate Program About Us AML Policy Prohibited Trading Practices Code of Conduct
 Community
-FAQ Success Stories Dashboard Download Responsible Trading Careers Refer a Friend
+FAQ Success Stories Dashboard Responsible Trading Careers Refer a Friend
 Legal
 Terms & Conditions Privacy Policy Scam Alert Whistleblower Policy Complaints Handling Press & Media Fake Reviews Policy
 Platforms
-Trading Platforms DXTrade MT5
+Trading Platforms IntraQuote Trader MT5
 Newsletter
 Join our newsletter to stay up to date on features and releases.
 Subscribe
@@ -443,6 +443,6 @@ AudaCity International FZCO, registered under license DSO-FZCO 38282 at Dubai Si
 This website and all services are offered through our sole domain at https://audacity.capital and through our dashboard at https://trade.audacity.capital ; any other domain, social media profile, or individual claiming to represent us outside of this website should be considered fraudulent and reported. Always ensure you are interacting with the legitimate AudaCity Capital website and contact our team directly through our verified channels if in doubt.
 Since 2012, AudaCity Capital has been committed to developing trading talent through structured evaluation and education within a professional-grade simulated trading infrastructure focused on skill-building, not speculation. This helps find and develop real talent to trade with live capital.
 No statement on this website constitutes investment, financial, legal, or tax advice, and we do not offer brokerage, custodial, or portfolio management services. All content is for general informational purposes only and should not be interpreted as a solicitation to invest or trade.
-Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where such activities are restricted or prohibited, including but not limited to Syria, Iran,Venezuela and North Korea. U.S. residents may only participate via the DX Trade platform where permitted. Users are responsible for ensuring compliance with their local regulations.
+Use of this website and participation in our programs is subject to local laws, and our services are not available in jurisdictions where such activities are restricted or prohibited, including but not limited to Syria, Iran,Venezuela and North Korea. U.S. residents may only participate via the IntraQuote Trader platform where permitted. Users are responsible for ensuring compliance with their local regulations.
 Trading—real or simulated—carries significant risk, and hypothetical performance does not predict actual results. Only participate if you fully understand the risks involved.
 Apple, iPad, iPhone, and App Store are trademarks of Apple Inc.; Android is a trademark of Google Inc., and their use here does not imply any affiliation or endorsement.

@@ -85,6 +85,42 @@ Processing Time
 Trades
 Account Type
 Location
+Dec 31, 2026
+Daniel W***
+$3,500
+11 Mins
+150k Static Rithmic
+AU-NSW, Australia
+Dec 31, 2026
+Cristian B***
+$2,000
+27 Mins
+50K EOD Rithmic
+ES-VZ, Spain
+Dec 31, 2026
+Hyeonwoo K***
+$500
+54 Mins
+Live Account
+KR-41, South Korea
+Dec 31, 2026
+Hussein Z***
+$2,450
+12 Mins
+Live Account
+NZ-AUK, New Zealand
+Dec 31, 2026
+Guangnan W***
+$3,500
+1 Hours
+150k Static Rithmic
+ON, Canada
+Dec 31, 2026
+Erik C***
+$1,000
+2 Hours
+25k Static Rithmic
+TX, USA
 Dec 30, 2026
 Jonathan W***
 $600
@@ -199,42 +235,6 @@ $3,000
 30 Mins
 100k Static Rithmic
 GB-LND, United Kingdom
-Dec 28, 2026
-Emil I***
-$3,000
-30 Mins
-100k Static Rithmic
-GB-LND, United Kingdom
-Dec 28, 2026
-Emil I***
-$3,000
-31 Mins
-100k Static Rithmic
-GB-LND, United Kingdom
-Dec 28, 2026
-Emil I***
-$3,000
-31 Mins
-100k Static Rithmic
-GB-LND, United Kingdom
-Dec 28, 2026
-Emil I***
-$3,000
-31 Mins
-100k Static Rithmic
-GB-LND, United Kingdom
-Dec 28, 2026
-Lawal B***
-$500
-1 Hours
-25k Trail Rithmic
-WA, USA
-Dec 28, 2026
-Victoria L***
-$700
-1 Hours
-25k Trail ArcTrader
-TX, USA
 1
 2
 3
@@ -286,7 +286,7 @@ Evaluation
 Disclaimer
 Customer
 Compensation
-© 2026 DayTraders.com . All rights reserved.
+© 2027 DayTraders.com . All rights reserved.
 Privacy
 Terms
 EU UK Data

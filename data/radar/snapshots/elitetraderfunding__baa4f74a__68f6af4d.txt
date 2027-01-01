@@ -36,7 +36,7 @@ No evaluation phase — start in Elite Sim-Funded immediately.
 End-of-Day (EOD) or Static drawdown
 Overnights/weekends allowed — swing trading permitted.
 1:1 mini-to-micro relationship (not 1:10).
-One-time fee — no monthly charge. Your subscription renews at $0 every 30 days and must stay active.
+One-time fee , with no monthly Elite fee. Your subscription must stay active and renews every 30 days: at $0, or at $45 if the account uses Rithmic (the monthly connection fee).
 Up to 5 active DTF accounts per trader
 If your evaluations fall under the 20-account limit (purchased on or after September 17, 2025), your active DTF accounts count toward the 20.
 Unlimited paid resets per DTF account.

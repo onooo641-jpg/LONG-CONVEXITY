@@ -58,3 +58,4 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Understanding Account Colors in rTrader Pro
 Handling Technical Issues and Managing Positions in rTrader Pro
+rTrader Pro Copier
