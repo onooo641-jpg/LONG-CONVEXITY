@@ -31,6 +31,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
 **Search of 31 December (first year, all three goals, your plan and the ten others):** 30 versions at each of the 11 accounts, none passed.
 - **A slightly wider stop** (last night's 60 points as 67, 72 or 77): your plan earns 16% to 32% less in the first year if used everywhere, 4% to 7% less if used only in the challenge.
+- **Another target for the same trades** (counted 1 Jan; today 8 times the stop; market like 2016-23 / like 2024-26): at 6 times the average trade earns 28% / 31% less, at 10 times 11% more / 26% less, without a target 9% more / 22% less. None is better in both.
 - **A tighter stop only in the challenge** (43 points instead of 60): 5% to 6% more money and about two weeks sooner in a market like 2016-23, but 5% to 7% less in one like 2024-26, and 79 instead of 89 in 100 accounts paid. FXIFY and CMC: the same picture.
 - **Bigger trades on the cleanest mornings, or on days with a wide stop:** 1% to 14% less money.
 
