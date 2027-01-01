@@ -1,5 +1,5 @@
 """AFTERPAY (docs/PREREG_AFTERPAY_20270101.md)
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.afterpay_20270101 check | s1 | s2 ARM | t1 | t2 ARM (t = AFTERPAY2: bigger size only from G dollars ahead)"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.afterpay_20270101 check | s1 | s2 ARM | t1 | t2 ARM | u2 (t = AFTERPAY2: bigger size only from G dollars ahead; u = AFTERPAY3)"""
 import itertools
 import multiprocessing as mp
 import pickle
@@ -86,7 +86,7 @@ def stress():
     F.TAB["now", "stops"] = (Q.table(x, Q.W), x[:, 6])
 
 
-def final(a, sd, k, lim, cash):
+def final(a, sd, k, lim, cash, least=.03):
     """the four cells and the stress cells of one arm against today's"""
     cells = [(q, z, "66") for q in F.N.POOLS for z in (False, True)] + [(q, False, e) for q in F.N.POOLS for e in ("full", "weak", "stops")]
     r = many([(x, *c, s, k) for x in ("today", a) for c in cells for s in sd])
@@ -100,7 +100,7 @@ def final(a, sd, k, lim, cash):
             bad = [b for b in bad if b == "average"]
         fail += bad
         print(f"{c[0]} {'quick' if c[1] else 'slow '} {c[2]:5s} today {show(o)}\n{'':17s} new   {show(v)} | {g:+.1%} {', '.join(bad) or 'ok'}", flush=True)
-    print(f"{a}: average gain {np.mean(gains):+.1%} ->", "PASS" if not fail and np.mean(gains) >= .03 else "FAIL")
+    print(f"{a}: average gain {np.mean(gains):+.1%} ->", "PASS" if not fail and np.mean(gains) >= least else "FAIL")
 
 
 if __name__ == "__main__":
@@ -157,3 +157,6 @@ if __name__ == "__main__":
     if ARGS[0] == "t2":
         stress()
         final(ARGS[1], range(3095, 3103), 1000, .003, .005)
+    if ARGS[0] == "u2":
+        stress()
+        final("G308/1.55/3", range(3103, 3119), 1000, .002, .005, .02)

@@ -1,0 +1,19 @@
+today        first year  2,820 (typical  2,751) | two years  6,822 | paid 73.3% | day  86 | own cash 116.1 | below zero 28.3%
+G154/1.4/3   first year  2,834 (typical  2,733) | two years  6,839 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.4% | +0.5% under +2%, typical
+G154/1.4/5   first year  2,862 (typical  2,742) | two years  6,873 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.5% | +1.5% under +2%, typical
+G154/1.55/3  first year  2,964 (typical  2,840) | two years  7,013 | paid 73.3% | day  86 | own cash 116.3 | below zero 28.6% | +5.1% ok
+G154/1.55/5  first year  2,985 (typical  2,844) | two years  7,032 | paid 73.3% | day  86 | own cash 116.3 | below zero 28.6% | +5.9% ok
+G154/1.65/3  first year  2,998 (typical  2,811) | two years  7,034 | paid 73.3% | day  86 | own cash 116.3 | below zero 28.7% | +6.3% below zero
+G154/1.65/5  first year  3,014 (typical  2,811) | two years  7,048 | paid 73.3% | day  86 | own cash 116.3 | below zero 28.8% | +6.9% below zero
+G231/1.4/3   first year  2,822 (typical  2,721) | two years  6,833 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.4% | +0.1% under +2%, typical
+G231/1.4/5   first year  2,851 (typical  2,731) | two years  6,864 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.5% | +1.1% under +2%, typical
+G231/1.55/3  first year  2,953 (typical  2,840) | two years  7,003 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.4% | +4.7% ok
+G231/1.55/5  first year  2,967 (typical  2,836) | two years  7,015 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.5% | +5.2% ok
+G231/1.65/3  first year  2,983 (typical  2,812) | two years  7,028 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.4% | +5.8% ok
+G231/1.65/5  first year  2,994 (typical  2,802) | two years  7,035 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.6% | +6.2% ok
+G308/1.4/5   first year  2,843 (typical  2,728) | two years  6,853 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.4% | +0.8% under +2%, typical
+G308/1.55/3  first year  2,934 (typical  2,802) | two years  6,982 | paid 73.3% | day  86 | own cash 116.1 | below zero 28.2% | +4.0% ok
+G308/1.55/5  first year  2,949 (typical  2,795) | two years  6,995 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.4% | +4.6% ok
+G308/1.65/3  first year  2,967 (typical  2,806) | two years  7,026 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.3% | +5.2% ok
+G308/1.65/5  first year  2,979 (typical  2,792) | two years  7,033 | paid 73.3% | day  86 | own cash 116.2 | below zero 28.4% | +5.7% ok
+GOES ON: G231/1.65/5
