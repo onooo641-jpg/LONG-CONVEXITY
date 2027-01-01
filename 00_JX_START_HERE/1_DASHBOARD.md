@@ -293,6 +293,15 @@ Your plan, $154 at most:
 
 In 2,822 trades since 2016, every year had 16% to 22% winners; 2018 and 2020 lost money after costs. All of 2026: 54 of 255, 21%, longest losing run 19. The last 8 months: 38 of 171, 22%. Clean mornings only: 314 of 1,380 won, 23%. [Your plan year by year](6_DAILY_LOG.md).
 
+## When is it weird? (1 Jan)
+| | Normal | Tell Claude, we check | Stop buying tries until it's checked |
+|---|---|---|---|
+| **Losses in a row** | up to 14 | 15 to 19 | 20 or more |
+| **Wins in the last 60 trades** (about 5 months) | 9 to 19 | 8 | 7 or fewer |
+| **A trade itself** | as the rule says | no trade without a reason, or a loss above about $170 on $10K | wrong side, two trades in one evening, or a trade without a stop |
+
+For clean mornings, $10K at 1.4%. Since 2016 the longest losing run was 23 (31 counting every morning, like the trial). Two failed tries, about 16 losses, can happen without anything being broken.
+
 ## Waiting on you
 1. **FundingPips free trial: running until its first win (your decision, 30 Dec).** Four trades so far, **all four placed exactly by the rule, all four stopped out:** -$1,459, -$1,412, -$1,545, -$1,460. Balance $94,123 of $100,000. Trade 4 (31 December) is a win on the charts, but at FundingPips the price touched the stop at 10:59pm, by 0.15 points. Next: Monday 4 January at 10:36pm. About 2 in 10 trades win, so the first win usually takes about 4 evenings. Every evening: MT5 open, PC to sleep before 10:12pm, plugged in.
 2. **This weekend, about 10 minutes (no trading until Monday):** put the new version on the PC. Download [`OpeningDriveBot.zip`](OpeningDriveBot.zip), extract it, double-click START. Then switch on the phone messages and two Windows settings ([6 steps](2_BOT_SETUP.md#once-at-a-weekend-new-version-phone-messages-windows-10-minutes-31-dec)). On Monday at about 10:15pm your phone should say "Ready". So we test for free what will later run your paid account.
