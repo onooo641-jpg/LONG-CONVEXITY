@@ -1,0 +1,2 @@
+2016-23: 1034 clean trades, 226 winners | stop line 5% nearer: 7 winners lost, average trade +0.320 | as tested +0.311 | 5% further: 6 losers saved, average trade +0.314
+2024-26: 343 clean trades, 89 winners | stop line 5% nearer: 3 winners lost, average trade +0.523 | as tested +0.525 | 5% further: 1 losers saved, average trade +0.518
