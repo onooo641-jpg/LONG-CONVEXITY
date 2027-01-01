@@ -1,0 +1,15 @@
+## The plan with the dashboard table's random histories (2,000 per market)
+FundingPips Flex 10K       own money $154 | paid by day 45 22% / 22% | by day 90 53% / 62% | within a year 73% / 87% | first year 2,928 / 3,899 (noise 62 / 58) | below zero 28% / 14%
+
+## First account at each firm, second one at FundingPips: 8,000 new histories per market
+FundingPips Flex 10K       own money $154 | paid by day 45 21% / 22% | by day 90 52% / 63% | within a year 72% / 88% | first year 2,869 / 3,937 (noise 31 / 29) | below zero 30% / 13%
+Finotive 1-Phase 10K       own money $202 | paid by day 45 36% / 38% | by day 90 57% / 66% | within a year 64% / 78% | first year 2,331 / 3,323 (noise 32 / 32) | below zero 44% / 28%
+Blueberry Prime 10K        own money $204 | paid by day 45 6% / 3% | by day 90 42% / 50% | within a year 57% / 73% | first year 2,027 / 2,803 (noise 30 / 28) | below zero 47% / 29%
+Blueberry Flex 10K         own money $248 | paid by day 45 1% / 1% | by day 90 22% / 23% | within a year 62% / 75% | first year 1,261 / 1,610 (noise 22 / 21) | below zero 44% / 31%
+WSFunded Ultra 10K         own money $170 | paid by day 45 14% / 13% | by day 90 46% / 55% | within a year 61% / 76% | first year 2,033 / 2,768 (noise 28 / 27) | below zero 43% / 26%
+BrightFunded 10K           own money $187 | paid by day 45 14% / 13% | by day 90 46% / 54% | within a year 58% / 72% | first year 1,819 / 2,570 (noise 28 / 28) | below zero 48% / 32%
+FXIFY Pay Later 200K 10K   own money $175 | paid by day 45 2% / 2% | by day 90 30% / 34% | within a year 76% / 92% | first year 1,859 / 2,297 (noise 24 / 23) | below zero 29% / 13%
+FTMO Swing 10K             own money $189 | paid by day 45 8% / 5% | by day 90 42% / 44% | within a year 66% / 81% | first year 2,396 / 3,203 (noise 33 / 32) | below zero 38% / 20%
+AIFO 2-Step 10K            own money $170 | paid by day 45 27% / 27% | by day 90 54% / 65% | within a year 64% / 80% | first year 2,703 / 3,863 (noise 38 / 40) | below zero 40% / 23%
+CMC Direct 10K             own money $242 | paid by day 45 33% / 35% | by day 90 55% / 64% | within a year 67% / 80% | first year 2,801 / 3,658 (noise 39 / 38) | below zero 41% / 27%
+Audacity 2-Step 10K        own money $170 | paid by day 45 24% / 25% | by day 90 51% / 60% | within a year 60% / 74% | first year 2,632 / 3,644 (noise 38 / 38) | below zero 43% / 28%

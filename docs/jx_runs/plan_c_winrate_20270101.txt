@@ -1,0 +1,18 @@
+history: 2780 trades, 19.6% win, average win 5.15 stops, average loss -1.08
+by year: 2016 19% | 2017 20% | 2018 16% | 2019 20% | 2020 18% | 2021 22% | 2022 21% | 2023 18% | 2024 22% | 2025 21% | 2026 19%
+worst stretch of 60 trades: 8.3% win, below 10%: 0.4% of all stretches
+worst stretch of 125 trades: 13.6% win, below 10%: 0.0% of all stretches
+worst stretch of 250 trades: 15.6% win, below 10%: 0.0% of all stretches
+break-even win rate before costs, same win and loss sizes: 17.3%
+plan   16-23 wins 19.2%, +0.088 stops a trade | $154: payout 74.7%, after a year  3,163 | long run  4,943 a year
+plan   24-26 wins 20.8%, +0.123 stops a trade | $154: payout 89.7%, after a year  4,106 | long run  5,532 a year
+17.5%  16-23 wins 17.5%, -0.019 stops a trade | $154: payout 64.3%, after a year  2,156 | long run  3,756 a year
+17.5%  24-26 wins 17.4%, -0.078 stops a trade | $154: payout 74.3%, after a year  2,378 | long run  3,612 a year
+15.0%  16-23 wins 15.0%, -0.171 stops a trade | $154: payout 46.7%, after a year  1,017 | long run  2,034 a year
+15.0%  24-26 wins 15.0%, -0.206 stops a trade | $154: payout 45.7%, after a year    643 | long run  1,340 a year
+12.5%  16-23 wins 12.5%, -0.316 stops a trade | $154: payout 35.5%, after a year    297 | long run    723 a year
+12.5%  24-26 wins 12.5%, -0.353 stops a trade | $154: payout 29.5%, after a year    103 | long run    258 a year
+10.0%  16-23 wins 10.0%, -0.465 stops a trade | $154: payout 22.5%, after a year    -12 | long run   -154 a year
+10.0%  24-26 wins 10.0%, -0.482 stops a trade | $154: payout 18.5%, after a year    -69 | long run   -284 a year
+6.7%   16-23 wins 6.6%, -0.684 stops a trade | $154: payout 4.2%, after a year   -141 | long run   -793 a year
+6.7%   24-26 wins 6.6%, -0.705 stops a trade | $154: payout 4.7%, after a year   -140 | long run   -769 a year

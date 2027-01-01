@@ -13,18 +13,18 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 | If it comes, typical day after buying | 67 (59 if FundingPips is quick) | 63 (57) |
 | If it comes, typical amount (the transfer takes about $20 of it) | $515 ($459) | $460 ($420) |
 | Paid by day 45 / 60 / 90 / 120 | 21 / 32 / 50 / 61% | 23 / 43 / 64 / 76% |
-| Money after a year, average, after card and payout fees (years without a payout count as a loss) | **$2,804** | **$3,742** |
-| Below zero after a year | 31% | 12% |
-| Later years, failed accounts bought again, before card and payout fees | $4,989 a year | $5,471 a year |
+| Money after a year, average, after card and payout fees (years without a payout count as a loss) | **$2,868** | **$3,934** |
+| Below zero after a year | 30% | 12% |
+| Later years, failed accounts bought again, before card and payout fees | $5,058 a year | $5,578 a year |
 
 **You need $129 to $145:** about $62 for the first try with a 20% code (or $77), and $68 only if it fails and you reset within 7 days. Your card's dollar fee adds $1 to $4. If both tries fail, stop and [decide about a third one](#if-both-tries-fail).
 
 ### Projection from 1 January 2027 ($154 at most, after card and payout fees)
 | Total by | $10K only, average | **After one year bigger at Audacity (new)**, average | The same, typical | Chance of ending below zero |
 |---|---|---|---|---|
-| 1 January 2028 | $2,804 / $3,742 | $2,804 / $3,742 | $2,592 / $3,920 | 31% / 12% |
-| 1 January 2029 | $6,619 / $9,072 | **$23,082 / $34,172** | $8,927 / $27,278 | 31% / 12% |
-| 1 January 2030 | $10,660 / $14,534 | **$56,354 / $86,792** | $46,299 / $85,244 | 31% / 12% |
+| 1 January 2028 | $2,868 / $3,934 | $2,868 / $3,934 | $2,776 / $4,065 | 30% / 12% |
+| 1 January 2029 | $6,776 / $9,350 | **$23,701 / $36,735** | $9,587 / $31,732 | 30% / 12% |
+| 1 January 2030 | $10,828 / $14,825 | **$59,210 / $90,666** | $50,981 / $91,048 | 30% / 12% |
 
 First figure: a market like 2016-23, second: like 2024-26. "Below zero" means both tries failed: you lose about $148 and stop. Backtest, 57% of the edge. The 2029 and 2030 figures count on Audacity paying a $100K account 5 to 6 times a year, typically $8,000 to $10,000 each time and now and then over $20,000. Nobody can promise that.
 
@@ -33,12 +33,12 @@ From the first $154, with one account that grows after one year. RM10,000 is abo
 
 | After one year you grow at | Reached within 2 years | Within 3 years | Middle case |
 |---|---|---|---|
-| Audacity, full size | 44% / 64% | 64% / 86% | 27 / 22 months |
-| Audacity, half the trade size | 26% / 30% | 48% / 65% | over 3 years / 30 months |
-| FundingPips | 17% / 18% | 43% / 45% | over 3 years |
+| Audacity, full size | 44% / 65% | 64% / 86% | 27 / 21 months |
+| Audacity, half the trade size | 26% / 32% | 50% / 66% | 36 / 30 months |
+| FundingPips | 18% / 20% | 44% / 48% | over 3 years |
 
-- **In the first year: never.** The average is about $170 to $390 a month.
-- **It isn't a salary.** Even in the third year only 35-42% / 63-66% of the half years at Audacity reach it. Accounts fail and start again.
+- **In the first year: never.** The average is about $180 to $410 a month.
+- **It isn't a salary.** Even in the third year only 36-42% / 62-66% of the half years at Audacity reach it. Accounts fail and start again.
 - One of the open points is whether Audacity accepts trades that big ([details](#new-on-30-december-a-better-second-year)).
 
 ### What changes later, and when
@@ -61,23 +61,39 @@ From the first $154, with one account that grows after one year. RM10,000 is abo
 
 Only you can buy, reset, log in and press the payout button. How FundingPips books a payout in MT5 is not confirmed yet: if the money has arrived and `BOT STATUS.txt` still says "before the first payout", double-click START once.
 
+## New on 1 January: slightly bigger trades once you're $308 ahead
+**Your plan earns about 3% / 5% more in the first year, and nothing else changes.** Once payouts are $308 more than all fees, the bot risks 1.55% a trade instead of 1.4%. The PC switches by itself, and it's already in the new ZIP.
+
+| Your first year | Before | **Now** |
+|---|---|---|
+| Average | $2,779 / $3,732 | **$2,868 / $3,934** |
+| Typical | $2,744 / $3,887 | **$2,776 / $4,065** |
+| Chance of a payout, its day, own cash | as above | the same |
+
+- **Checked** in both kinds of market, with slow and quick payouts, smaller wins and badly filled stops: 2% to 6% more on average every time. The years below zero stayed the same (29.5% -> 29.4% / 11.0% -> 11.0% in 16,000 random draws each). A second run gave the same figures.
+- **It was my third version of this idea,** so I kept it small. 1.65% earned up to 8% more on average, but 1 to 2 more years in 100 ended below zero.
+- **The ten other $10K accounts gain 1% to 4%,** because their second try is FundingPips.
+- **FundingPips' guideline is 1% a trade.** Your plan was above it before too. Its page says that "does not close the account". If a warning ever comes, tell me the same day.
+- **Not found: a faster first payout or less own cash** ([what failed](4_WHAT_FAILED.md)).
+- "Before" was $2,804 / $3,742 on this page until today. The difference is chance: this table uses four times as many random draws. Tables further down that are dated 29 or 30 December and name your plan were mostly not measured again, so your plan now earns a little more than they show.
+
 ## New on 31 December: a choice once you've been paid
 **Nothing to do now, and nothing changes before your first payout.** If the account fails after that and at least **$500 of your payouts is left** after all fees, the next account can be FundingPips' **$25K for $255** (the one with the 3% daily limit) instead of another $10K. Payouts pay for it, not your pocket.
 
 | Your first year | As planned | **With the $25K step** |
 |---|---|---|
-| Average | $2,809 / $3,754 | **$3,657 / $4,706** |
-| Typical | $2,635 / $3,808 | **$2,830 / $4,554** |
+| Average | $2,908 / $3,959 | **$3,840 / $5,009** |
+| Typical | $2,732 / $4,041 | **$3,029 / $4,876** |
 | Below zero after a year | 29% / 13% | 29% / 13% |
 | First payout, own cash | as in the table above | the same |
-| Typical, if the bot's wins are 10% smaller | $1,430 / $2,696 | $1,343 / $3,126 |
-| After three years, with the growth at Audacity, average | $58,483 / $88,188 | $60,511 / $89,983 |
+| Typical, if the bot's wins are 10% smaller | $1,447 / $2,849 | $1,362 / $3,422 |
+| After three years, with the growth at Audacity, average | $59,238 / $89,886 | $61,058 / $91,756 |
 
-- **I'd take it.** But it missed my strictest check by a little: in the weakest case the typical year is $87 lower. And 29% / 27% of the years end worse than planned, typically by $336 / $198. So it isn't counted in the plan's figures, and you decide when it happens. ("As planned" differs a little from the other tables because these are other random draws.)
+- **I'd take it.** But it missed my strictest check by a little: in the weakest case the typical year is $85 lower. And 29% / 28% of the years end worse than planned, typically by $381 / $269. So it isn't counted in the plan's figures, and you decide when it happens. ("As planned" differs a little from the other tables because these are other random draws.)
 - **Only in the first 300 days after buying.** From day 270 on, only payouts may pay for a new account.
-- **The bigger step, $50K for $353, is not my advice.** It earns more in the first year ($5,013 / $5,951), but nothing extra after three years, and in the weakest case the typical year drops to $207.
+- **The bigger step, $50K for $353, is not my advice.** It earns more in the first year ($5,342 / $6,401), but nothing extra after three years, and in the weakest case the typical year drops to $99.
 - **Your PC speaks up at the right moment:** "Do NOT press Reset yet, ask Claude first". The two settings files are ready.
-- **The ten other $10K accounts gain the same way:** +20% to +64% on average, first payout and own cash unchanged ([table](3_ALL_FIRMS_ONE_ACCOUNT.md#the-25k-step-at-the-ten-other-accounts-31-dec)).
+- **The ten other $10K accounts gain the same way:** +22% to +63% on average, first payout and own cash unchanged ([table](3_ALL_FIRMS_ONE_ACCOUNT.md#the-25k-step-at-the-ten-other-accounts-31-dec)).
 - **Not found this time: a faster first payout or less own cash.** I read all 321 bigger accounts that $154 can buy, and tested a trade on the 8:30 news ([what failed](4_WHAT_FAILED.md)).
 
 ## New on 30 December: your first year
@@ -96,7 +112,7 @@ Only you can buy, reset, log in and press the payout button. How FundingPips boo
 
 | Payout route | Money in the first year | Typical day of the first payout |
 |---|---|---|
-| As counted | $2,815 / $3,736 | 64 |
+| As counted (before the change of 1 January) | $2,815 / $3,736 | 64 |
 | **USDT to Hata, then your bank** | **+$40 to +$116 (+1.3% to +3.6%)** | 64 |
 | Normal card, slowest case (8 working days) | -2.1% / -1.6% | 67 |
 | Only by bank: wait until the payout is $500 | +0.6% / +1.1% | 72 / 77 |
@@ -113,22 +129,21 @@ Any route: if the money is there after 2 working days instead of 5, another +2.1
 
 | First account at | Own money | Paid by day 90 | Paid within a year | Average after a year | Below zero |
 |---|---|---|---|---|---|
-| AIFO | $172 -> $170 | 51% / 60% -> 56% / 64% | 54% / 65% -> **66% / 79%** | $2,344 / $3,465 -> **$2,731 / $3,796** | 52% / 38% -> 39% / 23% |
-| CMC | $315 -> $242 | 53% / 60% -> 55% / 63% | 54% / 60% -> **66% / 81%** | $2,522 / $3,106 -> **$2,750 / $3,549** | 57% / 52% -> 39% / 26% |
-| Audacity | $172 -> $170 | 43% / 47% -> 52% / 61% | 43% / 47% -> **62% / 74%** | $2,103 / $2,845 -> **$2,576 / $3,709** | 62% / 56% -> 42% / 28% |
-| FTMO | $211 -> $189 | 37% / 35% -> 45% / 44% | 59% / 70% -> **68% / 81%** | $2,056 / $2,678 -> **$2,431 / $3,233** | 46% / 32% -> 36% / 20% |
-| Finotive | $235 -> $202 | 53% / 59% -> 57% / 66% | 53% / 60% -> **64% / 78%** | $1,701 / $2,393 -> **$2,220 / $3,223** | 60% / 50% -> 45% / 28% |
-| WSFunded | $172 -> $170 | 38% / 44% -> 48% / 55% | 45% / 54% -> **62% / 76%** | $1,216 / $1,542 -> **$2,045 / $2,759** | 60% / 49% -> 42% / 26% |
-| Blueberry Prime | $240 -> $204 | 31% / 37% -> 43% / 50% | 36% / 44% -> **58% / 73%** | $1,153 / $1,382 -> **$2,025 / $2,753** | 68% / 60% -> 45% / 29% |
-| BrightFunded | $207 -> $187 | 33% / 39% -> 48% / 54% | 35% / 42% -> **59% / 72%** | $599 / $843 -> **$1,814 / $2,535** | 74% / 65% -> 46% / 32% |
-| FXIFY | $182 -> $175 | 18% / 20% -> 30% / 34% | 83% / 94% -> 77% / 91% | $1,069 / $1,291 -> **$1,832 / $2,255** | 29% / 16% -> 28% / 14% |
-| Blueberry Flex | $328 -> $248 | 14% / 18% -> 22% / 22% | 46% / 59% -> **64% / 75%** | $344 / $737 -> **$1,303 / $1,608** | 66% / 52% -> 42% / 32% |
-| *Your plan, both tries at FundingPips* | *$154 at most* | *53% / 62%* | *73% / 87%* | *$2,815 / $3,736* | *28% / 14%* |
+| AIFO | $172 -> $170 | 51% / 60% -> 56% / 64% | 54% / 65% -> **66% / 79%** | $2,344 / $3,465 -> **$2,769 / $3,877** | 52% / 38% -> 39% / 23% |
+| CMC | $315 -> $242 | 53% / 60% -> 55% / 63% | 54% / 60% -> **66% / 81%** | $2,522 / $3,106 -> **$2,814 / $3,675** | 57% / 52% -> 39% / 26% |
+| Audacity | $172 -> $170 | 43% / 47% -> 52% / 61% | 43% / 47% -> **62% / 74%** | $2,103 / $2,845 -> **$2,631 / $3,804** | 62% / 56% -> 42% / 29% |
+| FTMO | $211 -> $189 | 37% / 35% -> 45% / 44% | 59% / 70% -> **68% / 81%** | $2,056 / $2,678 -> **$2,475 / $3,320** | 46% / 32% -> 36% / 20% |
+| Finotive | $235 -> $202 | 53% / 59% -> 57% / 66% | 53% / 60% -> **64% / 78%** | $1,701 / $2,393 -> **$2,271 / $3,321** | 60% / 50% -> 45% / 28% |
+| WSFunded | $172 -> $170 | 38% / 44% -> 48% / 55% | 45% / 54% -> **62% / 76%** | $1,216 / $1,542 -> **$2,091 / $2,845** | 60% / 49% -> 42% / 26% |
+| Blueberry Prime | $240 -> $204 | 31% / 37% -> 43% / 50% | 36% / 44% -> **58% / 73%** | $1,153 / $1,382 -> **$2,080 / $2,858** | 68% / 60% -> 46% / 29% |
+| BrightFunded | $207 -> $187 | 33% / 39% -> 48% / 54% | 35% / 42% -> **59% / 72%** | $599 / $843 -> **$1,862 / $2,639** | 74% / 65% -> 46% / 32% |
+| FXIFY | $182 -> $175 | 18% / 20% -> 30% / 34% | 83% / 94% -> 77% / 91% | $1,069 / $1,291 -> **$1,890 / $2,322** | 29% / 16% -> 28% / 14% |
+| Blueberry Flex | $328 -> $248 | 14% / 18% -> 22% / 22% | 46% / 59% -> **64% / 75%** | $344 / $737 -> **$1,348 / $1,675** | 66% / 52% -> 42% / 32% |
+| *Your plan, both tries at FundingPips* | *$154 at most* | *53% / 62%* | *73% / 87%* | *$2,928 / $3,899* | *28% / 14%* |
 
-- More money and less own cash at all ten, and a better chance at nine. Only **FXIFY** alone gets paid more often (its tries cost $5 each), but earns about 40% less.
+- More money and less own cash at all ten, and a better chance at nine. Only **FXIFY** alone gets paid more often (its tries cost $5 each), but earns about 43% less.
 - Only at **CMC and Finotive** the first payout comes later: by day 45, 33% / 35% are paid at CMC instead of 47% / 49%, at Finotive 37% / 38% instead of 42% / 45%.
-- **Starting at FundingPips right away is still the best start,** so nothing changes for you. Only AIFO first comes close: 1% to 2% more in 2024-26, 3% to 4% less in 2016-23, but 7 to 8 points less chance and $16 more own money, and its commission isn't confirmed. FXIFY first has a slightly better chance (77% / 91%), with 35% to 40% less money.
-- **Corrected (30 Dec, evening):** your plan's line said $2,829 / $3,907. That was before card and payout fees, while the ten others were after them. Now all lines count them. (Small differences to the table at the top are chance: other random histories.)
+- **Starting at FundingPips right away is still the best start,** so nothing changes for you. AIFO first comes closest: 1% to 2% less in 2024-26, 5% to 6% less in 2016-23, 7 to 8 points less chance and $16 more own money, and its commission isn't confirmed. FXIFY first has a slightly better chance (77% / 91%), with 35% to 42% less money.
 - **New trade sizes for the first account, now that the second one is FundingPips:** seven stay as they are. Audacity gets a little better with 1.4% instead of 1.8% on the funded account until the first payout (+0.8%). Two choices: CMC with 1.0% on clean mornings earns 4% more, but in 2016-23 the first payout came 2 to 3 days later. AIFO with 0.7% gets 3 in 100 more accounts paid for the same money. I make the file if you start there.
 - With no limit on the number of tries it passed at Blueberry Flex, WSFunded, BrightFunded and FTMO: in the worst of four checks 11% to 148% more in the first year, the first payout on average 6 to 43 days sooner, 25% to 57% less own cash. At the six others something got worse.
 - **A choice, not my advice:** three $5K accounts instead of two $10K, for the same $154. 86% / 96% get paid within a year instead of 74% / 88%, but the average first year is about a third lower ($1,955 / $2,350 instead of $2,843 / $3,703). It needs a $5K price of $52, which I only found on other websites.
@@ -138,9 +153,9 @@ That happens in about 29% / 12% of the cases. Your plan then stops, at $154 or l
 
 | After two failed tries | Your money at most | Paid within a year | Average first year |
 |---|---|---|---|
-| Stop (your plan) | $154 | 71% / 88% | $2,738 / $3,696 |
-| **Third try at FundingPips, $77** (a reset can't be reset again) | $232 | 85% / 96% | **$3,137 / $3,931** |
-| FXIFY's $5 challenge, up to three times, and $79 once you pass | $250 | **88% / 97%** | $2,918 / $3,791 |
+| Stop (your plan) | $154 | 71% / 88% | $2,842 / $3,928 |
+| **Third try at FundingPips, $77** (a reset can't be reset again) | $232 | 85% / 96% | **$3,258 / $4,176** |
+| FXIFY's $5 challenge, up to three times, and $79 once you pass | $250 | **88% / 97%** | $3,024 / $4,022 |
 
 All cases are counted, also those where the first two tries were enough. FXIFY's $5 tries also help after two failed tries at each of the ten others (+5% to +15% money).
 
@@ -186,7 +201,7 @@ Same firm, one account, same bot. Own cash and days to the first money are the s
 |---|---|---|---|
 | **CMC** | $2,924 / $3,132 | **$6,278 / $6,761** | 2.4% a trade after the first payout. Later accounts are the cheaper Classic, and from $1,203 ahead with both paid extras |
 | **Audacity** | $3,656 / $4,157 | **$5,167 / $6,088** | 2-Step programme instead of Ability One. First money 8 weeks sooner, a third less own cash |
-| **FundingPips (your plan)** | $4,989 / $5,471 | same | Nothing passed fully. Payout chance with $154: 71% / 88%. One choice for later, see below |
+| **FundingPips (your plan)** | $4,989 / $5,471 | **$5,058 / $5,578** | 1.55% a trade once payouts are $308 more than all fees (1 January). Payout chance with $154: 71% / 88%. One choice for later, see below |
 | AIFO | $4,470 / $5,117 | **$4,781 / $5,808** | Free account growth counted |
 | **Finotive** | $3,852 / $4,500 | **$4,274 / $5,169** | From $1,870 ahead, the next account takes bigger positions (20x) |
 | **FTMO** | $2,137 / $2,485 | **$5,361 / $5,611** | A £10,000 account costs the same €89 as $10,000. Trades close at +3% until the first payout. From $882 ahead, the next account is type Standard. Free growth counted |
@@ -237,7 +252,7 @@ $154 for each, or $158 where that buys a second try. Before card and payout fees
 
 | $10K account | Tries it buys | Chance of a payout | Typical day | First payout | Average after a year |
 |---|---|---|---|---|---|
-| **FundingPips, your plan** | 2 | **71% / 88%** | 67 / 63 | $515 / $460 | **$2,829 / $3,907** |
+| **FundingPips, your plan** | 2 | **71% / 88%** | 67 / 63 | $515 / $460 | **$2,961 / $4,113** |
 | AIFO, if it charges no commission | 2 | 56% / 65% | 45 / 51 | $399 / $363 | $2,602 / $3,673 |
 | Audacity 2-Step | 2 | 40% / 47% | 45 / 45 | $577 / $668 | $2,102 / $2,921 |
 | CMC | 1 | 31% / 36% | 17 / 18 | $260 / $161 | $1,603 / $1,815 |
@@ -261,7 +276,7 @@ CMC gives its fee back after a pass, and the table uses it for one more try. One
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Audacity Ability Challenge 2-Step $10K | Ready | $79 | **$5,167 / $6,088** | 78 / 74 | 205 / 169 | $549 / $644 | $237 / $237 | $1,106 / $869 | $4,128 / $4,865 | 8.6 / 2.6 | $982 / $879 | 526 / 693 |
 | FTMO 2-Step Swing in pounds (£10,000), later Standard $10K | Ready | $98 (€89) | **$5,361 / $5,611** | 106 / 115 | 276 / 247 | $291 / $291 | $196 / $196 | $784 / $490 | $2,281 / $2,982 | 12.5 / 7.9 | $974 / $855 | 550 / 656 |
-| FundingPips 1-Step Flex $10K | Ready | $77 | **$4,989 / $5,471** | 86 / 70 | 217 / 168 | $446 / $466 | $145 / $77 | $374 / $226 | $3,417 / $4,114 | 3.9 / 1.1 | $798 / $639 | 625 / 856 |
+| FundingPips 1-Step Flex $10K | Ready | $77 | **$5,058 / $5,578** | 86 / 70 | 217 / 168 | $446 / $466 | $145 / $77 | $374 / $226 | $3,480 / $4,377 | 3.8 / 1.1 | $819 / $657 | 618 / 849 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$3,685 / $3,605** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,908 / $2,649 | 9.4 / 5.8 | $910 / $636 | 405 / 567 |
 | BrightFunded Bright $10K | Ready | $96 | **$1,981 / $2,025** | 94 / 93 | 245 / 234 | $343 / $350 | $384 / $384 | $1,748 / $1,384 | $1,421 / $1,505 | 23.2 / 19.2 | $1,005 / $798 | 197 / 254 |
 | Blueberry Flex 1-Step, later Prime $10K | Ready | $155, later $112 | **$1,484 / $2,077** | 164 / 149 | 429 / 365 | $297 / $234 | $465 / $394 | $1,396 / $1,085 | $358 / $834 | 37.4 / 27.5 | $731 / $582 | 203 / 357 |
@@ -272,8 +287,8 @@ CMC gives its fee back after a pass, and the table uses it for one more try. One
 | WSFunded Ultra $10K | Ready (some payouts refused) | $79 | **$2,742 / $2,833** | 91 / 94 | 240 / 224 | $409 / $382 | $237 / $237 | $936 / $632 | $2,116 / $2,215 | 10.5 / 9.0 | $586 / $426 | 468 / 665 |
 <!-- end table 10K -->
 
-- After card and payout fees, 3% to 5.5% of the profit goes away. FundingPips keeps $4,809 / $5,289, Audacity $4,995 / $5,893, CMC $5,990 / $6,474 ([list](3_ALL_FIRMS_ONE_ACCOUNT.md#after-card-and-payout-fees-29-dec)).
-- FundingPips here is your 1.4% plan. The older 1.7% version made $5,294 / $5,783 with more own cash ($203 / $145 typical, $663 / $438 in a bad case).
+- After card and payout fees, 3% to 5.5% of the profit goes away. FundingPips keeps $4,886 / $5,396, Audacity $4,995 / $5,893, CMC $5,990 / $6,474 ([list](3_ALL_FIRMS_ONE_ACCOUNT.md#after-card-and-payout-fees-29-dec)).
+- FundingPips here is your 1.4% plan, with 1.55% once payouts are $308 ahead. The older 1.7% version made $5,294 / $5,783 with more own cash ($203 / $145 typical, $663 / $438 in a bad case).
 - **FTMO** is counted at 1.277 dollars a pound (28 Dec). If the pound falls 10%, it still makes about 20% more than the dollar account. Since 17 December some countries have a 3% daily limit; not known if Malaysia is one. Then it is $4,867 / $5,257.
 - **BrightFunded** also pays 15% of your challenge profit after 10% on the funded account, if you ask for it. Not counted: about 9% more.
 - **AIFO** still needs its commission checked. Up to $5 a lot is fine.
@@ -285,11 +300,13 @@ Your plan, $154 at most:
 
 | Trades that win | Payout chance | Average after a year |
 |---|---|---|
-| About 2 in 10 (backtest) | 74% / 88% | $3,041 / $3,835 |
-| 17% | 61% / 68% | $1,853 / $1,692 |
-| 15% | 45% / 44% | $917 / $590 |
-| 12.5% (1 in 8) | 34% / 26% | $273 / $83 |
-| 1 in 10 | 21% / 18% | -$38 / -$61 |
+| About 2 in 10 (backtest) | 75% / 90% | $3,163 / $4,106 |
+| 17% | 62% / 69% | $1,904 / $1,771 |
+| 15% | 47% / 46% | $1,017 / $643 |
+| 12.5% (1 in 8) | 36% / 30% | $297 / $103 |
+| 1 in 10 | 23% / 19% | -$12 / -$69 |
+
+The first line differs a little from the table at the top because these are other random draws.
 
 In 2,822 trades since 2016, every year had 16% to 22% winners; 2018 and 2020 lost money after costs. All of 2026: 54 of 255, 21%, longest losing run 19. The last 8 months: 38 of 171, 22%. Clean mornings only: 314 of 1,380 won, 23%. [Your plan year by year](6_DAILY_LOG.md).
 
@@ -348,4 +365,4 @@ Because you put in $154 and FundingPips puts up the $10,000. The dollars themsel
 - **A second $10K account:** from payouts only ([best order](7_OLDER_RESULTS.md#two-10k-accounts-best-order-26-dec), older figures).
 
 ## Details
-Every figure and its command: [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md). Latest tests: [next account at FundingPips](../docs/PREREG_NEXTTRY_20261230.md), [every other pair of firms](../docs/PREREG_NEXTTRY2_20261230.md), [$5K first](../docs/PREREG_SMALLFIRST_20261230.md), [late clicks](../docs/PREREG_REMIND_20261230.md), [bigger account after a year](../docs/PREREG_GROWNEXT_20261230.md), [the same without the year's wait](../docs/PREREG_GROWSOON_20261230.md), [letting winners run](../docs/PREREG_RUNNER_20261230.md). Folder map: [`5_REPO_MAP.md`](5_REPO_MAP.md). Older sections that were here (hidden costs, faster payouts, paid upgrades, firm checks, Christmas gifts): [older results](7_OLDER_RESULTS.md).
+Every figure and its command: [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md). Latest tests: [size after the first payout](../docs/PREREG_AFTERPAY_20270101.md), [a second, calmer trade](../docs/PREREG_CALM_20270101.md), [next account at FundingPips](../docs/PREREG_NEXTTRY_20261230.md), [every other pair of firms](../docs/PREREG_NEXTTRY2_20261230.md), [$5K first](../docs/PREREG_SMALLFIRST_20261230.md), [late clicks](../docs/PREREG_REMIND_20261230.md), [bigger account after a year](../docs/PREREG_GROWNEXT_20261230.md), [the same without the year's wait](../docs/PREREG_GROWSOON_20261230.md), [letting winners run](../docs/PREREG_RUNNER_20261230.md). Folder map: [`5_REPO_MAP.md`](5_REPO_MAP.md). Older sections that were here (hidden costs, faster payouts, paid upgrades, firm checks, Christmas gifts): [older results](7_OLDER_RESULTS.md).

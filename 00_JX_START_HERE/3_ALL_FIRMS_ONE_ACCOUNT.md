@@ -1,4 +1,4 @@
-# Every passing firm, one account each (updated 31 December 2026)
+# Every passing firm, one account each (updated 1 January 2027)
 
 All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest official waiting and payout times, news deductions only where the firm has them. Two figures mean 2016-23 / 2024-26. Days count from the first purchase to money received, failed tries included. Same as a spreadsheet: [`ALL_15_FIRMS.csv`](ALL_15_FIRMS.csv).
 
@@ -8,7 +8,7 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Audacity Ability Challenge 2-Step $10K | Ready | $79 | **$5,167 / $6,088** | 78 / 74 | 205 / 169 | $549 / $644 | $237 / $237 | $1,106 / $869 | $4,128 / $4,865 | 8.6 / 2.6 | $982 / $879 | 526 / 693 |
 | FTMO 2-Step Swing in pounds (£10,000), later Standard $10K | Ready | $98 (€89) | **$5,361 / $5,611** | 106 / 115 | 276 / 247 | $291 / $291 | $196 / $196 | $784 / $490 | $2,281 / $2,982 | 12.5 / 7.9 | $974 / $855 | 550 / 656 |
-| FundingPips 1-Step Flex $10K | Ready | $77 | **$4,989 / $5,471** | 86 / 70 | 217 / 168 | $446 / $466 | $145 / $77 | $374 / $226 | $3,417 / $4,114 | 3.9 / 1.1 | $798 / $639 | 625 / 856 |
+| FundingPips 1-Step Flex $10K | Ready | $77 | **$5,058 / $5,578** | 86 / 70 | 217 / 168 | $446 / $466 | $145 / $77 | $374 / $226 | $3,480 / $4,377 | 3.8 / 1.1 | $819 / $657 | 618 / 849 |
 | Blueberry Prime 2-Step $10K | Ready | $112 | **$3,685 / $3,605** | 91 / 92 | 189 / 205 | $425 / $390 | $336 / $336 | $1,232 / $1,008 | $2,908 / $2,649 | 9.4 / 5.8 | $910 / $636 | 405 / 567 |
 | BrightFunded Bright $10K | Ready | $96 | **$1,981 / $2,025** | 94 / 93 | 245 / 234 | $343 / $350 | $384 / $384 | $1,748 / $1,384 | $1,421 / $1,505 | 23.2 / 19.2 | $1,005 / $798 | 197 / 254 |
 | Blueberry Flex 1-Step, later Prime $10K | Ready | $155, later $112 | **$1,484 / $2,077** | 164 / 149 | 429 / 365 | $297 / $234 | $465 / $394 | $1,396 / $1,085 | $358 / $834 | 37.4 / 27.5 | $731 / $582 | 203 / 357 |
@@ -40,7 +40,7 @@ All firms on the same basis: 57% of the edge, fills 1 point worse, the slowest o
 
 - **If a $10K account fails before its first payout, make the next one FundingPips (new, 30 Dec).** The tables here count every firm by itself. With money for two tries this earns more in the first year at all ten other firms ([table](1_DASHBOARD.md#new-on-30-december-your-first-year)).
 - **FundingPips $100K uses two funded files.** The $10K does better for its price, because FundingPips gives small positions more leverage.
-- **$10K, new on 29 Dec:** FundingPips is your 1.4% plan. Audacity is its 2-Step programme. CMC buys Direct first, the cheaper Classic after the first payout, and Classic with both extras ($134) from $1,203 ahead. FTMO is a £10,000 account for the same €89, closed at +3% until the first payout. FTMO (from $882 ahead), Finotive ($1,870) and Blueberry Flex ($1,904) buy a stronger version next, only from payouts ([how](2_BOT_SETUP.md#stronger-accounts-only-from-money-the-firm-already-paid-you-29-dec)). AIFO, Blueberry, FTMO, BrightFunded and WSFunded include the free growth of good accounts (+2% to +12% a year). See [what changed](1_DASHBOARD.md).
+- **$10K, new on 29 Dec:** FundingPips is your 1.4% plan (since 1 January with 1.55% once payouts are $308 ahead). Audacity is its 2-Step programme. CMC buys Direct first, the cheaper Classic after the first payout, and Classic with both extras ($134) from $1,203 ahead. FTMO is a £10,000 account for the same €89, closed at +3% until the first payout. FTMO (from $882 ahead), Finotive ($1,870) and Blueberry Flex ($1,904) buy a stronger version next, only from payouts ([how](2_BOT_SETUP.md#stronger-accounts-only-from-money-the-firm-already-paid-you-29-dec)). AIFO, Blueberry, FTMO, BrightFunded and WSFunded include the free growth of good accounts (+2% to +12% a year). See [what changed](1_DASHBOARD.md).
 - Audacity and CMC include their real commission. **AIFO** assumes none; at $5 a lot its $10K makes $3,351 / $4,234. AIFO also includes its two paid upgrades, bought once $632 ahead.
 - **Finotive** $10K if 1 payout in 4 is cut to 10%: $2,792 / $3,533. **FTMO** $10K if Malaysia is one of the countries with the new 3% daily limit: $4,867 / $5,257. **BrightFunded** $10K with the 15% reward you must ask for: $2,179 / $2,218. **Venus** has no proof that it pays.
 - Payouts under $500 have $15 taken off (assumed transfer cost), larger ones nothing. Real costs are in the transfer table at the bottom of this page. At $10K the smallest payout is $100 ($50 at FXIFY, FTMO and CMC).
@@ -52,18 +52,18 @@ The same choice as in [your plan](1_DASHBOARD.md#new-on-31-december-a-choice-onc
 
 | First account at | Average now | **Average with the step** | Change | Typical now | Typical with the step |
 |---|---|---|---|---|---|
-| AIFO 2-Step | $2,793 / $3,775 | **$3,746 / $4,922** | +34% / +30% | $1,687 / $3,551 | $1,992 / $4,586 |
-| CMC Direct | $2,789 / $3,423 | **$3,631 / $4,267** | +30% / +25% | $1,890 / $3,218 | $1,987 / $3,588 |
-| Audacity 2-Step | $2,624 / $3,683 | **$3,551 / $4,651** | +35% / +26% | $1,567 / $3,504 | $1,656 / $4,075 |
-| Finotive 1-Phase | $2,318 / $3,287 | **$3,435 / $4,571** | +48% / +39% | $1,406 / $3,480 | $1,496 / $4,261 |
-| WSFunded Ultra | $2,035 / $2,713 | **$3,068 / $3,800** | +51% / +40% | $1,367 / $2,699 | $1,547 / $3,576 |
-| FTMO Swing (£10,000) | $2,458 / $3,230 | **$2,952 / $3,912** | +20% / +21% | $1,579 / $3,065 | $1,677 / $3,594 |
-| FXIFY Pay Later | $1,787 / $2,207 | **$2,878 / $3,627** | +61% / +64% | $1,427 / $1,920 | $1,668 / $2,878 |
-| Blueberry Prime | $2,043 / $2,694 | **$2,842 / $3,519** | +39% / +31% | $1,138 / $2,766 | $871 / $3,265 |
-| BrightFunded | $1,857 / $2,471 | **$2,806 / $3,583** | +51% / +45% | $807 / $2,189 | $634 / $3,237 |
-| Blueberry Flex | $1,275 / $1,601 | **$1,813 / $2,190** | +42% / +37% | $503 / $1,223 | $278 / $1,410 |
+| AIFO 2-Step | $2,840 / $3,876 | **$3,856 / $5,064** | +36% / +31% | $1,657 / $3,686 | $2,100 / $4,797 |
+| CMC Direct | $2,843 / $3,545 | **$3,784 / $4,431** | +33% / +25% | $1,871 / $3,358 | $2,157 / $3,730 |
+| Audacity 2-Step | $2,686 / $3,787 | **$3,611 / $4,844** | +34% / +28% | $1,605 / $3,581 | $1,776 / $4,298 |
+| Finotive 1-Phase | $2,373 / $3,374 | **$3,564 / $4,696** | +50% / +39% | $1,411 / $3,478 | $1,584 / $4,377 |
+| WSFunded Ultra | $2,096 / $2,812 | **$3,153 / $3,965** | +50% / +41% | $1,397 / $2,677 | $1,596 / $3,746 |
+| FTMO Swing (£10,000) | $2,512 / $3,304 | **$3,055 / $4,027** | +22% / +22% | $1,671 / $3,190 | $1,830 / $3,796 |
+| FXIFY Pay Later | $1,848 / $2,284 | **$2,968 / $3,721** | +61% / +63% | $1,417 / $1,962 | $1,726 / $2,994 |
+| Blueberry Prime | $2,104 / $2,782 | **$2,959 / $3,681** | +41% / +32% | $1,200 / $2,760 | $950 / $3,425 |
+| BrightFunded | $1,908 / $2,600 | **$2,903 / $3,757** | +52% / +45% | $779 / $2,333 | $652 / $3,443 |
+| Blueberry Flex | $1,336 / $1,658 | **$1,886 / $2,263** | +41% / +36% | $513 / $1,237 | $244 / $1,375 |
 
-- First payout day and own cash don't change. Years below zero: between 0.6 points fewer and 0.8 points more.
+- First payout day and own cash don't change. Years below zero: between 0.5 points fewer and 0.8 points more.
 - **The typical year gets lower at both Blueberrys and BrightFunded** in a market like 2016-23. There I wouldn't do it.
 - "Now" means: if the first account fails before any payout, the second one is FundingPips' $10K.
 
@@ -75,7 +75,7 @@ Same $10K accounts, with 2.5% card fee on every purchase and $10 plus 2% off eve
 | Audacity 2-Step | $5,167 / $6,088 | **$4,995 / $5,893** | 3.3% / 3.2% | $243 / $243 |
 | CMC Direct, later Classic, then with both extras | $6,278 / $6,761 | **$5,990 / $6,474** | 4.6% / 4.2% | $458 / $407 |
 | AIFO 2-Step (no commission) | $4,781 / $5,808 | **$4,603 / $5,604** | 3.7% / 3.5% | $228 / $162 |
-| FundingPips 1-Step Flex (your plan) | $4,989 / $5,471 | **$4,809 / $5,289** | 3.6% / 3.3% | $148 / $79 |
+| FundingPips 1-Step Flex (your plan) | $5,058 / $5,578 | **$4,886 / $5,396** | 3.4% / 3.3% | $148 / $79 |
 | Finotive 1-Phase, later at 20x | $4,274 / $5,169 | **$4,041 / $4,929** | 5.5% / 4.6% | $338 / $225 |
 | Blueberry Prime | $3,685 / $3,605 | **$3,542 / $3,476** | 3.9% / 3.6% | $344 / $344 |
 | FTMO Swing (£10,000), later Standard | $5,361 / $5,611 | **$5,174 / $5,424** | 3.5% / 3.3% | $201 / $201 |

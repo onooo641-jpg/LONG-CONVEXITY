@@ -35,7 +35,7 @@ If FundingPips is quick (account opens in 2 working days, payouts in 2), it is a
 | You buy the account | Challenge settings, 1.4% risk, clean mornings only until your first payout | PC, after you log in to it in MT5 |
 | You pass | Funded settings, 1.4% risk, clean mornings only | PC, after you log in to the funded account |
 | First payout is booked | 1.1% risk | PC |
-| Payouts are $308 more than all fees | Back to 1.4% risk | PC |
+| Payouts are $308 more than all fees | Back to 1.4% risk (1.55% since 1 January 2027) | PC |
 | Account fails while $616 or more ahead | The $111 account (3% daily limit) | PC tells you; ask Claude before you buy |
 | Two tries fail without a payout | Stop, your $154 is used | PC tells you |
 | One year after the first purchase, and the account fails | $25K at $2,295 ahead, $50K at $3,177, $100K at $5,994 | PC tells you; ask Claude before you buy |
@@ -607,7 +607,7 @@ Yes. You were right: the old line here ("almost nothing") was from before the cl
 
 ## Later, once payouts come in
 - **After one year:** if the account fails and you are $2,295 or more ahead, buy a bigger one ([grow after one year](#one-account-only-grow-after-one-year-27-dec-passed-at-seven-firms)).
-- **$308 ahead:** file 4 (1.4% risk). **$616 ahead:** re-buy the 3% daily-limit version ($111) if an account fails. Both are in the figures above.
+- **$308 ahead:** file 4 (1.4% risk; 1.55% since 1 January 2027). **$616 ahead:** re-buy the 3% daily-limit version ($111) if an account fails. Both are in the figures above.
 - **More accounts:** each time you are $693 ahead you can buy one more $10K, up to four. It gave about three times the profit under the old rules; not re-run yet, so expect somewhat less.
 
 ## Details

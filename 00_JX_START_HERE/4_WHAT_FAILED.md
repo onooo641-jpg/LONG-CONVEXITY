@@ -3,6 +3,13 @@
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 
+**Second search of 1 January: your first year, all three goals, your plan and the ten others.** One thing passed: [1.55% a trade once you're $308 ahead](1_DASHBOARD.md#new-on-1-january-slightly-bigger-trades-once-youre-308-ahead). The rest failed:
+- **A bigger size right after the first payout (1.65%):** 3% to 8% more on average, but 1 to 2 more years in 100 end below zero. Starting at $231 ahead: still slightly too many.
+- **The $111 account from $308 ahead instead of $616:** about 2% more, but more years below zero in a market like 2016-23.
+- **Bigger trades after the first payout at the ten others:** five already trade as big as their limits allow. Finotive, WSFunded and BrightFunded gain nothing, AIFO gets more years below zero. FTMO with 1.8% came closest (3% to 7% more), but the typical year was a little lower in one of four checks.
+- **A second, calmer trade next to the bot:** the Nasdaq overnight after a weak close, gold overnight, 3,168 trades for the mornings the bot skips (four US indices), 6,352 trades of one index against another. None was convincing in 2010-19. Of the 20 best for skipped mornings, 14 lost money afterwards and 6 made nothing.
+- **The same risk spread over Nasdaq, S&P, Dow and Russell:** each trade earns less, in every period.
+
 **Search of 1 January: what the bot does while the trade is open.** 13 rules, each used at three points, on your plan and the ten other $10K accounts. None passed, nothing changed:
 - **Tighten the stop after 30 minutes:** the best one. On your plan +2 to +3% first-year money in a market like 2016-23, but 6 to 8% less in one like 2024-26, a payout 2 days later and fewer accounts paid. The ten others: 12 versions looked good at first, all failed the second test.
 - **Put the stop at the morning's own low or high:** 3% to 42% less money on your plan.

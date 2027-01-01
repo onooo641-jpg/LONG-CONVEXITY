@@ -1,0 +1,4 @@
+FundingPips Flex 10K | 16-23 | slow | now | 5,058/yr | first money day 86 (10/25/75/90%: 37/51/144/217) | first payout 446 | own cash 145 / 374 | year 1 3,480 / 3,756 | red 3.8% | fees/yr 819
+FundingPips Flex 10K | 24-26 | slow | now | 5,578/yr | first money day 70 (10/25/75/90%: 36/46/112/168) | first payout 466 | own cash 77 / 226 | year 1 4,377 / 4,470 | red 1.1% | fees/yr 657
+FundingPips Flex 10K | 16-23 | quick | now | 5,608/yr | first money day 79 (10/25/75/90%: 29/44/140/217) | first payout 450 | own cash 145 / 370 | year 1 4,180 / 4,348 | red 2.8% | fees/yr 914
+FundingPips Flex 10K | 24-26 | quick | now | 5,868/yr | first money day 64 (10/25/75/90%: 29/42/109/165) | first payout 417 | own cash 77 / 226 | year 1 4,597 / 4,748 | red 1.0% | fees/yr 745

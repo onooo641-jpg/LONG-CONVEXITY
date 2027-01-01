@@ -5,6 +5,8 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 
 ## 1 Jan
 
+- **More profit for your plan: one change passed.** Once payouts are $308 more than all fees, the bot risks 1.55% a trade instead of 1.4%. Average first year $2,779 / $3,732 -> **$2,868 / $3,934**; the chance and day of the first payout, your own cash and the years below zero stay the same. The ten other $10K accounts gain 1% to 4%, because their second try is FundingPips. It's in the new ZIP ([figures](1_DASHBOARD.md#new-on-1-january-slightly-bigger-trades-once-youre-308-ahead)).
+- **Tested for the same three goals, all failed:** an even bigger size, the $111 account earlier, bigger trades at the ten others after the first payout, and a second, calmer trade (overnight, gold, skipped mornings, one index against another). Nothing new for a faster first payout or less own cash ([details](4_WHAT_FAILED.md)).
 - **MT5's file is in: trade 4 was a loss (-$1,460), not a win.** At 10:59:35pm FundingPips' price touched the stop by 0.15 points; the charts and the futures prices stayed just below it and ended 2.8 to 2.9 stops ahead. Trade 3: -$1,545, filled 2 seconds late and about 4 points worse. All four trades have the right side, size, stop and target. Balance $94,123. Next trade Monday 4 January at 10:36pm.
 - **TradingView script:** it now says "came close to the stop: check MT5" after a close call like trade 4 ([paste it again](2_BOT_SETUP.md#see-the-trade-on-tradingview-optional-29-dec)).
 - **How often do a few points decide?** With the stop 5% nearer, 10 of 315 past winners would have been lost; 5% further, 7 losers saved. The average trade stays the same either way.
