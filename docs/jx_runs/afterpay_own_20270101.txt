@@ -1,0 +1,8 @@
+16-23 slow  today first year  2,816 (typical  2,692) | two years  6,817 | paid 72.9% | day  84 | own cash 116.2 | below zero 28.6%
+            new   first year  2,914 (typical  2,768) | two years  6,938 | paid 72.9% | day  84 | own cash 116.2 | below zero 28.6% | +3.5% ok
+16-23 quick today first year  3,271 (typical  3,174) | two years  7,637 | paid 73.2% | day  77 | own cash 116.3 | below zero 28.4%
+            new   first year  3,381 (typical  3,257) | two years  7,776 | paid 73.2% | day  77 | own cash 116.3 | below zero 28.4% | +3.4% ok
+24-26 slow  today first year  3,723 (typical  3,834) | two years  8,994 | paid 87.9% | day  72 | own cash 103.7 | below zero 12.9%
+            new   first year  3,928 (typical  4,037) | two years  9,300 | paid 87.9% | day  72 | own cash 103.7 | below zero 12.9% | +5.5% ok
+24-26 quick today first year  4,061 (typical  4,166) | two years  9,595 | paid 87.1% | day  66 | own cash 104.5 | below zero 13.7%
+            new   first year  4,240 (typical  4,337) | two years  9,845 | paid 87.1% | day  66 | own cash 104.5 | below zero 13.7% | +4.4% ok

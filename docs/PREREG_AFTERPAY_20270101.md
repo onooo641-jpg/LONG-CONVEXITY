@@ -39,3 +39,20 @@ I had called AFTERPAY2 the only follow-up; this is one more, disclosed as such. 
 - **Seen before:** its stage 1 line in AFTERPAY2 (2016-23 slow: +4.0%, below zero -0.1 points). Nothing else.
 - **Test** (seeds 3103-3118 x 1,000 per case, twice as many as before; 2016-23 and 2024-26, slow and quick): **PASS** if in all four the average, typical and two-year money are not lower, below zero at most +0.2 points, own cash at most +0.5%, share paid and day as in amendment 1, and the average gain over the four is at least +2% (about four times its sampling error); full edge, 10% smaller wins and badly filled stops: average not lower. Then one identical repeat. If it fails, size after the first payout is closed.
 Command: `... -m scripts.afterpay_20270101 u2`
+
+## Result AFTERPAY3 (1 Jan 2027): PASS
+Average first year +4.1 / +3.7% (2016-23, slow / quick), +5.3 / +3.8% (2024-26); typical +3.1 / +3.3 / +4.2 / +3.7%; two-year money +1.8 to +3.3%; years below zero 0.0 to -0.1 points; share paid, day and own cash equal. Full edge, smaller wins and badly filled stops: all higher (+1.7 to +6.2%). Identical repeat. On the trade table behind the dashboard (seeds 3119-3126): +3.5 / +3.4 / +5.5 / +4.4%, nothing worse. **Adopted: FundingPips $10K, file 4 (once $308 ahead), 1.55% instead of 1.4%.** Outputs: `docs/jx_runs/afterpay_u2_20270101.txt`, `docs/jx_runs/afterpay_own_20270101.txt`.
+
+## AFTERPAY-TEN (written before its run): the same question at the ten other $10K accounts
+**New?** TUNEFIRST (30 December) judged the first year but left everything after the firm's first payout as it was; those sizes come from long-run tests. Five accounts already trade at the largest size allowed there (CMC, Audacity, Blueberry Prime: 2.3 to 2.4%; Blueberry Flex and FXIFY: 0.75%, 1% daily limit). Five have room:
+| Account | Size after the first payout today | Arms | Limit |
+|---|---|---|---|
+| Finotive 1-Phase | 1.5% | 1.65% | a loss of 2% is a strike |
+| WSFunded Ultra | 1.875% | 2.1 / 2.4% | 5% daily, own rule 2.4% |
+| BrightFunded | 1.875% | 2.1 / 2.4% | 4% daily |
+| FTMO Swing | 0.9%, 1.125% from 4 fees ahead | 1.125 / 1.4 / 1.8 / 2.4% | 5% daily |
+| AIFO | 1.5%, 2.25% from 16 fees ahead | 1.8 / 2.25 / 2.4% | 5% daily |
+Each from 1, 2 or 4 fees ahead (payouts minus all fees, at that firm's price); below that today's size. Clean mornings, size limits, requests as today. Own money for two tries, the second one is FundingPips with the new file 4 (also in the comparison).
+**Stage 1** (2016-23 slow, seeds 3127-3130 x 500): best first-year average with at least +2%, typical and two-year money not lower, below zero at most +0.3 points, own cash at most +0.5%, share paid and day as in amendment 1. One arm per account.
+**Stage 2** (seeds 3131-3136 x 1,000; 2016-23 and 2024-26, slow and quick): PASS as AFTERPAY3 (below zero at most +0.2 points in each cell, average gain at least +2%; full edge, smaller wins, badly filled stops: average not lower). Identical repeat only for a pass. One look per account.
+Commands: `... -m scripts.afterpay_20270101 v1 | v2 ACCOUNT=ARM|..`

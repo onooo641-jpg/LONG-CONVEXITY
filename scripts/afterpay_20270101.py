@@ -1,9 +1,10 @@
 """AFTERPAY (docs/PREREG_AFTERPAY_20270101.md)
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.afterpay_20270101 check | s1 | s2 ARM | t1 | t2 ARM | u2 (t = AFTERPAY2: bigger size only from G dollars ahead; u = AFTERPAY3)"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.afterpay_20270101 check | s1 | s2 ARM | t1 | t2 ARM | u2 | own | v1 | v2 ACCOUNT=ARM,.. (t = AFTERPAY2: bigger size only from G dollars ahead; u = AFTERPAY3; own = the same on the trade table behind the dashboard; v = the ten other accounts)"""
 import itertools
 import multiprocessing as mp
 import pickle
 import sys
+from dataclasses import replace
 
 ARGS = sys.argv[1:]
 
@@ -55,7 +56,8 @@ def hook(arm):
 
 def job(j):
     arm, q, z, e, s, k = j
-    Q.use(*F.TAB["now", e])
+    if e != "own":                                                         # own: the simulators' original trade table, left as it is
+        Q.use(*F.TAB["now", e])
     hook(arm) if arm != "plain" else exec(Q.A.T.x, Q.N.__dict__)
     G = Q.G
     return j, np.array([Q.A.totals(*G.first(G.FP, p, "66", z, Q.A.never)[::2], 154.5) for p in G.T.paths_y(q, s, k, Q.A.WEEKS)], float)
@@ -84,6 +86,35 @@ def stress():
     k = np.random.default_rng(7).choice(st, round(.03 * len(st)), replace=False)
     x[k, 2], x[k, 3] = -1.3 * x[k, 0], np.maximum(x[k, 3], 1.3 * x[k, 0])
     F.TAB["now", "stops"] = (Q.table(x, Q.W), x[:, 6])
+
+
+TEN = {"Finotive 1-Phase 10K": (.015, (.0165,)), "WSFunded Ultra 10K": (.01875, (.021, .024)), "BrightFunded 10K": (.01875, (.021, .024)),
+       "FTMO Swing 10K": (.009, (.01125, .014, .018, .024)), "AIFO 2-Step 10K": (.015, (.018, .0225, .024))}      # size after the first payout today, arms
+SHORT = {n.split()[0]: n for n in TEN}
+
+
+def tenjob(j):
+    """n = account, arm = None (as on the dashboard), "fp" (FundingPips as the second try with the new file 4) or (size, fees ahead)"""
+    n, arm, q, z, e, s, k = j
+    Q.use(*F.TAB["now", e])
+    G = Q.G
+    G.R.run_q = OWNRUN
+    if arm is not None:
+        V, FP = G.T.V, G.C.FP
+        V[FP] = (V0[0], replace(V0[1], rf1=.0155))
+    else:
+        G.T.V[G.C.FP] = V0
+    w = W0[n]
+    G.W[n] = w if arm in (None, "fp") else (w[0], replace(w[1], g2=(arm[1], arm[0] / TEN[n][0], 9.)), *w[2:])
+    return j, np.array([Q.A.totals(*Q.A.life(n, "B", p, "66", z), Q.BUDGET[n]) for p in G.T.paths_y(q, s, k, Q.A.WEEKS)], float)
+
+
+def tenmany(J):
+    global V0, W0, OWNRUN
+    G = Q.G
+    V0, W0, OWNRUN = G.T.V[G.C.FP], dict(G.W), G.R.run_q
+    with mp.get_context("fork").Pool(4) as p:
+        return dict(p.imap_unordered(tenjob, J, chunksize=1))
 
 
 def final(a, sd, k, lim, cash, least=.03):
@@ -160,3 +191,45 @@ if __name__ == "__main__":
     if ARGS[0] == "u2":
         stress()
         final("G308/1.55/3", range(3103, 3119), 1000, .002, .005, .02)
+    if ARGS[0] == "own":
+        sd, k, cells = range(3119, 3127), 1000, [(q, z) for q in F.N.POOLS for z in (False, True)]
+        r = many([(x, *c, "own", s, k) for x in ("today", "G308/1.55/3") for c in cells for s in sd])
+        for c in cells:
+            o, v = (np.concatenate([r[x, *c, "own", s, k] for s in sd]) for x in ("today", "G308/1.55/3"))
+            print(f"{c[0]} {'quick' if c[1] else 'slow '} today {show(o)}\n{'':11s} new   {show(v)} | {v[:, 0].mean() / o[:, 0].mean() - 1:+.1%} {', '.join(worse(o, v, .002, .005)) or 'ok'}", flush=True)
+    if ARGS[0] == "v1":
+        sd, k = range(3127, 3131), 500
+        arms = {n: [(r, g) for r in v[1] for g in (1, 2, 4)] for n, v in TEN.items()}
+        r = tenmany([(n, a, "16-23", False, "66", s, k) for n in TEN for a in (None, "fp", *arms[n]) for s in sd])
+        go = []
+        for n in TEN:
+            y = {a: np.concatenate([r[n, a, "16-23", False, "66", s, k] for s in sd]) for a in (None, "fp", *arms[n])}
+            o, ok = y["fp"], {}
+            print(f"## {n}\n   dashboard      {show(y[None])}\n   new file 4     {show(o)} | {o[:, 0].mean() / y[None][:, 0].mean() - 1:+.1%}")
+            for a in arms[n]:
+                g = y[a][:, 0].mean() / o[:, 0].mean() - 1
+                bad = (["under +2%"] if g < .02 else []) + worse(o, y[a], .003, .005)
+                ok |= {} if bad else {a: g}
+                print(f"   {a[0]:.2%} from {a[1]}x  {show(y[a])} | {g:+.1%} {', '.join(bad) or 'ok'}", flush=True)
+            b = max(ok, key=ok.get, default=None)
+            go += [f"{n.split()[0]}={b[0]}x{b[1]}"] if b else []
+        print("GOES ON:", ",".join(go) or "none")
+    if ARGS[0] == "v2":
+        stress()
+        sd, k = range(3131, 3137), 1000
+        cells = [(q, z, "66") for q in F.N.POOLS for z in (False, True)] + [(q, False, e) for q in F.N.POOLS for e in ("full", "weak", "stops")]
+        pick = {SHORT[x.split("=")[0]]: tuple(float(v) for v in x.split("=")[1].split("x")) for x in ARGS[1].split(",")}
+        r = tenmany([(n, a, *c, s, k) for n, b in pick.items() for a in ("fp", b) for c in cells for s in sd])
+        for n, b in pick.items():
+            print(f"## {n}: {b[0]:.2%} from {b[1]:.0f} fees ahead")
+            gains, fail = [], []
+            for c in cells:
+                o, v = (np.concatenate([r[n, x, *c, s, k] for s in sd]) for x in ("fp", b))
+                g, bad = v[:, 0].mean() / o[:, 0].mean() - 1, worse(o, v, .002, .005)
+                if c[2] == "66":
+                    gains.append(g)
+                else:
+                    bad = [x for x in bad if x == "average"]
+                fail += bad
+                print(f"{c[0]} {'quick' if c[1] else 'slow '} {c[2]:5s} today {show(o)}\n{'':17s} new   {show(v)} | {g:+.1%} {', '.join(bad) or 'ok'}", flush=True)
+            print(f"{n}: average gain {np.mean(gains):+.1%} ->", "PASS" if not fail and np.mean(gains) >= .02 else "FAIL")
