@@ -1,0 +1,52 @@
+## Finotive 1-Phase 10K
+   dashboard      first year  2,338 (typical  1,582) | two years  5,164 | paid 64.1% | day  70 | own cash 169.4 | below zero 43.6%
+   new file 4     first year  2,395 (typical  1,614) | two years  5,241 | paid 64.1% | day  70 | own cash 169.4 | below zero 43.5% | +2.5%
+   1.65% from 1x  first year  2,370 (typical  1,513) | two years  5,189 | paid 64.1% | day  70 | own cash 169.5 | below zero 44.2% | -1.1% under +2%, average, typical, two years, below zero
+   1.65% from 2x  first year  2,374 (typical  1,518) | two years  5,194 | paid 64.1% | day  70 | own cash 169.5 | below zero 44.1% | -0.9% under +2%, average, typical, two years, below zero
+   1.65% from 4x  first year  2,384 (typical  1,552) | two years  5,215 | paid 64.1% | day  70 | own cash 169.4 | below zero 43.9% | -0.5% under +2%, average, typical, two years
+## WSFunded Ultra 10K
+   dashboard      first year  2,015 (typical  1,319) | two years  4,673 | paid 60.5% | day 102 | own cash 142.8 | below zero 42.5%
+   new file 4     first year  2,067 (typical  1,320) | two years  4,747 | paid 60.5% | day 102 | own cash 142.8 | below zero 42.5% | +2.6%
+   2.10% from 1x  first year  2,072 (typical  1,331) | two years  4,753 | paid 60.5% | day 102 | own cash 142.9 | below zero 42.6% | +0.3% under +2%
+   2.10% from 2x  first year  2,074 (typical  1,339) | two years  4,756 | paid 60.5% | day 102 | own cash 142.9 | below zero 42.5% | +0.3% under +2%
+   2.10% from 4x  first year  2,069 (typical  1,321) | two years  4,744 | paid 60.5% | day 102 | own cash 142.9 | below zero 42.6% | +0.1% under +2%, two years
+   2.40% from 1x  first year  2,072 (typical  1,322) | two years  4,756 | paid 60.5% | day 102 | own cash 142.9 | below zero 42.6% | +0.3% under +2%
+   2.40% from 2x  first year  2,076 (typical  1,334) | two years  4,767 | paid 60.5% | day 102 | own cash 142.9 | below zero 42.5% | +0.4% under +2%
+   2.40% from 4x  first year  2,072 (typical  1,324) | two years  4,756 | paid 60.5% | day 102 | own cash 142.8 | below zero 42.6% | +0.2% under +2%
+## BrightFunded 10K
+   dashboard      first year  1,754 (typical    311) | two years  4,119 | paid 56.8% | day 108 | own cash 165.0 | below zero 48.5%
+   new file 4     first year  1,810 (typical    353) | two years  4,204 | paid 56.8% | day 108 | own cash 165.0 | below zero 48.5% | +3.2%
+   2.10% from 1x  first year  1,812 (typical    353) | two years  4,205 | paid 56.8% | day 108 | own cash 164.9 | below zero 48.6% | +0.1% under +2%
+   2.10% from 2x  first year  1,808 (typical    335) | two years  4,198 | paid 56.8% | day 108 | own cash 164.9 | below zero 48.6% | -0.1% under +2%, average, typical, two years
+   2.10% from 4x  first year  1,807 (typical    335) | two years  4,200 | paid 56.8% | day 108 | own cash 165.0 | below zero 48.6% | -0.2% under +2%, average, typical, two years
+   2.40% from 1x  first year  1,810 (typical    334) | two years  4,206 | paid 56.8% | day 108 | own cash 165.0 | below zero 48.8% | +0.0% under +2%, typical
+   2.40% from 2x  first year  1,807 (typical    315) | two years  4,202 | paid 56.8% | day 108 | own cash 165.0 | below zero 48.8% | -0.1% under +2%, average, typical, two years
+   2.40% from 4x  first year  1,808 (typical    315) | two years  4,206 | paid 56.8% | day 108 | own cash 165.0 | below zero 48.7% | -0.1% under +2%, average, typical
+## FTMO Swing 10K
+   dashboard      first year  2,397 (typical  1,537) | two years  6,308 | paid 67.0% | day 107 | own cash 151.6 | below zero 35.9%
+   new file 4     first year  2,432 (typical  1,547) | two years  6,360 | paid 67.0% | day 107 | own cash 151.6 | below zero 36.0% | +1.5%
+   1.12% from 1x  first year  2,473 (typical  1,557) | two years  6,397 | paid 67.0% | day 107 | own cash 151.6 | below zero 36.2% | +1.7% under +2%
+   1.12% from 2x  first year  2,469 (typical  1,555) | two years  6,394 | paid 67.0% | day 107 | own cash 151.6 | below zero 36.0% | +1.5% under +2%
+   1.12% from 4x  first year  2,432 (typical  1,547) | two years  6,360 | paid 67.0% | day 107 | own cash 151.6 | below zero 36.0% | +0.0% under +2%
+   1.40% from 1x  first year  2,563 (typical  1,662) | two years  6,534 | paid 67.0% | day 107 | own cash 151.7 | below zero 36.6% | +5.4% below zero
+   1.40% from 2x  first year  2,553 (typical  1,652) | two years  6,531 | paid 67.0% | day 107 | own cash 151.7 | below zero 36.4% | +5.0% below zero
+   1.40% from 4x  first year  2,502 (typical  1,591) | two years  6,468 | paid 67.0% | day 107 | own cash 151.6 | below zero 36.0% | +2.9% ok
+   1.80% from 1x  first year  2,614 (typical  1,611) | two years  6,567 | paid 67.0% | day 107 | own cash 151.8 | below zero 36.9% | +7.5% below zero
+   1.80% from 2x  first year  2,605 (typical  1,571) | two years  6,577 | paid 67.0% | day 107 | own cash 151.7 | below zero 36.5% | +7.1% below zero
+   1.80% from 4x  first year  2,574 (typical  1,599) | two years  6,561 | paid 67.0% | day 107 | own cash 151.6 | below zero 36.0% | +5.8% ok
+   2.40% from 1x  first year  2,616 (typical  1,573) | two years  6,570 | paid 67.0% | day 107 | own cash 151.9 | below zero 37.2% | +7.6% below zero
+   2.40% from 2x  first year  2,599 (typical  1,536) | two years  6,569 | paid 67.0% | day 107 | own cash 151.8 | below zero 36.6% | +6.9% typical, below zero
+   2.40% from 4x  first year  2,551 (typical  1,523) | two years  6,522 | paid 67.0% | day 107 | own cash 151.7 | below zero 36.2% | +4.9% typical
+## AIFO 2-Step 10K
+   dashboard      first year  2,564 (typical  1,660) | two years  5,701 | paid 63.9% | day  78 | own cash 133.2 | below zero 40.4%
+   new file 4     first year  2,599 (typical  1,673) | two years  5,756 | paid 63.9% | day  78 | own cash 133.2 | below zero 40.4% | +1.3%
+   1.80% from 1x  first year  2,621 (typical  1,810) | two years  5,706 | paid 63.9% | day  78 | own cash 133.4 | below zero 40.6% | +0.9% under +2%, two years
+   1.80% from 2x  first year  2,621 (typical  1,822) | two years  5,710 | paid 63.9% | day  78 | own cash 133.3 | below zero 40.4% | +0.9% under +2%, two years
+   1.80% from 4x  first year  2,612 (typical  1,800) | two years  5,682 | paid 63.9% | day  78 | own cash 133.3 | below zero 40.5% | +0.5% under +2%, two years
+   2.25% from 1x  first year  2,649 (typical  1,681) | two years  5,745 | paid 63.9% | day  78 | own cash 133.9 | below zero 41.6% | +1.9% under +2%, two years, below zero, own cash
+   2.25% from 2x  first year  2,633 (typical  1,697) | two years  5,752 | paid 63.9% | day  78 | own cash 133.6 | below zero 41.1% | +1.3% under +2%, two years, below zero
+   2.25% from 4x  first year  2,634 (typical  1,692) | two years  5,785 | paid 63.9% | day  78 | own cash 133.3 | below zero 40.9% | +1.4% under +2%, below zero
+   2.40% from 1x  first year  2,707 (typical  1,677) | two years  5,851 | paid 63.9% | day  78 | own cash 134.0 | below zero 41.5% | +4.2% below zero, own cash
+   2.40% from 2x  first year  2,702 (typical  1,742) | two years  5,858 | paid 63.9% | day  78 | own cash 133.6 | below zero 40.9% | +4.0% below zero
+   2.40% from 4x  first year  2,708 (typical  1,697) | two years  5,890 | paid 63.9% | day  78 | own cash 133.4 | below zero 40.8% | +4.2% below zero
+GOES ON: FTMO=0.018x4

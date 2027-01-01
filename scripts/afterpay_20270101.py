@@ -1,5 +1,5 @@
 """AFTERPAY (docs/PREREG_AFTERPAY_20270101.md)
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.afterpay_20270101 check | s1 | s2 ARM | t1 | t2 ARM | u2 | own | v1 | v2 ACCOUNT=ARM,.. (t = AFTERPAY2: bigger size only from G dollars ahead; u = AFTERPAY3; own = the same on the trade table behind the dashboard; v = the ten other accounts)"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.afterpay_20270101 check | s1 | s2 ARM | t1 | t2 ARM | u2 | own | v1 | v2 ACCOUNT=ARM,.. | w1 | w2 FEES (t = AFTERPAY2: bigger size only from G dollars ahead; u = AFTERPAY3; own = the same on the trade table behind the dashboard; v = the ten other accounts; w = when to switch to the $111 account)"""
 import itertools
 import multiprocessing as mp
 import pickle
@@ -58,8 +58,13 @@ def job(j):
     arm, q, z, e, s, k = j
     if e != "own":                                                         # own: the simulators' original trade table, left as it is
         Q.use(*F.TAB["now", e])
-    hook(arm) if arm != "plain" else exec(Q.A.T.x, Q.N.__dict__)
     G = Q.G
+    if arm.startswith("N"):                                                 # AFTERPAY-111: the $111 version from N.. fees ahead, new file 4
+        exec(Q.A.T.x, Q.N.__dict__)
+        V, FP = G.T.V, G.C.FP
+        V[FP] = (V[FP][0], replace(V[FP][1], rf1=.0155, n3=float(arm[1:])))
+    else:
+        hook(arm) if arm != "plain" else exec(Q.A.T.x, Q.N.__dict__)
     return j, np.array([Q.A.totals(*G.first(G.FP, p, "66", z, Q.A.never)[::2], 154.5) for p in G.T.paths_y(q, s, k, Q.A.WEEKS)], float)
 
 
@@ -117,13 +122,13 @@ def tenmany(J):
         return dict(p.imap_unordered(tenjob, J, chunksize=1))
 
 
-def final(a, sd, k, lim, cash, least=.03):
+def final(a, sd, k, lim, cash, least=.03, base="today"):
     """the four cells and the stress cells of one arm against today's"""
     cells = [(q, z, "66") for q in F.N.POOLS for z in (False, True)] + [(q, False, e) for q in F.N.POOLS for e in ("full", "weak", "stops")]
-    r = many([(x, *c, s, k) for x in ("today", a) for c in cells for s in sd])
+    r = many([(x, *c, s, k) for x in (base, a) for c in cells for s in sd])
     gains, fail = [], []
     for c in cells:
-        o, v = (np.concatenate([r[x, *c, s, k] for s in sd]) for x in ("today", a))
+        o, v = (np.concatenate([r[x, *c, s, k] for s in sd]) for x in (base, a))
         g, bad = v[:, 0].mean() / o[:, 0].mean() - 1, worse(o, v, lim, cash)
         if c[2] == "66":
             gains.append(g)
@@ -233,3 +238,19 @@ if __name__ == "__main__":
                 fail += bad
                 print(f"{c[0]} {'quick' if c[1] else 'slow '} {c[2]:5s} today {show(o)}\n{'':17s} new   {show(v)} | {g:+.1%} {', '.join(bad) or 'ok'}", flush=True)
             print(f"{n}: average gain {np.mean(gains):+.1%} ->", "PASS" if not fail and np.mean(gains) >= .02 else "FAIL")
+    if ARGS[0] == "w1":
+        sd, k, arms = range(3137, 3141), 1000, ["N2", "N3", "N4", "N5", "N6"]
+        r = many([(a, "16-23", False, "66", s, k) for a in ("G308/1.55/3", "N8", *arms) for s in sd])
+        y = {a: np.concatenate([r[a, "16-23", False, "66", s, k] for s in sd]) for a in ("G308/1.55/3", "N8", *arms)}
+        o, ok = y["N8"], {}
+        print("same plan written both ways, histories that differ:", int((np.abs(o - y["G308/1.55/3"]) > .01).any(1).sum()), "of", len(o))
+        print(f"{'8 fees (today)':16s} {show(o)}")
+        for a in arms:
+            g = y[a][:, 0].mean() / o[:, 0].mean() - 1
+            bad = (["under +2%"] if g < .02 else []) + worse(o, y[a], .003, .005)
+            ok |= {} if bad else {a: g}
+            print(f"{a[1:] + ' fees':16s} {show(y[a])} | {g:+.1%} {', '.join(bad) or 'ok'}", flush=True)
+        print("GOES ON:", max(ok, key=ok.get, default=None))
+    if ARGS[0] == "w2":
+        stress()
+        final("N" + ARGS[1], range(3141, 3157), 1000, .002, .005, .02, "N8")

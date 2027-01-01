@@ -1,0 +1,22 @@
+## FTMO Swing 10K: 1.80% from 4 fees ahead
+16-23 slow  66    today first year  2,468 (typical  1,632) | two years  6,451 | paid 68.2% | day 102 | own cash 150.9 | below zero 35.0%
+                  new   first year  2,631 (typical  1,669) | two years  6,617 | paid 68.2% | day 102 | own cash 151.0 | below zero 35.2% | +6.6% ok
+16-23 quick 66    today first year  2,879 (typical  2,001) | two years  7,342 | paid 68.6% | day  94 | own cash 152.2 | below zero 34.5%
+                  new   first year  3,013 (typical  2,008) | two years  7,520 | paid 68.6% | day  94 | own cash 152.2 | below zero 34.6% | +4.7% ok
+24-26 slow  66    today first year  3,515 (typical  3,374) | two years  9,273 | paid 82.3% | day 100 | own cash 144.6 | below zero 18.9%
+                  new   first year  3,660 (typical  3,393) | two years  9,412 | paid 82.3% | day 100 | own cash 144.6 | below zero 19.0% | +4.1% ok
+24-26 quick 66    today first year  3,809 (typical  3,631) | two years  9,882 | paid 81.1% | day  93 | own cash 145.0 | below zero 20.3%
+                  new   first year  3,938 (typical  3,620) | two years  9,970 | paid 81.1% | day  93 | own cash 145.0 | below zero 20.3% | +3.4% typical
+16-23 slow  full  today first year  3,082 (typical  2,482) | two years  7,998 | paid 72.0% | day  94 | own cash 148.2 | below zero 30.3%
+                  new   first year  3,285 (typical  2,573) | two years  8,274 | paid 72.0% | day  94 | own cash 148.3 | below zero 30.4% | +6.6% ok
+16-23 slow  weak  today first year  1,585 (typical    431) | two years  4,073 | paid 60.6% | day 126 | own cash 156.6 | below zero 44.2%
+                  new   first year  1,669 (typical    407) | two years  4,185 | paid 60.6% | day 126 | own cash 156.6 | below zero 44.5% | +5.3% ok
+16-23 slow  stops today first year  2,391 (typical  1,461) | two years  6,228 | paid 66.9% | day 102 | own cash 151.2 | below zero 36.5%
+                  new   first year  2,544 (typical  1,478) | two years  6,398 | paid 66.9% | day 102 | own cash 151.3 | below zero 36.8% | +6.4% ok
+24-26 slow  full  today first year  4,581 (typical  4,481) | two years 12,041 | paid 86.5% | day  88 | own cash 138.6 | below zero 14.3%
+                  new   first year  4,812 (typical  4,549) | two years 12,225 | paid 86.5% | day  88 | own cash 138.6 | below zero 14.3% | +5.0% ok
+24-26 slow  weak  today first year  2,341 (typical  1,982) | two years  6,166 | paid 75.7% | day 119 | own cash 152.7 | below zero 26.9%
+                  new   first year  2,407 (typical  1,969) | two years  6,234 | paid 75.7% | day 119 | own cash 152.8 | below zero 27.0% | +2.8% ok
+24-26 slow  stops today first year  3,344 (typical  3,103) | two years  8,749 | paid 81.5% | day  99 | own cash 145.6 | below zero 19.9%
+                  new   first year  3,476 (typical  3,102) | two years  8,861 | paid 81.5% | day  99 | own cash 145.6 | below zero 19.9% | +3.9% ok
+FTMO Swing 10K: average gain +4.7% -> FAIL

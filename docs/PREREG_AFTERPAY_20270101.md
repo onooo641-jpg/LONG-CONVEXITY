@@ -56,3 +56,15 @@ Each from 1, 2 or 4 fees ahead (payouts minus all fees, at that firm's price); b
 **Stage 1** (2016-23 slow, seeds 3127-3130 x 500): best first-year average with at least +2%, typical and two-year money not lower, below zero at most +0.3 points, own cash at most +0.5%, share paid and day as in amendment 1. One arm per account.
 **Stage 2** (seeds 3131-3136 x 1,000; 2016-23 and 2024-26, slow and quick): PASS as AFTERPAY3 (below zero at most +0.2 points in each cell, average gain at least +2%; full edge, smaller wins, badly filled stops: average not lower). Identical repeat only for a pass. One look per account.
 Commands: `... -m scripts.afterpay_20270101 v1 | v2 ACCOUNT=ARM|..`
+
+## Result AFTERPAY-TEN (1 Jan 2027)
+- **The new file 4 alone** (FundingPips is the second try there; 2016-23 slow, 2,000 histories): first year Finotive +2.5%, WSFunded +2.6%, BrightFunded +3.2%, FTMO +1.5%, AIFO +1.3%, nothing worse.
+- **Own sizes after the first payout:** closed at stage 1 for Finotive (1.65%: -0.5 to -1.1%), WSFunded (at most +0.4%), BrightFunded (at most +0.1%), AIFO (+4.2% at most, but 0.4 points more years below zero).
+- **FTMO, 1.8% from four fees ahead: stage 2 FAIL.** Average +6.6 / +4.7 / +4.1 / +3.4%, two-year money higher, stress averages +2.8 to +6.6%, but the typical year in 2024-26 with quick payouts is $3,620 against $3,631. The rule says not lower. Not adopted, no second arm.
+Outputs: `docs/jx_runs/afterpay_v1_20270101.txt`, `docs/jx_runs/afterpay_v2_20270101.txt`.
+
+## AFTERPAY-111 (written before its run): when to switch to the $111 account
+**New?** Plan C buys FundingPips' $111 version (3% daily limit, 2.4% a trade) instead of the $77 one when an account fails while payouts are $616 (8 fees) above all fees. CFDMORE tried 4 and 6 fees on 25 December and dropped them for more own cash in the long run with open-ended own money. Never judged on the first year with $154 at most.
+**Arms:** switch from 2, 3, 4, 5 or 6 fees ahead ($154 to $462) instead of 8, with the new file 4. Nothing before the first payout changes.
+**Stage 1** (2016-23 slow, seeds 3137-3140 x 1,000): average at least +2%, the rest as AFTERPAY2 stage 1; best average goes on. **Stage 2** (seeds 3141-3156 x 1,000): PASS as AFTERPAY3. One look.
+Commands: `... -m scripts.afterpay_20270101 w1 | w2 FEES`
