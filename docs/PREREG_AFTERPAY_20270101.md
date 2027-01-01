@@ -77,4 +77,5 @@ Average +2.4 / +1.9 / +1.7 / +1.8% (needed +2.0% over the four: +1.9%), years be
 - The simulators' plan C: `VER["A"]` in `scripts/cfdagree_20261225.py`. **Figures of plan C made before 2 January 2027 need `FILE4=.014` in front of their command.**
 - The PC counts the money ahead again at every booking, the simulator keeps the step once reached: 0.1% difference in the first year, so it does not matter (seeds 3157-3160).
 - Replay of every decision through the settings files: 0 differences at all accounts; with the old 1.4% in the simulator it differs, so the test can fail.
+- Windows test of the PC pack with a real MT5: 201 checks, 0 failed (run 53174206601); START and the nightly step load 1.55% by themselves.
 - **Closed:** size, pause and money threshold after the first payout, and the switch to the $111 account.
