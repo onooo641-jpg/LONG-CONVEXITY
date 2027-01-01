@@ -1,0 +1,110 @@
+"""CALM (docs/PREREG_CALM_20270101.md): bars MARKET | a1 | b1"""
+import sys
+
+import numpy as np
+import pandas as pd
+
+from ict import data as D
+
+CACHE = "/tmp/claude-0/s/310140017339/scratchpad"
+END, R0, R1, FLAT = 1380, 930, 1320, 1315                                     # minutes after 18:00: 17:00, 09:30, 16:00, 15:55
+IN, OUT = 6, {"09:25": 925, "15:55": FLAT}
+
+
+def bars(mk):
+    """-> sessions 18:00-17:00 as [open/high/low/close, day, minute]"""
+    d = pd.read_parquet(D.PROCESSED_DIR / "nq_1m.parquet") if mk == "NQ" else D.load_raw(f"{mk}_v_0_1m_*.parquet")
+    t = pd.to_datetime(d.ts, utc=True).dt.tz_convert("America/New_York") + pd.Timedelta(hours=6)
+    m, day = (t.dt.hour * 60 + t.dt.minute).to_numpy(), t.dt.tz_localize(None).dt.normalize().to_numpy()
+    k = m < END
+    days, i = np.unique(day[k], return_inverse=True)
+    a = np.full((4, len(days), END), np.nan, np.float32)
+    for j, c in enumerate(("open", "high", "low", "close")):
+        a[j, i, m[k]] = d[c].to_numpy()[k]
+    ok = np.isfinite(a[3][:, R0:R1]).sum(1) > 150                              # half days stay in
+    np.savez(f"{CACHE}/calm_{mk}.npz", days=days[ok], a=a[:, ok])
+    print(mk, ok.sum(), "sessions", str(days[ok][0])[:10], str(days[ok][-1])[:10])
+
+
+def night(mk):
+    """one row per evening: signal from the session before, results in % of price and in stops, before costs"""
+    z = np.load(f"{CACHE}/calm_{mk}.npz")
+    days, (o, h, l, c) = pd.DatetimeIndex(z["days"]), z["a"].astype(float)
+    H, L = np.nanmax(h[:, R0:R1], 1), np.nanmin(l[:, R0:R1], 1)
+    F = pd.DataFrame(c[:, R0:R1]).ffill(axis=1).to_numpy()[:, -1]
+    ibs, down = (F - L) / (H - L), np.r_[np.nan, F[1:] / F[:-1] - 1]
+    M = pd.Series(np.nanmax(h[:, R0:FLAT], 1) - np.nanmin(l[:, R0:FLAT], 1)).rolling(20).median().shift(1).to_numpy()
+    rows = []
+    for i in range(1, len(days)):
+        px = o[i, IN]
+        if (days[i] - days[i - 1]).days > 5 or not np.isfinite(px + M[i] + ibs[i - 1]):
+            continue
+        r = {"day": days[i], "ibs": ibs[i - 1], "ret": down[i - 1], "M": M[i], "px": px}
+        for x, e in OUT.items():
+            q = o[i, e] if np.isfinite(o[i, e]) else c[i, :e][np.isfinite(c[i, :e])][-1]
+            for s in (.5, 1.):
+                lev = px - s * M[i]
+                b = np.flatnonzero(l[i, IN:e] <= lev)
+                r[x, s] = ((min(lev, o[i, IN + b[0]]) if len(b) else q) - px) / px
+        rows.append(r)
+    return pd.DataFrame(rows)
+
+
+def t(x):
+    return x.mean() / x.std(ddof=1) * len(x) ** .5 if len(x) > 2 else np.nan
+
+
+def a1():
+    T = {m: night(m) for m in ("NQ", "ES", "YM", "RTY")}
+    n, C = T["NQ"], 2.5e-4
+    yr = n.day.dt.year
+    A, B = yr <= 2019, yr >= 2020
+    lab = lambda x: f"{1e4 * x.mean():+6.1f} bp a night, t {t(x):+.2f}, {np.mean(x > 0):.0%} win, n {len(x)}"
+    for thr, x, s in ((.2, "09:25", .5), (.1, "09:25", .5), (.2, "15:55", .5), (.1, "15:55", .5), (.2, "09:25", 1.), (.2, "15:55", 1.)):
+        v, w = n[x, s] - C, n.ibs < thr
+        print(f"{'PRIMARY ' if (thr, x, s) == (.2, '09:25', .5) else ''}IBS < {thr}, out {x}, stop {s} M: 2010-19 {lab(v[w & A])} | 2020-26 {lab(v[w & B])} | all {lab(v[w])}; other nights {lab(v[~w])}")
+    v, w = n["09:25", .5] - C, n.ibs < .2
+    a, b = v[w], v[~w]
+    diff = (a.mean() - b.mean()) / (a.var() / len(a) + b.var() / len(b)) ** .5
+    other = {m: (T[m]["09:25", .5] - C)[T[m].ibs < .2] for m in ("ES", "YM", "RTY")}
+    for m, y in other.items():
+        print(f"{m}: {lab(y)}")
+    print("by year, primary, sum in % of price:", ", ".join(f"{y} {100 * g.sum():+.1f} ({len(g)})" for y, g in a.groupby(yr[w])))
+    print(f"harsh cost: {lab(a - C)}; weak nights against the others t {diff:+.2f}; best five nights {a.nlargest(5).sum() / a.sum():.0%} of the total")
+    ok = {"2010-19 t 1.65": t(v[w & A]) >= 1.65, "2020-26 above 0": v[w & B].mean() > 0, "all t 2.5": t(a) >= 2.5, "beats other nights": diff >= 1.65, "two other indices": sum(y.mean() > 0 for y in other.values()) >= 2, "harsh cost": (a - C).mean() > 0}
+    print("STAGE 1 A:", "GOES ON" if all(ok.values()) else "KILLED by " + ", ".join(k for k, g in ok.items() if not g))
+
+
+def b1():
+    d = pd.read_parquet("data/cache/PAXGUSDT_5m.parquet")
+    print("columns", list(d.columns)[:8], "rows", len(d))
+    k = next(c for c in ("ts", "time", "open_time", "t") if c in d.columns)
+    s = pd.to_datetime(d[k], unit=None if "datetime" in str(d[k].dtype) else "ms", utc=True).dt.tz_convert("America/New_York")
+    p = pd.DataFrame({x: d[x].to_numpy(float) for x in ("open", "low", "close")}, index=s).sort_index()
+    hm = p.index.hour * 60 + p.index.minute
+    px = {m: p.open[hm == m] for m in (1085, 565, 570, 1020)}                   # 18:05, 09:25, 09:30, 17:00
+    for q in px.values():
+        q.index = q.index.date
+    rows = []
+    for day, a in px[1085].items():
+        if day.weekday() in (4, 5):                                             # no Friday or Saturday evening
+            continue
+        nx = day + pd.Timedelta(days=1)
+        if nx not in px[565].index or nx not in px[1020].index:
+            continue
+        lo = p.low[pd.Timestamp(day, tz="America/New_York") + pd.Timedelta(minutes=1085):pd.Timestamp(nx, tz="America/New_York") + pd.Timedelta(minutes=560)]
+        g = px[565][nx] / a - 1
+        rows.append((nx, -.01 if lo.min() <= .99 * a else g, px[1020][nx] / px[570][nx] - 1))
+    r = pd.DataFrame(rows, columns=["day", "night", "ny"])
+    y = pd.to_datetime(r.day).dt.year
+    lab = lambda x: f"{1e4 * x.mean():+5.1f} bp, t {t(x):+.2f}, {np.mean(x > 0):.0%} win, n {len(x)}"
+    v = r.night - 1.5e-4
+    print("night net:", "2020-23", lab(v[y <= 2023]), "| 2024-26", lab(v[y >= 2024]), "| all", lab(v), "| harsh", lab(v - 1.5e-4))
+    print("New York hours before costs:", "2020-23", lab(r.ny[y <= 2023]), "| 2024-26", lab(r.ny[y >= 2024]), "| all", lab(r.ny))
+    print("by year, net %:", ", ".join(f"{k} {100 * g.sum():+.1f}" for k, g in v.groupby(y)))
+    ok = {"2020-23 above 0": v[y <= 2023].mean() > 0, "2024-26 above 0": v[y >= 2024].mean() > 0, "all t 1.65": t(v) >= 1.65, "night beats New York": r.night.mean() > r.ny.mean()}
+    print("STAGE 1 B:", "GOES ON (needs real gold bars)" if all(ok.values()) else "KILLED by " + ", ".join(k for k, g in ok.items() if not g))
+
+
+if __name__ == "__main__":
+    {"bars": lambda: bars(sys.argv[2]), "a1": a1, "b1": b1}[sys.argv[1]]()
