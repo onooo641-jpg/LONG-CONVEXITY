@@ -16,3 +16,10 @@ Known at each decision: closed 1-minute bars up to the minute before, the 20 ear
 **Stage 2.** Seeds 3061-3068 (others 3061-3064), 500 each, 2016-23 and 2024-26, slow and quick. PASS if in all four cells money, share paid and day are not worse and own cash at most 1% higher, the four cells gain on average at least 3% of money, and with full edge and with winners 10% smaller the money is not lower.
 **Before use:** replay on random draws, bot version, settings, rule check. No PASS is told to Jx before that.
 **If nothing passes:** closed; no other times, distances or levels.
+
+## Result (1 Jan 2027): FAIL everywhere, closed
+- Check: the unchanged stop through the new code gives today's trades exactly. Clean mornings 2016-23, average in own stops: today +0.218, T1-T3 +0.225 to +0.227, all C and X arms lower.
+- **Stage 1, plan C** (2,727 today): one of 39 went on, T2 everywhere (+3.9%). C -3.3 to -41.9%, X -1.6 to -11.9%, T5/T6 -6.6 to -33.9%.
+- **Stage 2, plan C, T2:** +2.9 / +2.2% in 2016-23, -5.6 / -8.2% in 2024-26, paid 88.1% instead of 90.4 / 90.0%, 2 days later. FAIL (average -2.2%).
+- **Ten others:** 12 arms went on (at Finotive, Blueberry Prime, Blueberry Flex, BrightFunded, AIFO, CMC Direct, Audacity); all FAIL in stage 2, averages -12.2% to +0.5%, every one worse in 2024-26 in at least one cell.
+- The tables are built once (`prep`) and need the four `side()` files. Not repeated (failed).

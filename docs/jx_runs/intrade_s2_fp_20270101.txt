@@ -1,0 +1,20 @@
+
+## FundingPips Flex 10K: T2 all
+16-23 slow 66     today first year  2,795 (typical  2,706) | paid 72.7% | day  86, by 45/90 21%/52% | own cash 116.6 | below zero 29%
+                  new   first year  2,877 (typical  2,807) | paid 74.3% | day  87, by 45/90 20%/52% | own cash 114.8 | below zero 27% | +2.9%
+16-23 quick 66    today first year  3,227 (typical  3,057) | paid 73.0% | day  79, by 45/90 28%/55% | own cash 116.3 | below zero 28%
+                  new   first year  3,297 (typical  3,188) | paid 74.4% | day  80, by 45/90 27%/55% | own cash 114.5 | below zero 27% | +2.2%
+24-26 slow 66     today first year  4,036 (typical  4,132) | paid 90.4% | day  70, by 45/90 22%/65% | own cash 103.0 | below zero 10%
+                  new   first year  3,808 (typical  3,889) | paid 88.1% | day  72, by 45/90 21%/62% | own cash 105.0 | below zero 12% | -5.6%
+24-26 quick 66    today first year  4,375 (typical  4,482) | paid 90.0% | day  64, by 45/90 32%/67% | own cash 104.1 | below zero 11%
+                  new   first year  4,017 (typical  4,075) | paid 88.1% | day  66, by 45/90 31%/66% | own cash 105.0 | below zero 12% | -8.2%
+16-23 slow full   today first year  3,346 (typical  3,352) | paid 75.3% | day  79, by 45/90 24%/56% | own cash 114.3 | below zero 26%
+                  new   first year  3,416 (typical  3,486) | paid 76.3% | day  80, by 45/90 23%/55% | own cash 113.1 | below zero 25% | +2.1%
+16-23 slow weak   today first year  1,909 (typical  1,439) | paid 66.9% | day 105, by 45/90 16%/44% | own cash 120.2 | below zero 36%
+                  new   first year  1,983 (typical  1,627) | paid 68.7% | day 101, by 45/90 16%/44% | own cash 118.6 | below zero 34% | +3.9%
+24-26 slow full   today first year  4,859 (typical  5,004) | paid 91.5% | day  64, by 45/90 27%/69% | own cash 100.9 | below zero 9%
+                  new   first year  4,621 (typical  4,778) | paid 90.0% | day  65, by 45/90 25%/68% | own cash 103.1 | below zero 10% | -4.9%
+24-26 slow weak   today first year  2,908 (typical  2,917) | paid 86.4% | day  78, by 45/90 20%/57% | own cash 106.8 | below zero 15%
+                  new   first year  2,761 (typical  2,769) | paid 84.5% | day  79, by 45/90 19%/55% | own cash 108.3 | below zero 17% | -5.1%
+RESULT|FundingPips Flex 10K|T2|all|FAIL|-2.2%|16-23 slow 66 day; 16-23 quick 66 day; 24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 slow 66 cash; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+

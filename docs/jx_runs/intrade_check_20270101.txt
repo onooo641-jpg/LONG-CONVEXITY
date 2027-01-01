@@ -1,0 +1,15 @@
+unchanged stop through this leg = today's trade: True | days with S&P, Dow, Russell, Nasdaq bars: [2990, 2989, 2391, 2990] of 2990
+today: +0.218 stops, 1037 clean mornings 2016-23
+T1: per own stop +0.227, wins 19%, first stop / today's 1.00, trades changed 41%
+T2: per own stop +0.225, wins 20%, first stop / today's 1.00, trades changed 23%
+T3: per own stop +0.226, wins 19%, first stop / today's 1.00, trades changed 25%
+T4: per own stop +0.207, wins 19%, first stop / today's 1.00, trades changed 15%
+T5: per own stop +0.145, wins 23%, first stop / today's 1.28, trades changed 32%
+T6: per own stop +0.141, wins 20%, first stop / today's 1.28, trades changed 80%
+C1: per own stop +0.128, wins 28%, first stop / today's 1.50, trades changed 78%
+C2: per own stop +0.151, wins 27%, first stop / today's 1.40, trades changed 78%
+C3: per own stop +0.168, wins 21%, first stop / today's 1.00, trades changed 80%
+X1: per own stop +0.190, wins 23%, first stop / today's 1.00, trades changed 4%
+X2: per own stop +0.204, wins 24%, first stop / today's 1.00, trades changed 6%
+X3: per own stop +0.212, wins 24%, first stop / today's 1.00, trades changed 7%
+Xn: per own stop +0.220, wins 22%, first stop / today's 1.00, trades changed 1%

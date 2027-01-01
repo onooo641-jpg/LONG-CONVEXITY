@@ -9,6 +9,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 - **TradingView script:** it now says "came close to the stop: check MT5" after a close call like trade 4 ([paste it again](2_BOT_SETUP.md#see-the-trade-on-tradingview-optional-29-dec)).
 - **How often do a few points decide?** With the stop 5% nearer, 10 of 315 past winners would have been lost; 5% further, 7 losers saved. The average trade stays the same either way.
 - **Your question about another target:** counted on all clean trades since 2016. Nearer earns less in both kinds of market, further earns more in one and less in the other. 8 times the stop stays ([details](4_WHAT_FAILED.md)).
+- **New search for more profit, a faster payout and less cash (your plan and the ten other $10K accounts):** 13 rules for the open trade: a stop that tightens with time, a stop at the morning's low or high, closing when the other indices turn. None passed; the best one earned more in 2016-23 and less in 2024-26. No setting changed ([details](4_WHAT_FAILED.md)).
 - **Regular check:** no rule change at the firms we use (FundingPips' and CMC's pages can't be scanned automatically). Paper log of the bot's trade since 10 December: 15 trades, 6 wins, +16.8 times the risk before costs, most of it from a few big wins.
 
 ## 31 Dec

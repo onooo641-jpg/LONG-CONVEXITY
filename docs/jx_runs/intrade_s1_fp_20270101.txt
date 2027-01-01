@@ -1,0 +1,44 @@
+
+## FundingPips Flex 10K
+today       first year  2,727 (typical  2,580) | paid 72.8% | day  86, by 45/90 20%/52% | own cash 116.9 | below zero 29%
+T1    all   first year  2,750 (typical  2,701) | paid 75.2% | day  87, by 45/90 18%/52% | own cash 114.9 | below zero 26% | +0.9% money, day
+T1    ch    first year  2,757 (typical  2,654) | paid 74.1% | day  87, by 45/90 19%/52% | own cash 116.1 | below zero 28% | +1.1% money, day
+T1    rest  first year  2,710 (typical  2,616) | paid 73.7% | day  86, by 45/90 20%/52% | own cash 115.7 | below zero 28% | -0.6% money
+T2    all   first year  2,834 (typical  2,832) | paid 75.0% | day  86, by 45/90 20%/52% | own cash 115.1 | below zero 27% | +3.9% GOES ON
+T2    ch    first year  2,744 (typical  2,618) | paid 73.8% | day  87, by 45/90 20%/51% | own cash 116.1 | below zero 29% | +0.6% money, day
+T2    rest  first year  2,823 (typical  2,817) | paid 73.7% | day  85, by 45/90 20%/52% | own cash 116.0 | below zero 28% | +3.5% family
+T3    all   first year  2,703 (typical  2,564) | paid 74.2% | day  88, by 45/90 18%/50% | own cash 115.2 | below zero 28% | -0.9% money, day
+T3    ch    first year  2,704 (typical  2,553) | paid 73.2% | day  88, by 45/90 19%/50% | own cash 116.2 | below zero 29% | -0.8% money, day
+T3    rest  first year  2,715 (typical  2,628) | paid 73.5% | day  86, by 45/90 19%/52% | own cash 116.1 | below zero 28% | -0.4% money
+T4    all   first year  2,657 (typical  2,483) | paid 72.8% | day  88, by 45/90 19%/50% | own cash 116.4 | below zero 29% | -2.6% money, paid, day
+T4    ch    first year  2,741 (typical  2,644) | paid 73.2% | day  88, by 45/90 19%/51% | own cash 116.6 | below zero 29% | +0.5% money, day
+T4    rest  first year  2,631 (typical  2,468) | paid 71.7% | day  87, by 45/90 20%/51% | own cash 116.9 | below zero 30% | -3.5% money, paid, day
+T5    all   first year  1,935 (typical  1,665) | paid 73.5% | day 108, by 45/90 13%/41% | own cash 115.5 | below zero 29% | -29.1% money, day
+T5    ch    first year  2,548 (typical  2,355) | paid 72.0% | day 109, by 45/90 13%/41% | own cash 117.2 | below zero 30% | -6.6% money, paid, day, cash
+T5    rest  first year  2,050 (typical  1,833) | paid 73.9% | day  87, by 45/90 19%/51% | own cash 115.8 | below zero 29% | -24.8% money, day
+T6    all   first year  1,803 (typical  1,470) | paid 74.7% | day 116, by 45/90 11%/38% | own cash 115.2 | below zero 28% | -33.9% money, day
+T6    ch    first year  2,486 (typical  2,195) | paid 72.5% | day 116, by 45/90 12%/39% | own cash 117.0 | below zero 30% | -8.8% money, paid, day, cash
+T6    rest  first year  1,926 (typical  1,718) | paid 74.6% | day  87, by 45/90 19%/51% | own cash 115.3 | below zero 28% | -29.4% money, day
+C1    all   first year  1,585 (typical  1,256) | paid 75.5% | day 114, by 45/90 11%/38% | own cash 115.5 | below zero 29% | -41.9% money, day, family
+C1    ch    first year  2,512 (typical  2,214) | paid 73.6% | day 115, by 45/90 12%/39% | own cash 116.3 | below zero 28% | -7.9% money, day, family
+C1    rest  first year  1,658 (typical  1,319) | paid 73.7% | day  88, by 45/90 18%/50% | own cash 116.8 | below zero 30% | -39.2% money, day, family
+C2    all   first year  1,917 (typical  1,647) | paid 77.0% | day 102, by 45/90 12%/43% | own cash 114.5 | below zero 26% | -29.7% money, day, family
+C2    ch    first year  2,636 (typical  2,451) | paid 74.8% | day 106, by 45/90 13%/43% | own cash 115.9 | below zero 27% | -3.3% money, day, family
+C2    rest  first year  1,980 (typical  1,701) | paid 73.4% | day  88, by 45/90 18%/50% | own cash 116.9 | below zero 29% | -27.4% money, day, cash, family
+C3    all   first year  2,372 (typical  1,984) | paid 68.0% | day  93, by 45/90 18%/49% | own cash 119.8 | below zero 35% | -13.0% money, paid, day, cash, family
+C3    ch    first year  2,635 (typical  2,425) | paid 69.8% | day  91, by 45/90 19%/50% | own cash 118.8 | below zero 32% | -3.4% money, paid, day, cash, family
+C3    rest  first year  2,424 (typical  2,099) | paid 70.2% | day  88, by 45/90 18%/50% | own cash 118.5 | below zero 32% | -11.1% money, paid, day, cash, family
+X1    all   first year  2,403 (typical  2,098) | paid 70.5% | day  92, by 45/90 18%/49% | own cash 117.7 | below zero 32% | -11.9% money, paid, day, cash, family
+X1    ch    first year  2,636 (typical  2,439) | paid 70.9% | day  88, by 45/90 18%/50% | own cash 117.7 | below zero 31% | -3.3% money, paid, day, cash, family
+X1    rest  first year  2,479 (typical  2,210) | paid 72.2% | day  87, by 45/90 20%/51% | own cash 116.8 | below zero 31% | -9.1% money, paid, day, family
+X2    all   first year  2,457 (typical  2,255) | paid 72.5% | day  92, by 45/90 18%/49% | own cash 116.9 | below zero 30% | -9.9% money, paid, day, family
+X2    ch    first year  2,665 (typical  2,446) | paid 72.2% | day  91, by 45/90 18%/50% | own cash 117.0 | below zero 30% | -2.3% money, paid, day, cash, family
+X2    rest  first year  2,501 (typical  2,230) | paid 72.5% | day  87, by 45/90 19%/51% | own cash 116.6 | below zero 30% | -8.3% money, paid, day, family
+X3    all   first year  2,513 (typical  2,306) | paid 73.6% | day  91, by 45/90 18%/49% | own cash 116.5 | below zero 29% | -7.9% money, day, family
+X3    ch    first year  2,684 (typical  2,495) | paid 73.0% | day  88, by 45/90 18%/50% | own cash 116.9 | below zero 29% | -1.6% money, day, family
+X3    rest  first year  2,529 (typical  2,306) | paid 72.9% | day  86, by 45/90 19%/51% | own cash 116.4 | below zero 30% | -7.3% money, family
+Xn    all   first year  2,734 (typical  2,615) | paid 73.2% | day  85, by 45/90 20%/52% | own cash 116.8 | below zero 29% | +0.3% money, family, control
+Xn    ch    first year  2,738 (typical  2,587) | paid 73.2% | day  85, by 45/90 20%/52% | own cash 116.7 | below zero 29% | +0.4% money, family, control
+Xn    rest  first year  2,723 (typical  2,599) | paid 72.9% | day  86, by 45/90 20%/52% | own cash 116.9 | below zero 29% | -0.1% money, cash, family, control
+
+GO|FundingPips Flex 10K:T2:all

@@ -1,7 +1,13 @@
-# What failed, and why (updated 2026-12-31)
+# What failed, and why (updated 2027-01-01)
 
 This page is a short summary. Each idea has its own row in [`CANDIDATES.md`](../docs/CANDIDATES.md), which you can search by
 number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
+
+**Search of 1 January: what the bot does while the trade is open.** 13 rules, each used at three points, on your plan and the ten other $10K accounts. None passed, nothing changed:
+- **Tighten the stop after 30 minutes:** the best one. On your plan +2 to +3% first-year money in a market like 2016-23, but 6 to 8% less in one like 2024-26, a payout 2 days later and fewer accounts paid. The ten others: 12 versions looked good at first, all failed the second test.
+- **Put the stop at the morning's own low or high:** 3% to 42% less money on your plan.
+- **Close when the S&P, Dow and Russell all turn against the trade:** 2% to 12% less money on your plan.
+- **Start with a wider stop and tighten it after 10 minutes:** 7% to 34% less.
 
 **Fourth search of 31 December: outside the box on everything.** One thing worked, for the time after your first payout: [the $25K step](1_DASHBOARD.md#new-on-31-december-a-choice-once-youve-been-paid). The rest failed:
 - **A bigger account than $10K for the same $154:** I read 3,154 accounts at 269 firms, 321 of them cost $154 or less. 11 looked better than your plan at first, but none is with its real rules: own platform with no way in for the bot (Swiss Firmup, PumpkinVine, Flagship), no bots (FuturesElite, Maven), not for Malaysia (Legends), or too hard to get paid (DayTraders $25K: 16% to 22% paid within a year, your plan 72%).

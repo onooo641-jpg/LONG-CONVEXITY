@@ -1,0 +1,228 @@
+
+## Finotive 1-Phase 10K: T1 all
+16-23 slow 66     today first year  2,414 (typical  1,775) | paid 64.8% | day  71, by 45/90 35%/57% | own cash 169.3 | below zero 42%
+                  new   first year  2,418 (typical  1,848) | paid 66.5% | day  72, by 45/90 34%/56% | own cash 169.0 | below zero 40% | +0.2%
+16-23 quick 66    today first year  2,652 (typical  1,985) | paid 64.3% | day  63, by 45/90 41%/58% | own cash 169.1 | below zero 43%
+                  new   first year  2,636 (typical  1,972) | paid 66.2% | day  66, by 45/90 39%/58% | own cash 169.2 | below zero 40% | -0.6%
+24-26 slow 66     today first year  3,277 (typical  3,319) | paid 77.8% | day  58, by 45/90 38%/66% | own cash 164.6 | below zero 28%
+                  new   first year  3,253 (typical  3,288) | paid 76.8% | day  60, by 45/90 37%/65% | own cash 163.7 | below zero 28% | -0.7%
+24-26 quick 66    today first year  3,508 (typical  3,620) | paid 76.5% | day  56, by 45/90 43%/67% | own cash 166.1 | below zero 29%
+                  new   first year  3,429 (typical  3,427) | paid 76.0% | day  57, by 45/90 41%/66% | own cash 165.1 | below zero 29% | -2.3%
+16-23 slow full   today first year  2,922 (typical  2,569) | paid 67.6% | day  63, by 45/90 38%/60% | own cash 168.0 | below zero 38%
+                  new   first year  2,901 (typical  2,539) | paid 68.7% | day  66, by 45/90 36%/59% | own cash 167.8 | below zero 36% | -0.7%
+16-23 slow weak   today first year  1,587 (typical     -4) | paid 58.3% | day  92, by 45/90 29%/49% | own cash 172.4 | below zero 50%
+                  new   first year  1,613 (typical    506) | paid 60.7% | day  93, by 45/90 28%/49% | own cash 173.1 | below zero 47% | +1.7%
+24-26 slow full   today first year  4,145 (typical  4,363) | paid 80.8% | day  53, by 45/90 42%/71% | own cash 163.7 | below zero 23%
+                  new   first year  4,029 (typical  4,188) | paid 78.8% | day  57, by 45/90 40%/68% | own cash 161.9 | below zero 25% | -2.8%
+24-26 slow weak   today first year  2,244 (typical  2,105) | paid 73.2% | day  70, by 45/90 32%/60% | own cash 171.8 | below zero 34%
+                  new   first year  2,323 (typical  2,153) | paid 73.4% | day  70, by 45/90 32%/60% | own cash 167.4 | below zero 34% | +3.5%
+RESULT|Finotive 1-Phase 10K|T1|all|FAIL|-0.9%|16-23 slow 66 day; 16-23 quick 66 money; 16-23 quick 66 day; 24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 16-23 slow full money; 24-26 slow full money; average gain under 3%
+
+## Blueberry Prime 10K: T2 all
+16-23 slow 66     today first year  2,058 (typical  1,109) | paid 57.9% | day 113, by 45/90 6%/41% | own cash 176.6 | below zero 45%
+                  new   first year  2,099 (typical  1,354) | paid 60.0% | day 108, by 45/90 7%/41% | own cash 176.2 | below zero 43% | +2.0%
+16-23 quick 66    today first year  2,459 (typical  1,639) | paid 60.4% | day  94, by 45/90 21%/48% | own cash 176.4 | below zero 43%
+                  new   first year  2,494 (typical  1,685) | paid 61.8% | day  94, by 45/90 18%/48% | own cash 176.6 | below zero 41% | +1.4%
+24-26 slow 66     today first year  2,955 (typical  3,099) | paid 74.8% | day  88, by 45/90 2%/51% | own cash 173.6 | below zero 27%
+                  new   first year  2,728 (typical  2,807) | paid 72.8% | day  93, by 45/90 3%/47% | own cash 172.1 | below zero 28% | -7.7%
+24-26 quick 66    today first year  3,072 (typical  3,172) | paid 71.9% | day  85, by 45/90 17%/54% | own cash 177.0 | below zero 30%
+                  new   first year  2,835 (typical  2,854) | paid 70.9% | day  86, by 45/90 16%/52% | own cash 175.6 | below zero 31% | -7.7%
+16-23 slow full   today first year  2,523 (typical  1,843) | paid 60.6% | day 101, by 45/90 8%/45% | own cash 174.0 | below zero 42%
+                  new   first year  2,571 (typical  2,160) | paid 62.9% | day  99, by 45/90 7%/45% | own cash 174.4 | below zero 39% | +1.9%
+16-23 slow weak   today first year  1,344 (typical   -115) | paid 51.1% | day 158, by 45/90 6%/34% | own cash 180.7 | below zero 53%
+                  new   first year  1,355 (typical    -32) | paid 53.2% | day 150, by 45/90 5%/34% | own cash 179.5 | below zero 51% | +0.8%
+24-26 slow full   today first year  3,780 (typical  4,021) | paid 79.0% | day  79, by 45/90 4%/59% | own cash 168.5 | below zero 22%
+                  new   first year  3,481 (typical  3,754) | paid 76.5% | day  81, by 45/90 4%/56% | own cash 167.7 | below zero 25% | -7.9%
+24-26 slow weak   today first year  1,996 (typical  1,804) | paid 68.8% | day 106, by 45/90 2%/42% | own cash 178.1 | below zero 34%
+                  new   first year  1,865 (typical  1,639) | paid 67.7% | day 112, by 45/90 2%/39% | own cash 178.3 | below zero 35% | -6.6%
+RESULT|Blueberry Prime 10K|T2|all|FAIL|-3.0%|24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## Blueberry Prime 10K: T2 rest
+16-23 slow 66     today first year  2,058 (typical  1,109) | paid 57.9% | day 113, by 45/90 6%/41% | own cash 176.6 | below zero 45%
+                  new   first year  2,100 (typical  1,286) | paid 59.0% | day 108, by 45/90 6%/42% | own cash 176.2 | below zero 44% | +2.0%
+16-23 quick 66    today first year  2,459 (typical  1,639) | paid 60.4% | day  94, by 45/90 21%/48% | own cash 176.4 | below zero 43%
+                  new   first year  2,475 (typical  1,694) | paid 61.5% | day  92, by 45/90 21%/49% | own cash 176.0 | below zero 42% | +0.6%
+24-26 slow 66     today first year  2,955 (typical  3,099) | paid 74.8% | day  88, by 45/90 2%/51% | own cash 173.6 | below zero 27%
+                  new   first year  2,827 (typical  2,884) | paid 73.7% | day  91, by 45/90 2%/50% | own cash 173.7 | below zero 28% | -4.3%
+24-26 quick 66    today first year  3,072 (typical  3,172) | paid 71.9% | day  85, by 45/90 17%/54% | own cash 177.0 | below zero 30%
+                  new   first year  2,891 (typical  2,927) | paid 71.4% | day  85, by 45/90 16%/53% | own cash 177.1 | below zero 30% | -5.9%
+16-23 slow full   today first year  2,523 (typical  1,843) | paid 60.6% | day 101, by 45/90 8%/45% | own cash 174.0 | below zero 42%
+                  new   first year  2,548 (typical  2,060) | paid 62.1% | day  99, by 45/90 7%/46% | own cash 174.2 | below zero 40% | +1.0%
+16-23 slow weak   today first year  1,344 (typical   -115) | paid 51.1% | day 158, by 45/90 6%/34% | own cash 180.7 | below zero 53%
+                  new   first year  1,360 (typical   -115) | paid 52.5% | day 151, by 45/90 5%/34% | own cash 180.1 | below zero 52% | +1.2%
+24-26 slow full   today first year  3,780 (typical  4,021) | paid 79.0% | day  79, by 45/90 4%/59% | own cash 168.5 | below zero 22%
+                  new   first year  3,601 (typical  3,881) | paid 78.3% | day  79, by 45/90 3%/59% | own cash 168.3 | below zero 23% | -4.7%
+24-26 slow weak   today first year  1,996 (typical  1,804) | paid 68.8% | day 106, by 45/90 2%/42% | own cash 178.1 | below zero 34%
+                  new   first year  1,918 (typical  1,728) | paid 68.3% | day 107, by 45/90 2%/42% | own cash 178.7 | below zero 35% | -3.9%
+RESULT|Blueberry Prime 10K|T2|rest|FAIL|-1.9%|24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## Blueberry Flex 10K: T2 rest
+16-23 slow 66     today first year  1,268 (typical    427) | paid 63.4% | day 168, by 45/90 1%/21% | own cash 216.2 | below zero 43%
+                  new   first year  1,356 (typical    584) | paid 65.5% | day 164, by 45/90 1%/21% | own cash 215.6 | below zero 40% | +6.9%
+16-23 quick 66    today first year  1,523 (typical    535) | paid 65.8% | day 151, by 45/90 8%/27% | own cash 216.7 | below zero 41%
+                  new   first year  1,570 (typical    721) | paid 66.8% | day 149, by 45/90 8%/28% | own cash 215.7 | below zero 39% | +3.1%
+24-26 slow 66     today first year  1,929 (typical  1,515) | paid 78.1% | day 137, by 45/90 2%/24% | own cash 212.5 | below zero 28%
+                  new   first year  1,840 (typical  1,420) | paid 77.2% | day 140, by 45/90 2%/24% | own cash 212.6 | below zero 28% | -4.6%
+24-26 quick 66    today first year  2,107 (typical  1,646) | paid 78.6% | day 127, by 45/90 6%/31% | own cash 212.9 | below zero 27%
+                  new   first year  1,994 (typical  1,478) | paid 78.2% | day 128, by 45/90 7%/31% | own cash 212.9 | below zero 27% | -5.4%
+16-23 slow full   today first year  1,606 (typical    867) | paid 68.5% | day 149, by 45/90 2%/25% | own cash 212.5 | below zero 38%
+                  new   first year  1,686 (typical  1,018) | paid 69.7% | day 147, by 45/90 2%/25% | own cash 211.4 | below zero 36% | +5.0%
+16-23 slow weak   today first year    783 (typical    -82) | paid 54.8% | day 218, by 45/90 1%/15% | own cash 223.4 | below zero 53%
+                  new   first year    843 (typical    -35) | paid 56.0% | day 210, by 45/90 1%/15% | own cash 223.1 | below zero 51% | +7.8%
+24-26 slow full   today first year  2,438 (typical  2,119) | paid 81.7% | day 119, by 45/90 3%/31% | own cash 206.6 | below zero 23%
+                  new   first year  2,411 (typical  2,059) | paid 81.4% | day 119, by 45/90 3%/31% | own cash 207.1 | below zero 23% | -1.1%
+24-26 slow weak   today first year  1,316 (typical    760) | paid 71.9% | day 163, by 45/90 2%/17% | own cash 219.4 | below zero 36%
+                  new   first year  1,274 (typical    759) | paid 70.9% | day 164, by 45/90 2%/17% | own cash 219.9 | below zero 36% | -3.2%
+RESULT|Blueberry Flex 10K|T2|rest|FAIL|+0.0%|24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## Blueberry Flex 10K: T3 rest
+16-23 slow 66     today first year  1,268 (typical    427) | paid 63.4% | day 168, by 45/90 1%/21% | own cash 216.2 | below zero 43%
+                  new   first year  1,358 (typical    620) | paid 66.1% | day 162, by 45/90 1%/22% | own cash 215.1 | below zero 40% | +7.1%
+16-23 quick 66    today first year  1,523 (typical    535) | paid 65.8% | day 151, by 45/90 8%/27% | own cash 216.7 | below zero 41%
+                  new   first year  1,553 (typical    737) | paid 67.2% | day 149, by 45/90 7%/28% | own cash 215.0 | below zero 39% | +2.0%
+24-26 slow 66     today first year  1,929 (typical  1,515) | paid 78.1% | day 137, by 45/90 2%/24% | own cash 212.5 | below zero 28%
+                  new   first year  1,620 (typical  1,147) | paid 76.1% | day 142, by 45/90 2%/24% | own cash 212.7 | below zero 30% | -16.0%
+24-26 quick 66    today first year  2,107 (typical  1,646) | paid 78.6% | day 127, by 45/90 6%/31% | own cash 212.9 | below zero 27%
+                  new   first year  1,732 (typical  1,201) | paid 76.5% | day 130, by 45/90 6%/31% | own cash 213.3 | below zero 30% | -17.8%
+16-23 slow full   today first year  1,606 (typical    867) | paid 68.5% | day 149, by 45/90 2%/25% | own cash 212.5 | below zero 38%
+                  new   first year  1,668 (typical  1,066) | paid 70.6% | day 144, by 45/90 2%/25% | own cash 210.8 | below zero 35% | +3.8%
+16-23 slow weak   today first year    783 (typical    -82) | paid 54.8% | day 218, by 45/90 1%/15% | own cash 223.4 | below zero 53%
+                  new   first year    843 (typical    -28) | paid 56.6% | day 207, by 45/90 1%/15% | own cash 222.5 | below zero 51% | +7.8%
+24-26 slow full   today first year  2,438 (typical  2,119) | paid 81.7% | day 119, by 45/90 3%/31% | own cash 206.6 | below zero 23%
+                  new   first year  2,150 (typical  1,763) | paid 80.3% | day 121, by 45/90 3%/31% | own cash 207.6 | below zero 24% | -11.8%
+24-26 slow weak   today first year  1,316 (typical    760) | paid 71.9% | day 163, by 45/90 2%/17% | own cash 219.4 | below zero 36%
+                  new   first year  1,099 (typical    539) | paid 69.2% | day 170, by 45/90 2%/17% | own cash 219.9 | below zero 39% | -16.4%
+RESULT|Blueberry Flex 10K|T3|rest|FAIL|-6.2%|24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## BrightFunded 10K: T2 all
+16-23 slow 66     today first year  1,827 (typical    860) | paid 58.9% | day 100, by 45/90 15%/46% | own cash 163.6 | below zero 47%
+                  new   first year  1,889 (typical    971) | paid 60.6% | day  99, by 45/90 14%/46% | own cash 162.4 | below zero 45% | +3.4%
+16-23 quick 66    today first year  2,080 (typical    775) | paid 58.7% | day  93, by 45/90 23%/49% | own cash 162.5 | below zero 47%
+                  new   first year  2,132 (typical  1,126) | paid 60.7% | day  92, by 45/90 22%/49% | own cash 162.3 | below zero 45% | +2.5%
+24-26 slow 66     today first year  2,670 (typical  2,588) | paid 73.3% | day  85, by 45/90 11%/54% | own cash 162.1 | below zero 30%
+                  new   first year  2,539 (typical  2,439) | paid 71.9% | day  86, by 45/90 10%/52% | own cash 161.6 | below zero 32% | -4.9%
+24-26 quick 66    today first year  2,868 (typical  2,691) | paid 73.8% | day  78, by 45/90 21%/57% | own cash 161.3 | below zero 30%
+                  new   first year  2,679 (typical  2,517) | paid 71.7% | day  80, by 45/90 20%/55% | own cash 161.7 | below zero 32% | -6.6%
+16-23 slow full   today first year  2,253 (typical  1,588) | paid 61.8% | day  92, by 45/90 16%/49% | own cash 161.9 | below zero 43%
+                  new   first year  2,290 (typical  1,696) | paid 62.8% | day  92, by 45/90 15%/49% | own cash 161.4 | below zero 42% | +1.6%
+16-23 slow weak   today first year  1,200 (typical   -155) | paid 52.2% | day 140, by 45/90 11%/39% | own cash 166.3 | below zero 54%
+                  new   first year  1,230 (typical   -127) | paid 53.6% | day 137, by 45/90 11%/39% | own cash 165.5 | below zero 52% | +2.6%
+24-26 slow full   today first year  3,311 (typical  3,486) | paid 75.8% | day  78, by 45/90 13%/59% | own cash 160.6 | below zero 27%
+                  new   first year  3,156 (typical  3,191) | paid 74.9% | day  79, by 45/90 12%/57% | own cash 159.5 | below zero 28% | -4.7%
+24-26 slow weak   today first year  1,826 (typical  1,396) | paid 67.7% | day  99, by 45/90 9%/46% | own cash 165.5 | below zero 38%
+                  new   first year  1,724 (typical  1,250) | paid 66.7% | day 100, by 45/90 9%/46% | own cash 164.2 | below zero 38% | -5.6%
+RESULT|BrightFunded 10K|T2|all|FAIL|-1.4%|24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## BrightFunded 10K: T1 all
+16-23 slow 66     today first year  1,827 (typical    860) | paid 58.9% | day 100, by 45/90 15%/46% | own cash 163.6 | below zero 47%
+                  new   first year  1,886 (typical  1,084) | paid 60.9% | day 102, by 45/90 13%/44% | own cash 163.1 | below zero 44% | +3.2%
+16-23 quick 66    today first year  2,080 (typical    775) | paid 58.7% | day  93, by 45/90 23%/49% | own cash 162.5 | below zero 47%
+                  new   first year  2,146 (typical  1,206) | paid 60.7% | day  94, by 45/90 19%/48% | own cash 162.9 | below zero 44% | +3.2%
+24-26 slow 66     today first year  2,670 (typical  2,588) | paid 73.3% | day  85, by 45/90 11%/54% | own cash 162.1 | below zero 30%
+                  new   first year  2,642 (typical  2,618) | paid 73.6% | day  84, by 45/90 9%/54% | own cash 159.7 | below zero 30% | -1.0%
+24-26 quick 66    today first year  2,868 (typical  2,691) | paid 73.8% | day  78, by 45/90 21%/57% | own cash 161.3 | below zero 30%
+                  new   first year  2,771 (typical  2,674) | paid 72.6% | day  79, by 45/90 21%/56% | own cash 159.9 | below zero 31% | -3.4%
+16-23 slow full   today first year  2,253 (typical  1,588) | paid 61.8% | day  92, by 45/90 16%/49% | own cash 161.9 | below zero 43%
+                  new   first year  2,293 (typical  1,808) | paid 63.8% | day  92, by 45/90 14%/48% | own cash 160.7 | below zero 40% | +1.7%
+16-23 slow weak   today first year  1,200 (typical   -155) | paid 52.2% | day 140, by 45/90 11%/39% | own cash 166.3 | below zero 54%
+                  new   first year  1,219 (typical    -98) | paid 55.2% | day 129, by 45/90 10%/37% | own cash 165.7 | below zero 51% | +1.6%
+24-26 slow full   today first year  3,311 (typical  3,486) | paid 75.8% | day  78, by 45/90 13%/59% | own cash 160.6 | below zero 27%
+                  new   first year  3,230 (typical  3,328) | paid 76.3% | day  78, by 45/90 13%/58% | own cash 156.4 | below zero 27% | -2.5%
+24-26 slow weak   today first year  1,826 (typical  1,396) | paid 67.7% | day  99, by 45/90 9%/46% | own cash 165.5 | below zero 38%
+                  new   first year  1,848 (typical  1,587) | paid 68.3% | day  95, by 45/90 7%/46% | own cash 163.5 | below zero 37% | +1.2%
+RESULT|BrightFunded 10K|T1|all|FAIL|+0.5%|16-23 slow 66 day; 16-23 quick 66 day; 24-26 slow 66 money; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 slow full money; average gain under 3%
+
+## AIFO 2-Step 10K: T2 rest
+16-23 slow 66     today first year  2,656 (typical  1,884) | paid 65.7% | day  78, by 45/90 26%/55% | own cash 133.1 | below zero 38%
+                  new   first year  2,817 (typical  2,117) | paid 66.3% | day  74, by 45/90 27%/57% | own cash 131.8 | below zero 37% | +6.1%
+16-23 quick 66    today first year  2,906 (typical  1,984) | paid 64.0% | day  73, by 45/90 34%/56% | own cash 134.4 | below zero 39%
+                  new   first year  3,096 (typical  2,251) | paid 65.2% | day  70, by 45/90 34%/56% | own cash 133.5 | below zero 38% | +6.5%
+24-26 slow 66     today first year  4,173 (typical  3,843) | paid 81.0% | day  66, by 45/90 28%/65% | own cash 126.3 | below zero 21%
+                  new   first year  3,999 (typical  3,509) | paid 79.8% | day  67, by 45/90 27%/64% | own cash 126.6 | below zero 22% | -4.2%
+24-26 quick 66    today first year  4,462 (typical  4,236) | paid 80.1% | day  59, by 45/90 36%/67% | own cash 127.2 | below zero 22%
+                  new   first year  4,148 (typical  3,762) | paid 79.0% | day  63, by 45/90 35%/65% | own cash 127.4 | below zero 23% | -7.0%
+16-23 slow full   today first year  3,189 (typical  2,543) | paid 68.0% | day  72, by 45/90 29%/58% | own cash 132.3 | below zero 36%
+                  new   first year  3,311 (typical  2,778) | paid 68.5% | day  71, by 45/90 30%/59% | own cash 131.1 | below zero 35% | +3.8%
+16-23 slow weak   today first year  1,821 (typical    803) | paid 60.9% | day  92, by 45/90 22%/49% | own cash 136.3 | below zero 44%
+                  new   first year  1,950 (typical    921) | paid 61.5% | day  88, by 45/90 23%/50% | own cash 135.1 | below zero 43% | +7.1%
+24-26 slow full   today first year  5,150 (typical  4,805) | paid 83.4% | day  60, by 45/90 30%/69% | own cash 124.4 | below zero 18%
+                  new   first year  4,972 (typical  4,569) | paid 82.5% | day  63, by 45/90 29%/68% | own cash 124.7 | below zero 19% | -3.5%
+24-26 slow weak   today first year  3,005 (typical  2,580) | paid 76.3% | day  74, by 45/90 25%/58% | own cash 129.6 | below zero 27%
+                  new   first year  2,834 (typical  2,332) | paid 75.8% | day  74, by 45/90 25%/58% | own cash 129.9 | below zero 28% | -5.7%
+RESULT|AIFO 2-Step 10K|T2|rest|FAIL|+0.3%|24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## CMC Direct 10K: T3 all
+16-23 slow 66     today first year  2,766 (typical  2,066) | paid 67.5% | day  77, by 45/90 32%/55% | own cash 205.1 | below zero 39%
+                  new   first year  2,747 (typical  2,007) | paid 68.8% | day  78, by 45/90 32%/54% | own cash 202.6 | below zero 38% | -0.7%
+16-23 quick 66    today first year  3,150 (typical  2,277) | paid 68.4% | day  70, by 45/90 37%/57% | own cash 204.9 | below zero 38%
+                  new   first year  3,146 (typical  2,359) | paid 68.8% | day  72, by 45/90 36%/55% | own cash 203.2 | below zero 38% | -0.1%
+24-26 slow 66     today first year  3,909 (typical  3,844) | paid 81.5% | day  65, by 45/90 36%/64% | own cash 196.5 | below zero 25%
+                  new   first year  2,998 (typical  2,744) | paid 78.3% | day  77, by 45/90 33%/56% | own cash 198.5 | below zero 29% | -23.3%
+24-26 quick 66    today first year  4,284 (typical  4,129) | paid 80.7% | day  58, by 45/90 40%/66% | own cash 196.6 | below zero 25%
+                  new   first year  3,229 (typical  2,896) | paid 77.0% | day  70, by 45/90 36%/59% | own cash 198.6 | below zero 29% | -24.6%
+16-23 slow full   today first year  3,358 (typical  2,791) | paid 70.4% | day  68, by 45/90 34%/58% | own cash 201.9 | below zero 36%
+                  new   first year  3,271 (typical  2,648) | paid 71.2% | day  73, by 45/90 33%/57% | own cash 201.0 | below zero 35% | -2.6%
+16-23 slow weak   today first year  1,888 (typical    645) | paid 62.8% | day  98, by 45/90 27%/48% | own cash 207.9 | below zero 46%
+                  new   first year  1,931 (typical    872) | paid 64.3% | day  94, by 45/90 29%/48% | own cash 205.7 | below zero 44% | +2.3%
+24-26 slow full   today first year  5,041 (typical  4,942) | paid 83.0% | day  58, by 45/90 39%/68% | own cash 195.4 | below zero 22%
+                  new   first year  3,929 (typical  3,730) | paid 80.4% | day  71, by 45/90 35%/61% | own cash 196.0 | below zero 25% | -22.1%
+24-26 slow weak   today first year  2,757 (typical  2,365) | paid 76.9% | day  74, by 45/90 33%/57% | own cash 200.3 | below zero 31%
+                  new   first year  2,063 (typical  1,582) | paid 73.6% | day  92, by 45/90 29%/49% | own cash 202.5 | below zero 34% | -25.2%
+RESULT|CMC Direct 10K|T3|all|FAIL|-12.2%|16-23 slow 66 money; 16-23 slow 66 day; 16-23 quick 66 money; 16-23 quick 66 day; 24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 slow 66 cash; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 24-26 quick 66 cash; 16-23 slow full money; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## CMC Direct 10K: T1 all
+16-23 slow 66     today first year  2,766 (typical  2,066) | paid 67.5% | day  77, by 45/90 32%/55% | own cash 205.1 | below zero 39%
+                  new   first year  2,736 (typical  2,209) | paid 70.5% | day  79, by 45/90 31%/55% | own cash 203.7 | below zero 36% | -1.1%
+16-23 quick 66    today first year  3,150 (typical  2,277) | paid 68.4% | day  70, by 45/90 37%/57% | own cash 204.9 | below zero 38%
+                  new   first year  3,131 (typical  2,434) | paid 70.4% | day  71, by 45/90 36%/57% | own cash 203.8 | below zero 37% | -0.6%
+24-26 slow 66     today first year  3,909 (typical  3,844) | paid 81.5% | day  65, by 45/90 36%/64% | own cash 196.5 | below zero 25%
+                  new   first year  3,699 (typical  3,522) | paid 79.8% | day  65, by 45/90 38%/63% | own cash 195.3 | below zero 28% | -5.4%
+24-26 quick 66    today first year  4,284 (typical  4,129) | paid 80.7% | day  58, by 45/90 40%/66% | own cash 196.6 | below zero 25%
+                  new   first year  3,898 (typical  3,747) | paid 79.0% | day  59, by 45/90 42%/65% | own cash 195.7 | below zero 29% | -9.0%
+16-23 slow full   today first year  3,358 (typical  2,791) | paid 70.4% | day  68, by 45/90 34%/58% | own cash 201.9 | below zero 36%
+                  new   first year  3,242 (typical  2,704) | paid 71.8% | day  72, by 45/90 34%/58% | own cash 202.1 | below zero 34% | -3.4%
+16-23 slow weak   today first year  1,888 (typical    645) | paid 62.8% | day  98, by 45/90 27%/48% | own cash 207.9 | below zero 46%
+                  new   first year  1,938 (typical  1,021) | paid 66.5% | day  92, by 45/90 29%/49% | own cash 205.8 | below zero 42% | +2.7%
+24-26 slow full   today first year  5,041 (typical  4,942) | paid 83.0% | day  58, by 45/90 39%/68% | own cash 195.4 | below zero 22%
+                  new   first year  4,805 (typical  4,625) | paid 82.0% | day  60, by 45/90 40%/66% | own cash 195.4 | below zero 24% | -4.7%
+24-26 slow weak   today first year  2,757 (typical  2,365) | paid 76.9% | day  74, by 45/90 33%/57% | own cash 200.3 | below zero 31%
+                  new   first year  2,710 (typical  2,311) | paid 77.2% | day  72, by 45/90 35%/57% | own cash 199.0 | below zero 31% | -1.7%
+RESULT|CMC Direct 10K|T1|all|FAIL|-4.0%|16-23 slow 66 money; 16-23 slow 66 day; 16-23 quick 66 money; 16-23 quick 66 day; 24-26 slow 66 money; 24-26 slow 66 paid; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 16-23 slow full money; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## Audacity 2-Step 10K: T3 rest
+16-23 slow 66     today first year  2,633 (typical  1,791) | paid 60.9% | day  85, by 45/90 24%/51% | own cash 142.0 | below zero 42%
+                  new   first year  2,611 (typical  1,770) | paid 62.1% | day  84, by 45/90 25%/52% | own cash 141.5 | below zero 41% | -0.8%
+16-23 quick 66    today first year  3,010 (typical  2,111) | paid 60.8% | day  78, by 45/90 32%/54% | own cash 142.3 | below zero 42%
+                  new   first year  2,990 (typical  2,085) | paid 61.8% | day  77, by 45/90 32%/54% | own cash 141.7 | below zero 41% | -0.7%
+24-26 slow 66     today first year  3,851 (typical  3,676) | paid 75.1% | day  72, by 45/90 25%/60% | own cash 139.9 | below zero 27%
+                  new   first year  3,130 (typical  2,844) | paid 73.2% | day  77, by 45/90 23%/57% | own cash 141.2 | below zero 30% | -18.7%
+24-26 quick 66    today first year  4,077 (typical  3,970) | paid 74.0% | day  67, by 45/90 30%/62% | own cash 140.4 | below zero 28%
+                  new   first year  3,184 (typical  2,847) | paid 71.3% | day  72, by 45/90 28%/59% | own cash 141.8 | below zero 32% | -21.9%
+16-23 slow full   today first year  3,274 (typical  2,677) | paid 64.1% | day  77, by 45/90 27%/55% | own cash 140.8 | below zero 38%
+                  new   first year  3,170 (typical  2,718) | paid 65.2% | day  74, by 45/90 27%/56% | own cash 140.3 | below zero 37% | -3.2%
+16-23 slow weak   today first year  1,786 (typical    301) | paid 55.5% | day 107, by 45/90 20%/46% | own cash 145.2 | below zero 49%
+                  new   first year  1,791 (typical    344) | paid 56.8% | day 104, by 45/90 21%/46% | own cash 144.6 | below zero 48% | +0.3%
+24-26 slow full   today first year  4,926 (typical  4,770) | paid 78.0% | day  66, by 45/90 30%/65% | own cash 136.9 | below zero 23%
+                  new   first year  4,077 (typical  3,889) | paid 76.1% | day  71, by 45/90 27%/61% | own cash 138.1 | below zero 26% | -17.2%
+24-26 slow weak   today first year  2,740 (typical  2,447) | paid 70.7% | day  81, by 45/90 22%/54% | own cash 142.0 | below zero 33%
+                  new   first year  2,151 (typical  1,720) | paid 68.8% | day  88, by 45/90 21%/51% | own cash 143.5 | below zero 36% | -21.5%
+RESULT|Audacity 2-Step 10K|T3|rest|FAIL|-10.5%|16-23 slow 66 money; 16-23 quick 66 money; 24-26 slow 66 money; 24-26 slow 66 paid; 24-26 slow 66 day; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 16-23 slow full money; 24-26 slow full money; 24-26 slow weak money; average gain under 3%
+
+## Audacity 2-Step 10K: T1 rest
+16-23 slow 66     today first year  2,633 (typical  1,791) | paid 60.9% | day  85, by 45/90 24%/51% | own cash 142.0 | below zero 42%
+                  new   first year  2,584 (typical  1,776) | paid 61.2% | day  87, by 45/90 24%/51% | own cash 142.2 | below zero 42% | -1.8%
+16-23 quick 66    today first year  3,010 (typical  2,111) | paid 60.8% | day  78, by 45/90 32%/54% | own cash 142.3 | below zero 42%
+                  new   first year  2,905 (typical  2,169) | paid 61.6% | day  78, by 45/90 32%/54% | own cash 141.8 | below zero 42% | -3.5%
+24-26 slow 66     today first year  3,851 (typical  3,676) | paid 75.1% | day  72, by 45/90 25%/60% | own cash 139.9 | below zero 27%
+                  new   first year  3,860 (typical  3,631) | paid 74.8% | day  72, by 45/90 25%/59% | own cash 139.6 | below zero 27% | +0.2%
+24-26 quick 66    today first year  4,077 (typical  3,970) | paid 74.0% | day  67, by 45/90 30%/62% | own cash 140.4 | below zero 28%
+                  new   first year  3,946 (typical  3,793) | paid 73.0% | day  70, by 45/90 30%/61% | own cash 140.6 | below zero 29% | -3.2%
+16-23 slow full   today first year  3,274 (typical  2,677) | paid 64.1% | day  77, by 45/90 27%/55% | own cash 140.8 | below zero 38%
+                  new   first year  3,099 (typical  2,583) | paid 64.8% | day  78, by 45/90 27%/55% | own cash 141.1 | below zero 38% | -5.4%
+16-23 slow weak   today first year  1,786 (typical    301) | paid 55.5% | day 107, by 45/90 20%/46% | own cash 145.2 | below zero 49%
+                  new   first year  1,782 (typical    459) | paid 56.5% | day 107, by 45/90 21%/46% | own cash 145.1 | below zero 48% | -0.2%
+24-26 slow full   today first year  4,926 (typical  4,770) | paid 78.0% | day  66, by 45/90 30%/65% | own cash 136.9 | below zero 23%
+                  new   first year  4,843 (typical  4,637) | paid 77.7% | day  67, by 45/90 29%/64% | own cash 136.9 | below zero 24% | -1.7%
+24-26 slow weak   today first year  2,740 (typical  2,447) | paid 70.7% | day  81, by 45/90 22%/54% | own cash 142.0 | below zero 33%
+                  new   first year  2,800 (typical  2,359) | paid 70.3% | day  81, by 45/90 22%/53% | own cash 141.8 | below zero 32% | +2.2%
+RESULT|Audacity 2-Step 10K|T1|rest|FAIL|-2.1%|16-23 slow 66 money; 16-23 slow 66 day; 16-23 quick 66 money; 24-26 slow 66 paid; 24-26 quick 66 money; 24-26 quick 66 paid; 24-26 quick 66 day; 16-23 slow full money; 16-23 slow weak money; 24-26 slow full money; average gain under 3%

@@ -6,7 +6,10 @@ ARGS = sys.argv[1:]
 
 import numpy as np
 
+CACHE = "/tmp/claude-0/s/310140017339/scratchpad"                          # signs of close minus 09:30 open per minute
+
 import scripts.finestop_20261231 as F
+from scripts.simready import init as Q_init
 
 Q = F.Q
 T_ = {"T1": (.125, .09, 10), "T2": (.125, .09, 30), "T3": (.125, .06, 30), "T4": (.125, .06, 60), "T5": (.16, .125, 10), "T6": (.16, .09, 10)}
@@ -40,18 +43,23 @@ def leg(o, h, l, c, d, sd, T, slip, cut=999):
 
 def others():
     """side of each other index against its own 09:30 open at the close of each minute, per day of the simulators: [index, day, minute], nan = no bar"""
-    days = Q.L.tables("NQ")[0]
-    out = []
+    out = []                                                               # files made by side() below, one per index
     for mk in ("ES", "YM", "RTY", "NQ"):
-        dd, b = Q.L.tables(mk)
-        at = {d: i for i, d in enumerate(dd)}
+        z = np.load(f"{CACHE}/side_{mk}.npz")
+        at = {d: i for i, d in enumerate(z["d"])}
         y = np.full((len(Q.IX), 386), np.nan)
-        for n, i in enumerate(Q.IX):
-            if days[i] in at:
-                k = at[days[i]]
-                y[n] = np.sign(b[3, k] - b[0, k, 0])
+        for n, d in enumerate(Q.N._P["real"].day):
+            if np.datetime64(d, "D") in at:
+                y[n] = z["s"][at[np.datetime64(d, "D")]]
         out.append(y)
     return np.array(out)
+
+
+def side(mk):
+    """once per index, in parallel: uv run python -c "import scripts.intrade_20270101 as I; I.side('ES')" """
+    import scripts.cfdluck2_20261224 as L
+    d, b = L.tables(mk)
+    np.savez(f"{CACHE}/side_{mk}.npz", d=d, s=np.sign(b[3] - b[0, :, :1]))
 
 
 def build(arm, SIDE):
@@ -86,21 +94,38 @@ def build(arm, SIDE):
     return out
 
 
-def setup():
-    global G, TAB
+def prep():
+    """builds every trade table once and saves it"""
+    import pickle
     base = F.setup()
-    G = F.G
     S = others()
     raw = {"now": base, **{a: build(a, S) for a in ARMS}}
-    TAB = F.TAB = Q.TAB = {(a, e): (Q.table(x, w), x[:, 6]) for e, w in (("66", Q.W), ("full", [1., 1.]), ("weak", [.9 * x for x in Q.W])) for a, x in raw.items()}
-    return base, S
+    tab = {(a, e): (Q.table(x, w), x[:, 6]) for e, w in (("66", Q.W), ("full", [1., 1.]), ("weak", [.9 * x for x in Q.W])) for a, x in raw.items()}
+    same, bars = np.allclose(build("now", S), base), np.isfinite(S[:, :, 29]).sum(1).tolist()
+    pickle.dump((tab, Q.PER, Q.EXTRA, Q.BUDGET, same, bars, len(base)), open(f"{CACHE}/intrade.pkl", "wb"))
+    print("saved")
+
+
+def setup():
+    """today's simulators with the saved tables"""
+    global G, TAB
+    import pickle
+    G = F.G = Q.G = Q.A.G = Q_init()
+    N = F.N = Q.N = Q.A.N = G.N
+    Q.A.T, Q.A.C, Q.OWN_T = G.T, G.C, N._P["t"]
+    TAB, Q.PER, Q.EXTRA, Q.BUDGET, same, bars, n = pickle.load(open(f"{CACHE}/intrade.pkl", "rb"))
+    F.TAB = Q.TAB = TAB
+    return same, bars, n
 
 
 if __name__ == "__main__":
-    base, SIDE = setup()
+    if ARGS[0] == "prep":
+        prep()
+        sys.exit()
+    same, bars, days = setup()
     sh = lambda n: G.FP if n == "FP" else n
     if ARGS[0] == "check":
-        print("unchanged stop through this leg = today's trade:", np.allclose(build("now", SIDE), base), "| days with S&P, Dow, Russell, Nasdaq bars:", np.isfinite(SIDE[:, :, 29]).sum(1).tolist(), "of", len(Q.IX))
+        print("unchanged stop through this leg = today's trade:", same, "| days with S&P, Dow, Russell, Nasdaq bars:", bars, "of", days)
         b = Q.net(TAB["now", "66"][0])
         m = Q.PER[0] & (TAB["now", "66"][1] > 0)
         print(f"today: {b[m].mean():+.3f} stops, {m.sum()} clean mornings 2016-23")
