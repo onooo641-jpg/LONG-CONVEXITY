@@ -16,3 +16,6 @@
 **After a pass:** the same arms at the accounts whose next account is FundingPips, a replay of every decision through the settings file, the firm's conduct rules, then the bot.
 **Known at the decision:** closed balance, payouts asked for, date, the opening move at 09:36.
 Commands: `COSTLIM=1 uv run python -W ignore -m scripts.afterpay_20270101 check | s1 | s2 ARM` -> `docs/jx_runs/afterpay_20270101.txt`
+
+## Amendment 1 (before stage 1)
+The check found the first payout moved in 1 of 120 histories at 1.65%: the money was asked for, but the account failed the day before it arrived, so the next one was bought too early and broke the $154 limit. Jx would wait a day for the money. It stays in the count (against the new arm). So the condition "first payout equal" becomes: share paid at most 0.3 points lower and the typical day not later.

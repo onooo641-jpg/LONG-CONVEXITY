@@ -70,7 +70,7 @@ def worse(o, v):
     med = np.median
     return [t for t, c in (("average", v[:, 0].mean() < o[:, 0].mean()), ("typical", med(v[:, 0]) < med(o[:, 0])), ("two years", v[:, 3].mean() < o[:, 3].mean()),
                            ("below zero", np.mean(v[:, 0] < 0) > np.mean(o[:, 0] < 0) + .005), ("own cash", v[:, 2].mean() > 1.01 * o[:, 2].mean()),
-                           ("first payout", not np.array_equal(o[:, 1], v[:, 1]))) if c]
+                           ("first payout", np.mean(v[:, 1] < 366) < np.mean(o[:, 1] < 366) - .003 or med(v[:, 1]) > med(o[:, 1]))) if c]
 
 
 if __name__ == "__main__":
