@@ -6,6 +6,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 ## 1 Jan
 
 - **MT5's file is in: trade 4 was a loss (-$1,460), not a win.** At 10:59:35pm FundingPips' price touched the stop by 0.15 points; the charts and the futures prices stayed just below it and ended 2.8 to 2.9 stops ahead. Trade 3: -$1,545, filled 2 seconds late and about 4 points worse. All four trades have the right side, size, stop and target. Balance $94,123. Next trade Monday 4 January at 10:36pm.
+- **TradingView script:** it now says "came close to the stop: check MT5" after a close call like trade 4 ([paste it again](2_BOT_SETUP.md#see-the-trade-on-tradingview-optional-29-dec)).
 - **How often do a few points decide?** With the stop 5% nearer, 10 of 315 past winners would have been lost; 5% further, 7 losers saved. The average trade stays the same either way.
 - **Your question about another target:** counted on all clean trades since 2016. Nearer earns less in both kinds of market, further earns more in one and less in the other. 8 times the stop stays ([details](4_WHAT_FAILED.md)).
 - **Regular check:** no rule change at the firms we use (FundingPips' and CMC's pages can't be scanned automatically). Paper log of the bot's trade since 10 December: 15 trades, 6 wins, +16.8 times the risk before costs, most of it from a few big wins.

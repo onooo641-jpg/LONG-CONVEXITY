@@ -89,13 +89,16 @@ def test_same_trade_as_backtest(whole_day):
     g["v_color"] = type("C", (), {"__getattr__": lambda s, n: "c", "new": lambda s, *a: "c"})()
     g["v_plot"] = type("P", (), {"__call__": lambda s, *a: "p", "style_linebr": "l"})()
     exec(once, g)
-    got = {}
+    got, near = {}, {}
     for day, mi, o, h, lo, c in zip(b.day, b.m, b.open, b.high, b.low, b.close):
         g.update(day=day, v_minutes=mi, v_open=o, v_high=h, v_low=lo, v_close=c, v_med=med.get(day, np.nan), v_bar_index=0)
         exec(each, g)
         if g["v_take"]:
             got[day] = [g["v_entry"], g["v_stopSize"], g["v_dir"], g["v_clean"], np.nan]
+        if g["v_state"] == 1 and g["v_nearStop"]:
+            assert box[day].endswith("check MT5)")
         if g["v_ended"]:
+            near[max(got)] = g["v_worst"] / g["v_stopSize"], g["v_lost"], labels[-1][1]
             got[max(got)][4] = -1. if g["v_lost"] else 8. if g["v_won"] else g["v_points"] / g["v_stopSize"]
     j = want.set_index("day").join(pd.DataFrame(got, index=["e", "s", "d", "cl", "res"]).T, how="left")
     x, y, k = j.pts / j.S, j.res, j.res.notna()
@@ -105,6 +108,9 @@ def test_same_trade_as_backtest(whole_day):
     plans = {d: x for d, x in labels if " lots " in x}
     assert set(plans) == set(got) and all(float(x.split(" lots ")[1].split()[0]) == math.floor(140 / (got[d][1] * 20) * 100) / 100 for d, x in plans.items())   # FundingPips: 1 lot = $20 a point
     print("lots shown:", min(float(x.split(" lots ")[1].split()[0]) for x in plans.values()), "to", max(float(x.split(" lots ")[1].split()[0]) for x in plans.values()))
+    safe = {d: v for d, v in near.items() if not v[1]}
+    print(f"ended without a stop: {len(safe)}, of these warned because the price came close to the stop: {sum(v[0] >= .85 for v in safe.values())}")
+    assert all(("check MT5" in v[2]) == (v[0] >= .85) for v in safe.values()) and any(v[0] >= .85 for v in safe.values()) and not any("check MT5" in v[2] for v in near.values() if v[1])
     assert len(j) > 200 and np.allclose(j.px, j.e) and np.allclose(j.eff, j.cl)
     assert abs(j.s / j.S - 1).max() < .06                                 # the script's daily range includes the last five minutes, the bot's doesn't
     odd = [d for d in j.index[((x == -1) != (y == -1)) | ((x == 8) != (y == 8))]]            # stopped or target: the same days

@@ -92,6 +92,8 @@ Do steps 3 to 5 in one go, because XRP's price moves. Hata may email you a form 
 - **None of them works?** Tell me. I make a settings file that waits for $625 of profit (your 80% is $500). It brings the same money on average, but the first payout comes 8 to 13 days later, and 4 to 6 in 100 fewer accounts reach one within a year.
 
 ## See the trade on TradingView (optional, 29 Dec)
+**New (1 Jan): it warns you after a close call.** The chart uses OANDA's prices, your account uses FundingPips'. On 31 December the chart showed a win, but FundingPips' price had just touched the stop. Now the script adds "came close to the stop: check MT5" when the price got within 15% of the stop. On past days that was 8 of 52 trades that weren't stopped. Paste it again if you want the warning.
+
 **New version (31 Dec): paste it again.** On 30 Dec the old one drew the stop 87 points away, the bot's was about 58 to 60, so it still showed an open trade. The cause: it was made for the NDQ chart, and on NAS100USD it counted the whole day and night instead of only market hours. The new one counts market hours only. On 224 past days it had the same entry and direction every time, and its stop was within 6% of the bot's. Checked on Jx's phone on 31 Dec: it runs, and shows the 30 Dec trade as SELL 27836, stop 27896 (60 points), stopped. If the app still shows an old version, remove "Bot trade" from the chart and add it again. Only MT5 shows the real trade.
 
 
