@@ -1,0 +1,18 @@
+# AFTERPAY (1 Jan 2027): size and pause after the first payout, judged on the first year of plan C
+
+**Question (Jx):** more profit, a faster payout and less own cash for plan C in the first year, without making one of them worse.
+**Why this is not covered.** After the first payout plan C trades 1.1%, 1.4% once $308 ahead, and stops at +3% until the payout date. These numbers were chosen on 25-27 December on the **long-run profit a year** with every failed account bought again. CFDAFTER then calculated the best rule for that period: +3.2% in the long run (bar +5%, so FAIL), but its typical first year was $4,513 against $4,000. CFDCLEAN2, CFDKEEP10 and CFDMORE judged sizes and pauses on the long run too. Nobody looked at the first year of the $154 plan, which ends after 365 days and counts only money that has arrived.
+**What cannot change:** everything until the first payout has been asked for. So the chance of a payout and its day stay equal by construction (checked), own cash can only change through later failures.
+
+**Arms** (only after the first payout was asked for, only on the $77 version; clean mornings, entry, stop, target, news wait, requests from 1% unchanged):
+- Size: today's 1.1% then 1.4% | 1.4% | 1.55% | 1.65% (the largest that fits the 2% daily limit with a 20% worse stop).
+- Pause until the payout date: +3% (today) | +5% | +8% | none. On the payout date with +3% or more the payout is asked for first and no trade is made, as today.
+- That is 15 arms beside today's. Two arms with a size that falls while the account is ahead: **D1** 1.4% up to +7%, 1.1% up to +11%, 0.6% above, no pause; **D2** today's sizes, half of it from +3%, no pause. They can trade bigger again after a loss (back to the normal size, never above it), which could look like doubling to a firm, so they are chosen only if they beat the best plain arm by 2 points.
+- **R140**, the calculated rule of CFDAFTER (size and target by balance, day and morning): information only, the upper end of what is possible.
+
+**Engine:** plan C, corrected engine (COSTLIM=1), $154.5 at most, card 2.5%, payouts $10 + 2%, 57% edge. Measures: first-year money (average, typical), money after two years, below zero, share paid, day, own cash.
+**Stage 1** (2016-23, slow, seeds 3079-3082, 500 histories each): goes on with first-year average at least +3%, typical not lower, two-year money not lower, below zero at most 0.5 points higher, own cash at most 1% higher. The best average goes on, one arm only (see D1, D2).
+**Stage 2** (seeds 3083-3090): 2016-23 and 2024-26, slow and quick. **PASS** if in all four the average and the typical first year and the two-year money are not lower, below zero and own cash as above, and the average gain over the four is at least 3%; with the full edge and with 10% smaller wins the average must not be lower in either market.
+**After a pass:** the same arms at the accounts whose next account is FundingPips, a replay of every decision through the settings file, the firm's conduct rules, then the bot.
+**Known at the decision:** closed balance, payouts asked for, date, the opening move at 09:36.
+Commands: `COSTLIM=1 uv run python -W ignore -m scripts.afterpay_20270101 check | s1 | s2 ARM` -> `docs/jx_runs/afterpay_20270101.txt`
