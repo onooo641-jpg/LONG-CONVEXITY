@@ -19,3 +19,13 @@ Commands: `COSTLIM=1 uv run python -W ignore -m scripts.afterpay_20270101 check 
 
 ## Amendment 1 (before stage 1)
 The check found the first payout moved in 1 of 120 histories at 1.65%: the money was asked for, but the account failed the day before it arrived, so the next one was bought too early and broke the $154 limit. Jx would wait a day for the money. It stays in the count (against the new arm). So the condition "first payout equal" becomes: share paid at most 0.3 points lower and the typical day not later.
+
+## Result (1 Jan 2027): stage 1 PICK 1.65% with today's pause (+7.8%); stage 2 FAIL
+Average first year +6.7 / +7.6% (2016-23, slow / quick) and +6.8 / +3.0% (2024-26), typical +9 / +9 / +6 / +3%, two-year money and share paid as good or better. But years below zero rise by 1.2 to 1.8 points in all four (limit 0.5) and own cash by 1.1% in one (limit 1%). **Not adopted.** Outputs: `docs/jx_runs/afterpay_s1_20270101.txt`, `docs/jx_runs/afterpay_s2_20270101.txt`.
+
+## AFTERPAY2 (follow-up, written after seeing the result above; the only one)
+**Why:** the extra years below zero got one payout and then lost accounts at the bigger size while they were only slightly ahead. And at 1.65% a loss of 1.21 stops breaks the 2% daily limit: 11.5% / 4.8% of the clean stopped trades (2016-23 / 2024-26) in the trade table; at 1.55% it takes 1.29 stops.
+**Arms:** after the first payout was asked for: 1.1% while payouts received minus all fees are below G (today's file 3), from G on the bigger file. G = $154 / $231 / $308 (today), size from G = 1.4% (today) / 1.55% / 1.65%, pause +3% (today) / +5% (after the first payout only). 17 arms beside today's. Measured at every trade, as the PC does at every booking; a failed account lowers the amount, so never bigger after a loss.
+**Stage 1** (2016-23, slow, seeds 3091-3094 x 1,000): average at least +2%, typical and two-year money not lower, below zero at most +0.3 points, own cash at most +0.5%. Best average goes on, one arm.
+**Stage 2** (seeds 3095-3102 x 1,000; 2016-23 and 2024-26, slow and quick): **PASS** if in all four cells average, typical and two-year money are not lower, below zero at most +0.3 points, own cash at most +0.5%, share paid and typical day as in amendment 1, and the average gain over the four is at least 3%; with the full edge, with 10% smaller wins, and with **3% of the stopped trades losing 1.3 stops plus costs** (both arms) the average is not lower in either market. Then one identical repeat.
+**If it passes:** file 4 and the PC's threshold change (own test on Windows), replay through the settings files, and the ten accounts whose next account is FundingPips are priced again.
