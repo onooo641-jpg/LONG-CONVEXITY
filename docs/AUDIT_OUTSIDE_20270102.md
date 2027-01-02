@@ -38,3 +38,6 @@ Scope of the audit: six files. It did not see the main simulator's rules, the se
 
 ## Fourth round (2 January): one point, right, fixed
 SEARCHLUCK checked only the closes of the 386 minutes; a missing high, low or open would have been filled with the close. Now open, high, low and close must all be there, nothing is filled in any more, and the program stops if a value is missing. The price file has none: 4,898,175 minutes, 0 missing values, 0 double minutes, no high below or low above its open or close. Repeat: every figure identical.
+Data check: `scripts/datacheck_20270102.py`, output `docs/jx_runs/datacheck_20270102.txt`.
+
+**Status, in the auditor's words:** all identified code issues are fixed. This does not prove the whole codebase free of errors. Fills, fees, continued profitability and FundingPips payouts are unverified until there are real trades and a real payout.

@@ -1,0 +1,1 @@
+rows 4898175 | missing values {'open': 0, 'high': 0, 'low': 0, 'close': 0} | high below open/close/low 0 | low above open/close 0 | double minutes 0
