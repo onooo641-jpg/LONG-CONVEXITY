@@ -1,0 +1,4 @@
+16-23 slow histories of 60 that differ: never early = plan C without the discount 0 | early at -6% (must differ) 33
+16-23 quick histories of 60 that differ: never early = plan C without the discount 0 | early at -6% (must differ) 33
+24-26 slow histories of 60 that differ: never early = plan C without the discount 0 | early at -6% (must differ) 47
+24-26 quick histories of 60 that differ: never early = plan C without the discount 0 | early at -6% (must differ) 47

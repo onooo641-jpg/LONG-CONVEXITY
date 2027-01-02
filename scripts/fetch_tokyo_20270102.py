@@ -1,12 +1,11 @@
 """TOKYO (docs/PREREG_TOKYO_20270102.md, amendment 1): one-minute BID bars of the Japanese index for the days in data/public/cfdopen2_trades.csv.
 Order: winners and losers of the unfiltered trade in turn, each in random order (the price server answers only a few files a minute).
-Raw prices stay in data/cache (not committed). Run: uv run python -m scripts.fetch_tokyo_20270102 WORKERS [SECONDS]"""
+Raw prices stay in data/cache (not committed). Run: uv run python -m scripts.fetch_tokyo_20270102 CONNECTIONS"""
 import os
 import random
 import subprocess
 import sys
 import time
-from concurrent.futures import ThreadPoolExecutor
 
 import pandas as pd
 
@@ -25,35 +24,26 @@ def order():
     return out + l[len(w):]
 
 
-def get(d):
-    """-> code and seconds of one request; a file is kept only when it came complete (code 200)"""
-    f = f"{OUT}/{d:%Y%m%d}.bi5"
-    if os.path.exists(f):
-        return "have", 0.
-    if time.time() > END:
-        return "stop", 0.
-    r = subprocess.run(["curl", "-s", "-A", "Mozilla/5.0", "--max-time", "60", "-o", f + ".part", "-w", "%{http_code} %{time_total}", URL.format(d.year, d.month - 1, d.day)], capture_output=True, text=True)
-    code, sec = (r.stdout.split() + ["000", "0"])[:2]
-    if r.returncode == 0 and code == "200":
-        os.replace(f + ".part", f)
-    else:
-        time.sleep(2)                                                      # the server is busy: wait a little before the next day
-    return code if r.returncode == 0 else f"cut{r.returncode}", float(sec)
+def lists(k):
+    """k lists for k lasting connections (the server is slow to open new ones, so each connection fetches many days)"""
+    todo = [d for d in order() if not os.path.exists(f"{OUT}/{d:%Y%m%d}.bi5")]
+    for j in range(k):
+        with open(f"{OUT}/list{j}.cfg", "w") as f:
+            f.writelines(f'url = "{URL.format(d.year, d.month - 1, d.day)}"\noutput = "{OUT}/{d:%Y%m%d}.bi5"\n' for d in todo[j::k])
+    return len(todo)
 
 
 if __name__ == "__main__":
-    END = time.time() + (float(sys.argv[2]) if len(sys.argv) > 2 else 1e9)
     os.makedirs(OUT, exist_ok=True)
-    days, t0, log = order(), time.time(), {}
-    for rnd in range(6):
-        todo = [d for d in days if not os.path.exists(f"{OUT}/{d:%Y%m%d}.bi5")]
-        if not todo or time.time() > END:
+    k = int(sys.argv[1])
+    for rnd in range(12):
+        n = lists(k)
+        print(f"{time.strftime('%H:%M:%S')} round {rnd}: {n} days missing", flush=True)
+        if not n:
             break
-        with ThreadPoolExecutor(int(sys.argv[1])) as ex:
-            for k, (c, s) in enumerate(ex.map(get, todo), 1):
-                if c == "stop":
-                    continue
-                log.setdefault(c, []).append(s)
-                if k % 20 == 0 or END < 1e12 and k % 5 == 0:
-                    print(f"{time.time() - t0:5.0f}s round {rnd} {k}/{len(todo)} " + "  ".join(f"{a}: {len(b)} ({sum(b) / len(b):.1f}s)" for a, b in sorted(log.items())), flush=True)
-    print("DONE", {a: len(b) for a, b in log.items()}, flush=True)
+        P = [subprocess.Popen(["curl", "-s", "--fail", "--remove-on-error", "-A", "Mozilla/5.0", "--max-time", "60", "-w", "%{http_code} %{time_total} %{num_connects}\n", "-K", f"{OUT}/list{j}.cfg"],
+                              stdout=open(f"{OUT}/log{j}.txt", "a")) for j in range(k)]
+        for p in P:
+            p.wait()
+        time.sleep(20)
+    print("DONE", flush=True)
