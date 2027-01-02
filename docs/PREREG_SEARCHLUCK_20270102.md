@@ -7,3 +7,8 @@
 **Luck model:** every day gets one random sign for all settings together (so settings stay as similar to each other as in reality): the trade is taken in the direction of the move or against it. 4,000 such histories, seed 3335. In each, the best of all 6,720 settings by t-value (average / standard error) is picked, as a search would.
 **Result = share of random histories whose best t-value is at least the bot's own t-value** (not the best real setting's). Under 5%: the search alone does not explain the bot. 5% or more: it may be luck, and that goes on Jx's dashboard.
 **What it cannot show:** ideas tried on other markets or of another kind are not in this grid, and costs, fills and the future stay open.
+
+## Result (2 Jan 2027): the search alone does not explain the bot (`searchluck_20270102.txt`, repeated identically)
+- **2016 on (main):** the bot has t 5.23 and is place 2 of 6,720 settings. The best setting of 4,000 random histories is typically at 2.93, 1 in 20 above 3.67, the highest 4.76. Share at least as good as the bot: **0 of 4,000** (limit 5%).
+- **2010-15 (reported only):** +0.223 stops, t 1.61, place 62 of 5,040. As one rule that was not chosen on these years it beats 98.8% of the random histories; as the best of a search it would prove nothing (99.67% of the searches find better). So the older years support the direction of the effect, weakly.
+- **Still open:** the size of the effect. A rule picked because it was near the top usually earns less afterwards than in the years it was picked on. Ideas of other kinds and on other markets are not counted in this grid.
