@@ -1,0 +1,10 @@
+polygon: v2 start, head 100118494
+polygon: loaded 24456 cached positions
+polygon: recalibrated 555 cached positions
+polygon: positions ready: 24456 users, 6513 with debt
+polygon: reopened 24 recorded unhealthy episodes
+polygon: head 100118720 cycles 44 debtors 6513 cand 892 last_cycle 12924 ms rpc ok/err 401/22
+polygon: head 100118928 cycles 87 debtors 6513 cand 898 last_cycle 14484 ms rpc ok/err 753/45
+polygon: loop error https://poly.api.pocket.network: {'code': -32000, 'message': 'invalid block range params'}
+polygon: loop error https://poly.api.pocket.network: {'code': -32000, 'message': 'invalid block range params'}
+polygon: head 100119135 cycles 129 debtors 6513 cand 898 last_cycle 4615 ms rpc ok/err 1088/65
