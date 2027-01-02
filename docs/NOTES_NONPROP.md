@@ -5,6 +5,21 @@ Earlier non-prop entries (before 2026-11-21) are in `docs/NOTES_JX.md`; the liqu
 verdict sections ("Liquidation test #100: verdict", "Liquidation shadow test: …") stay there as registered.
 New non-prop write-ups start below.
 
+## Radar week 7 (2027-01-02)
+
+Non-prop work is still parked by Jx (2026-12-07): no scanner work, no staged tests, no near-miss review. Page diffs cover the 26 Dec to 1 Jan runs (2,111 changed or new files).
+
+- **Runs:** all seven daily runs from 26 Dec to 1 Jan succeeded. Today's had not run yet at 04:23 UTC.
+- **Counts (1 Jan):** 1,415 reward pools, 793 Merkl campaigns, 60 governance hits, 2,464 of 2,538 pages fetched, 83 candidates ranked, 17 with all five filter parts verified; near-miss table 47,080 rows (cumulative).
+- **Top 10 by reward APR:** Morpho SARGT (Arbitrum) 25.5%, Aerodrome USDC-USDT 13.2%, Mento AUSD-USDM 13.0%, Stake DAO PYUSD-crvUSD 10.7%, Curve PYUSD-crvUSD 10.4%, Convex frxUSD-msUSD 9.7%, Stake DAO frxUSD-msUSD 8.9%, IPOR Base 8.5%, Stake DAO evaUSDT-evaUSDC 8.4%, Morpho BITMXN 8.3%. The first two fail F1 and F2, Mento and the three Stake DAO pools fail F2.
+- **Test queue (90-day realised):** Ember R25 Treasury USDC 11.4% (venue already tested, #588 FAIL), Morpho BITMXN 9.1%, Curve PMUSD-crvUSD 5.7%. All below the 12% bar: no new test even if unparked.
+- **Country and payout-method watch:** 1,371 pages checked, no change at the firms in our tables. FundingPips, AIFO and CMC are not in this crawl.
+- **Firms in the tables:** no change that touches a figure. Finotive now spells out that the daily limit is counted from the previous day's closing balance at 17:00 New York; our trades are flat by 15:55, so it makes no difference. Its Pro wording is stricter, Pro is not used. Audacity: only testimonials. FXIFY: sale 27% off with NEW27 until 12 January. BrightFunded: sale 30% instead of 35%, and its futures add-ons "2x Payout Cap" and "3 Day Payout Cycle" are no longer sold. FTMO: wording of live-account payouts. Lucid: no change.
+- **Topstep:** since 28 Dec a trader called up to a Pro Account can choose a Final Payout to Cash Out instead; the Back2Funded window is 30 days instead of 7.
+- **TradeDay (not in the plan):** its rules page of 30 Dec now shows a payout cap on Fast Pass: 50% of the balance, at most $750 / $1,500 / $1,875 / $2,250 for $25K / $50K / $100K / $150K, for accounts opened from 26 July 2026. The Fast Pass figure of #54 (20 Nov) had no such cap and is out of date. Quick Pay still has none.
+- **Automation policy:** no firm newly allows or bans bots. Funded Futures Network's FAQ dropped the sentence "Automated trading is allowed but at the discretion of FFN" on 29 Dec (not in the plan). City Traders Imperium now writes that own EAs are allowed on every programme and third-party EAs on the 1-Step; it stays out for its 1:10 index leverage.
+- **Tests:** none. **Flag to Jx: no flag.**
+
 ## Radar week 6 (2026-12-26, also covers week 5)
 
 Non-prop work is still parked by Jx (2026-12-07): no scanner work, no staged tests, no near-miss review. Week 5 (19 Dec) had no section of its own. Page diffs run from the 11 Dec run to the 25 Dec run (1,947 changed files, 513 of them new).

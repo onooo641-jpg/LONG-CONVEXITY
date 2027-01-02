@@ -661,6 +661,11 @@
 "malaysia": false,
 "pay": []
 },
+"brightfunded__d83e6590__184c51e2.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
 "brightfunded__d83e6590__79278b57.txt": {
 "limits": false,
 "malaysia": false,
@@ -1466,6 +1471,11 @@
 "malaysia": false,
 "pay": []
 },
+"cfd_finotive_help__be121295__bf344611.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
 "cfd_finotive_help__be121295__c209de53.txt": {
 "limits": false,
 "malaysia": false,
@@ -2150,6 +2160,13 @@
 "malaysia": false,
 "pay": []
 },
+"cfd_finotive_terms__8457c623.txt": {
+"limits": false,
+"malaysia": false,
+"pay": [
+"paypal"
+]
+},
 "cfd_finotive_terms__93c34d20.txt": {
 "limits": false,
 "malaysia": false,
@@ -2344,6 +2361,11 @@
 "pay": []
 },
 "cfd_wsfunded_eas__d3e52534.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"cfd_wsfunded_eas__db254ab7.txt": {
 "limits": false,
 "malaysia": false,
 "pay": []
@@ -4193,6 +4215,126 @@
 "fxify__82ee7f36.txt": {
 "limits": false,
 "malaysia": true,
+"pay": []
+},
+"fxify__be6147c7.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__1d614229.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__2c939ea9.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__309c5c85.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__358e34a3.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__6701757b.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__6c649582.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__a61422cd.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__bdd83491.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__eef5f847.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__f2c0e1e8.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__be6147c7__f948a19c.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__cec3dcd9.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__e98e7fe4.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__e98e7fe4__41c7ccc4.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__e98e7fe4__7b077171.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__f858a0df.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__f858a0df__0f7a9b30.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__f858a0df__165eda76.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__f858a0df__467ddeb5.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__f858a0df__4e381231.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__f858a0df__74ce7c46.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__f858a0df__bdd83491.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"fxify__f858a0df__f948a19c.txt": {
+"limits": false,
+"malaysia": false,
 "pay": []
 },
 "live AIFO what is restricted": {
@@ -6331,6 +6473,11 @@
 "malaysia": false,
 "pay": []
 },
+"topstep_help__c739ced2__f4c6db9d.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
 "topstep_help__cfcb0ebf.txt": {
 "limits": false,
 "malaysia": false,
@@ -6544,6 +6691,11 @@
 "pay": []
 },
 "topstep_prohibited_conduct__c612ffd6.txt": {
+"limits": false,
+"malaysia": false,
+"pay": []
+},
+"topstep_prohibited_conduct__c612ffd6__a340e341.txt": {
 "limits": false,
 "malaysia": false,
 "pay": []
