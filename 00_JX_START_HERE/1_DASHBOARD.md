@@ -397,7 +397,7 @@ Because you put in $154 and FundingPips puts up the $10,000. The dollars themsel
 | Random trades | -$1,161 / -$990 | +$749 / +$526, but more than half of the cases lose money |
 
 - **From the deal alone: 14% to 27% of the money.** A failed account costs you the fee, FundingPips carries the rest. The other 73% to 86% must come from the trades.
-- **Is there a mistake in the arithmetic? Checked on 2 January.** I wrote the plan's first year again in a small separate program. On the same trades it gives about $2,860 / $4,160; the main program gives $2,868 / $4,180. An outside audit found two small errors in this check program, and with them fixed the two programs are closer. [All audit points answered](../docs/AUDIT_OUTSIDE_20270102.md).
+- **Is there a mistake in the arithmetic? Checked on 2 January.** I wrote the plan's first year again in a small separate program. On the same trades it gives about $2,860 / $4,160; the main program gives $2,868 / $4,180. An outside audit found two small errors in this check program, and with them fixed the two programs are closer. [All audit points answered](../docs/AUDIT_OUTSIDE_20270102.md). Chance of a payout and typical day agree too. I also rebuilt the trades from raw Nasdaq prices with new code: on all 2,988 shared days it gave the same clean or messy label and the same win or loss. This checks the past figures, not whether the trade keeps winning.
 - **Could it be luck from trying thousands of settings? Tested on 2 January.** I repeated a search through 6,720 settings on 4,000 random versions of the market since 2016. None of them found a result as good as the bot's. In 2010-15 the bot also earned, but too weakly to prove anything by itself. The real profit can still be smaller than in the test.
 - **Does the ROI make sense? Checked on 2 January.** About 1,900% / 2,600% a year on your $154 is 29% / 39% on the $10,000 the bot trades. If the trade is weaker than in the past, the first year looks like this (small check program, like 2016-23 / like 2024-26):
 
@@ -408,8 +408,8 @@ Because you put in $154 and FundingPips puts up the $10,000. The dollars themsel
   | None | $1,354 / $1,127 | $135 / $168 | 56 / 57% | 49 / 48% |
 
   Even the last row is above zero on average, because you lose at most your fees while FundingPips carries the rest of the loss. So FundingPips has to pay out, and has to keep these rules. That is the biggest open point.
-- **The strategy is frozen since 2 January** ([details](../docs/FREEZE_20270102.md)): no new settings until 60 real clean trades are in, only repairs. Chance of a payout and typical day agree too. I also rebuilt the trades from raw Nasdaq prices with new code: on all 2,988 shared days it gave the same clean or messy label and the same win or loss. This checks the past figures, not whether the trade keeps winning.
-- **The trades lean on clean mornings.** They beat messy ones in 9 of 11 years, and 20,000 random shuffles never did as well. If that still turned out to be luck, the plan would make $1,407 / $1,399.
+- **The strategy is frozen since 2 January** ([details](../docs/FREEZE_20270102.md)): no new settings until 60 real clean trades are in, only repairs.
+- **The trades lean on clean mornings.** They beat messy ones in 9 of 11 years, and 20,000 random shuffles never did as well. If that still turned out to be luck, the plan would make $1,407 / $1,399. After costs, 2016 to 2026: clean mornings +0.26 stops a trade, above zero in 10 of 11 years (2023 only just); messy ones -0.18; every morning together +0.04, close to nothing. So the public idea alone doesn't earn, which is also what [another tester](https://www.mql5.com/en/blogs/post/776235) found.
 - **It doesn't grow with your money.** One $77 fee buys one $10K account, so $10,000 doesn't turn into $200,000.
 
 **Is there a real reason behind it?**
