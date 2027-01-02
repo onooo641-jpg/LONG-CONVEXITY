@@ -97,7 +97,7 @@ Do steps 3 to 5 in one go, because XRP's price moves. Hata may email you a form 
 **New version (31 Dec): paste it again.** On 30 Dec the old one drew the stop 87 points away, the bot's was about 58 to 60, so it still showed an open trade. The cause: it was made for the NDQ chart, and on NAS100USD it counted the whole day and night instead of only market hours. The new one counts market hours only. On 224 past days it had the same entry and direction every time, and its stop was within 6% of the bot's. Checked on Jx's phone on 31 Dec: it runs, and shows the 30 Dec trade as SELL 27836, stop 27896 (60 points), stopped. If the app still shows an old version, remove "Bot trade" from the chart and add it again. Only MT5 shows the real trade.
 
 
-The script draws the trade every evening at 10:36pm: a grey line at the entry, a red line at the stop, a label with the prices, and how far the stop is. The green target line appears once the trade is halfway there. It never places a trade.
+The script draws the trade every evening at 10:36pm: a dark grey line at the entry, a light grey line at the stop, a label with the prices, and how far the stop is. The light blue target line appears once the trade is halfway there. It never places a trade.
 
 1. Open tradingview.com in a browser (on a phone: Chrome with **Desktop site** ticked), log in and open the chart **OANDA:NAS100USD**, 1 minute. (Not NDQ: that index starts each day with old prices, so the first six minutes can look different from what the bot sees.)
 2. Tap the circle with 9 dots at the bottom right, then **Pine Editor**. Delete what is there and paste all of [`TRADINGVIEW_SCRIPT.txt`](TRADINGVIEW_SCRIPT.txt).

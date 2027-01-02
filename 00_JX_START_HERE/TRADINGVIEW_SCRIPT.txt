@@ -52,13 +52,13 @@ lots = math.floor(atRisk / (stopSize * 20) * 100) / 100
 plan = side + str.tostring(entry, "0") + "  lots " + str.tostring(lots, "0.00") + "  stop " + str.tostring(entry - dir * stopSize, "0") + " (" + str.tostring(stopSize, "0") + " points)  target " + str.tostring(entry + dir * 8 * stopSize, "0") + " (" + str.tostring(8 * stopSize, "0") + " points)"
 live = side + str.tostring(entry, "0") + ": now " + str.tostring(points, "0") + " points, stop is " + str.tostring(points + stopSize, "0") + " away" + warn
 status = not ok ? "Set the chart to 1 minute" : state == 1 ? live : state == 2 ? result : "Waiting for 9:36 New York"
-entryLine = plot(inTrade ? entry : na, "Entry", color.gray, 1, plot.style_linebr)
-stopLine = plot(inTrade ? entry - dir * stopSize : na, "Stop", color.red, 2, plot.style_linebr)
-targetLine = plot(inTrade and inFavour >= 4 * stopSize ? entry + dir * 8 * stopSize : na, "Target", color.green, 2, plot.style_linebr)
-fill(entryLine, stopLine, color.new(color.red, 85))
-openLabel = take ? label.new(bar_index, high, plan, color = color.blue, textcolor = color.white) : na
-endLabel = ended ? label.new(bar_index, high, result, color = lost or points <= 0 ? color.red : color.green, textcolor = color.white) : na
+entryLine = plot(inTrade ? entry : na, "Entry", #787b86, 1, plot.style_linebr)
+stopLine = plot(inTrade ? entry - dir * stopSize : na, "Stop", #9c9c9c, 2, plot.style_linebr)
+targetLine = plot(inTrade and inFavour >= 4 * stopSize ? entry + dir * 8 * stopSize : na, "Target", #91bffa, 2, plot.style_linebr)
+fill(entryLine, stopLine, color.new(#9c9c9c, 85))
+openLabel = take ? label.new(bar_index, high, plan, color = #003372, textcolor = color.white) : na
+endLabel = ended ? label.new(bar_index, high, result, color = lost or points <= 0 ? #9c9c9c : #91bffa, textcolor = color.black) : na
 alertcondition(take, "Trade opened", "The bot's trade opened")
 alertcondition(ended, "Trade ended", "The bot's trade ended")
 var table info = table.new(position.bottom_left, 1, 1)
-table.cell(info, 0, 0, status, text_color = color.white, bgcolor = color.new(color.blue, 20))
+table.cell(info, 0, 0, status, text_color = color.white, bgcolor = #003372)
