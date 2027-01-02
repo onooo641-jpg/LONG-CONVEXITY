@@ -1,0 +1,16 @@
+2016-23 version 0 (draws 3315): first year average 2,327, typical 2,318 | paid 72.1%, typical day 64 | below zero 28.5% | on average fees 334, payouts 2,661
+2016-23 version 1 (draws 3315): first year average 2,362, typical 2,355 | paid 72.1%, typical day 64 | below zero 28.5% | on average fees 335, payouts 2,697
+2016-23 version 2 (draws 3315): first year average 2,737, typical 2,628 | paid 72.1%, typical day 64 | below zero 28.6% | on average fees 480, payouts 3,217
+2016-23 version 2 (draws 3316): first year average 2,766, typical 2,698 | paid 72.6%, typical day 63 | below zero 28.1% | on average fees 483, payouts 3,249
+2024-26 version 0 (draws 3315): first year average 3,624, typical 3,776 | paid 89.7%, typical day 64 | below zero 10.4% | on average fees 282, payouts 3,906
+2024-26 version 1 (draws 3315): first year average 3,639, typical 3,781 | paid 89.7%, typical day 63 | below zero 10.4% | on average fees 285, payouts 3,924
+2024-26 version 2 (draws 3315): first year average 4,127, typical 4,286 | paid 89.7%, typical day 63 | below zero 10.4% | on average fees 429, payouts 4,556
+2024-26 version 2 (draws 3316): first year average 4,087, typical 4,261 | paid 88.9%, typical day 63 | below zero 11.3% | on average fees 432, payouts 4,519
+Main simulator, same trades, slow FundingPips (scripts/handcheck_main_20270102.py):
+16-23 main simulator with the $111 account: first year average 2,862 (typical 2,679), paid 72.2%, typical day 66, below zero 29.8%
+16-23 main simulator without the $111 account: first year average 2,392 (typical 2,310), paid 72.2%, typical day 66, below zero 29.7%
+24-26 main simulator with the $111 account: first year average 4,193 (typical 4,270), paid 89.1%, typical day 64, below zero 11.5%
+24-26 main simulator without the $111 account: first year average 3,611 (typical 3,698), paid 89.1%, typical day 64, below zero 11.5%
+Simple multiplication, clean trades, $140 a stop:
+2016-23 clean trades 1037 a year 130 | average 0.218 stops after costs | wins 21.8%, average win 5.04, average loss -1.13 | one year of clean trades at $140 a stop: $3968 | cost a trade 0.055 stops
+2024-26 clean trades 343 a year 122 | average 0.396 stops after costs | wins 25.7%, average win 4.77, average loss -1.11 | one year of clean trades at $140 a stop: $6796 | cost a trade 0.053 stops

@@ -375,6 +375,7 @@ Because you put in $154 and FundingPips puts up the $10,000. The dollars themsel
 | Random trades | -$1,161 / -$990 | +$749 / +$526, but more than half of the cases lose money |
 
 - **From the deal alone: 14% to 27% of the money.** A failed account costs you the fee, FundingPips carries the rest. The other 73% to 86% must come from the trades.
+- **Is there a mistake in the arithmetic? Checked on 2 January.** I wrote the plan's first year again in a small separate program. On the same trades it gives about $2,750 / $4,110; the main program gives $2,862 / $4,193. Chance of a payout and typical day agree too. This checks the account arithmetic, not whether the trade keeps winning.
 - **The trades lean on clean mornings.** They beat messy ones in 9 of 11 years, and 20,000 random shuffles never did as well. If that still turned out to be luck, the plan would make $1,407 / $1,399.
 - **It doesn't grow with your money.** One $77 fee buys one $10K account, so $10,000 doesn't turn into $200,000.
 
