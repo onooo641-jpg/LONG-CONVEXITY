@@ -57,7 +57,7 @@ Best during the free trial, so that everything is tested before you pay.
 
 **When you buy: download [OpeningDriveBot.zip](OpeningDriveBot.zip) again**, extract it, log in to the new account in MT5, and double-click START in the new folder. **Do this before 10pm or after 10:45pm.** START then loads the challenge settings.
 
-**After the first winning trade** (your decision, 30 Dec), or when the trial ends without one: send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
+**After Monday's trial trade (4 January),** win or lose: send Claude `FOR_CLAUDE.txt` from your desktop. It updates itself every night.
 
 **What you still do yourself:** buy, reset, verify your ID, log in to MT5, and press the payout button. Never type a password anywhere except in MT5 and on FundingPips' own site.
 
@@ -480,7 +480,7 @@ Do these in the MT5 demo terminal of the firm (FundingPips trial) or any broker 
    in dry-run), mainly to check timing, restarts and the link on a live clock.
 
 ## Before any purchase (in order)
-1. Free trial at FundingPips with trading on. Send Claude `FOR_CLAUDE.txt` after the first winning trade (the past-prices check passed on 28 Dec, trades 1 and 2 were checked on 30 Dec).
+1. Free trial at FundingPips with trading on. Send Claude `FOR_CLAUDE.txt` after Monday's trade, 4 January (the past-prices check passed on 28 Dec, trades 1 and 2 were checked on 30 Dec).
 2. Compare the demo fills with the backtest: average slippage at entry and at the stop (the model assumes 1.5 points round trip).
 3. Keep it on your own PC (no VPS at FundingPips or Goat). The PC must be on from 09:30 to 16:00 New York
    (22:30-05:00 Malaysia time from November to March, 21:30-04:00 from March to November).
