@@ -12,6 +12,7 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 | Chance of a payout within a year, before the $154 is gone | **71%** | **88%** |
 | If it comes, the day by which half of those have arrived | 67 (59 if FundingPips is quick) | 63 (57) |
 | If it comes, typical amount (the transfer takes about $20 of it) | $515 ($459) | $460 ($420) |
+| If it comes, 8 of 10 first payouts are between, after the transfer | $190 and $780 | $200 and $750 |
 | Paid by day 45 / 60 / 90 / 120 | 21 / 32 / 50 / 61% | 23 / 43 / 64 / 76% |
 | Money after a year, average, after card and payout fees (years without a payout count as a loss) | **$2,868** | **$3,934** |
 | Below zero after a year | 30% | 12% |
