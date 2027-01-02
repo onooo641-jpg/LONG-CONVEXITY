@@ -1,0 +1,3 @@
+days in both lists 2988 (new only 24, old only 2) | same stop size within 2% on 100.0% | same clean/messy label 100.0% | both win or both lose 100.0%
+2016-23 clean mornings: new list 1035 trades, wins 21.9%, average +0.349 stops after costs (standard error 0.091) | the plan's list 1037 trades, wins 21.9%, +0.218 | control, other side: -0.128, random side: -0.037
+2024-26 clean mornings: new list 359 trades, wins 25.9%, average +0.577 stops after costs (standard error 0.162) | the plan's list 343 trades, wins 25.9%, +0.396 | control, other side: -0.285, random side: +0.092

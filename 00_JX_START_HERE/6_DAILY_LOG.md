@@ -10,6 +10,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 - **Where the days go:** about half are FundingPips' own waiting times (ID check, 14 days until the first request, payment). The challenge itself typically takes 23 to 25 days.
 - **Own cash:** still $154 at most. With a 20% code about $63 on the day you buy, and about $69 more only if the first try fails (53 / 34 of 100 cases).
 - **Weekly check of the firms' pages (26 Dec to 1 Jan):** nothing that changes your plan or a figure. FundingPips isn't part of this automatic check, so send me a screenshot of its checkout page before you pay.
+- **Your question: should you audit the whole strategy?** I rebuilt the trades from raw prices with new code, and all 2,988 shared days match. Another audit can find mistakes, but it can't prove the future. Only real trades and a real payout can.
 - **Your question: is there a mistake in the maths?** I recalculated the first year with a separate program. It agrees with the main one within about 4% ([dashboard](1_DASHBOARD.md)).
 - **Your question: on how many of the 365 days does it trade?** Typically 116 / 102 in your first year. The bot's rule gives a trade on about 257 days a year, and 128 of those are clean mornings ([dashboard](1_DASHBOARD.md)).
 - **A mistake of mine found and repaired:** my test of 30 December for "move the stop into profit until the first payout" had three errors in the program. Run again at all eleven $10K accounts, it still fails; for your plan by less than I had written.
