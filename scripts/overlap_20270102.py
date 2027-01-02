@@ -60,8 +60,8 @@ def world(p, x, n, b, e="66"):
     return W2(p, None, b, e, None).run()
 
 
-def totals(ev, lo, budget=154.5):
-    """as Q.A.totals: the history ends where own money would pass the budget"""
+def totals(ev, lo, budget=158.5):
+    """as Q.A.totals: the history ends where own money would pass the budget (two full fees with the card cost are $157.85)"""
     return Q.A.totals(ev, lo, budget)
 
 
@@ -86,7 +86,7 @@ def job(j):
             T.V[G.C.FP] = (F0, a0)
         else:
             ev, _, lo = world(p, *((arm[1], None) if arm[0] == "x" else (None, arm[1])), b)
-        out.append(totals(ev, lo))
+        out.append(totals(ev, lo, 154.5 if arm == "plan" else 158.5))
     return j, np.array(out, float)
 
 

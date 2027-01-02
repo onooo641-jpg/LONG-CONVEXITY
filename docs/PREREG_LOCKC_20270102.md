@@ -13,3 +13,13 @@
 **If it passes:** bot input for the lock level, settings file 2, a day-by-day replay of the file against the simulator, Windows test; then the same at the other ten accounts' second try (FundingPips), which is the same plan.
 
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lockc_20270102 s1 | s2 L RISK` -> `docs/jx_runs/lockc_*_20270102.txt`
+
+## Result (2 Jan 2027): KILL at stage 1, closed
+All 18 arms: the first payout comes sooner and more often, but the first year earns less (output `docs/jx_runs/lockc_s1_20270102.txt`, 2,000 histories on 2016-23). Check: no lock = plan C, 0 of 240 histories differ.
+| Until the first payout | Paid within a year | Typical day | First year, average / typical | Losing years | Own cash, average | After two years |
+|---|---|---|---|---|---|---|
+| today (8 stops, 1.4%) | 74.0% | 64 | 2,967 / 2,899 | 27.4% | 114.7 | 7,029 |
+| close at +2%, 1.1% | 82.8% | 60 | 2,889 / 2,751 | 22.5% | 110.6 | 7,259 |
+| close at +1.5%, 1.1% | 83.2% | 59 | 2,816 / 2,684 | 24.6% | 109.9 | 7,031 |
+| close at +3%, 1.4% | 78.5% | 60 | 2,853 / 2,720 | 24.1% | 112.3 | 7,103 |
+**Mistake in this registration:** it says "second look". It was the fifth: TWOTRIES part D and SPAREDAYS part C (29 December) had already tested closing at a level under plan C, with the same outcome (more accounts paid, less money). Found after the run while reading RUNNER. No new information, no change.

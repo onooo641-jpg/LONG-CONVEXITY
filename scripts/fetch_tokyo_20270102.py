@@ -25,7 +25,7 @@ def order():
 
 
 def lists(k):
-    """k lists for k lasting connections (the server is slow to open new ones, so each connection fetches many days)"""
+    """k lists for k lasting connections (the server is slow to open new ones, so each connection fetches many days); a busy answer (503) makes that connection wait 3 seconds"""
     todo = [d for d in order() if not os.path.exists(f"{OUT}/{d:%Y%m%d}.bi5")]
     for j in range(k):
         with open(f"{OUT}/list{j}.cfg", "w") as f:
@@ -41,7 +41,7 @@ if __name__ == "__main__":
         print(f"{time.strftime('%H:%M:%S')} round {rnd}: {n} days missing", flush=True)
         if not n:
             break
-        P = [subprocess.Popen(["curl", "-s", "--fail", "--remove-on-error", "-A", "Mozilla/5.0", "--max-time", "60", "-w", "%{http_code} %{time_total} %{num_connects}\n", "-K", f"{OUT}/list{j}.cfg"],
+        P = [subprocess.Popen(["curl", "-s", "--fail", "--remove-on-error", "-A", "Mozilla/5.0", "--max-time", "60", "--retry", "10", "--retry-delay", "3", "-w", "%{http_code} %{time_total} %{num_connects}\n", "-K", f"{OUT}/list{j}.cfg"],
                               stdout=open(f"{OUT}/log{j}.txt", "a")) for j in range(k)]
         for p in P:
             p.wait()
