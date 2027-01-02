@@ -13,3 +13,8 @@
 A failure is closed; no other level.
 
 Commands: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.guardten_20270102 check | s1 a | s1 b | s2 ACCOUNT=ARM,.. main|stress` -> `docs/jx_runs/guardten_*_20270102.txt`
+
+## Stage 1 (2 Jan 2027, `guardten_s1_20270102.txt`) and one fault in the waiting
+Checks: switched off and level never reached 0 of 60 histories differ at all ten (FTMO without its close at +3%: 17, as announced).
+Go on: WSFunded, AIFO and Audacity, each with "floor + 2.8 points, then wait". Out: Finotive, both Blueberrys, BrightFunded, FTMO, CMC (no arm brings a point of chance or 5 days without losing more than 1% of the money).
+**FXIFY with waiting showed -40% money and 35 instead of 77% paid: a fault, not a result.** FXIFY pays after a number of profitable days; the program let the bot stop trading before it had them, so it waited for ever. Fixed (no waiting while profitable days are missing) and FXIFY run again alone (`s1 FXIFY`), before stage 2. The other nine accounts have no such rule or were already covered (their minimum and profitable days are asked for in the same line).

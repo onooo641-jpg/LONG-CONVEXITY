@@ -1,4 +1,4 @@
-# DASHBOARD: start here (updated 1 January 2027)
+# DASHBOARD: start here (updated 2 January 2027)
 
 **Status:** nothing trades real money yet. The FundingPips free trial is running. Every number is from a backtest on real prices with 57% of the measured edge, fills 1 point worse, and the slowest payout times the firm states. Two figures mean 2016-23 / 2024-26.
 
@@ -17,7 +17,7 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 | Below zero after a year | 30% | 12% |
 | Later years, failed accounts bought again, before card and payout fees | $5,058 a year | $5,578 a year |
 
-**You need $129 to $145:** about $62 for the first try with a 20% code (or $77), and $68 only if it fails and you reset within 7 days. Your card's dollar fee adds $1 to $4. If both tries fail, stop and [decide about a third one](#if-both-tries-fail).
+**You need $129 to $145:** about $62 for the first try with a 20% code (or $77), and $68 only if it fails and you reset within 7 days. That second payment is needed in 53 / 34 of 100 cases. Your card's dollar fee adds $1 to $4. If both tries fail, stop and [decide about a third one](#if-both-tries-fail).
 
 ### Projection from 1 January 2027 ($154 at most, after card and payout fees)
 | Total by | $10K only, average | **After one year bigger at Audacity (new)**, average | The same, typical | Chance of ending below zero |
@@ -60,6 +60,34 @@ From the first $154, with one account that grows after one year. RM10,000 is abo
 | December 2027 | New half-day calendar for 2028 | PC tells you; Claude makes it |
 
 Only you can buy, reset, log in and press the payout button. How FundingPips books a payout in MT5 is not confirmed yet: if the money has arrived and `BOT STATUS.txt` still says "before the first payout", double-click START once.
+
+## New on 2 January: paid sooner, or with less than $154?
+**Nothing I could prove, so no setting changed.** I ran eight new tests on your plan ([what failed](4_WHAT_FAILED.md)).
+
+**Where the days go** (typical, if the first account pays):
+
+| | 2016-23 | 2024-26 | Can it be shorter? |
+|---|---|---|---|
+| Passing the challenge | 23 | 25 | Bigger trades pass sooner, but fail more often |
+| FundingPips' ID check and contract | about 6 | about 6 | Do the ID check right after paying |
+| First funded trade until the first request | 14 | 14 | No, that's FundingPips' rule |
+| Until the money is with you | about 7 | about 7 | Up to FundingPips |
+
+So about half of the time is FundingPips' own: 27 days, or 20 if it's quick. If the first try fails, 40 to 45 days are lost.
+
+**The closest idea: take the first payout early.** On the funded account the bot closes a winner at +5% and starts no new trade once there is 1% of profit. After the payout it trades 1.55%.
+
+| Against your plan today | Market like 2016-23 | Like 2024-26 |
+|---|---|---|
+| Half of all accounts are paid (never paid counts too) | **7 days sooner** | **4 days sooner** |
+| Paid within a year | 3.1 more in 100 | 0.96 more in 100 |
+| First year, average | +3.3% | +0.7% |
+| Own cash, average | $1.60 less | $0.30 less |
+| First payout, typical, after the transfer | $382 instead of $463 | $382 instead of $432 |
+
+**It isn't in use, because it missed two of the limits I set before the test.** Both were close: in a market like 2024-26 it got 0.96 more accounts in 100 paid (I asked for 1), and with 3% badly filled stops it earned 1.1% less there (I allowed 1%). It would only matter after you pass the challenge, so there's nothing to decide now.
+
+**Own cash:** the most it can take stays $154. With a 20% code it's about $63 on the day you buy, and about $69 more only if the first try fails: $133 together, card fee included.
 
 ## New on 1 January: slightly bigger trades once you're $308 ahead
 **Your plan earns about 3% / 5% more in the first year, and nothing else changes.** Once payouts are $308 more than all fees, the bot risks 1.55% a trade instead of 1.4%. The PC switches by itself, and it's already in the new ZIP.
@@ -365,4 +393,4 @@ Because you put in $154 and FundingPips puts up the $10,000. The dollars themsel
 - **A second $10K account:** from payouts only ([best order](7_OLDER_RESULTS.md#two-10k-accounts-best-order-26-dec), older figures).
 
 ## Details
-Every figure and its command: [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md). Latest tests: [size after the first payout](../docs/PREREG_AFTERPAY_20270101.md), [a second, calmer trade](../docs/PREREG_CALM_20270101.md), [next account at FundingPips](../docs/PREREG_NEXTTRY_20261230.md), [every other pair of firms](../docs/PREREG_NEXTTRY2_20261230.md), [$5K first](../docs/PREREG_SMALLFIRST_20261230.md), [late clicks](../docs/PREREG_REMIND_20261230.md), [bigger account after a year](../docs/PREREG_GROWNEXT_20261230.md), [the same without the year's wait](../docs/PREREG_GROWSOON_20261230.md), [letting winners run](../docs/PREREG_RUNNER_20261230.md). Folder map: [`5_REPO_MAP.md`](5_REPO_MAP.md). Older sections that were here (hidden costs, faster payouts, paid upgrades, firm checks, Christmas gifts): [older results](7_OLDER_RESULTS.md).
+Every figure and its command: [`FIGURES_LEDGER.md`](../docs/FIGURES_LEDGER.md). Latest tests: [settings chosen together](../docs/PREREG_JOINT_20270102.md), [size after the first payout](../docs/PREREG_AFTERPAY_20270101.md), [a second, calmer trade](../docs/PREREG_CALM_20270101.md), [next account at FundingPips](../docs/PREREG_NEXTTRY_20261230.md), [every other pair of firms](../docs/PREREG_NEXTTRY2_20261230.md), [$5K first](../docs/PREREG_SMALLFIRST_20261230.md), [late clicks](../docs/PREREG_REMIND_20261230.md), [bigger account after a year](../docs/PREREG_GROWNEXT_20261230.md), [the same without the year's wait](../docs/PREREG_GROWSOON_20261230.md), [letting winners run](../docs/PREREG_RUNNER_20261230.md). Folder map: [`5_REPO_MAP.md`](5_REPO_MAP.md). Older sections that were here (hidden costs, faster payouts, paid upgrades, firm checks, Christmas gifts): [older results](7_OLDER_RESULTS.md).

@@ -50,7 +50,7 @@ def hook(n, arm, e):
     x = Q.G.E.sub(x, "lk, rx, pz, rs1 = F.lk, 1., None, False", "lk, rx, pz, rs1 = (0. if GT else F.lk), 1., None, False")
     old = "if lk and not ever else a.pause)"
     assert x.count(old) == 2
-    x = x.replace(old, "if lk and not ever else min(a.pause, GT.wait) if GT and GT.wait and not ever and (ready() or not F.pdays and not F.days) else a.pause)")
+    x = x.replace(old, "if lk and not ever else min(a.pause, GT.wait) if GT and GT.wait and not ever and (ready() or not F.pdays and not F.days and not F.qdays) else a.pause)")
     if arm is None:
         g = None
     else:
@@ -94,7 +94,7 @@ if __name__ == "__main__":
             d = lambda a: int((abs(y[a] - y["plain"]) > 1e-6).any(1).sum())
             print(f"{n:16s} smallest payout {least(n):.2%}, histories of 60 that differ from today: switched off {d(None)} | level never reached {d('never')} | moved stop {d('1.8')}, with waiting {d('1.8w')}")
     if ARGS[0] == "s1":
-        names, go = TEN[:5] if ARGS[1] == "a" else TEN[5:], []
+        names, go = TEN[:5] if ARGS[1] == "a" else TEN[5:] if ARGS[1] == "b" else [ARGS[1]], []
         sd = (3301, 3302)
         r = many([(n, a, q, False, "66", s, 500) for n in names for a in (None, *ARMS) for q in PO for s in sd])
         for n in names:

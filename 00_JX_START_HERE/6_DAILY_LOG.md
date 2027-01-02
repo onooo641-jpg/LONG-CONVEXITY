@@ -3,6 +3,14 @@
 Newest day first. Days are UTC, so late work can be the next morning in Malaysia.
 Every figure is from a backtest. **Don't add the days together:** each day used the settings and checks of that day, and some older figures were corrected later. The current numbers are on the [dashboard](1_DASHBOARD.md).
 
+## 2 Jan
+
+- **Your question: is there a way to be paid sooner, or to need less than $154?** Eight new tests on your plan, none passed, no setting changed ([what failed](4_WHAT_FAILED.md)).
+- **One came very close:** take the first payout early, then trade bigger. Half of all accounts would be paid 4 to 7 days sooner, 1 to 3 more in 100 would be paid at all, and the first year would earn 0.4% to 3.3% more. It missed two of the limits I had set beforehand, so it isn't in use ([figures](1_DASHBOARD.md#new-on-2-january-paid-sooner-or-with-less-than-154)).
+- **Where the days go:** about half are FundingPips' own waiting times (ID check, 14 days until the first request, payment). The challenge itself typically takes 23 to 25 days.
+- **Own cash:** still $154 at most. With a 20% code about $63 on the day you buy, and about $69 more only if the first try fails (53 / 34 of 100 cases).
+- **A mistake of mine found and repaired:** my test of 30 December for "move the stop into profit until the first payout" had three errors in the program. Run again, it still fails for your plan, but by less than I had written.
+
 ## 1 Jan
 
 - **More profit for your plan: one change passed.** Once payouts are $308 more than all fees, the bot risks 1.55% a trade instead of 1.4%. Average first year $2,779 / $3,732 -> **$2,868 / $3,934**; the chance and day of the first payout, your own cash and the years below zero stay the same. The ten other $10K accounts gain 1% to 4%, because their second try is FundingPips. It's in the new ZIP ([figures](1_DASHBOARD.md#new-on-1-january-slightly-bigger-trades-once-youre-308-ahead)).
