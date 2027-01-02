@@ -24,7 +24,7 @@ Scope of the audit: six files. It did not see the main simulator's rules, the se
 | Compare with the whole search, not with random sides of one rule | New test SEARCHLUCK, registered before the run: none of 4,000 random histories had a best setting (out of 6,720) as good as the bot, 2016 on. 2010-15 alone is too weak to prove it. [Details](PREREG_SEARCHLUCK_20270102.md) |
 | Weekday fix tested independently | `tests/test_handcheck.py`, compared with numpy's working-day calendar; the test fails with the old line |
 | $154 over the whole cash ledger | Same test file (only losses; wins first, then only losses); main simulator's highest own cash 154.0 / 153.8 over 8,000 histories |
-| News rule in the main program | `scripts/split_20261230.py` loads it; the account code is the source `Q.A.T.x` (`news`, `nwait`); effect measured in `auditpoints` |
+| News rule in the main program | `scripts/fp10k_20261225.py`: news minutes and the waiting at lines 95 to 106 (`_P["cal"]`, `_newswait`), the deduction on the funded account from line 340 on (`a.news`, `a.nwait`); effect measured in `auditpoints` |
 | START loads the tested settings | `tests/ps/setup_mt5.ps1` and `auto_pc.ps1` run START on Windows with the real ZIP (GitHub run 53174206601, success). Which file for which stage: `auto_pc/setup.ps1`, `Get-Set` |
 | Payout clock with real first-trade dates | Point 6, last column: clock started at the first funded trade of each history |
 | Trial and purchase | Agreed: a trial shows execution only, not profit and not that a payout will be approved |
