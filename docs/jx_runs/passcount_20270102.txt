@@ -1,0 +1,2 @@
+2016-23: first try passes 63.4% (fails 36.6%, still open after two years 0.0%), typical pass on day 21; first or second try passes 87.2%
+2024-26: first try passes 76.9% (fails 23.1%, still open after two years 0.0%), typical pass on day 23; first or second try passes 95.6%
