@@ -100,6 +100,75 @@ def judge(a, cells, sd, main=True):
     print("PASS" if not fail else "FAIL: " + ", ".join(sorted(set(fail))))
 
 
+def swap():
+    """the rows of 2016-23 get the bot's trades of June 2010 to December 2015 instead: same calendar slots, costs as the same share of the price, winners scaled so that clean and messy mornings earn what they earn in 2016-23 (cautious edge)"""
+    import pandas as pd
+    N = Q.N
+    days, B = Q.L.tables("NQ")
+    M = pd.Series(np.nanmax(B[1], 1) - np.nanmin(B[2], 1)).rolling(20, min_periods=20).median().shift(1).to_numpy()
+    rng, pool = np.random.default_rng(11), Q.SLIP / Q.REAL[:, 1]            # stop slip as a share of the price
+    rec, pa = [], []
+    for i in np.flatnonzero(days < np.datetime64("2016-01-01")):
+        o, h, l, c = B[:, i]
+        if not np.isfinite(M[i] + o[0] + o[5] + o[6] + o[7]) or M[i] <= 0 or not np.isfinite(c[385]):
+            continue
+        d, k = Q.signal(o, h, l, c, 6)
+        if not d:
+            continue
+        S, px = .125 * M[i], o[6]
+        pts, lo, hi = Q.leg(o, h, l, c, 6, d, S, 8 * S, rng.choice(pool) * px)
+        f = (lambda x: x - px) if d > 0 else (lambda x: px - x)
+        op, cl, hh, ll = f(o), f(c), f(h if d > 0 else l), f(l if d > 0 else h)
+        m = np.flatnonzero(np.isfinite(op + cl + hh + ll) & (np.arange(386) >= 6))
+        a, t = np.flatnonzero(ll[m] <= -S), np.flatnonzero(hh[m] >= 8 * S)
+        e = min(a[0] if len(a) else 999, t[0] if len(t) else 999, len(m) - 1)
+        pa.append((op[m[:e + 1]], ll[m[:e + 1]], cl[m[:e + 1]], np.maximum.accumulate(hh[m[:e + 1]]).clip(0), (m[:e + 1] + 570).tolist(), S, px / Q.PX0))
+        t0 = pd.Timestamp(days[i]).tz_localize("America/New_York")
+        u = lambda v: (t0 + pd.Timedelta(minutes=int(v))).tz_convert("UTC").tz_localize(None)
+        rec.append((u(575), u(570 + m[e]), S, px, pts, max(-lo.min(), -pts, 0.), max(hi.max(), pts, 0.), pd.Timestamp(days[i]), k))
+    r = pd.DataFrame(rec, columns=["ent", "ex", "S", "px", "pts", "mae", "mfe", "day", "eff"])
+    cost, clean = (r.px / Q.PX0 + N._P["FRAC"] * r.px).to_numpy(), (r.eff >= .5).to_numpy()
+    want_t, want_f = F.TAB["now", "66"]
+    have, raw, fac = Q.net(want_t), r.pts.to_numpy().copy(), np.ones(len(r))
+    for m, g in ((clean, want_f > 0), (~clean, want_f <= 0)):
+        goal, lo, hi = have[Q.PER[0] & g].mean(), .2, 4.
+        for _ in range(50):
+            x = (lo + hi) / 2
+            lo, hi = (x, hi) if ((np.where(raw > 0, raw * x, raw) - cost) / r.S.to_numpy())[m].mean() < goal else (lo, x)
+        fac[m] = x
+    print(f"2010-15: {len(r)} trades, {clean.mean():.0%} clean; before scaling clean {((raw - cost) / r.S)[clean].mean():+.3f}, messy {((raw - cost) / r.S)[~clean].mean():+.3f} stops; winners x {fac[clean][0]:.2f} / {fac[~clean][0]:.2f} -> "
+          f"{((np.where(raw > 0, raw * fac, raw) - cost) / r.S)[clean].mean():+.3f} / {((np.where(raw > 0, raw * fac, raw) - cost) / r.S)[~clean].mean():+.3f}")
+    one = (r.px / Q.PX0).to_numpy()
+    f = np.where(raw > 0, fac, 1.)
+    new = {"S": r.S.to_numpy(), "px": r.px.to_numpy(), "pts": raw * f - one}
+    new["mfe"] = np.maximum(np.maximum(r.mfe.to_numpy() * f, raw * f) - one, new["pts"])
+    new["mae"] = np.maximum(r.mae.to_numpy(), -new["pts"])
+    ny = r.ex.dt.tz_localize("UTC").dt.tz_convert("America/New_York")
+    mi = (ny.dt.hour * 60 + ny.dt.minute).to_numpy()
+    pth, nw = N._path(r), N._newswait(r, mi)
+    a, b = N.POOLS["16-23"]
+    rows = sorted(i for w, x in N._P["ix"].items() if str(a) <= str(w) < str(b) for i in x)
+    t, flag = {k: list(v) for k, v in want_t.items()}, np.array(want_f, float)
+    N._P["cut"]["66"] = list(N._P["cut"]["66"])
+    N._P["nw"] = {i: v for i, v in N._P["nw"].items() if i not in set(rows)}
+    N._P["ex"], N._P["pth"], N._P["cal"] = list(N._P["ex"]), list(N._P["pth"]), np.array(N._P["cal"])
+    dom, wd = r.day.dt.day.to_numpy(), r.day.dt.weekday.to_numpy()
+    late = ((mi >= 595) & (mi <= 605) & (dom >= 19) & (dom <= 27)) | ((mi >= 580) & (mi <= 590) & (dom >= 20) & (dom <= 25))
+    U.KMAP = {}
+    for n, i in enumerate(rows):
+        j = n % len(r)
+        for k in t:
+            t[k][i] = float(new[k][j])
+        flag[i] = float(clean[j])
+        N._P["ex"][i] = N._P["ent"][i] + int((r.ex[j] - r.ent[j]).total_seconds() // 60)
+        N._P["pth"][i], U.PATHS[i], N._P["cal"][i] = pth[j], pa[j], bool(late[j])
+        N._P["cut"]["66"][i] = min(1., float(fac[j]))
+        U.RAW[i, 2], U.KMAP[i] = raw[j], float(fac[j]) if raw[j] > 0 else min(1., float(fac[j]))
+        if j in nw:
+            N._P["nw"][i] = nw[j]
+    F.TAB["now", "66"] = (t, flag)
+
+
 if __name__ == "__main__":
     U.setup()
     PO = tuple(Q.N.POOLS)
@@ -166,3 +235,22 @@ if __name__ == "__main__":
             judge(a, [(q, z, "66") for q in PO for z in (False, True)], range(3276, 3292))
         else:
             judge(a, [(q, False, e) for q in PO for e in ("full", "weak", "stops")], range(3276, 3284), False)
+    if ARGS[0] in ("unseen", "sub"):
+        a = parse(ARGS[1])
+        if ARGS[0] == "unseen":
+            swap()
+            cells = [("16-23", z, "66") for z in (False, True)]
+        else:
+            Q.N.POOLS["16-19"], Q.N.POOLS["20-23"] = ("2016-01-01", "2020-01-01"), ("2020-01-01", "2024-01-01")
+            cells = [(q, False, "66") for q in ("16-19", "20-23")]
+        r = many([(x, *c, s, 1000) for c in cells for s in range(3292, 3300) for x in (TODAY, a)])
+        fail = []
+        for c in cells:
+            y = {x: np.concatenate([r[x, *c, s, 1000] for s in range(3292, 3300)]) for x in (TODAY, a)}
+            print("2010-15 in the place of 2016-23" if ARGS[0] == "unseen" else c[0], "quick" if c[1] else "slow")
+            o = show(TODAY, y[TODAY])
+            v = show(a, y[a], o)
+            bad = [n for n, x in (("average", v["avg"] < .99 * o["avg"]), ("paid", v["paid"] < o["paid"] + .01), ("half of all", v["d50"] >= o["d50"])) if x]
+            print("   OK" if not bad else "   FAIL: " + ", ".join(bad))
+            fail += bad
+        print("PASS" if not fail else "FAIL", "" if ARGS[0] == "unseen" else "(for information)")

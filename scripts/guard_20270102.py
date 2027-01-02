@@ -15,6 +15,7 @@ import scripts.lockc_20270102 as K
 F, Q = K.F, K.Q
 line, key = K.line, K.key
 FLOOR, SLIP = .012, 1.5
+KMAP = {}
 NEWSMIN = {*range(579, 591), *range(594, 606)}                              # the bot's own minutes (InpNewsWait)
 FEDMIN = {*range(835, 846), *range(865, 936)}
 TODAY = (None, .03, .011)
@@ -48,6 +49,8 @@ class Guard:
         w = {"66": Q.W, "full": [1., 1.], "weak": [.9 * x for x in Q.W], "stops": Q.W}[e]
         s.T, s.log, s.win = T, log, RAW[:, 2] > 0
         s.k = np.where(s.win, np.where(Q.OLD, *w), np.array(Q.N._P["cut"]["66"])[:len(RAW)])
+        for i, v in KMAP.items():                                           # JOINT: rows that hold the trades of 2010-15
+            s.k[i] = v
         s.fed, s.speech, s.n = Q.N._P["fedday"], Q.N._P["speech"], 0
 
     def __call__(s, i, u, cost, net, mae, bal, K_):

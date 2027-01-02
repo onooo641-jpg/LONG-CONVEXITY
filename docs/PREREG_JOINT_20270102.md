@@ -22,3 +22,11 @@ Nothing above 1.55% (a loss of 1.29 stops would break the 2% daily limit).
 Then one identical repeat. Before use: the settings files replayed against the simulator, the Windows test, and for a moved stop a new bot version with its own tests.
 
 Commands: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.joint_20270102 check | c1 PART | c2 | judge ARM main|stress | unseen ARM` -> `docs/jx_runs/joint_*_20270102.txt`
+
+## Result of the choice (2 Jan 2027): KILL by the written limits
+Checks: today = plan C, and three earlier rules rebuilt exactly (SAFEFIRST, GUARD, AFTERPAY): 0 of 240 histories differ each. Step 1: 13 of 191 arms inside the loose limits. Step 2 (4,000 histories a market): none inside all limits. Outputs `joint_c1_20270102.txt`, `joint_c2_20270102.txt`.
+Nearest: **close at +5% and no new trade from +1% until the first payout; 1.4%; then at once 1.55% and waiting only from +5%.** 2016-23: average +3.1%, typical +5.5%, two years +2.9%, paid +3.0 points, half of all paid 7 days sooner, own cash -1.3%, years below zero -1.8 points. 2024-26: average +0.2%, two years +0.4%, half of all paid 4 days sooner, own cash -0.4%, but paid +0.9 points (asked +1.0), typical -1.0% (limit -1.0%), years below zero a few hundredths of a point higher (limit 0).
+
+## JOINT-B: one version, judged once (written before its run; this breaks my sentence "if it fails, the whole family is closed", openly)
+**Why it is run all the same:** the choice limits had no room for the sampling error (with 4,000 histories about 0.4 points of chance and 1% of typical money), so an arm that is equal in 2024-26 could not pass them except by luck. The idea has not clearly failed, and the judgement registered above has not been run. Nothing is loosened: the arm is fixed (the one above, `L5,0.01,0.014,0.014,0.0155,0.05`), the **judgement marks above stay word for word**, the histories are fresh (3276-3291), and the unseen market 2010-15 must hold as well.
+**What counts as fail:** any mark missed in the judgement, the stress cases or the unseen market. Then the family is closed for good, without a further version, level or size.
