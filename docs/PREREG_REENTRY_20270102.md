@@ -11,3 +11,6 @@
 A failure is closed: no other hour, distance, side or stop for the second entry.
 
 Command: `uv run python -W ignore -m scripts.reentry_20270102` -> `docs/jx_runs/reentry_20270102.txt`
+
+## Result (2 Jan 2027): KILL at stage 0, closed
+NQ 2010-2023 (`docs/jx_runs/reentry_20270102.txt`): 78% of the clean-morning trades are stopped and in 71% of these the price comes back through the entry before 14:00. The second trade then earns -0.067 stops on average (t -0.8, 819 trades; 2010-15 +0.067, 2016-23 -0.123), against +0.141 for the first one (2016-23 +0.233). 2024-26 was not looked at.
