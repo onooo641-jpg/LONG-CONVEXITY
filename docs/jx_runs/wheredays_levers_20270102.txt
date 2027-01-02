@@ -1,0 +1,15 @@
+today                                  | first year 2,653 / 3,980 | paid 71.3% / 87.3% | typical day if paid  64 /  63 | middle of all  80 /  68 | own cash 117.7 / 103.7
+account opens next day                 | first year 3,039 / 4,072 | paid 72.3% / 88.7% | typical day if paid  58 /  60 | middle of all  79 /  66 | own cash 116.3 / 104.2
+firm pays next day                     | first year 2,932 / 4,252 | paid 71.3% / 87.3% | typical day if paid  64 /  63 | middle of all  80 /  68 | own cash 117.3 / 103.5
+money there next day                   | first year 2,699 / 4,079 | paid 71.3% / 87.3% | typical day if paid  58 /  57 | middle of all  74 /  64 | own cash 117.6 / 103.7
+7 days instead of 14                   | first year 3,004 / 4,389 | paid 71.3% / 87.3% | typical day if paid  59 /  58 | middle of all  79 /  64 | own cash 117.2 / 103.7
+no payout clock                        | first year 3,160 / 4,331 | paid 71.7% / 87.3% | typical day if paid  59 /  58 | middle of all  79 /  63 | own cash 117.1 / 103.7
+pass at 11%                            | first year 2,934 / 4,057 | paid 74.0% / 86.7% | typical day if paid  60 /  60 | middle of all  78 /  66 | own cash 116.3 / 104.2
+pass at 10%                            | first year 3,144 / 4,417 | paid 74.3% / 88.7% | typical day if paid  60 /  58 | middle of all  77 /  64 | own cash 115.8 / 104.0
+pass at 8%                             | first year 3,645 / 4,867 | paid 76.7% / 89.7% | typical day if paid  53 /  50 | middle of all  64 /  52 | own cash 111.8 / 102.1
+1 point less cost                      | first year 2,889 / 4,275 | paid 73.3% / 92.0% | typical day if paid  64 /  63 | middle of all  80 /  66 | own cash 116.3 / 101.9
+2 points less cost                     | first year 3,201 / 4,450 | paid 78.3% / 93.0% | typical day if paid  65 /  63 | middle of all  78 /  66 | own cash 114.7 / 101.6
+wins 10% bigger                        | first year 3,727 / 4,960 | paid 77.7% / 91.3% | typical day if paid  60 /  60 | middle of all  74 /  65 | own cash 114.7 / 103.4
+a tenth of the messy mornings usable   | first year 2,794 / 4,713 | paid 70.0% / 90.7% | typical day if paid  64 /  59 | middle of all  80 /  63 | own cash 117.0 / 103.3
+a quarter usable                       | first year 4,231 / 4,048 | paid 80.7% / 87.0% | typical day if paid  58 /  63 | middle of all  67 /  68 | own cash 113.2 / 107.9
+half usable                            | first year 2,390 / 6,300 | paid 63.7% / 95.3% | typical day if paid  57 /  50 | middle of all  85 /  51 | own cash 126.3 /  97.4

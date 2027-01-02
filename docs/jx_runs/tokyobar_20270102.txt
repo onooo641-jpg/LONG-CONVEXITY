@@ -1,0 +1,4 @@
+today, no Tokyo trade              | first year 2,926 / 4,185 | paid 71.0% / 89.4% | typical day if paid  67 /  64 | middle of all  96 /  70 | own cash 118.1 / 101.9 | below zero 30% / 11%
+Tokyo +0.10 stops, size x1         | first year 3,103 / 4,049 | paid 64.0% / 82.9% | typical day if paid  45 /  52 | middle of all  70 /  60 | own cash 119.5 / 108.6 | below zero 37% / 18%
+Tokyo +0.20 stops, size x1         | first year 3,850 / 4,653 | paid 68.5% / 84.0% | typical day if paid  45 /  50 | middle of all  63 /  58 | own cash 118.1 / 108.0 | below zero 32% / 16%
+Tokyo +0.30 stops, size x1         | first year 4,541 / 5,330 | paid 71.0% / 86.9% | typical day if paid  44 /  49 | middle of all  59 /  51 | own cash 116.0 / 105.3 | below zero 29% / 14%
