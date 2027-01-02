@@ -2729,6 +2729,12 @@
 "title": "Bank Holiday",
 "country": "CAD",
 "impact": "Holiday"
+},
+{
+"time_utc": "2027-01-02T14:00:00+00:00",
+"title": "President Trump Speaks",
+"country": "USD",
+"impact": "Medium"
 }
 ],
 "source": "nfs.faireconomy.media (ForexFactory weekly feed, third-party)"

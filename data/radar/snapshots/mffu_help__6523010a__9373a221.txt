@@ -52,18 +52,18 @@ Most payouts approved in just 11 seconds
 One-time purchase
 $0 Activation fee on any MFFU plan
 Real Recent Signature Payouts
+Signature 20K
+452 ms
+Auto-approved 1 day ago
+$1,163.20
+Signature 5K
+1.4s
+Auto-approved 1 day ago
+$191.90
 Signature 10K
 1.4s
-Auto-approved 13 hours ago
-$437.13
-Signature 5K
-1.3s
-Auto-approved 13 hours ago
-$366.51
-Signature 5K
-1.3s
-Auto-approved 13 hours ago
-$475.00
+Auto-approved 1 day ago
+$480.00
 Sample only. Not all payouts shown. Updates every 4 hours.
 Signature Limited-time offer
 Get paid up to $100K

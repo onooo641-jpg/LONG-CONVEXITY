@@ -1,4 +1,4 @@
-# Prop-firm automation / country sentences (2027-01-01)
+# Prop-firm automation / country sentences (2027-01-02)
 
 ## Alpha Capital Group — https://alphacapitalgroup.uk/
 - AUTO: Expert Advisors supported
@@ -1572,7 +1572,7 @@
 - AUTO: If the system doesn’t detect a stop-loss, it may automatically close your trade.
 - AUTO: It’s not personal; it’s just the algorithm doing its job.
 - AUTO: 💡 Trader Pro tip:  If you’re using automation, test your EA in a demo first to ensure it places visible SLs correctly.
-- AUTO: Running your EA on a VPS for uptime and latency
+- AUTO: Running your EA on a VPS, once support has approved it
 - AUTO: Logging in from five countries in 24 hours (CTI’s compliance bots will assume you’ve been cloned)
 - AUTO: It supports Expert Advisors, custom indicators, and advanced charting.
 - AUTO: If your automation runs on MQL5, this is your playground.
@@ -1605,35 +1605,33 @@
 - AUTO: Use platform alerts or automation to lock you out.
 
 ## Crypto Fund Trader — https://cryptofundtrader.com/faq
-- AUTO: high-frequency trading, tick scalping, latency arbitrage, or any strategy that does not reflect real market
-- AUTO: may be manually closed.
-- AUTO: Disconnecting or modifying the API
-- AUTO: Disconnecting, modifying, altering, or interfering with the assigned API connection is strictly prohibited.
-- AUTO: Any attempt to disconnect or modify the API connection may result in immediate account suspension.
-- AUTO: High-Frequency Trading
-- AUTO: High-frequency trading is not allowed.
-- AUTO: This includes using programs, algorithms, bots, or automated systems
-- AUTO: Tick scalping is not allowed.
-- AUTO: Tick scalping is prohibited whether performed manually or through an Expert Advisor, bot, script, or
-- AUTO: This includes the use of bots, Expert Advisors, or automated systems
-- AUTO: Prohibited strategies include, but are not limited to, news scalping EAs, arbitrage EAs, multi-account
-- AUTO: reverse trading EAs, or any similar system designed to exploit the platform or data feed.
-- AUTO: How to create an account and connect the API key
-- AUTO: API Key must be generated and connected to the Crypto Fund Trader dashboard.
-- AUTO: The API Key must remain active and unchanged throughout the entire evaluation period.
-- AUTO: Important information about API keys
-- AUTO: Once an API Key and sub-account are connected to the evaluation, they must not be edited, deleted, or
-- AUTO: Doing so will result in the automatic invalidation of the evaluation account.
-- AUTO: If any trades remain open, they may be manually closed.
-- AUTO: activity will be manually reviewed by our team.
-- AUTO: may be manually closed.
-- AUTO: Is copy trading allowed in Break accounts?
-- AUTO: Copy trading between different traders, third parties, groups, or unrelated accounts is prohibited.
-- AUTO: Copy trading or coordinated activity is not allowed in the Final Stage.
-- AUTO: Is copy trading allowed in Ascend accounts?
-- AUTO: Copy trading between Ascend accounts is prohibited.
-- AUTO: If copy trading or coordinated activity is detected, Crypto Fund Trader may withhold or revoke the
-- AUTO: may be manually closed.
+- AUTO: #��`�_Ի�$ �7op�?�a���`0�O�W�o7:;�}�TU�i �zwwr�o������.}� C��� ��Wmlo#������W���Ɔ~���k���F���oR�qdo�0�� R( �����J /���>F����FacI�~��@�Z�Ea���ס�Ա���N ��h\��-���v�� }m"� Vk������@� 
+- AUTO: ��������g+~bPO���pv��?=�Ï�=����ߪP�IOuBۙN��Q� -cOr�R��~ޠ4jeQ�[Q&eA��ٔ�(晓F�jF�� 1a �ƥ{]�� 3v���߹��3����0 m?-c��(�Do�ZfyN%�ڴ�� O�9��ff�6?d34S���� 5:&����u�b���kݎ}�eP�DGg` n�.�DS�7�.��a�E`�!5q��Յ�x؉�(�m��� ��\ɖ�� Z�J5����k3��G��G����l���. X ��d�p�{�(�\�� ��N|_���4��r߻�
+
+## Crypto Fund Trader — https://cryptofundtrader.com/privacy-policy/
+- AUTO: /�H��C>���� n[���l&J�"�3��Y0�bA�gC9�,�����U`Y����-�e�ʙ1a�}�E���x�������+��N��傶J5S ˌ2�YƏU��8�©�d�9������2⸋��u�������Ԍ�Me�kp���m�q 5��o�� ���(�EA�m������;�܌�v�� �A�y��ޑ���l�C.�P����5Ұ�ÆZ�!~+�(*�{ ���K?ձe~����(�� ��������9KӓKh�N'm%,*�y�X
+
+## Crypto Fund Trader — https://cryptofundtrader.com/terms-and-conditions/
+- AUTO: API Key and Subaccount Setup on Bybit Evaluations
+- AUTO: 3.3.1 Clients taking evaluations via Bybit must provide a dedicated API Key and Subaccount at the time of
+- AUTO: This API Key and Subaccount must remain unchanged throughout the entire evaluation process.
+- AUTO: 3.3.2 If the user deletes, modifies, or replaces their API Key or Subaccount at any time, the evaluation account
+- AUTO: will be automatically invalidated and closed.
+- AUTO: 3.3.3 If the API Key expires, the evaluation account will be marked as pending activation until a new valid API
+- AUTO: 3.3.5 The same API Key or Subaccount may not be reused across multiple evaluations.
+- AUTO: linked to a unique and exclusive Subaccount and API Key.
+- AUTO: these activities are carried out automatically without any kind of consent, consultation, or approval on your
+- AUTO: or symbol bans, prohibitions or limitations on VPS/VPN or remote access and anti-copy-trading controls.
+- AUTO: other things, copying ideas from other traders and analysts and copying trade signals from any type of trading
+- AUTO: IN ASCEND ACCOUNTS, copy trading is strictly prohibited, whether between a
+- AUTO: manually, via signals, or through automation.
+- AUTO: IN BREAK ACCOUNTS, copy trading is permitted only during the Evaluation phase and
+- AUTO: Copy trading, coordinated trading, mirrored trading, or substantially similar trading activity
+- AUTO: Copy trading or coordinated trading activity is not permitted on Break Final Stage accounts,
+- AUTO: If prohibited copy trading or coordinated activity is detected, the Provider reserves the right
+- AUTO: Once you complete the Break Evaluation without breaching any applicable rules, your account and trading activity will be manually reviewed by our team.
+- AUTO: normally automatically renewed each year.
+- COUNTRY: country or in any manner prohibited by applicable laws, restrictions, or regulations.
 
 ## DayTraders — https://daytraders.com/
 - AUTO: Payouts Automated review systems
@@ -1710,9 +1708,6 @@
 - AUTO: ⚠️ Note: Auto liquidation times do not adjust automatically for daylight saving or standard time.
 - AUTO: You must update it manually as needed.
 
-## DayTraders — https://daytraders.com/help/articles/17703965-arctrader-platform-overview
-- AUTO: Copier : copy trades from a leader account to follower accounts.
-
 ## DayTraders — https://daytraders.com/help/articles/17703976-understanding-your-rtrader-pro-column-breakdown
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro
 
@@ -1758,7 +1753,6 @@
 - AUTO: It supports market orders, limit orders, stop orders, modifications, cancellations, and OCO brackets — all replicated automatically with sub-millisecond latency.
 - AUTO: Change limit, stop, or quantity — followers update automatically
 - AUTO: Select a leader account — the leader is automatically excluded from the follower list.
-- AUTO: Automation, AI and Trade Copiers
 
 ## DayTraders — https://daytraders.com/help/articles/17704039-disabling-alerts-and-pop-ups-in-rtrader-pro
 - AUTO: Disabling Alerts and Pop-Ups in RTrader Pro | DayTraders.com Help Center Copyright (c) 2023, Intercom, Inc.
@@ -1991,6 +1985,7 @@
 - AUTO: This is an automatic process, and you will receive a new account within 60-120 minutes after the failure.
 
 ## E8 Futures — https://helpfutures.e8markets.com/en/articles/15030237-friends-program
+- AUTO: Your friend benefits too: they get 5% off their first order with the code FRIEND5 , applied automatically through your link.
 - AUTO: Any credits you have collected are automatically deducted from the total price of the Challenge at checkout.
 - AUTO: Using bots, scripts, or bought or collected email lists
 
@@ -2121,13 +2116,13 @@
 
 ## Earn2Trade — https://www.earn2trade.com/blog/how-funded-trading-accounts-work/
 - AUTO: Some firms treat this as an automatic trigger for account failure, while others make you stop trading for the day and allow the evaluation to continue.
-- AUTO: During the Access evaluation and on Access LiveSim®, open positions are automatically closed at the applicable trading cutoff without failing the account.
-- AUTO: Open positions are automatically closed at the Access trading cutoff without failing the evaluation or LiveSim® account.
+- AUTO: During the Access evaluation and on Access LiveSim ® , open positions are automatically closed at the applicable trading cutoff without failing the account.
+- AUTO: Open positions are automatically closed at the Access trading cutoff without failing the evaluation or LiveSim ® account.
 
 ## Earn2Trade — https://www.earn2trade.com/blog/trailing-drawdown-explained/
 - AUTO: That doesn’t automatically make it better since the initial loss allowance, contract limits, daily loss rules, and other program conditions are still at play to determine how much risk you can take.
 - AUTO: A good day isn’t a reason to increase risk automatically.
-- AUTO: For example, the TCP25 track of the Trader Career Path® has a $1,500 EOD drawdown, a $550 daily loss limit, and a 2-contract limit ( at Earn2Trade, the platform automatically enforces contract limits, so an order that would exceed the limit is blocked rather than causing a failure ).
+- AUTO: For example, the TCP25 track of the Trader Career Path ® has a $1,500 EOD drawdown, a $550 daily loss limit, and a 2-contract limit ( at Earn2Trade ® , the platform automatically enforces contract limits, so an order that would exceed the limit is blocked rather than causing a failure ).
 
 ## Earn2Trade — https://www.earn2trade.com/customer-support-policy
 - AUTO: Inquiries submitted via live chat, electronic mail, or messaging platforms may be initially processed or responded to by automated artificial intelligence (AI) systems.
@@ -3040,7 +3035,7 @@
 - COUNTRY: T365 Helps traders to pay in local currency especially traders from: Brazil, China, Colombia, Ecuador, Indonesia, India, Morocco, Malaysia, Nigeria, Philippines, Rwanda, Vietnam
 
 ## Finotive Futures — https://help.finotivefutures.com/en/articles/21-what-is-daily-drawdown
-- AUTO: Breaching it closes all open trades automatically at the end of day.
+- AUTO: If your equity reaches or falls below the Daily Drawdown level at any time, all open positions are closed automatically and trading is paused until the next Trading Day.
 
 ## Finotive Futures — https://help.finotivefutures.com/en/articles/29-is-automated-trading-allowed
 - AUTO: Is Automated Trading Allowed?
@@ -3308,13 +3303,10 @@
 - AUTO: To get more details regarding Copy-Trading,  click here
 - AUTO: Tick scalping refers to a trading strategy where traders aim to profit from small price fluctuations by executing a high volume of trades within a short time frame.
 - AUTO: At FundedNext, limitations have been imposed on tick scalping as a result of its capacity for market manipulation and disruptive trading practices.
-- AUTO: Example: A tick scalper uses automated trading algorithms to scalp ticks on instruments.
 - AUTO: Consequences of Tick Scalping Violations
 - AUTO: Depending on the severity of the violation, a Tick Scalping violation may result in immediate Account Termination or Permanent Termination from the Platform, with the Performance Reward or Refund denied or adjusted accordingly.
-- AUTO: For example, a trader might continuously open consecutive "Buy" positions on a specific asset despite volatile market fluctuations or a clear downward trend, ignoring technical signals in the hope that a single market reversal will cover their exposure.
 - AUTO: Note : If a trader receives a warning for hyperactivity and later engages in HFT (or vice versa), this may result in a more severe penalty, including account suspension.
 - AUTO: Warnings are cumulative, and the system may immediately suspend accounts in cases of extreme or repeated Hyperactivity or HFT that causes major strain on our servers.
-- AUTO: This includes external traders, trading groups, or automated services operated by another party on behalf of the account holder.
 - AUTO: Does FundedNext allow HFT (High-Frequency Trading)?
 - AUTO: Is scalping allowed in FundedNext?
 - AUTO: Is tick scalping legal?
@@ -3325,11 +3317,6 @@
 - AUTO: Is scalping allowed in FundedNext?
 - AUTO: Is tick scalping legal?
 - COUNTRY: Are any countries restricted on FundedNext CFDs?
-
-## FundedNext Futures — https://fundednext.com/aml-policy
-- AUTO: In adherence to the legal obligations, a meticulous manual approval process is diligently undertaken for each transaction, employing the principles of due diligence.
-- AUTO: Within GrowthNext F.Z.E., a distinct and dedicated risk management unit exists, tasked with the meticulous manual examination of individual client profiles.
-- AUTO: conducts a meticulous manual review and approval of each transaction, applying the principles of due diligence.
 
 ## FundedNext Futures — https://fundednext.com/cfd-challenge-terms
 - AUTO: Risk Controls; Automatic Restrictions; Platform Integrity
@@ -3348,13 +3335,6 @@
 - AUTO: Without limitation, prohibited patterns may include excessive one-sided exposure, repeated "all-in" bets, grid trading, tick scalping, unrealistic order patterns, artificial trade fragmentation, account rolling, abusive patterns, or any comparable pattern which the Provider reasonably determines to be inconsistent with the evaluation purpose and indicative of abuse, manipulation, or circumvention.
 - AUTO: The Customer must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
 - AUTO: The Provider may apply measures, including through automated or manual systems, it deems appropriate to protect programme integrity, including warnings, restrictions, suspensions, profit adjustments, disqualification, termination, denial of progression, and permanent bans, and/or the withholding, suspension, adjustment, reversal, denial, or set-off of any Performance Reward.
-
-## FundedNext Futures — https://fundednext.com/cookie-policy
-- AUTO: Most browsers automatically accept cookies by default.
-- AUTO: Enabling these cookies is automatic and cannot be turned off, as they are necessary for the operation of the Website.
-- AUTO: In the case of automated processing based on your consent or performance of the contract, you have the right to receive the data in a structured, commonly used and machine-readable format and to have them transmitted by us to another personal data controller.
-- AUTO: Right not to be the subject of automated decision-making
-- AUTO: Except where processing is necessary for entering into, or performance of, a contract, where this is permitted by applicable law, or based on your express consent, you have the right not to be the subject of any decision which is based solely on automated processing, including profiling, which produces legal effects concerning you or similarly affects you to a significant extent.
 
 ## FundedNext Futures — https://fundednext.com/futures-challenge-terms
 - AUTO: Upon reaching or exceeding the applicable Maximum Loss Limit (MLL) or Daily Loss Limit (DLL), FundedNext reserves the right to automatically restrict trading activity on the affected account for a certain period of time or indefinitely.
@@ -3392,33 +3372,6 @@
 - AUTO: They should also avoid any activities that may cause financial or other harm to The Provider, such as over-leveraging, over-exposure, making one-sided bets, grid trading, tick scalping, or account rolling.
 - AUTO: 2.1.8 Engaging in copy trading, where trades mimic or replicate the trading activities of other traders or entities without prior authorization, is prohibited for the Provider.
 - AUTO: Should any ambiguity or question regarding intent or interpretation arise, it shall be resolved in a neutral manner and not automatically against the drafting party.
-
-## FundedNext Futures — https://fundednext.com/terms-of-service
-- AUTO: Participation in one modality (for example, CFDs) does not automatically grant the right of access, eligibility, phase migration, benefits or Performance Rewards in another modality (for example, Futures), unless expressly indicated by the Provider.
-- AUTO: The User may not allow third parties to operate the Account on their behalf, nor use account management services, credential sharing, third-party identities, bots, scripts or automated systems not expressly authorised by the Provider.
-- AUTO: To preserve the integrity of the Services and prevent abuse, the Provider may impose limits on the number of Orders/Accounts that a User may purchase, maintain or operate, including on the basis of reasonable linkage indicators (for example, related accounts, common control, shared payment methods, same residence, IP address, device or other connection signals).
-- AUTO: The Provider may supplement, detail and clarify the Trading Rules through FAQs, guides, manuals, operational notices and communications on the Platform, provided that such supplements do not contradict the contractual core of the purchased product.
-- AUTO: (h) Copy Trading; Mirroring; Signal Following (Without Authorisation).
-- AUTO: Copy trading, mirroring, signal following, trade replication or any substantially similar activity (whether manual or automated) is prohibited unless expressly authorised in writing by the Provider and permitted under the applicable programme rules.
-- AUTO: For the avoidance of doubt, any replication of another person's trading activity, or systematic execution of trades based primarily on external signals, shared instructions, or third-party trade streams, may be treated as prohibited copying/mirroring.
-- AUTO: The User must not sell, assign, lease, sublicense, share credentials, grant remote access, permit use by third parties, or use account management services, unauthorised copy trading, "passing services", or any third-party management arrangement (whether paid or unpaid).
-- AUTO: This includes use of VPNs, proxies, emulators, device spoofing, automation intended to circumvent controls, or any similar method.
-- AUTO: (m) Unauthorised Automation; HFT; Mass-Order Behaviour; Platform Overload.
-- AUTO: The User must not use bots, scripts, algorithms, software, AI agents, or automated methods not expressly authorised by the Provider.
-- AUTO: Even where certain tools may be permitted under programme rules, the User must not use automation, high-frequency execution, mass-order behaviour, or mass data entry intended to manipulate platform behaviour, overload systems, interfere with monitoring, degrade performance, or create an unfair advantage.
-- AUTO: Without limitation, prohibited patterns may include excessive one-sided exposure, repeated "all-in" bets, grid trading, tick scalping, unrealistic order patterns, artificial trade fragmentation, account rolling, or any comparable pattern which the Provider reasonably determines to be inconsistent with the evaluation purpose and indicative of abuse, manipulation, or circumvention.
-- AUTO: The User must not interfere with, disrupt, probe, scan, test, or compromise the security, stability, or integrity of the Website, Platform, or any Provider or Third Party systems, and must not introduce malware, bots, harmful code, or perform any action that could impair or degrade operations.
-- AUTO: In making such determinations, the Provider may take into account, without limitation, trading records, account activity, device and access data, payment records, technical indicators, compliance findings, antifraud signals, account linkage analysis, behavioural patterns and any other information the Provider reasonably considers relevant.
-- AUTO: The mere achievement of numerical targets, performance parameters or positive results in Simulated Trading does not, in itself, create an automatic entitlement to any Performance Reward.
-- AUTO: (c) engaging in scraping, crawling, harvesting, data mining or using robots, scripts or automated systems to access the Website/Services, extract data, circumvent rules, test limits, exploit latencies or manipulate evaluations — except for the use of automation (EAs/algorithms) only when expressly permitted by the Trading Rules and within the authorised platform;
-- AUTO: Such changes shall not create an automatic right to indemnification, refund or compensation for the User, except where mandatory laws provide otherwise.
-- AUTO: (e) application of enforcement measures, automatic blocks, invalidations, restrictions, corrections or adjustments arising from breach of these Terms, the Trading Rules, the Programme Parameters, compliance policies or legal requirements;
-- AUTO: (e) exploitation of technical failures, latency, feed inconsistencies, prohibited automation, prohibited arbitrage or any Prohibited Conduct;
-- AUTO: The Provider may adopt cumulative and progressive measures, including partial suspension, automatic blocks, functional restrictions and permanent termination.
-- AUTO: Termination alone shall not create any automatic right to refund, compensation or Performance Reward payment, unless expressly provided in an applicable specific policy or required by mandatory law.
-- AUTO: The User understands and accepts that the Provider may use automated systems and tools incorporating artificial intelligence to support the operation, monitoring, and technical support of the Services.
-- AUTO: Unless unequivocally proven otherwise, Formal Notices sent by e-mail shall be deemed received on the date and time of sending, according to the sender's electronic records, provided that no automatic permanent delivery failure message ("hard bounce") is generated.
-- COUNTRY: "Restricted Jurisdictions" means any country, territory, jurisdiction, locality or category of persons in respect of which the Provider does not offer or restricts access to one or more Services (including specifically CFDs and/or Futures products), for regulatory, compliance, sanctions, risk mitigation, Third Party requirements (including PSPs), or commercial decision reasons.
 
 ## FundedNext Futures — https://helpfutures.fundednext.com/en/collections/19234504-fundednext-futures-trading-platform-faq
 - AUTO: How to use ATM (Automated Trading Module)?
@@ -4600,6 +4553,7 @@
 
 ## MyFundedFutures — https://help.myfundedfutures.com/en/articles/8528337-connecting-to-different-platforms-at-mffu
 - AUTO: Activate Live Data : Once the agreement is signed, your trading account will automatically update, granting you access to live market data.
+- AUTO: Copy Trading at MyFundedFutures
 
 ## MyFundedFutures — https://help.myfundedfutures.com/en/articles/8694840-balancing-freedom-and-responsibility-consistency-for-sim-funded-pro-accounts-at-mffu
 - AUTO: Steering Clear of Dollar-Cost Averaging and High-Frequency Trading : Unless these strategies align with your goals, focus on an approach that matches your risk tolerance and trading style.
@@ -6448,15 +6402,15 @@
 - AUTO: Can I do Copy trading?
 - AUTO: Can I use EAs/cBots or Indicators?
 
+## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/2-phases-wall-street-ultra-u4z2jt/
+- AUTO: Can I do Copy trading?
+- AUTO: Can I use EAs/cBots or Indicators?
+
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/can-i-do-copy-trading-183u0mz/
 - AUTO: Can I do Copy trading?
 - AUTO: Can I use EAs/cBots or Indicators?
 
 ## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/can-i-use-eascbots-or-indicators-lzox7o/
-- AUTO: Can I do Copy trading?
-- AUTO: Can I use EAs/cBots or Indicators?
-
-## WSFunded (CFD plan) — https://faq.wsfunded.com/en/article/how-can-i-request-my-payment-6gpg7o/
 - AUTO: Can I do Copy trading?
 - AUTO: Can I use EAs/cBots or Indicators?
 

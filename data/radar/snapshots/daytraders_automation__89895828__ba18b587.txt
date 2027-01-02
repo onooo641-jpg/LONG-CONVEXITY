@@ -117,7 +117,7 @@ Connect BookMap to Rithmic
 Connecting Finamark to Rithmic
 Connect WealthCharts to Rithmic
 Connecting Quantower to Rithmic
-Connecting VolFix to Rithmic
+Supported Platforms
 On this page
 Connecting Your Rithmic Account Directly to ATAS
 Connecting Your Rithmic Account to ATAS via RTrader Pro

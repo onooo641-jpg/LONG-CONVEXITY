@@ -117,7 +117,7 @@ Pro
 موثوقة وفعّالة لمتداولينا.
 {
 if (typeof Odometer === 'undefined') {
-$refs.odometer.textContent = '24,703,265.94'
+$refs.odometer.textContent = '24,703,376.23'
 return
 }
 odometer = new Odometer({
@@ -133,7 +133,7 @@ if (! odometer) {
 return
 }
 odometer.options.formatFunction = null
-odometer.update(24703265.94)
+odometer.update(24703376.23)
 }"
 class="text-center text-4xl font-medium 2xl:text-[40px]"
 >

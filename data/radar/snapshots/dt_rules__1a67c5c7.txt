@@ -29,7 +29,7 @@ Affiliate Program
 Agreements and Disclaimers
 All Collections Trading Rules and Guidelines Trading Hours, Holidays and Overnight Positions Trading Hours, Holidays and Overnight Positions
 When the trading day starts and ends, how holidays are handled, and the rules for overnight positions, auto-liquidation and news.
-Updated today
+Updated yesterday
 Copy for LLM
 The trading day runs from 6:00 PM ET to 4:59 PM ET the next day. Sunday's 6:00 PM ET session counts as part of Monday.
 Market close and holidays

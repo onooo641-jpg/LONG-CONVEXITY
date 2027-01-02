@@ -96,9 +96,9 @@ Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Rea
 Related Articles
 Connecting to Rithmic Services
 Connect WealthCharts to Rithmic
-Troubleshooting Issues with Onyx
 Onyx Platform FAQ (Rithmic-Powered)
 How to Log In to Onyx v3
+Connecting VolFix to Rithmic
 On this page
 Step 1: Create Your Onyx Profile
 Step 2: Add Your Rithmic Connection

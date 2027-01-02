@@ -1,5 +1,5 @@
 SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets Classic Markets (Forex, Commodities, Indices, Energies) Futures Market NQ, ES, GC and more Perpetuals 24/7 (Hyperliquid) BTC, Gold, Oil, Nasdaq, Nvidia
-Products How it works Payouts FAQ Christmas
+Products How it works Payouts FAQ
 Log in Get Started
 Stop gambling. Get paid to trade with discipline.
 Trade 300+ markets — crypto, stocks, futures, commodities, indices and forex. Simple guardrails, transparent payouts.
@@ -17,13 +17,13 @@ USDCHF 0.8747 +0.00%
 AUDUSD 0.64704 +0.00%
 USDCAD 1.44672 +0.00%
 NZDUSD 0.53215 +0.00%
-BTCUSD 49,537.37 +0.23%
-ETHUSD 1,614.78 +0.67%
-BNBUSD 464.53 +0.06%
-XRPUSD 0.7477 +0.47%
-SOLUSD 60.74 +0.75%
-ADAUSD 0.12661 +0.96%
-DOGEUSD 0.04654 +0.39%
+BTCUSD 46,994.34 +0.21%
+ETHUSD 1,525.89 +0.18%
+BNBUSD 447.62 +0.20%
+XRPUSD 0.7194 +0.56%
+SOLUSD 57.61 +0.24%
+ADAUSD 0.11821 +0.42%
+DOGEUSD 0.04396 +0.80%
 WTI 80.641 +0.00%
 BRENT 92.04 +0.00%
 SP 7,251.90 +0.00%
@@ -38,13 +38,13 @@ USDCHF 0.8747 +0.00%
 AUDUSD 0.64704 +0.00%
 USDCAD 1.44672 +0.00%
 NZDUSD 0.53215 +0.00%
-BTCUSD 49,537.37 +0.23%
-ETHUSD 1,614.78 +0.67%
-BNBUSD 464.53 +0.06%
-XRPUSD 0.7477 +0.47%
-SOLUSD 60.74 +0.75%
-ADAUSD 0.12661 +0.96%
-DOGEUSD 0.04654 +0.39%
+BTCUSD 46,994.34 +0.21%
+ETHUSD 1,525.89 +0.18%
+BNBUSD 447.62 +0.20%
+XRPUSD 0.7194 +0.56%
+SOLUSD 57.61 +0.24%
+ADAUSD 0.11821 +0.42%
+DOGEUSD 0.04396 +0.80%
 WTI 80.641 +0.00%
 BRENT 92.04 +0.00%
 SP 7,251.90 +0.00%
@@ -280,7 +280,7 @@ A device, an internet connection, and a trading strategy. Select your account si
 How can I start earning?
 Pass the SimFi™ Challenge by hitting the profit target while staying within the guardrails. Once you reach the SimFi™ Performance Account stage and meet the payout conditions, you can request payouts based on your validated performance data.
 Where is your proof?
-$83M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 44,020+ traders is open - ask anyone who has been through the process.
+$83M+ in payouts processed since 2021, verified independently on PropFirmMatch, and PayoutJunction. Our Discord community of 44,033+ traders is open - ask anyone who has been through the process.
 Get in contact with us directly from this site with our live customer support or at our help center
 Quick links
 Challenges

@@ -1,4 +1,4 @@
-Trailing Drawdown Explained: Prop Firm Rules (2026)
+Trailing Drawdown Explained: Prop Firm Rules (2027)
 Blog
 Home
 Funded Trader Guide
@@ -24,24 +24,24 @@ Viktor Tachev
 ·
 November 24, 2026
 ·
-Updated December 7, 2026
+Updated January 1, 2027
 ·
 13 min read
 Last verified: December 2026
-TL;DR: A trailing drawdown caps how much a funded or evaluation account can lose as equity grows: EOD drawdown updates only at market close, whereas intraday trailing drawdown moves in real time with open profits. On Earn2Trade Access , only EOD drawdown applies—with no separate daily loss limit, a one-time 60-day payment, and a $0 activation fee.
+TL;DR: A trailing drawdown caps how much a funded or evaluation account can lose as equity grows: EOD drawdown updates only at market close, whereas intraday trailing drawdown moves in real time with open profits. On Access , only EOD drawdown applies—with no separate daily loss limit, a one-time 60-day payment, and a $0 activation fee.
 Drawdown is the maximum amount an evaluation or funded trading account can lose before the account fails. There are different types of drawdowns. An intraday trailing drawdown, for example, is a dynamic risk-management rule that moves up as your account reaches new highs during the trading session. A static drawdown, on the other hand, keeps your maximum allowable loss fixed at a certain level and never moves. A trailing end-of-day (EOD) drawdown updates based on your closing balance.
-The drawdown is among the most important rules determining whether one can keep trading or their attempt ends. In fact, Earn2Trade internal data from more than 15,000 failed accounts shows that the drawdown and daily loss limit together account for over 90% of recorded failures.
+The drawdown is among the most important rules determining whether one can keep trading or their attempt ends. In fact, Earn2Trade ® internal data from more than 15,000 failed accounts shows that the drawdown and daily loss limit together account for over 90% of recorded failures.
 However, drawdown is just one of a number of rules that prop firms have in place, and understanding how they work and how to stay compliant is critical for one’s funded trading performance. This guide covers everything you need to know about drawdown, daily loss limits, consistency, and other common rules across the prop trading industry.
 Table of Contents Show Hide What is drawdown in trading?
 The three types of prop firm drawdown Intraday trailing drawdown
 End-of-day trailing drawdown
 Static drawdown
 The daily loss limit: an equally crucial rule
-The consistency rule: demonstrating sustainable performance At Earn2Trade
+The consistency rule: demonstrating sustainable performance At Earn2Trade®
 Other rules that can end an evaluation
-Why most traders fail: Insights from Earn2Trade internal data
+Why most traders fail: Insights from Earn2Trade® internal data
 How to trade within the rules
-How drawdown works at Earn2Trade
+How drawdown works at Earn2Trade®
 Frequently asked questions
 What is drawdown in trading?
 In trading, drawdown describes a decline in equity, account balance, or asset price from a previous high to a subsequent low. It measures the drop from peak to trough in dollars or as a percentage. For example, if an account rises to $26,000* and later falls to $24,800*, the drawdown from the peak is $1,200. When measured in percentages, a 20% drawdown would require a 25% gain to recover.
@@ -91,18 +91,18 @@ A practical approach is to set your own daily stop below the firm’s limit. If 
 The consistency rule: demonstrating sustainable performance
 A consistency rule limits how much of your total profit can come from a single trading day or, in some programs, a single trade. The basic idea is to prevent a trader from reaching a target almost entirely through one unusually large result while producing little profit elsewhere. The consistency rule also aims to eliminate the role luck may play in one’s trading performance (e.g., a one-off big win).
 For example, suppose an evaluation has a $3,000 profit target and a 50% consistency threshold. If you have reached the target and your best day earned $1,800, that day represents 60% of your total profit. Even though you have already hit the original target, you need to earn $600 more to meet the firm’s consistency requirement.
-At Earn2Trade
-At Earn2Trade, the evaluation consistency rule requires that no single trading day account for more than 40% ( Access ) or 30% ( Trader Career Path® and The Gauntlet Mini™ ) of your total profit. Once you move to a funded trading account, there is no consistency rule.
-Take the TCP25 track of the Trader Career Path®, for example. It has a $1,750 profit target, and 30% of it equals $525. That means that if you stop at the target, no single day can have contributed more than $525 toward the required profit. If you earn $600 on one day, you haven’t necessarily failed the evaluation, but you would need to bring your total profit to at least $2,000 for that day’s result to represent no more than 30% of the total.
+At Earn2Trade ®
+At Earn2Trade ® , the evaluation consistency rule requires that no single trading day account for more than 40% ( Access ) or 30% ( Trader Career Path ® and The Gauntlet Mini™ ) of your total profit. Once you move to a funded trading account, there is no consistency rule.
+Take the TCP25 track of the Trader Career Path ® , for example. It has a $1,750 profit target, and 30% of it equals $525. That means that if you stop at the target, no single day can have contributed more than $525 toward the required profit. If you earn $600 on one day, you haven’t necessarily failed the evaluation, but you would need to bring your total profit to at least $2,000 for that day’s result to represent no more than 30% of the total.
 Other rules that can end an evaluation
-Drawdown and daily loss limits account for most failures according to Earn2Trade’s internal data, but they aren’t the only rules that can end an attempt.
+Drawdown and daily loss limits account for most failures according to Earn2Trade ® internal data, but they aren’t the only rules that can end an attempt.
 Contract limits, for example, restrict how many futures contracts you may hold for the particular account tier. Some firms’ programs increase the permitted position size as the account balance grows or reaches specified milestones.
 Trading-hour restrictions determine when you can open or hold positions. Some programs require traders to close positions before a market break or at a specified cutoff. Leaving an open position beyond the allowed time can become a rule violation, even if it is profitable.
 Depending on the firm, an evaluation or funded trading account may have minimum activity requirements or rules concerning how long an account can remain unused.
-Why most traders fail: Insights from Earn2Trade internal data
-At Earn2Trade, 8.89% of new subscriptions resulted in a passed evaluation in 2025 (Earn2Trade Exam Disclaimer).
-15,000+ failed accounts: 56% due to drawdown limit, 34% due to daily loss limit (Earn2Trade internal data) .
-Earn2Trade internal data across 15,000+ failed accounts shows that 90% of failures resulted from breaching two specific risk limits: 56.3% were tied to the drawdown limit and 34.3% to the daily loss limit. Another 2.3% failed because they traded outside approved hours. About 39% of failures were repeat attempts.
+Why most traders fail: Insights from Earn2Trade ® internal data
+At Earn2Trade ® , 8.89% of new subscriptions resulted in a passed evaluation in 2025 (Earn2Trade ® Exam Disclaimer).
+15,000+ failed accounts: 56% due to drawdown limit, 34% due to daily loss limit (Earn2Trade ® internal data) .
+Earn2Trade ® internal data across 15,000+ failed accounts shows that 90% of failures resulted from breaching two specific risk limits: 56.3% were tied to the drawdown limit and 34.3% to the daily loss limit. Another 2.3% failed because they traded outside approved hours. About 39% of failures were repeat attempts.
 In a nutshell, the rules that most often end an attempt are the limits that govern how much an account can lose overall and how much it can lose in a single day. So, even with a workable strategy, a trader can still fail by trading too large, continuing after a bad start, or not adjusting risk after a strong session.
 The 39% of failures coming from repeat attempts also deserve attention, as they highlight the importance of reviewing the process after a failed evaluation rather than simply buying another attempt and trading the same way. If the cause was excessive position size or a tendency to chase losses, a new evaluation fee won’t fix it.
 How to trade within the rules
@@ -110,23 +110,23 @@ The most important thing to help you avoid violating rules and risking your acco
 Start with position sizing. Before entering a trade, identify where the trade idea is invalidated and estimate the loss if the stop is hit. Then decide whether that loss is reasonable relative to the remaining drawdown room. If the position would consume a large share of your available buffer, reduce its size or skip the trade. CME Group’s risk-management guidance explains why a losing streak can erode an account faster than traders expect and why preset risk limits matter.
 Next, use a personal stop below the firm’s daily loss limit. Don’t plan to stop exactly at the official limit since trading costs, slippage , and changing unrealized profit or loss can make the final outcome different from the number you had in mind. Once you reach your personal stop, end the session rather than trying to win back the loss.
 Finally, be especially careful after a large winning day if your program uses a trailing intraday drawdown. A new high may move the loss floor upward, reducing the amount you can give back before breaching it. Consider lowering your position size or setting a tighter personal stop on the next session. A good day isn’t a reason to increase risk automatically.
-How drawdown works at Earn2Trade
-At Earn2Trade, the drawdown method depends on the stage and program, and the rules aren’t identical across every account. For example, evaluation and LiveSim® funded trading accounts use EOD drawdown where the floor adjusts upward based on positive account performance at the end of the day. Open equity losses are still considered when determining whether the minimum balance has been breached.
+How drawdown works at Earn2Trade ®
+At Earn2Trade ® , the drawdown method depends on the stage and program, and the rules aren’t identical across every account. For example, evaluation and LiveSim ® funded trading accounts use EOD drawdown where the floor adjusts upward based on positive account performance at the end of the day. Open equity losses are still considered when determining whether the minimum balance has been breached.
 Live funded trading accounts, by contrast, use a trailing drawdown. The floor rises dollar for dollar with positive account performance during the trading day until it reaches the starting balance, then stops rising.
-For example, the TCP25 track of the Trader Career Path® has a $1,500 EOD drawdown, a $550 daily loss limit, and a 2-contract limit ( at Earn2Trade, the platform automatically enforces contract limits, so an order that would exceed the limit is blocked rather than causing a failure ). The top tier of the Trader Career Path® ($200,000* for TCP25 and $400,000* for TCP50 and TCP100), on the other hand, uses a fixed drawdown ($194,000* and $388,000*, respectively), meaning the minimum balance is set from the beginning and doesn’t trail upward.
-For the exact definitions and program-specific drawdown details, see the Earn2Trade Help Center’s dedicated guide .
-The Trader Career Path® , Gauntlet Mini™ , and Access pages provide information on the rest of the risk rules and program requirements, such as contract limits, consistency rules, daily loss limits, and approved trading times (no overnight positions; all orders must be closed by 3:50 PM CT, and no trading is allowed until 5 PM CT; earlier cutoffs apply to some assets).
+For example, the TCP25 track of the Trader Career Path ® has a $1,500 EOD drawdown, a $550 daily loss limit, and a 2-contract limit ( at Earn2Trade ® , the platform automatically enforces contract limits, so an order that would exceed the limit is blocked rather than causing a failure ). The top tier of the Trader Career Path ® ($200,000* for TCP25 and $400,000* for TCP50 and TCP100), on the other hand, uses a fixed drawdown ($194,000* and $388,000*, respectively), meaning the minimum balance is set from the beginning and doesn’t trail upward.
+For the exact definitions and program-specific drawdown details, see the Earn2Trade ® Help Center’s dedicated guide .
+The Trader Career Path ® , Gauntlet Mini™ , and Access pages provide information on the rest of the risk rules and program requirements, such as contract limits, consistency rules, daily loss limits, and approved trading times (no overnight positions; all orders must be closed by 3:50 PM CT, and no trading is allowed until 5 PM CT; earlier cutoffs apply to some assets).
 Start Your Funding Evaluation
 Frequently asked questions
-Does a trailing drawdown ever stop trailing? It depends on the firm’s rules. Some trailing drawdowns stop moving once the floor reaches the starting balance, while others may use a different threshold or calculation. Confirm the point at which it stops, if any, before trading. At Earn2Trade, the trailing drawdown generally stops moving once it reaches the starting account balance. However, on Access LiveSim® accounts, the end-of-day drawdown locks at the starting account balance plus $100.
+Does a trailing drawdown ever stop trailing? It depends on the firm’s rules. Some trailing drawdowns stop moving once the floor reaches the starting balance, while others may use a different threshold or calculation. Confirm the point at which it stops, if any, before trading. At Earn2Trade ® , the trailing drawdown generally stops moving once it reaches the starting account balance. However, on Access LiveSim ® accounts, the end-of-day drawdown locks at the starting account balance plus $100.
 Illustrative example – not actual trading data:
-What is the difference between end-of-day and intraday trailing drawdown? An intraday trailing drawdown moves in real time as the account reaches new highs during the session. An end-of-day trailing drawdown updates based on the closing balance. That can give traders different amounts of room during an active session. Whether unrealized gains and losses factor into the drawdown calculation depends on the program. At Earn2Trade, open equity is considered, so unrealized losses count toward a breach.
-Does the daily loss limit reset each day? Yes. Many programs define the daily loss limit for each trading session, but reset times vary, so confirm the firm’s session boundary. Also, check whether it is based on realized losses, unrealized losses, commissions, or a combination. At Earn2Trade, the daily loss limit in Trader Career Path® and The Gauntlet Mini™ follows the CME trading day and is calculated on open equity in real time. Access has no daily loss limit.
+What is the difference between end-of-day and intraday trailing drawdown? An intraday trailing drawdown moves in real time as the account reaches new highs during the session. An end-of-day trailing drawdown updates based on the closing balance. That can give traders different amounts of room during an active session. Whether unrealized gains and losses factor into the drawdown calculation depends on the program. At Earn2Trade ® , open equity is considered, so unrealized losses count toward a breach.
+Does the daily loss limit reset each day? Yes. Many programs define the daily loss limit for each trading session, but reset times vary, so confirm the firm’s session boundary. Also, check whether it is based on realized losses, unrealized losses, commissions, or a combination. At Earn2Trade ® , the daily loss limit in Trader Career Path ® and The Gauntlet Mini™ follows the CME trading day and is calculated on open equity in real time. Access has no daily loss limit.
 What happens if I hit the drawdown? A breach typically ends the evaluation or triggers the consequences specified for the particular funded trading account. Don’t assume you can recover the balance by placing another trade. Check the firm’s liquidation and account-termination rules before trading.
 Is static drawdown better than trailing drawdown? Neither is universally better. Static drawdown keeps the floor fixed, while trailing drawdown can raise it as the account makes new highs. Which one suits your case depends on the strategy, the size of the loss allowance, and the other rules attached to the program.
 Do all prop firms have a consistency rule? No. Firms differ on whether they use a consistency rule, when it applies, and how they calculate it. Some apply it during evaluation, some apply additional conditions at the funded stage, and others don’t use one at all. Read the rules for the specific program rather than assuming that one firm’s policy applies across the industry.
 The takeaway: Drawdown rules are easier to respect when you know exactly how they are calculated, how much room remains, and what other limits apply at the same time. Before trading, check the drawdown method, daily loss limit, consistency rule, and trading-hour restrictions. Then size positions against the available risk room.
-* At Earn2Trade, evaluation and LiveSim® account balances are virtual; Live accounts use real capital.
+* At Earn2Trade ® , evaluation and LiveSim ® account balances are virtual; Live accounts use real capital.
 Trading involves substantial risk. Examples in this article are illustrative, and compliance with program rules doesn’t guarantee that an evaluation will be passed or that a trader will receive a payout. Payout eligibility and timing, where applicable, are subject to the firm’s current rules and review.
 Viktor Tachev
 Viktor has an MSc in Financial Markets and years of investing experience. His preferred instruments are ETFs, but he also maintains a portfolio of cryptocurrencies. Viktor loves to experiment with building data analysis and backtesting models in R. His expertise covers all corners of the financial industry, having worked as a consultant to big financial institutions, FinTech companies, and rising blockchain startups.

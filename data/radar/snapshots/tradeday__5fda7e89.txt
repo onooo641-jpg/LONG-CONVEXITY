@@ -76,7 +76,7 @@ TradeDay accounts connect through Tradovate (CQG data) or Rithmic, and you choos
 Who can trade
 Traders in most countries, including the United States and the United Kingdom, can trade with TradeDay. Citizens and residents of about 80 restricted countries can't open an account (the full list is in the Help Center ), new traders from Ukraine can't currently join, and traders in Germany or in Canada outside Ontario can trade Funded Sim but not Funded Live. Funded traders pass KYC and AML checks with a government ID and proof of address. Minimum age is 18.
 About TradeDay
-Traders rate TradeDay 4.6 on Trustpilot, and TradeDay has paid out more than $18M to funded traders. Common questions are answered on the TradeDay FAQ page and in the Help Center .
+Traders rate TradeDay 4.5 on Trustpilot, and TradeDay has paid out more than $18M to funded traders. Common questions are answered on the TradeDay FAQ page and in the Help Center .
 Support
 support@tradeday.com Available 24/7
 Address
@@ -99,8 +99,8 @@ Accessibility Statement
 Follow Us
 Excellent
 Based on 1000s of reviews
-4.6
-4.6
+4.5
+4.5
 4.8
 © 2026 TradeDay LLC. All rights reserved.  |  Terms of Use: By accessing TradeDay you agree to our Terms and Conditions.
 Permitted Products: Clients may only trade the permitted products listed on our website. TradeDay reserves the right to update this list at any time.

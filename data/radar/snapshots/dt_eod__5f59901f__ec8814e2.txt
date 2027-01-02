@@ -56,7 +56,7 @@ Related Articles
 EOD Drawdown
 S2F Drawdown
 Pro Account and S2F Rules (Simulated Funded)
-Evaluation Rules for All Accounts
 Spark Evaluation
+Spark Pro Account
 On this page
 How it works

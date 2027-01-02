@@ -24,7 +24,7 @@ Alisa Ambrukova
 ·
 December 1, 2026
 ·
-Updated December 25, 2026
+Updated January 1, 2027
 ·
 7 min read
 Last verified: December 2026
@@ -66,7 +66,7 @@ You must also place at least one trade every 7 calendar days to keep your accoun
 News trading is allowed, and all positions are automatically closed at the applicable trading cutoff.
 Need a fresh start? You can reset your evaluation to restore your starting balance and start a fresh 60-day evaluation period. Your Access reset price is locked at checkout as your initial amount paid minus $5 ($104–$364 at regular pricing), so any initial checkout discount carries over automatically (separate reset coupon codes do not apply).
 Throughout your evaluation, you get free access to our Beginner Crash Course, Level 1 CME Group market data (CME, CBOT, NYMEX, COMEX for non-professionals), and 8 free trading platforms across 4 data feeds (selected at checkout; your data feed cannot be switched after purchase):
-Rithmic (R|Trader Pro, Quantower, Finamark, Journalytix + 20+ compatible platforms)
+Rithmic (R|Trader Pro, Quantower, Finamark + 20 compatible platforms)
 NinjaTrader®/Tradovate (NinjaTrader®, Tradovate, TradingView via add-on)
 dxFeed (DeepCharts, Quantower, ATAS)
 BlackArrow (BlackArrow One)

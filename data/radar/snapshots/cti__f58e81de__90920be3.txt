@@ -75,7 +75,7 @@ By Martin Najat
 ·
 January 12, 2026
 ·
-Updated October 7, 2026
+Updated January 1, 2027
 ·
 8 min read
 Reading mode
@@ -128,13 +128,13 @@ The simple answer is a quick email to support before you begin, naming the EA yo
 Your EA stays yours. You keep it to your own accounts rather than sharing or renting it to other traders. Copying works outward from CTI: with a CTI account as the master, you can copy its trades to your other CTI accounts, your own broker account, or an account at another prop firm.
 Where your EA runs: VPS, devices and platform
 A VPS is a good home for an EA, and you can use one once support has approved it. Send a short email before you trade from it, and connect it directly rather than through a VPN, proxy or IP-masking service. The details are in our IP, VPS and device rules .
-You can use up to two devices: one PC or laptop and one mobile phone, kept the same from the challenge through to the funded account.
+You can use up to two devices: one PC or laptop and one mobile phone, kept the same from the challenge through to the funded account. If you need more than two, ask support for approval first.
 Then pick your platform. CTI offers MetaTrader 5 for traders outside the US, and Match-Trader for everyone, including US traders. EAs written in MQL5 are built for MetaTrader 5.
 If you would like to run your automation on Match-Trader, our support team will confirm your setup before you buy a challenge.
 Trading by hand and want help with sizing and stops?
 Our free MT5 Trade Manager handles position sizing and trade management inside the platform.
 Trading while you travel
-Your account comes with you when you travel. Before you go, email support with your travel dates, the destination country and a flight or hotel booking. That way, logging in from a new country and a new IP address is already expected, and your trading carries on without interruption.
+Your account comes with you when you travel. You don’t need to email us before you go. If we ask about your trip, send us proof of travel, such as a flight or hotel booking, and your trading carries on.
 The details are in our IP, VPS and device rules .
 If your EA runs on an approved VPS, it keeps trading from the same server while you are away.
 What your EA has to hit to get funded
@@ -212,6 +212,11 @@ CTI Payout Proof: Real Trader Success Stories & Timeline
 Any prop firm can promise a payout. What counts is that the money arrives. Here you can see how CTI pays, how…
 5 min read
 Keep reading
+Prop Trading
+City Traders Imperium Reviews: Is CTI Legit?
+Read real City Traders Imperium reviews from Trustpilot and Google. See what traders say about payouts, support and…
+5 min read
+Read More →
 CTI vs Prop Firms
 CTI vs Vest Markets: Direct Funding Compared
 CTI Direct Funding and the Vest Markets Instant account both skip the challenge. Here is how they compare…
@@ -220,11 +225,6 @@ Read More →
 Market News
 Weekly Market Sentiment – 27 December 2026
 A US-China trade truce lifted stocks into a quiet holiday week, while core PCE inflation hit a three-year…
-7 min read
-Read More →
-Market News
-Weekly Market Sentiment – 20 December 2026
-Gulf tanker attacks sent Brent crude up about 6% and US stocks rebounded from a midweek scare, while…
 7 min read
 Read More →
 Exit reading mode

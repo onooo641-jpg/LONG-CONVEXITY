@@ -76,7 +76,7 @@ As contas da TradeDay conectam-se via Tradovate (dados CQG) ou Rithmic, e você 
 Quem pode operar
 Traders na maioria dos países, incluindo Estados Unidos e Reino Unido, podem operar com a TradeDay. Cidadãos e residentes de cerca de 80 países restritos não podem abrir uma conta (a lista completa está na Central de Ajuda ), novos traders da Ucrânia não podem ingressar no momento, e traders na Alemanha ou no Canadá (fora de Ontário) podem operar no Funded Sim, mas não no Funded Live. Traders financiados passam por verificações de KYC e AML com um documento de identidade oficial e comprovante de residência. A idade mínima é de 18 anos.
 Sobre a TradeDay
-Os traders avaliam a TradeDay com nota 4,6 no Trustpilot, e a TradeDay já pagou mais de US$ 18 milhões a traders financiados. Perguntas comuns são respondidas na página de FAQ da TradeDay e na Central de Ajuda .
+Os traders avaliam a TradeDay com nota 4,5 no Trustpilot, e a TradeDay já pagou mais de US$ 18 milhões a traders financiados. As perguntas frequentes são respondidas na página de FAQ da TradeDay e na Central de Ajuda .
 Suporte
 support@tradeday.com Disponível 24/7
 Endereço
@@ -99,8 +99,8 @@ Declaração de Acessibilidade
 Siga-nos
 Excelente
 Com base em milhares de avaliações
-4,6
-4,6
+4,5
+4,5
 4,8
 © 2026 TradeDay LLC. Todos os direitos reservados. | Termos de Uso: Ao acessar a TradeDay, você concorda com nossos Termos e Condições.
 Produtos Permitidos: Os clientes só podem negociar os produtos permitidos listados em nosso site. A TradeDay reserva-se o direito de atualizar esta lista a qualquer momento.
