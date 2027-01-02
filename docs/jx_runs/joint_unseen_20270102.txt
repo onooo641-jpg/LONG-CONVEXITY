@@ -1,0 +1,10 @@
+2010-15: 803 trades, 52% clean; before scaling clean +0.143, messy -0.256 stops; winners x 1.07 / 1.12 -> +0.218 / -0.164
+2010-15 in the place of 2016-23 slow
+no,0.03,0.014,0.014,0.011,0.03       first year 2,620 (typical 2,145) | two years  5,849 | paid 64.1% | half of all paid by day 81, typical day 53 | by 45/60/90 24%/38%/53% | own cash 122.2 | below zero 38.6% | first payout 510
+L5,0.01,0.014,0.014,0.0155,0.05      first year 2,604 (typical 2,170) | two years  5,859 | paid 65.7% | half of all paid by day 77, typical day 52 | by 45/60/90 25%/40%/55% | own cash 122.4 | below zero 38.4% | first payout 382 | average -0.6%, typical +1.2%, two years +0.2%, paid +1.6%, half -4 days
+   OK
+2010-15 in the place of 2016-23 quick
+no,0.03,0.014,0.014,0.011,0.03       first year 3,025 (typical 2,527) | two years  6,613 | paid 65.8% | half of all paid by day 70, typical day 45 | by 45/60/90 33%/46%/58% | own cash 121.1 | below zero 37.5% | first payout 526
+L5,0.01,0.014,0.014,0.0155,0.05      first year 3,027 (typical 2,518) | two years  6,655 | paid 67.7% | half of all paid by day 66, typical day 45 | by 45/60/90 35%/47%/60% | own cash 121.1 | below zero 37.0% | first payout 382 | average +0.1%, typical -0.3%, two years +0.6%, paid +1.9%, half -4 days
+   OK
+PASS 

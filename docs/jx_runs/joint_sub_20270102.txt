@@ -1,0 +1,9 @@
+16-19 slow
+no,0.03,0.014,0.014,0.011,0.03       first year 2,451 (typical 2,180) | two years  5,536 | paid 70.7% | half of all paid by day 92, typical day 66 | by 45/60/90 19%/32%/49% | own cash 118.3 | below zero 31.5% | first payout 453
+L5,0.01,0.014,0.014,0.0155,0.05      first year 2,552 (typical 2,303) | two years  5,727 | paid 74.5% | half of all paid by day 81, typical day 64 | by 45/60/90 22%/35%/54% | own cash 116.6 | below zero 29.4% | first payout 382 | average +4.1%, typical +5.6%, two years +3.4%, paid +3.8%, half -11 days
+   OK
+20-23 slow
+no,0.03,0.014,0.014,0.011,0.03       first year 3,427 (typical 3,449) | two years  8,413 | paid 75.5% | half of all paid by day 81, typical day 65 | by 45/60/90 21%/36%/54% | own cash 114.2 | below zero 25.8% | first payout 464
+L5,0.01,0.014,0.014,0.0155,0.05      first year 3,501 (typical 3,526) | two years  8,575 | paid 77.8% | half of all paid by day 78, typical day 63 | by 45/60/90 23%/38%/57% | own cash 113.2 | below zero 24.8% | first payout 382 | average +2.2%, typical +2.3%, two years +1.9%, paid +2.3%, half -3 days
+   OK
+PASS (for information)

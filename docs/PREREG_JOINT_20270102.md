@@ -30,3 +30,17 @@ Nearest: **close at +5% and no new trade from +1% until the first payout; 1.4%; 
 ## JOINT-B: one version, judged once (written before its run; this breaks my sentence "if it fails, the whole family is closed", openly)
 **Why it is run all the same:** the choice limits had no room for the sampling error (with 4,000 histories about 0.4 points of chance and 1% of typical money), so an arm that is equal in 2024-26 could not pass them except by luck. The idea has not clearly failed, and the judgement registered above has not been run. Nothing is loosened: the arm is fixed (the one above, `L5,0.01,0.014,0.014,0.0155,0.05`), the **judgement marks above stay word for word**, the histories are fresh (3276-3291), and the unseen market 2010-15 must hold as well.
 **What counts as fail:** any mark missed in the judgement, the stress cases or the unseen market. Then the family is closed for good, without a further version, level or size.
+
+## Result of JOINT-B (2 Jan 2027): FAIL by two marks, both narrowly; not adopted, family closed for good
+Against today, same histories (`joint_judge_20270102.txt`, 16,000 a cell, repeated identically):
+| | average | typical | two years | paid within a year | half of all paid | typical day | own cash | below zero | mark |
+|---|---|---|---|---|---|---|---|---|---|
+| 2016-23 slow | +3.3% | +5.0% | +3.0% | +3.1 points | 86 -> 79 | 65 -> 64 | 116.5 -> 114.9 | 29.4 -> 27.7% | ok |
+| 2016-23 quick | +2.5% | +4.3% | +2.2% | +2.8 | 78 -> 72 | 58 -> 56 | 116.4 -> 114.8 | 28.8 -> 27.6% | ok |
+| 2024-26 slow | +0.7% | +0.6% | +0.6% | **+0.956 +- 0.079** (asked +1.0) | 70 -> 66 | 64 -> 63 | 102.3 -> 102.0 | 11.1 -> 10.9% | **missed** |
+| 2024-26 quick | +0.4% | +1.0% | +0.3% | +1.4 | 64 -> 59 | 57 -> 56 | 103.2 -> 102.0 | 11.8 -> 11.7% | ok |
+
+Over the four cells: average +1.7%, typical +2.7%, half of all paid 5.5 days sooner, paid +2.0 points (all four marks met). The first payout itself is smaller ($382 instead of $415 to $463), because it is taken at +5%.
+Stress (`joint_stress_20270102.txt`): five of six ok (average +0.3 to +6.1%, paid +1.0 to +3.8 points); **3% badly filled stops in 2024-26: average -1.1% (limit -1.0%)**, paid +0.7 points.
+Unseen market 2010-15 (`joint_unseen_20270102.txt`; 803 trades, winners scaled by 1.07 / 1.12): ok, average -0.6 / +0.1%, paid +1.6 / +1.9 points, 4 days sooner. 2016-19 and 2020-23 alone (`joint_sub_20270102.txt`): +4.1 / +2.2%, paid +3.8 / +2.3 points.
+**Reading:** the speed and the chance are real in every period (they follow from taking the payout at +5%), the money is about level in a strong market. The rule written before the run says that any missed mark closes it. So nothing changes in the settings; Jx is told the figures as what they are, a near miss.

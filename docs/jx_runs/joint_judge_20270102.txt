@@ -1,0 +1,18 @@
+16-23 slow 66
+no,0.03,0.014,0.014,0.011,0.03       first year 2,898 (typical 2,777) | two years  6,927 | paid 72.4% | half of all paid by day 86, typical day 65 | by 45/60/90 20%/34%/52% | own cash 116.5 | below zero 29.4% | first payout 463
+L5,0.01,0.014,0.014,0.0155,0.05      first year 2,993 (typical 2,916) | two years  7,133 | paid 75.4% | half of all paid by day 79, typical day 64 | by 45/60/90 22%/37%/56% | own cash 114.9 | below zero 27.7% | first payout 382 | average +3.3%, typical +5.0%, two years +3.0%, paid +3.1%, half -7 days
+   OK
+16-23 quick 66
+no,0.03,0.014,0.014,0.011,0.03       first year 3,377 (typical 3,239) | two years  7,841 | paid 73.0% | half of all paid by day 78, typical day 58 | by 45/60/90 27%/40%/56% | own cash 116.4 | below zero 28.8% | first payout 442
+L5,0.01,0.014,0.014,0.0155,0.05      first year 3,461 (typical 3,378) | two years  8,012 | paid 75.8% | half of all paid by day 72, typical day 56 | by 45/60/90 30%/43%/59% | own cash 114.8 | below zero 27.6% | first payout 382 | average +2.5%, typical +4.3%, two years +2.2%, paid +2.8%, half -6 days
+   OK
+24-26 slow 66
+no,0.03,0.014,0.014,0.011,0.03       first year 4,238 (typical 4,358) | two years 10,037 | paid 89.5% | half of all paid by day 70, typical day 64 | by 45/60/90 23%/43%/65% | own cash 102.3 | below zero 11.1% | first payout 432
+L5,0.01,0.014,0.014,0.0155,0.05      first year 4,267 (typical 4,383) | two years 10,101 | paid 90.5% | half of all paid by day 66, typical day 63 | by 45/60/90 24%/45%/66% | own cash 102.0 | below zero 10.9% | first payout 382 | average +0.7%, typical +0.6%, two years +0.6%, paid +1.0%, half -4 days
+   FAIL: paid
+24-26 quick 66
+no,0.03,0.014,0.014,0.011,0.03       first year 4,523 (typical 4,602) | two years 10,588 | paid 88.9% | half of all paid by day 64, typical day 57 | by 45/60/90 33%/48%/67% | own cash 103.2 | below zero 11.8% | first payout 415
+L5,0.01,0.014,0.014,0.0155,0.05      first year 4,540 (typical 4,649) | two years 10,615 | paid 90.3% | half of all paid by day 59, typical day 56 | by 45/60/90 35%/51%/70% | own cash 102.0 | below zero 11.7% | first payout 382 | average +0.4%, typical +1.0%, two years +0.3%, paid +1.4%, half -5 days
+   OK
+over the cells: average +1.7%, typical +2.7%, half of all paid -5.5 days, paid +2.0%
+FAIL: paid

@@ -1,0 +1,4 @@
+16-23 slow | histories of 60 that differ: today = plan C 0 | close at 3% then 1.55% = SAFEFIRST 0 | moved stop = GUARD 0 | 1.55% and no waiting = AFTERPAY 0
+16-23 quick | histories of 60 that differ: today = plan C 0 | close at 3% then 1.55% = SAFEFIRST 0 | moved stop = GUARD 0 | 1.55% and no waiting = AFTERPAY 0
+24-26 slow | histories of 60 that differ: today = plan C 0 | close at 3% then 1.55% = SAFEFIRST 0 | moved stop = GUARD 0 | 1.55% and no waiting = AFTERPAY 0
+24-26 quick | histories of 60 that differ: today = plan C 0 | close at 3% then 1.55% = SAFEFIRST 0 | moved stop = GUARD 0 | 1.55% and no waiting = AFTERPAY 0
