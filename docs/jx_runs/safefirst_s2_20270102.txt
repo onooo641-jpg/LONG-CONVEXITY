@@ -1,0 +1,33 @@
+16-23 slow 66: OK
+   today                              first year 2,886 (typical 2,746) | paid 72.4% | day typical  66, 1 in 10 after 129, average with the unpaid 256.6 | by 45/60/90 19%/33%/51% | own cash 116.4 | below zero 29.5% | two years  6,930 | first payout 467
+   close at +3%, 1.4%, then 1.55%     first year 2,913 (typical 2,812) | paid 77.4% | day typical  63, 1 in 10 after 123, average with the unpaid 220.6 | by 45/60/90 23%/38%/57% | own cash 114.1 | below zero 27.5% | two years  7,068 | first payout 225 | average +0.9%, typical +2.4%
+16-23 quick 66: FAIL: average
+   today                              first year 3,324 (typical 3,170) | paid 73.0% | day typical  59, 1 in 10 after 122, average with the unpaid 247.6 | by 45/60/90 26%/38%/55% | own cash 116.5 | below zero 28.7% | two years  7,817 | first payout 442
+   close at +3%, 1.4%, then 1.55%     first year 3,323 (typical 3,191) | paid 77.4% | day typical  56, 1 in 10 after 116, average with the unpaid 215.6 | by 45/60/90 30%/43%/61% | own cash 114.5 | below zero 27.7% | two years  7,886 | first payout 225 | average -0.0%, typical +0.6%
+24-26 slow 66: FAIL: average, two years, typical, paid
+   today                              first year 4,218 (typical 4,334) | paid 89.9% | day typical  63, 1 in 10 after 134, average with the unpaid 141.6 | by 45/60/90 23%/44%/65% | own cash 101.7 | below zero 10.6% | two years 10,121 | first payout 438
+   close at +3%, 1.4%, then 1.55%     first year 4,117 (typical 4,207) | paid 91.6% | day typical  60, 1 in 10 after 128, average with the unpaid 128.7 | by 45/60/90 25%/46%/68% | own cash 100.6 | below zero 10.5% | two years 10,037 | first payout 225 | average -2.4%, typical -2.9%
+24-26 quick 66: FAIL: average, two years
+   today                              first year 4,487 (typical 4,555) | paid 89.1% | day typical  57, 1 in 10 after 128, average with the unpaid 141.0 | by 45/60/90 34%/49%/68% | own cash 102.3 | below zero 11.6% | two years 10,618 | first payout 416
+   close at +3%, 1.4%, then 1.55%     first year 4,430 (typical 4,520) | paid 91.3% | day typical  53, 1 in 10 after 123, average with the unpaid 124.3 | by 45/60/90 37%/53%/71% | own cash 101.0 | below zero 11.2% | two years 10,589 | first payout 225 | average -1.3%, typical -0.8%
+typical on average -0.2% (not below 0), typical day on average -3.2 (at most -1)
+FAIL
+16-23 slow full: OK
+   today                              first year 3,450 (typical 3,465) | paid 75.4% | day typical  63, 1 in 10 after 123, average with the unpaid 234.0 | by 45/60/90 23%/37%/56% | own cash 114.4 | below zero 25.9% | two years  8,258 | first payout 485
+   close at +3%, 1.4%, then 1.55%     first year 3,479 (typical 3,546) | paid 80.2% | day typical  59, 1 in 10 after 119, average with the unpaid 199.8 | by 45/60/90 28%/42%/62% | own cash 112.1 | below zero 23.7% | two years  8,432 | first payout 225 | average +0.8%, typical +2.3%
+16-23 slow weak: OK
+   today                              first year 1,919 (typical 1,341) | paid 66.0% | day typical  72, 1 in 10 after 142, average with the unpaid 302.3 | by 45/60/90 14%/26%/43% | own cash 120.5 | below zero 37.4% | two years  4,594 | first payout 435
+   close at +3%, 1.4%, then 1.55%     first year 1,971 (typical 1,496) | paid 71.8% | day typical  70, 1 in 10 after 136, average with the unpaid 262.6 | by 45/60/90 18%/31%/49% | own cash 118.8 | below zero 35.7% | two years  4,735 | first payout 225 | average +2.7%, typical +11.5%
+16-23 slow stops: OK
+   today                              first year 2,746 (typical 2,492) | paid 70.0% | day typical  65, 1 in 10 after 127, average with the unpaid 271.5 | by 45/60/90 18%/32%/50% | own cash 118.4 | below zero 32.0% | two years  6,576 | first payout 485
+   close at +3%, 1.4%, then 1.55%     first year 2,729 (typical 2,511) | paid 75.2% | day typical  60, 1 in 10 after 121, average with the unpaid 234.2 | by 45/60/90 22%/38%/56% | own cash 116.8 | below zero 31.0% | two years  6,618 | first payout 225 | average -0.6%, typical +0.8%
+24-26 slow full: FAIL: average
+   today                              first year 5,148 (typical 5,342) | paid 91.5% | day typical  58, 1 in 10 after 122, average with the unpaid 126.3 | by 45/60/90 28%/49%/70% | own cash  99.9 | below zero 8.8% | two years 12,259 | first payout 462
+   close at +3%, 1.4%, then 1.55%     first year 5,032 (typical 5,184) | paid 93.0% | day typical  58, 1 in 10 after 119, average with the unpaid 114.6 | by 45/60/90 30%/51%/73% | own cash  98.7 | below zero 8.1% | two years 12,189 | first payout 225 | average -2.3%, typical -3.0%
+24-26 slow weak: OK
+   today                              first year 3,057 (typical 3,068) | paid 85.9% | day typical  70, 1 in 10 after 148, average with the unpaid 173.7 | by 45/60/90 21%/37%/57% | own cash 105.8 | below zero 15.7% | two years  7,348 | first payout 413
+   close at +3%, 1.4%, then 1.55%     first year 3,039 (typical 3,028) | paid 88.4% | day typical  66, 1 in 10 after 142, average with the unpaid 155.0 | by 45/60/90 23%/40%/60% | own cash 104.9 | below zero 15.6% | two years  7,356 | first payout 225 | average -0.6%, typical -1.3%
+24-26 slow stops: FAIL: average
+   today                              first year 3,854 (typical 3,884) | paid 89.0% | day typical  63, 1 in 10 after 134, average with the unpaid 147.1 | by 45/60/90 23%/43%/64% | own cash 102.4 | below zero 11.7% | two years  9,148 | first payout 438
+   close at +3%, 1.4%, then 1.55%     first year 3,692 (typical 3,696) | paid 90.4% | day typical  60, 1 in 10 after 128, average with the unpaid 135.8 | by 45/60/90 25%/46%/67% | own cash 102.4 | below zero 13.3% | two years  8,903 | first payout 225 | average -4.2%, typical -4.8%
+FAIL

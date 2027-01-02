@@ -20,3 +20,8 @@ The first payout itself becomes smaller (about 2 to 3% of the account x 80%); it
 **If it passes:** same rule at the ten other accounts whose second try is plan C (a separate registration), replay through the settings files, Windows test. No change of the bot itself: its function that closes at a level also runs on the funded account.
 
 Commands: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.safefirst_20270102 check | s1 | s2 L R1 R2 [main|stress]` -> `docs/jx_runs/safefirst_*_20270102.txt`
+
+## Result (2 Jan 2027)
+Checks: today = plan C, first half = LOCKC, second half = AFTERPAY, 0 of 240 histories differ each.
+**Stage 1** (`safefirst_s1_20270102.txt`): 7 of 8 arms meet every mark; chosen by the rule: close at +3%, 1.4%, then 1.55% (average +1.1%, typical +2.8%, paid 78.5% instead of 72.9%, own cash 115.0 instead of 117.5, years below zero 26.5 instead of 29.0%).
+**Stage 2: FAIL** (`safefirst_s2_20270102.txt`). 2016-23: average +0.9 / -0.0%, typical +2.4 / +0.6%, paid +5.0 / +4.4 points, typical day 3 sooner, cash and losing years lower. 2024-26: average **-2.4 / -1.3%**, typical -2.9 / -0.8%, paid +1.7 / +2.2 points, 3 to 4 days sooner. Full edge 2024-26 -2.3%, badly filled stops -4.2%. Closing early cuts the big winners, and in a strong market that costs more than the larger size brings back. Closed, no other level.

@@ -69,8 +69,8 @@ if __name__ == "__main__":
     if ARGS[0] == "s1":
         k, sd = int(ARGS[1]) if len(ARGS) > 1 else 1000, range(3243, 3247)
         A = [TODAY, *HALF, *ARMS]
-        r = many([(a, "16-23", False, "66", s, k // 2) for a in A for s in (*sd, *(x + 1000 for x in sd))])
-        y = {a: np.concatenate([r[a, "16-23", False, "66", s, k // 2] for s in (*sd, *(x + 1000 for x in sd))]) for a in A}
+        r = many([(a, "16-23", False, "66", s, k) for a in A for s in sd])
+        y = {a: np.concatenate([r[a, "16-23", False, "66", s, k] for s in sd]) for a in A}
         against(y, A)
         o, good = key(y[TODAY]), []
         for a in ARMS:
