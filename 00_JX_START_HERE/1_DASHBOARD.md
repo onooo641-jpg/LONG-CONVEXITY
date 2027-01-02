@@ -18,7 +18,7 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 | Below zero after a year | 30% | 12% |
 | Later years, failed accounts bought again, before card and payout fees | $5,058 a year | $5,578 a year |
 
-**You need $129 to $145:** about $62 for the first try with a 20% code (or $77), and $68 only if it fails and you reset within 7 days. That second payment is needed in 53 / 34 of 100 cases. Your card's dollar fee adds $1 to $4. If both tries fail, stop and [decide about a third one](#if-both-tries-fail).
+**You need $129 to $145:** about $62 for the first try with a 20% code (or $77), and $68 only if it fails and you reset within 7 days. That second payment is needed in 53 / 34 of 100 cases. Your card's dollar fee adds $1 to $4. If both tries fail, stop: a third one only if [your four conditions](#if-both-tries-fail) are met.
 
 **Chance to pass the challenge** (2016-23 / 2024-26): first try 63 / 77 in 100, with both tries 87 / 96 in 100. Passing isn't a payout yet: 71 / 88 in 100 are paid within a year.
 
@@ -193,6 +193,14 @@ Any route: if the money is there after 2 working days instead of 5, another +2.1
 - **A choice, not my advice:** three $5K accounts instead of two $10K, for the same $154. 86% / 96% get paid within a year instead of 74% / 88%, but the average first year is about a third lower ($1,955 / $2,350 instead of $2,843 / $3,703). It needs a $5K price of $52, which I only found on other websites.
 
 ### If both tries fail
+**Your decision, 2 January (made before the start): one third try, but only if all four are true.** Until then $154 stays the limit.
+1. Claude has checked every trade, and all were placed by the rule.
+2. The results are still normal bad luck: fewer than 15 losses in a row, and more than 8 wins once there are 60 clean trades. With 15 to 19 in a row, Claude first compares every trade with the backtest: a third try only if they match. With 20 in a row, or 7 or fewer wins in 60: stop.
+3. FundingPips' rules and price are still the same.
+4. The strategy is unchanged and you can afford to lose about $79 more ($232 in total).
+
+Not on the same day, and no fourth try.
+
 That happens in about 29% / 12% of the cases. Your plan then stops, at $154 or less. By the backtest a third try is worth it, but it takes more of your own money, so decide only if it happens:
 
 | After two failed tries | Your money at most | Paid within a year | Average first year |

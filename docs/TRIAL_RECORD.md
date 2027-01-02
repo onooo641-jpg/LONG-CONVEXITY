@@ -43,6 +43,6 @@ Winning or losing plays no part. Every line must be yes, otherwise pause and fin
 
 The 5 seconds and the two point limits are my limits, set from those 45 mornings and the four trades. Five trades cannot give a reliable cost estimate; 3.23 against 3.08 is only "nothing odd so far". No trial trade has been closed as a winner yet, so that part has been seen only in MT5 replays.
 
-**Money limit:** $154 in total, fees and the one reset included. No third try and no top-up before a payout has arrived.
+**Money limit:** $154 in total, fees and the one reset included. No top-up before a payout has arrived. A third try only after both have failed and only on the four conditions Jx set on 2 January (dashboard, "If both tries fail"); never a fourth.
 
 **Decision (2 January, before the trade):** buy on Tuesday 5 January if every line is yes, win or lose. The limits are fixed and are not loosened after the trade.
