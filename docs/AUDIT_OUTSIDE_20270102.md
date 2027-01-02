@@ -35,3 +35,6 @@ Scope of the audit: six files. It did not see the main simulator's rules, the se
 |---|---|---|
 | SEARCHLUCK kept days with up to 5 missing minutes | Only days with all 386 minutes; correction registered before the repeat | None from 2016 on (no such day existed): still 0 of 4,000. 2010-15 loses two days, same verdict |
 | The cash test looked at the final result, not at the highest sum paid in | `tests/test_handcheck.py` now adds up the cash book at every purchase and counts a payout only from the day it arrives; 3,000 histories, more than 300 of them buy again after a payout request. With the old limit the test fails | Own cash stays within $154.50 in all of them; first-year figures unchanged |
+
+## Fourth round (2 January): one point, right, fixed
+SEARCHLUCK checked only the closes of the 386 minutes; a missing high, low or open would have been filled with the close. Now open, high, low and close must all be there, nothing is filled in any more, and the program stops if a value is missing. The price file has none: 4,898,175 minutes, 0 missing values, 0 double minutes, no high below or low above its open or close. Repeat: every figure identical.
