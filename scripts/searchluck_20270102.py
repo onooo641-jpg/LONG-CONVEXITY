@@ -22,7 +22,7 @@ med = np.full(len(day), np.nan)
 for i in range(20, len(day)):
     med[i] = np.median(full[i - 20:i])
 use = (day < "2016-01-01") if OLD else (day >= "2016-01-01")
-use &= np.isfinite(med) & (np.isfinite(C).sum(1) > 380)                 # full sessions
+use &= np.isfinite(med) & np.isfinite(C).all(1)                         # all 386 minutes (correction 1; the first run allowed up to 5 missing)
 O, H, L, C, med = O[use], H[use], L[use], C[use], med[use]
 C = pd.DataFrame(C).ffill(axis=1).to_numpy()
 H, L, O = (np.where(np.isfinite(a), a, C) for a in (H, L, O))

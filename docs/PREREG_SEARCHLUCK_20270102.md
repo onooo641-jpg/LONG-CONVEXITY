@@ -12,3 +12,6 @@
 - **2016 on (main):** the bot has t 5.23 and is place 2 of 6,720 settings. The best setting of 4,000 random histories is typically at 2.93, 1 in 20 above 3.67, the highest 4.76. Share at least as good as the bot: **0 of 4,000** (limit 5%).
 - **2010-15 (reported only):** +0.223 stops, t 1.61, place 62 of 5,040. As one rule that was not chosen on these years it beats 98.8% of the random histories; as the best of a search it would prove nothing (99.67% of the searches find better). So the older years support the direction of the effect, weakly.
 - **Still open:** the size of the effect. A rule picked because it was near the top usually earns less afterwards than in the years it was picked on. Ideas of other kinds and on other markets are not counted in this grid.
+
+## Correction 1 (2 Jan 2027, written before the repeat)
+The outside audit is right: the first run kept days with 381 to 385 of the 386 minutes and filled the gaps, although the code calls them full. The repeat keeps only days with all 386 minutes. Settings, luck model, seed, limit (5%) and everything else stay the same. The repeat's result replaces the first one, whichever way it goes.

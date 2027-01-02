@@ -25,13 +25,16 @@ def workdays(d, n):
     return d
 
 
-def year(path, T, ver):
+def year(path, T, ver, book=None):
     """path = [(day, row)]: one year from the rules -> money, day of the first payout or None, fees, payouts"""
     K, cash, fees, paid, first = 10_000., 0., 0., 0., None
+    now = 0
     def buy(price):
         nonlocal cash, fees
         cash -= price * 1.025
         fees += price * 1.025
+        if book is not None:
+            book.append((now, -price * 1.025))
     buy(77.)
     bal, funded, opens, clock, big = 0., False, 0, None, False
     coming = []                                                            # payouts on their way
@@ -41,10 +44,13 @@ def year(path, T, ver):
         v -= 10. + .02 * v
         d = workdays(day, 5)
         coming.append((d, v))
+        if book is not None:
+            book.append((d, v))
         first = d if first is None else first
         bal, opens = 0., workdays(day, 3) + 1
         clock = opens - 1 + 14
     for day, i in path:
+        now = day
         got = sum(v for d, v in coming if d <= day)
         if day < opens:
             continue

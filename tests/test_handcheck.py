@@ -25,9 +25,24 @@ def test_only_losses_cost_at_most_154():
     assert first is None and paid == 0 and 140 < fees <= 154.5 and money == -fees
 
 
-def test_own_money_stays_under_154_after_a_payout():
-    """wins until the first payout, then only losses: own money never goes above $154"""
-    for wins in range(3, 9):
-        T = table([480.] * wins + [-60.] * 600)
-        money, first, fees, paid = year([(7 * (i // 5) + i % 5, i) for i in range(260)], T, 2)
-        assert money >= -154.5
+def own_cash(path, T, ver=2):
+    """highest sum paid in at any purchase, minus only the payouts that had arrived by that day; counted from the cash book, not from the program's own limit"""
+    book = []
+    money, *_ = year(path, T, ver, book)
+    buys = sorted(d for d, v in book if v < 0)
+    return max(-sum(v for d, v in book if d < b or d == b) for b in buys), money, book
+
+
+def test_highest_own_cash_stays_under_154():
+    """at every purchase: after early wins followed by losses, and in 3,000 random histories with good and bad trades"""
+    g, late = np.random.default_rng(3336), 0
+    for n in range(3000):
+        wins = n % 9 if n < 900 else 0
+        r = np.where(g.random(260) < g.uniform(.1, .35), g.uniform(60, 480, 260), -60.)
+        if wins:
+            r = np.r_[np.full(wins, 480.), np.full(260 - wins, -60.)]
+        top, money, book = own_cash([(7 * (i // 5) + i % 5, i) for i in range(260)], table(list(r)))
+        assert top <= 154.5
+        asked = [d for d, v in book if v > 0]
+        late += bool(asked) and any(v < 0 and d > min(asked) for d, v in book)
+    assert late > 300                                                       # enough histories buy again after a payout, otherwise nothing is tested
