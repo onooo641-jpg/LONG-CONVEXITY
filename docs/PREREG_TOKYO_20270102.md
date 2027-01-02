@@ -30,3 +30,9 @@ Sizes until the first payout: 1.1, 1.25, 1.4% in the challenge x 1.1, 1.4% on th
 **Stage 3:** the ten other $10K accounts the same way with their own daily limits (only where the firm offers a Nikkei CFD).
 **Stage 4, before any use:** FundingPips' real JP225 spread and contract from the trial's MT5, bot code, day-by-day replay against the simulator, and the morning question for Jx (the PC must be able to trade at 8:06am and close by 1:54pm).
 If stage 1 fails: closed, no other filter, hour, stop or target on this market.
+
+## Amendment 1 (2 Jan, 02:40 UTC, before any clean score was computed)
+The price server answers only about 15 files (days) a minute, and the 2,209 results of the unfiltered trade are already in `data/public/cfdopen2_trades.csv` (same rule, same entry, same costs (b)). Only the clean score of each morning is missing. So the days are downloaded in this order: one winner and one loser of the unfiltered trade in turn, each in random order (seed 1), then the remaining losers.
+- This changes only the order of the download, not the trades: every day is counted with the weight 1 / (share of its group downloaded so far), so the estimate of the average of clean mornings is unbiased at any moment.
+- **Pilot (kill only), after 400 days (200 winners, 200 losers):** stop if the weighted average of clean mornings at cost (a) is below 0.00 stops. Nothing may pass here.
+- **Stage 1 as registered** once all winners and at least as many losers are there (weights as above; t from 2,000 bootstrap draws of days inside each group), confirmed on all days before stage 2.
