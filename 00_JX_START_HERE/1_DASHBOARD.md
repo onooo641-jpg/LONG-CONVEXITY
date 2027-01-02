@@ -19,6 +19,8 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 
 **You need $129 to $145:** about $62 for the first try with a 20% code (or $77), and $68 only if it fails and you reset within 7 days. That second payment is needed in 53 / 34 of 100 cases. Your card's dollar fee adds $1 to $4. If both tries fail, stop and [decide about a third one](#if-both-tries-fail).
 
+**How often it trades:** of 365 days, about 257 have a trade by the bot's rule, and 128 of those are clean mornings (121 to 135 in each year from 2016 to 2025). In your first year the bot typically trades on **116 / 102 days** (129 / 119 if FundingPips is quick), because it also waits during reviews and payouts. Until you ask for the first payout it's typically only 18 / 16 trades. If both tries fail, it stops after about 31 / 35.
+
 ### Projection from 1 January 2027 ($154 at most, after card and payout fees)
 | Total by | $10K only, average | **After one year bigger at Audacity (new)**, average | The same, typical | Chance of ending below zero |
 |---|---|---|---|---|

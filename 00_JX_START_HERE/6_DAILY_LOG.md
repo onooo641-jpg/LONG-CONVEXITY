@@ -9,6 +9,7 @@ Every figure is from a backtest. **Don't add the days together:** each day used 
 - **One came very close:** take the first payout early, then trade bigger. Half of all accounts would be paid 4 to 7 days sooner, 1 to 3 more in 100 would be paid at all, and the first year would earn 0.4% to 3.3% more. It missed two of the limits I had set beforehand, so it isn't in use ([figures](1_DASHBOARD.md#new-on-2-january-paid-sooner-or-with-less-than-154)).
 - **Where the days go:** about half are FundingPips' own waiting times (ID check, 14 days until the first request, payment). The challenge itself typically takes 23 to 25 days.
 - **Own cash:** still $154 at most. With a 20% code about $63 on the day you buy, and about $69 more only if the first try fails (53 / 34 of 100 cases).
+- **Your question: on how many of the 365 days does it trade?** Typically 116 / 102 in your first year. The bot's rule gives a trade on about 257 days a year, and 128 of those are clean mornings ([dashboard](1_DASHBOARD.md)).
 - **A mistake of mine found and repaired:** my test of 30 December for "move the stop into profit until the first payout" had three errors in the program. Run again at all eleven $10K accounts, it still fails; for your plan by less than I had written.
 
 ## 1 Jan
