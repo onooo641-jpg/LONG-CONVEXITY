@@ -29,3 +29,9 @@ Scope of the audit: six files. It did not see the main simulator's rules, the se
 | Payout clock with real first-trade dates | Point 6, last column: clock started at the first funded trade of each history |
 | Trial and purchase | Agreed: a trial shows execution only, not profit and not that a payout will be approved |
 | Stop optimising | Agreed: `FREEZE_20270102.md` |
+
+## Third round (2 January): two points, both right, both fixed
+| Point | Fix | Effect |
+|---|---|---|
+| SEARCHLUCK kept days with up to 5 missing minutes | Only days with all 386 minutes; correction registered before the repeat | None from 2016 on (no such day existed): still 0 of 4,000. 2010-15 loses two days, same verdict |
+| The cash test looked at the final result, not at the highest sum paid in | `tests/test_handcheck.py` now adds up the cash book at every purchase and counts a payout only from the day it arrives; 3,000 histories, more than 300 of them buy again after a payout request. With the old limit the test fails | Own cash stays within $154.50 in all of them; first-year figures unchanged |

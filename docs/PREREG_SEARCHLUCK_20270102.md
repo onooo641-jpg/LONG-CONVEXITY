@@ -15,3 +15,4 @@
 
 ## Correction 1 (2 Jan 2027, written before the repeat)
 The outside audit is right: the first run kept days with 381 to 385 of the 386 minutes and filled the gaps, although the code calls them full. The repeat keeps only days with all 386 minutes. Settings, luck model, seed, limit (5%) and everything else stay the same. The repeat's result replaces the first one, whichever way it goes.
+**Result of correction 1:** from 2016 on no day had been affected (2,718 days before and after), every figure is the same: 0 of 4,000. In 2010-15 two days drop out: bot t 1.61 as before, place 64 instead of 62, best-of-search share 99.55 instead of 99.67%, the bot's own setting alone 1.18 instead of 1.20%. Verdict unchanged. These figures replace the first ones.
