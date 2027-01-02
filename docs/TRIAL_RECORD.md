@@ -26,3 +26,21 @@ Average extra 3.23 points. Balance $94,123.37.
 | ZIP checksum | `FREEZE_20270102.md` (bot version 1.39). The log does **not** state the version |
 | Windows settings before and after | **Not recorded automatically:** two photos by Jx |
 | Expected against actual | recomputed after each trade from the log, last column above |
+
+## Check for Monday 4 January (written on 2 January, before the trade)
+Winning or losing plays no part. Every line must be yes, otherwise pause and find the cause before any purchase.
+
+| Check | Yes means |
+|---|---|
+| "Ready" message about 10:15pm Malaysia time | arrived; if not, the cause is known and fixed |
+| Log | `start`, `signal`, `entry` and `exit` lines are there, or a `skip` line with a correct reason (then the check moves to the next trade) |
+| Side and stop size | same as recomputed from FundingPips' prices |
+| Size | 1.4% of $100,000 divided by stop size x $20, rounded down to 0.01 lot |
+| Fill | one order, no refusal, at most 5 seconds after the signal |
+| Spread at entry | 5 points or less (45 mornings at FundingPips: normally 1.0, worst 4.65) |
+| Extra points at a stop | 10 or less (worst spread 4.65 + worst jump past a stop 5.33) |
+| Close | by stop, target or after the 15:55 New York bar, nothing else |
+
+The 5 seconds and the two point limits are my limits, set from those 45 mornings and the four trades. Five trades cannot give a reliable cost estimate; 3.23 against 3.08 is only "nothing odd so far". No trial trade has been closed as a winner yet, so that part has been seen only in MT5 replays.
+
+**Money limit:** $154 in total, fees and the one reset included. No third try and no top-up before a payout has arrived.
