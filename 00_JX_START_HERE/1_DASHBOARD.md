@@ -22,6 +22,17 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 
 **Chance to pass the challenge** (2016-23 / 2024-26): first try 63 / 77 in 100, with both tries 87 / 96 in 100. Passing isn't a payout yet: 71 / 88 in 100 are paid within a year.
 
+**The plans side by side, same test (2 January):** 2016-23 / 2024-26. Small differences from the table above are chance (other random histories).
+
+| Until the first payout | Own money, most | Paid by day 60 | Paid by day 90 | Paid within a year | First year, average | First year below zero |
+|---|---|---|---|---|---|---|
+| **Plan C: clean mornings, two tries (yours)** | **$154** | 34 / 42% | 52 / 65% | 73 / 90% | $2,902 / $4,199 | 29 / 10% |
+| Every morning, two tries | $154 | 46 / 49% | 58 / 67% | 63 / 75% | $2,668 / $3,698 | 38 / 25% |
+| Plan C plus a third try if both fail | $232 | 34 / 42% | 53 / 66% | 86 / 97% | $3,287 / $4,422 | 16 / 3% |
+| Every morning, buying again each time | about $660 | 47 / 50% | 67 / 71% | 98 / 100% | $3,758 / $4,609 | 4 / 1% |
+
+With $154, plan C earns the most and pays most often. No plan gets most accounts paid within 60 days.
+
 **How often it trades:** of 365 days, about 257 have a trade by the bot's rule, and 128 of those are clean mornings (121 to 135 in each year from 2016 to 2025). In your first year the bot typically trades on **116 / 102 days** (129 / 119 if FundingPips is quick), because it also waits during reviews and payouts. Until you ask for the first payout it's typically only 18 / 16 trades. If both tries fail, it stops after about 31 / 35.
 
 ### Projection from 1 January 2027 ($154 at most, after card and payout fees)
