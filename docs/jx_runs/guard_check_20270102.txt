@@ -1,0 +1,10 @@
+16-23 slow | histories of 60 that differ: today = plan C 0 | level never reached 0 | guard from 3% (must not be 0) 31 27
+16-23 quick | histories of 60 that differ: today = plan C 0 | level never reached 0 | guard from 3% (must not be 0) 31 28
+24-26 slow | histories of 60 that differ: today = plan C 0 | level never reached 0 | guard from 3% (must not be 0) 37 36
+24-26 quick | histories of 60 that differ: today = plan C 0 | level never reached 0 | guard from 3% (must not be 0) 37 32
+16-23 one trade of a fresh account, clean mornings | today average +0.31%, at least +1%: 20.2%, at least +3%: 17.8% | guard from 3% average +0.26%, at least +1%: 29.6%, at least +3%: 12.4%
+24-26 one trade of a fresh account, clean mornings | today average +0.55%, at least +1%: 23.9%, at least +3%: 21.0% | guard from 3% average +0.32%, at least +1%: 33.2%, at least +3%: 12.8%
+trade 283 2016-04-19 level reached at minute 580 closed at 632 floor | today's result 1046 guard 114
+   minutes around the exit (minute, open, low, close, best in points): [(630, 10.0, 6.2, 8.0, 22.5), (631, 8.0, 7.0, 7.0, 22.5), (632, 7.0, 4.8, 4.8, 22.5)] stop distance 5.0
+trade 1197 2019-11-08 level reached at minute 582 closed at 599 entry | today's result -167 guard -7
+   minutes around the exit (minute, open, low, close, best in points): [(597, 15.8, 14.8, 16.2, 20.8), (598, 16.2, 1.0, 6.8, 20.8), (599, 6.8, -8.8, -7.0, 20.8)] stop distance 7.7

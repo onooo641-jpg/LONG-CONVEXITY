@@ -24,3 +24,8 @@ Theory: holding costs nothing on average, and only the step at 1% (payout or no 
 Then one identical repeat, the ten other accounts (own registration), and a bot version with this stop (new code, simulated broker, MT5 compile, Windows test) before any use. No mark is changed afterwards; no other levels.
 
 Commands: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.guard_20270102 check | s1 | s2 T W R2 main|stress | s3 T W R2` -> `docs/jx_runs/guard_*_20270102.txt`
+
+## Result (2 Jan 2027)
+Checks (`guard_check_20270102.txt`): today = plan C and a level never reached: 0 of 240 histories differ. One clean trade of a fresh account ends at +1% or more in 29.6 / 33.2% of the cases instead of 20.2 / 23.9% (the repaired model does what it should), but its average falls from 0.31 to 0.26% (2016-23) and from 0.55 to 0.32% (2024-26): many trades that fall back to the floor would still have become big winners.
+**Stage 1** (`guard_s1_20270102.txt`): one arm meets every mark: moved stop from +4%, no new trade from +1%, then 1.1% (average +0.1%, typical +1.4%, paid 77.3 instead of 73.0%, typical day 60 instead of 64, own cash 114.3 instead of 116.2).
+**Stage 2: FAIL** (`guard_s2_20270102.txt`): average -1.2 / -0.6 / -2.3 / -2.7%, typical -0.8 / -0.5 / -2.9 / -3.2%, paid +3.6 / +3.1 / +1.2 / +1.7 points, typical day 1 to 4 sooner. Not adopted. Stage 3 not run.

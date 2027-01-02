@@ -1,0 +1,26 @@
+today                                          first year 2,871 (typical 2,685) | paid 73.0% | day typical  64, 1 in 10 after 129, average with the unpaid 250.7 | by 45/60/90 21%/35%/53% | own cash 116.2 | below zero 28.9% | two years  6,922 | first payout 463 (average 471)
+guard from +2%, wait from +1%, then 1.10%      first year 2,836 (typical 2,727) | paid 80.0% | day typical  59, 1 in 10 after 120, average with the unpaid 201.1 | by 45/60/90 26%/42%/62% | own cash 113.1 | below zero 26.2% | two years  7,042 | first payout 82 (average 223) | average -1.2%, typical +1.6%
+guard from +2%, wait from +1%, then 1.55%      first year 2,905 (typical 2,853) | paid 80.0% | day typical  59, 1 in 10 after 120, average with the unpaid 201.3 | by 45/60/90 26%/42%/62% | own cash 114.6 | below zero 28.3% | two years  6,983 | first payout 82 (average 223) | average +1.2%, typical +6.3%
+guard from +2%, wait from +3%, then 1.10%      first year 2,875 (typical 2,739) | paid 76.8% | day typical  63, 1 in 10 after 127, average with the unpaid 225.1 | by 45/60/90 22%/38%/57% | own cash 114.7 | below zero 27.6% | two years  7,022 | first payout 275 (average 357) | average +0.1%, typical +2.0%
+guard from +2%, wait from +3%, then 1.55%      first year 2,925 (typical 2,816) | paid 76.8% | day typical  63, 1 in 10 after 127, average with the unpaid 225.3 | by 45/60/90 22%/38%/57% | own cash 115.6 | below zero 29.1% | two years  6,978 | first payout 275 (average 357) | average +1.9%, typical +4.9%
+guard from +3%, wait from +1%, then 1.10%      first year 2,841 (typical 2,693) | paid 78.1% | day typical  60, 1 in 10 after 126, average with the unpaid 215.3 | by 45/60/90 24%/40%/59% | own cash 114.2 | below zero 26.9% | two years  7,007 | first payout 102 (average 282) | average -1.1%, typical +0.3%
+guard from +3%, wait from +1%, then 1.55%      first year 2,902 (typical 2,825) | paid 78.1% | day typical  60, 1 in 10 after 126, average with the unpaid 215.4 | by 45/60/90 24%/40%/59% | own cash 115.3 | below zero 28.5% | two years  6,960 | first payout 102 (average 282) | average +1.1%, typical +5.2%
+guard from +3%, wait from +3%, then 1.10%      first year 2,872 (typical 2,722) | paid 74.6% | day typical  64, 1 in 10 after 129, average with the unpaid 240.9 | by 45/60/90 21%/36%/54% | own cash 115.8 | below zero 28.3% | two years  6,965 | first payout 420 (average 424) | average +0.0%, typical +1.4%
+guard from +3%, wait from +3%, then 1.55%      first year 2,915 (typical 2,767) | paid 74.5% | day typical  64, 1 in 10 after 129, average with the unpaid 241.1 | by 45/60/90 21%/36%/54% | own cash 116.4 | below zero 29.3% | two years  6,946 | first payout 420 (average 424) | average +1.5%, typical +3.1%
+guard from +4%, wait from +1%, then 1.10%      first year 2,875 (typical 2,723) | paid 77.3% | day typical  60, 1 in 10 after 126, average with the unpaid 220.6 | by 45/60/90 24%/39%/58% | own cash 114.3 | below zero 26.7% | two years  7,052 | first payout 275 (average 325) | average +0.1%, typical +1.4%
+guard from +4%, wait from +1%, then 1.55%      first year 2,928 (typical 2,825) | paid 77.3% | day typical  60, 1 in 10 after 126, average with the unpaid 220.7 | by 45/60/90 24%/39%/58% | own cash 115.2 | below zero 28.1% | two years  7,022 | first payout 275 (average 325) | average +2.0%, typical +5.2%
+guard from +4%, wait from +3%, then 1.10%      first year 2,866 (typical 2,707) | paid 73.7% | day typical  64, 1 in 10 after 129, average with the unpaid 247.0 | by 45/60/90 21%/35%/53% | own cash 115.9 | below zero 28.8% | two years  6,924 | first payout 437 (average 445) | average -0.2%, typical +0.8%
+guard from +4%, wait from +3%, then 1.55%      first year 2,907 (typical 2,789) | paid 73.6% | day typical  64, 1 in 10 after 129, average with the unpaid 247.2 | by 45/60/90 21%/35%/53% | own cash 116.4 | below zero 29.6% | two years  6,921 | first payout 437 (average 445) | average +1.2%, typical +3.9%
+   guard from +2%, wait from +1%, then 1.10%      no: average
+   guard from +2%, wait from +1%, then 1.55%      no: below zero
+   guard from +2%, wait from +3%, then 1.10%      no: paid, below zero
+   guard from +2%, wait from +3%, then 1.55%      no: paid, below zero
+   guard from +3%, wait from +1%, then 1.10%      no: average
+   guard from +3%, wait from +1%, then 1.55%      no: below zero
+   guard from +3%, wait from +3%, then 1.10%      no: paid, day, below zero
+   guard from +3%, wait from +3%, then 1.55%      no: paid, day, below zero, cash
+   guard from +4%, wait from +1%, then 1.10%      GOES ON
+   guard from +4%, wait from +1%, then 1.55%      no: below zero
+   guard from +4%, wait from +3%, then 1.10%      no: average, paid, day, below zero
+   guard from +4%, wait from +3%, then 1.55%      no: two years, paid, day, below zero, cash
+CHOSEN 0.04 0.01 0.011

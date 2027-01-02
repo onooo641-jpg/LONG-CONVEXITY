@@ -37,3 +37,6 @@ The price server answers only about 15 files (days) a minute, and the 2,209 resu
 - **Pilot (kill only), after 400 days (200 winners, 200 losers):** stop if the weighted average of clean mornings at cost (a) is below 0.00 stops. Nothing may pass here.
 - **Stage 1 as registered** once all winners and at least as many losers are there (weights as above; t from 2,000 bootstrap draws of days inside each group), confirmed on all days before stage 2.
 - Found while checking the first 23 files (prices only): the saved trades enter at the close of the 09:05 bar, not at the open of the 09:06 bar (the same moment, one tick apart, 2 to 5 points either way). Stage 1 uses them as they are; the accounts of stage 2 use results recomputed from the bars with the registered entry.
+
+## Result (2 Jan 2027): stage 1 FAIL, closed
+422 of 424 winners and 774 of 1,785 losers (`tokyo_s1_20270102.txt`; pilot with 202 / 304: clean +0.051, went on). Clean mornings at 1.5 bp: **+0.024 stops (t 0.3)**, asked for +0.15 and t 2.0; 2018-21 +0.073, 2022-26 -0.013; messy mornings are not worse (+0.078). At Dukascopy's real spread -0.067. The clean rule, which carries the Nasdaq trade, means nothing in Tokyo. No other filter, hour, stop or target on this market. The remaining losing days were not downloaded: with the weights used they cannot lift the average to the mark.
