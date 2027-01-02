@@ -12,7 +12,7 @@ Clean mornings only until the first payout. After that, new challenges trade eve
 | Chance of a payout within a year, before the $154 is gone | **71%** | **88%** |
 | If it comes, the day by which half of those have arrived | 67 (59 if FundingPips is quick) | 63 (57) |
 | If it comes, typical amount (the transfer takes about $20 of it) | $515 ($459) | $460 ($420) |
-| If it comes, 8 of 10 first payouts are between, after the transfer | $190 and $780 | $200 and $750 |
+| If it comes, 8 of 10 first payouts are between, after the transfer | $180 and $780 | $200 and $770 |
 | Paid by day 45 / 60 / 90 / 120 | 21 / 32 / 50 / 61% | 23 / 43 / 64 / 76% |
 | Money after a year, average, after card and payout fees (years without a payout count as a loss) | **$2,868** | **$3,934** |
 | Below zero after a year | 30% | 12% |
@@ -389,7 +389,7 @@ Because you put in $154 and FundingPips puts up the $10,000. The dollars themsel
 | Random trades | -$1,161 / -$990 | +$749 / +$526, but more than half of the cases lose money |
 
 - **From the deal alone: 14% to 27% of the money.** A failed account costs you the fee, FundingPips carries the rest. The other 73% to 86% must come from the trades.
-- **Is there a mistake in the arithmetic? Checked on 2 January.** I wrote the plan's first year again in a small separate program. On the same trades it gives about $2,750 / $4,110; the main program gives $2,862 / $4,193. Chance of a payout and typical day agree too. I also rebuilt the trades from raw Nasdaq prices with new code: on all 2,988 shared days it gave the same clean or messy label and the same win or loss. This checks the past figures, not whether the trade keeps winning.
+- **Is there a mistake in the arithmetic? Checked on 2 January.** I wrote the plan's first year again in a small separate program. On the same trades it gives about $2,860 / $4,160; the main program gives $2,868 / $4,180. An outside audit found two small errors in this check program, and with them fixed the two programs are closer. [All 12 audit points answered](../docs/AUDIT_OUTSIDE_20270102.md). Chance of a payout and typical day agree too. I also rebuilt the trades from raw Nasdaq prices with new code: on all 2,988 shared days it gave the same clean or messy label and the same win or loss. This checks the past figures, not whether the trade keeps winning.
 - **The trades lean on clean mornings.** They beat messy ones in 9 of 11 years, and 20,000 random shuffles never did as well. If that still turned out to be luck, the plan would make $1,407 / $1,399.
 - **It doesn't grow with your money.** One $77 fee buys one $10K account, so $10,000 doesn't turn into $200,000.
 

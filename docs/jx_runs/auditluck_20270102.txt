@@ -1,0 +1,11 @@
+2010-15: 437 clean trades, bot +0.205 stops; random sides 10,000 times: average +0.009, best +0.397, as good as the bot 1.79%
+2016-23: 1035 clean trades, bot +0.349 stops; random sides 10,000 times: average +0.111, best +0.425, as good as the bot 0.02%
+2024-26: 359 clean trades, bot +0.577 stops; random sides 10,000 times: average +0.146, best +0.558, as good as the bot 0.00%
+2016-23, pieces of 4 weeks: first year average 2,921, typical 2,862 | paid 73.1% | below zero 28.3%
+2016-23, pieces of 13 weeks: first year average 2,750, typical 2,624 | paid 71.8% | below zero 29.6%
+2016-23, pieces of 26 weeks: first year average 2,659, typical 2,624 | paid 72.1% | below zero 28.8%
+2016-23, real history in one piece, every possible starting week (365): first year average 2,845, typical 2,713 | paid 74.5% | below zero 25.8%
+2024-26, pieces of 4 weeks: first year average 4,205, typical 4,358 | paid 89.8% | below zero 10.6%
+2024-26, pieces of 13 weeks: first year average 4,200, typical 4,393 | paid 89.7% | below zero 10.5%
+2024-26, pieces of 26 weeks: first year average 4,212, typical 4,437 | paid 86.9% | below zero 13.1%
+2024-26, real history in one piece, every possible starting week (96): first year average 5,426, typical 5,829 | paid 94.8% | below zero 5.2%

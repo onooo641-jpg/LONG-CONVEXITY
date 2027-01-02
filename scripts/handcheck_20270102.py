@@ -18,10 +18,10 @@ def dump(f):
 
 
 def workdays(d, n):
-    """day d plus n working days (1970-01-01 was a Thursday)"""
+    """day d plus n working days; the made-up calendar starts on a Monday (day 0). Until the outside audit this line counted day 0 as a Thursday"""
     while n:
         d += 1
-        n -= (d + 3) % 7 < 5
+        n -= d % 7 < 5
     return d
 
 
@@ -68,7 +68,7 @@ def year(path, T, ver):
         if bal - worst <= -1200. or worst >= (.03 if big else .02) * (K + bal):               # account lost
             was, big = big, ver == 2 and got - fees >= 616.
             price = (111. if big else 77.) * (1. if big != was else .93 if funded else .88)
-            if before and fees + price * 1.025 > 154.5:
+            if fees + price * 1.025 - got > 154.5:                         # own money, also after the first payout request (outside audit, 2 Jan)
                 break
             buy(price)
             bal, funded, clock, opens = 0., False, None, 0

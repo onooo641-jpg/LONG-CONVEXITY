@@ -1,3 +1,14 @@
+After the two corrections of the outside audit (weekday of the made-up calendar, own money counted after the first payout too):
+2016-23 version 0 (draws 3315): first year average 2,406, typical 2,391 | paid 72.0%, typical day 66 | below zero 29.6% | on average fees 330, payouts 2,736
+2016-23 version 1 (draws 3315): first year average 2,436, typical 2,435 | paid 72.1%, typical day 65 | below zero 29.6% | on average fees 334, payouts 2,770
+2016-23 version 2 (draws 3315): first year average 2,832, typical 2,718 | paid 72.1%, typical day 65 | below zero 29.6% | on average fees 478, payouts 3,310
+2016-23 version 2 (draws 3316): first year average 2,888, typical 2,785 | paid 72.8%, typical day 65 | below zero 28.6% | on average fees 484, payouts 3,373
+2024-26 version 0 (draws 3315): first year average 3,638, typical 3,736 | paid 90.0%, typical day 64 | below zero 10.4% | on average fees 279, payouts 3,917
+2024-26 version 1 (draws 3315): first year average 3,696, typical 3,809 | paid 90.1%, typical day 63 | below zero 10.3% | on average fees 284, payouts 3,980
+2024-26 version 2 (draws 3315): first year average 4,174, typical 4,308 | paid 90.1%, typical day 63 | below zero 10.3% | on average fees 440, payouts 4,614
+2024-26 version 2 (draws 3316): first year average 4,138, typical 4,260 | paid 89.5%, typical day 64 | below zero 11.0% | on average fees 441, payouts 4,580
+
+Before the corrections:
 2016-23 version 0 (draws 3315): first year average 2,327, typical 2,318 | paid 72.1%, typical day 64 | below zero 28.5% | on average fees 334, payouts 2,661
 2016-23 version 1 (draws 3315): first year average 2,362, typical 2,355 | paid 72.1%, typical day 64 | below zero 28.5% | on average fees 335, payouts 2,697
 2016-23 version 2 (draws 3315): first year average 2,737, typical 2,628 | paid 72.1%, typical day 64 | below zero 28.6% | on average fees 480, payouts 3,217

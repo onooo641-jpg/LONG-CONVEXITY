@@ -1,0 +1,10 @@
+16-23 plan C as on the dashboard: first year 2,868 (typical 2,708) | paid 72.4%, typical day 64 | below zero 29.6% | highest own cash 154.0
+16-23 without the cut on winners (the rebuilt trades as they are, with stop slippage): first year 3,458 (typical 3,506) | paid 75.3%, typical day 59 | below zero 26.1% | highest own cash 154.5
+16-23 no news rule at all, bot does not wait: first year 2,929 (typical 2,818) | paid 72.6%, typical day 64 | below zero 29.3% | highest own cash 154.0
+16-23 news rule, but the bot does not wait the minutes out: first year 2,670 (typical 2,429) | paid 71.4%, typical day 64 | below zero 30.8% | highest own cash 154.0
+16-23 14 days start at the first morning's trade, not on the opening day: first year 2,838 (typical 2,693) | paid 72.3%, typical day 65 | below zero 29.4% | highest own cash 153.2
+24-26 plan C as on the dashboard: first year 4,180 (typical 4,315) | paid 89.5%, typical day 64 | below zero 11.2% | highest own cash 153.8
+24-26 without the cut on winners (the rebuilt trades as they are, with stop slippage): first year 5,105 (typical 5,314) | paid 90.8%, typical day 60 | below zero 9.5% | highest own cash 153.0
+24-26 no news rule at all, bot does not wait: first year 4,282 (typical 4,402) | paid 89.7%, typical day 64 | below zero 10.8% | highest own cash 154.3
+24-26 news rule, but the bot does not wait the minutes out: first year 3,664 (typical 3,739) | paid 88.5%, typical day 64 | below zero 12.2% | highest own cash 153.8
+24-26 14 days start at the first morning's trade, not on the opening day: first year 4,159 (typical 4,282) | paid 89.4%, typical day 65 | below zero 11.2% | highest own cash 152.3

@@ -1,2 +1,2 @@
-2016-23: first payout after the transfer, if it comes (73.1%): typical 455, average 472, 1 in 10 under 193, 1 in 4 under 317, 1 in 4 over 658, 1 in 10 over 783; covers 154: 93.3%
-2024-26: first payout after the transfer, if it comes (89.7%): typical 473, average 465, 1 in 10 under 197, 1 in 4 under 300, 1 in 4 over 634, 1 in 10 over 746; covers 154: 92.9%
+2016-23: first payout after the transfer, if it comes (73.2%): typical 470, average 470, 1 in 10 under 184, 1 in 4 under 297, 1 in 4 over 660, 1 in 10 over 783; covers 154: 92.9%
+2024-26: first payout after the transfer, if it comes (90.2%): typical 473, average 462, 1 in 10 under 196, 1 in 4 under 273, 1 in 4 over 634, 1 in 10 over 768; covers 154: 92.9%
