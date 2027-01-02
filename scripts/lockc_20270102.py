@@ -1,5 +1,5 @@
 """LOCKC (docs/PREREG_LOCKC_20270102.md): plan C closes the funded trade once the first payout is safe.
-COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lockc_20270102 check | s1 [HISTORIES] | s2 L RISK [HISTORIES]"""
+COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.lockc_20270102 check | s1 [HISTORIES] | s2 L RISK [HISTORIES] | choice"""
 import multiprocessing as mp
 import sys
 from dataclasses import replace
@@ -17,6 +17,8 @@ LEVELS, RISKS = (.0105, .015, .02, .03, .04, .05), (.011, .014, .0155)
 def plan(arm, z):
     """plan C's settings; arm = (L, risk until the first payout) or None"""
     b = replace(Q.G.T.V[Q.G.C.FP][1], er=.014, rf00=.014, cc=.5, **(Q.N.QUICK if z else {}))
+    if arm and not arm[0]:                                                  # no lock, only another size
+        return replace(b, rf00=arm[1])
     return replace(b, L1=arm[0], rf00=arm[1], pause=min(arm[0], .03), p2=.03) if arm else b
 
 
@@ -97,3 +99,22 @@ if __name__ == "__main__":
             allbad += bad
             print(f"{c[0]} {'quick' if c[1] else 'slow'} {c[2]}\n   today {line(o)}\n   lock  {line(v)} | {n['avg'] / i['avg'] - 1:+.1%} {'OK' if not bad else 'FAIL: ' + ', '.join(bad)}", flush=True)
         print("PASS" if not allbad else "FAIL")
+    if ARGS[0] == "choice":
+        A = [None, (0, .006), (.015, .011), (.02, .011), (.03, .011), (.02, .014)]
+        cells, sd = [(q, z) for q in Q.N.POOLS for z in (False, True)], range(3215, 3219)
+        r = many([(a, q, z, "66", s, 500) for a in A for q, z in cells for s in sd])
+        y = {(a, *c): np.concatenate([r[a, *c, "66", s, 500] for s in sd]) for a in A for c in cells}
+        nm = lambda a: "today" if a is None else f"{a[1]:.1%}, no lock (E)" if not a[0] else f"close at +{a[0]:.1%}, {a[1]:.1%}"
+        for c in cells:
+            print(c[0], "quick" if c[1] else "slow")
+            for a in A:
+                print(f"   {nm(a):22s} {line(y[a, *c])}")
+        m = lambda a, k: np.mean([key(y[a, *c])[k] for c in cells])
+        print("average of the four cells against today")
+        for a in A:
+            fp = np.mean([np.mean(y[a, *c][:, 0] < 0) for c in cells])
+            print(f"   {nm(a):22s} first year {m(a, 'avg') / m(None, 'avg') - 1:+.1%} (typical {m(a, 'typ') / m(None, 'typ') - 1:+.1%}) | two years {m(a, 'two') / m(None, 'two') - 1:+.1%} | paid {m(a, 'paid'):.1%} | typical day {m(a, 'tday'):.1f} | losing {fp:.1%} | own cash {m(a, 'cash'):.1f}")
+        ok = [a for a in A[1:] if m(a, "avg") >= .97 * m(None, "avg") and m(a, "two") >= .99 * m(None, "two")]
+        e = (0, .006)
+        ok = [a for a in ok if a[0] and m(a, "paid") >= m(e, "paid") - .01 and m(a, "tday") < m(e, "tday")]
+        print("OFFERED:", nm(max(ok, key=lambda a: m(a, "paid"))) if ok else "none, E stays")

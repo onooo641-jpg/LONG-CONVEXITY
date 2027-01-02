@@ -23,3 +23,8 @@ All 18 arms: the first payout comes sooner and more often, but the first year ea
 | close at +1.5%, 1.1% | 83.2% | 59 | 2,816 / 2,684 | 24.6% | 109.9 | 7,031 |
 | close at +3%, 1.4% | 78.5% | 60 | 2,853 / 2,720 | 24.1% | 112.3 | 7,103 |
 **Mistake in this registration:** it says "second look". It was the fifth: TWOTRIES part D and SPAREDAYS part C (29 December) had already tested closing at a level under plan C, with the same outcome (more accounts paid, less money). Found after the run while reading RUNNER. No new information, no change.
+
+## Amendment (2 Jan, written before running): the choice at the pass, a description, nothing is adopted
+Jx already has one decision waiting for the day the challenge is passed: plan C as it is, or E (0.6% a trade until the first payout: higher chance, later, less money). Closing at a level may be the better version of E: as likely, but sooner. So they are compared on the same fresh histories.
+Arms until the first payout: today; E = 0.6%; close at +1.5, +2 or +3% with 1.1%; close at +2% with 1.4%. Seeds 3215-3218, 500 each, 2016-23 and 2024-26, slow and quick, cautious edge, $154.
+**Offered to Jx instead of E** = the arm with the highest share paid (average of the four cells) among those whose first-year average is at least 97% and two-year money at least 99% of today's on average, if it is at least as likely as E to within 1 point and sooner. Jx decides at the pass; until then plan C stays as it is.

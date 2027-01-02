@@ -17,3 +17,7 @@
 **If it passes:** no change of the bot is needed (the challenge function that closes at a level works on the funded account); the PC pack changes the settings file on the day. Then replay of the files against the simulator and the Windows test.
 
 Command: `COSTLIM=1 OMP_NUM_THREADS=1 uv run python -W ignore -m scripts.latelock_20270102 check | s1 | s2 D L RISK` -> `docs/jx_runs/latelock_*_20270102.txt`
+
+## Result (2 Jan 2027): KILL at stage 1, closed
+Checks: no lock = plan C, a level never reached = plan C, 14 days at 3% = the old lock: 0 of 240 histories differ each; 4 days at 2% changes 108 of 240.
+All 24 arms earn less in the first year (-1.1% to -5.4% on average, typical lower too), chance +0.8 to +6.3 points, average day 6 to 43 days earlier with the unpaid counted as 730. Looking at the date does not help: closing at +2% at any time (LOCKC) gives a higher chance for the same money. Output `docs/jx_runs/latelock_s1_20270102.txt`. No further level, date or size in this family.
