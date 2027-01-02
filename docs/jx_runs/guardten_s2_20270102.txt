@@ -1,0 +1,30 @@
+## Audacity, 2.8w
+   16-23 slow  66    today first year 2,736 (typical 1,782) | two years  5,910 | paid 60.9% | typical day  52, average with the unpaid 323.8 | own cash 142.7 | below zero 42.7%
+                      new   first year 2,720 (typical 1,782) | two years  5,866 | paid 64.1% | typical day  49, average with the unpaid 299.5 | own cash 141.4 | below zero 42.5% | average -0.6%, typical +0.0%, paid +3.3, day -24, cash -0.9% | average, two years
+   16-23 quick 66    today first year 3,085 (typical 2,140) | two years  6,570 | paid 61.4% | typical day  44, average with the unpaid 315.2 | own cash 142.6 | below zero 41.7%
+                      new   first year 3,111 (typical 2,146) | two years  6,585 | paid 64.9% | typical day  39, average with the unpaid 288.7 | own cash 141.1 | below zero 41.9% | average +0.8%, typical +0.3%, paid +3.5, day -26, cash -1.1% | ok
+   24-26 slow  66    today first year 3,992 (typical 3,821) | two years  8,885 | paid 75.2% | typical day  57, average with the unpaid 230.7 | own cash 138.6 | below zero 26.7%
+                      new   first year 3,932 (typical 3,805) | two years  8,783 | paid 76.3% | typical day  51, average with the unpaid 221.2 | own cash 138.1 | below zero 27.6% | average -1.5%, typical -0.4%, paid +1.1, day -10, cash -0.3% | average, two years, below zero
+   24-26 quick 66    today first year 4,130 (typical 3,910) | two years  9,142 | paid 74.0% | typical day  51, average with the unpaid 234.5 | own cash 139.7 | below zero 28.1%
+                      new   first year 4,036 (typical 3,786) | two years  8,949 | paid 75.1% | typical day  46, average with the unpaid 225.4 | own cash 140.1 | below zero 29.4% | average -2.3%, typical -3.2%, paid +1.1, day -9, cash +0.3% | average, two years, typical, below zero, cash
+Audacity: average -0.9%, paid +2.2 -> FAIL: average, average over cells, below zero, cash, two years, typical
+## AIFO, 2.8w
+   16-23 slow  66    today first year 2,764 (typical 1,935) | two years  6,087 | paid 65.8% | typical day  51, average with the unpaid 290.1 | own cash 134.8 | below zero 38.6%
+                      new   first year 2,778 (typical 1,918) | two years  6,094 | paid 67.6% | typical day  49, average with the unpaid 275.5 | own cash 133.4 | below zero 38.1% | average +0.5%, typical -0.9%, paid +1.8, day -15, cash -1.0% | ok
+   16-23 quick 66    today first year 3,032 (typical 2,089) | two years  6,478 | paid 64.6% | typical day  44, average with the unpaid 293.9 | own cash 136.0 | below zero 39.6%
+                      new   first year 3,035 (typical 2,089) | two years  6,506 | paid 66.6% | typical day  42, average with the unpaid 277.8 | own cash 134.8 | below zero 39.1% | average +0.1%, typical +0.0%, paid +2.0, day -16, cash -0.8% | ok
+   24-26 slow  66    today first year 4,253 (typical 3,958) | two years  9,536 | paid 81.2% | typical day  56, average with the unpaid 190.9 | own cash 127.0 | below zero 20.9%
+                      new   first year 4,227 (typical 3,893) | two years  9,494 | paid 81.9% | typical day  52, average with the unpaid 184.0 | own cash 126.6 | below zero 21.1% | average -0.6%, typical -1.6%, paid +0.7, day -7, cash -0.3% | average, typical, paid, below zero
+   24-26 quick 66    today first year 4,492 (typical 4,268) | two years  9,974 | paid 80.3% | typical day  50, average with the unpaid 191.6 | own cash 127.6 | below zero 21.6%
+                      new   first year 4,492 (typical 4,279) | two years  9,973 | paid 81.1% | typical day  46, average with the unpaid 183.9 | own cash 127.0 | below zero 21.8% | average -0.0%, typical +0.3%, paid +0.8, day -8, cash -0.5% | paid
+AIFO: average -0.0%, paid +1.3 -> FAIL: average, average over cells, below zero, paid, paid over cells, typical
+## WSFunded, 2.8w
+   16-23 slow  66    today first year 2,153 (typical 1,464) | two years  4,889 | paid 62.8% | typical day  65, average with the unpaid 317.7 | own cash 140.5 | below zero 40.6%
+                      new   first year 2,132 (typical 1,437) | two years  4,843 | paid 63.4% | typical day  64, average with the unpaid 312.7 | own cash 139.9 | below zero 40.6% | average -1.0%, typical -1.8%, paid +0.6, day -5, cash -0.4% | average, two years, typical, paid
+   16-23 quick 66    today first year 2,399 (typical 1,638) | two years  5,317 | paid 62.7% | typical day  56, average with the unpaid 312.4 | own cash 139.4 | below zero 40.5%
+                      new   first year 2,375 (typical 1,606) | two years  5,289 | paid 63.6% | typical day  53, average with the unpaid 305.4 | own cash 138.8 | below zero 40.1% | average -1.0%, typical -2.0%, paid +0.9, day -7, cash -0.4% | average, two years, typical, paid
+   24-26 slow  66    today first year 2,926 (typical 2,833) | two years  6,841 | paid 77.0% | typical day  71, average with the unpaid 228.9 | own cash 135.9 | below zero 24.9%
+                      new   first year 2,908 (typical 2,776) | two years  6,798 | paid 77.5% | typical day  70, average with the unpaid 224.6 | own cash 135.4 | below zero 24.7% | average -0.6%, typical -2.0%, paid +0.4, day -4, cash -0.4% | average, two years, typical, paid
+   24-26 quick 66    today first year 3,052 (typical 2,892) | two years  7,119 | paid 75.7% | typical day  64, average with the unpaid 232.5 | own cash 137.8 | below zero 26.5%
+                      new   first year 3,038 (typical 2,872) | two years  7,064 | paid 76.2% | typical day  63, average with the unpaid 227.8 | own cash 137.1 | below zero 26.4% | average -0.4%, typical -0.7%, paid +0.5, day -5, cash -0.5% | two years, paid
+WSFunded: average -0.8%, paid +0.6 -> FAIL: average, average over cells, paid, paid over cells, two years, typical

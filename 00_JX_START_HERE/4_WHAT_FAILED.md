@@ -8,7 +8,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 - **Close winners early until the first payout (at +1% to +5%):** up to 10 more accounts in 100 paid and up to 6 days sooner, but 2% to 11% less in the first year. The few big winners pay for everything, and this cuts them off.
 - **The same, only in the last week before the payout date:** 1% to 5% less.
 - **Close at +3%, then bigger trades after the payout:** 3 to 4 days sooner and 2 to 5 more in 100 paid, but 1% to 2% less in a market like 2024-26.
-- **Move the stop into profit until the first payout:** 1 to 4 days sooner and 1 to 4 more in 100 paid, but 1% to 3% less.
+- **Move the stop into profit until the first payout:** 1 to 4 days sooner and 1 to 4 more in 100 paid, but 1% to 3% less. The ten other $10K accounts: no gain at seven; Audacity, AIFO and WSFunded are paid up to 6 days sooner, but earn 0% to 2% less in a market like 2024-26.
 - **192 combinations of these with trade size and waiting:** one came very close ([figures](1_DASHBOARD.md#new-on-2-january-paid-sooner-or-with-less-than-154)). It missed two of my limits by a little, so it isn't used.
 - **Enter again after a stop, when the price comes back:** it does come back after 71% of the stops, but the second trade loses 0.07 stops on average.
 - **The same trade at the Tokyo open, as a second trade a day:** clean mornings made 0.02 stops a trade. It needs 0.15 to be worth it.
@@ -82,7 +82,7 @@ number or name. What works is on [`DASHBOARD.md`](1_DASHBOARD.md).
 **Search of 30 December (your plan and the ten other $10K accounts):**
 - **Closing at 4:00pm New York instead of 3:55pm:** no gain. 398 trades since 2010 were still open then; five more minutes gave +0.01 stops each, and less than nothing in 2024-26.
 - **Letting a winning challenge trade run past 8 stops:** passed at Blueberry Flex only. At your plan the chance of a payout within a year fell from 88% to 84% in 2024-26. Blueberry Prime, WSFunded, BrightFunded and FTMO changed by 2% or less. At the other five the challenge ends before 8 stops anyway.
-- **Moving the stop into profit until the first payout is safe:** the figures I gave here were wrong (errors in my program, found on 2 January). Run again, it still fails for your plan, by less: see the search of 2 January at the top. In the challenge: worse too.
+- **Moving the stop into profit until the first payout is safe:** the figures I gave here were wrong (errors in my program, found on 2 January). Run again at all eleven accounts, it still fails: see the search of 2 January at the top. In the challenge: worse too.
 - **Trading messy mornings when the challenge is nearly passed:** no gain at any account.
 - **Growing to a bigger account at Audacity without waiting a year:** 60% more in an average first year, but the typical first year falls from $2,702 to $2,084. So the year's wait stays.
 - **Growing at Audacity when you start at Finotive, FTMO, WSFunded, FXIFY or Blueberry Flex:** the average after three years is 4 to 13 times higher, but the typical second or third year was lower in at least one check. A choice there, not a pass.

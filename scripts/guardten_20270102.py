@@ -132,5 +132,5 @@ if __name__ == "__main__":
                 print(f"   {c[0]} {'quick' if c[1] else 'slow '} {c[2]:5s} today {line(o)}\n{'':21s} new   {line(v, (o,))} | {', '.join(bad) or 'ok'}")
                 fail += bad
             if main:
-                fail += ["average over cells"] * (np.mean(G) < 0) + ["paid over cells"] * (np.mean(C) < .02)
+                fail += ["average over cells"] * int(np.mean(G) < 0) + ["paid over cells"] * int(np.mean(C) < .02)
             print(f"{n}: average {np.mean(G):+.1%}, paid {100 * np.mean(C):+.1f} ->", "PASS" if not fail else "FAIL: " + ", ".join(sorted(set(fail))), flush=True)

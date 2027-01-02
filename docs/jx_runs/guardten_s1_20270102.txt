@@ -150,3 +150,21 @@ GOES ON: WSFunded=2.8w
    2.8w   24-26 first year 4,029 (typical 3,876) | two years  8,934 | paid 77.6% | typical day  52, average with the unpaid 212.2 | own cash 138.2 | below zero 26.5% | average -1.1%, typical -2.5%, paid +1.4, day -11, cash -0.5%
           both markets: average -0.7%, paid +2.5, day -19, cash -1.2% -> goes on
 GOES ON: AIFO=2.8w,Audacity=2.8w
+
+(FXIFY above with waiting is a fault, see the registration; repeated with the fault fixed:)
+## FXIFY
+   today  16-23 first year 1,862 (typical 1,434) | two years  4,621 | paid 76.6% | typical day  94, average with the unpaid 250.1 | own cash 119.0 | below zero 28.8%
+   today  24-26 first year 2,494 (typical 1,977) | two years  6,062 | paid 93.3% | typical day  98, average with the unpaid 147.0 | own cash 104.2 | below zero 10.6%
+   1.8    16-23 first year 1,860 (typical 1,434) | two years  4,612 | paid 76.6% | typical day  94, average with the unpaid 250.0 | own cash 118.9 | below zero 29.1% | average -0.1%, typical +0.0%, paid +0.0, day -0, cash -0.1%
+   1.8    24-26 first year 2,492 (typical 1,972) | two years  6,065 | paid 93.4% | typical day  99, average with the unpaid 146.5 | own cash 104.4 | below zero 10.9% | average -0.1%, typical -0.3%, paid +0.1, day -1, cash +0.3%
+          both markets: average -0.1%, paid +0.1, day -0, cash +0.1% -> out
+   1.8w   16-23 first year 1,860 (typical 1,434) | two years  4,612 | paid 76.6% | typical day  94, average with the unpaid 250.0 | own cash 118.9 | below zero 29.1% | average -0.1%, typical +0.0%, paid +0.0, day -0, cash -0.1%
+   1.8w   24-26 first year 2,492 (typical 1,972) | two years  6,065 | paid 93.4% | typical day  99, average with the unpaid 146.5 | own cash 104.4 | below zero 10.9% | average -0.1%, typical -0.3%, paid +0.1, day -1, cash +0.3%
+          both markets: average -0.1%, paid +0.1, day -0, cash +0.1% -> out
+   2.8    16-23 first year 1,861 (typical 1,434) | two years  4,620 | paid 76.6% | typical day  94, average with the unpaid 250.1 | own cash 119.0 | below zero 28.9% | average -0.1%, typical +0.0%, paid +0.0, day +0, cash -0.0%
+   2.8    24-26 first year 2,489 (typical 1,966) | two years  6,049 | paid 93.3% | typical day  99, average with the unpaid 147.2 | own cash 104.4 | below zero 11.0% | average -0.2%, typical -0.6%, paid +0.0, day +0, cash +0.3%
+          both markets: average -0.1%, paid +0.0, day +0, cash +0.1% -> out
+   2.8w   16-23 first year 1,861 (typical 1,434) | two years  4,620 | paid 76.6% | typical day  94, average with the unpaid 250.1 | own cash 119.0 | below zero 28.9% | average -0.1%, typical +0.0%, paid +0.0, day +0, cash -0.0%
+   2.8w   24-26 first year 2,489 (typical 1,966) | two years  6,049 | paid 93.3% | typical day  99, average with the unpaid 147.2 | own cash 104.4 | below zero 11.0% | average -0.2%, typical -0.6%, paid +0.0, day +0, cash +0.3%
+          both markets: average -0.1%, paid +0.0, day +0, cash +0.1% -> out
+GOES ON: none
